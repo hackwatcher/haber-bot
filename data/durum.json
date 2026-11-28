@@ -1,72 +1,5 @@
 {
  "haberler": {
-  "aac19f0dc480": {
-   "id": "aac19f0dc480",
-   "kaynak": "Hürriyet",
-   "baslik": "‘Şifa’ vaadiyle dolandırıcılık ve istismar soruşturmasında 4 tutuklama",
-   "ozet": "Mustafa İÇ/ İZMİR, (DHA)- İZMİR'de kendisini ‘Mehdi’ olarak tanıtıp, bir aileyi 'şifa' vaadiyle yaklaşık 3 milyon TL dolandırıp, cinsel istismarda bulunduğu iddia edilen şüpheli Mehdi D. (30) ile babası A.D. (50), annesi M.D. (47) ve kız kardeşi M.D.",
-   "link": "https://www.hurriyet.com.tr/gundem/sifa-vaadiyle-dolandiricilik-ve-istismar-sorusturmasinda-4-tutuklama-43391327",
-   "zaman": "2026-11-26T01:49:01+03:00",
-   "kelimeler": [
-    "dolan",
-    "istis",
-    "sifa",
-    "sorus",
-    "tutuk",
-    "vaadi"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "NTV"
-   ]
-  },
-  "6e205e614472": {
-   "id": "6e205e614472",
-   "kaynak": "Hürriyet",
-   "baslik": "Ardahan’da kar yağışı ulaşımı aksattı: Ilgar Dağı Geçidi TIR geçişine kapatıldı",
-   "ozet": "Ardahan’ın Posof ilçesinde etkili olan kar yağışı nedeniyle ulaşımda aksamalar yaşandı. Çok sayıda araç yolda mahsur kalırken, 2 bin 550 rakımlı Ilgar Dağı Geçidi ağır tonajlı araçların geçişine kapatıldı.",
-   "link": "https://www.hurriyet.com.tr/gundem/ardahanda-kar-yagisi-ulasimi-aksatti-ilgar-dagi-gecidi-tir-gecisine-kapatildi-43391328",
-   "zaman": "2026-11-26T01:50:00+03:00",
-   "kelimeler": [
-    "aksat",
-    "ardah",
-    "dagi",
-    "gecid",
-    "gecis",
-    "ilgar",
-    "kapat",
-    "kar",
-    "tir",
-    "ulasi",
-    "yagis"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "17fa9768b407": {
-   "id": "17fa9768b407",
-   "kaynak": "AA",
-   "baslik": "İsrail'in ateşkese rağmen Gazze'de düzenlediği saldırıda 3 Filistinli hayatını kaybetti",
-   "ozet": "İsrail ordusunun ateşkese rağmen Gazze Şeridi'nin kuzeyinde düzenlediği hava saldırısında 3 Filistinli yaşamını yitirdi, 2 kişi de yaralandı.",
-   "link": "https://www.aa.com.tr/tr/dunya/israilin-ateskese-ragmen-gazzede-duzenledigi-saldirida-3-filistinli-hayatini-kaybetti/4138114",
-   "zaman": "2026-11-26T02:00:01+03:00",
-   "kelimeler": [
-    "atesk",
-    "duzen",
-    "filis",
-    "gazze",
-    "hayat",
-    "in",
-    "israi",
-    "kaybe",
-    "ragme",
-    "saldi"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "499d367a7ff4"
-  },
   "83a82cea80be": {
    "id": "83a82cea80be",
    "kaynak": "Sözcü",
@@ -27908,7 +27841,10 @@
     "tekno"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "Hürriyet"
+   ]
   },
   "3c3b4841cf09": {
    "id": "3c3b4841cf09",
@@ -28426,9 +28362,75 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "87cfee0be8e1"
+  },
+  "f099e832d030": {
+   "id": "f099e832d030",
+   "kaynak": "TRT Haber",
+   "baslik": "İran ordusu: Hürmüz Boğazı'nda bir petrol tankeri mayına çarparak alev aldı",
+   "ozet": "İran ordusu, Hürmüz Boğazı'nın doğusunda izin verilmeyen bölgede ilerleyen bir petrol tankerinin deniz mayınına çarparak alev aldığını duyurdu.",
+   "link": "https://www.trthaber.com/haber/dunya/iran-ordusu-hurmuz-bogazinda-bir-petrol-tankeri-mayina-carparak-alev-aldi-964768.html",
+   "zaman": "2026-11-29T01:47:00+03:00",
+   "kelimeler": [
+    "aldi",
+    "alev",
+    "bogaz",
+    "carpa",
+    "hurmu",
+    "iran",
+    "mayin",
+    "nda",
+    "ordus",
+    "petro",
+    "tanke"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "2ee4474c8132"
+  },
+  "2889a8f72445": {
+   "id": "2889a8f72445",
+   "kaynak": "Hürriyet",
+   "baslik": "Selçuk Bayraktar, Baykar'ın teknoloji geliştirme hızını anlattı",
+   "ozet": "Baykar Yönetim Kurulu Başkanı Selçuk Bayraktar, şirketin bütün gücünü hızlı inovasyondan aldığını vurgulayarak, \"ASELSAN, ROKETSAN, TÜBİTAK ile çok yakın bağ içinde bir günde belki 20 farklı test yapıyoruz 20 farklı hava aracıyla.",
+   "link": "https://www.hurriyet.com.tr/gundem/selcuk-bayraktar-baykarin-teknoloji-gelistirme-hizini-anlatti-43394779",
+   "zaman": "2026-11-29T01:47:43+03:00",
+   "kelimeler": [
+    "anlat",
+    "bayka",
+    "bayra",
+    "gelis",
+    "hizin",
+    "in",
+    "selcu",
+    "tekno"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "20af95a80394"
+  },
+  "f315f615f359": {
+   "id": "f315f615f359",
+   "kaynak": "XHABER",
+   "baslik": "Fernando Muslera futbolu bıraktı.",
+   "ozet": "",
+   "link": "https://t.me/sahinozkan000/31001",
+   "zaman": "2026-11-29T01:49:24+03:00",
+   "tg_kanal": "sahinozkan000",
+   "tg_metin": "Fernando Muslera futbolu bıraktı.",
+   "tg_foto_url": "https://cdn4.telesco.pe/file/JSuSuM-7pgfg2YP42pRmMatvUyaw78td3vZ5dHLqgTtEUHuQk_aSJsJly-hUQ-15xGo5jdm8gWiSfdkuImY5bYo74-hvtG8G-OcTjbFpinO1hVHBEBCgFJ-opvq4i6BSLqDsa-oOJWjnC5-qQOW7SeiiwwrVtpaBwJEIlcNwgwCTaGv_CK78SfBZBiz5x-UbJ8jJJdDFWUES95mt6HAYkkDUZ7dAsC6oQfF4GWZlzssVZn1POV4-lp0nipv76jtcAFQJX2hzu5uwHBmkBgus6-8xHTdZec0Nu1oT9PtwlLYbjcUqTo0-gZOvJSS2FJto4gMhX1w0pzPTuCX5hY8YIA.jpg",
+   "tg_video_url": "",
+   "kelimeler": [
+    "birak",
+    "ferna",
+    "futbo",
+    "musle"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "29.11 02:01:18  1 yeni haber",
   "29.11 01:33:56  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): NTV · Atatürk büstünü çaldılar, satamayınca ormana attılar",
   "29.11 01:03:14  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): AA · Formula 1 Katar Grand Prix'sinde pole pozisyonu Russell'ın",
   "29.11 01:01:28  1 yeni haber",
@@ -28627,8 +28629,7 @@
   "26.11 20:31:46  1 yeni haber",
   "26.11 20:16:39  5 yeni haber",
   "26.11 20:01:56  1 yeni haber",
-  "26.11 19:45:53  2 yeni haber",
-  "26.11 19:36:32  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): AA · Borsa günü yükselişle tamamladı"
+  "26.11 19:45:53  2 yeni haber"
  ],
  "otomatik": false
 }
