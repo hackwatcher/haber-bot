@@ -1,48 +1,5 @@
 {
  "haberler": {
-  "ea0c14e898ec": {
-   "id": "ea0c14e898ec",
-   "kaynak": "TRT Haber",
-   "baslik": "YÖK'ten öğrenci affına ilişkin yeni karar",
-   "ozet": "YÖK, 2026 Dikey Geçiş Sınavı DGS, Teknik Öğretmenler İçin Mühendislik Tamamlama ve Sağlık Lisans Tamamlama kapsamında kayıt hakkı elde eden ancak normal ve mazeret kayıt süreleri içerisinde kayıt yaptıramayan öğrencilerin de öğrenci affından yararlanabileceğini duyurdu.",
-   "link": "https://www.trthaber.com/haber/egitim/yokten-ogrenci-affina-iliskin-yeni-karar-964558.html",
-   "zaman": "2026-11-26T16:42:00+03:00",
-   "kelimeler": [
-    "affin",
-    "ilisk",
-    "karar",
-    "ogren",
-    "ten",
-    "yeni"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "AA"
-   ]
-  },
-  "70351d3a4f13": {
-   "id": "70351d3a4f13",
-   "kaynak": "AA",
-   "baslik": "İsrail ordusu ateşkese rağmen Lübnan'ın güneyine saldırılarını sürdürdü",
-   "ozet": "İsrail ordusu, ateşkese ve çerçeve anlaşmasına rağmen Lübnan'ın güneyindeki beldelere hava ve topçu saldırıları düzenledi.",
-   "link": "https://www.aa.com.tr/tr/dunya/israil-ordusu-ateskese-ragmen-lubnanin-guneyine-saldirilarini-surdurdu/4138881",
-   "zaman": "2026-11-26T16:44:30+03:00",
-   "kelimeler": [
-    "atesk",
-    "guney",
-    "in",
-    "israi",
-    "lubna",
-    "ordus",
-    "ragme",
-    "saldi",
-    "surdu"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": []
-  },
   "dfc2e251b806": {
    "id": "dfc2e251b806",
    "kaynak": "AA",
@@ -25520,7 +25477,8 @@
    "durum": "yeni",
    "oncelikli": false,
    "diger_kaynaklar": [
-    "AA"
+    "AA",
+    "Hürriyet"
    ]
   },
   "5f78a37237b2": {
@@ -25637,7 +25595,8 @@
     "suya"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "58fb8c7f01a1": {
    "id": "58fb8c7f01a1",
@@ -25887,8 +25846,17 @@
     "tutuk",
     "yemek"
    ],
-   "durum": "yeni",
-   "oncelikli": true
+   "durum": "paylasildi",
+   "oncelikli": true,
+   "paylasildi": "2026-11-29T16:48:42.594421+03:00",
+   "ig_id": "18390933931229366",
+   "reels_id": "18038382881855827",
+   "story_id": null,
+   "yorum_id": null,
+   "fb_id": null,
+   "fb_reels_id": "3030552803946934",
+   "slayt": 5,
+   "kanca": "KURYE TUTUKLANDI"
   },
   "56687d14e99b": {
    "id": "56687d14e99b",
@@ -25973,9 +25941,108 @@
    "durum": "tekrar",
    "oncelikli": true,
    "tekrar_of": "957996f4eff8"
+  },
+  "2e33e54c136d": {
+   "id": "2e33e54c136d",
+   "kaynak": "TRT Haber",
+   "baslik": "Çatalca'da sel felaketi: Araçlar suya gömüldü, çok sayıda kişi botlarla kurtarıldı",
+   "ozet": "İstanbul Çatalca'da etkili olan sel nedeniyle bölgede bulunan dere taştı. Karamandere'de bulunan Karatepe Çıkmazı sokak ve çevresi su altında kaldı. Taşkın nedeniyle dereye yakın bir noktada park halinde bulunan araçlar suya gömüldü.",
+   "link": "https://www.trthaber.com/haber/turkiye/catalcada-sel-felaketi-araclar-suya-gomuldu-cok-sayida-kisi-botlarla-kurtarildi-964807.html",
+   "zaman": "2026-11-29T15:22:00+03:00",
+   "kelimeler": [
+    "aracl",
+    "botla",
+    "catal",
+    "felak",
+    "gomul",
+    "kisi",
+    "kurta",
+    "sayid",
+    "sel",
+    "suya"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "9098de8e7ff8"
+  },
+  "f237ae6e2585": {
+   "id": "f237ae6e2585",
+   "kaynak": "Hürriyet",
+   "baslik": "İletişim Başkanlığı'ndan Yapay Zeka ve İletişim Forumu: Dijital çağın fırsatları ve riskleri ele alınacak",
+   "ozet": "İletişim Başkanlığı, yapay zeka teknolojilerinin iletişim, bilgi güvenliği ve dijital dönüşüm üzerindeki etkilerinin ele alınacağı 'Yapay Zeka ve İletişim Forumu'nu 1 Aralık'ta Ankara'da düzenleyecek.",
+   "link": "https://www.hurriyet.com.tr/gundem/iletisim-baskanligindan-yapay-zeka-ve-iletisim-forumu-dijital-cagin-firsatlari-ve-riskleri-ele-alinacak-43395306",
+   "zaman": "2026-11-29T16:29:30+03:00",
+   "kelimeler": [
+    "alina",
+    "baska",
+    "cagin",
+    "dijit",
+    "ele",
+    "firsa",
+    "forum",
+    "ileti",
+    "ndan",
+    "riskl",
+    "yapay",
+    "zeka"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "643d7cb1b65c"
+  },
+  "83f9aa375068": {
+   "id": "83f9aa375068",
+   "kaynak": "AA",
+   "baslik": "Rusya'nın Tahran Büyükelçisi, Buşehr Nükleer Santrali'ndeki Rus uzman sayısının 300'e çıkacağını söyledi",
+   "ozet": "Rusya'nın Tahran Büyükelçisi Aleksey Dedov, İran'daki Buşehr Nükleer Santrali'nin 2. ve 3. ünitelerinin inşaatının sürdüğünü ve projede çalışan Rus uzman sayısının gelecekte 300'e çıkmasının beklendiğini söyledi.",
+   "link": "https://www.aa.com.tr/tr/dunya/rusyanin-tahran-buyukelcisi-busehr-nukleer-santralindeki-rus-uzman-sayisinin-300e-cikacagini-soyledi/4142106",
+   "zaman": "2026-11-29T16:29:54+03:00",
+   "kelimeler": [
+    "300",
+    "buseh",
+    "buyuk",
+    "cikac",
+    "ndeki",
+    "nin",
+    "nukle",
+    "rus",
+    "rusya",
+    "santr",
+    "sayis",
+    "soyle",
+    "tahra",
+    "uzman"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "f5b04de43850": {
+   "id": "f5b04de43850",
+   "kaynak": "AA",
+   "baslik": "Milli motosikletçi Deniz Öncü Valensiya Grand Prix'sini 14. sırada tamamladı",
+   "ozet": "Türk sporcu, Moto2 sezonunu 17. sırada bitirdi.",
+   "link": "https://www.aa.com.tr/tr/spor/milli-motosikletci-deniz-oncu-valensiya-grand-prixsini-14-sirada-tamamladi/4142108",
+   "zaman": "2026-11-29T16:32:47+03:00",
+   "kelimeler": [
+    "14",
+    "deniz",
+    "grand",
+    "milli",
+    "motos",
+    "oncu",
+    "prix",
+    "sini",
+    "sirad",
+    "tamam",
+    "valen"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "29.11 16:48:42  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): TRT Haber · Yemek siparişi alan kadını darbeden kurye tutuklandı",
+  "29.11 16:45:57  2 yeni haber",
   "29.11 16:31:10  2 yeni haber",
   "29.11 16:15:57  3 yeni haber",
   "29.11 16:01:18  3 yeni haber",
@@ -26173,9 +26240,7 @@
   "27.11 11:31:06  7 yeni haber",
   "27.11 11:15:55  14 yeni haber",
   "27.11 11:03:32  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): Hürriyet · Fon soruşturması: Kemal Akkaya serbest bırakıldı, 1 kişi tutuklandı",
-  "27.11 11:01:20  5 yeni haber",
-  "27.11 10:45:57  2 yeni haber",
-  "27.11 10:31:08  12 yeni haber"
+  "27.11 11:01:20  5 yeni haber"
  ],
  "otomatik": false
 }
