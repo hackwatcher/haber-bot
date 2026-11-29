@@ -1,25 +1,5 @@
 {
  "haberler": {
-  "0a47bb4b7cb7": {
-   "id": "0a47bb4b7cb7",
-   "kaynak": "Hürriyet",
-   "baslik": "Bakan Kurum: Antalya’da hiçbir ülkenin dayatmasına boyun eğmedik",
-   "ozet": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı, Tapu ve Kadastro Genel Müdürlüğü, Meteoroloji Genel Müdürlüğü, İklim Değişikliği Başkanlığı ve Kentsel Dönüşüm Başkanlığı’nın 2027 yılı bütçeleri TBMM Plan ve Bütçe Komisyonu’nda kabul edildi.",
-   "link": "https://www.hurriyet.com.tr/gundem/bakan-kurum-antalyada-hicbir-ulkenin-dayatmasina-boyun-egmedik-43392587",
-   "zaman": "2026-11-27T01:09:00+03:00",
-   "kelimeler": [
-    "antal",
-    "bakan",
-    "boyun",
-    "dayat",
-    "egmed",
-    "hicbi",
-    "kurum",
-    "ulken"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "ef4cf7643417": {
    "id": "ef4cf7643417",
    "kaynak": "XHABER",
@@ -19129,7 +19109,9 @@
    ],
    "durum": "yeni",
    "oncelikli": false,
-   "diger_kaynaklar": []
+   "diger_kaynaklar": [
+    "Sözcü"
+   ]
   },
   "039d2d30385d": {
    "id": "039d2d30385d",
@@ -24076,10 +24058,117 @@
     "yunan"
    ],
    "durum": "yeni",
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
+  },
+  "641953c113b8": {
+   "id": "641953c113b8",
+   "kaynak": "AA",
+   "baslik": "İspanyollar genel seçimlerde tercihlerini 8 yıl sonra sağ bloktan yana kullandı",
+   "ozet": "İspanya'da yapılan erken genel seçimleri ana muhalefetteki sağ görüşlü Halk Partisi (PP) kazanırken, diğer sağ görüşlü parti Vox ile koalisyon hükümeti kurabilmek için yeterli meclis çoğunluğunu yakaladı.",
+   "link": "https://www.aa.com.tr/tr/dunya/ispanyollar-genel-secimlerde-tercihlerini-8-yil-sonra-sag-bloktan-yana-kullandi/4142373",
+   "zaman": "2026-11-29T23:48:36+03:00",
+   "kelimeler": [
+    "blokt",
+    "genel",
+    "ispan",
+    "kulla",
+    "sag",
+    "secim",
+    "terci",
+    "yana",
+    "yil"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
+  },
+  "74d41c85af0b": {
+   "id": "74d41c85af0b",
+   "kaynak": "TRT Haber",
+   "baslik": "Arap Koalisyonu: Yemen'de Husilere ait 16 askeri hedefi imha ettik",
+   "ozet": "Yemen'de meşru hükümeti destekleyen Suudi Arabistan öncülüğündeki Arap Koalisyonu, Husilere ait 16 askeri hedefi imha ettiğini açıkladı.",
+   "link": "https://www.trthaber.com/haber/dunya/arap-koalisyonu-yemende-husilere-ait-16-askeri-hedefi-imha-ettik-964825.html",
+   "zaman": "2026-11-30T00:46:00+03:00",
+   "kelimeler": [
+    "16",
+    "ait",
+    "arap",
+    "asker",
+    "ettik",
+    "hedef",
+    "husil",
+    "imha",
+    "koali",
+    "yemen"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "f394080fdc99"
+  },
+  "3a0955cd46e7": {
+   "id": "3a0955cd46e7",
+   "kaynak": "Sözcü",
+   "baslik": "BUDO'da fırtına engeli: 12 sefer iptal edildi",
+   "ozet": "",
+   "link": "https://www.sozcu.com.tr/budo-sefer-iptal-oldu-mu-30-kasim-2026-p385411",
+   "zaman": "2026-11-30T01:03:25+03:00",
+   "kelimeler": [
+    "12",
+    "budo",
+    "edild",
+    "engel",
+    "firti",
+    "iptal",
+    "sefer"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "c393b0f0935d"
+  },
+  "11303ac8d439": {
+   "id": "11303ac8d439",
+   "kaynak": "TRT Haber",
+   "baslik": "Yunanistan, FIBA 2027 Dünya Kupası'na katılamayacak",
+   "ozet": "2027 FIBA Dünya Kupası Avrupa Elemeleri'nde deplasmanda İspanya'ya 8374 yenilen Yunanistan, turnuvaya katılma şansını matematiksel olarak kaybetti.",
+   "link": "https://www.trthaber.com/haber/dunya/yunanistan-fiba-2027-dunya-kupasina-katilamayacak-964826.html",
+   "zaman": "2026-11-30T01:06:00+03:00",
+   "kelimeler": [
+    "2027",
+    "dunya",
+    "fiba",
+    "katil",
+    "kupas",
+    "na",
+    "yunan"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "d2417184b0c0"
+  },
+  "ec2f007bb1e7": {
+   "id": "ec2f007bb1e7",
+   "kaynak": "Hürriyet",
+   "baslik": "Sinop’ta korkutan heyelan: 5 katlı apartman boşaltıldı",
+   "ozet": "Sinop’un Ayancık ilçesinde yürütülen istinat duvarı çalışmaları sırasında yaşanan toprak kayması, çevrede paniğe yol açtı. Olayın ardından 5 katlı bir apartman güvenlik gerekçesiyle tahliye edildi.",
+   "link": "https://www.hurriyet.com.tr/gundem/sinopta-korkutan-heyelan-5-katli-apartman-bosaltildi-43395575",
+   "zaman": "2026-11-30T01:06:18+03:00",
+   "kelimeler": [
+    "apart",
+    "bosal",
+    "heyel",
+    "katli",
+    "korku",
+    "sinop",
+    "ta"
+   ],
+   "durum": "yeni",
    "oncelikli": false
   }
  },
  "kayit": [
+  "30.11 01:15:58  2 yeni haber",
   "30.11 01:03:56  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): TRT Haber · Asgari ücret maratonu başlıyor",
   "30.11 01:01:21  2 yeni haber",
   "30.11 00:33:15  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): AA · İşitme engelli genç güreşçiler serbest stilde de Avrupa şampiyonu oldu",
@@ -24278,8 +24367,7 @@
   "27.11 19:01:23  5 yeni haber",
   "27.11 18:46:04  8 yeni haber",
   "27.11 18:31:18  2 yeni haber",
-  "27.11 18:16:15  3 yeni haber",
-  "27.11 18:01:30  4 yeni haber"
+  "27.11 18:16:15  3 yeni haber"
  ],
  "otomatik": false
 }
