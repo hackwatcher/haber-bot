@@ -1,72 +1,5 @@
 {
  "haberler": {
-  "48fe6f3062e3": {
-   "id": "48fe6f3062e3",
-   "kaynak": "TRT Haber",
-   "baslik": "İzlanda'da balıkçı gemisinin batması sonucu 3 denizci öldü, 14 kişi kurtarıldı",
-   "ozet": "İzlanda açıklarında bir balıkçı gemisinin battığı, 17 kişilik mürettebattan 3 denizcinin hayatını kaybettiği bildirildi.",
-   "link": "https://www.trthaber.com/haber/dunya/izlandada-balikci-gemisinin-batmasi-sonucu-3-denizci-oldu-14-kisi-kurtarildi-964544.html",
-   "zaman": "2026-11-26T14:18:00+03:00",
-   "kelimeler": [
-    "14",
-    "balik",
-    "batma",
-    "deniz",
-    "gemis",
-    "izlan",
-    "kisi",
-    "kurta",
-    "sonuc"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "eb7394859de0": {
-   "id": "eb7394859de0",
-   "kaynak": "AA",
-   "baslik": "Nvidia'nın Güneydoğu Asya'daki 4 ülkeye sunucu sevkiyatını durdurduğu iddia edildi",
-   "ozet": "ABD merkezli çip üreticisi Nvidia'nın ortaklarından Güneydoğu Asya'daki Malezya, Singapur, Tayland ve Endonezya'ya sunucu sevkiyatını durdurmalarını istediği öne sürüldü.",
-   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/nvidianin-guneydogu-asyadaki-4-ulkeye-sunucu-sevkiyatini-durdurdugu-iddia-edildi/4138636",
-   "zaman": "2026-11-26T14:18:41+03:00",
-   "kelimeler": [
-    "asya",
-    "daki",
-    "durdu",
-    "edild",
-    "guney",
-    "iddia",
-    "nin",
-    "nvidi",
-    "sevki",
-    "sunuc",
-    "ulkey"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "be6bab230018": {
-   "id": "be6bab230018",
-   "kaynak": "Hürriyet",
-   "baslik": "Konya'da çeşmeden su doldurmaya giden 70 yaşındaki kadın bıçaklı saldırıya uğradı",
-   "ozet": "Konya'nın Meram ilçesinde sokaktaki çeşmeye su doldurmaya giderken bıçaklı saldırıya uğrayan 70 yaşındaki P.G. adlı kadın, yaralandı.",
-   "link": "https://www.hurriyet.com.tr/gundem/konyada-cesmeden-su-doldurmaya-giden-70-yasindaki-kadin-bicakli-saldiriya-ugradi-43391947",
-   "zaman": "2026-11-26T14:29:48+03:00",
-   "kelimeler": [
-    "70",
-    "bicak",
-    "cesme",
-    "doldu",
-    "giden",
-    "kadin",
-    "konya",
-    "saldi",
-    "su",
-    "ugrad",
-    "yasin"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "c9d7cb4c676e": {
    "id": "c9d7cb4c676e",
    "kaynak": "XHABER",
@@ -231,33 +164,6 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "b86ba7501101"
-  },
-  "3364ba58415e": {
-   "id": "3364ba58415e",
-   "kaynak": "AA",
-   "baslik": "İran'ın İsfahan ve Natanz nükleer sahaları arasında hızla yer altı tesisi inşa ettiği öne sürüldü",
-   "ozet": "ABD merkezli Uluslararası Bilim ve Güvenlik Enstitüsü, İran'ın İsfahan ve Natanz nükleer sahaları arasında yer altına gömülü ve tahkim edilmiş bir tesisin inşasını hızla sürdürdüğünü iddia etti.",
-   "link": "https://www.aa.com.tr/tr/dunya/iranin-isfahan-ve-natanz-nukleer-sahalari-arasinda-hizla-yer-alti-tesisi-insa-ettigi-one-suruldu/4138646",
-   "zaman": "2026-11-26T14:25:41+03:00",
-   "kelimeler": [
-    "alti",
-    "arasi",
-    "ettig",
-    "hizla",
-    "in",
-    "insa",
-    "iran",
-    "isfah",
-    "natan",
-    "nukle",
-    "one",
-    "sahal",
-    "surul",
-    "tesis",
-    "yer"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
   },
   "fd9f4a383c6a": {
    "id": "fd9f4a383c6a",
@@ -25880,7 +25786,10 @@
     "yili"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "f71720fc37ba": {
    "id": "f71720fc37ba",
@@ -26375,9 +26284,70 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "957996f4eff8"
+  },
+  "a28b1b6093f6": {
+   "id": "a28b1b6093f6",
+   "kaynak": "TRT Haber",
+   "baslik": "2026ALES/3 yapıldı, soru kitapçığı yayımlandı",
+   "ozet": "Ölçme, Seçme ve Yerleştirme Merkezince ÖSYM 2026 Akademik Personel ve Lisansüstü Eğitimi Giriş Sınavı 2026ALES/3 yapıldı. Sınavın sonuçları 17 Aralık'ta duyurulacak. Sayısal ve sözel testlerden 100 sorunun yöneltildiği sınavın soru kitapçığı erişime açıldı.",
+   "link": "https://www.trthaber.com/haber/egitim/2026-ales3-yapildi-soru-kitapcigi-yayimlandi-964800.html",
+   "zaman": "2026-11-29T14:08:00+03:00",
+   "kelimeler": [
+    "2026a",
+    "kitap",
+    "soru",
+    "yapil",
+    "yayim"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "34048dc2f4f8": {
+   "id": "34048dc2f4f8",
+   "kaynak": "TRT Haber",
+   "baslik": "Türk Kızılay'dan Gazze'ye bir asrı aşan vefa köprüsü",
+   "ozet": "Türk Kızılay, Gazze'de günde 30 bin kişilik sıcak yemek, gıda kolisi, temiz su ve hijyen yardımının yanı sıra uzuv kaybı yaşayanlara protez, çocuklara ise psikososyal destek sağlayarak kapsamlı insani yardım çalışmalarını aralıksız sürdürüyor.",
+   "link": "https://www.trthaber.com/haber/gundem/turk-kizilaydan-gazzeye-bir-asri-asan-vefa-koprusu-964801.html",
+   "zaman": "2026-11-29T14:16:00+03:00",
+   "kelimeler": [
+    "asan",
+    "asri",
+    "dan",
+    "gazze",
+    "kizil",
+    "kopru",
+    "turk",
+    "vefa",
+    "ye"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "215ad3fac048"
+  },
+  "8778438ef6e1": {
+   "id": "8778438ef6e1",
+   "kaynak": "AA",
+   "baslik": "TUSAŞ'ın milli hava platformları için yaptığı hava çekimleri ödül getirdi",
+   "ozet": "TUSAŞ Medya Ekibi, milli hava araçlarını 20 bin feet irtifada havadan görüntülediği \"Özgürlük Kanatlarımda\" adlı çalışmasıyla 29. Zoom Uluslararası Haber Görüntüleri Yarışması'nda savunma sanayisinde birincilik ödülüne layık görüldü.",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/tusasin-milli-hava-platformlari-icin-yaptigi-hava-cekimleri-odul-getirdi/4142018",
+   "zaman": "2026-11-29T14:19:15+03:00",
+   "kelimeler": [
+    "cekim",
+    "getir",
+    "hava",
+    "in",
+    "milli",
+    "odul",
+    "platf",
+    "tusas",
+    "yapti"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "29.11 14:31:16  2 yeni haber",
   "29.11 14:16:03  2 yeni haber",
   "29.11 14:01:20  6 yeni haber",
   "29.11 13:45:56  5 yeni haber",
@@ -26576,8 +26546,7 @@
   "27.11 09:16:20  3 yeni haber",
   "27.11 09:01:22  1 yeni haber",
   "27.11 08:45:56  3 yeni haber",
-  "27.11 08:18:27  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): Hürriyet · Uyuşturucu kullanmadık",
-  "27.11 08:15:58  1 yeni haber"
+  "27.11 08:18:27  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): Hürriyet · Uyuşturucu kullanmadık"
  ],
  "otomatik": false
 }
