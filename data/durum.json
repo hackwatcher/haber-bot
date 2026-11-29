@@ -1,28 +1,5 @@
 {
  "haberler": {
-  "586b2d5d1597": {
-   "id": "586b2d5d1597",
-   "kaynak": "XHABER",
-   "baslik": "Bir Beşiktaş taraftarı, Gürcistan Polisine ait yeleği çaldı.",
-   "ozet": "",
-   "link": "https://t.me/sahinozkan000/30973",
-   "zaman": "2026-11-27T01:39:28+03:00",
-   "tg_kanal": "sahinozkan000",
-   "tg_metin": "Bir Beşiktaş taraftarı, Gürcistan Polisine ait yeleği çaldı.",
-   "tg_foto_url": "https://cdn4.telesco.pe/file/oMeIPuO6rXnS7qJ-iIwLtRRI-QWcebRthf5fLgeNREP7KejJ9A5GrupxCtw9Sfg4kOGc1u_IbtKBNSgSE_8TpuU92n-y4dCN8RXFbArc7UvvdIi36B-oH4ohHZgBhK60zqaWxJISgXF7OJChUue9dse7h6Ugv7HFN8GS4BksQ3LcpqsJce8M0W3HYonpI5HUrZyYPKt58KKerUjlI11YaPgAGdL0ZK7opms2wX_qNgY74rStEuaCfDGEzyk4ErKUKcJzdOPrDQQkHhK8C6VXWfw_k_sBz29Dp7qOFu-cAOrQrtXs4kjEvFqzxPOLFGcrzYu9YZ7dSrl9TKsBjy9osg.jpg",
-   "tg_video_url": "",
-   "kelimeler": [
-    "ait",
-    "besik",
-    "caldi",
-    "gurci",
-    "polis",
-    "taraf",
-    "yeleg"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "cd439c4e20b3": {
    "id": "cd439c4e20b3",
    "kaynak": "Sözcü",
@@ -24174,7 +24151,10 @@
     "kirkl"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "Hürriyet"
+   ]
   },
   "85c225adf7a0": {
    "id": "85c225adf7a0",
@@ -24197,6 +24177,25 @@
    "durum": "tekrar",
    "oncelikli": true,
    "tekrar_of": "641953c113b8"
+  },
+  "15acc707b901": {
+   "id": "15acc707b901",
+   "kaynak": "Hürriyet",
+   "baslik": "Kırklareli’nde eğitime bir günlük kar engeli",
+   "ozet": "Kırklareli’nin Kofçaz ilçesinde etkili olan kar yağışı ve buzlanma riski nedeniyle 30 Kasım Pazartesi günü eğitime bir gün ara verildi.",
+   "link": "https://www.hurriyet.com.tr/gundem/kirklarelinde-egitime-bir-gunluk-kar-engeli-43395579",
+   "zaman": "2026-11-30T01:34:00+03:00",
+   "kelimeler": [
+    "egiti",
+    "engel",
+    "gunlu",
+    "kar",
+    "kirkl",
+    "nde"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "41b3124379e2"
   }
  },
  "kayit": [
