@@ -1,26 +1,5 @@
 {
  "haberler": {
-  "b95e3b4153bb": {
-   "id": "b95e3b4153bb",
-   "kaynak": "Hürriyet",
-   "baslik": "Arnavutköy'de otomobilde kalaşnikof çıktı: Kar maskeli 3 şüpheli gözaltına alındı",
-   "ozet": "Arnavutköy'de polisin 'dur' ihtarına uymayarak kaçan otomobil, yaklaşık 20 dakika süren takibin ardından yunus polislerince durduruldu. Araçtaki kar maskeli 3 şüpheli gözaltına alınırken, yapılan aramalarda AK-47 kalaşnikof piyade tüfeği ele geçirildi.",
-   "link": "https://www.hurriyet.com.tr/gundem/arnavutkoyde-otomobilde-kalasnikof-cikti-kar-maskeli-3-supheli-gozaltina-alindi-43391347",
-   "zaman": "2026-11-26T07:40:41+03:00",
-   "kelimeler": [
-    "alind",
-    "arnav",
-    "cikti",
-    "gozal",
-    "kalas",
-    "kar",
-    "maske",
-    "otomo",
-    "suphe"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "61ea51b484ef": {
    "id": "61ea51b484ef",
    "kaynak": "Hürriyet",
@@ -27674,7 +27653,10 @@
     "yangi"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "1e3b8dab0c68": {
    "id": "1e3b8dab0c68",
@@ -28038,6 +28020,24 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "9a2daac0f976": {
+   "id": "9a2daac0f976",
+   "kaynak": "TRT Haber",
+   "baslik": "Nevşehir'de aynı mahallede 6 evde yangın",
+   "ozet": "Nevşehir'de aynı mahalledeki 6 farklı müstakil evin kömürlüklerinde çıkan yangın itfaiye ekiplerince söndürüldü.",
+   "link": "https://www.trthaber.com/haber/turkiye/nevsehirde-ayni-mahallede-6-evde-yangin-964769.html",
+   "zaman": "2026-11-29T07:29:00+03:00",
+   "kelimeler": [
+    "ayni",
+    "evde",
+    "mahal",
+    "nevse",
+    "yangi"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "f97d8abd5ece"
   }
  },
  "kayit": [
