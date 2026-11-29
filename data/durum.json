@@ -1,43 +1,5 @@
 {
  "haberler": {
-  "d3f846706817": {
-   "id": "d3f846706817",
-   "kaynak": "BBC Türkçe",
-   "baslik": "Abdullah Öcalan'dan Özgür Özel'e İzleme Komisyonu mesajı",
-   "ozet": "PKK lideri Abdullah Öcalan Yeni Parti Genel Başkanı Özgür Özel'i partisinin 1. Olağan Kurultayı'nda genel başkan seçilmesi nedeniyle kutladı.",
-   "link": "https://www.bbc.com/turkce/articles/ckn902gn0d8eo",
-   "zaman": "2026-11-26T18:05:06+03:00",
-   "kelimeler": [
-    "abdul",
-    "dan",
-    "izlem",
-    "komis",
-    "mesaj",
-    "ocala",
-    "ozel",
-    "ozgur"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "2436c54d0309": {
-   "id": "2436c54d0309",
-   "kaynak": "TRT Haber",
-   "baslik": "HAVELSANdan küresel havacılık sektöründe önemli başarı",
-   "ozet": "Havacılık, uzay ve savunma sanayii alanında küresel standartları hedefleyen HAVELSAN, uluslararası düzeyde kabul gören AS 9100 Rev.D Kalite Yönetim Sistemi belgesini almaya hak kazandı. Şirket, bu başarısının ardından Uluslararası Havacılık Kalite Grubuna IAQG kabul edildi.",
-   "link": "https://www.trthaber.com/haber/savunma/havelsandan-kuresel-havacilik-sektorunde-onemli-basari-964569.html",
-   "zaman": "2026-11-26T18:04:00+03:00",
-   "kelimeler": [
-    "basar",
-    "havac",
-    "havel",
-    "kures",
-    "oneml",
-    "sekto"
-   ],
-   "durum": "yeni",
-   "oncelikli": true
-  },
   "851f7ec92342": {
    "id": "851f7ec92342",
    "kaynak": "TRT Haber",
@@ -612,29 +574,6 @@
     "rusya",
     "saldi",
     "slavy"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "0076b7385d27": {
-   "id": "0076b7385d27",
-   "kaynak": "AA",
-   "baslik": "TÜME Vakfı Mütevelli Heyeti Başkanı Karagöz: Biz TEKNOFEST gençliğinin ta kendisiyiz",
-   "ozet": "Tarım Teknolojileri Kümelenmesi (TÜME) Vakfı Mütevelli Heyeti Başkanı Abdulkadir Karagöz, \"Biz TEKNOFEST gençliğine alternatif gençler değiliz. Biz TEKNOFEST gençliğinin ta kendisiyiz.\" dedi.",
-   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/tume-vakfi-mutevelli-heyeti-baskani-karagoz-biz-teknofest-gencliginin-ta-kendisiyiz/4139283",
-   "zaman": "2026-11-26T18:14:24+03:00",
-   "kelimeler": [
-    "baska",
-    "biz",
-    "gencl",
-    "heyet",
-    "karag",
-    "kendi",
-    "mutev",
-    "ta",
-    "tekno",
-    "tume",
-    "vakfi"
    ],
    "durum": "yeni",
    "oncelikli": false
@@ -24942,7 +24881,8 @@
     "puanl"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "9098de8e7ff8": {
    "id": "9098de8e7ff8",
@@ -25746,9 +25686,71 @@
    ],
    "durum": "yeni",
    "oncelikli": true
+  },
+  "3c0ef837855e": {
+   "id": "3c0ef837855e",
+   "kaynak": "AA",
+   "baslik": "BM'nin taksim kararının üzerinden 79 yıl geçmesine rağmen Filistin Devleti hala kurulamadı",
+   "ozet": "Filistinlilerin 1947'de tarihi topraklarının yüzde 43'üne yetinmeye zorlanmasından 1967 sınırlarında devlet kurma mücadelesine uzanan süreç, İsrail'in işgal ve yasa dışı yerleşim politikalarıyla toprakların giderek daraldığı bir mücadeleye dönüştü.",
+   "link": "https://www.aa.com.tr/tr/dunya/bmnin-taksim-kararinin-uzerinden-79-yil-gecmesine-ragmen-filistin-devleti-hala-kurulamadi/4142159",
+   "zaman": "2026-11-29T17:43:35+03:00",
+   "kelimeler": [
+    "79",
+    "bm",
+    "devle",
+    "filis",
+    "gecme",
+    "hala",
+    "karar",
+    "kurul",
+    "nin",
+    "ragme",
+    "taksi",
+    "uzeri",
+    "yil"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "4a831f5cd10c": {
+   "id": "4a831f5cd10c",
+   "kaynak": "AA",
+   "baslik": "Başakşehir, deplasmandan 3 puanla ayrıldı",
+   "ozet": "Trendyol Süper Lig'in 13. haftasında İstanbul Başakşehir, deplasmanda Eyüpspor'u 5-1 mağlup etti.",
+   "link": "https://www.aa.com.tr/tr/spor/basaksehir-deplasmandan-3-puanla-ayrildi/4142161",
+   "zaman": "2026-11-29T17:44:46+03:00",
+   "kelimeler": [
+    "ayril",
+    "basak",
+    "depla",
+    "puanl"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "b460cf12ff13"
+  },
+  "be5dd2f72022": {
+   "id": "be5dd2f72022",
+   "kaynak": "BBC Türkçe",
+   "baslik": "Hem 'sihirli' hem de öldüren ilk mantarı keşfeden öğrenci",
+   "ozet": "Bir öğrencinin sıradan küçük kahverengi bir mantara duyduğu merak, bilim insanlarının mantarlar hakkındaki bilgilerini değiştiren bir keşfi beraberinde getirdi.",
+   "link": "https://www.bbc.com/turkce/articles/cmvg2j2893ydo",
+   "zaman": "2026-11-29T18:04:24+03:00",
+   "kelimeler": [
+    "hem",
+    "ilk",
+    "kesfe",
+    "manta",
+    "ogren",
+    "oldur",
+    "sihir"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "29.11 18:15:55  2 yeni haber",
   "29.11 18:01:18  2 yeni haber",
   "29.11 17:45:57  2 yeni haber",
   "29.11 17:16:02  2 yeni haber",
@@ -25947,8 +25949,7 @@
   "27.11 12:33:18  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): TRT Haber · 73 ilde zehir tacirlerine operasyon: 1017 şüpheli tutuklandı",
   "27.11 12:31:16  12 yeni haber",
   "27.11 12:15:59  5 yeni haber",
-  "27.11 12:01:20  11 yeni haber",
-  "27.11 11:45:54  10 yeni haber"
+  "27.11 12:01:20  11 yeni haber"
  ],
  "otomatik": false
 }
