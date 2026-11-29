@@ -1,72 +1,5 @@
 {
  "haberler": {
-  "4081e0e71622": {
-   "id": "4081e0e71622",
-   "kaynak": "TRT Haber",
-   "baslik": "Merkez Bankası rezervleri 142 milyar dolar oldu",
-   "ozet": "Türkiye Cumhuriyet Merkez Bankasının TCMB toplam rezervleri, 20 Kasım haftasında bir önceki haftaya göre 16 milyar 978 milyon dolar azalarak 141 milyar 972 milyon dolara geriledi.",
-   "link": "https://www.trthaber.com/haber/ekonomi/merkez-bankasi-rezervleri-142-milyar-dolar-oldu-964549.html",
-   "zaman": "2026-11-26T15:17:00+03:00",
-   "kelimeler": [
-    "142",
-    "banka",
-    "dolar",
-    "merke",
-    "milya",
-    "rezer"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "a33c89104bbc"
-  },
-  "7e934714ae84": {
-   "id": "7e934714ae84",
-   "kaynak": "AA",
-   "baslik": "İngiltere Merkez Bankasından küresel piyasalara \"yapay zeka ve Orta Doğu\" uyarısı",
-   "ozet": "BoE, Orta Doğu'da devam eden çatışmalar, kamu borcu baskıları ve yapay zeka şirketlerinin gelecekteki kazançlarına yönelik dalgalı beklentilerin küresel finansal sistemdeki kırılganlıkların aynı anda ortaya çıkma riskini artırdığını bildirdi.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/ingiltere-merkez-bankasindan-kuresel-piyasalara-yapay-zeka-ve-orta-dogu-uyarisi/4138719",
-   "zaman": "2026-11-26T15:20:52+03:00",
-   "kelimeler": [
-    "banka",
-    "dogu",
-    "ingil",
-    "kures",
-    "merke",
-    "orta",
-    "piyas",
-    "uyari",
-    "yapay",
-    "zeka"
-   ],
-   "durum": "paylasildi",
-   "oncelikli": true,
-   "paylasildi": "2026-11-26T15:33:43.686358+03:00",
-   "ig_id": "18164647537441094",
-   "reels_id": "18114079058210555",
-   "story_id": null,
-   "yorum_id": null,
-   "fb_id": null,
-   "fb_reels_id": "1098237263257537",
-   "slayt": 6,
-   "kanca": "KÜRESEL SİSTEMDE RİSK ARTIŞI"
-  },
-  "f8fd3f213999": {
-   "id": "f8fd3f213999",
-   "kaynak": "AA",
-   "baslik": "Rusya: Türkiye ile ortaklığı geliştirmeye hazırız",
-   "ozet": "Rusya Başbakan Yardımcısı Aleksandr Novak, Türkiye ile uzun vadeli projeleri hayata geçirme konusunda deneyime sahip olduklarını belirterek, ülkesinin karşılıklı saygı ve güven temelinde Türkiye ile ortaklığını geliştirmeye hazır olduğunu söyledi.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/rusya-turkiye-ile-ortakligi-gelistirmeye-haziriz/4138720",
-   "zaman": "2026-11-26T15:21:08+03:00",
-   "kelimeler": [
-    "gelis",
-    "hazir",
-    "ortak",
-    "rusya",
-    "turki"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "3f50602db0a0": {
    "id": "3f50602db0a0",
    "kaynak": "AA",
@@ -749,45 +682,6 @@
     "TRT Haber",
     "Hürriyet"
    ]
-  },
-  "9b9b78991590": {
-   "id": "9b9b78991590",
-   "kaynak": "AA",
-   "baslik": "60 saniyede ekonomide bugün (26 Kasım 2026)",
-   "ozet": "Bir bakışta ekonomide günün gelişmeleri. Halkbank'ın katkılarıyla…",
-   "link": "https://www.aa.com.tr/tr/ekonomi/60-saniyede-ekonomide-bugun-26-kasim-2026/4138723",
-   "zaman": "2026-11-26T15:26:16+03:00",
-   "kelimeler": [
-    "2026",
-    "26",
-    "60",
-    "bugun",
-    "ekono",
-    "kasim",
-    "saniy"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": []
-  },
-  "bf9c95919bf6": {
-   "id": "bf9c95919bf6",
-   "kaynak": "AA",
-   "baslik": "60 saniyede bugün (26 Kasım 2026)",
-   "ozet": "Türkiye ve dünya gündeminin 60 saniyelik özeti. AJet'in katkılarıyla...",
-   "link": "https://www.aa.com.tr/tr/gundem/60-saniyede-bugun-26-kasim-2026/4138726",
-   "zaman": "2026-11-26T15:27:19+03:00",
-   "kelimeler": [
-    "2026",
-    "26",
-    "60",
-    "bugun",
-    "kasim",
-    "saniy"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "9b9b78991590"
   },
   "816d85c9a6df": {
    "id": "816d85c9a6df",
@@ -23680,7 +23574,8 @@
     "verdi"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "174a704e1f80": {
    "id": "174a704e1f80",
@@ -26177,10 +26072,147 @@
     "yolda"
    ],
    "durum": "yeni",
+   "oncelikli": false,
+   "diger_kaynaklar": []
+  },
+  "f14ce1f28606": {
+   "id": "f14ce1f28606",
+   "kaynak": "AA",
+   "baslik": "Filistin topraklarını gasbeden İsrailliler, Batı Şeria'da İspanyol gazeteciye saldırdı",
+   "ozet": "Filistin topraklarını gasbeden İsraillilerin, işgal altındaki Batı Şeria'da İspanyol gazeteci Laura de Chiclana'ya saldırdığı anların görüntüleri yayımlandı.",
+   "link": "https://www.aa.com.tr/tr/dunya/filistin-topraklarini-gasbeden-israilliler-bati-seriada-ispanyol-gazeteciye-saldirdi/4141959",
+   "zaman": "2026-11-29T13:07:12+03:00",
+   "kelimeler": [
+    "bati",
+    "filis",
+    "gasbe",
+    "gazet",
+    "ispan",
+    "israi",
+    "saldi",
+    "seria",
+    "topra"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "083acbbdd541"
+  },
+  "ac8766933b78": {
+   "id": "ac8766933b78",
+   "kaynak": "AA",
+   "baslik": "İçişleri Bakanlığından kuvvetli yağış ve fırtına uyarısı",
+   "ozet": "İçişleri Bakanlığınca, yurdun birçok bölgesinde beklenen kuvvetli yağış, kar ve fırtınaya karşı vatandaşlar uyarıldı.",
+   "link": "https://www.aa.com.tr/tr/gundem/icisleri-bakanligindan-kuvvetli-yagis-ve-firtina-uyarisi/4142052",
+   "zaman": "2026-11-29T15:09:09+03:00",
+   "kelimeler": [
+    "bakan",
+    "firti",
+    "icisl",
+    "kuvve",
+    "uyari",
+    "yagis"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "643d7cb1b65c": {
+   "id": "643d7cb1b65c",
+   "kaynak": "TRT Haber",
+   "baslik": "Yapay Zeka ve İletişim Forumu düzenlenecek",
+   "ozet": "İletişim Başkanlığı yapay zeka teknolojilerinin iletişim ve bilgi güvenliği üzerindeki etkilerini değerlendirmek,güvenilir bilgi kaynaklarının güçlendirilmesine katkı sunmak ve dijital dönüşüm sürecinin beraberinde getirdiği fırsatlar ile risklere yönelik bütüncül bir yaklaşım…",
+   "link": "https://www.trthaber.com/haber/gundem/yapay-zeka-ve-iletisim-forumu-duzenlenecek-964805.html",
+   "zaman": "2026-11-29T15:18:00+03:00",
+   "kelimeler": [
+    "duzen",
+    "forum",
+    "ileti",
+    "yapay",
+    "zeka"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "5f78a37237b2": {
+   "id": "5f78a37237b2",
+   "kaynak": "XHABER",
+   "baslik": "Taylandlı şarkıcı Namkhaeng Tippawan, konserde göğsüne dokunarak kendisini taciz eden ve güvenlik görevlilerince yakalanan Myanmarlı adamın yüzüne...",
+   "ozet": "Taylandlı şarkıcı Namkhaeng Tippawan, konserde göğsüne dokunarak kendisini taciz eden ve güvenlik görevlilerince yakalanan Myanmarlı adamın yüzüne tekme attı.",
+   "link": "https://t.me/sahinozkan000/31005",
+   "zaman": "2026-11-29T15:18:05+03:00",
+   "tg_kanal": "sahinozkan000",
+   "tg_metin": "Taylandlı şarkıcı Namkhaeng Tippawan, konserde göğsüne dokunarak kendisini taciz eden ve güvenlik görevlilerince yakalanan Myanmarlı adamın yüzüne tekme attı.",
+   "tg_foto_url": "https://cdn4.telesco.pe/file/QQz4khRR_tKeD6aWECdANAPbmSeRgs2ZqrS71lSRSBNRFK6X3O9vF5koBAB0LFz4HXf55EpPJ95RAgAzd6BzvrUMbPbK86EjiSyFpAxkGBmY6o6674fjqe_3nDwBH1-eQyXV8BfMTLsizKVrsLW4vfPsh4By1qc_vxaEnuSKOWzSDKUNE1ch0HV7PIkEpJpnoI797Dk78_NNBLb0I36v5VjejWsIhXwBIU8xwf4qPZUWxH0MuSp7eORItm3ZNFou7wV0cgyAXxnJBL-Toj7xEwLhvEFYLmSXbv9QhIXGGU0gF4GNDGRnDFqXiw7oELQfno7d-wQwY6MLP8rndQbvmA",
+   "tg_video_url": "https://cdn4.telesco.pe/file/ba380c737c.mp4?token=DSh_lfTfbXi9jXgLjEr1J7dLhkxtJbdqPCrxfiPxWWWKF7sJwzX_nD5voR7I2kniS0UliZ4-1nfSl_nHBHBMqP50ndtPalBdHAMPFsDoMdNOc5sXjZjl3o-W8v43SP4yehKPTdRNK4QWZXLbN3E2Ht_eM5E5zJLuap6Eb4fulsYNH0IRU21iQ5PDF0mwWEOqD7ecESHualBEj-vkkKloHfP5gGgVLQ1lyK2ll0Q46UXKZukYWVwz7NQoHpF3wG2XgfsZOHS2osySIMM3OWEWJzFC7uKi3psNESwtzQhFt0Ca7nCiNkFAkdX1Y27Buu_odF2Cl9-HXSHJIPWqpvB2aA",
+   "kelimeler": [
+    "adami",
+    "dokun",
+    "eden",
+    "gogsu",
+    "gorev",
+    "guven",
+    "kendi",
+    "konse",
+    "myanm",
+    "namkh",
+    "sarki",
+    "taciz",
+    "tayla",
+    "tippa",
+    "yakal",
+    "yuzun"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "ebf0fbdce72b": {
+   "id": "ebf0fbdce72b",
+   "kaynak": "NTV",
+   "baslik": "Emniyet'in 89 yıllık kanunda değişiklik. Polisin çalışma süresine sınır ve fazla mesai ücreti yolda",
+   "ozet": "İçişleri Bakanlığı, Emniyet Teşkilatı'nda köklü reforma hazırlanıyor. Yeni yasal düzenleme çalışması, polislerin mesleğe girişinden emekliliğine kadar pek çok alanda yeni düzenlemeler öngörüyor.",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-emniyetin-89-yillik-kanunda-degisiklik-polisin-calisma-suresine-sinir-ve-fazla-mesai-ucreti-yolda-1753153",
+   "zaman": "2026-11-29T15:22:33+03:00",
+   "kelimeler": [
+    "89",
+    "calis",
+    "degis",
+    "emniy",
+    "fazla",
+    "in",
+    "kanun",
+    "mesai",
+    "polis",
+    "sinir",
+    "sures",
+    "ucret",
+    "yilli",
+    "yolda"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "0d32b001ee86"
+  },
+  "fde51105ecff": {
+   "id": "fde51105ecff",
+   "kaynak": "AA",
+   "baslik": "Gazzeli çocuklardan Filistin'e desteği dolayısıyla Beşiktaş'a teşekkür",
+   "ozet": "Gazze Şeridi'ndeki çocuklar, Beşiktaş'ın UEFA Avrupa Ligi'nde İsrail temsilcisi Hapoel Beer-Sheva ile Gürcistan'ın Batum kentinde oynadığı karşılaşmada Filistin halkıyla sergilediği dayanışma dolayısıyla siyah-beyazlı kulübe teşekkür etti.",
+   "link": "https://www.aa.com.tr/tr/dunya/gazzeli-cocuklardan-filistine-destegi-dolayisiyla-besiktasa-tesekkur/4142063",
+   "zaman": "2026-11-29T15:27:26+03:00",
+   "kelimeler": [
+    "besik",
+    "cocuk",
+    "deste",
+    "dolay",
+    "filis",
+    "gazze",
+    "tesek"
+   ],
+   "durum": "yeni",
    "oncelikli": false
   }
  },
  "kayit": [
+  "29.11 15:31:23  4 yeni haber",
   "29.11 15:15:56  4 yeni haber",
   "29.11 15:01:24  1 yeni haber",
   "29.11 14:47:26  Paylaşıldı (otomatik, tek kart + Reels + Facebook_reels): Hürriyet · Feci çarpışma: Otomobil hurdaya döndü, 1 kişi yaşamını yitirdi",
@@ -26379,8 +26411,7 @@
   "27.11 10:16:10  4 yeni haber",
   "27.11 10:01:56  3 yeni haber",
   "27.11 09:45:55  10 yeni haber",
-  "27.11 09:34:04  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): AA · Kamu alacakları için gecikme zammı oranı yüzde 3,2'ye, tecil faizi yıl",
-  "27.11 09:31:11  4 yeni haber"
+  "27.11 09:34:04  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): AA · Kamu alacakları için gecikme zammı oranı yüzde 3,2'ye, tecil faizi yıl"
  ],
  "otomatik": false
 }
