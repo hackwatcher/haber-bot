@@ -1,71 +1,5 @@
 {
  "haberler": {
-  "175f971a018e": {
-   "id": "175f971a018e",
-   "kaynak": "AA",
-   "baslik": "Gaziantep FK, Süper Lig'de yarın Amed Sportif Faaliyetler'i konuk edecek",
-   "ozet": "Gaziantep FK, Trendyol Süper Lig'in 13. haftasında yarın sahasında Amed Sportif Faaliyetler ile karşılaşacak.",
-   "link": "https://www.aa.com.tr/tr/spor/gaziantep-fk-super-ligde-yarin-amed-sportif-faaliyetleri-konuk-edecek/4140558",
-   "zaman": "2026-11-27T17:05:08+03:00",
-   "kelimeler": [
-    "amed",
-    "edece",
-    "faali",
-    "fk",
-    "gazia",
-    "konuk",
-    "lig",
-    "sport",
-    "super",
-    "yarin"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": []
-  },
-  "ecfa5e72cf6a": {
-   "id": "ecfa5e72cf6a",
-   "kaynak": "Hürriyet",
-   "baslik": "Yabancı basın mensuplarına silahla röportaj vermişlerdi! Gözaltı sayısı 15'e yükseldi",
-   "ozet": "İstanbul’da yabancı basın mensuplarına verdikleri silahlı röportajın ardından İstanbul'da düzenlenen operasyonda gözaltına alınan şüphelilerin sayısı 15'e yükseldi. Röportajın çekildiği araç, İstanbul Emniyet Müdürlüğü'nün Vatan Yerleşkesi'nde sergilendi.",
-   "link": "https://www.hurriyet.com.tr/gundem/yabanci-basin-mensuplarina-silahla-roportaj-vermislerdi-gozalti-sayisi-15e-yukseldi-43393483",
-   "zaman": "2026-11-27T17:06:47+03:00",
-   "kelimeler": [
-    "15",
-    "basin",
-    "gozal",
-    "mensu",
-    "ropor",
-    "sayis",
-    "silah",
-    "vermi",
-    "yaban",
-    "yukse"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "4aeb0b4573ea": {
-   "id": "4aeb0b4573ea",
-   "kaynak": "AA",
-   "baslik": "Trabzon'da taşkın ve heyelan meydana gelen yol için alternatif güzergahlar belirlendi",
-   "ozet": "Trabzon'un Beşikdüzü ilçesine bağlı Yeşilköy Mahallesi'nde meydana gelen heyelan ve taşkın nedeniyle Şalpazarı ilçesine alternatif güzergahlardan ulaşım sağlanacak.",
-   "link": "https://www.aa.com.tr/tr/gundem/trabzonda-taskin-ve-heyelan-meydana-gelen-yol-icin-alternatif-guzergahlar-belirlendi/4140571",
-   "zaman": "2026-11-27T17:15:20+03:00",
-   "kelimeler": [
-    "alter",
-    "belir",
-    "gelen",
-    "guzer",
-    "heyel",
-    "meyda",
-    "taski",
-    "trabz",
-    "yol"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "5e744353e57c": {
    "id": "5e744353e57c",
    "kaynak": "AA",
@@ -20026,7 +19960,10 @@
     "turiz"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "24ba22268d2e": {
    "id": "24ba22268d2e",
@@ -22818,7 +22755,10 @@
     "yayin"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "fa5b18b1941d": {
    "id": "fa5b18b1941d",
@@ -23461,7 +23401,8 @@
     "saniy"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "ee63981320e3": {
    "id": "ee63981320e3",
@@ -23524,7 +23465,10 @@
     "uyele"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "Hürriyet"
+   ]
   },
   "02221dd23f4d": {
    "id": "02221dd23f4d",
@@ -23567,9 +23511,106 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "6166d3fca647": {
+   "id": "6166d3fca647",
+   "kaynak": "AA",
+   "baslik": "60 saniyede ekonomide bugün (30 Kasım 2026)",
+   "ozet": "Bir bakışta ekonomide günün gelişmeleri. Halkbank'ın katkılarıyla…",
+   "link": "https://www.aa.com.tr/tr/ekonomi/60-saniyede-ekonomide-bugun-30-kasim-2026/4142890",
+   "zaman": "2026-11-30T15:48:52+03:00",
+   "kelimeler": [
+    "2026",
+    "30",
+    "60",
+    "bugun",
+    "ekono",
+    "kasim",
+    "saniy"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "535da29d595b"
+  },
+  "0b4636769d2d": {
+   "id": "0b4636769d2d",
+   "kaynak": "TRT Haber",
+   "baslik": "Süper Lig ve 1. Lig yayın ihalesi sonuçlandı",
+   "ozet": "Futbolda Süper Lig ve 1. Lig yayın hakları ihalesini, 342 milyon dolar bedelle beIN Media Group kazandı.",
+   "link": "https://www.trthaber.com/haber/gundem/super-lig-ve-1-lig-yayin-ihalesi-sonuclandi-964918.html",
+   "zaman": "2026-11-30T16:56:00+03:00",
+   "kelimeler": [
+    "ihale",
+    "lig",
+    "sonuc",
+    "super",
+    "yayin"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "564ccec1ca76"
+  },
+  "3868ced9f502": {
+   "id": "3868ced9f502",
+   "kaynak": "Hürriyet",
+   "baslik": "AK Parti'nin 'İzleme Komisyonu' üyeleri belli oldu",
+   "ozet": "AK Parti, 'Terörsüz Türkiye' süreci kapsamında kurulması planlanan İzleme Komisyonu üyelerini açıkladı.",
+   "link": "https://www.hurriyet.com.tr/gundem/ak-partinin-izleme-komisyonu-uyeleri-belli-oldu-43396444",
+   "zaman": "2026-11-30T16:58:00+03:00",
+   "kelimeler": [
+    "ak",
+    "belli",
+    "izlem",
+    "komis",
+    "nin",
+    "parti",
+    "uyele"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "658b1f60e878"
+  },
+  "468bf5cb8f4e": {
+   "id": "468bf5cb8f4e",
+   "kaynak": "TRT Haber",
+   "baslik": "Antalya'da kış manzarası",
+   "ozet": "Antalya'nın Kemer ilçesindeki 2 bin 365 metrelik Tahtalı Dağı'nın zirvesine, mevsimin ilk karı düştü. Teleferikle zirveye çıkan turistler kar topu oynayıp eğlendi. Kentin yüksek kesimlerinde kar yağışının birkaç gün daha sürmesi bekleniyor.",
+   "link": "https://www.trthaber.com/haber/turkiye/antalyada-kis-manzarasi-964919.html",
+   "zaman": "2026-11-30T17:03:00+03:00",
+   "kelimeler": [
+    "antal",
+    "kis",
+    "manza"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "2d32e824b154"
+  },
+  "c0a0ac64bcef": {
+   "id": "c0a0ac64bcef",
+   "kaynak": "BBC Türkçe",
+   "baslik": "İngiltere'de kanserlerin çıkış noktasını tespit için özel kan testleri kullanıma sokuldu",
+   "ozet": "İngiliz Ulusal Sağlık Sistemi (NHS), hastalığın vücudun neresinden kaynaklandığını anlamakta zorlanan kanser hastalarına özel bir kanser tespit kan testi sunmaya başladı.",
+   "link": "https://www.bbc.com/turkce/articles/ckedq668edqvo",
+   "zaman": "2026-11-30T17:05:11+03:00",
+   "kelimeler": [
+    "cikis",
+    "ingil",
+    "kan",
+    "kanse",
+    "kulla",
+    "nokta",
+    "ozel",
+    "sokul",
+    "tespi",
+    "testl"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "30.11 17:16:17  1 yeni haber",
   "30.11 17:01:21  4 yeni haber",
   "30.11 16:46:00  6 yeni haber",
   "30.11 16:33:12  6 yeni haber",
@@ -23768,8 +23809,7 @@
   "28.11 12:16:01  5 yeni haber",
   "28.11 12:01:16  4 yeni haber",
   "28.11 11:45:52  13 yeni haber",
-  "28.11 11:34:12  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): AA · Trabzonspor gözünü şampiyonluk sezonundaki galibiyet serisine dikti",
-  "28.11 11:31:13  16 yeni haber"
+  "28.11 11:34:12  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): AA · Trabzonspor gözünü şampiyonluk sezonundaki galibiyet serisine dikti"
  ],
  "otomatik": false
 }
