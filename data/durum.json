@@ -1,29 +1,5 @@
 {
  "haberler": {
-  "dd56e5963f27": {
-   "id": "dd56e5963f27",
-   "kaynak": "NTV",
-   "baslik": "Ankara merkezli 8 ilde Alihan Kuriş suç örgütüne operasyon. 18 şüpheli tutuklandı",
-   "ozet": "Ankara merkezli 8 ilde suç örgütüne yönelik yürütülen soruşturmada gözaltına alınan 21 şüpheliden 18'i tutuklandı.",
-   "link": "https://www.ntv.com.tr/turkiye/ankara-merkezli-8-ilde-alihan-kuris-suc-orgutune-operasyon-18-supheli-tutuklandi-1752915",
-   "zaman": "2026-11-28T01:33:58+03:00",
-   "kelimeler": [
-    "18",
-    "aliha",
-    "ankar",
-    "ilde",
-    "kuris",
-    "merke",
-    "opera",
-    "orgut",
-    "suc",
-    "suphe",
-    "tutuk"
-   ],
-   "durum": "tekrar",
-   "oncelikli": true,
-   "tekrar_of": "7bbad0a38360"
-  },
   "87cfee0be8e1": {
    "id": "87cfee0be8e1",
    "kaynak": "AA",
@@ -18046,11 +18022,20 @@
     "unive",
     "vrije"
    ],
-   "durum": "yeni",
+   "durum": "paylasildi",
    "oncelikli": false,
    "diger_kaynaklar": [
     "BBC Türkçe"
-   ]
+   ],
+   "paylasildi": "2026-12-01T01:47:36.557104+03:00",
+   "ig_id": "18014042177776835",
+   "reels_id": null,
+   "story_id": "18360023743169736",
+   "yorum_id": null,
+   "fb_id": "1276642895542042_122121562911472027",
+   "fb_reels_id": null,
+   "slayt": 4,
+   "kanca": "SAHTECİLİK SORUŞTURMASI BAŞLATILDI"
   },
   "05518017d034": {
    "id": "05518017d034",
@@ -22871,10 +22856,87 @@
     "yuzde"
    ],
    "durum": "yeni",
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
+  },
+  "dbe7e24cef39": {
+   "id": "dbe7e24cef39",
+   "kaynak": "TRT Haber",
+   "baslik": "Borsa İstanbul'da yukarı yönlü devre kesici uygulanacak",
+   "ozet": "Borsa İstanbul Pay Piyasası'nda işlem gören paylarda bugünden itibaren yüzde 5 tetikleme oranıyla yukarı yönlü devre kesici uygulaması başlayacak.",
+   "link": "https://www.trthaber.com/haber/ekonomi/borsa-istanbulda-yukari-yonlu-devre-kesici-uygulanacak-964945.html",
+   "zaman": "2026-12-01T01:38:00+03:00",
+   "kelimeler": [
+    "borsa",
+    "devre",
+    "istan",
+    "kesic",
+    "uygul",
+    "yonlu",
+    "yukar"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "45eb0c43e107"
+  },
+  "85a4d170d6a1": {
+   "id": "85a4d170d6a1",
+   "kaynak": "XHABER",
+   "baslik": "COVID-19'un bilinen ilk vakası, 7 yıl önce bugün Çin'de görüldü.",
+   "ozet": "",
+   "link": "https://t.me/sahinozkan000/31027",
+   "zaman": "2026-12-01T01:41:19+03:00",
+   "tg_kanal": "sahinozkan000",
+   "tg_metin": "COVID-19'un bilinen ilk vakası, 7 yıl önce bugün Çin'de görüldü.",
+   "tg_foto_url": "https://cdn4.telesco.pe/file/t0vnXzSNv-ns5px3_5b6p09Ptz8csMZyWlFZ6LMAedztpWznmO0WDFuxhUO6MU1kG6lmsD2MQ5WN_T_EZT7fYgd7r-ys4R7zTXc6UUnzdijwdMjxmpiQrRWiXXUIaR41veYYUXh2yGbPADL0fElTpCeLUiTUdBpbrhciNxE-tHF_O_l3lL41lizskA1LHOY6hSyTGTAs0HJxa5SK8gkm8miSEY1Fv7ybQufpXn2lV7jGHpBUvB6KxzDduO1EJ8Gto10Zf13nvU2QwFypLRFK7Vtu7-7lasSglAqytMFgfEzPYORmDWyj0Xv_y9kQC7qqVDoWeGTx2Ulddkyeia7kng.jpg",
+   "tg_video_url": "",
+   "kelimeler": [
+    "19",
+    "bilin",
+    "bugun",
+    "cin",
+    "covid",
+    "gorul",
+    "ilk",
+    "un",
+    "vakas",
+    "yil"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "4d8b4fc3507c": {
+   "id": "4d8b4fc3507c",
+   "kaynak": "AA",
+   "baslik": "İsrail resmi televizyonu: Netanyahu, Trump'ın reddine rağmen İran'a saldırı için baskı yapmaya devam ediyor",
+   "ozet": "İsrail geçici Başbakanı Binyamin Netanyahu'nun ABD Başkanı Donald Trump'ın şu ana kadar onay vermemesine rağmen İran'a saldırı düzenlenmesi için baskı yapmayı sürdürdüğü belirtildi.",
+   "link": "https://www.aa.com.tr/tr/dunya/israil-resmi-televizyonu-netanyahu-trumpin-reddine-ragmen-irana-saldiri-icin-baski-yapmaya-devam-ediyor/4143389",
+   "zaman": "2026-12-01T01:43:01+03:00",
+   "kelimeler": [
+    "baski",
+    "devam",
+    "ediyo",
+    "in",
+    "iran",
+    "israi",
+    "netan",
+    "ragme",
+    "reddi",
+    "resmi",
+    "saldi",
+    "telev",
+    "trump",
+    "yapma"
+   ],
+   "durum": "yeni",
    "oncelikli": false
   }
  },
  "kayit": [
+  "01.12 01:47:36  Paylaşıldı (otomatik, 4 slaytlık karusel + Story + Facebook): XHABER · #SONDAKİKA | Türkiye'de diploması iptal edildiği için Cumhurbaşkanı Ad",
+  "01.12 01:46:00  2 yeni haber",
   "01.12 01:31:34  3 yeni haber",
   "01.12 01:16:00  1 yeni haber",
   "01.12 00:59:52  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): NTV · Yargıtay hapis cezasını işe devamsızlık olarak görmedi, işçi tazminata",
@@ -23072,9 +23134,7 @@
   "28.11 19:48:28  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): NTV · Hesaplarında 6 milyar liralık hareketlilik tespit edildi. Yasa dışı ba",
   "28.11 19:46:26  2 yeni haber",
   "28.11 19:31:08  3 yeni haber",
-  "28.11 19:16:01  4 yeni haber",
-  "28.11 19:01:34  1 yeni haber",
-  "28.11 18:45:59  2 yeni haber"
+  "28.11 19:16:01  4 yeni haber"
  ],
  "otomatik": false
 }
