@@ -1,68 +1,5 @@
 {
  "haberler": {
-  "5351ccb32004": {
-   "id": "5351ccb32004",
-   "kaynak": "Sözcü",
-   "baslik": "2027 bütçesi Meclis komisyonundan geçti",
-   "ozet": "",
-   "link": "https://www.sozcu.com.tr/son-dakika-2027-butcesi-meclis-komisyonundan-gecti-p384985",
-   "zaman": "2026-11-27T21:38:08+03:00",
-   "kelimeler": [
-    "2027",
-    "butce",
-    "gecti",
-    "komis",
-    "mecli"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "5d8cd0608e22"
-  },
-  "3c2500bb7e7a": {
-   "id": "3c2500bb7e7a",
-   "kaynak": "AA",
-   "baslik": "Uyuşturucuyla mücadele kapsamında yılbaşından 20 Kasım'a kadar 42 bin 980 şüpheli tutuklandı",
-   "ozet": "İçişleri Bakanı Mustafa Çiftçi, yılbaşından 20 Kasım'a kadar uyuşturucu imal ve ticaretine yönelik gerçekleştirilen 49 bin 564 operasyonda 42 bin 980 şüphelinin tutuklandığını bildirdi.",
-   "link": "https://www.aa.com.tr/tr/gundem/uyusturucuyla-mucadele-kapsaminda-yilbasindan-20-kasima-kadar-42-bin-980-supheli-tutuklandi/4140884",
-   "zaman": "2026-11-27T21:41:23+03:00",
-   "kelimeler": [
-    "20",
-    "42",
-    "980",
-    "bin",
-    "kapsa",
-    "kasim",
-    "mucad",
-    "suphe",
-    "tutuk",
-    "uyust",
-    "yilba"
-   ],
-   "durum": "yeni",
-   "oncelikli": true
-  },
-  "f6d41d20ccd1": {
-   "id": "f6d41d20ccd1",
-   "kaynak": "TRT Haber",
-   "baslik": "Bakan Fidan: Gürcistan'ın Ankara Büyükelçisi'ne gereken uyarıları yaptık",
-   "ozet": "Dışişleri Bakanı Fidan, Beşiktaş'ın Gürcistan'ın Batum kentinde oynadığı UEFA Avrupa Ligi maçında yaşanan olaylara ilişkin, \"Bu, bizim için son derece kabul edilemez bir durum. Seyircilerimizin böyle muamele görmesini biz kabul edemeyiz.",
-   "link": "https://www.trthaber.com/haber/gundem/bakan-fidan-gurcistanin-ankara-buyukelcisine-gereken-uyarilari-yaptik-964693.html",
-   "zaman": "2026-11-27T21:43:00+03:00",
-   "kelimeler": [
-    "ankar",
-    "bakan",
-    "buyuk",
-    "fidan",
-    "gerek",
-    "gurci",
-    "in",
-    "uyari",
-    "yapti"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "db3b51ab1f29"
-  },
   "b0007a196a7f": {
    "id": "b0007a196a7f",
    "kaynak": "Hürriyet",
@@ -22119,7 +22056,10 @@
     "saldi"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "421c66d0de5e": {
    "id": "421c66d0de5e",
@@ -22940,9 +22880,56 @@
    ],
    "durum": "engelli",
    "oncelikli": true
+  },
+  "fe95193ce126": {
+   "id": "fe95193ce126",
+   "kaynak": "TRT Haber",
+   "baslik": "Soykırımcı İsrail'in Gazze'deki saldırısında bir kadın ile bir kız çocuğu hayatını kaybetti",
+   "ozet": "Soykırımcı İsrail ordusunun Gazze Şeridi'nin güneyindeki Han Yunus kentinde sivillere yönelik açtığı ateş sonucu bir kadın ile bir kız çocuğu yaşamını yitirirken en az 17 sivil yaralandı.",
+   "link": "https://www.trthaber.com/haber/dunya/soykirimci-israilin-gazzedeki-saldirisinda-bir-kadin-ile-bir-kiz-cocugu-hayatini-kaybetti-964931.html",
+   "zaman": "2026-11-30T20:52:00+03:00",
+   "kelimeler": [
+    "cocug",
+    "deki",
+    "gazze",
+    "hayat",
+    "in",
+    "israi",
+    "kadin",
+    "kaybe",
+    "kiz",
+    "saldi",
+    "soyki"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "db64eaf94c4c"
+  },
+  "12419b0da215": {
+   "id": "12419b0da215",
+   "kaynak": "AA",
+   "baslik": "Milli Eğitim Akademisine 450 sözleşmeli eğitim personeli alımına ilişkin kılavuz yayımlandı",
+   "ozet": "Milli Eğitim Akademisi bünyesinde yer alan eğitim ve uygulama merkezlerinde görevlendirilmek ve Akademinin eğitim faaliyetlerini yürütmek üzere 450 sözleşmeli eğitim personeli istihdamına ilişkin kılavuz yayımlandı.",
+   "link": "https://www.aa.com.tr/tr/gundem/milli-egitim-akademisine-450-sozlesmeli-egitim-personeli-alimina-iliskin-kilavuz-yayimlandi/4143231",
+   "zaman": "2026-11-30T21:41:22+03:00",
+   "kelimeler": [
+    "450",
+    "akade",
+    "alimi",
+    "egiti",
+    "ilisk",
+    "kilav",
+    "milli",
+    "perso",
+    "sozle",
+    "yayim"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "30.11 21:46:02  1 yeni haber",
   "30.11 21:31:41  4 yeni haber",
   "30.11 21:16:06  1 yeni haber",
   "30.11 21:01:22  1 yeni haber",
@@ -23141,8 +23128,7 @@
   "28.11 15:46:14  Akış okunamadı: NTV: 403 Client Error: Forbidden for url: https://www.ntv.com.tr/gundem.rss",
   "28.11 15:31:21  2 yeni haber",
   "28.11 15:16:01  1 yeni haber",
-  "28.11 15:01:25  3 yeni haber",
-  "28.11 14:45:55  4 yeni haber"
+  "28.11 15:01:25  3 yeni haber"
  ],
  "otomatik": false
 }
