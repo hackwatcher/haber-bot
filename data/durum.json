@@ -1,30 +1,5 @@
 {
  "haberler": {
-  "87cfee0be8e1": {
-   "id": "87cfee0be8e1",
-   "kaynak": "AA",
-   "baslik": "Suudi Arabistan'ın Doğu bölgesi ile Harec kentinde erken uyarı sistemi devreye alındı",
-   "ozet": "Yemen'deki İran destekli Husilerin saldırılarının hedefindeki Suudi Arabistan'ın Doğu bölgesi ile Harec kentinde saldırı tehdidine karşı erken uyarı sisteminin devreye alındığı bildirildi.",
-   "link": "https://www.aa.com.tr/tr/dunya/suudi-arabistanin-dogu-bolgesi-ile-harec-kentinde-erken-uyari-sistemi-devreye-alindi/4141080",
-   "zaman": "2026-11-28T01:57:39+03:00",
-   "kelimeler": [
-    "alind",
-    "arabi",
-    "bolge",
-    "devre",
-    "dogu",
-    "erken",
-    "harec",
-    "in",
-    "kenti",
-    "siste",
-    "suudi",
-    "uyari"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": []
-  },
   "2d5fdb0d5df0": {
    "id": "2d5fdb0d5df0",
    "kaynak": "NTV",
@@ -22834,7 +22809,10 @@
     "sidde"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "45eb0c43e107": {
    "id": "45eb0c43e107",
@@ -22932,9 +22910,53 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "ebade5147bcf": {
+   "id": "ebade5147bcf",
+   "kaynak": "TRT Haber",
+   "baslik": "Los Angeles'ta şiddetli fırtına öncesi acil durum ilan edildi",
+   "ozet": "ABD'nin Los Angeles kentinde Belediye Başkanı Karen Bass, bu hafta bölgede etkili olması beklenen şiddetli fırtına öncesinde acil durum ilan etti.",
+   "link": "https://www.trthaber.com/haber/dunya/los-angelesta-siddetli-firtina-oncesi-acil-durum-ilan-edildi-964946.html",
+   "zaman": "2026-12-01T01:40:00+03:00",
+   "kelimeler": [
+    "angel",
+    "durum",
+    "edild",
+    "firti",
+    "ilan",
+    "los",
+    "onces",
+    "sidde",
+    "ta"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "d968d37c25c5"
+  },
+  "c156f170a595": {
+   "id": "c156f170a595",
+   "kaynak": "TRT Haber",
+   "baslik": "Kırklareli ve Sinop'un bazı ilçelerinde eğitime bir gün ara verildi",
+   "ozet": "Kırklareli'nin Kofçaz ve Vize ilçelerinde, Sinopun Gerze ilçesinde yoğun kar yağışı nedeniyle eğitime ara verildi.",
+   "link": "https://www.trthaber.com/haber/turkiye/kirklareli-ve-sinopun-bazi-ilcelerinde-egitime-bir-gun-ara-verildi-964947.html",
+   "zaman": "2026-12-01T01:45:00+03:00",
+   "kelimeler": [
+    "ara",
+    "bazi",
+    "egiti",
+    "gun",
+    "ilcel",
+    "kirkl",
+    "sinop",
+    "un",
+    "veril"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "01.12 02:01:23  1 yeni haber",
   "01.12 01:47:36  Paylaşıldı (otomatik, 4 slaytlık karusel + Story + Facebook): XHABER · #SONDAKİKA | Türkiye'de diploması iptal edildiği için Cumhurbaşkanı Ad",
   "01.12 01:46:00  2 yeni haber",
   "01.12 01:31:34  3 yeni haber",
@@ -23133,8 +23155,7 @@
   "28.11 20:01:23  3 yeni haber",
   "28.11 19:48:28  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): NTV · Hesaplarında 6 milyar liralık hareketlilik tespit edildi. Yasa dışı ba",
   "28.11 19:46:26  2 yeni haber",
-  "28.11 19:31:08  3 yeni haber",
-  "28.11 19:16:01  4 yeni haber"
+  "28.11 19:31:08  3 yeni haber"
  ],
  "otomatik": false
 }
