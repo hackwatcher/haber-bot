@@ -1,22 +1,5 @@
 {
  "haberler": {
-  "82fc5abb4967": {
-   "id": "82fc5abb4967",
-   "kaynak": "Hürriyet",
-   "baslik": "İzmir açıklarında 4.1 büyüklüğünde deprem",
-   "ozet": "İzmir'in Seferihisar ilçesi açıklarında Richter ölçeğine göre 4.1 büyüklüğünde deprem meydana geldi.",
-   "link": "https://www.hurriyet.com.tr/gundem/izmir-aciklarinda-4-1-buyuklugunde-deprem-43392628",
-   "zaman": "2026-11-27T06:37:00+03:00",
-   "kelimeler": [
-    "acikl",
-    "buyuk",
-    "depre",
-    "izmir"
-   ],
-   "durum": "tekrar",
-   "oncelikli": true,
-   "tekrar_of": "e9d7c6e51320"
-  },
   "36459fbb9803": {
    "id": "36459fbb9803",
    "kaynak": "Hürriyet",
@@ -16310,7 +16293,8 @@
     "yagmu"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "82d9726352e7": {
    "id": "82d9726352e7",
@@ -23863,7 +23847,10 @@
     "yorum"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "9aa2940a7721": {
    "id": "9aa2940a7721",
@@ -23956,9 +23943,75 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "d6abdf1b4b6a": {
+   "id": "d6abdf1b4b6a",
+   "kaynak": "TRT Haber",
+   "baslik": "14 il için kar ve fırtına uyarısı",
+   "ozet": "Kar yağışı ve fırtına beklenen Kırklareli ile kuvvetli rüzgar beklenen Balıkesir, Bilecik, Bursa, Çanakkale, Edirne, İstanbul, İzmir, Kocaeli, Kütahya, Manisa, Sakarya, Tekirdağ ve Yalova için \"sarı\" kodlu uyarıda bulunudu.",
+   "link": "https://www.trthaber.com/haber/turkiye/14-il-icin-kar-ve-firtina-uyarisi-964833.html",
+   "zaman": "2026-11-30T06:18:00+03:00",
+   "kelimeler": [
+    "14",
+    "firti",
+    "il",
+    "kar",
+    "uyari"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "d5d3ee2517a3"
+  },
+  "a77139a14135": {
+   "id": "a77139a14135",
+   "kaynak": "Hürriyet",
+   "baslik": "7 bölgeyi farklı kış koşulları bekliyor! Önce soğuyacak sonra ısınacak... Uzman isimden aralık ayı hava durumu raporu",
+   "ozet": "Kış kapıya dayandı, gözler gökyüzüne çevrildi. Sıcaklıkların düşüşe geçtiği, yağışlı sistemlerin yurda giriş yapmaya hazırlandığı bu günlerde milyonlarca vatandaş \"Aralık ayında kar yağacak mı?\" sorusuna yanıt arıyor.",
+   "link": "https://www.hurriyet.com.tr/gundem/7-bolgeyi-farkli-kis-kosullari-bekliyor-once-soguyacak-sonra-isinacak-uzman-isimden-aralik-ayi-hava-durumu-raporu-43393086",
+   "zaman": "2026-11-30T06:33:13+03:00",
+   "kelimeler": [
+    "arali",
+    "ayi",
+    "bekli",
+    "bolge",
+    "durum",
+    "farkl",
+    "hava",
+    "isimd",
+    "isina",
+    "kis",
+    "kosul",
+    "rapor",
+    "soguy",
+    "uzman"
+   ],
+   "durum": "engelli",
+   "oncelikli": false
+  },
+  "d24632b417ef": {
+   "id": "d24632b417ef",
+   "kaynak": "TRT Haber",
+   "baslik": "Trump: İspanya'da sol iktidarın seçimleri kaybetmesi çok güzel bir şey",
+   "ozet": "ABD Başkanı Donald Trump, İspanya'da dün yapılan seçimlerde sol partinin başında bulunan Başbakan Pedro Sanchez'in seçimi kaybetmesine ilişkin, \"çok güzel bir şey, o kaybetmeyi hak etti.\" dedi.",
+   "link": "https://www.trthaber.com/haber/dunya/trump-ispanyada-sol-iktidarin-secimleri-kaybetmesi-cok-guzel-bir-sey-964832.html",
+   "zaman": "2026-11-30T06:35:00+03:00",
+   "kelimeler": [
+    "guzel",
+    "iktid",
+    "ispan",
+    "kaybe",
+    "secim",
+    "sey",
+    "sol",
+    "trump"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "ce0c6d9d8166"
   }
  },
  "kayit": [
+  "30.11 06:46:11  1 yeni haber",
   "30.11 06:31:13  1 yeni haber",
   "30.11 06:15:58  2 yeni haber",
   "30.11 06:01:33  2 yeni haber",
@@ -24157,8 +24210,7 @@
   "27.11 21:01:24  3 yeni haber",
   "27.11 20:46:00  3 yeni haber",
   "27.11 20:31:10  4 yeni haber",
-  "27.11 20:15:57  2 yeni haber",
-  "27.11 20:01:26  3 yeni haber"
+  "27.11 20:15:57  2 yeni haber"
  ],
  "otomatik": false
 }
