@@ -1,24 +1,5 @@
 {
  "haberler": {
-  "a4010dc19c38": {
-   "id": "a4010dc19c38",
-   "kaynak": "BBC Türkçe",
-   "baslik": "Küresel cihatçılık başarısız mı oldu, yoksa sadece şekil mi değiştiriyor?",
-   "ozet": "Cihatçı gruplar küresel emelleri yerine yerel sorunlara odaklanıyor gibi görünüyor. Peki, bu gerçek bir değişimin işareti mi?",
-   "link": "https://www.bbc.com/turkce/articles/c51k9z72nlrdo",
-   "zaman": "2026-11-27T04:02:13+03:00",
-   "kelimeler": [
-    "basar",
-    "cihat",
-    "degis",
-    "kures",
-    "sadec",
-    "sekil",
-    "yoksa"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "696503b42001": {
    "id": "696503b42001",
    "kaynak": "TRT Haber",
@@ -23869,7 +23850,8 @@
    "durum": "yeni",
    "oncelikli": false,
    "diger_kaynaklar": [
-    "Hürriyet"
+    "Hürriyet",
+    "NTV"
    ]
   },
   "85c225adf7a0": {
@@ -23933,6 +23915,23 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "c054d6645e89": {
+   "id": "c054d6645e89",
+   "kaynak": "NTV",
+   "baslik": "Bir ilçede eğitime kar engeli",
+   "ozet": "Kırklareli'nin Kofçaz ilçesinde yoğun kar yağışı nedeniyle eğitime 1 gün ara verildi.",
+   "link": "https://www.ntv.com.tr/turkiye/bir-ilcede-egitime-kar-engeli-1753199",
+   "zaman": "2026-11-30T04:06:21+03:00",
+   "kelimeler": [
+    "egiti",
+    "engel",
+    "ilced",
+    "kar"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "41b3124379e2"
   }
  },
  "kayit": [
