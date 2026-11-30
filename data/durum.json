@@ -1,68 +1,5 @@
 {
  "haberler": {
-  "069f8a44c3cc": {
-   "id": "069f8a44c3cc",
-   "kaynak": "NTV",
-   "baslik": "Mustafa Sarıgül'ün fezlekesi Meclis Başkanlığı'nda",
-   "ozet": "Erzincan Milletvekili Mustafa Sarıgül hakkında dokunulmazlığının kaldırılması istemiyle hazırlanan fezleke Meclis Başkanlığı'na geldi. Fezleke Karma Komisyon'a sevk edildi.",
-   "link": "https://www.ntv.com.tr/turkiye/son-dakika-mustafa-sarigulun-fezlekesi-meclis-baskanliginda-1752836",
-   "zaman": "2026-11-27T11:59:22+03:00",
-   "kelimeler": [
-    "baska",
-    "fezle",
-    "mecli",
-    "musta",
-    "nda",
-    "sarig",
-    "un"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "1bbe607d5e44": {
-   "id": "1bbe607d5e44",
-   "kaynak": "NTV",
-   "baslik": "Yeşil'in ses kaydıyla gündeme gelmişti: Yıllardır saklanan Tilki Selim saunada yakalandı",
-   "ozet": "Türkiye'de 90'lı yıllarda uyuşturucu soruşturmalarıyla gündeme gelen Tilki Selim lakaplı Selim Işık, bir saunanın içindeki gizli bölmede yakalandı.",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-yesilin-ses-kaydiyla-gundeme-gelmisti-yillardir-saklanan-tilki-selim-saunada-yakalandi-1752834",
-   "zaman": "2026-11-27T11:59:22+03:00",
-   "kelimeler": [
-    "gelmi",
-    "gunde",
-    "in",
-    "kaydi",
-    "sakla",
-    "sauna",
-    "selim",
-    "ses",
-    "tilki",
-    "yakal",
-    "yesil",
-    "yilla"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "bf22e1908849": {
-   "id": "bf22e1908849",
-   "kaynak": "Hürriyet",
-   "baslik": "Mustafa Sarıgül hakkındaki dokunulmazlık dosyası Meclis'te",
-   "ozet": "Bağımsız Erzincan Milletvekili Mustafa Sarıgül hakkındaki dokunulmazlık dosyası Meclis'e ulaştı.",
-   "link": "https://www.hurriyet.com.tr/gundem/mustafa-sarigul-hakkindaki-dokunulmazlik-dosyasi-mecliste-43393029",
-   "zaman": "2026-11-27T12:01:00+03:00",
-   "kelimeler": [
-    "dokun",
-    "dosya",
-    "hakki",
-    "mecli",
-    "musta",
-    "sarig",
-    "te"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "31cdee964cdc"
-  },
   "1a7fc5d5402d": {
    "id": "1a7fc5d5402d",
    "kaynak": "NTV",
@@ -23607,7 +23544,10 @@
     "tekir"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "Hürriyet"
+   ]
   },
   "1f5bb70a4940": {
    "id": "1f5bb70a4940",
@@ -23649,9 +23589,71 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "f6dc9dce81a8": {
+   "id": "f6dc9dce81a8",
+   "kaynak": "AA",
+   "baslik": "Türk İHA teknolojileri için Kanada’da ortaklık",
+   "ozet": "Türkiye ile Kanada arasında son dönemde artan savunma sanayisi işbirliklerine insansız hava araçları (İHA) alanında yeni bir halka eklendi.",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/turk-iha-teknolojileri-icin-kanada-da-ortaklik/4142569",
+   "zaman": "2026-11-30T11:07:54+03:00",
+   "kelimeler": [
+    "iha",
+    "kanad",
+    "ortak",
+    "tekno",
+    "turk"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "9ff68d4246be": {
+   "id": "9ff68d4246be",
+   "kaynak": "Hürriyet",
+   "baslik": "Yusufeli Barajı’nda su çekildi, sular altındaki Tekkale yeniden ortaya çıktı",
+   "ozet": "Artvin’deki Yusufeli Barajı’nda su seviyesinin yaklaşık 80 metre düşmesiyle, daha önce sular altında kalan Tekkale köyünde cami, okul, evler ve yollar yeniden görünür hale geldi. Ortaya çıkan eski yerleşim alanları havadan görüntülendi.",
+   "link": "https://www.hurriyet.com.tr/gundem/yusufeli-barajinda-su-cekildi-sular-altindaki-tekkale-yeniden-ortaya-cikti-43395971",
+   "zaman": "2026-11-30T11:53:25+03:00",
+   "kelimeler": [
+    "altin",
+    "baraj",
+    "cekil",
+    "cikti",
+    "nda",
+    "ortay",
+    "su",
+    "sular",
+    "tekka",
+    "yenid",
+    "yusuf"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "5a67b765be78": {
+   "id": "5a67b765be78",
+   "kaynak": "Hürriyet",
+   "baslik": "Yol kenarında halıya sarılı ceset bulundu: 2 şüpheli gözaltında",
+   "ozet": "Tekirdağ'ın Çorlu ilçesinde sokakta yürüyen bir vatandaş, yol kenarına bırakılan halıya sarılı ceset buldu. Cesedin Türkmenistan uyruklu bir erkeğe ait olduğu belirtildi. Polis, olayla ilgili aynı ülke vatandaşı 2 şüpheliyi gözaltına aldı.",
+   "link": "https://www.hurriyet.com.tr/gundem/yol-kenarinda-haliya-sarili-ceset-bulundu-43395962",
+   "zaman": "2026-11-30T11:55:00+03:00",
+   "kelimeler": [
+    "bulun",
+    "ceset",
+    "gozal",
+    "haliy",
+    "kenar",
+    "saril",
+    "suphe",
+    "yol"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "853cd8000e04"
   }
  },
  "kayit": [
+  "30.11 12:01:36  2 yeni haber",
   "30.11 11:59:00  6 yeni haber",
   "30.11 11:46:06  8 yeni haber",
   "30.11 11:31:12  13 yeni haber",
@@ -23850,8 +23852,7 @@
   "28.11 04:15:53  1 yeni haber",
   "28.11 03:45:55  2 yeni haber",
   "28.11 03:31:12  1 yeni haber",
-  "28.11 02:46:01  1 yeni haber",
-  "28.11 02:31:12  1 yeni haber"
+  "28.11 02:46:01  1 yeni haber"
  ],
  "otomatik": false
 }
