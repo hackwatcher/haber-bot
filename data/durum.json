@@ -27049,7 +27049,10 @@
     "yol"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "56538230c418": {
    "id": "56538230c418",
@@ -27076,9 +27079,73 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "0fd74faeed87"
+  },
+  "76eab802b9cd": {
+   "id": "76eab802b9cd",
+   "kaynak": "TRT Haber",
+   "baslik": "Libya'da düşen askeri uçaktaki mürettebat hayatını kaybetti",
+   "ozet": "Libya'nın doğusunda, Libya Ulusal Ordusu Hava Kuvvetlerine ait askeri bir uçağın düştüğü ve mürettebatın hayatını kaybettiği belirtildi.",
+   "link": "https://www.trthaber.com/haber/dunya/libyada-dusen-askeri-ucaktaki-murettebat-hayatini-kaybetti-965095.html",
+   "zaman": "2026-12-02T01:31:00+03:00",
+   "kelimeler": [
+    "asker",
+    "dusen",
+    "hayat",
+    "kaybe",
+    "libya",
+    "muret",
+    "ucakt"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "f2b53d92f9cd": {
+   "id": "f2b53d92f9cd",
+   "kaynak": "TRT Haber",
+   "baslik": "DSÖ: Gazze'de yakıt kıtlığı sağlık hizmetlerinin durmasına yol açtı",
+   "ozet": "Dünya Sağlık Örgütü DSÖ Genel Direktörü Tedros Adhanom Ghebreyesus, Gazze'de yakıt kıtlığının, hayati önem taşıyan sağlık hizmetlerinin durmasına yol açtığını belirterek, hastaneler ve sağlık tesislerinin de temel hizmetleri sürdürmekte zorlandığını vurguladı.",
+   "link": "https://www.trthaber.com/haber/dunya/dso-gazzede-yakit-kitligi-saglik-hizmetlerinin-durmasina-yol-acti-965096.html",
+   "zaman": "2026-12-02T01:36:00+03:00",
+   "kelimeler": [
+    "acti",
+    "dso",
+    "durma",
+    "gazze",
+    "hizme",
+    "kitli",
+    "sagli",
+    "yakit",
+    "yol"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "5622fa6e33a8"
+  },
+  "3629dd6d4286": {
+   "id": "3629dd6d4286",
+   "kaynak": "Sözcü",
+   "baslik": "Türkiye'nin desteklediği Golan kararı BM Genel Kurulu'ndan geçti",
+   "ozet": "",
+   "link": "https://www.sozcu.com.tr/turkiyenin-destekledigi-golan-karari-bm-genel-kurulundan-gecti-p385998",
+   "zaman": "2026-12-02T01:37:26+03:00",
+   "kelimeler": [
+    "bm",
+    "deste",
+    "gecti",
+    "genel",
+    "golan",
+    "karar",
+    "kurul",
+    "ndan",
+    "nin",
+    "turki"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "02.12 01:45:55  2 yeni haber",
   "02.12 01:34:58  Paylaşıldı (otomatik, 4 slaytlık karusel + Story + Facebook): XHABER · Adalet Bakanı Akın Gürlek:",
   "02.12 01:16:10  3 yeni haber",
   "02.12 00:46:20  1 yeni haber",
@@ -27277,8 +27344,7 @@
   "29.11 21:45:59  3 yeni haber",
   "29.11 21:31:13  1 yeni haber",
   "29.11 21:25:34  3 yeni haber",
-  "29.11 21:15:56  3 yeni haber",
-  "29.11 21:01:15  3 yeni haber"
+  "29.11 21:15:56  3 yeni haber"
  ],
  "otomatik": false
 }
