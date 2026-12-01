@@ -1,26 +1,5 @@
 {
  "haberler": {
-  "82d9726352e7": {
-   "id": "82d9726352e7",
-   "kaynak": "NTV",
-   "baslik": "Tramvay durağında bekleyen kadına koşarak saldırdı",
-   "ozet": "Kocaeli'nin İzmit ilçesinde tramvay durağında bekleyen genç kadın, yanına koşarak gelen kişinin saldırısına uğradı.",
-   "link": "https://www.ntv.com.tr/turkiye/video-tramvay-duraginda-bekleyen-kadina-kosarak-saldirdi-1753045",
-   "zaman": "2026-11-28T22:26:38+03:00",
-   "kelimeler": [
-    "bekle",
-    "durag",
-    "kadin",
-    "kosar",
-    "saldi",
-    "tramv"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "Hürriyet"
-   ]
-  },
   "be3bfb17eedb": {
    "id": "be3bfb17eedb",
    "kaynak": "Hürriyet",
@@ -16827,7 +16806,9 @@
    ],
    "durum": "yeni",
    "oncelikli": false,
-   "diger_kaynaklar": []
+   "diger_kaynaklar": [
+    "AA"
+   ]
   },
   "69e91f8ed7eb": {
    "id": "69e91f8ed7eb",
@@ -22984,7 +22965,10 @@
     "oneml"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "XHABER"
+   ]
   },
   "fa608107c129": {
    "id": "fa608107c129",
@@ -25965,7 +25949,8 @@
    "oncelikli": false,
    "diger_kaynaklar": [
     "AA",
-    "Sözcü"
+    "Sözcü",
+    "XHABER"
    ]
   },
   "3bf27abfeacd": {
@@ -26919,10 +26904,143 @@
     "yukse"
    ],
    "durum": "yeni",
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
+  },
+  "8a0991b73912": {
+   "id": "8a0991b73912",
+   "kaynak": "TRT Haber",
+   "baslik": "İstanbul'da yüksek kesimlerde kar bekleniyor",
+   "ozet": "İstanbul'da bu gece saatlerinden itibaren kuvvetli yağmur, Çatalca, Silivri ve Arnavutköy'ün yüksek kesimlerinde ise karla karışık yağmur ve yer yer kar yağışı bekleniyor.",
+   "link": "https://www.trthaber.com/haber/turkiye/istanbulda-yuksek-kesimlerde-kar-bekleniyor-965086.html",
+   "zaman": "2026-12-01T22:19:00+03:00",
+   "kelimeler": [
+    "bekle",
+    "istan",
+    "kar",
+    "kesim",
+    "yukse"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "d631e57825c6"
+  },
+  "88da20d9d627": {
+   "id": "88da20d9d627",
+   "kaynak": "XHABER",
+   "baslik": "Trump: \"Türkiye'ye F-35'leri vereceğiz.",
+   "ozet": "Ancak S-400'ler Türkiye'deyse onlara F-35'i satamayız.\"",
+   "link": "https://t.me/sahinozkan000/31044",
+   "zaman": "2026-12-01T22:22:25+03:00",
+   "tg_kanal": "sahinozkan000",
+   "tg_metin": "Trump: \"Türkiye'ye F-35'leri vereceğiz.\nAncak S-400'ler Türkiye'deyse onlara F-35'i satamayız.\"",
+   "tg_foto_url": "https://cdn4.telesco.pe/file/HsEm2e4gsRrTwrLnozILRVffzp_zu8wBN-yZdllwA0hOMBHRIbtmG6JCpm6-aYqs6hqWtEp5bpZgrl97NE-_0EODWNpzITRcmXRTez8CeS1SRbC46ubS4k7_Yr1EI8V76hx-_jLJh8RHwdBplHH_ntQxJ23DBUXEegTSy0zu2LMM3Bmw1G5HjmWmAtJ1o7Y8pzijyQqXUEsMKCE9hI5s2XJmsSlxTAMdAs8WYM5J6Se67c0oKIwxz0CmfDInUFn_hsYgT7kfCrB4yze0l7sOY43HwqG7C7uIHy3Hm9JoDi7qwt9ckrx__IFB66vJVnEsq11fE_7r285kj0IjS-rHNA.jpg",
+   "tg_video_url": "",
+   "kelimeler": [
+    "35",
+    "leri",
+    "trump",
+    "turki",
+    "verec",
+    "ye"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "380638e9beb7"
+  },
+  "ff30ac5eca50": {
+   "id": "ff30ac5eca50",
+   "kaynak": "XHABER",
+   "baslik": "Arnavutluk'ta bir genç, gaz bombasını tenis raketiyle polise geri gönderdi.",
+   "ozet": "",
+   "link": "https://t.me/sahinozkan000/31046",
+   "zaman": "2026-12-01T22:23:09+03:00",
+   "tg_kanal": "sahinozkan000",
+   "tg_metin": "Arnavutluk'ta bir genç, gaz bombasını tenis raketiyle polise geri gönderdi.",
+   "tg_foto_url": "https://cdn4.telesco.pe/file/K6nxCjXgVGULbbOsYJH2RT_WbwVFZ20xHyVUyA4ujn37p6QWWnw3BlbyAN339iEqxooNagCGdptxAM3X4spYM0x8fj618cS0Y3PcCHkykL0VcPjrUt_AvKNUSWTisnGng4JPQbxMPObQS-YFYHW6qIaAH7lN5s86unZ5mq_RzH1K21oD_o2lr8a4Je6xlMYTnGNJ5XxleJw-QAz_ACeHXAQ-F_mrDVjuZYhntKjolcffCu6uuFMId36n871gENAoA_NVrpJ3VkFw4d3NaXqYKiBoHkLK5zM2IZ8sOKfhk_c17ZvbvTA5Vey-mFkvPHw-f0pzatVd5G5xcipYb1h9mQ",
+   "tg_video_url": "https://cdn4.telesco.pe/file/4b0dcd26e2.mp4?token=XbG6mOVQ-phC-a6Yy_HYUWkRZwELyB0GW4X8SH4hB5kUlhX3fvDDFMFQltYToqM2t5BT88XvAsv30TqiOPhOcZrbHFJoJSdWeBXhbPDQCMLbtJtWclFIJZlPeKW2MQt4UnaieNR-kJ1GX5WZmaPv5NkalGaIbAdRJVi1Ps1NnwYQcMuAAuSKrXqDtRqP5zwlxS0BN7masX9ZNv8HZbHylvGLp7jqCerKSoxj84qQw6RfT9zZ55vS8pJ8ygK3ygfihoNn7i8xwxUR-7kfDS9X4fHzQndwsuxyjykCMtk0iBrqhbDV_yszE-N0NC_3lgaBnGx3s6xYkto2FAnunIyskA",
+   "kelimeler": [
+    "arnav",
+    "bomba",
+    "gaz",
+    "genc",
+    "geri",
+    "gonde",
+    "polis",
+    "raket",
+    "ta",
+    "tenis"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "9387c92abc5e": {
+   "id": "9387c92abc5e",
+   "kaynak": "AA",
+   "baslik": "Kırklareli'de eğitime yarın ara verilecek",
+   "ozet": "Kırklareli'nin Vize ve Demirköy ilçelerinde yoğun kar yağışı nedeniyle yarın eğitime ara verilecek.",
+   "link": "https://www.aa.com.tr/tr/gundem/kirklarelide-egitime-yarin-ara-verilecek/4144582",
+   "zaman": "2026-12-01T22:23:25+03:00",
+   "kelimeler": [
+    "ara",
+    "egiti",
+    "kirkl",
+    "veril",
+    "yarin"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "c156f170a595"
+  },
+  "6a7fb8b2c977": {
+   "id": "6a7fb8b2c977",
+   "kaynak": "XHABER",
+   "baslik": "Cumhurbaşkanı Erdoğan:",
+   "ozet": "''Türkiye'yi dört sütun üzerinde yeniden ayağa kaldırma sözü vermiştik: Eğitim, sağlık, adalet ve emniyet. Bu sözümüze sadık kaldık.''",
+   "link": "https://t.me/sahinozkan000/31047",
+   "zaman": "2026-12-01T22:24:09+03:00",
+   "tg_kanal": "sahinozkan000",
+   "tg_metin": "Cumhurbaşkanı Erdoğan:\n''Türkiye'yi dört sütun üzerinde yeniden ayağa kaldırma sözü vermiştik:\nEğitim, sağlık, adalet ve emniyet. Bu sözümüze sadık kaldık.''",
+   "tg_foto_url": "https://cdn4.telesco.pe/file/S_wdZCg0T7Epzryk1mgZXKEPLz30OGQu0J7Ku4XPp5clBqtVk4Cmo11jbVIp-cDnBXqj2Y3mSlS4pUaAdLD7ebY2sGpzBKqaC1SSCYlpOlxzh5630Niyieuit_j0kq6cZfjNcerwjRj0bnjmPJwt5gsDKhORviJ6lNswonGrDscQRrf7Ls8mn5cDdi6Po6yKXvo75rc4e_6X_7Qkv1-nTaSRUUWrVN8eSgJr8MVZUN9H8VP0-H3kBlTzB56YEQGlw_aYPILzbj2rq-ossNncZNoqUE0Mrqhv3xn5AIN1hjYCsOgekhNrNkWexF6A3ZAWwKH0eRwDlkFkSEztYqRr7A.jpg",
+   "tg_video_url": "",
+   "kelimeler": [
+    "cumhu",
+    "erdog"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "f0d99532a71e"
+  },
+  "1ee844b076a8": {
+   "id": "1ee844b076a8",
+   "kaynak": "XHABER",
+   "baslik": "Ford, Almanya'nın Köln kentindeki fabrikasını 2028 ortasında kapatacağını açıkladı.",
+   "ozet": "Karar kapsamında 2 bin 300 kişi işini kaybedecek.",
+   "link": "https://t.me/sahinozkan000/31048",
+   "zaman": "2026-12-01T22:26:38+03:00",
+   "tg_kanal": "sahinozkan000",
+   "tg_metin": "Ford, Almanya'nın Köln kentindeki fabrikasını 2028 ortasında kapatacağını açıkladı.\nKarar kapsamında 2 bin 300 kişi işini kaybedecek.",
+   "tg_foto_url": "https://cdn4.telesco.pe/file/GssnIrVdlJEi6DoSyqQWPRYoy2jSpK4VlqT8abkgx0O_QVb4LZFEG3uY32Tma79VTtbTU0Y8AZaJcDCnHxpAug6LsBvc0ztX7mXpMLokyHaRrPkqqW-Xwa0d2Q7SPI3Atl1wUQx3iRY2abhEa_wMpLxZ5F82dWdwQFhIC4ple4HhsMBaYTY0wYwX_tJ9Liwq_Nar9YZ1Too9p5xJDmPCGm35xaN8oZChuYczDxvzPV49vuMo_Hp1KPJIhRRjlRYEQj9s7jZUYcZSHIYa8uWboQ4tFpBySQxV2nAOPa7xajxU1xMBpoETKqmdNQI8cSquUoFaN6mAQRNR6wHDFLKOIw.jpg",
+   "tg_video_url": "",
+   "kelimeler": [
+    "2028",
+    "alman",
+    "fabri",
+    "ford",
+    "kapat",
+    "kenti",
+    "koln",
+    "nin",
+    "ortas"
+   ],
+   "durum": "yeni",
    "oncelikli": false
   }
  },
  "kayit": [
+  "01.12 22:31:34  2 yeni haber",
   "01.12 22:16:12  5 yeni haber",
   "01.12 22:01:55  3 yeni haber",
   "01.12 21:46:06  3 yeni haber",
@@ -27121,8 +27239,7 @@
   "29.11 18:15:55  2 yeni haber",
   "29.11 18:01:18  2 yeni haber",
   "29.11 17:45:57  2 yeni haber",
-  "29.11 17:16:02  2 yeni haber",
-  "29.11 17:01:14  4 yeni haber"
+  "29.11 17:16:02  2 yeni haber"
  ],
  "otomatik": false
 }
