@@ -1,49 +1,5 @@
 {
  "haberler": {
-  "02da2f2d9d9f": {
-   "id": "02da2f2d9d9f",
-   "kaynak": "NTV",
-   "baslik": "Çinli iş insanına İstanbul'da bombalı kargo davasında karar",
-   "ozet": "İstanbul'da Çinli bir iş insanına bomalı kargo paketi gönderilmesine ilişkin davada karar verildi. Davanın sanıklarından Muhammet Kartal, 16 yıl 8 ay hapis cezasına çarptırıldı.",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-cinli-is-insanina-istanbulda-bombali-kargo-davasinda-karar-1753000",
-   "zaman": "2026-11-28T14:39:54+03:00",
-   "kelimeler": [
-    "bomba",
-    "cinli",
-    "davas",
-    "insan",
-    "is",
-    "istan",
-    "karar",
-    "kargo"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "Hürriyet"
-   ]
-  },
-  "47d375b111b8": {
-   "id": "47d375b111b8",
-   "kaynak": "AA",
-   "baslik": "Obeziteyle mücadelede dijital sağlık ve uzun vadeli takip öne çıkıyor",
-   "ozet": "HIMSS Eurasia 2026 kapsamında, halk sağlığını ilgilendiren önemli sorunlardan obeziteyle mücadelede dijital sağlık teknolojileri, toplumsal farkındalık ve uzun vadeli takip süreçlerinin önemi ele alındı.",
-   "link": "https://www.aa.com.tr/tr/gundem/obeziteyle-mucadelede-dijital-saglik-ve-uzun-vadeli-takip-one-cikiyor/4141356",
-   "zaman": "2026-11-28T14:43:53+03:00",
-   "kelimeler": [
-    "cikiy",
-    "dijit",
-    "mucad",
-    "obezi",
-    "one",
-    "sagli",
-    "takip",
-    "uzun",
-    "vadel"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "144f192eab97": {
    "id": "144f192eab97",
    "kaynak": "NTV",
@@ -347,25 +303,6 @@
    "kelimeler": [
     "altay",
     "fatih"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "8029bb7186fb": {
-   "id": "8029bb7186fb",
-   "kaynak": "AA",
-   "baslik": "Adalet Bakanı Gürlek: Soruşturma tamamlanma aşamasına geldi",
-   "ozet": "Adalet Bakanı Akın Gürlek, fon soruşturmasına ilişkin, \"Soruşturmanın büyük oranda tamamlanma aşamasına geldiğini görüyoruz. İnşallah kısa sürede de iddianame aşamasına başlanacağını öngörüyoruz.\" dedi.",
-   "link": "https://www.aa.com.tr/tr/gundem/adalet-bakani-gurlek-sorusturma-tamamlanma-asamasina-geldi/4141358",
-   "zaman": "2026-11-28T14:44:33+03:00",
-   "kelimeler": [
-    "adale",
-    "asama",
-    "bakan",
-    "geldi",
-    "gurle",
-    "sorus",
-    "tamam"
    ],
    "durum": "yeni",
    "oncelikli": false
@@ -13482,7 +13419,10 @@
    "fb_id": null,
    "fb_reels_id": "1530991892194156",
    "slayt": 5,
-   "kanca": "KASIM AYI VERİLERİ"
+   "kanca": "KASIM AYI VERİLERİ",
+   "diger_kaynaklar": [
+    "BBC Türkçe"
+   ]
   },
   "4f4e7317d78c": {
    "id": "4f4e7317d78c",
@@ -14722,7 +14662,10 @@
     "yatir"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "AA"
+   ]
   },
   "4076c015971d": {
    "id": "4076c015971d",
@@ -24490,8 +24433,17 @@
     "seyir",
     "tirin"
    ],
-   "durum": "yeni",
-   "oncelikli": true
+   "durum": "paylasildi",
+   "oncelikli": true,
+   "paylasildi": "2026-12-01T14:48:57.047198+03:00",
+   "ig_id": "18120148415043504",
+   "reels_id": "18645257992042203",
+   "story_id": null,
+   "yorum_id": null,
+   "fb_id": null,
+   "fb_reels_id": "2375434093233195",
+   "slayt": 4,
+   "kanca": "KONTROLDEN ÇIKTI"
   },
   "374f0384382c": {
    "id": "374f0384382c",
@@ -24792,9 +24744,182 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "b17d77a09cd9": {
+   "id": "b17d77a09cd9",
+   "kaynak": "AA",
+   "baslik": "CANLI - Cumhurbaşkanı Erdoğan konuşuyor",
+   "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, Beştepe Millet Kongre ve Kültür Merkezi'nde “Adli Yargı Hakim ve Cumhuriyet Savcıları ile İdari Yargı Hakim Adayları Kura Töreni”nde konuşuyor.",
+   "link": "https://www.aa.com.tr/tr/gundem/canli-cumhurbaskani-erdogan-konusuyor/4143766",
+   "zaman": "2026-12-01T12:37:31+03:00",
+   "kelimeler": [
+    "cumhu",
+    "erdog",
+    "konus"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "beb9306e1dac"
+  },
+  "82c1c74b137a": {
+   "id": "82c1c74b137a",
+   "kaynak": "TRT Haber",
+   "baslik": "Yunanistan'da göçmenlere yardım eden 4 gönüllüye hapis ve para cezası verildi",
+   "ozet": "Düzensiz göçmenlere yardım sağlayan bir sivil toplum kuruluşunun STK üyelerine Yunanistan'da ceza verildiği bildirildi.",
+   "link": "https://www.trthaber.com/haber/dunya/yunanistanda-gocmenlere-yardim-eden-4-gonulluye-hapis-ve-para-cezasi-verildi-965031.html",
+   "zaman": "2026-12-01T14:30:00+03:00",
+   "kelimeler": [
+    "cezas",
+    "eden",
+    "gocme",
+    "gonul",
+    "hapis",
+    "para",
+    "veril",
+    "yardi",
+    "yunan"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "2a3d34873656": {
+   "id": "2a3d34873656",
+   "kaynak": "AA",
+   "baslik": "Bakan Çiftçi, \"yeni nesil suç örgütlerine\" yönelik yasal düzenleme hazırlığını duyurdu",
+   "ozet": "İçişleri Bakanı Mustafa Çiftçi, yeni nesil suç örgütlerinin eylemlerinin örgütlü suç kapsamında değerlendirilmesi ve terör suçlarında olduğu gibi caydırıcı bir infaz rejimine tabi tutulması için yasal düzenleme üzerinde çalıştıklarını bildirdi.",
+   "link": "https://www.aa.com.tr/tr/gundem/bakan-ciftci-yeni-nesil-suc-orgutlerine-yonelik-yasal-duzenleme-hazirligini-duyurdu/4143928",
+   "zaman": "2026-12-01T14:30:07+03:00",
+   "kelimeler": [
+    "bakan",
+    "ciftc",
+    "duyur",
+    "duzen",
+    "hazir",
+    "nesil",
+    "orgut",
+    "suc",
+    "yasal",
+    "yeni",
+    "yonel"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "a8dae77e3a0b": {
+   "id": "a8dae77e3a0b",
+   "kaynak": "TRT Haber",
+   "baslik": "Trump'ın Nvidia'dan hisse alımını değerlendirdiği iddia edildi",
+   "ozet": "Nvidia Üst Yöneticisi CEO Jensen Huang'ın, Çin istihbaratına çalıştığı öne sürülen Alice Huang ile ilişkisi nedeniyle bu hafta ABD Kongresinde ifade vermeye hazırlanması beklenirken, ABD Başkanı Donald Trump'ın federal hükümetin Nvidia'dan hisse almasını ciddi biçimde…",
+   "link": "https://www.trthaber.com/haber/dunya/trumpin-nvidiadan-hisse-alimini-degerlendirdigi-iddia-edildi-965032.html",
+   "zaman": "2026-12-01T14:36:00+03:00",
+   "kelimeler": [
+    "alimi",
+    "dan",
+    "deger",
+    "edild",
+    "hisse",
+    "iddia",
+    "in",
+    "nvidi",
+    "trump"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "7d5b598a0f29": {
+   "id": "7d5b598a0f29",
+   "kaynak": "Hürriyet",
+   "baslik": "81 ilde sahte tıbbi ürün ve zirai ürün operasyonu: 168 kişi hakkında işlem",
+   "ozet": "İçişleri Bakanlığı, 81 ilde sahte, taklit veya mevzuata aykırı tıbbi ürünler ile zirai ürünlere yönelik düzenlenen eş zamanlı operasyon ve denetimlerde 168 kişi hakkında adli ve idari işlem yapıldığını açıkladı.",
+   "link": "https://www.hurriyet.com.tr/gundem/81-ilde-sahte-tibbi-urun-ve-zirai-urun-operasyonu-168-kisi-hakkinda-islem-43397428",
+   "zaman": "2026-12-01T14:36:11+03:00",
+   "kelimeler": [
+    "168",
+    "81",
+    "hakki",
+    "ilde",
+    "islem",
+    "kisi",
+    "opera",
+    "sahte",
+    "tibbi",
+    "urun",
+    "zirai"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "2115e3397d5f": {
+   "id": "2115e3397d5f",
+   "kaynak": "BBC Türkçe",
+   "baslik": "Özgür Özel Yeni Parti'nin asgari ücret teklifini açıkladı: 50 bin 500 TL",
+   "ozet": "Yeni Parti Genel Başkanı Özgür Özel partisinin grup toplantısında gelecek hafta ilk toplantısını yapması beklenen Asgari Ücret Tespit Komisyonu öncesi tekliflerini açıkladı. Yeni asgari ücret rakamının 31 Aralık tarihine kadar belirlenmesi hedefleniyor.",
+   "link": "https://www.bbc.com/turkce/articles/ckj0518e14mjo",
+   "zaman": "2026-12-01T14:37:40+03:00",
+   "kelimeler": [
+    "50",
+    "500",
+    "asgar",
+    "bin",
+    "nin",
+    "ozel",
+    "ozgur",
+    "parti",
+    "tekli",
+    "tl",
+    "ucret",
+    "yeni"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "6efa141724c5"
+  },
+  "8a4999a408e7": {
+   "id": "8a4999a408e7",
+   "kaynak": "BBC Türkçe",
+   "baslik": "Kuzey Kore'nin Çin'e 44 yıl sonra ilk devlet ziyareti ne anlama geliyor?",
+   "ozet": "Kuzey Kore lideri Kim Jong Un, Şi Cinping'in daveti üzerine Çin'e ilk devlet ziyaretini gerçekleştiriyor. Ziyaretin iki ülke arasındaki ilişkilere yönelik sonuçları neler olabilir?",
+   "link": "https://www.bbc.com/turkce/articles/ck7v2m5j4zneo",
+   "zaman": "2026-12-01T14:39:07+03:00",
+   "kelimeler": [
+    "44",
+    "anlam",
+    "cin",
+    "devle",
+    "geliy",
+    "ilk",
+    "kore",
+    "kuzey",
+    "nin",
+    "yil",
+    "ziyar"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "e74ba235e5a3": {
+   "id": "e74ba235e5a3",
+   "kaynak": "AA",
+   "baslik": "Mekke yollarında Türkçe ilahilerle umrecilerin gönüllerine dokunuyor",
+   "ozet": "Suudi Arabistan'ın Mekke kentinde Türk umrecileri otellerinden Mescid-i Haram'a götürüp getiren Yemenli şoför Abdullah es-Sabahi, servis aracında Türkçe ilahiler söyleyerek gönüllere dokunuyor.",
+   "link": "https://www.aa.com.tr/tr/gundem/mekke-yollarinda-turkce-ilahilerle-umrecilerin-gonullerine-dokunuyor/4143958",
+   "zaman": "2026-12-01T14:41:01+03:00",
+   "kelimeler": [
+    "dokun",
+    "gonul",
+    "ilahi",
+    "mekke",
+    "turkc",
+    "umrec",
+    "yolla"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "01.12 14:48:57  Paylaşıldı (otomatik, 4 slaytlık karusel + Reels + Facebook_reels): TRT Haber · Seyir halindeki tırın damperi bir anda açıldı: Kaza anı kamerada",
+  "01.12 14:46:11  6 yeni haber",
   "01.12 14:31:23  2 yeni haber",
   "01.12 14:16:06  5 yeni haber",
   "01.12 14:02:13  7 yeni haber",
@@ -24992,9 +25117,7 @@
   "29.11 11:45:54  5 yeni haber",
   "29.11 11:34:04  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): AA · Palmeiras, Libertadores Kupası'nda şampiyon oldu",
   "29.11 11:31:51  13 yeni haber",
-  "29.11 11:15:55  9 yeni haber",
-  "29.11 11:01:17  4 yeni haber",
-  "29.11 10:46:02  6 yeni haber"
+  "29.11 11:15:55  9 yeni haber"
  ],
  "otomatik": false
 }
