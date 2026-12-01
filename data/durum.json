@@ -1,30 +1,5 @@
 {
  "haberler": {
-  "0858d3fce8b1": {
-   "id": "0858d3fce8b1",
-   "kaynak": "Hürriyet",
-   "baslik": "Mansur Yavaş'tan adaylık tartışmalarıyla ilgili açıklama: Senaryoların hiçbirinde yokum",
-   "ozet": "Ankara Büyükşehir Belediye (ABB) Başkanı Mansur Yavaş, Cumhurbaşkanı adaylığı ile ilgili tartışmalara ilişkin, \"İlgim olmadan yapılan bu senaryoların hiçbirinde ben yokum. Ankara'nın çözülmeyi bekleyen birçok sorunu var. Biz onlara odaklandık\" ifadelerini kullandı.",
-   "link": "https://www.hurriyet.com.tr/gundem/mansur-yavastan-adaylik-tartismalariyla-ilgili-aciklama-senaryolarin-hicbirinde-yokum-43394461",
-   "zaman": "2026-11-28T16:50:32+03:00",
-   "kelimeler": [
-    "acikl",
-    "adayl",
-    "hicbi",
-    "ilgil",
-    "mansu",
-    "senar",
-    "tan",
-    "tarti",
-    "yavas",
-    "yokum"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "BBC Türkçe"
-   ]
-  },
   "9ee0124d62b8": {
    "id": "9ee0124d62b8",
    "kaynak": "NTV",
@@ -82,26 +57,6 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "bb01a1195dd9"
-  },
-  "248a4d15d42e": {
-   "id": "248a4d15d42e",
-   "kaynak": "AA",
-   "baslik": "Milli para halterci Çağdaş Kaya, dünya ikincisi oldu",
-   "ozet": "Milli sporcu Çağdaş Kaya, Bahreyn'de düzenlenen Dünya Para Halter Şampiyonası'nda gümüş madalya kazandı.",
-   "link": "https://www.aa.com.tr/tr/spor/milli-para-halterci-cagdas-kaya-dunya-ikincisi-oldu/4141448",
-   "zaman": "2026-11-28T16:56:49+03:00",
-   "kelimeler": [
-    "cagda",
-    "dunya",
-    "halte",
-    "ikinc",
-    "kaya",
-    "milli",
-    "para"
-   ],
-   "durum": "yeni",
-   "oncelikli": true,
-   "diger_kaynaklar": []
   },
   "19c6a40f3b76": {
    "id": "19c6a40f3b76",
@@ -360,24 +315,6 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "282e9b07fbc4"
-  },
-  "ec7ab81b3c6f": {
-   "id": "ec7ab81b3c6f",
-   "kaynak": "AA",
-   "baslik": "Samsunspor, Gençlerbirliği'ni sahasında 3-1 mağlup etti",
-   "ozet": "Samsunspor, Trendyol Süper Lig'in 13. haftasında sahasında Gençlerbirliği'ni 3-1 yendi.",
-   "link": "https://www.aa.com.tr/tr/spor/samsunspor-genclerbirligini-sahasinda-3-1-maglup-etti/4141449",
-   "zaman": "2026-11-28T16:56:56+03:00",
-   "kelimeler": [
-    "etti",
-    "gencl",
-    "maglu",
-    "ni",
-    "sahas",
-    "samsu"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
   },
   "b3ac2a4f3bb5": {
    "id": "b3ac2a4f3bb5",
@@ -25628,7 +25565,10 @@
     "tesis"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "89aa7715524f": {
    "id": "89aa7715524f",
@@ -25895,7 +25835,8 @@
    "durum": "yeni",
    "oncelikli": false,
    "diger_kaynaklar": [
-    "TRT Haber"
+    "TRT Haber",
+    "Hürriyet"
    ]
   },
   "8eed09cb1856": {
@@ -26089,9 +26030,177 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "f381f800d242"
+  },
+  "dbfb30fed8dd": {
+   "id": "dbfb30fed8dd",
+   "kaynak": "TRT Haber",
+   "baslik": "Güney Kore, internet bağlantılı araçların askeri tesislere girişini kısıtlayacak",
+   "ozet": "Güney Kore hükümetinin, güvenlik endişeleri gerekçesiyle internet erişimine sahip \"bağlantılı araçların\" askeri tesislere girişini kısıtlamayı planladığı bildirildi.",
+   "link": "https://www.trthaber.com/haber/dunya/guney-kore-internet-baglantili-araclarin-askeri-tesislere-girisini-kisitlayacak-965057.html",
+   "zaman": "2026-12-01T16:00:00+03:00",
+   "kelimeler": [
+    "aracl",
+    "asker",
+    "bagla",
+    "giris",
+    "guney",
+    "inter",
+    "kisit",
+    "kore",
+    "tesis"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "28323c92de6d"
+  },
+  "70b8ff29382c": {
+   "id": "70b8ff29382c",
+   "kaynak": "Hürriyet",
+   "baslik": "Türkiye'yi ayağa kaldıran olayda sebep olarak gösterilmişti: Bulunduğu yerden söküldü",
+   "ozet": "Kocaeli Çocuk Evleri sitesinde kalan kız çocuklarının bulunduğu minibüs Bolu'da kaybolduktan saatler sonra bulunmuş ve bu olay yürekleri ağza getirmişti.",
+   "link": "https://www.hurriyet.com.tr/gundem/minibusun-kaybolmasina-sebep-olarak-gosterilmisti-bulundugu-yerden-sokuldu-43397614",
+   "zaman": "2026-12-01T16:46:00+03:00",
+   "kelimeler": [
+    "ayaga",
+    "bulun",
+    "goste",
+    "kaldi",
+    "olayd",
+    "sebep",
+    "sokul",
+    "turki",
+    "yerde",
+    "yi"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "e94dbfb3574b": {
+   "id": "e94dbfb3574b",
+   "kaynak": "Hürriyet",
+   "baslik": "Ordu'da Emine Güler'den 10 gündür haber alınamıyor",
+   "ozet": "Ordu’nun İkizce ilçesinde 35 yaşındaki Emine Güler’den, 10 gündür haber alınamıyor.",
+   "link": "https://www.hurriyet.com.tr/gundem/orduda-emine-gulerden-10-gundur-haber-alinamiyor-43397656",
+   "zaman": "2026-12-01T16:47:22+03:00",
+   "kelimeler": [
+    "10",
+    "alina",
+    "den",
+    "emine",
+    "guler",
+    "gundu",
+    "ordu"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "994cc2295a7a": {
+   "id": "994cc2295a7a",
+   "kaynak": "TRT Haber",
+   "baslik": "Kahramanmaraş'ta feci kaza: 1 ölü, 2 yaralı",
+   "ozet": "Kahramanmaraş'ın Göksun ilçesinde iki otomobil ve tırın karıştığı kazada 1 kişi hayatını kaybetti, 2 kişi yaralandı.",
+   "link": "https://www.trthaber.com/haber/turkiye/kahramanmarasta-feci-kaza-1-olu-2-yarali-965065.html",
+   "zaman": "2026-12-01T16:49:00+03:00",
+   "kelimeler": [
+    "feci",
+    "kahra",
+    "kaza",
+    "olu",
+    "ta",
+    "yaral"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
+  },
+  "6c77fadff0f7": {
+   "id": "6c77fadff0f7",
+   "kaynak": "Hürriyet",
+   "baslik": "Cumhurbaşkanı Erdoğan, 5 ülkenin büyükelçisinin güven mektuplarını kabul etti",
+   "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, Cumhurbaşkanlığı Külliyesi’nde Angola, Pakistan, Kamboçya, Macaristan ve Ekvator Ginesi büyükelçilerini kabul etti. Büyükelçiler, Erdoğan’a güven mektuplarını sunarken, kabul töreninin ardından ikili görüşmeler gerçekleştirildi.",
+   "link": "https://www.hurriyet.com.tr/gundem/cumhurbaskani-erdogan-5-ulkenin-buyukelcisinin-guven-mektuplarini-kabul-etti-43397648",
+   "zaman": "2026-12-01T16:51:18+03:00",
+   "kelimeler": [
+    "buyuk",
+    "cumhu",
+    "erdog",
+    "etti",
+    "guven",
+    "kabul",
+    "mektu",
+    "ulken"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "74834180f838"
+  },
+  "7d1b1733188a": {
+   "id": "7d1b1733188a",
+   "kaynak": "BBC Türkçe",
+   "baslik": "İsrail: Eisenkot koalisyon için üç siyasi partiyle anlaşmaya vardıklarını duyurdu",
+   "ozet": "İsrail'de 27 Ekim'de yapılan seçimler sonrası hükümet kurma görevini üslenen muhalif lider Gadi Eisenkot, koalisyon için eski Başbakan Naftali Bennett ile anlaştıklarını duyurdu.",
+   "link": "https://www.bbc.com/turkce/articles/cmrrgk54z8llo",
+   "zaman": "2026-12-01T16:55:41+03:00",
+   "kelimeler": [
+    "anlas",
+    "duyur",
+    "eisen",
+    "israi",
+    "koali",
+    "parti",
+    "siyas",
+    "uc",
+    "vardi"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "c75c617c18ea": {
+   "id": "c75c617c18ea",
+   "kaynak": "XHABER",
+   "baslik": "Özgür Özel: \"Asgari ücret teklifimiz en az 50 bin 500 TL'dir.\"",
+   "ozet": "",
+   "link": "https://t.me/sahinozkan000/31038",
+   "zaman": "2026-12-01T16:56:16+03:00",
+   "tg_kanal": "sahinozkan000",
+   "tg_metin": "Özgür Özel: \"Asgari ücret teklifimiz en az 50 bin 500 TL'dir.\"",
+   "tg_foto_url": "https://cdn4.telesco.pe/file/vcMnuArSX3UGHhRUBAvpQWF44BcncwmpPtSxdoNuleoQHz_XUJta70KPgz1fABF_1tWfxAvj_0j6vCV4UYKcKnCwIAagtBNeZRTiwJnwFQpzO26HxPUtrTjnzN-wD5hdx9z3akJJiDgqhWua9nZHu7WeSHKHx31w33idb4k7jf7ef0z1YLUpb5cPXRhUEPCKJcjffJwjCche8HXX-QBFilpG4M8nWvno1ITCwF9ctu92ll3_I1qJEo56VPZewS3i6S60iGDVP8hGKPA9bitSQqzGnciH3DqwnRtehET7hybQqZa2xtN2k7hlpAJP30Sn4SWHnwJoaf3n1xXDD1sLww.jpg",
+   "tg_video_url": "",
+   "kelimeler": [
+    "50",
+    "500",
+    "asgar",
+    "az",
+    "bin",
+    "dir",
+    "ozel",
+    "ozgur",
+    "tekli",
+    "tl",
+    "ucret"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "6efa141724c5"
+  },
+  "b3c80a8a5c0d": {
+   "id": "b3c80a8a5c0d",
+   "kaynak": "Hürriyet",
+   "baslik": "Çanakkale'de tanker, karaya oturdu",
+   "ozet": "Çanakkale'nin Lapseki ilçesi açıklarında makine arızası yapan tanker, sürüklenip, 1915 Çanakkale Köprüsü yakınlarında karaya oturdu.",
+   "link": "https://www.hurriyet.com.tr/gundem/canakkalede-tanker-karaya-oturdu-43397668",
+   "zaman": "2026-12-01T16:57:00+03:00",
+   "kelimeler": [
+    "canak",
+    "karay",
+    "oturd",
+    "tanke"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "01.12 17:01:24  5 yeni haber",
   "01.12 16:51:17  Paylaşıldı (otomatik, tek kart + Reels + Facebook_reels): Hürriyet · Girne’deki gemi faciasından aylar sonra mezar açıldı: Aile kimlik karm",
   "01.12 16:49:53  7 yeni haber",
   "01.12 16:31:14  8 yeni haber",
@@ -26290,8 +26399,7 @@
   "29.11 13:45:56  5 yeni haber",
   "29.11 13:31:08  5 yeni haber",
   "29.11 13:16:00  3 yeni haber",
-  "29.11 13:01:25  1 yeni haber",
-  "29.11 12:59:03  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): AA · Maliyeden vergi alacaklarının taksitlendirilmesi için faiz indirimi"
+  "29.11 13:01:25  1 yeni haber"
  ],
  "otomatik": false
 }
