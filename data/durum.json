@@ -1,27 +1,5 @@
 {
  "haberler": {
-  "2fd55a3571a3": {
-   "id": "2fd55a3571a3",
-   "kaynak": "NTV",
-   "baslik": "Çamura saplanan minibüsün sürücüsü gözyaşlarını tutamadı. \"1 saat erken gitmek istedim\"",
-   "ozet": "Bolu'da içinde 10 çocuğun bulunduğu minibüsü çamura saplanan şoför, yaşananları gözyaşlarıyla anlattı.",
-   "link": "https://www.ntv.com.tr/turkiye/camura-saplanan-minibusun-surucusu-gozyaslarini-tutamadi-1-saat-erken-gitmek-istedim-1752919",
-   "zaman": "2026-11-28T06:39:20+03:00",
-   "kelimeler": [
-    "camur",
-    "erken",
-    "gitme",
-    "gozya",
-    "isted",
-    "minib",
-    "saat",
-    "sapla",
-    "suruc",
-    "tutam"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "fe6883204763": {
    "id": "fe6883204763",
    "kaynak": "TRT Haber",
@@ -21773,7 +21751,9 @@
    ],
    "durum": "yeni",
    "oncelikli": false,
-   "diger_kaynaklar": []
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "a83f6424d8d6": {
    "id": "a83f6424d8d6",
@@ -23109,9 +23089,52 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "f7cd2290244b": {
+   "id": "f7cd2290244b",
+   "kaynak": "TRT Haber",
+   "baslik": "Türkiye ekonomisinin büyüme verileri bugün belli olacak",
+   "ozet": "Türkiye ekonomisinin bu yılın üçüncü çeyreğine ilişkin büyüme rakamları bugün kamuoyuyla paylaşılacak.",
+   "link": "https://www.trthaber.com/haber/ekonomi/turkiye-ekonomisinin-buyume-verileri-bugun-belli-olacak-964953.html",
+   "zaman": "2026-12-01T06:25:00+03:00",
+   "kelimeler": [
+    "belli",
+    "bugun",
+    "buyum",
+    "ekono",
+    "olaca",
+    "turki",
+    "veril"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "425444824444": {
+   "id": "425444824444",
+   "kaynak": "TRT Haber",
+   "baslik": "Arap Koalisyonu: Husilerin Suudi Arabistan'a fırlattığı 2 füze ve 6 İHA imha edildi",
+   "ozet": "Yemen'de meşru hükümeti destekleyen Suudi Arabistan öncülüğündeki Arap Koalisyonu, Husilerin Suudi Arabistanın başkenti Riyada fırlattığı 2 seyir füzesinin ve Suudi Arabistanın doğu bölgesini hedef alan 6 insansız hava aracının İHA hava savunma sistemlerince engellenerek imha…",
+   "link": "https://www.trthaber.com/haber/dunya/arap-koalisyonu-husilerin-suudi-arabistana-firlattigi-2-fuze-ve-6-iha-imha-edildi-964954.html",
+   "zaman": "2026-12-01T06:34:00+03:00",
+   "kelimeler": [
+    "arabi",
+    "arap",
+    "edild",
+    "firla",
+    "fuze",
+    "husil",
+    "iha",
+    "imha",
+    "koali",
+    "suudi"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "d960ea060947"
   }
  },
  "kayit": [
+  "01.12 06:46:02  1 yeni haber",
   "01.12 06:31:21  1 yeni haber",
   "01.12 05:31:10  1 yeni haber",
   "01.12 05:01:21  1 yeni haber",
@@ -23310,8 +23333,7 @@
   "28.11 22:15:54  3 yeni haber",
   "28.11 22:01:23  3 yeni haber",
   "28.11 21:45:56  3 yeni haber",
-  "28.11 21:15:57  1 yeni haber",
-  "28.11 21:01:19  2 yeni haber"
+  "28.11 21:15:57  1 yeni haber"
  ],
  "otomatik": false
 }
