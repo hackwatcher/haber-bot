@@ -1,29 +1,5 @@
 {
  "haberler": {
-  "dfb65896819f": {
-   "id": "dfb65896819f",
-   "kaynak": "AA",
-   "baslik": "İran ordusu: Hürmüz Boğazı'nda bir petrol tankeri mayına çarparak alev aldı",
-   "ozet": "İran ordusu, Hürmüz Boğazı'nın doğusunda izin verilmeyen bölgede ilerleyen bir petrol tankerinin deniz mayınına çarparak alev aldığını duyurdu.",
-   "link": "https://www.aa.com.tr/tr/dunya/iran-ordusu-hurmuz-bogazinda-bir-petrol-tankeri-mayina-carparak-alev-aldi/4141727",
-   "zaman": "2026-11-29T01:17:33+03:00",
-   "kelimeler": [
-    "aldi",
-    "alev",
-    "bogaz",
-    "carpa",
-    "hurmu",
-    "iran",
-    "mayin",
-    "nda",
-    "ordus",
-    "petro",
-    "tanke"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "2ee4474c8132"
-  },
   "f099e832d030": {
    "id": "f099e832d030",
    "kaynak": "TRT Haber",
@@ -22758,11 +22734,20 @@
     "bakan",
     "gurle"
    ],
-   "durum": "yeni",
+   "durum": "paylasildi",
    "oncelikli": false,
    "diger_kaynaklar": [
     "Hürriyet"
-   ]
+   ],
+   "paylasildi": "2026-12-02T01:34:58.220900+03:00",
+   "ig_id": "18122502643770418",
+   "reels_id": null,
+   "story_id": "18232488553336152",
+   "yorum_id": null,
+   "fb_id": "1276642895542042_122121811059472027",
+   "fb_reels_id": null,
+   "slayt": 4,
+   "kanca": "YARGI BAĞIMSIZLIĞI VURGUSU"
   },
   "c2d4e218bc6a": {
    "id": "c2d4e218bc6a",
@@ -26304,7 +26289,10 @@
     "yangi"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "BBC Türkçe"
+   ]
   },
   "fe2e1fd8659f": {
    "id": "fe2e1fd8659f",
@@ -27062,9 +27050,36 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "56538230c418": {
+   "id": "56538230c418",
+   "kaynak": "BBC Türkçe",
+   "baslik": "Beşiktaş'ta 29 kişinin öldüğü gece kulübü yangını davasında olası kasttan ceza istendi",
+   "ozet": "İstanbul Beşiktaş'ta bulunan Masquerade adlı gece kulübündeki yangına dair davada savcılık mütalaasını açıkladı ve olası kasttan ceza istedi. Davanın 17. duruşması 2 Aralık Çarşamba günü görülecek.",
+   "link": "https://www.bbc.com/turkce/articles/cq4gnpr47vlzo",
+   "zaman": "2026-12-02T01:16:03+03:00",
+   "kelimeler": [
+    "29",
+    "besik",
+    "ceza",
+    "davas",
+    "gece",
+    "isten",
+    "kastt",
+    "kisin",
+    "kulub",
+    "olasi",
+    "oldug",
+    "ta",
+    "yangi"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "0fd74faeed87"
   }
  },
  "kayit": [
+  "02.12 01:34:58  Paylaşıldı (otomatik, 4 slaytlık karusel + Story + Facebook): XHABER · Adalet Bakanı Akın Gürlek:",
   "02.12 01:16:10  3 yeni haber",
   "02.12 00:46:20  1 yeni haber",
   "02.12 00:32:39  Paylaşıldı (otomatik, tek kart + Reels + Story + Facebook_reels): XHABER · Michael Caine, 93 yaşında hayatını kaybetti.",
@@ -27263,8 +27278,7 @@
   "29.11 21:31:13  1 yeni haber",
   "29.11 21:25:34  3 yeni haber",
   "29.11 21:15:56  3 yeni haber",
-  "29.11 21:01:15  3 yeni haber",
-  "29.11 20:31:10  1 yeni haber"
+  "29.11 21:01:15  3 yeni haber"
  ],
  "otomatik": false
 }
