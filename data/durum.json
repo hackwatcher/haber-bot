@@ -1,43 +1,5 @@
 {
  "haberler": {
-  "e5c96a31fb32": {
-   "id": "e5c96a31fb32",
-   "kaynak": "AA",
-   "baslik": "MÜSİAD Avrupa Genel İdare Kurulu toplantısı başladı",
-   "ozet": "Müstakil Sanayici ve İşadamları Derneği tarafından düzenlenen Avrupa GİK toplantısı, İngiltere'nin başkenti Londra'da başladı.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/musiad-avrupa-genel-idare-kurulu-toplantisi-basladi/4141439",
-   "zaman": "2026-11-28T16:35:41+03:00",
-   "kelimeler": [
-    "avrup",
-    "basla",
-    "genel",
-    "idare",
-    "kurul",
-    "musia",
-    "topla"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": []
-  },
-  "ae99a099ed16": {
-   "id": "ae99a099ed16",
-   "kaynak": "AA",
-   "baslik": "Arnavutluk'ta üniversite öğrencilerinin gösterileri sürüyor",
-   "ozet": "Arnavutluk'un başkenti Tiran'da, üniversite öğrencilerinin eğitim koşullarının iyileştirilmesi talebiyle düzenlediği gösteriler devam ediyor.",
-   "link": "https://www.aa.com.tr/tr/dunya/arnavutlukta-universite-ogrencilerinin-gosterileri-suruyor/4141443",
-   "zaman": "2026-11-28T16:45:11+03:00",
-   "kelimeler": [
-    "arnav",
-    "goste",
-    "ogren",
-    "suruy",
-    "ta",
-    "unive"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "0858d3fce8b1": {
    "id": "0858d3fce8b1",
    "kaynak": "Hürriyet",
@@ -22869,7 +22831,10 @@
     "yonel"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "44528fa97c7b": {
    "id": "44528fa97c7b",
@@ -25001,7 +24966,10 @@
     "gurle"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "Hürriyet"
+   ]
   },
   "c2d4e218bc6a": {
    "id": "c2d4e218bc6a",
@@ -25754,7 +25722,10 @@
     "zapti"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "c4a036c54fef": {
    "id": "c4a036c54fef",
@@ -25799,8 +25770,17 @@
     "suphe",
     "tasiy"
    ],
-   "durum": "yeni",
-   "oncelikli": true
+   "durum": "paylasildi",
+   "oncelikli": true,
+   "paylasildi": "2026-12-01T16:51:17.941986+03:00",
+   "ig_id": "17958895821296086",
+   "reels_id": "17949138633368635",
+   "story_id": null,
+   "yorum_id": null,
+   "fb_id": null,
+   "fb_reels_id": "1162718989595925",
+   "slayt": 1,
+   "kanca": "Son dakika"
   },
   "c07f7c35d323": {
    "id": "c07f7c35d323",
@@ -25840,9 +25820,280 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "2da6480dcdf9": {
+   "id": "2da6480dcdf9",
+   "kaynak": "TRT Haber",
+   "baslik": "Türkiye ile Bulgaristan'dan yeni sınır kapısı adımı",
+   "ozet": "Türkiye ile Bulgaristan, sınır geçiş noktalarında yaşanan yoğunluğu azaltmak amacıyla yeni bir sınır kapısının açılmasına ilişkin mutabakat zaptı imzaladı.",
+   "link": "https://www.trthaber.com/haber/gundem/turkiye-ile-bulgaristandan-yeni-sinir-kapisi-adimi-965048.html",
+   "zaman": "2026-12-01T15:26:00+03:00",
+   "kelimeler": [
+    "adimi",
+    "bulga",
+    "dan",
+    "kapis",
+    "sinir",
+    "turki",
+    "yeni"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "39dc22181de5"
+  },
+  "cc7a7250a950": {
+   "id": "cc7a7250a950",
+   "kaynak": "TRT Haber",
+   "baslik": "Adana sıkması ve yüksük çorbası tescillendi",
+   "ozet": "Adana sıkması ve yüksük çorbasına Türk Patent ve Marka Kurumunca coğrafi işaret tescil belgesi verildi.",
+   "link": "https://www.trthaber.com/haber/kultur-sanat/adana-sikmasi-ve-yuksuk-corbasi-tescillendi-965050.html",
+   "zaman": "2026-12-01T15:46:00+03:00",
+   "kelimeler": [
+    "adana",
+    "corba",
+    "sikma",
+    "tesci",
+    "yuksu"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "215b1f76b388": {
+   "id": "215b1f76b388",
+   "kaynak": "TRT Haber",
+   "baslik": "İstanbul'da zorunlu kış lastiği denetimi",
+   "ozet": "İstanbul'da trafik polisleri tarafından zorunlu kış lastiği uygulaması kapsamında Beşiktaş'ta denetim gerçekleştirildi.",
+   "link": "https://www.trthaber.com/haber/turkiye/istanbulda-zorunlu-kis-lastigi-denetimi-965059.html",
+   "zaman": "2026-12-01T16:21:00+03:00",
+   "kelimeler": [
+    "denet",
+    "istan",
+    "kis",
+    "lasti",
+    "zorun"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "164a5d318002"
+  },
+  "74834180f838": {
+   "id": "74834180f838",
+   "kaynak": "AA",
+   "baslik": "Cumhurbaşkanı Erdoğan, büyükelçilerin güven mektuplarını kabul etti",
+   "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, Angola, Pakistan, Kamboçya, Macaristan ve Ekvator Ginesi büyükelçilerini kabul etti.",
+   "link": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-buyukelcilerin-guven-mektuplarini-kabul-etti/4144153",
+   "zaman": "2026-12-01T16:21:53+03:00",
+   "kelimeler": [
+    "buyuk",
+    "cumhu",
+    "erdog",
+    "etti",
+    "guven",
+    "kabul",
+    "mektu"
+   ],
+   "durum": "yeni",
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
+  },
+  "8eed09cb1856": {
+   "id": "8eed09cb1856",
+   "kaynak": "TRT Haber",
+   "baslik": "Cumhurbaşkanı Erdoğan, büyükelçilerin güven mektuplarını kabul etti",
+   "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, Angola, Pakistan, Kamboçya, Macaristan ve Ekvator Ginesi büyükelçilerini kabul etti.",
+   "link": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-buyukelcilerin-guven-mektuplarini-kabul-etti-965060.html",
+   "zaman": "2026-12-01T16:23:00+03:00",
+   "kelimeler": [
+    "buyuk",
+    "cumhu",
+    "erdog",
+    "etti",
+    "guven",
+    "kabul",
+    "mektu"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "74834180f838"
+  },
+  "a91ebbfa10ee": {
+   "id": "a91ebbfa10ee",
+   "kaynak": "Hürriyet",
+   "baslik": "Burhanettin Duran: CİMER’de kritik başvurular 7 dakika içinde ilgili birimlere yönlendiriliyor",
+   "ozet": "Cumhurbaşkanlığı İletişim Başkanı Burhanettin Duran, Yapay Zeka ve İletişim Forumu'nda yaptığı konuşmada, mayıs ayından bu yana CİMER’e yapılan başvuruların yapay zeka desteğiyle kategorize edildiğini, konularına göre sınıflandırıldığını ve aciliyet puanlaması yapıldığını…",
+   "link": "https://www.hurriyet.com.tr/gundem/burhanettin-duran-cimerde-kritik-basvurular-7-dakika-icinde-ilgili-birimlere-yonlendiriliyor-43397615",
+   "zaman": "2026-12-01T16:28:56+03:00",
+   "kelimeler": [
+    "basvu",
+    "birim",
+    "burha",
+    "cimer",
+    "duran",
+    "icind",
+    "ilgil",
+    "kriti",
+    "yonle"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "261eae090961": {
+   "id": "261eae090961",
+   "kaynak": "TRT Haber",
+   "baslik": "Çanakkale'de feribot seferlerine fırtına engeli",
+   "ozet": "Ege Denizi'nin kuzeyindeki olumsuz hava koşulları nedeniyle Gökçeada ve Bozcaada hatlarında yarın yapılacak bazı feribot seferleri iptal edildi.",
+   "link": "https://www.trthaber.com/haber/turkiye/canakkalede-feribot-seferlerine-firtina-engeli-965062.html",
+   "zaman": "2026-12-01T16:32:00+03:00",
+   "kelimeler": [
+    "canak",
+    "engel",
+    "ferib",
+    "firti",
+    "sefer"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "f1ad7438e3e3": {
+   "id": "f1ad7438e3e3",
+   "kaynak": "AA",
+   "baslik": "FETÖ'nün güncel finans yapılanmasına yönelik soruşturmada 5 şüpheli gözaltına alındı",
+   "ozet": "Fetullahçı Terör Örgütü'nün (FETÖ) güncel finans yapılanmasına yönelik soruşturma kapsamında, örgüt adına terörizmin finansmanı faaliyetlerini yürüttükleri belirlenen 7 şüpheliden 5'i gözaltına alındı.",
+   "link": "https://www.aa.com.tr/tr/gundem/fetonun-guncel-finans-yapilanmasina-yonelik-sorusturmada-5-supheli-gozaltina-alindi/4144163",
+   "zaman": "2026-12-01T16:35:43+03:00",
+   "kelimeler": [
+    "alind",
+    "feto",
+    "finan",
+    "gozal",
+    "gunce",
+    "nun",
+    "sorus",
+    "suphe",
+    "yapil",
+    "yonel"
+   ],
+   "durum": "yeni",
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
+  },
+  "b2b51de9b9df": {
+   "id": "b2b51de9b9df",
+   "kaynak": "Hürriyet",
+   "baslik": "Adalet Bakanı Gürlek: Hiçbir güç yargımızın bağımsızlığına etki edemez",
+   "ozet": "Cumhurbaşkanlığı Külliyesi'nde düzenlenen Adli Yargı Hakim ve Cumhuriyet Savcıları ile İdari Yargı Hakim Adayları Kura Töreni'nde konuşan Adalet Bakanı Akın Gürlek, yargının meşruiyetini kanunlardan ve bağımsızlığından aldığını vurguladı.",
+   "link": "https://www.hurriyet.com.tr/gundem/adalet-bakani-gurlek-hicbir-guc-yargimizin-bagimsizligina-etki-edemez-43397630",
+   "zaman": "2026-12-01T16:35:57+03:00",
+   "kelimeler": [
+    "adale",
+    "bagim",
+    "bakan",
+    "edeme",
+    "etki",
+    "guc",
+    "gurle",
+    "hicbi",
+    "yargi"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "66d06fe7ed27"
+  },
+  "6207f4a8fae9": {
+   "id": "6207f4a8fae9",
+   "kaynak": "AA",
+   "baslik": "Putin yapay zeka yatırımlarındaki risklere dikkati çekti",
+   "ozet": "Putin, yapay zeka yatırımlarındaki hızlı artışa dikkat çekerek; henüz üretilmemiş kapasiteler, inşa edilmemiş veri merkezleri ve oluşmamış talep üzerinden kredi kullanıldığını, bunun da ciddi riskler barındırdığını söyledi.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/putin-yapay-zeka-yatirimlarindaki-risklere-dikkati-cekti/4144167",
+   "zaman": "2026-12-01T16:36:42+03:00",
+   "kelimeler": [
+    "cekti",
+    "dikka",
+    "putin",
+    "riskl",
+    "yapay",
+    "yatir",
+    "zeka"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "6c4114b7ea55": {
+   "id": "6c4114b7ea55",
+   "kaynak": "TRT Haber",
+   "baslik": "FETÖ'nün güncel finans yapılanmasına operasyon: 5 gözaltı",
+   "ozet": "FETÖ'nün güncel finans yapılanmasına yönelik soruşturma kapsamında, örgüt adına terörizmin finansmanı faaliyetlerini yürüttükleri belirlenen 7 şüpheliden 5'i gözaltına alındı.",
+   "link": "https://www.trthaber.com/haber/gundem/fetonun-guncel-finans-yapilanmasina-operasyon-5-gozalti-965063.html",
+   "zaman": "2026-12-01T16:39:00+03:00",
+   "kelimeler": [
+    "feto",
+    "finan",
+    "gozal",
+    "gunce",
+    "nun",
+    "opera",
+    "yapil"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "f1ad7438e3e3"
+  },
+  "f381f800d242": {
+   "id": "f381f800d242",
+   "kaynak": "AA",
+   "baslik": "Çanakkale Boğazı'nda gemi trafiği arızalanan gemi nedeniyle çift yönlü askıya alındı",
+   "ozet": "Çanakkale Boğazı'nda gemi trafiği makine arızası yapan gemi nedeniyle çift yönlü olarak askıya alındı.",
+   "link": "https://www.aa.com.tr/tr/gundem/canakkale-bogazinda-gemi-trafigi-arizalanan-gemi-nedeniyle-cift-yonlu-askiya-alindi/4144176",
+   "zaman": "2026-12-01T16:41:42+03:00",
+   "kelimeler": [
+    "alind",
+    "ariza",
+    "askiy",
+    "bogaz",
+    "canak",
+    "cift",
+    "gemi",
+    "nda",
+    "neden",
+    "trafi",
+    "yonlu"
+   ],
+   "durum": "yeni",
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
+  },
+  "a04358ce1074": {
+   "id": "a04358ce1074",
+   "kaynak": "TRT Haber",
+   "baslik": "Çanakkale Boğazı'nda gemi trafiği çift yönlü askıya alındı",
+   "ozet": "Çanakkale Boğazı'nda gemi trafiği makine arızası yapan gemi nedeniyle çift yönlü olarak askıya alındı.",
+   "link": "https://www.trthaber.com/haber/turkiye/canakkale-bogazinda-gemi-trafigi-cift-yonlu-askiya-alindi-965064.html",
+   "zaman": "2026-12-01T16:42:00+03:00",
+   "kelimeler": [
+    "alind",
+    "askiy",
+    "bogaz",
+    "canak",
+    "cift",
+    "gemi",
+    "nda",
+    "trafi",
+    "yonlu"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "f381f800d242"
   }
  },
  "kayit": [
+  "01.12 16:51:17  Paylaşıldı (otomatik, tek kart + Reels + Facebook_reels): Hürriyet · Girne’deki gemi faciasından aylar sonra mezar açıldı: Aile kimlik karm",
+  "01.12 16:49:53  7 yeni haber",
   "01.12 16:31:14  8 yeni haber",
   "01.12 16:16:15  3 yeni haber",
   "01.12 16:01:34  5 yeni haber",
@@ -26040,9 +26291,7 @@
   "29.11 13:31:08  5 yeni haber",
   "29.11 13:16:00  3 yeni haber",
   "29.11 13:01:25  1 yeni haber",
-  "29.11 12:59:03  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): AA · Maliyeden vergi alacaklarının taksitlendirilmesi için faiz indirimi",
-  "29.11 12:57:02  3 yeni haber",
-  "29.11 12:46:02  7 yeni haber"
+  "29.11 12:59:03  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): AA · Maliyeden vergi alacaklarının taksitlendirilmesi için faiz indirimi"
  ],
  "otomatik": false
 }
