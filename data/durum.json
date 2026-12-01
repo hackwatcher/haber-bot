@@ -1,69 +1,5 @@
 {
  "haberler": {
-  "35d3bf30b093": {
-   "id": "35d3bf30b093",
-   "kaynak": "AA",
-   "baslik": "Rekabet Kurumu 55 uzman yardımcısı alacak",
-   "ozet": "Rekabet Kurumu, 55 rekabet uzman yardımcısı istihdam edecek.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/rekabet-kurumu-55-uzman-yardimcisi-alacak/4141146",
-   "zaman": "2026-11-28T09:53:25+03:00",
-   "kelimeler": [
-    "55",
-    "alaca",
-    "kurum",
-    "rekab",
-    "uzman",
-    "yardi"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "45230e049a12": {
-   "id": "45230e049a12",
-   "kaynak": "TRT Haber",
-   "baslik": "X Corp.'a yönelik siber saldırı iddiasıyla 4 şüpheli gözaltına alındı",
-   "ozet": "ABD merkezli teknoloji şirketi X Corp.'un altyapı ve sunucularına yönelik siber saldırılar düzenleyerek aralarında ABD Başkanı Donald Trump'ın kabine üyelerinin de bulunduğu çok sayıda kişinin hesabının ele geçirildiği iddiasıyla 4 şüpheli gözaltına alındı.",
-   "link": "https://www.trthaber.com/haber/turkiye/x-corpa-yonelik-siber-saldiri-iddiasiyla-4-supheli-gozaltina-alindi-964719.html",
-   "zaman": "2026-11-28T10:00:00+03:00",
-   "kelimeler": [
-    "alind",
-    "corp",
-    "gozal",
-    "iddia",
-    "saldi",
-    "siber",
-    "suphe",
-    "yonel"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "b6a44a727421"
-  },
-  "f2df0d99cb18": {
-   "id": "f2df0d99cb18",
-   "kaynak": "Hürriyet",
-   "baslik": "Türkiye'den Papa'ya mektup: '554 yıllık zincirimizi geri verin'",
-   "ozet": "Su Altı Tarih Araştırmacısı Mustafa Aydemir, Antalya Kaleiçi Yat Limanı'nı yüzyıllar boyunca düşman saldırılarından koruyan ve 1472 yılında Haçlı donanması tarafından kırılarak savaş ganimeti olarak Vatikan'a götürülen zincirin iadesi için Papa'ya mektup yazdı.",
-   "link": "https://www.hurriyet.com.tr/gundem/turkiyeden-papaya-mektup-554-yillik-zincirimizi-geri-verin-43393984",
-   "zaman": "2026-11-28T10:00:00+03:00",
-   "kelimeler": [
-    "554",
-    "den",
-    "geri",
-    "mektu",
-    "papa",
-    "turki",
-    "verin",
-    "ya",
-    "yilli",
-    "zinci"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "NTV"
-   ]
-  },
   "76bcd34a6de1": {
    "id": "76bcd34a6de1",
    "kaynak": "Hürriyet",
@@ -16309,7 +16245,10 @@
     "ucret"
    ],
    "durum": "yeni",
-   "oncelikli": true
+   "oncelikli": true,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "5c22cc3abf28": {
    "id": "5c22cc3abf28",
@@ -22259,7 +22198,8 @@
     "tapud"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "62e950bf57c5": {
    "id": "62e950bf57c5",
@@ -22812,8 +22752,17 @@
     "gunde",
     "tesad"
    ],
-   "durum": "yeni",
-   "oncelikli": true
+   "durum": "paylasildi",
+   "oncelikli": true,
+   "paylasildi": "2026-12-01T10:04:19.727536+03:00",
+   "ig_id": "18098963054678304",
+   "reels_id": "18097150934185647",
+   "story_id": null,
+   "yorum_id": null,
+   "fb_id": null,
+   "fb_reels_id": "1515006413809666",
+   "slayt": 6,
+   "kanca": "11 GÜNDE 15 DEPREM"
   },
   "4bf27890fa91": {
    "id": "4bf27890fa91",
@@ -23321,9 +23270,192 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "73ab1d11261a": {
+   "id": "73ab1d11261a",
+   "kaynak": "TRT Haber",
+   "baslik": "18 il için kar ve fırtına uyarısı",
+   "ozet": "Marmara, Batı Karadeniz ve Doğu Anadolu'da beklenen kuvvetli rüzgar ile kar ve karla karışık yağmur nedeniyle 18 il için \"sarı\" kodlu uyarıda bulunuldu.",
+   "link": "https://www.trthaber.com/haber/turkiye/18-il-icin-kar-ve-firtina-uyarisi-964974.html",
+   "zaman": "2026-12-01T09:36:00+03:00",
+   "kelimeler": [
+    "18",
+    "firti",
+    "il",
+    "kar",
+    "uyari"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "8b044a9ac231": {
+   "id": "8b044a9ac231",
+   "kaynak": "TRT Haber",
+   "baslik": "Tapuda Güvenli Ödeme dönemi bugün başlıyor: Sistem nasıl işleyecek?",
+   "ozet": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı ile Ticaret Bakanlığı iş birliği ile hazırlanan tapuda ödeme sistemini kolaylaştıracak yeni ödeme sistemi bugün itibarıyla devreye alınıyor.",
+   "link": "https://www.trthaber.com/haber/ekonomi/tapuda-guvenli-odeme-donemi-bugun-basliyor-sistem-nasil-isleyecek-964975.html",
+   "zaman": "2026-12-01T09:39:00+03:00",
+   "kelimeler": [
+    "basli",
+    "bugun",
+    "donem",
+    "guven",
+    "isley",
+    "nasil",
+    "odeme",
+    "siste",
+    "tapud"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "786ab9cb23f0"
+  },
+  "292d7ebca1e0": {
+   "id": "292d7ebca1e0",
+   "kaynak": "AA",
+   "baslik": "Ticaret Bakanlığı e-ihracat desteklerine ilişkin esasları yeniden düzenledi",
+   "ozet": "Ticaret Bakanlığı, e-ihracat destekleri kapsamında ödenebilecek yıllık toplam destek tutarının üst limitini, firmanın yıllık e-ihracat değerinin yüzde 50'si olarak tespit etti.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/ticaret-bakanligi-e-ihracat-desteklerine-iliskin-esaslari-yeniden-duzenledi/4143463",
+   "zaman": "2026-12-01T09:42:55+03:00",
+   "kelimeler": [
+    "bakan",
+    "deste",
+    "duzen",
+    "esasl",
+    "ihrac",
+    "ilisk",
+    "ticar",
+    "yenid"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "97fd7f5971ff": {
+   "id": "97fd7f5971ff",
+   "kaynak": "TRT Haber",
+   "baslik": "Asgari ücrette gözler ilk toplantıda",
+   "ozet": "Doğrudan 8 milyona yakın çalışanı, dolaylı olarak ise toplumun genelini ilgilendiren yeni asgari ücreti belirleme çalışmaları kapsamında, ilk toplantı için gözler gelecek haftaya çevrildi.",
+   "link": "https://www.trthaber.com/haber/gundem/asgari-ucrette-gozler-ilk-toplantida-964976.html",
+   "zaman": "2026-12-01T09:44:00+03:00",
+   "kelimeler": [
+    "asgar",
+    "gozle",
+    "ilk",
+    "topla",
+    "ucret"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "d942234f1547"
+  },
+  "c9b4a87f68b9": {
+   "id": "c9b4a87f68b9",
+   "kaynak": "Hürriyet",
+   "baslik": "Afyonkarahisar'da evde yangın faciası: Biri çocuk 2 ölü, 2 yaralı",
+   "ozet": "Afyonkarahisar'ın Çay ilçesine bağlı Pazarağaç beldesinde bir evde çıkan yangında biri çocuk 2 kişi yaşamını yitirdi, 2 kişi yaralandı. Yangının çıkış nedeninin belirlenmesi ve ölenler ile yaralananların kimliklerinin tespiti için başlatılan incelemeler sürüyor.",
+   "link": "https://www.hurriyet.com.tr/gundem/afyonkarahisarda-evde-yangin-faciasi-biri-cocuk-2-olu-2-yarali-43396899",
+   "zaman": "2026-12-01T09:47:14+03:00",
+   "kelimeler": [
+    "afyon",
+    "biri",
+    "cocuk",
+    "evde",
+    "facia",
+    "olu",
+    "yangi",
+    "yaral"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "8787f0deb155": {
+   "id": "8787f0deb155",
+   "kaynak": "TRT Haber",
+   "baslik": "Emekli maaşlarında yeni dönem",
+   "ozet": "Emekli aylıklarına ilave artış getirecek kritik düzenlemede takvim netleşti. Enflasyonun yanı sıra yaş ve prim gün sayısının da dikkate alınacağı yasa teklifinin, bu ay içinde TBMM gündemine gelerek yılbaşından önce yasalaşması hedefleniyor.",
+   "link": "https://www.trthaber.com/haber/gundem/emekli-maaslarinda-yeni-donem-964977.html",
+   "zaman": "2026-12-01T09:50:00+03:00",
+   "kelimeler": [
+    "donem",
+    "emekl",
+    "maasl",
+    "yeni"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "c916e625d718": {
+   "id": "c916e625d718",
+   "kaynak": "AA",
+   "baslik": "Kanada, siber tehdit unsurlarının yapay zekayla hükümet ağlarına yetkisiz eriştiğini bildirdi",
+   "ozet": "Kanada hükümeti, son haftalarda yapay zeka araçları kullanan siber tehdit unsurları tarafından hükümet ağlarına yetkisiz erişim sağlandığını duyurdu.",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/kanada-siber-tehdit-unsurlarinin-yapay-zekayla-hukumet-aglarina-yetkisiz-eristigini-bildirdi/4143471",
+   "zaman": "2026-12-01T09:50:59+03:00",
+   "kelimeler": [
+    "aglar",
+    "bildi",
+    "erist",
+    "hukum",
+    "kanad",
+    "siber",
+    "tehdi",
+    "unsur",
+    "yapay",
+    "yetki",
+    "zekay"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "7a511a526743": {
+   "id": "7a511a526743",
+   "kaynak": "AA",
+   "baslik": "Emlak Konut Kadın Basketbol Takımı, FIBA Avrupa Ligi'nde yarın ZVVZ USK Prag'ı ağırlayacak",
+   "ozet": "Emlak Konut Kadın Basketbol Takımı, FIBA Avrupa Ligi ilk tur grup etabının 6. ve son haftasında yarın Çekya'nın ZVVZ USK Prag ekibini konuk edecek.",
+   "link": "https://www.aa.com.tr/tr/spor/emlak-konut-kadin-basketbol-takimi-fiba-avrupa-liginde-yarin-zvvz-usk-pragi-agirlayacak/4143474",
+   "zaman": "2026-12-01T09:54:13+03:00",
+   "kelimeler": [
+    "agirl",
+    "avrup",
+    "baske",
+    "emlak",
+    "fiba",
+    "kadin",
+    "konut",
+    "ligi",
+    "nde",
+    "prag",
+    "takim",
+    "usk",
+    "yarin",
+    "zvvz"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "c1065200efed": {
+   "id": "c1065200efed",
+   "kaynak": "NTV",
+   "baslik": "Evdeki akıllı yada kameralı cihazlar güvenlik için bir tehlike mi?",
+   "ozet": "Evlerimizdeki akıllı kameralar ve kameralı cihazlar güvenlik yerine mahremiyet tehdidine dönüşebilir mi? Uzmanlar, siber saldırılara karşı kullanıcıları uyarıyor.",
+   "link": "https://www.ntv.com.tr/turkiye/video-evdeki-akilli-yada-kamerali-cihazlar-guvenlik-icin-bir-tehlike-mi-1753413",
+   "zaman": "2026-12-01T09:55:36+03:00",
+   "kelimeler": [
+    "akill",
+    "cihaz",
+    "evdek",
+    "guven",
+    "kamer",
+    "tehli",
+    "yada"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "01.12 10:04:19  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): TRT Haber · 11 günde 15 deprem: Tesadüf mü, bağlantılı mı?",
+  "01.12 10:01:49  7 yeni haber",
   "01.12 09:46:04  7 yeni haber",
   "01.12 09:31:36  2 yeni haber",
   "01.12 09:16:00  5 yeni haber",
@@ -23521,9 +23653,7 @@
   "29.11 02:01:18  1 yeni haber",
   "29.11 01:33:56  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): NTV · Atatürk büstünü çaldılar, satamayınca ormana attılar",
   "29.11 01:03:14  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): AA · Formula 1 Katar Grand Prix'sinde pole pozisyonu Russell'ın",
-  "29.11 01:01:28  1 yeni haber",
-  "29.11 00:45:56  2 yeni haber",
-  "29.11 00:33:13  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): NTV · 13 yaşındaki kıza cinsel istismar iddiası. 6 çocuktan 4'ü tutuklandı"
+  "29.11 01:01:28  1 yeni haber"
  ],
  "otomatik": false
 }
