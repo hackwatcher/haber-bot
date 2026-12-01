@@ -1,53 +1,5 @@
 {
  "haberler": {
-  "acf65742dab2": {
-   "id": "acf65742dab2",
-   "kaynak": "TRT Haber",
-   "baslik": "Bakan Çiftçi: Bu sene içerisinde 841 kişinin 45 ülkeden, yurt dışından iadelerini sağladık",
-   "ozet": "İçişleri Bakanı Çiftçi, \"Bu sene içerisinde biz toplamda 841 kişinin 45 ülkeden, yurt dışından iadelerini sağladık. Kaçmışlardı, Türkiye'ye getirdik, adaletin önüne çıkardık.",
-   "link": "https://www.trthaber.com/haber/gundem/bakan-ciftci-bu-sene-icerisinde-841-kisinin-45-ulkeden-yurt-disindan-iadelerini-sagladik-964757.html",
-   "zaman": "2026-11-28T19:49:00+03:00",
-   "kelimeler": [
-    "45",
-    "841",
-    "bakan",
-    "ciftc",
-    "disin",
-    "iadel",
-    "iceri",
-    "kisin",
-    "sagla",
-    "sene",
-    "ulked",
-    "yurt"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "99de93824c6b"
-  },
-  "7c09af4b7cc3": {
-   "id": "7c09af4b7cc3",
-   "kaynak": "AA",
-   "baslik": "MÜSİAD Avrupa Genel İdari Kurulu programında yeni küresel yatırım düzeni konuşuldu",
-   "ozet": "Cumhurbaşkanlığı Yatırım ve Finans Ofisi Başkanı Dağlıoğlu, Türkiye'nin son derece istikrarlı bir iş ortamı vadettiğini ve böylesi bir küresel konjonktürde yatırımcılara geniş bir pazar erişimi imkanı sağladığını söyledi.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/musiad-avrupa-genel-idari-kurulu-programinda-yeni-kuresel-yatirim-duzeni-konusuldu/4141594",
-   "zaman": "2026-11-28T20:00:53+03:00",
-   "kelimeler": [
-    "avrup",
-    "duzen",
-    "genel",
-    "idari",
-    "konus",
-    "kures",
-    "kurul",
-    "musia",
-    "progr",
-    "yatir",
-    "yeni"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "1bc634b0d447": {
    "id": "1bc634b0d447",
    "kaynak": "AA",
@@ -24559,7 +24511,8 @@
     "yilli"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "eea71288aa20": {
    "id": "eea71288aa20",
@@ -26585,9 +26538,94 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "61cfb77b9828"
+  },
+  "2480b5b9f6c9": {
+   "id": "2480b5b9f6c9",
+   "kaynak": "AA",
+   "baslik": "STM, milli savaş gemilerini Güney Amerika'da sergiliyor",
+   "ozet": "STM Savunma Teknolojileri Mühendislik ve Ticaret AŞ, Şili'de düzenlenen Latin Amerika'nın önde gelen askeri denizcilik fuarlarından EXPONAVAL 2026'da milli denizcilik teknolojilerini sergiliyor.",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/stm-milli-savas-gemilerini-guney-amerikada-sergiliyor/4144400",
+   "zaman": "2026-12-01T19:35:33+03:00",
+   "kelimeler": [
+    "ameri",
+    "gemil",
+    "guney",
+    "milli",
+    "savas",
+    "sergi",
+    "stm"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "21cdb0909dd4": {
+   "id": "21cdb0909dd4",
+   "kaynak": "Hürriyet",
+   "baslik": "Türkiye, Bulgaristan ve Yunanistan’dan yeni nesil suç örgütlerine yönelik ortak mücadele kararı",
+   "ozet": "Bulgaristan ve Yunanistan arasında terör ve organize suç örgütleriyle, özellikle \"yeni nesil suç örgütleriyle\" mücadelede mevcut işbirliği mekanizmalarının güçlendirilmesi konusunda mutabakata varıldı.",
+   "link": "https://www.hurriyet.com.tr/gundem/turkiye-bulgaristan-ve-yunanistanda-yeni-nesil-suc-orgutlerine-yonelik-ortak-mucadele-43397817",
+   "zaman": "2026-12-01T19:38:00+03:00",
+   "kelimeler": [
+    "bulga",
+    "dan",
+    "karar",
+    "mucad",
+    "nesil",
+    "orgut",
+    "ortak",
+    "suc",
+    "turki",
+    "yeni",
+    "yonel",
+    "yunan"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "ed1e865d6b1b": {
+   "id": "ed1e865d6b1b",
+   "kaynak": "TRT Haber",
+   "baslik": "Ford, Almanya'daki 100 yıllık otomobil üretimini sonlandırıyor",
+   "ozet": "ABD'li otomotiv devi Ford, Çinli rakiplerle yaşanan maliyet rekabeti ve elektrikli araç dönüşümündeki yavaşlama nedeniyle Almanya'nın Köln kentindeki fabrikasını 2028 ortasında kapatacağını açıkladı. Karar kapsamında 2 bin 300 kişi işini kaybedecek.",
+   "link": "https://www.trthaber.com/haber/dunya/ford-almanyadaki-100-yillik-otomobil-uretimini-sonlandiriyor-965080.html",
+   "zaman": "2026-12-01T19:45:00+03:00",
+   "kelimeler": [
+    "100",
+    "alman",
+    "daki",
+    "ford",
+    "otomo",
+    "sonla",
+    "ureti",
+    "yilli"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "ed879f53fa7f"
+  },
+  "2fbccaa052c7": {
+   "id": "2fbccaa052c7",
+   "kaynak": "BBC Türkçe",
+   "baslik": "Trump: 'Türkiye S-400'leri elden çıkarmayı kabul etti'",
+   "ozet": "ABD Başkanı Donald Trump, Türkiye'nin sahip olduğu Rus savunma sistemi S-400'leri elden çıkarmayı kabul ettiği için ülkeye F-35 savaş uçaklarını satacaklarını söyledi.",
+   "link": "https://www.bbc.com/turkce/articles/cm98x9lj2yxno",
+   "zaman": "2026-12-01T19:55:36+03:00",
+   "kelimeler": [
+    "400",
+    "cikar",
+    "elden",
+    "etti",
+    "kabul",
+    "leri",
+    "trump",
+    "turki"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "01.12 20:01:48  3 yeni haber",
   "01.12 19:35:52  4 yeni haber",
   "01.12 19:23:30  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): Hürriyet · Kan donduran vahşet… Başını duvar ve kalorifer peteğine vurarak öldürm",
   "01.12 19:20:58  4 yeni haber",
@@ -26786,8 +26824,7 @@
   "29.11 16:01:18  3 yeni haber",
   "29.11 15:45:59  6 yeni haber",
   "29.11 15:31:23  4 yeni haber",
-  "29.11 15:15:56  4 yeni haber",
-  "29.11 15:01:24  1 yeni haber"
+  "29.11 15:15:56  4 yeni haber"
  ],
  "otomatik": false
 }
