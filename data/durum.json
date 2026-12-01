@@ -22868,7 +22868,8 @@
     "veril"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "69e91f8ed7eb": {
    "id": "69e91f8ed7eb",
@@ -23029,9 +23030,52 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "93785bbf6637": {
+   "id": "93785bbf6637",
+   "kaynak": "TRT Haber",
+   "baslik": "Bazı il ve ilçelerde eğitime bir gün ara verildi",
+   "ozet": "Kırklareli'nin Kofçaz ve Vize ilçelerinde, Sinopun Gerze ilçesinde yoğun kar yağışı nedeniyle eğitime ara verildi. Kars'ta da kar yağışı nedeniyle taşımalı eğitime bir gün ara verildi.",
+   "link": "https://www.trthaber.com/haber/turkiye/bazi-il-ve-ilcelerde-egitime-bir-gun-ara-verildi-964947.html",
+   "zaman": "2026-12-01T01:45:00+03:00",
+   "kelimeler": [
+    "ara",
+    "bazi",
+    "egiti",
+    "gun",
+    "il",
+    "ilcel",
+    "veril"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "c156f170a595"
+  },
+  "bed79370d734": {
+   "id": "bed79370d734",
+   "kaynak": "TRT Haber",
+   "baslik": "Bakan Güler, Türkiye'nin Washington Büyükelçiliği ve Askeri Ataşeliğini ziyaret etti",
+   "ozet": "Milli Savunma Bakanı Yaşar Güler, Türkiye'nin Washington Büyükelçiliği ve Askeri Ataşeliğine ziyarette bulundu.",
+   "link": "https://www.trthaber.com/haber/gundem/bakan-guler-turkiyenin-washington-buyukelciligi-ve-askeri-ataseligini-ziyaret-etti-964949.html",
+   "zaman": "2026-12-01T03:33:00+03:00",
+   "kelimeler": [
+    "asker",
+    "atase",
+    "bakan",
+    "buyuk",
+    "etti",
+    "guler",
+    "nin",
+    "turki",
+    "washi",
+    "ziyar"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "01.12 03:46:21  1 yeni haber",
   "01.12 03:31:19  2 yeni haber",
   "01.12 02:31:11  1 yeni haber",
   "01.12 02:01:23  1 yeni haber",
@@ -23230,8 +23274,7 @@
   "28.11 20:46:03  1 yeni haber",
   "28.11 20:31:09  2 yeni haber",
   "28.11 20:16:00  2 yeni haber",
-  "28.11 20:01:23  3 yeni haber",
-  "28.11 19:48:28  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): NTV · Hesaplarında 6 milyar liralık hareketlilik tespit edildi. Yasa dışı ba"
+  "28.11 20:01:23  3 yeni haber"
  ],
  "otomatik": false
 }
