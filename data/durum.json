@@ -1,32 +1,5 @@
 {
  "haberler": {
-  "b5fa394c7b24": {
-   "id": "b5fa394c7b24",
-   "kaynak": "Hürriyet",
-   "baslik": "Mustafa Sarıgül soruşturması | Özgür Özel, Veli Ağbaba, Umut Akdoğan, Burhanettin Bulut ve Gökan Zeybek için fezleke talebi",
-   "ozet": "İstanbul Cumhuriyet Başsavcılığı, Mustafa Sarıgül hakkında yürüttüğü suç örgütü soruşturmasında adı geçen Özgür Özel, Veli Ağbaba, Umut Akdoğan, Burhanettin Bulut ve Gökhan Zeybek'e ilişkin dosyayı, fezleke düzenlenmesi amacıyla Ankara Cumhuriyet Başsavcılığı'na gönderdi.",
-   "link": "https://www.hurriyet.com.tr/gundem/mustafa-sarigul-sorusturmasi-ozgur-ozel-veli-agbaba-umut-akdogan-burhanettin-bulut-ve-gokan-zeybek-icin-fezleke-talebi-43394259",
-   "zaman": "2026-11-28T13:16:00+03:00",
-   "kelimeler": [
-    "agbab",
-    "akdog",
-    "bulut",
-    "burha",
-    "fezle",
-    "gokan",
-    "musta",
-    "ozel",
-    "ozgur",
-    "sarig",
-    "sorus",
-    "taleb",
-    "umut",
-    "veli",
-    "zeybe"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "9a41dcc5f03a": {
    "id": "9a41dcc5f03a",
    "kaynak": "TRT Haber",
@@ -24305,7 +24278,10 @@
     "ustle"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "AA"
+   ]
   },
   "8068c9b52109": {
    "id": "8068c9b52109",
@@ -24397,7 +24373,10 @@
     "yarin"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "7a622d2d89e7": {
    "id": "7a622d2d89e7",
@@ -24441,9 +24420,83 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "e8cbcf3bf987"
+  },
+  "34bc6feebc93": {
+   "id": "34bc6feebc93",
+   "kaynak": "AA",
+   "baslik": "Bakan Kacır: Türkiye, dijital çağda hakikatin sesini tüm dünyaya duyurmak için bayraktarlık rolü üstlenmeye hazır",
+   "ozet": "Bakan Kacır, hakların korunduğu ve yeniliğin önünün açıldığı dijital geleceği gençlerle inşa edeceklerini belirterek, \"Türkiye, dijital çağda hakikatin sesini tüm dünyaya duyurmak için bayraktarlık rolü üstlenmeye hazırdır.\" dedi.",
+   "link": "https://www.aa.com.tr/tr/gundem/bakan-kacir-turkiye-dijital-cagda-hakikatin-sesini-tum-dunyaya-duyurmak-icin-bayraktarlik-rolu-ustlenmeye-hazir/4143711",
+   "zaman": "2026-12-01T12:13:20+03:00",
+   "kelimeler": [
+    "bakan",
+    "bayra",
+    "cagda",
+    "dijit",
+    "dunya",
+    "duyur",
+    "hakik",
+    "hazir",
+    "kacir",
+    "rolu",
+    "sesin",
+    "tum",
+    "turki",
+    "ustle"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "6f897c2a37fe"
+  },
+  "1366ab46cb14": {
+   "id": "1366ab46cb14",
+   "kaynak": "TRT Haber",
+   "baslik": "Bakan Fidan yarın NATO Dışişleri Bakanları Toplantısı'na katılacak",
+   "ozet": "Dışişleri Bakanı Hakan Fidan, yarın Brüksel'de düzenlenecek NATO Dışişleri Bakanları Toplantısı'na katılacak.",
+   "link": "https://www.trthaber.com/haber/gundem/bakan-fidan-yarin-nato-disisleri-bakanlari-toplantisina-katilacak-965020.html",
+   "zaman": "2026-12-01T13:07:00+03:00",
+   "kelimeler": [
+    "bakan",
+    "disis",
+    "fidan",
+    "katil",
+    "na",
+    "nato",
+    "topla",
+    "yarin"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "1b5a48f625e4"
+  },
+  "184fae8b7217": {
+   "id": "184fae8b7217",
+   "kaynak": "Hürriyet",
+   "baslik": "Otobüs şoförü naneli sakız çiğneyince olanlar oldu! Yolcular ölümden döndü, 50 mahalle elektriksiz kaldı",
+   "ozet": "Samsun'un Kavak ilçesinde meydana gelen kazanın arkasından ilginç bir sebep çıktı. Edinilen bilgiye göre sakız çiğnerken öksürük krizine giren yolcu otobüsü şoförü, direksiyon hâkimiyetini kaybetti.",
+   "link": "https://www.hurriyet.com.tr/gundem/otobus-soforu-naneli-sakiz-cigneyince-olanlar-oldu-yolcular-olumden-dondu-50-mahalle-elektriksiz-kaldi-43397265",
+   "zaman": "2026-12-01T13:11:07+03:00",
+   "kelimeler": [
+    "50",
+    "cigne",
+    "dondu",
+    "elekt",
+    "kaldi",
+    "mahal",
+    "nanel",
+    "olanl",
+    "olumd",
+    "otobu",
+    "sakiz",
+    "sofor",
+    "yolcu"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
   }
  },
  "kayit": [
+  "01.12 13:21:40  1 yeni haber",
   "01.12 13:15:56  8 yeni haber",
   "01.12 13:03:19  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): AA · Küresel merkez bankaları yılın son faiz kararına hazırlanıyor",
   "01.12 13:01:21  5 yeni haber",
@@ -24642,8 +24695,7 @@
   "29.11 10:15:56  4 yeni haber",
   "29.11 10:03:38  Paylaşıldı (otomatik, 4 slaytlık karusel + Reels + Facebook_reels): Hürriyet · D-100’de kaza anı kamerada: Savrulan motosikletli son anda kurtuldu",
   "29.11 10:01:48  7 yeni haber",
-  "29.11 09:46:21  1 yeni haber",
-  "29.11 09:31:40  5 yeni haber"
+  "29.11 09:46:21  1 yeni haber"
  ],
  "otomatik": false
 }
