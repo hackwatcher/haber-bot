@@ -1,68 +1,5 @@
 {
  "haberler": {
-  "144f192eab97": {
-   "id": "144f192eab97",
-   "kaynak": "NTV",
-   "baslik": "Bolu'da 10 kız çocuğu bulundu | İşte öğrencilerin mahsur kaldığı araç ve bölgedeki son durum",
-   "ozet": "Günübirlik gezi için gittikleri Bolu'da kaybolan 10 kız çocuğu ve 3 personelin aracını gün ışığında görüntülendi. Minibüsün balçığın içine girip çamura bulandığı görüldü.",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-boluda-10-kiz-cocugu-bulundu-iste-ogrencilerin-mahsur-kaldigi-arac-ve-bolgedeki-son-durum-1752999",
-   "zaman": "2026-11-28T14:48:38+03:00",
-   "kelimeler": [
-    "10",
-    "arac",
-    "bolge",
-    "bolu",
-    "bulun",
-    "cocug",
-    "durum",
-    "iste",
-    "kaldi",
-    "kiz",
-    "mahsu",
-    "ogren"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "43ee5515b6f9"
-  },
-  "a0abd7ca04b5": {
-   "id": "a0abd7ca04b5",
-   "kaynak": "NTV",
-   "baslik": "Lüks sitelerin ortasındaki 10 milyar liralık arazide tarım yapıyor",
-   "ozet": "Bursa'da bir çiftçi, değeri 10 milyar lirayı bulan arazide hayvanları için hububat üretiyor.",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-luks-sitelerin-ortasindaki-10-milyar-liralik-arazide-tarim-yapiyor-1753002",
-   "zaman": "2026-11-28T14:52:42+03:00",
-   "kelimeler": [
-    "10",
-    "arazi",
-    "liral",
-    "luks",
-    "milya",
-    "ortas",
-    "sitel",
-    "tarim",
-    "yapiy"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "d03e1d2b0f59": {
-   "id": "d03e1d2b0f59",
-   "kaynak": "NTV",
-   "baslik": "Diyarbakır'da Tahir Elçi için anma töreni",
-   "ozet": "Diyarbakır'da 11 yıl önce iki polisin şehit edildiği terör saldırısının ardından çıkan çatışmada öldürülen eski Diyarbakır Baro Başkanı Tahir Elçi için anma töreni düzenlendi.",
-   "link": "https://www.ntv.com.tr/turkiye/diyarbakirda-tahir-elci-icin-anma-toreni-1753003",
-   "zaman": "2026-11-28T14:59:42+03:00",
-   "kelimeler": [
-    "anma",
-    "diyar",
-    "elci",
-    "tahir",
-    "toren"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "daf245308abf": {
    "id": "daf245308abf",
    "kaynak": "NTV",
@@ -306,24 +243,6 @@
    ],
    "durum": "yeni",
    "oncelikli": false
-  },
-  "1b23adcc4734": {
-   "id": "1b23adcc4734",
-   "kaynak": "AA",
-   "baslik": "Uluslararası Karz Sempozyumu İstanbul'da başladı",
-   "ozet": "Karz müessesesinin teorik ve pratik boyutlarının, uluslararası akademik çalışmaların ve saha uygulamalarının ele alınacağı Uluslararası Karz Sempozyumu başladı.",
-   "link": "https://www.aa.com.tr/tr/gundem/uluslararasi-karz-sempozyumu-istanbulda-basladi/4141361",
-   "zaman": "2026-11-28T14:53:09+03:00",
-   "kelimeler": [
-    "basla",
-    "istan",
-    "karz",
-    "sempo",
-    "ulusl"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "9a401ead913e"
   },
   "d2689bcf4727": {
    "id": "d2689bcf4727",
@@ -14664,7 +14583,8 @@
    "durum": "yeni",
    "oncelikli": false,
    "diger_kaynaklar": [
-    "AA"
+    "AA",
+    "TRT Haber"
    ]
   },
   "4076c015971d": {
@@ -15331,7 +15251,10 @@
     "uyari"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "AA"
+   ]
   },
   "5ae783020c56": {
    "id": "5ae783020c56",
@@ -24527,7 +24450,8 @@
     "yeni"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "84fa1d233d0f": {
    "id": "84fa1d233d0f",
@@ -24803,7 +24727,10 @@
     "yonel"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "Hürriyet"
+   ]
   },
   "a8dae77e3a0b": {
    "id": "a8dae77e3a0b",
@@ -24847,7 +24774,10 @@
     "zirai"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "2115e3397d5f": {
    "id": "2115e3397d5f",
@@ -24915,9 +24845,355 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "150715ae42ef": {
+   "id": "150715ae42ef",
+   "kaynak": "AA",
+   "baslik": "DOSYA: Avrupa'nın Seçimi",
+   "ozet": "Küresel salgın ve savaşla geçen 5 yılın ardından Avrupa Parlamentosu seçimleri, ekonomik sıkıntılar, göç ve güvenlik kaygılarının gölgesinde yapılacak.",
+   "link": "https://www.aa.com.tr/tr/dunya/dosya-avrupanin-secimi/4143861",
+   "zaman": "2026-12-01T13:45:32+03:00",
+   "kelimeler": [
+    "avrup",
+    "dosya",
+    "nin",
+    "secim"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "ad0d91d55169"
+  },
+  "614ebb9b9039": {
+   "id": "614ebb9b9039",
+   "kaynak": "TRT Haber",
+   "baslik": "Cumhurbaşkanı Erdoğan konuşuyor",
+   "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, Adli Yargı Hakim ve Cumhuriyet Savcıları ile İdari Yargı Hakim Adayları Kura Töreni'nde konuşuyor.",
+   "link": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-konusuyor-965029.html",
+   "zaman": "2026-12-01T14:12:00+03:00",
+   "kelimeler": [
+    "cumhu",
+    "erdog",
+    "konus"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "beb9306e1dac"
+  },
+  "5dd38a4cc3d4": {
+   "id": "5dd38a4cc3d4",
+   "kaynak": "TRT Haber",
+   "baslik": "Katar: ABD ile İran arasındaki müzakere sürecini yeniden canlandırmak için çalışıyoruz",
+   "ozet": "Katar Dışişleri Bakanlığı, ABD ile İran arasındaki müzakere sürecinin yeniden canlandırılması amacıyla tüm taraflarla istişarelerin devam ettiğini bildirdi.",
+   "link": "https://www.trthaber.com/haber/dunya/katar-abd-ile-iran-arasindaki-muzakere-surecini-yeniden-canlandirmak-icin-calisiyoruz-965035.html",
+   "zaman": "2026-12-01T14:22:00+03:00",
+   "kelimeler": [
+    "abd",
+    "arasi",
+    "calis",
+    "canla",
+    "iran",
+    "katar",
+    "muzak",
+    "surec",
+    "yenid"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "d4e6fcb8f9be": {
+   "id": "d4e6fcb8f9be",
+   "kaynak": "TRT Haber",
+   "baslik": "Yeni nesil suç örgütlerine terör modeli infaz düzenlemesi yolda",
+   "ozet": "İçişleri Bakanı Mustafa Çiftçi, \"Yeni nesil suç örgütlerinin eylemlerinin münferit suçlar yerine örgütlü suç kapsamında değerlendirilebilmesi ve terör suçlarında olduğu gibi caydırıcı bir infaz rejimine tabi tutulabilmesi için kapsamlı bir yasal düzenleme üzerinde çalışıyoruz\"…",
+   "link": "https://www.trthaber.com/haber/gundem/yeni-nesil-suc-orgutlerine-teror-modeli-infaz-duzenlemesi-yolda-965034.html",
+   "zaman": "2026-12-01T14:37:00+03:00",
+   "kelimeler": [
+    "duzen",
+    "infaz",
+    "model",
+    "nesil",
+    "orgut",
+    "suc",
+    "teror",
+    "yeni",
+    "yolda"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "6f4b91772729"
+  },
+  "8eee954dafa0": {
+   "id": "8eee954dafa0",
+   "kaynak": "TRT Haber",
+   "baslik": "81 ilde sahte tıbbi ürünler operasyonu",
+   "ozet": "81 ilde sahte tıbbi ürünler ve mevzuata aykırı zirai ürünlere yönelik düzenlenen operasyonlarda; 168 kişi hakkında adli ve idari işlem yapıldı, 2 bin 549 iş yeri denetlendi.",
+   "link": "https://www.trthaber.com/haber/turkiye/81-ilde-sahte-tibbi-urunler-operasyonu-965033.html",
+   "zaman": "2026-12-01T14:39:00+03:00",
+   "kelimeler": [
+    "81",
+    "ilde",
+    "opera",
+    "sahte",
+    "tibbi",
+    "urunl"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "7d5b598a0f29"
+  },
+  "f0d99532a71e": {
+   "id": "f0d99532a71e",
+   "kaynak": "Hürriyet",
+   "baslik": "Cumhurbaşkanı Erdoğan'dan önemli açıklamalar",
+   "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, Beştepe Millet Kongre ve Kültür Merkezi'nde gerçekleşen Adli Yargı Hakim ve Cumhuriyet Savcıları ile İdari Yargı Hakim Adayları Kura Töreni'nde açıklamalarda bulunuyor.",
+   "link": "https://www.hurriyet.com.tr/gundem/cumhurbaskani-erdogandan-onemli-aciklamalar-43397347",
+   "zaman": "2026-12-01T14:44:00+03:00",
+   "kelimeler": [
+    "acikl",
+    "cumhu",
+    "dan",
+    "erdog",
+    "oneml"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "fa608107c129": {
+   "id": "fa608107c129",
+   "kaynak": "Hürriyet",
+   "baslik": "Bakan Çiftçi, yeni nesil suç örgütlerine yönelik yasal düzenleme hazırlığını duyurdu",
+   "ozet": "İçişleri Bakanı Mustafa Çiftçi, yeni nesil suç örgütlerinin eylemlerinin münferit suçlar yerine örgütlü suç kapsamında değerlendirilmesi ve terör suçlarındakine benzer caydırıcı bir infaz rejimine tabi tutulması için Adalet Bakanı Akın Gürlek ile çalışma yürüttüklerini açıkladı.",
+   "link": "https://www.hurriyet.com.tr/gundem/bakan-ciftci-yeni-nesil-suc-orgutlerine-yonelik-yasal-duzenleme-hazirligini-duyurdu-43397444",
+   "zaman": "2026-12-01T14:45:11+03:00",
+   "kelimeler": [
+    "bakan",
+    "ciftc",
+    "duyur",
+    "duzen",
+    "hazir",
+    "nesil",
+    "orgut",
+    "suc",
+    "yasal",
+    "yeni",
+    "yonel"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "2a3d34873656"
+  },
+  "0c07f117de96": {
+   "id": "0c07f117de96",
+   "kaynak": "Hürriyet",
+   "baslik": "Özgür Özel'den Yeni Parti TBMM Grup Toplantısı'nda diploma açıklaması",
+   "ozet": "Yeni Parti Genel Başkanı Özgür Özel, fon soruşturmalarına ilişkin, \"Suç örgütü diyorsunuz ilk başta. Şeması nerede? Lideri nerede? Panik içinde dosyayı kapatmaya, birilerini gizlemeye, kaçırmaya çalışıyorlar.\" dedi.",
+   "link": "https://www.hurriyet.com.tr/gundem/ozgur-ozelden-yeni-parti-tbmm-grup-toplantisinda-diploma-aciklamasi-43397441",
+   "zaman": "2026-12-01T14:45:55+03:00",
+   "kelimeler": [
+    "acikl",
+    "den",
+    "diplo",
+    "grup",
+    "nda",
+    "ozel",
+    "ozgur",
+    "parti",
+    "tbmm",
+    "topla",
+    "yeni"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "2d99fa3acf22": {
+   "id": "2d99fa3acf22",
+   "kaynak": "XHABER",
+   "baslik": "Özgür Özel: \"Yarından itibaren 'Yüzyılın Soygunu' broşürlerimizle sokakta olacağız.",
+   "ozet": "Bu broşürümüzle birlikte 81 ilde, 973 ilçede sokaktayız. Kapı kapı fon vurgununu anlatıyoruz.\"",
+   "link": "https://t.me/sahinozkan000/31034",
+   "zaman": "2026-12-01T14:47:22+03:00",
+   "tg_kanal": "sahinozkan000",
+   "tg_metin": "Özgür Özel: \"Yarından itibaren 'Yüzyılın Soygunu' broşürlerimizle sokakta olacağız.\nBu broşürümüzle birlikte 81 ilde, 973 ilçede sokaktayız.\nKapı kapı fon vurgununu anlatıyoruz.\"",
+   "tg_foto_url": "https://cdn4.telesco.pe/file/IoZ_mxtcJ3VyqQHjYxXGJvkLQdV4MIaghjPUmy7qjSkw7qkZfCKDN1wnBeF-glesTyLcXKIeYVrdD9OUKi5cBdYcPKoVGnx7iTo1DaEbTNanax66cNgBAlsSos8OyUtyugMf_z9eI-MFE9DzQmJvsy-ZyYz5I78ZbEqbVWW670ma0cOtuigiV11go5ThYIzCGC0YgabQXeWq05S6fvdrlDfM4IZ1gJ-I_c4jNDDkBjLGAHBjae47lTHHAEkcESpN2c9l9JaYuASmFMiTXAFvI-cJDfr_dDkez9hFS9YiV2oSYROhjW3wqgE0Kff-msvaUc8-0mMmqpEkgY8vjLK_tQ",
+   "tg_video_url": "https://cdn4.telesco.pe/file/a79954bb82.mp4?token=qwnlVvq7Qbp_powD_oPWGUopl71uIo2zAXZgdUr5xNXvXr_Pv6lM9_efOHFhFzbFJQfsZo50GUcdN_i3zEMzuqALP9ZbyikF12rS6XNSV7yRjd8XVBBBhe-NDwbDa-IbE1XwWumvp_aZ2fX_Td6bwuxAlsuCssIiu9hw3nM0qPHlUZ5Mlf-61I68eOyIcsR41w0K2VJoJj7izOqw0ETLgDPYySZ7ZLCi8nUMN-_yQuycaBdcHEDx7rOw6PJ0KlNP2nX53qrOVXfXqrmoyjhHJ_5asQJerB4aBSQv7Zo79f2gerL_8lRS1wgo-5vpHH78zouWpQxlPPGaE4IoL2vPuHzSXPUZ4LUkWz-NNckAuvp29ZavtnDetk8Vdfci0Xe0mdamlSnYgoIw6JMRq_-a4hmI2FrpQwkUVz11-Uck5QuWzC-w5tMqPdwXQx8FqTKlc6u2gRB0Ax-Wdo0T38sEm48g-tu5km4rRRMC640VF-hSpLe3uZo5E0LUIobSg0KG7ZX7ZX8e6aGu03gJzxWHHNKIPb92_kVwGguy-P43Fqts071B6l4qG05W21f282Jn8Sgs1tsqxU5-yPdkVjMFixFxHUEaIDPoeGa8JmwVbZH5T366va5ZVF607cQ2igqbzKlaHOWCA89KiXp-IVtvaoZwAMv098VhGl0A0BlTHRA",
+   "kelimeler": [
+    "brosu",
+    "itiba",
+    "olaca",
+    "ozel",
+    "ozgur",
+    "sokak",
+    "soygu",
+    "yarin",
+    "yuzyi"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "97dfefd61a52": {
+   "id": "97dfefd61a52",
+   "kaynak": "AA",
+   "baslik": "ABD basını: Netanyahu, bu hafta İran'a saldırmak için Trump'tan destek istedi ancak alamayınca vazgeçti",
+   "ozet": "İsrail Başbakanı Binyamin Netanyahu'nun bu hafta İran'a saldırılar planladığı ancak ABD'nin desteğini alamayınca saldırılardan vazgeçtiği bildirildi.",
+   "link": "https://www.aa.com.tr/tr/dunya/abd-basini-netanyahu-bu-hafta-irana-saldirmak-icin-trumptan-destek-istedi-ancak-alamayinca-vazgecti/4143968",
+   "zaman": "2026-12-01T14:47:57+03:00",
+   "kelimeler": [
+    "abd",
+    "alama",
+    "ancak",
+    "basin",
+    "deste",
+    "hafta",
+    "iran",
+    "isted",
+    "netan",
+    "saldi",
+    "tan",
+    "trump",
+    "vazge"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "7e35940b85c3": {
+   "id": "7e35940b85c3",
+   "kaynak": "TRT Haber",
+   "baslik": "İran: ABD'nin deniz ablukasına karşı planlarımız hazır ve yakında uygulamaya konacak",
+   "ozet": "İran Devrim Muhafızları Ordusu Deniz Kuvvetleri Siyasi İşlerden Sorumlu Başkan Yardımcısı Ali Muhammedi, ABD'nin deniz ablukasına karşı hazırlanan operasyonel planların yakın zamanda uygulamaya konulacağını, ABD'nin bölgedeki askeri ve sivil çıkarlarının hedef alınabileceğini…",
+   "link": "https://www.trthaber.com/haber/dunya/iran-abdnin-deniz-ablukasina-karsi-planlarimiz-hazir-ve-yakinda-uygulamaya-konacak-965036.html",
+   "zaman": "2026-12-01T14:53:00+03:00",
+   "kelimeler": [
+    "abd",
+    "abluk",
+    "deniz",
+    "hazir",
+    "iran",
+    "karsi",
+    "konac",
+    "nin",
+    "planl",
+    "uygul",
+    "yakin"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "44deb46d24f9": {
+   "id": "44deb46d24f9",
+   "kaynak": "AA",
+   "baslik": "JAK timi, sıfırın altında 8 derecede telesiyejde mahsur kalanları kurtarma eğitimi verdi",
+   "ozet": "Jandarma Arama Kurtarma (JAK) timi, AFAD ekiplerine telesiyejde mahsur kalanları kurtarma eğitimi verdi.",
+   "link": "https://www.aa.com.tr/tr/gundem/jak-timi-sifirin-altinda-8-derecede-telesiyejde-mahsur-kalanlari-kurtarma-egitimi-verdi/4143979",
+   "zaman": "2026-12-01T14:53:16+03:00",
+   "kelimeler": [
+    "altin",
+    "derec",
+    "egiti",
+    "jak",
+    "kalan",
+    "kurta",
+    "mahsu",
+    "sifir",
+    "teles",
+    "timi",
+    "verdi"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "0dc5373697fd": {
+   "id": "0dc5373697fd",
+   "kaynak": "AA",
+   "baslik": "Doğu Akdeniz için kuvvetli sağanak, yurdun bazı bölgeleri için kuvvetli kar uyarısı",
+   "ozet": "Doğu Akdeniz için kuvvetli sağanak, yurdun bazı bölgeleri için kuvvetli kar uyarısında bulunuldu.",
+   "link": "https://www.aa.com.tr/tr/gundem/dogu-akdeniz-icin-kuvvetli-saganak-yurdun-bazi-bolgeleri-icin-kuvvetli-kar-uyarisi/4143983",
+   "zaman": "2026-12-01T14:56:09+03:00",
+   "kelimeler": [
+    "akden",
+    "bazi",
+    "bolge",
+    "dogu",
+    "kar",
+    "kuvve",
+    "sagan",
+    "uyari",
+    "yurdu"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "fa5b18b1941d"
+  },
+  "622d85f649b2": {
+   "id": "622d85f649b2",
+   "kaynak": "XHABER",
+   "baslik": "Polis çevirmesinden kaçan bir motosiklet sürücüsü, 547.443 TL trafik cezası yedi.",
+   "ozet": "",
+   "link": "https://t.me/sahinozkan000/31035",
+   "zaman": "2026-12-01T14:58:43+03:00",
+   "tg_kanal": "sahinozkan000",
+   "tg_metin": "Polis çevirmesinden kaçan bir motosiklet sürücüsü, 547.443 TL trafik cezası yedi.",
+   "tg_foto_url": "https://cdn4.telesco.pe/file/XM50RbwSk9Dri7igUB9bwFbj9eFuc3yUj8pshFR8xbHLm-CXIsmdDQvnDHlLECJbhwGOPUpgmNJKtx8RdGacrTOZ_6DWH1KUaxrcA-KzkB5--UvL7eqwMFYBqA2SwdLcSrNj3eUaOWZaTljruE948eBvQinbZJqtdD2t9plDl1dFaoJmCFYYUggAG6gxCi1almPUkTH85YK52AZe13CD_uwNJq7ObzyQVpKeKzyV4_doTTX9a_75ogbFbnphgdpN3omeOxeYUf3u51XS_gTf4lyoIGlxuMhMDD8Dv6tvYW_2JU-SPDSe8PBWLcaZpI2L_ohzyS0YOU_Nxhaa3WgC1w",
+   "tg_video_url": "https://cdn4.telesco.pe/file/ac35efef9c.mp4?token=KycqHgjlAengOIZbNOFuOJMCLZeKoRrVM5X-ZX8Uv761IxjoS0AQ4aqUyX-vq5hdO7HQ5aI9YN5HrcASKV-yl1OPzr13YMlePLcHiYzYTUNlV0fb-y4D7pM2_NRp4DT3hWNXy0sHoZOWNgmloslb9GRin01E6C3E36RzmqrQWsYwEsyt2N96CIOM-bLZSx8f-TGI96LQtei4LVX1bzQerJ9KvJRtTzxbbxsrmX9D1-zIAxIgUu6Q8VJBIYqW6E-i4jlxq6pFfDbLZ-jj-bDe2TgmaDR_1OIXz0fTyJzY4HLneahOGU_AT9fDMyTIJkmuiv4_bHJeXW8OBXzRyVbzKQ",
+   "kelimeler": [
+    "443",
+    "547",
+    "cevir",
+    "cezas",
+    "kacan",
+    "motos",
+    "polis",
+    "suruc",
+    "tl",
+    "trafi",
+    "yedi"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "76d70c6abd85": {
+   "id": "76d70c6abd85",
+   "kaynak": "NTV",
+   "baslik": "Cumhurbaşkanı Erdoğan: Adaletin güçlü olduğu yerde devlet de güçlüdür",
+   "ozet": "Cumhurbaşkanı Erdoğan, adaletin güçlü olduğu yerde devletin de güçlü olacağına yönelik mesaj verdi. Erdoğan, \"Adaletin etkin ve eksiksiz tecellisi için çalışmaktan geri durmayacağız.\" dedi.",
+   "link": "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-adaletin-guclu-oldugu-yerde-devlet-de-gucludur-1753482",
+   "zaman": "2026-12-01T14:59:18+03:00",
+   "kelimeler": [
+    "adale",
+    "cumhu",
+    "devle",
+    "erdog",
+    "guclu",
+    "oldug",
+    "yerde"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "8c34b076fca8": {
+   "id": "8c34b076fca8",
+   "kaynak": "XHABER",
+   "baslik": "Özgür Özel'den Kemal Kılıçdaroğlu'na:",
+   "ozet": "\"Ülkenin gündemini butlanla meşgul eden, iktidara yürüyen partiye çelme çakan, iktidarla anlaşıp seçilmeden başa gelen, milletin gelecek umutlarını tüketenlere şunu söyleyelim: Majestelerinin muhalefeti, milletle birlikte yürüyüşümüze ne siz ne saraydaki efendiniz engel…",
+   "link": "https://t.me/sahinozkan000/31036",
+   "zaman": "2026-12-01T15:01:09+03:00",
+   "tg_kanal": "sahinozkan000",
+   "tg_metin": "Özgür Özel'den Kemal Kılıçdaroğlu'na:\n\"Ülkenin gündemini butlanla meşgul eden, iktidara yürüyen partiye çelme çakan, iktidarla anlaşıp seçilmeden başa gelen, milletin gelecek umutlarını tüketenlere şunu söyleyelim:\nMajestelerinin muhalefeti, milletle birlikte yürüyüşümüze ne siz ne saraydaki efendiniz engel olabilir.\"",
+   "tg_foto_url": "https://cdn4.telesco.pe/file/sve06OKMpZLsvnPvRkoDEmFJnzDmQECneUsX_ETukFn1TP3YQm7bNSYTALGPw_Sl6JWCimpLE-axau1SRZlMorcoyhQ49lLHBT7uuU0eeeQELtHIJkzWW9mGie7Fz2I3fxgLZPk5b20WE8U7VbTs3ZlpXyrb0ZloGcn5TVMsElvSjnZk--o7vALdv8THv-HPuipptgFRvC_sVKWeZcMypfHigGoX9q3ZdpdQiuW-4C3wslffaRg8QDciSIddSGZEVp1VFOrfPTa8V367_xoRNgeLvaGpBeNWb3fsmhUNHGeXbd5xMYAhwDNnyMSXaMZhhPqyVXKPCkRGoIk2uYEuNw",
+   "tg_video_url": "https://cdn4.telesco.pe/file/26049c480f.mp4?token=ozZSoYL2Iar357defBd-9zUMJbRhWUh6PBqSzCNSGfjZqTdDxKGaHJ-0fir9f5KtnSgsvL2cMIvwp7y2Y1baTnPEjAK5pXHg4OY9GyUvnJ4HIipdVRoNdNlzM026TIz5jGBUGNKNMxMoKfNgRygHGboisfzcl4HZe8krvTyxK0KV2VJ0Ge110Y2vT_d-e-L1iWkAwE7jS4LqY9SgR0J50NkUi18IaJQ9Y38Bt099Vm9qizJbTvTQdDQSWk8DUs5xW3jqWF2tP1VtZkmJ9HQyuc5n-BIbrTTcFBmR3FcqYX3tYK6cTU005uMTB8mNRKpp-2UKLE7GVT_cNQGGgWVq3QgJwg9XrLhO0xxxptPRWqNNBjZK566NkOdRH48PpWKcyZVTmVOgKlk_bC88J1bWrw3jo7A0S87ES9fpYizRkriDLsMuv3zmYc5m4ZjAhhnbs42t79TdOdfaiWkvuv2WNSMQo6_cX5nGJRIfNTcKktHD3-qUMeKCxLDzAxfnoEOmnqk2Y0x5CpNmKbLqEFPEumY3OO5GgXyLLCLZ1CDkBoLpV_B-MH7EzdFjTjqpLc8mGOCifD4b_5Cx2YNmF7xB4jMLplw1sYa3EcDQKYsXTX-1Qv2f-dv8TRijA7x5b7ocYAlKBfwrsdV9S4ZSvYxrY1icp8V8Ey-VgKY5DSJuqdQ",
+   "kelimeler": [
+    "den",
+    "kemal",
+    "kilic",
+    "na",
+    "ozel",
+    "ozgur"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "01.12 15:01:30  10 yeni haber",
   "01.12 14:48:57  Paylaşıldı (otomatik, 4 slaytlık karusel + Reels + Facebook_reels): TRT Haber · Seyir halindeki tırın damperi bir anda açıldı: Kaza anı kamerada",
   "01.12 14:46:11  6 yeni haber",
   "01.12 14:31:23  2 yeni haber",
@@ -25116,8 +25392,7 @@
   "29.11 12:01:28  9 yeni haber",
   "29.11 11:45:54  5 yeni haber",
   "29.11 11:34:04  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): AA · Palmeiras, Libertadores Kupası'nda şampiyon oldu",
-  "29.11 11:31:51  13 yeni haber",
-  "29.11 11:15:55  9 yeni haber"
+  "29.11 11:31:51  13 yeni haber"
  ],
  "otomatik": false
 }
