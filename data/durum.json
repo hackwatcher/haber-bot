@@ -1,25 +1,5 @@
 {
  "haberler": {
-  "3a1d3808440f": {
-   "id": "3a1d3808440f",
-   "kaynak": "Hürriyet",
-   "baslik": "Sanal medyada şehitlere hakaret eden şüpheli tutuklandı",
-   "ozet": "Hatay'da sanal medyada yaptığı canlı yayında Türkiye Cumhuriyeti, polis teşkilatı ve şehitlere hakaret ettiği gerekçesiyle gözaltına alınan M.U.Y., tutuklandı.",
-   "link": "https://www.hurriyet.com.tr/gundem/sanal-medyada-sehitlere-hakaret-eden-supheli-tutuklandi-43393910",
-   "zaman": "2026-11-28T08:18:11+03:00",
-   "kelimeler": [
-    "eden",
-    "hakar",
-    "medya",
-    "sanal",
-    "sehit",
-    "suphe",
-    "tutuk"
-   ],
-   "durum": "tekrar",
-   "oncelikli": true,
-   "tekrar_of": "8009e30263d3"
-  },
   "270577298b9e": {
    "id": "270577298b9e",
    "kaynak": "NTV",
@@ -23041,9 +23021,85 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "04c9298bf1df": {
+   "id": "04c9298bf1df",
+   "kaynak": "TRT Haber",
+   "baslik": "Anthropic gelişmiş veri koruma şifrelemesini kırdığını açıkladı",
+   "ozet": "Yapay zeka şirketi Anthropic, gelecekteki kuantum bilgisayarlara karşı güvenli olması için tasarlanan güçlü bir şifreleme türünü kırmanın yolunu keşfettiğini açıkladı.",
+   "link": "https://www.trthaber.com/haber/turkiye/anthropic-gelismis-veri-koruma-sifrelemesini-kirdigini-acikladi-964958.html",
+   "zaman": "2026-12-01T08:18:00+03:00",
+   "kelimeler": [
+    "anthr",
+    "gelis",
+    "kirdi",
+    "korum",
+    "sifre",
+    "veri"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "34719f14309c": {
+   "id": "34719f14309c",
+   "kaynak": "Hürriyet",
+   "baslik": "Mersin’de iskelede mahsur kalan 4 işçi kurtarıldı",
+   "ozet": "Mersin’in Erdemli ilçesinde dış cephe onarımı yaptıkları sırada elektrik arızası nedeniyle iskelede mahsur kalan 4 işçi, itfaiye ekiplerinin çalışmasıyla kurtarıldı. İşçilerin sağlık durumlarının iyi olduğu bildirildi.",
+   "link": "https://www.hurriyet.com.tr/gundem/mersinde-iskelede-mahsur-kalan-4-isci-kurtarildi-43396807",
+   "zaman": "2026-12-01T08:18:00+03:00",
+   "kelimeler": [
+    "isci",
+    "iskel",
+    "kalan",
+    "kurta",
+    "mahsu",
+    "mersi"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "507280f3471e": {
+   "id": "507280f3471e",
+   "kaynak": "TRT Haber",
+   "baslik": "Kanada'dan yapay zeka destekli siber saldırı uyarısı",
+   "ozet": "Kanada hükümeti, dijital ağlarında yapay zeka araçlarının kullanıldığı değerlendirilen yetkisiz faaliyet tespit edildiğini açıkladı. Hükümet, bazı kamu internet sitelerinin ve hizmetlerinin geçici olarak çevrim dışı kalabileceği uyarısında bulundu.",
+   "link": "https://www.trthaber.com/haber/dunya/kanadadan-yapay-zeka-destekli-siber-saldiri-uyarisi-964959.html",
+   "zaman": "2026-12-01T08:22:00+03:00",
+   "kelimeler": [
+    "dan",
+    "deste",
+    "kanad",
+    "saldi",
+    "siber",
+    "uyari",
+    "yapay",
+    "zeka"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "f05ca3706ffd": {
+   "id": "f05ca3706ffd",
+   "kaynak": "NTV",
+   "baslik": "Uyuşturucuyu kıyafetlere emdirip cezaevine sokmaya çalışanlara operasyon",
+   "ozet": "İstanbul'da kıyafetlere emdirilen uyuşturucu maddeyi cezaevlerine sokmaya çalışan şüphelilere operasyonda 14 kişi gözaltına alındı.",
+   "link": "https://www.ntv.com.tr/turkiye/uyusturucuyu-kiyafetlere-emdirip-cezaevine-sokmaya-calisanlara-operasyon-1753372",
+   "zaman": "2026-12-01T08:29:56+03:00",
+   "kelimeler": [
+    "calis",
+    "cezae",
+    "emdir",
+    "kiyaf",
+    "opera",
+    "sokma",
+    "uyust"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "01.12 08:31:19  4 yeni haber",
   "01.12 08:16:08  1 yeni haber",
   "01.12 07:46:04  1 yeni haber",
   "01.12 07:15:58  12 yeni haber",
@@ -23242,8 +23298,7 @@
   "29.11 00:01:23  3 yeni haber",
   "28.11 23:46:02  2 yeni haber",
   "28.11 23:31:18  1 yeni haber",
-  "28.11 23:16:19  3 yeni haber",
-  "28.11 23:01:13  5 yeni haber"
+  "28.11 23:16:19  3 yeni haber"
  ],
  "otomatik": false
 }
