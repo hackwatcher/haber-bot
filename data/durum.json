@@ -1,70 +1,5 @@
 {
  "haberler": {
-  "d23c9773d678": {
-   "id": "d23c9773d678",
-   "kaynak": "NTV",
-   "baslik": "İçişleri Bakanı Çiftçi: 841 kişinin 45 ülkeden iadesi sağlandı",
-   "ozet": "İçişleri Bakanı Mustafa Çiftçi, bu sene 45 ülkeden toplam 841 kişinin iadesinin sağlandığını açıkladı. Çiftçi ayrıca, 301 bin kimlik ve sürücü belgesinin yenilenme vaktinin geldiğini hatırlattı.",
-   "link": "https://www.ntv.com.tr/turkiye/icisleri-bakani-ciftci-841-kisinin-45-ulkeden-iadesi-saglandi-1753037",
-   "zaman": "2026-11-28T20:31:42+03:00",
-   "kelimeler": [
-    "45",
-    "841",
-    "bakan",
-    "ciftc",
-    "iades",
-    "icisl",
-    "kisin",
-    "sagla",
-    "ulked"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "99de93824c6b"
-  },
-  "1a153f359d68": {
-   "id": "1a153f359d68",
-   "kaynak": "AA",
-   "baslik": "Lübnan'dan İsrail'in güneydeki köylerin enkazını kaldırmasının delilleri yok edebileceği uyarısı",
-   "ozet": "Lübnan Çevre Bakanı Zeyn, İsrail'in ülkenin güneyinde yıkılan köylerin enkazını taşımasının, savaş suçlarının belgelenmesinde kullanılabilecek delilleri yok ederek gelecekteki hesap sorma ve tazminat taleplerini zayıflatabileceği uyarısında bulundu.",
-   "link": "https://www.aa.com.tr/tr/dunya/lubnandan-israilin-guneydeki-koylerin-enkazini-kaldirmasinin-delilleri-yok-edebilecegi-uyarisi/4141616",
-   "zaman": "2026-11-28T20:37:04+03:00",
-   "kelimeler": [
-    "dan",
-    "delil",
-    "edebi",
-    "enkaz",
-    "guney",
-    "in",
-    "israi",
-    "kaldi",
-    "koyle",
-    "lubna",
-    "uyari"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "fa3593f7902f": {
-   "id": "fa3593f7902f",
-   "kaynak": "Hürriyet",
-   "baslik": "Ankara'da yasadışı bahis gelirlerini aklayanlara operasyon: 20 tutuklama",
-   "ozet": "Ankara Cumhuriyet Başsavcılığı koordinesinde, yasadışı bahis suçundan elde edilen gelirleri kripto varlık alım satım platformları üzerinden aklayarak yurt dışına aktardıkları belirlenen şüphelilere yönelik düzenlenen operasyonda 20 kişi tutuklandı.",
-   "link": "https://www.hurriyet.com.tr/gundem/ankarada-yasadisi-bahis-gelirlerini-aklayanlara-operasyon-20-tutuklama-43394623",
-   "zaman": "2026-11-28T20:45:48+03:00",
-   "kelimeler": [
-    "20",
-    "aklay",
-    "ankar",
-    "bahis",
-    "gelir",
-    "opera",
-    "tutuk",
-    "yasad"
-   ],
-   "durum": "yeni",
-   "oncelikli": true
-  },
   "b4d63e795425": {
    "id": "b4d63e795425",
    "kaynak": "AA",
@@ -26241,7 +26176,8 @@
    "durum": "yeni",
    "oncelikli": false,
    "diger_kaynaklar": [
-    "AA"
+    "AA",
+    "TRT Haber"
    ]
   },
   "724fc4ef665a": {
@@ -26553,7 +26489,9 @@
    "durum": "yeni",
    "oncelikli": false,
    "diger_kaynaklar": [
-    "Sözcü"
+    "Sözcü",
+    "BBC Türkçe",
+    "AA"
    ]
   },
   "03929ed04c67": {
@@ -26595,7 +26533,10 @@
     "yunan"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "Hürriyet"
+   ]
   },
   "87bfe82a910c": {
    "id": "87bfe82a910c",
@@ -26659,9 +26600,161 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "380638e9beb7"
+  },
+  "839d4aba187d": {
+   "id": "839d4aba187d",
+   "kaynak": "TRT Haber",
+   "baslik": "ASELSAN'dan Şili'de insansız deniz sistemlerinde iş birliği",
+   "ozet": "ASELSAN ile Şili'nin devlet gemi inşa şirketi ASMAR, ortak geliştirdikleri KAUX İnsansız Su Üstü Aracı'nın USV geliştirilmesi ve üretimine yönelik işbirliği anlaşması imzaladı.",
+   "link": "https://www.trthaber.com/haber/ekonomi/aselsandan-silide-insansiz-deniz-sistemlerinde-is-birligi-965081.html",
+   "zaman": "2026-12-01T20:26:00+03:00",
+   "kelimeler": [
+    "asels",
+    "birli",
+    "dan",
+    "deniz",
+    "insan",
+    "is",
+    "sili",
+    "siste"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "61cfb77b9828"
+  },
+  "c6216a68ba1d": {
+   "id": "c6216a68ba1d",
+   "kaynak": "Hürriyet",
+   "baslik": "Eşi tarafından öldürülen Mine Tepe'nin bıçaklandığı görüntüler ortaya çıktı",
+   "ozet": "İstanbul Maltepe'de Mine Tepe'nin (44) boşanma aşamasındaki eşi A.T. (50) tarafından bıçaklanarak öldürüldüğü görüntüler ortaya çıktı. Görüntülerde, sokakta saklandığı yerden çıkan saldırganın Tepe'yi bıçakladığı görüldü.",
+   "link": "https://www.hurriyet.com.tr/gundem/esi-tarafindan-oldurulen-mine-tepenin-bicaklandigi-goruntuler-ortaya-cikti-43397842",
+   "zaman": "2026-12-01T20:27:28+03:00",
+   "kelimeler": [
+    "bicak",
+    "cikti",
+    "esi",
+    "gorun",
+    "mine",
+    "nin",
+    "oldur",
+    "ortay",
+    "taraf",
+    "tepe"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "5c125b5236d4": {
+   "id": "5c125b5236d4",
+   "kaynak": "TRT Haber",
+   "baslik": "Ankara'da resmi belgede sahtecilik soruşturmasında 11 kişi gözaltına alındı",
+   "ozet": "Ankara Cumhuriyet Başsavcılığınca resmi belgede sahtecilik ve nitelikli dolandırıcılık suçlarına yönelik yürütülen soruşturma kapsamında 11 kişi gözaltına alındı.",
+   "link": "https://www.trthaber.com/haber/turkiye/ankarada-resmi-belgede-sahtecilik-sorusturmasinda-11-kisi-gozaltina-alindi-965082.html",
+   "zaman": "2026-12-01T20:28:00+03:00",
+   "kelimeler": [
+    "11",
+    "alind",
+    "ankar",
+    "belge",
+    "gozal",
+    "kisi",
+    "resmi",
+    "sahte",
+    "sorus"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "b06ec9d991cd": {
+   "id": "b06ec9d991cd",
+   "kaynak": "Hürriyet",
+   "baslik": "Cumhurbaşkanı Yardımcısı Yılmaz: Beş F-16 uçağımız NATO Hava Polisliği Görevi'ne bugün başladı",
+   "ozet": "Cumhurbaşkanı Yardımcısı Cevdet Yılmaz, \"Müttefiklik dayanışmamız çerçevesinde, beş adet F-16 uçağımız Romanya'daki NATO Hava Polisliği Görevi'ne bugün, 1 Aralık itibarıyla başlamıştır.",
+   "link": "https://www.hurriyet.com.tr/gundem/cumhurbaskani-yardimcisi-yilmaz-bes-f-16-ucagimiz-nato-hava-polisligi-gorevine-bugun-basladi-43397845",
+   "zaman": "2026-12-01T20:32:09+03:00",
+   "kelimeler": [
+    "16",
+    "basla",
+    "bes",
+    "bugun",
+    "cumhu",
+    "gorev",
+    "hava",
+    "nato",
+    "polis",
+    "ucagi",
+    "yardi",
+    "yilma"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "20658d41ce6f": {
+   "id": "20658d41ce6f",
+   "kaynak": "BBC Türkçe",
+   "baslik": "Michael Caine 93 yaşında hayatını kaybetti",
+   "ozet": "The Italian Job, Alfie ve Batman dahil olmak üzere 100'den fazla filmde rol alan İngiliz aktör Michael Caine 93 yaşında hayatını kaybetti.",
+   "link": "https://www.bbc.com/turkce/articles/c6n83exgmxmlo",
+   "zaman": "2026-12-01T20:34:32+03:00",
+   "kelimeler": [
+    "93",
+    "caine",
+    "hayat",
+    "kaybe",
+    "micha",
+    "yasin"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "06aad34de1b7"
+  },
+  "0adf9a0e2a54": {
+   "id": "0adf9a0e2a54",
+   "kaynak": "Hürriyet",
+   "baslik": "Bakan Çiftçi'den Yunanistan'a 'siyah maskeliler' uyarısı: Artış trendi görmekteyiz",
+   "ozet": "İçişleri Bakanı Mustafa Çiftçi, Yunanistan Göç ve İltica Bakanı Thanos Plevris ile görüşmesinde, \"Son dönemde siyah maskeli şahıslar tarafından kara sınırımızda gerçekleştirilen geri itmelerde bir artış trendi görmekteyiz.",
+   "link": "https://www.hurriyet.com.tr/gundem/bakan-ciftciden-yunanistana-siyah-maskeliler-uyarisi-artis-trendi-gormekteyiz-43397848",
+   "zaman": "2026-12-01T20:35:00+03:00",
+   "kelimeler": [
+    "artis",
+    "bakan",
+    "ciftc",
+    "den",
+    "gorme",
+    "maske",
+    "siyah",
+    "trend",
+    "uyari",
+    "yunan"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "062352100d74"
+  },
+  "f555e2d55d43": {
+   "id": "f555e2d55d43",
+   "kaynak": "AA",
+   "baslik": "İngiliz oyuncu Michael Caine 93 yaşında hayatını kaybetti",
+   "ozet": "\"Batman\" serisi, \"Yıldızlararası\" ve \"Prestij\" gibi filmlerdeki rolleriyle bilinen Oscar ödüllü İngiliz oyuncu Michael Caine'in 93 yaşında hayatını kaybettiği bildirildi.",
+   "link": "https://www.aa.com.tr/tr/kultur/ingiliz-oyuncu-michael-caine-93-yasinda-hayatini-kaybetti/4144483",
+   "zaman": "2026-12-01T20:42:18+03:00",
+   "kelimeler": [
+    "93",
+    "caine",
+    "hayat",
+    "ingil",
+    "kaybe",
+    "micha",
+    "oyunc",
+    "yasin"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "06aad34de1b7"
   }
  },
  "kayit": [
+  "01.12 20:45:59  3 yeni haber",
   "01.12 20:31:18  3 yeni haber",
   "01.12 20:16:02  1 yeni haber",
   "01.12 20:01:48  3 yeni haber",
@@ -26860,8 +26953,7 @@
   "29.11 16:45:57  2 yeni haber",
   "29.11 16:31:10  2 yeni haber",
   "29.11 16:15:57  3 yeni haber",
-  "29.11 16:01:18  3 yeni haber",
-  "29.11 15:45:59  6 yeni haber"
+  "29.11 16:01:18  3 yeni haber"
  ],
  "otomatik": false
 }
