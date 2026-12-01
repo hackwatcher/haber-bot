@@ -1,44 +1,5 @@
 {
  "haberler": {
-  "9ee0124d62b8": {
-   "id": "9ee0124d62b8",
-   "kaynak": "NTV",
-   "baslik": "Ankara-Atina hattında önemli görüşme. Yunanistan Cumhurbaşkanı Türkiye'de",
-   "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, Yunanistan Cumhurbaşkanı Konstantinos Tasulas ile bir araya geldi.",
-   "link": "https://www.ntv.com.tr/turkiye/ankara-atina-hattinda-onemli-gorusme-yunanistan-cumhurbaskani-turkiyede-1752947",
-   "zaman": "2026-11-28T17:13:29+03:00",
-   "kelimeler": [
-    "ankar",
-    "atina",
-    "cumhu",
-    "gorus",
-    "hatti",
-    "oneml",
-    "turki",
-    "yunan"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "bb01a1195dd9"
-  },
-  "b1a24298062b": {
-   "id": "b1a24298062b",
-   "kaynak": "TRT Haber",
-   "baslik": "Cumhurbaşkanı Erdoğan, Yunanistan Cumhurbaşkanı Tasulas görüşüyor",
-   "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, Cumhurbaşkanlığı Dolmabahçe Ofisi'nde Yunanistan Cumhurbaşkanı Konstantinos Tasulas ile görüşüyor.",
-   "link": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-yunanistan-cumhurbaskani-tasulas-gorusuyor-964751.html",
-   "zaman": "2026-11-28T17:10:00+03:00",
-   "kelimeler": [
-    "cumhu",
-    "erdog",
-    "gorus",
-    "tasul",
-    "yunan"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "bb01a1195dd9"
-  },
   "064405de9e33": {
    "id": "064405de9e33",
    "kaynak": "Hürriyet",
@@ -57,25 +18,6 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "bb01a1195dd9"
-  },
-  "19c6a40f3b76": {
-   "id": "19c6a40f3b76",
-   "kaynak": "AA",
-   "baslik": "60 saniyede bugün (28 Kasım 2026)",
-   "ozet": "Türkiye ve dünya gündeminin 60 saniyelik özeti. AJet'in katkılarıyla...",
-   "link": "https://www.aa.com.tr/tr/gundem/60-saniyede-bugun-28-kasim-2026/4141462",
-   "zaman": "2026-11-28T17:07:49+03:00",
-   "kelimeler": [
-    "2026",
-    "28",
-    "60",
-    "bugun",
-    "kasim",
-    "saniy"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": []
   },
   "fb1d561ae900": {
    "id": "fb1d561ae900",
@@ -163,25 +105,6 @@
    "durum": "tekrar",
    "oncelikli": true,
    "tekrar_of": "696503b42001"
-  },
-  "a0977dc6ba24": {
-   "id": "a0977dc6ba24",
-   "kaynak": "TRT Haber",
-   "baslik": "Cumhurbaşkanı Erdoğan, Yunanistan Cumhurbaşkanı Tasulasi ile bir araya geldi",
-   "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, Cumhurbaşkanlığı Dolmabahçe Ofisi'nde Yunanistan Cumhurbaşkanı Konstantinos Tasulas ile bir araya geldi.",
-   "link": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-yunanistan-cumhurbaskani-tasulasi-ile-bir-araya-geldi-964751.html",
-   "zaman": "2026-11-28T17:10:00+03:00",
-   "kelimeler": [
-    "araya",
-    "cumhu",
-    "erdog",
-    "geldi",
-    "tasul",
-    "yunan"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "bb01a1195dd9"
   },
   "347167603ea3": {
    "id": "347167603ea3",
@@ -358,28 +281,6 @@
     "trump",
     "uygul",
     "yanit"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "e31882b9e999": {
-   "id": "e31882b9e999",
-   "kaynak": "AA",
-   "baslik": "12. Dünya Helal Zirvesi ve Helal Expo Uluslararası Ticaret Fuarı sona erdi",
-   "ozet": "Helal ekosistemini global ölçekte bir araya getiren ve bu anlamda dünyanın önemli organizasyonları arasında yer alan Dünya Helal Zirvesi ve Helal Expo Uluslararası Ticaret Fuarı sona erdi.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/12-dunya-helal-zirvesi-ve-helal-expo-uluslararasi-ticaret-fuari-sona-erdi/4141454",
-   "zaman": "2026-11-28T17:04:24+03:00",
-   "kelimeler": [
-    "12",
-    "dunya",
-    "erdi",
-    "expo",
-    "fuari",
-    "helal",
-    "sona",
-    "ticar",
-    "ulusl",
-    "zirve"
    ],
    "durum": "yeni",
    "oncelikli": false
@@ -25620,7 +25521,8 @@
     "zeka"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "73b46b32415d": {
    "id": "73b46b32415d",
@@ -26197,9 +26099,110 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "fad83133ff8c": {
+   "id": "fad83133ff8c",
+   "kaynak": "TRT Haber",
+   "baslik": "İletişim Başkanı Duran: Veri egemenliği, milli egemenliğimizin ayrılmaz bir parçası",
+   "ozet": "İletişim Başkanı Burhanettin Duran, veri egemenliğinin milli egemenliğin ayrılmaz bir parçası olduğunu vurguladı.",
+   "link": "https://www.trthaber.com/haber/gundem/iletisim-baskani-duran-veri-egemenligi-milli-egemenligimizin-ayrilmaz-bir-parcasi-965061.html",
+   "zaman": "2026-12-01T16:03:00+03:00",
+   "kelimeler": [
+    "ayril",
+    "baska",
+    "duran",
+    "egeme",
+    "ileti",
+    "milli",
+    "parca",
+    "veri"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "80e10e90cf12": {
+   "id": "80e10e90cf12",
+   "kaynak": "TRT Haber",
+   "baslik": "Altın günü artışla kapattı",
+   "ozet": "Borsa İstanbul Kıymetli Madenler ve Kıymetli Taşlar Piyasası'nda KMKTP standart altının kilogram fiyatı, günün sonunda 6 milyon 87 bin liraya çıktı.",
+   "link": "https://www.trthaber.com/haber/ekonomi/altin-gunu-artisla-kapatti-965066.html",
+   "zaman": "2026-12-01T16:55:00+03:00",
+   "kelimeler": [
+    "altin",
+    "artis",
+    "gunu",
+    "kapat"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "5ef61299c7d7": {
+   "id": "5ef61299c7d7",
+   "kaynak": "AA",
+   "baslik": "İletişim Başkanlığınca \"Yapay Zeka ve İletişim Forumu\" düzenlendi",
+   "ozet": "Cumhurbaşkanlığı İletişim Başkanlığınca \"Yapay Zeka ve İletişim Forumu\" düzenlendi.",
+   "link": "https://www.aa.com.tr/tr/gundem/iletisim-baskanliginca-yapay-zeka-ve-iletisim-forumu-duzenlendi/4144210",
+   "zaman": "2026-12-01T16:57:32+03:00",
+   "kelimeler": [
+    "baska",
+    "duzen",
+    "forum",
+    "ileti",
+    "yapay",
+    "zeka"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "98e6c3441d36"
+  },
+  "d38ef1d08d99": {
+   "id": "d38ef1d08d99",
+   "kaynak": "AA",
+   "baslik": "Arap Koalisyonu: Suudi Arabistan'ın doğu bölgesinde 5 İHA imha edildi",
+   "ozet": "Yemen'de uluslararası alanda tanınan hükümeti destekleyen Suudi Arabistan öncülüğündeki Arap Koalisyonu, Suudi Arabistan'ın doğu bölgesini hedef alan 5 insansız hava aracının (İHA) hava savunma sistemlerince engellenerek imha edildiğini duyurdu.",
+   "link": "https://www.aa.com.tr/tr/dunya/arap-koalisyonu-suudi-arabistanin-dogu-bolgesinde-5-iha-imha-edildi/4144217",
+   "zaman": "2026-12-01T17:05:43+03:00",
+   "kelimeler": [
+    "arabi",
+    "arap",
+    "bolge",
+    "dogu",
+    "edild",
+    "iha",
+    "imha",
+    "in",
+    "koali",
+    "suudi"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "d960ea060947"
+  },
+  "920a59bb8dee": {
+   "id": "920a59bb8dee",
+   "kaynak": "AA",
+   "baslik": "İspanya'da seçimleri kazanan Halk Partisinin lideri Feijoo \"istikrarlı bir hükümet\" vadetti",
+   "ozet": "İspanya'da 29 Kasım'da yapılan erken genel seçimlerden birinci parti çıkan sağ görüşlü Halk Partisi'nin (PP) lideri Alberto Nunez Feijoo, \"istikrarlı bir hükümet kuracağını\" söyledi.",
+   "link": "https://www.aa.com.tr/tr/dunya/ispanyada-secimleri-kazanan-halk-partisinin-lideri-feijoo-istikrarli-bir-hukumet-vadetti/4144222",
+   "zaman": "2026-12-01T17:08:35+03:00",
+   "kelimeler": [
+    "feijo",
+    "halk",
+    "hukum",
+    "ispan",
+    "istik",
+    "kazan",
+    "lider",
+    "parti",
+    "secim",
+    "vadet"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
   }
  },
  "kayit": [
+  "01.12 17:16:12  3 yeni haber",
   "01.12 17:01:24  5 yeni haber",
   "01.12 16:51:17  Paylaşıldı (otomatik, tek kart + Reels + Facebook_reels): Hürriyet · Girne’deki gemi faciasından aylar sonra mezar açıldı: Aile kimlik karm",
   "01.12 16:49:53  7 yeni haber",
@@ -26398,8 +26401,7 @@
   "29.11 14:01:20  6 yeni haber",
   "29.11 13:45:56  5 yeni haber",
   "29.11 13:31:08  5 yeni haber",
-  "29.11 13:16:00  3 yeni haber",
-  "29.11 13:01:25  1 yeni haber"
+  "29.11 13:16:00  3 yeni haber"
  ],
  "otomatik": false
 }
