@@ -1,25 +1,5 @@
 {
  "haberler": {
-  "2d5fdb0d5df0": {
-   "id": "2d5fdb0d5df0",
-   "kaynak": "NTV",
-   "baslik": "Bolu'da kaybolan 10 kız çocuğu ve 3 personel bulundu",
-   "ozet": "Bolu'nun Yedigöller mevkiisinde kaybolan 10 kız çocuğu ve 3 görevli bulundu. Durumlarının iyi olduğu açıklandı.",
-   "link": "https://www.ntv.com.tr/turkiye/boluda-kaybolan-10-kiz-cocugu-ve-3-personel-bulundu-1752910",
-   "zaman": "2026-11-28T03:00:57+03:00",
-   "kelimeler": [
-    "10",
-    "bolu",
-    "bulun",
-    "cocug",
-    "kaybo",
-    "kiz",
-    "perso"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "43ee5515b6f9"
-  },
   "3e526c75f79b": {
    "id": "3e526c75f79b",
    "kaynak": "Sözcü",
@@ -17265,7 +17245,10 @@
     "yagis"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "NTV"
+   ]
   },
   "96855800c5dd": {
    "id": "96855800c5dd",
@@ -23001,6 +22984,43 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "3c746ad79189": {
+   "id": "3c746ad79189",
+   "kaynak": "AA",
+   "baslik": "Husiler: Suudi Arabistan'ın saldırılarında 6 kişi yaşamını yitirdi",
+   "ozet": "Yemen'deki İran destekli Husiler, Suudi Arabistan'ın Yemen'in çeşitli bölgelerine düzenlediği saldırılarda, aralarında çocukların da bulunduğu 6 kişinin hayatını kaybettiğini duyurdu.",
+   "link": "https://www.aa.com.tr/tr/dunya/husiler-suudi-arabistanin-saldirilarinda-6-kisi-yasamini-yitirdi/4143272",
+   "zaman": "2026-11-30T22:24:32+03:00",
+   "kelimeler": [
+    "arabi",
+    "husil",
+    "in",
+    "kisi",
+    "saldi",
+    "suudi",
+    "yasam",
+    "yitir"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "d960ea060947"
+  },
+  "f580cc178804": {
+   "id": "f580cc178804",
+   "kaynak": "NTV",
+   "baslik": "Soğuk hava ne kadar sürecek?",
+   "ozet": "Soğuk ve yağışlı hava yurdun büyük bölümünde etkisini sürdürüyor. İstanbul'da rüzgarın etkisiyle sıcaklık iki gün daha 0 derece hissedilecek. Ayrıca, 8-10 dereceyi bulan ani değişimler bekleniyor.",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-soguk-ve-yagisli-hava-surecek-istanbulda-iki-gun-daha-0-derece-hissedilecek-1753352",
+   "zaman": "2026-12-01T02:47:51+03:00",
+   "kelimeler": [
+    "hava",
+    "soguk",
+    "surec"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "48f5a3f3a5ee"
   }
  },
  "kayit": [
