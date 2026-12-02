@@ -1,44 +1,5 @@
 {
  "haberler": {
-  "56fe0e081c99": {
-   "id": "56fe0e081c99",
-   "kaynak": "Hürriyet",
-   "baslik": "Dükkanını kapatıp evine çıktı, apartman merdivenlerinde ölü bulundu",
-   "ozet": "Eskişehir'de iş yerini kapattıktan sonra evine gitmek üzere ayrılan 39 yaşındaki kokoreç işletmecisi, apartman merdivenlerinde ölü bulundu.",
-   "link": "https://www.hurriyet.com.tr/gundem/dukkanini-kapatip-evine-cikti-apartman-merdivenlerinde-olu-bulundu-43395343",
-   "zaman": "2026-11-29T17:06:00+03:00",
-   "kelimeler": [
-    "apart",
-    "bulun",
-    "cikti",
-    "dukka",
-    "evine",
-    "kapat",
-    "merdi",
-    "olu"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "76f61e50a996": {
-   "id": "76f61e50a996",
-   "kaynak": "AA",
-   "baslik": "Rize'de çay bahçesine insansız hava aracı düştü",
-   "ozet": "Rize'nin Çayeli ilçesindeki bir çay bahçesine insansız hava aracı düştü.",
-   "link": "https://www.aa.com.tr/tr/gundem/rizede-cay-bahcesine-insansiz-hava-araci-dustu/4142135",
-   "zaman": "2026-11-29T17:13:44+03:00",
-   "kelimeler": [
-    "araci",
-    "bahce",
-    "cay",
-    "dustu",
-    "hava",
-    "insan",
-    "rize"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "d0ef39843f51": {
    "id": "d0ef39843f51",
    "kaynak": "XHABER",
@@ -210,29 +171,6 @@
     "ogren",
     "oldur",
     "sihir"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "ffa3b02d59a8": {
-   "id": "ffa3b02d59a8",
-   "kaynak": "AA",
-   "baslik": "TRT ortak yapımı \"Nils ve Uçan Kaz Bulutların Ötesinde\" filminin galası yapıldı",
-   "ozet": "TRT ortak yapımı animasyon sinema filmi \"Nils ve Uçan Kaz Bulutların Ötesinde\"nin galası Biletinial Torun Center Sinemaları'nda gerçekleştirildi.",
-   "link": "https://www.aa.com.tr/tr/kultur/trt-ortak-yapimi-nils-ve-ucan-kaz-bulutlarin-otesinde-filminin-galasi-yapildi/4142134",
-   "zaman": "2026-11-29T17:12:04+03:00",
-   "kelimeler": [
-    "bulut",
-    "filmi",
-    "galas",
-    "kaz",
-    "nils",
-    "ortak",
-    "otesi",
-    "trt",
-    "ucan",
-    "yapil",
-    "yapim"
    ],
    "durum": "yeni",
    "oncelikli": false
@@ -30085,11 +30023,20 @@
     "suphe",
     "tutuk"
    ],
-   "durum": "yeni",
+   "durum": "paylasildi",
    "oncelikli": true,
    "diger_kaynaklar": [
     "Hürriyet"
-   ]
+   ],
+   "paylasildi": "2026-12-02T17:18:32.931908+03:00",
+   "ig_id": "17915101710558632",
+   "reels_id": "17965425977998124",
+   "story_id": null,
+   "yorum_id": null,
+   "fb_id": null,
+   "fb_reels_id": "2064466051607679",
+   "slayt": 6,
+   "kanca": "YILLAR SONRA AYDINLANDI"
   },
   "0202545f7072": {
    "id": "0202545f7072",
@@ -30872,7 +30819,10 @@
     "vezir"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "AA"
+   ]
   },
   "39120cc3640b": {
    "id": "39120cc3640b",
@@ -31429,9 +31379,242 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "2011cba99c28": {
+   "id": "2011cba99c28",
+   "kaynak": "AA",
+   "baslik": "60 saniyede ekonomide bugün (02 Aralık 2026)",
+   "ozet": "Bir bakışta ekonomide günün gelişmeleri. Halkbank'ın katkılarıyla…",
+   "link": "https://www.aa.com.tr/tr/ekonomi/60-saniyede-ekonomide-bugun-02-aralik-2026/4145469",
+   "zaman": "2026-12-02T15:38:37+03:00",
+   "kelimeler": [
+    "02",
+    "2026",
+    "60",
+    "arali",
+    "bugun",
+    "ekono",
+    "saniy"
+   ],
+   "durum": "yeni",
+   "oncelikli": false,
+   "diger_kaynaklar": []
+  },
+  "ede871278181": {
+   "id": "ede871278181",
+   "kaynak": "AA",
+   "baslik": "Bakan Memişoğlu: Ülkemizde satılan ilaçların kutu bazında yüzde 92'sini yurt içinde üretiyoruz",
+   "ozet": "Sağlık Bakanı Kemal Memişoğlu, \"Bugün ülkemizde satılan ilaçların kutu bazında yüzde 92'sini yurt içinde üretiyor, 185 ülkeye ilaç ihraç ediyoruz. Hedefimiz, etken maddeden aşılara kadar araştırma ve üretim gücümüzü büyütmektir.\" dedi.",
+   "link": "https://www.aa.com.tr/tr/gundem/bakan-memisoglu-ulkemizde-satilan-ilaclarin-kutu-bazinda-yuzde-92sini-yurt-icinde-uretiyoruz/4145470",
+   "zaman": "2026-12-02T15:38:38+03:00",
+   "kelimeler": [
+    "92",
+    "bakan",
+    "bazin",
+    "icind",
+    "ilacl",
+    "kutu",
+    "memis",
+    "satil",
+    "sini",
+    "ulkem",
+    "ureti",
+    "yurt",
+    "yuzde"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "743cbb2a831f": {
+   "id": "743cbb2a831f",
+   "kaynak": "AA",
+   "baslik": "60 saniyede bugün (02 Aralık 2026)",
+   "ozet": "Türkiye ve dünya gündeminin 60 saniyelik özeti. AJet'in katkılarıyla...",
+   "link": "https://www.aa.com.tr/tr/gundem/60-saniyede-bugun-02-aralik-2026/4145475",
+   "zaman": "2026-12-02T15:40:04+03:00",
+   "kelimeler": [
+    "02",
+    "2026",
+    "60",
+    "arali",
+    "bugun",
+    "saniy"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "2011cba99c28"
+  },
+  "66b511465e32": {
+   "id": "66b511465e32",
+   "kaynak": "AA",
+   "baslik": "İslam İktisadı ve Finansı Zirvesi'nde \"modern finansta borç\" konuşuldu",
+   "ozet": "Anadolu Ajansının (AA) Global İletişim Ortağı olduğu, İLKE Vakfı bünyesinde faaliyet gösteren İslam İktisadı Araştırma Merkezi (İKAM) ve İbn Haldun Üniversitesi (İHÜ) tarafından gerçekleştirilen 14. İslam İktisadı ve Finansı Zirvesi devam ediyor.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/islam-iktisadi-ve-finansi-zirvesinde-modern-finansta-borc-konusuldu/4145537",
+   "zaman": "2026-12-02T16:16:26+03:00",
+   "kelimeler": [
+    "borc",
+    "finan",
+    "iktis",
+    "islam",
+    "konus",
+    "moder",
+    "nde",
+    "zirve"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "3ab08f57c059"
+  },
+  "9617ac311d16": {
+   "id": "9617ac311d16",
+   "kaynak": "AA",
+   "baslik": "Türk STK'lerden Gazze'de eğitim seferberliği",
+   "ozet": "İsrail'in saldırıları nedeniyle eğitim kurumlarının yüzde 91'inin kullanılamaz hale geldiği ve yüz binlerce çocuğun düzenli eğitimden mahrum kaldığı Gazze'de Türk sivil toplum kuruluşları (STK) eğitim seferberliği başlattı.",
+   "link": "https://www.aa.com.tr/tr/gundem/turk-stklerden-gazzede-egitim-seferberligi/4145541",
+   "zaman": "2026-12-02T16:18:12+03:00",
+   "kelimeler": [
+    "egiti",
+    "gazze",
+    "lerde",
+    "sefer",
+    "stk",
+    "turk"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "7484fa894ac3": {
+   "id": "7484fa894ac3",
+   "kaynak": "AA",
+   "baslik": "NADMEX Afet Yönetimi Fuarı ve Zirvesi İstanbul'da başladı",
+   "ozet": "İstanbul'da \"Hayat Değerlidir\" sloganıyla üçüncü kez düzenlenen NADMEX Afet Yönetimi Fuarı ve Zirvesi başladı.",
+   "link": "https://www.aa.com.tr/tr/gundem/nadmex-afet-yonetimi-fuari-ve-zirvesi-istanbulda-basladi-/4145547",
+   "zaman": "2026-12-02T16:20:17+03:00",
+   "kelimeler": [
+    "afet",
+    "basla",
+    "fuari",
+    "istan",
+    "nadme",
+    "yonet",
+    "zirve"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "5f43bc57a067": {
+   "id": "5f43bc57a067",
+   "kaynak": "AA",
+   "baslik": "Malatya'da 16 kişinin öldüğü Sabır Apartmanı'nın yıkılmasına ilişkin davada karar çıktı",
+   "ozet": "Malatya'da 6 Şubat 2023 depremlerinde 16 kişinin öldüğü, 12 kişinin yaralandığı Sabır Apartmanı'nın yıkılmasına ilişkin davada 1 sanık 10 yıl, 3 sanık 7 yıl 6'şar ay hapis cezasına çarptırıldı.",
+   "link": "https://www.aa.com.tr/tr/gundem/malatyada-16-kisinin-oldugu-sabir-apartmaninin-yikilmasina-iliskin-davada-karar-cikti/4145613",
+   "zaman": "2026-12-02T17:03:53+03:00",
+   "kelimeler": [
+    "16",
+    "apart",
+    "cikti",
+    "davad",
+    "ilisk",
+    "karar",
+    "kisin",
+    "malat",
+    "nin",
+    "oldug",
+    "sabir",
+    "yikil"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
+  },
+  "ea53eae4d091": {
+   "id": "ea53eae4d091",
+   "kaynak": "TRT Haber",
+   "baslik": "İngiltere Deniz Ticaret Operasyonları: Hürmüz Boğazı'nda bir LNG tankeri vuruldu",
+   "ozet": "İngiltere Deniz Ticaret Operasyonları UKMTO, Hürmüz Boğazı'nda bir LNG tankerinin kaynağı belirsiz bir mühimmatla vurulduğunu bildirdi.",
+   "link": "https://www.trthaber.com/haber/dunya/ingiltere-deniz-ticaret-operasyonlari-hurmuz-bogazinda-bir-lng-tankeri-vuruldu-965227.html",
+   "zaman": "2026-12-02T17:04:00+03:00",
+   "kelimeler": [
+    "bogaz",
+    "deniz",
+    "hurmu",
+    "ingil",
+    "lng",
+    "nda",
+    "opera",
+    "tanke",
+    "ticar",
+    "vurul"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "99bcca87ed40": {
+   "id": "99bcca87ed40",
+   "kaynak": "AA",
+   "baslik": "Ziraat Türkiye Kupası 4. eleme turuna 12 maçla devam edildi",
+   "ozet": "Futbolda Ziraat Türkiye Kupası 4. eleme turuna 12 karşılaşmayla devam edildi.",
+   "link": "https://www.aa.com.tr/tr/spor/ziraat-turkiye-kupasi-4-eleme-turuna-12-macla-devam-edildi/4145617",
+   "zaman": "2026-12-02T17:05:58+03:00",
+   "kelimeler": [
+    "12",
+    "devam",
+    "edild",
+    "eleme",
+    "kupas",
+    "macla",
+    "turki",
+    "turun",
+    "ziraa"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "2c33cc8c11e5": {
+   "id": "2c33cc8c11e5",
+   "kaynak": "AA",
+   "baslik": "İçişleri Bakanı Çiftçi'den Nourtani ailesine ilişkin açıklama",
+   "ozet": "İçişleri Bakanı Çiftçi, Zonguldak'ta ruhsatsız maden ocağında çalışan ve cesedi 10 Kasım 2023'te ormanlık alanda yanmış halde bulunan Afganistan uyruklu Vezir Muhammed Nourtani'nin eşi ile dört çocuğunun durumunun yakından takip edildiğini bildirdi.",
+   "link": "https://www.aa.com.tr/tr/gundem/icisleri-bakani-ciftciden-nourtani-ailesine-iliskin-aciklama/4145618",
+   "zaman": "2026-12-02T17:07:15+03:00",
+   "kelimeler": [
+    "acikl",
+    "ailes",
+    "bakan",
+    "ciftc",
+    "den",
+    "icisl",
+    "ilisk",
+    "nourt"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "f0eb289aeb7d"
+  },
+  "4bd4a8dcc43c": {
+   "id": "4bd4a8dcc43c",
+   "kaynak": "Hürriyet",
+   "baslik": "TIR’ın altında kalan yaya hayatını kaybetti, sürücü kaçtı",
+   "ozet": "Kocaeli, Gebze’de meydana gelen kazada yolun karşısına geçmeye çalışan bir yaya, TIR’ın çarpması sonucu hayatını kaybetti. Olay yerinden uzaklaşan sürücü, güvenlik ve kamera incelemelerinin ardından polis tarafından yakalandı.",
+   "link": "https://www.hurriyet.com.tr/gundem/tirin-altinda-kalan-yaya-hayatini-kaybetti-surucu-kacti-43398951",
+   "zaman": "2026-12-02T17:10:50+03:00",
+   "kelimeler": [
+    "altin",
+    "hayat",
+    "in",
+    "kacti",
+    "kalan",
+    "kaybe",
+    "suruc",
+    "tir",
+    "yaya"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
   }
  },
  "kayit": [
+  "02.12 17:18:32  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): TRT Haber · Bakan Gürlek: 6 faili meçhul dosyada 15 şüpheli tutuklandı",
+  "02.12 17:16:02  8 yeni haber",
   "02.12 17:01:29  8 yeni haber",
   "02.12 16:45:56  5 yeni haber",
   "02.12 16:31:06  4 yeni haber",
@@ -31629,9 +31812,7 @@
   "30.11 13:15:58  3 yeni haber",
   "30.11 13:01:29  4 yeni haber",
   "30.11 12:46:15  8 yeni haber",
-  "30.11 12:33:45  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): Hürriyet · Kaygan yol can aldı: Bariyerlere çarpan otomobilde 2 kişi yaşamını yit",
-  "30.11 12:31:12  6 yeni haber",
-  "30.11 12:16:09  4 yeni haber"
+  "30.11 12:33:45  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): Hürriyet · Kaygan yol can aldı: Bariyerlere çarpan otomobilde 2 kişi yaşamını yit"
  ],
  "otomatik": false
 }
