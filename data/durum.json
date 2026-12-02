@@ -13911,7 +13911,8 @@
     "ucunc"
    ],
    "durum": "engelli",
-   "oncelikli": true
+   "oncelikli": true,
+   "diger_kaynaklar": []
   },
   "49b23ba793d5": {
    "id": "49b23ba793d5",
@@ -17576,7 +17577,8 @@
     "sucla"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "e51a60a49a5e": {
    "id": "e51a60a49a5e",
@@ -18761,7 +18763,8 @@
     "sefer"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "f1ad7438e3e3": {
    "id": "f1ad7438e3e3",
@@ -28843,7 +28846,8 @@
    "durum": "yeni",
    "oncelikli": false,
    "diger_kaynaklar": [
-    "NTV"
+    "NTV",
+    "BBC Türkçe"
    ]
   },
   "290f3f69fdc2": {
@@ -31610,9 +31614,132 @@
    ],
    "durum": "yeni",
    "oncelikli": true
+  },
+  "85ba8b1d8e11": {
+   "id": "85ba8b1d8e11",
+   "kaynak": "AA",
+   "baslik": "Sarıkamış Kayak Merkezi'nde sezon 4 Aralık'ta açılıyor",
+   "ozet": "Türkiye'nin önemli kış turizm merkezlerinden Kars'taki Sarıkamış Kayak Merkezi'nde, yoğun kar yağışının ardından kayak sezonu 4 Aralık Cuma günü başlayacak.",
+   "link": "https://www.aa.com.tr/tr/gundem/sarikamis-kayak-merkezinde-sezon-4-aralikta-aciliyor/4145554",
+   "zaman": "2026-12-02T16:23:47+03:00",
+   "kelimeler": [
+    "acili",
+    "arali",
+    "kayak",
+    "merke",
+    "nde",
+    "sarik",
+    "sezon",
+    "ta"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "7fbef3df0fd7": {
+   "id": "7fbef3df0fd7",
+   "kaynak": "BBC Türkçe",
+   "baslik": "İmamoğlu'nun yeni diploması: Eğitim mevzuatı ve adaylık sürecinde hukuki durum ne?",
+   "ozet": "Ekrem İmamoğlu'nun Belçika'daki Vrije Universiteit Brussel'den aldığı açıklanan diploma, YÖK'ün denklik kriterlerini ve cumhurbaşkanı adaylığı için aranan yükseköğrenim şartını yeniden gündeme getirdi.",
+   "link": "https://www.bbc.com/turkce/articles/c9j3k8873jrno",
+   "zaman": "2026-12-02T17:06:46+03:00",
+   "kelimeler": [
+    "adayl",
+    "diplo",
+    "durum",
+    "egiti",
+    "hukuk",
+    "imamo",
+    "mevzu",
+    "nun",
+    "surec",
+    "yeni"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "dff63d14101f": {
+   "id": "dff63d14101f",
+   "kaynak": "BBC Türkçe",
+   "baslik": "Cumhurbaşkanı Erdoğan DEM Parti heyeti ile görüştü",
+   "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, 4 Aralık'ta gerçekleşecek ilk İzleme Komisyonu toplantısı öncesi TBMM Başkanvekili ve DEM Parti Van Milletvekili Pervin Buldan, DEM Parti Eş Genel Başkanı Tuncer Bakırhan ve DEM Parti Sözcüsü Ayşegül Doğan ile görüştü.",
+   "link": "https://www.bbc.com/turkce/articles/cwy7rv1e5eymo",
+   "zaman": "2026-12-02T17:11:37+03:00",
+   "kelimeler": [
+    "cumhu",
+    "dem",
+    "erdog",
+    "gorus",
+    "heyet",
+    "parti"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "38b348e27f8a"
+  },
+  "80bafea5e182": {
+   "id": "80bafea5e182",
+   "kaynak": "TRT Haber",
+   "baslik": "Gökçeada ve Bozcaada hatlarında bazı feribot seferlerine fırtına engeli",
+   "ozet": "Ege Denizi'nin kuzeyindeki olumsuz hava koşulları nedeniyle Gökçeada ve Bozcaada hatlarında yarın yapılacak bazı feribot seferleri iptal edildi.",
+   "link": "https://www.trthaber.com/haber/turkiye/gokceada-ve-bozcaada-hatlarinda-bazi-feribot-seferlerine-firtina-engeli-965229.html",
+   "zaman": "2026-12-02T17:15:00+03:00",
+   "kelimeler": [
+    "bazi",
+    "bozca",
+    "engel",
+    "ferib",
+    "firti",
+    "gokce",
+    "hatla",
+    "sefer"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "261eae090961"
+  },
+  "c5c2f3824e8f": {
+   "id": "c5c2f3824e8f",
+   "kaynak": "AA",
+   "baslik": "BM: İsrail'in Lübnan'da savaş suçları işlediğine dair makul gerekçeler bulduk",
+   "ozet": "Birleşmiş Milletler (BM) İnsan Hakları Yüksek Komiseri Volker Türk, İsrail'in Lübnan'da \"muhtemelen insanlığa karşı suçlar\" da dahil savaş suçları işlediğine dair makul gerekçeler bulduklarını bildirdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/bm-israilin-lubnanda-savas-suclari-isledigine-dair-makul-gerekceler-bulduk/4145634",
+   "zaman": "2026-12-02T17:16:44+03:00",
+   "kelimeler": [
+    "bm",
+    "buldu",
+    "dair",
+    "gerek",
+    "in",
+    "isled",
+    "israi",
+    "lubna",
+    "makul",
+    "savas",
+    "sucla"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "0250f32cd655"
+  },
+  "7a530bc3fc3f": {
+   "id": "7a530bc3fc3f",
+   "kaynak": "TRT Haber",
+   "baslik": "Altın fiyatlarında son durum",
+   "ozet": "Borsa İstanbul Kıymetli Madenler ve Kıymetli Taşlar Piyasası'nda KMKTP standart altının kilogram fiyatı, günün sonunda 6 milyon 60 bin liraya geriledi.",
+   "link": "https://www.trthaber.com/haber/ekonomi/altin-fiyatlarinda-son-durum-965228.html",
+   "zaman": "2026-12-02T17:17:00+03:00",
+   "kelimeler": [
+    "altin",
+    "durum",
+    "fiyat"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "3e76b17b3f42"
   }
  },
  "kayit": [
+  "02.12 17:31:21  2 yeni haber",
   "02.12 17:18:32  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): TRT Haber · Bakan Gürlek: 6 faili meçhul dosyada 15 şüpheli tutuklandı",
   "02.12 17:16:02  8 yeni haber",
   "02.12 17:01:29  8 yeni haber",
@@ -31811,8 +31938,7 @@
   "30.11 13:31:30  2 yeni haber",
   "30.11 13:15:58  3 yeni haber",
   "30.11 13:01:29  4 yeni haber",
-  "30.11 12:46:15  8 yeni haber",
-  "30.11 12:33:45  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): Hürriyet · Kaygan yol can aldı: Bariyerlere çarpan otomobilde 2 kişi yaşamını yit"
+  "30.11 12:46:15  8 yeni haber"
  ],
  "otomatik": false
 }
