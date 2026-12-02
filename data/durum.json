@@ -1,53 +1,5 @@
 {
  "haberler": {
-  "4cd8b2437288": {
-   "id": "4cd8b2437288",
-   "kaynak": "NTV",
-   "baslik": "Hyundai Motor Türkiye Genel Müdürü Berkel anlattı. İzmit fabrikası niye önemli, IONIQ 3 ne sunuyor?",
-   "ozet": "Saffet Üçüncü otomotiv tutkunlarıyla bu kez Hyundai Motor Türkiye Genel Müdürü Murat Berkel ile birlikte buluşuyor.",
-   "link": "https://www.ntv.com.tr/turkiye/hyundai-motor-turkiye-genel-muduru-berkel-anlatti-izmit-fabrikasi-niye-onemli-ioniq-3-ne-sunuyor-1752924",
-   "zaman": "2026-11-29T08:37:13+03:00",
-   "kelimeler": [
-    "anlat",
-    "berke",
-    "fabri",
-    "genel",
-    "hyund",
-    "ioniq",
-    "izmit",
-    "motor",
-    "mudur",
-    "niye",
-    "oneml",
-    "sunuy",
-    "turki"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "21181a20ac9d": {
-   "id": "21181a20ac9d",
-   "kaynak": "AA",
-   "baslik": "Binance Blokzincir Haftası'nın son gününde yapay zeka ajanları ve tahmin piyasaları konuşulacak",
-   "ozet": "Kripto para borsası Binance'in bu yıl Tayland'da düzenlediği \"Binance Blokzincir Haftası\", yapay zeka ajanları ve tahmin piyasaları gibi alanlara yönelik panel ve söyleşilerle sona erecek.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/binance-blokzincir-haftasinin-son-gununde-yapay-zeka-ajanlari-ve-tahmin-piyasalari-konusulacak/4141757",
-   "zaman": "2026-11-29T08:43:09+03:00",
-   "kelimeler": [
-    "ajanl",
-    "binan",
-    "blokz",
-    "gunun",
-    "hafta",
-    "konus",
-    "nin",
-    "piyas",
-    "tahmi",
-    "yapay",
-    "zeka"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "20e3600a11e3": {
    "id": "20e3600a11e3",
    "kaynak": "NTV",
@@ -27775,7 +27727,10 @@
     "te"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "Hürriyet"
+   ]
   },
   "815a1959c592": {
    "id": "815a1959c592",
@@ -27918,9 +27873,97 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "8e37e4517027": {
+   "id": "8e37e4517027",
+   "kaynak": "Hürriyet",
+   "baslik": "Gece yarısı büyük gürültüyle uyandılar: İstinat duvarı çöktü…. 2 gecekondu tahliye edildi",
+   "ozet": "İstanbul, Pendik’te etkili olan yağışın ardından gecekonduların arasındaki istinat duvarı çöktü. Bir evde hasar meydana gelirken, ekipler olası bir toprak kaymasına karşı iki gecekonduyu boşalttı.",
+   "link": "https://www.hurriyet.com.tr/gundem/gece-yarisi-buyuk-gurultuyle-uyandilar-istinat-duvari-coktu-2-gecekondu-tahliye-edildi-43398042",
+   "zaman": "2026-12-02T08:25:32+03:00",
+   "kelimeler": [
+    "buyuk",
+    "coktu",
+    "duvar",
+    "edild",
+    "gece",
+    "gecek",
+    "gurul",
+    "istin",
+    "tahli",
+    "uyand",
+    "yaris"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "d145a95f4a1b"
+  },
+  "cd63e135f58b": {
+   "id": "cd63e135f58b",
+   "kaynak": "NTV",
+   "baslik": "MHP'li Yıldız'dan dokunulmazlık mesajı. \"Demokratik temsilin hayata geçirilmesinde oldukça önemli\"",
+   "ozet": "Milliyetçi Hareket Partisi (MHP) Genel Başkan Yardımcısı Feti Yıldız, dokunulmazlığın amacının milletvekillerine bir ayrıcalık sağlamak olmadığını söyledi.",
+   "link": "https://www.ntv.com.tr/turkiye/mhpli-yildizdan-dokunulmazlik-mesaji-demokratik-temsilin-hayata-gecirilmesinde-oldukca-onemli-1753530",
+   "zaman": "2026-12-02T08:34:48+03:00",
+   "kelimeler": [
+    "dan",
+    "demok",
+    "dokun",
+    "gecir",
+    "hayat",
+    "li",
+    "mesaj",
+    "mhp",
+    "olduk",
+    "oneml",
+    "temsi",
+    "yildi"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "a75e82cb73f8": {
+   "id": "a75e82cb73f8",
+   "kaynak": "Hürriyet",
+   "baslik": "İstanbul merkezli 5 ilde sokak çetelerine operasyon: 24 gözaltı",
+   "ozet": "İstanbul merkezli 5 ilde düzenlenen operasyonda, iş yeri, ikamet ve araç kurşunlama, kundaklama, yaralama ile tehdit olaylarına karışan sokak çetesi üyesi 24 şüpheli yakalanarak gözaltına alındı.",
+   "link": "https://www.hurriyet.com.tr/gundem/istanbul-merkezli-5-ilde-sokak-cetelerine-operasyon-24-gozalti-43398048",
+   "zaman": "2026-12-02T08:38:49+03:00",
+   "kelimeler": [
+    "24",
+    "cetel",
+    "gozal",
+    "ilde",
+    "istan",
+    "merke",
+    "opera",
+    "sokak"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "b67e36dc1330": {
+   "id": "b67e36dc1330",
+   "kaynak": "NTV",
+   "baslik": "Birçok il beyaza büründü, vatandaşlar karla uyandı",
+   "ozet": "Türkiye'nin birçok yerinde kar yağışı etkili oluyor. Ekipler olumsuz bir durum yaşanmaması için aralıksız görev yapıyor.",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-bircok-il-beyaza-burundu-vatandaslar-karla-uyandi-1753531",
+   "zaman": "2026-12-02T08:43:50+03:00",
+   "kelimeler": [
+    "beyaz",
+    "birco",
+    "burun",
+    "il",
+    "karla",
+    "uyand",
+    "vatan"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "02.12 08:45:55  3 yeni haber",
   "02.12 08:31:07  1 yeni haber",
   "02.12 08:18:55  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): Hürriyet · Halk TV’de 6 tutuklama... Ece Üner’e ‘ev hapsi’",
   "02.12 08:01:21  2 yeni haber",
@@ -28119,8 +28162,7 @@
   "30.11 01:15:58  2 yeni haber",
   "30.11 01:03:56  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): TRT Haber · Asgari ücret maratonu başlıyor",
   "30.11 01:01:21  2 yeni haber",
-  "30.11 00:33:15  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): AA · İşitme engelli genç güreşçiler serbest stilde de Avrupa şampiyonu oldu",
-  "30.11 00:31:15  1 yeni haber"
+  "30.11 00:33:15  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): AA · İşitme engelli genç güreşçiler serbest stilde de Avrupa şampiyonu oldu"
  ],
  "otomatik": false
 }
