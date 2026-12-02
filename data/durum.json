@@ -1,53 +1,5 @@
 {
  "haberler": {
-  "be5dd2f72022": {
-   "id": "be5dd2f72022",
-   "kaynak": "BBC Türkçe",
-   "baslik": "Hem 'sihirli' hem de öldüren ilk mantarı keşfeden öğrenci",
-   "ozet": "Bir öğrencinin sıradan küçük kahverengi bir mantara duyduğu merak, bilim insanlarının mantarlar hakkındaki bilgilerini değiştiren bir keşfi beraberinde getirdi.",
-   "link": "https://www.bbc.com/turkce/articles/cmvg2j2893ydo",
-   "zaman": "2026-11-29T18:04:24+03:00",
-   "kelimeler": [
-    "hem",
-    "ilk",
-    "kesfe",
-    "manta",
-    "ogren",
-    "oldur",
-    "sihir"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "30a2e6b4a8ec": {
-   "id": "30a2e6b4a8ec",
-   "kaynak": "AA",
-   "baslik": "MotoGP'de Valencia Grand Prix'sini Raul Fernandez kazandı",
-   "ozet": "MotoGP Dünya Şampiyonası'nda sezonun 22. ve son yarışı Valencia Grand Prix'sini, SuperFile Trackhouse takımından İspanyol Raul Fernandez kazandı.",
-   "link": "https://www.aa.com.tr/tr/spor/motogpde-valencia-grand-prixsini-raul-fernandez-kazandi/4142184",
-   "zaman": "2026-11-29T18:15:09+03:00",
-   "kelimeler": [
-    "ferna",
-    "grand",
-    "kazan",
-    "motog",
-    "prix",
-    "raul",
-    "sini",
-    "valen"
-   ],
-   "durum": "paylasildi",
-   "oncelikli": true,
-   "paylasildi": "2026-11-29T19:19:06.813623+03:00",
-   "ig_id": "18175040623478225",
-   "reels_id": "18123950026970213",
-   "story_id": null,
-   "yorum_id": null,
-   "fb_id": null,
-   "fb_reels_id": "3760348040769578",
-   "slayt": 5,
-   "kanca": "VALENCIA'DA ZAFER FERNANDEZ'İN"
-  },
   "b49cd74c4968": {
    "id": "b49cd74c4968",
    "kaynak": "BBC Türkçe",
@@ -11513,7 +11465,10 @@
     "zeka"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "AA"
+   ]
   },
   "f05ca3706ffd": {
    "id": "f05ca3706ffd",
@@ -30491,7 +30446,10 @@
     "uzman"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "9e9ecf1b228c": {
    "id": "9e9ecf1b228c",
@@ -31855,7 +31813,11 @@
     "yaral"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber",
+    "Hürriyet"
+   ]
   },
   "eda8c7b0e85d": {
    "id": "eda8c7b0e85d",
@@ -31878,9 +31840,117 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "33561c4ed6e3"
+  },
+  "97cdd60254da": {
+   "id": "97cdd60254da",
+   "kaynak": "TRT Haber",
+   "baslik": "TDT dış politika uzmanları Konya'da toplandı",
+   "ozet": "AK Parti Genel Başkan Yardımcısı ve Türk Devletleri ile İlişkiler Başkanı Kürşad Zorlu, \"Strateji kuruluşlarımızın bir araya gelişi ve ortaya koyacakları fikirler sadece burada yazı üzerinde kalmamalı, kurumlarımız tarafından bilinip, sahip çıkılıp, hayata geçirilmelidir\" dedi.",
+   "link": "https://www.trthaber.com/haber/turk-dunyasi/tdt-dis-politika-uzmanlari-konyada-toplandi-965233.html",
+   "zaman": "2026-12-02T17:48:00+03:00",
+   "kelimeler": [
+    "dis",
+    "konya",
+    "polit",
+    "tdt",
+    "topla",
+    "uzman"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "46b687c63a49"
+  },
+  "75aff1f5520f": {
+   "id": "75aff1f5520f",
+   "kaynak": "AA",
+   "baslik": "İsrail'in Gazze'deki katliamını anlatan NAZA belgeseli, The Guardian'da ücretsiz yayımlanacak",
+   "ozet": "İsrail'in Gazze'deki sivil katliamını belgeleyen \"NAZA\" belgeseli, 7 Aralık'ta İngiliz \"The Guardian\" gazetesinin internet sitesinde dünya genelinde ücretsiz izlenebilecek.",
+   "link": "https://www.aa.com.tr/tr/kultur/israilin-gazzedeki-katliamini-anlatan-naza-belgeseli-the-guardianda-ucretsiz-yayimlanacak/4145693",
+   "zaman": "2026-12-02T18:00:44+03:00",
+   "kelimeler": [
+    "anlat",
+    "belge",
+    "deki",
+    "gazze",
+    "guard",
+    "in",
+    "israi",
+    "katli",
+    "naza",
+    "the",
+    "ucret",
+    "yayim"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "43efdf52dfc4": {
+   "id": "43efdf52dfc4",
+   "kaynak": "TRT Haber",
+   "baslik": "Mecidiyeköy'de İETT otobüsü ile otomobil çarpıştı",
+   "ozet": "İstanbul Mecidiyeköyde, İETT otobüsü ile otomobil çarpıştı. İhbar üzerine olay yerine itfaiye, sağlık ve polis ekipleri sevk edildi. Kazada yaralıların olduğu öğrenildi.",
+   "link": "https://www.trthaber.com/haber/turkiye/mecidiyekoyde-iett-otobusu-ile-otomobil-carpisti-965234.html",
+   "zaman": "2026-12-02T18:01:00+03:00",
+   "kelimeler": [
+    "carpi",
+    "iett",
+    "mecid",
+    "otobu",
+    "otomo"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "0465b63a4e6d"
+  },
+  "a50af3e6b722": {
+   "id": "a50af3e6b722",
+   "kaynak": "Hürriyet",
+   "baslik": "Şişli'de otomobil ile özel halk otobüsü çarpıştı! Yaralılar var",
+   "ozet": "İstanbul Şişli Mecidiyeköy'de otomobil ile özel halk otobüsünün çarpışması sonucu yaralıların olduğu bildirildi.",
+   "link": "https://www.hurriyet.com.tr/gundem/sislide-otomobil-ile-ozel-halk-otobusu-carpisti-yaralilar-var-43399009",
+   "zaman": "2026-12-02T18:06:19+03:00",
+   "kelimeler": [
+    "carpi",
+    "halk",
+    "otobu",
+    "otomo",
+    "ozel",
+    "sisli",
+    "yaral"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "0465b63a4e6d"
+  },
+  "fd145ad94201": {
+   "id": "fd145ad94201",
+   "kaynak": "AA",
+   "baslik": "ABD Dışişleri Bakanı, yapay zeka destekli siber saldırıları \"21. yüzyılın gerçeği\" şeklinde niteledi",
+   "ozet": "ABD Dışişleri Bakanı Marco Rubio, son dönemde sık görülen, resmi kurumlara yönelik yapay zeka destekli siber saldırıların \"21. yüzyılın gerçeği\" haline geldiğini söyledi.",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/abd-disisleri-bakani-yapay-zeka-destekli-siber-saldirilari-21-yuzyilin-gercegi-seklinde-niteledi/4145706",
+   "zaman": "2026-12-02T18:09:07+03:00",
+   "kelimeler": [
+    "21",
+    "abd",
+    "bakan",
+    "deste",
+    "disis",
+    "gerce",
+    "nitel",
+    "saldi",
+    "sekli",
+    "siber",
+    "yapay",
+    "yuzyi",
+    "zeka"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "507280f3471e"
   }
  },
  "kayit": [
+  "02.12 18:16:09  1 yeni haber",
   "02.12 18:01:31  4 yeni haber",
   "02.12 17:46:04  5 yeni haber",
   "02.12 17:31:21  2 yeni haber",
@@ -32079,8 +32149,7 @@
   "30.11 14:16:10  5 yeni haber",
   "30.11 14:01:18  4 yeni haber",
   "30.11 13:45:59  4 yeni haber",
-  "30.11 13:31:30  2 yeni haber",
-  "30.11 13:15:58  3 yeni haber"
+  "30.11 13:31:30  2 yeni haber"
  ],
  "otomatik": false
 }
