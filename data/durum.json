@@ -1,26 +1,5 @@
 {
  "haberler": {
-  "dd9143ec8ddd": {
-   "id": "dd9143ec8ddd",
-   "kaynak": "AA",
-   "baslik": "Real Madrid'in 10 maçlık galibiyet serisine Alaves son verdi",
-   "ozet": "İspanya Birinci Futbol Ligi'nin (LaLiga) 14. haftasında Real Madrid, sahasında Alaves'e 2-1 mağlup oldu.",
-   "link": "https://www.aa.com.tr/tr/spor/real-madridin-10-maclik-galibiyet-serisine-alaves-son-verdi/4141742",
-   "zaman": "2026-11-29T08:10:38+03:00",
-   "kelimeler": [
-    "10",
-    "alave",
-    "galib",
-    "in",
-    "macli",
-    "madri",
-    "real",
-    "seris",
-    "verdi"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "4cd8b2437288": {
    "id": "4cd8b2437288",
    "kaynak": "NTV",
@@ -16855,7 +16834,10 @@
     "uyari"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "Hürriyet"
+   ]
   },
   "8b044a9ac231": {
    "id": "8b044a9ac231",
@@ -27389,8 +27371,17 @@
     "tv",
     "uner"
    ],
-   "durum": "yeni",
-   "oncelikli": true
+   "durum": "paylasildi",
+   "oncelikli": true,
+   "paylasildi": "2026-12-02T08:18:55.200179+03:00",
+   "ig_id": "18647997217004162",
+   "reels_id": "17968522926242941",
+   "story_id": null,
+   "yorum_id": null,
+   "fb_id": null,
+   "fb_reels_id": "1500634538234302",
+   "slayt": 5,
+   "kanca": "ECE ÜNER'E EV HAPSİ"
   },
   "4fadc905acce": {
    "id": "4fadc905acce",
@@ -27875,9 +27866,44 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "e8a6de491297": {
+   "id": "e8a6de491297",
+   "kaynak": "Hürriyet",
+   "baslik": "Dondurucu soğuk etkisini artırıyor: İstanbul dahil 19 ilde alarm! Meteoroloji saat verdi: Kar, sağanak yağış ve fırtına | Bazı il ve ilçelerde eğitime kar engeli",
+   "ozet": "Sibirya kökenli soğuk hava ve kuvvetli yağış yurtta 10 gün boyunca etkisini sürdürecek. İstanbul dahil 19 il için sarı kodlu uyarı yapıldı.",
+   "link": "https://www.hurriyet.com.tr/gundem/live-dondurucu-soguk-etkisini-artiriyor-istanbul-dahil-19-ilde-alarm-meteoroloji-saat-verdi-kar-saganak-yagis-ve-firtina-bazi-il-ve-43398035",
+   "zaman": "2026-12-02T08:01:00+03:00",
+   "kelimeler": [
+    "19",
+    "alarm",
+    "artir",
+    "bazi",
+    "dahil",
+    "dondu",
+    "egiti",
+    "engel",
+    "etkis",
+    "firti",
+    "il",
+    "ilcel",
+    "ilde",
+    "istan",
+    "kar",
+    "meteo",
+    "saat",
+    "sagan",
+    "soguk",
+    "verdi",
+    "yagis"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "73ab1d11261a"
   }
  },
  "kayit": [
+  "02.12 08:18:55  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): Hürriyet · Halk TV’de 6 tutuklama... Ece Üner’e ‘ev hapsi’",
   "02.12 08:01:21  2 yeni haber",
   "02.12 07:45:57  2 yeni haber",
   "02.12 07:31:12  3 yeni haber",
@@ -28076,8 +28102,7 @@
   "30.11 01:01:21  2 yeni haber",
   "30.11 00:33:15  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): AA · İşitme engelli genç güreşçiler serbest stilde de Avrupa şampiyonu oldu",
   "30.11 00:31:15  1 yeni haber",
-  "30.11 00:15:59  2 yeni haber",
-  "30.11 00:03:48  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): BBC Türkçe · İspanya seçimleri: Aşırı sağdaki VOX neyi savunuyordu?"
+  "30.11 00:15:59  2 yeni haber"
  ],
  "otomatik": false
 }
