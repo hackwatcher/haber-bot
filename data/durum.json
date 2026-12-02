@@ -1,27 +1,5 @@
 {
  "haberler": {
-  "6a24ca3d58fe": {
-   "id": "6a24ca3d58fe",
-   "kaynak": "TRT Haber",
-   "baslik": "Kar yağışı nedeniyle Dereköy Sınır Kapısı'nda trafik yoğunluğu yaşanıyor",
-   "ozet": "Kırklareli'nde etkili olan kar yağışı nedeniyle Bulgaristan'a ulaşımın sağlandığı Dereköy Sınır Kapısı'nda trafik yoğunluğu oluştu.",
-   "link": "https://www.trthaber.com/haber/turkiye/kar-yagisi-nedeniyle-derekoy-sinir-kapisinda-trafik-yogunlugu-yasaniyor-964815.html",
-   "zaman": "2026-11-29T20:10:00+03:00",
-   "kelimeler": [
-    "derek",
-    "kapis",
-    "kar",
-    "nda",
-    "neden",
-    "sinir",
-    "trafi",
-    "yagis",
-    "yasan",
-    "yogun"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "2b7fa687557c": {
    "id": "2b7fa687557c",
    "kaynak": "TRT Haber",
@@ -173,22 +151,6 @@
     "geri",
     "halk",
     "ta"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "900495ba60b6": {
-   "id": "900495ba60b6",
-   "kaynak": "AA",
-   "baslik": "Fenerbahçe 3 puanı 3 golle aldı",
-   "ozet": "Trendyol Süper Lig'in 13. haftasında Erzurumspor FK'yi konuk eden Fenerbahçe, 3 puanı 3 golle aldı.",
-   "link": "https://www.aa.com.tr/tr/spor/fenerbahce-3-puani-3-golle-aldi/4142235",
-   "zaman": "2026-11-29T20:07:43+03:00",
-   "kelimeler": [
-    "aldi",
-    "fener",
-    "golle",
-    "puani"
    ],
    "durum": "yeni",
    "oncelikli": false
@@ -32627,7 +32589,10 @@
     "ucret"
    ],
    "durum": "yeni",
-   "oncelikli": true
+   "oncelikli": true,
+   "diger_kaynaklar": [
+    "Sözcü"
+   ]
   },
   "4a8ed2d81536": {
    "id": "4a8ed2d81536",
@@ -32650,9 +32615,67 @@
    ],
    "durum": "engelli",
    "oncelikli": true
+  },
+  "9c574abbd6ac": {
+   "id": "9c574abbd6ac",
+   "kaynak": "AA",
+   "baslik": "Nitelikli hizmet merkezlerine yönelik teşviklerin 2027'de uygulamaya alınması hedefleniyor",
+   "ozet": "Cumhurbaşkanlığı Yatırım ve Finans Ofisi Başkanı Ahmet Burak Dağlıoğlu, \"Nitelikli hizmet merkezlerine yönelik teşvik düzenlemesinin uygulama yönetmeliğinin yayımlanmasını bekliyoruz.\" dedi.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/nitelikli-hizmet-merkezlerine-yonelik-tesviklerin-2027de-uygulamaya-alinmasi-hedefleniyor/4145509",
+   "zaman": "2026-12-02T16:00:43+03:00",
+   "kelimeler": [
+    "2027",
+    "alinm",
+    "hedef",
+    "hizme",
+    "merke",
+    "nitel",
+    "tesvi",
+    "uygul",
+    "yonel"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "3061a854fdf2": {
+   "id": "3061a854fdf2",
+   "kaynak": "TRT Haber",
+   "baslik": "2 ilde eğitime kar tatili",
+   "ozet": "Yoğun kar yağışı ve soğuk hava nedeniyle Çanakkale ve Konya'nın bazı ilçelerinde yarın eğitime ara verildi.",
+   "link": "https://www.trthaber.com/haber/turkiye/2-ilde-egitime-kar-tatili-965242.html",
+   "zaman": "2026-12-02T20:00:00+03:00",
+   "kelimeler": [
+    "egiti",
+    "ilde",
+    "kar",
+    "tatil"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "4ec286dd9c14"
+  },
+  "b05ae3785fcd": {
+   "id": "b05ae3785fcd",
+   "kaynak": "Sözcü",
+   "baslik": "Bakan Işıkhan'dan 'asgari ücret' açıklaması",
+   "ozet": "",
+   "link": "https://www.sozcu.com.tr/bakan-isikhan-dan-asgari-ucret-aciklamasi-p386229",
+   "zaman": "2026-12-02T20:05:44+03:00",
+   "kelimeler": [
+    "acikl",
+    "asgar",
+    "bakan",
+    "dan",
+    "isikh",
+    "ucret"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "28fdd5fd3a7c"
   }
  },
  "kayit": [
+  "02.12 20:16:29  1 yeni haber",
   "02.12 20:01:22  5 yeni haber",
   "02.12 19:47:34  Paylaşıldı (otomatik, tek kart + Reels + Facebook_reels): AA · IMF: Suriye'nin toparlanması ivme kazandı",
   "02.12 19:46:06  3 yeni haber",
@@ -32851,8 +32874,7 @@
   "30.11 16:16:06  1 yeni haber",
   "30.11 16:01:31  3 yeni haber",
   "30.11 15:46:03  5 yeni haber",
-  "30.11 15:31:09  6 yeni haber",
-  "30.11 15:16:01  3 yeni haber"
+  "30.11 15:31:09  6 yeni haber"
  ],
  "otomatik": false
 }
