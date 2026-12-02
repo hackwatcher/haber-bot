@@ -1,40 +1,5 @@
 {
  "haberler": {
-  "20e3600a11e3": {
-   "id": "20e3600a11e3",
-   "kaynak": "NTV",
-   "baslik": "Cumhurbaşkanı Erdoğan, KADEM ekibiyle bir araya geldi",
-   "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, Kadın ve Demokrasi Vakfı (KADEM) ekibi ile bir araya geldi.",
-   "link": "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-kadem-ekibiyle-bir-araya-geldi-1753062",
-   "zaman": "2026-11-29T08:50:09+03:00",
-   "kelimeler": [
-    "araya",
-    "cumhu",
-    "ekibi",
-    "erdog",
-    "geldi",
-    "kadem"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "014f6cb49a6b"
-  },
-  "68c842d29533": {
-   "id": "68c842d29533",
-   "kaynak": "TRT Haber",
-   "baslik": "İstanbul'da sağanak etkili oluyor",
-   "ozet": "İstanbul'da gece saatlerinden başlayan yağış sabah saatlerinden itibaren etkisini artırdı.",
-   "link": "https://www.trthaber.com/haber/turkiye/istanbulda-saganak-etkili-oluyor-964771.html",
-   "zaman": "2026-11-29T08:56:00+03:00",
-   "kelimeler": [
-    "etkil",
-    "istan",
-    "oluyo",
-    "sagan"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "350fe7ca5005": {
    "id": "350fe7ca5005",
    "kaynak": "AA",
@@ -1938,26 +1903,6 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "782b18f38657"
-  },
-  "0d19bb4dbe0e": {
-   "id": "0d19bb4dbe0e",
-   "kaynak": "TRT Haber",
-   "baslik": "İstanbul'da kuvvetli rüzgar ve yağış etkili oldu",
-   "ozet": "İstanbul'da kuvvetli rüzgar ve yağış hayatı olumsuz etkilerken ulaşımda aksamalar yaşandı.",
-   "link": "https://www.trthaber.com/haber/turkiye/istanbulda-kuvvetli-ruzgar-ve-yagis-etkili-oldu-964771.html",
-   "zaman": "2026-11-29T08:56:00+03:00",
-   "kelimeler": [
-    "etkil",
-    "istan",
-    "kuvve",
-    "ruzga",
-    "yagis"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "AA"
-   ]
   },
   "c18be1481cf0": {
    "id": "c18be1481cf0",
@@ -26711,7 +26656,8 @@
    "oncelikli": false,
    "diger_kaynaklar": [
     "BBC Türkçe",
-    "TRT Haber"
+    "TRT Haber",
+    "AA"
    ]
   },
   "c31ae03f1149": {
@@ -27960,9 +27906,151 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "1b44b51b733c": {
+   "id": "1b44b51b733c",
+   "kaynak": "AA",
+   "baslik": "Milyarder yatırımcı Warren Buffett 96 yaşında yaşamını yitirdi",
+   "ozet": "Dünyanın önde gelen yatırımcılarından Berkshire Hathaway'in Onursal Yönetim Kurulu Başkanı Warren Buffett, 96 yaşında hayatını kaybetti.",
+   "link": "https://www.aa.com.tr/tr/dunya/milyarder-yatirimci-warren-buffett-96-yasinda-yasamini-yitirdi/4144753",
+   "zaman": "2026-12-02T08:44:04+03:00",
+   "kelimeler": [
+    "96",
+    "buffe",
+    "milya",
+    "warre",
+    "yasam",
+    "yasin",
+    "yatir",
+    "yitir"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "c604aba6ccf4"
+  },
+  "4a5ecf100867": {
+   "id": "4a5ecf100867",
+   "kaynak": "Hürriyet",
+   "baslik": "Adana’da iki eve yönelik silahlı saldırıda 12 gözaltı, 6 tutuklama",
+   "ozet": "Adana’da husumetli oldukları kişilere ait iki eve silahlı saldırı düzenledikleri öne sürülen şüphelilere yönelik jandarma ekiplerince düzenlenen operasyonda 12 kişi gözaltına alındı.",
+   "link": "https://www.hurriyet.com.tr/gundem/adanada-iki-eve-yonelik-silahli-saldirida-12-gozalti-6-tutuklama-43398050",
+   "zaman": "2026-12-02T08:45:11+03:00",
+   "kelimeler": [
+    "12",
+    "adana",
+    "eve",
+    "gozal",
+    "iki",
+    "saldi",
+    "silah",
+    "tutuk",
+    "yonel"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "2e0d265f77ab": {
+   "id": "2e0d265f77ab",
+   "kaynak": "TRT Haber",
+   "baslik": "Türkiye'den Batı Şeria'daki kiliselere yönelik saldırılara tepki",
+   "ozet": "Dışişleri Bakanlığı, İsrailli yasa dışı yerleşimcilerin işgal altındaki Batı Şeria'da iki kiliseye yönelik saldırı ve kundaklama eylemlerinin ardından uluslararası toplumu gerekli adımları atmaya çağırdı.",
+   "link": "https://www.trthaber.com/haber/gundem/turkiyeden-bati-seriadaki-kiliselere-yonelik-saldirilara-tepki-965121.html",
+   "zaman": "2026-12-02T08:47:00+03:00",
+   "kelimeler": [
+    "bati",
+    "daki",
+    "den",
+    "kilis",
+    "saldi",
+    "seria",
+    "tepki",
+    "turki",
+    "yonel"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "092808d05c0b": {
+   "id": "092808d05c0b",
+   "kaynak": "AA",
+   "baslik": "Dışişleri Bakanlığı, İsrailli yasa dışı yerleşimcilerin Batı Şeria’daki kiliselere saldırılarını kınadı",
+   "ozet": "Dışişleri Bakanlığı, İsrailli yasa dışı yerleşimcilerin işgal altındaki Batı Şeria’da kiliselere gerçekleştirdiği saldırıları şiddetle kınadı.",
+   "link": "https://www.aa.com.tr/tr/gundem/disisleri-bakanligi-israilli-yasa-disi-yerlesimcilerin-bati-seria-daki-kiliselere-saldirilarini-kinadi/4144756",
+   "zaman": "2026-12-02T08:48:01+03:00",
+   "kelimeler": [
+    "bakan",
+    "bati",
+    "daki",
+    "disi",
+    "disis",
+    "israi",
+    "kilis",
+    "kinad",
+    "saldi",
+    "seria",
+    "yasa",
+    "yerle"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "96f1d543a5e8": {
+   "id": "96f1d543a5e8",
+   "kaynak": "TRT Haber",
+   "baslik": "Yeni nesil suç örgütlerine operasyon: 24 şüpheli gözaltında",
+   "ozet": "İstanbul merkezli 5 ilde suç örgütüne yönelik düzenlenen operasyonda 24 şüpheli gözaltına alındı. 24 şüpheliden 5'inin 18 yaşından küçük olduğu öğrenildi.",
+   "link": "https://www.trthaber.com/haber/turkiye/yeni-nesil-suc-orgutlerine-operasyon-24-supheli-gozaltinda-965122.html",
+   "zaman": "2026-12-02T08:55:00+03:00",
+   "kelimeler": [
+    "24",
+    "gozal",
+    "nesil",
+    "opera",
+    "orgut",
+    "suc",
+    "suphe",
+    "yeni"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "c491e8aa88c5": {
+   "id": "c491e8aa88c5",
+   "kaynak": "NTV",
+   "baslik": "Öğretmenlere WhatsApp soruşturması",
+   "ozet": "Bursa'da bir ortaokul müdürü, müdür yardımcısı ve bazı öğretmenlerin yer aldığı iddia edilen WhatsApp grubundaki mesajlarla ilgili inceleme başlatıldı.",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-ogretmenlerin-whatsapp-grubuna-inceleme-para-dolu-canta-fotografi-ve-zorbalik-mesajlari-1753536",
+   "zaman": "2026-12-02T08:55:43+03:00",
+   "kelimeler": [
+    "ogret",
+    "sorus",
+    "whats"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "35f917dd6e73": {
+   "id": "35f917dd6e73",
+   "kaynak": "NTV",
+   "baslik": "İstanbul'da kar yağışı: Sokaklar beyaz örtü ile kaplandı",
+   "ozet": "Silivri'de gece saatlerinde kar yağışı başladı. İlçenin bazı mahallelerinde sokaklar beyaz örtü ile kaplandı.",
+   "link": "https://www.ntv.com.tr/turkiye/video-istanbulda-kar-yagisi-sokaklar-beyaz-ortu-ile-kaplandi-1753540",
+   "zaman": "2026-12-02T08:55:43+03:00",
+   "kelimeler": [
+    "beyaz",
+    "istan",
+    "kapla",
+    "kar",
+    "ortu",
+    "sokak",
+    "yagis"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "02.12 09:01:29  6 yeni haber",
   "02.12 08:45:55  3 yeni haber",
   "02.12 08:31:07  1 yeni haber",
   "02.12 08:18:55  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): Hürriyet · Halk TV’de 6 tutuklama... Ece Üner’e ‘ev hapsi’",
@@ -28161,8 +28249,7 @@
   "30.11 01:31:48  1 yeni haber",
   "30.11 01:15:58  2 yeni haber",
   "30.11 01:03:56  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): TRT Haber · Asgari ücret maratonu başlıyor",
-  "30.11 01:01:21  2 yeni haber",
-  "30.11 00:33:15  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): AA · İşitme engelli genç güreşçiler serbest stilde de Avrupa şampiyonu oldu"
+  "30.11 01:01:21  2 yeni haber"
  ],
  "otomatik": false
 }
