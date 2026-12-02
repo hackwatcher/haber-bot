@@ -1,71 +1,5 @@
 {
  "haberler": {
-  "d48e6a0df506": {
-   "id": "d48e6a0df506",
-   "kaynak": "NTV",
-   "baslik": "İstanbul'u sağanak ve fırtına vurdu. Dere taştı, mahsur kalanlar kurtarıldı",
-   "ozet": "Sibirya soğuklarının etkili olduğu İstanbul, fırtına ve sağanak yağışla mücadele ediyor. Kent genelinde ulaşımda aksamalar yaşanırken Çatalca'daki dere taşkınında mahsur kalanlar kurtarıldı.",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-istanbulu-saganak-ve-firtina-vurdu-dere-tasti-mahsur-kalanlar-kurtarildi-1753137",
-   "zaman": "2026-11-29T15:08:36+03:00",
-   "kelimeler": [
-    "dere",
-    "firti",
-    "istan",
-    "kalan",
-    "kurta",
-    "mahsu",
-    "sagan",
-    "tasti",
-    "vurdu"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "c39865a053bd"
-  },
-  "0d32b001ee86": {
-   "id": "0d32b001ee86",
-   "kaynak": "NTV",
-   "baslik": "Emniyet'in 89 yıllık kanunda değişiklik. Polise fazla mesai, çalışma süresine sınır yolda",
-   "ozet": "İçişleri Bakanlığı, Emniyet Teşkilatı'nda köklü reforma hazırlanıyor. Yeni yasal düzenleme çalışması, polislerin mesleğe girişinden emekliliğine kadar pek çok alanda yeni düzenlemeler öngörüyor.",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-emniyetin-89-yillik-kanunda-degisiklik-polise-fazla-mesai-calisma-suresine-sinir-geliyor-1753153",
-   "zaman": "2026-11-29T15:11:50+03:00",
-   "kelimeler": [
-    "89",
-    "calis",
-    "degis",
-    "emniy",
-    "fazla",
-    "in",
-    "kanun",
-    "mesai",
-    "polis",
-    "sinir",
-    "sures",
-    "yilli",
-    "yolda"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": []
-  },
-  "ac8766933b78": {
-   "id": "ac8766933b78",
-   "kaynak": "AA",
-   "baslik": "İçişleri Bakanlığından kuvvetli yağış ve fırtına uyarısı",
-   "ozet": "İçişleri Bakanlığınca, yurdun birçok bölgesinde beklenen kuvvetli yağış, kar ve fırtınaya karşı vatandaşlar uyarıldı.",
-   "link": "https://www.aa.com.tr/tr/gundem/icisleri-bakanligindan-kuvvetli-yagis-ve-firtina-uyarisi/4142052",
-   "zaman": "2026-11-29T15:09:09+03:00",
-   "kelimeler": [
-    "bakan",
-    "firti",
-    "icisl",
-    "kuvve",
-    "uyari",
-    "yagis"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "643d7cb1b65c": {
    "id": "643d7cb1b65c",
    "kaynak": "TRT Haber",
@@ -3522,30 +3456,6 @@
    ],
    "durum": "yeni",
    "oncelikli": false
-  },
-  "54da08a614c8": {
-   "id": "54da08a614c8",
-   "kaynak": "AA",
-   "baslik": "Al Sharq Forum 2026'da \"Küresel Ekonomik Kriz ve Bölgesel Yansımaları\" paneli düzenlendi",
-   "ozet": "İstanbul'da düzenlenen ve Anadolu Ajansının (AA) global iletişim ortağı olduğu Al Sharq Forum 2026 kapsamında \"Küresel Ekonomik Kriz ve Bölgesel Yansımaları\" paneli düzenlendi.",
-   "link": "https://www.aa.com.tr/tr/gundem/al-sharq-forum-2026da-kuresel-ekonomik-kriz-ve-bolgesel-yansimalari-paneli-duzenlendi/4142057",
-   "zaman": "2026-11-29T15:14:25+03:00",
-   "kelimeler": [
-    "2026",
-    "al",
-    "bolge",
-    "duzen",
-    "ekono",
-    "forum",
-    "kriz",
-    "kures",
-    "panel",
-    "sharq",
-    "yansi"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "23b15c53d9cf"
   },
   "448f16ec2944": {
    "id": "448f16ec2944",
@@ -27601,7 +27511,10 @@
     "zeka"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "8ea3539d4a2b": {
    "id": "8ea3539d4a2b",
@@ -29463,7 +29376,8 @@
     "zirve"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "4d1360f287a8": {
    "id": "4d1360f287a8",
@@ -30439,8 +30353,17 @@
     "yil",
     "yilma"
    ],
-   "durum": "yeni",
-   "oncelikli": true
+   "durum": "paylasildi",
+   "oncelikli": true,
+   "paylasildi": "2026-12-02T15:18:46.219148+03:00",
+   "ig_id": "17906690631608035",
+   "reels_id": "18004264632013791",
+   "story_id": null,
+   "yorum_id": null,
+   "fb_id": null,
+   "fb_reels_id": "2681546938961673",
+   "slayt": 6,
+   "kanca": "İYİ HAL İNDİRİMİ"
   },
   "7917fca709ab": {
    "id": "7917fca709ab",
@@ -30683,9 +30606,176 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "dbe6efee2aba": {
+   "id": "dbe6efee2aba",
+   "kaynak": "AA",
+   "baslik": "İslam İktisadı ve Finansı Zirvesi'nde İslam dünyasında kalkınmanın geleceği konuşuldu",
+   "ozet": "Orta Doğu Küresel İlişkiler Konseyi Kıdemli Araştırmacısı Tarık Yusuf, \"Ekonomik büyümeden ziyade üretken dönüşüme odaklanmalı, finansal birikimi stratejik yatırımlara yönlendirmeli ve bölgesel tamamlayıcılıkları ön plana çıkarmalıyız.\" dedi.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/islam-iktisadi-ve-finansi-zirvesinde-islam-dunyasinda-kalkinmanin-gelecegi-konusuldu/4145328",
+   "zaman": "2026-12-02T14:07:42+03:00",
+   "kelimeler": [
+    "dunya",
+    "finan",
+    "gelec",
+    "iktis",
+    "islam",
+    "kalki",
+    "konus",
+    "nde",
+    "zirve"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "3ab08f57c059"
+  },
+  "07db67b3cf52": {
+   "id": "07db67b3cf52",
+   "kaynak": "TRT Haber",
+   "baslik": "Gazze'de yaklaşık 20 bin çadır su altında kalarak zarar gördü",
+   "ozet": "Gazze hükümeti Medya Ofisi, Gazze Şeridi'nde şiddetli yağmur ve rüzgar nedeniyle İsrail'in soykırıma varan saldırılarıyla yerinden edilmiş Filistinlilerin barındığı yaklaşık 20 bin çadır su altında kaldığını ve zarar gördüğünü bildirdi.",
+   "link": "https://www.trthaber.com/haber/dunya/gazzede-yaklasik-20-bin-cadir-su-altinda-kalarak-zarar-gordu-965202.html",
+   "zaman": "2026-12-02T14:58:00+03:00",
+   "kelimeler": [
+    "20",
+    "altin",
+    "bin",
+    "cadir",
+    "gazze",
+    "gordu",
+    "kalar",
+    "su",
+    "yakla",
+    "zarar"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "a7904232aac8": {
+   "id": "a7904232aac8",
+   "kaynak": "TRT Haber",
+   "baslik": "Kritik veriler ATLAS'la korunacak",
+   "ozet": "TÜRKSAT AŞ tarafından Türkiye'nin dijital dönüşüm süreçlerine katkı sunmak amacıyla geliştirilen ATLAS, kurumların ihtiyaçlarına yönelik kurumsal dijital asistan olarak hizmet verecek.",
+   "link": "https://www.trthaber.com/haber/bilim-teknoloji/kritik-veriler-atlasla-korunacak-965201.html",
+   "zaman": "2026-12-02T14:58:00+03:00",
+   "kelimeler": [
+    "atlas",
+    "korun",
+    "kriti",
+    "la",
+    "veril"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "7519bad5736a"
+  },
+  "b4530cf1ebbf": {
+   "id": "b4530cf1ebbf",
+   "kaynak": "TRT Haber",
+   "baslik": "Ukrayna: Rusya'nın Harkiv'de otobüs terminaline düzenlediği saldırıda 6 kişi öldü",
+   "ozet": "Ukrayna Devlet Başkanı Volodimir Zelenski, Rus ordusunun Harkiv kentinde yer alan otobüs terminaline yönelik saldırısı sonucu en az 6 sivilin yaşamını yitirdiğini ve 13 kişinin yaralandığını bildirdi.",
+   "link": "https://www.trthaber.com/haber/dunya/ukrayna-rusyanin-harkivde-otobus-terminaline-duzenledigi-saldirida-6-kisi-oldu-965203.html",
+   "zaman": "2026-12-02T15:02:00+03:00",
+   "kelimeler": [
+    "duzen",
+    "harki",
+    "kisi",
+    "nin",
+    "otobu",
+    "rusya",
+    "saldi",
+    "termi",
+    "ukray"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "fa4b7e998f98": {
+   "id": "fa4b7e998f98",
+   "kaynak": "AA",
+   "baslik": "Avro Bölgesi'nde işsizlik ekimde yüzde 6,6'ya yükseldi",
+   "ozet": "Avro Bölgesi'nde mevsim etkisinden arındırılmış işsizlik oranı ekim ayında bir önceki aya göre 0,1 puan artarak yüzde 6,6'ya çıktı.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/avro-bolgesinde-issizlik-ekimde-yuzde-6-6ya-yukseldi/4145413",
+   "zaman": "2026-12-02T15:05:03+03:00",
+   "kelimeler": [
+    "avro",
+    "bolge",
+    "ekimd",
+    "issiz",
+    "nde",
+    "ya",
+    "yukse",
+    "yuzde"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "80ee1678b492": {
+   "id": "80ee1678b492",
+   "kaynak": "AA",
+   "baslik": "14. İslam İktisadı ve Finansı Zirvesi'nde İslami finans ve ekonomide bilinçli gelecek konuşuldu",
+   "ozet": "Hamad Bin Khalifa Üniversitesi Öğretim Üyesi Prof. Dr. Ahmet Faruk Aysan, İslam iktisadının yalnızca tarihsel köklere odaklanmaması, bugünün ve geleceğin sorunlarına çözüm üretmesi gerektiğini söyledi.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/14-islam-iktisadi-ve-finansi-zirvesinde-islami-finans-ve-ekonomide-bilincli-gelecek-konusuldu/4145414",
+   "zaman": "2026-12-02T15:06:56+03:00",
+   "kelimeler": [
+    "14",
+    "bilin",
+    "ekono",
+    "finan",
+    "gelec",
+    "iktis",
+    "islam",
+    "konus",
+    "nde",
+    "zirve"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "3ab08f57c059"
+  },
+  "d83b20d0b7e2": {
+   "id": "d83b20d0b7e2",
+   "kaynak": "AA",
+   "baslik": "Macron, 2032 cumhurbaşkanlığı seçimlerinde adaylık ihtimalini dışlamıyor",
+   "ozet": "Fransa'da anayasa gereği 2027'deki cumhurbaşkanlığı seçimlerinde yeniden aday olamayan Emmanuel Macron, 2032'de yeniden cumhurbaşkanı adayı olma ihtimalini dışlamıyor.",
+   "link": "https://www.aa.com.tr/tr/dunya/macron-2032-cumhurbaskanligi-secimlerinde-adaylik-ihtimalini-dislamiyor/4145415",
+   "zaman": "2026-12-02T15:07:20+03:00",
+   "kelimeler": [
+    "2032",
+    "adayl",
+    "cumhu",
+    "disla",
+    "ihtim",
+    "macro",
+    "secim"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "7a1a980deeab": {
+   "id": "7a1a980deeab",
+   "kaynak": "AA",
+   "baslik": "İran: Enerji altyapımıza saldırılırsa bölgedeki tüm enerji altyapılarını imha ederiz",
+   "ozet": "İran Genelkurmay Başkanı Ali Abdullahi, ülkenin enerji altyapısına yönelik bir saldırıya karşılık bölgedeki tüm enerji altyapılarının imha edileceği tehdidinde bulundu.",
+   "link": "https://www.aa.com.tr/tr/dunya/iran-enerji-altyapimiza-saldirilirsa-bolgedeki-tum-enerji-altyapilarini-imha-ederiz/4145425",
+   "zaman": "2026-12-02T15:10:07+03:00",
+   "kelimeler": [
+    "altya",
+    "bolge",
+    "ederi",
+    "enerj",
+    "imha",
+    "iran",
+    "saldi",
+    "tum"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "02.12 15:18:46  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): Hürriyet · Berfin Yılmaz’ın öldüğü kazada sürücüye 2 yıl 1 ay hapis cezası verild",
+  "02.12 15:15:57  5 yeni haber",
   "02.12 15:01:31  6 yeni haber",
   "02.12 14:45:59  6 yeni haber",
   "02.12 14:31:35  4 yeni haber",
@@ -30883,9 +30973,7 @@
   "30.11 11:31:12  13 yeni haber",
   "30.11 11:15:57  7 yeni haber",
   "30.11 11:04:03  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): TRT Haber · ABD'nin California eyaletindeki depremin ardından 100'ün üstünde artçı",
-  "30.11 11:01:22  6 yeni haber",
-  "30.11 10:46:08  5 yeni haber",
-  "30.11 10:31:08  12 yeni haber"
+  "30.11 11:01:22  6 yeni haber"
  ],
  "otomatik": false
 }
