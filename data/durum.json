@@ -1,32 +1,5 @@
 {
  "haberler": {
-  "350fe7ca5005": {
-   "id": "350fe7ca5005",
-   "kaynak": "AA",
-   "baslik": "Moldova'ya bağlı Gagauz Özerk Yeri'nde halk, başkanını seçmek için ikinci kez sandık başında",
-   "ozet": "Seçimde Moldova Parlamentosu Milletvekili Aleksandr Stoyanoglo ve parlamentodaki Sosyalistler Partisinin aday gösterdiği Fiodor Gagauz yarışıyor.",
-   "link": "https://www.aa.com.tr/tr/dunya/moldovaya-bagli-gagauz-ozerk-yerinde-halk-baskanini-secmek-icin-ikinci-kez-sandik-basinda/4141762",
-   "zaman": "2026-11-29T09:13:23+03:00",
-   "kelimeler": [
-    "bagli",
-    "basin",
-    "baska",
-    "gagau",
-    "halk",
-    "ikinc",
-    "kez",
-    "moldo",
-    "nde",
-    "ozerk",
-    "sandi",
-    "secme",
-    "ya",
-    "yeri"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "11d4c1385a28"
-  },
   "44cef74162f3": {
    "id": "44cef74162f3",
    "kaynak": "AA",
@@ -24192,7 +24165,8 @@
     "yuzde"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "37d83d0caeed": {
    "id": "37d83d0caeed",
@@ -28012,7 +27986,10 @@
     "yeni"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "AA"
+   ]
   },
   "c491e8aa88c5": {
    "id": "c491e8aa88c5",
@@ -28047,9 +28024,136 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "9062ee6a5003": {
+   "id": "9062ee6a5003",
+   "kaynak": "AA",
+   "baslik": "İstanbul merkezli suç örgütü operasyonunda 24 şüpheli yakalandı",
+   "ozet": "İstanbul merkezli 5 ilde suç örgütüne yönelik düzenlenen operasyonda 24 şüpheli gözaltına alındı.",
+   "link": "https://www.aa.com.tr/tr/gundem/istanbul-merkezli-suc-orgutu-operasyonunda-24-supheli-yakalandi/4144758",
+   "zaman": "2026-12-02T08:53:26+03:00",
+   "kelimeler": [
+    "24",
+    "istan",
+    "merke",
+    "opera",
+    "orgut",
+    "suc",
+    "suphe",
+    "yakal"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "96f1d543a5e8"
+  },
+  "a3fb0fde99b5": {
+   "id": "a3fb0fde99b5",
+   "kaynak": "TRT Haber",
+   "baslik": "Avustralya'yı sıcak hava dalgası vurdu: 40 derecenin üzerine çıkacak",
+   "ozet": "Avustralya'da yaz mevsiminin ilk günleri sezonun ilk sıcak hava dalgasını beraberinde getiriyor. Anakara eyaletlerinin tamamında en yüksek sıcaklıkların 40 santigrat derecenin üzerine çıkması öngörülürken milyonlarca kişinin aşırı sıcaklardan etkilenmesi bekleniyor.",
+   "link": "https://www.trthaber.com/haber/dunya/avustralyayi-sicak-hava-dalgasi-vurdu-40-derecenin-uzerine-cikacak-965123.html",
+   "zaman": "2026-12-02T09:00:00+03:00",
+   "kelimeler": [
+    "40",
+    "avust",
+    "cikac",
+    "dalga",
+    "derec",
+    "hava",
+    "sicak",
+    "uzeri",
+    "vurdu",
+    "yi"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "bb9c6b3040e6": {
+   "id": "bb9c6b3040e6",
+   "kaynak": "AA",
+   "baslik": "Küresel piyasalar ABD'de açıklanacak istihdam verilerine odaklandı",
+   "ozet": "Küresel piyasalarda, ABD'de açıklanan verilerin ekonominin canlılığını koruduğuna işaret etmesine karşın, teknoloji sektöründeki iyileşme risk iştahını desteklerken, bugün gözler ABD'de açıklanacak ADP özel sektör istihdamı verilerine çevrildi.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/kuresel-piyasalar-abdde-aciklanacak-istihdam-verilerine-odaklandi/4144766",
+   "zaman": "2026-12-02T09:03:43+03:00",
+   "kelimeler": [
+    "abd",
+    "acikl",
+    "istih",
+    "kures",
+    "odakl",
+    "piyas",
+    "veril"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "4b0bf3ddc7ba": {
+   "id": "4b0bf3ddc7ba",
+   "kaynak": "Hürriyet",
+   "baslik": "AK Parti Sözcüsü Çelik'ten İsrail'in kilise saldırısına tepki",
+   "ozet": "AK Parti Genel Başkan Yardımcısı ve Parti Sözcüsü Ömer Çelik, İsrail'in Batı Şeria'daki iki kiliseye saldırısını kınadı.",
+   "link": "https://www.hurriyet.com.tr/gundem/ak-parti-sozcusu-celikten-israilin-kilise-saldirisina-tepki-43398057",
+   "zaman": "2026-12-02T09:09:00+03:00",
+   "kelimeler": [
+    "ak",
+    "celik",
+    "in",
+    "israi",
+    "kilis",
+    "parti",
+    "saldi",
+    "sozcu",
+    "ten",
+    "tepki"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "6149556dbe4b": {
+   "id": "6149556dbe4b",
+   "kaynak": "Sözcü",
+   "baslik": "İstanbul'da yağış trafiği vurdu: Yoğunluk yüzde 75'e ulaştı",
+   "ozet": "",
+   "link": "https://www.sozcu.com.tr/istanbulda-yagis-trafigi-vurdu-yogunluk-yuzde-75e-ulasti-p386047",
+   "zaman": "2026-12-02T09:09:14+03:00",
+   "kelimeler": [
+    "75",
+    "istan",
+    "trafi",
+    "ulast",
+    "vurdu",
+    "yagis",
+    "yogun",
+    "yuzde"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "3eb0dbdef292"
+  },
+  "fbdb75c9d089": {
+   "id": "fbdb75c9d089",
+   "kaynak": "Sözcü",
+   "baslik": "Eğitime kar engeli! Çok sayıda ilçede okullar tatil edildi",
+   "ozet": "",
+   "link": "https://www.sozcu.com.tr/egitime-kar-engeli-cok-sayida-ilcede-okullar-tatil-edildi-p386007",
+   "zaman": "2026-12-02T09:12:24+03:00",
+   "kelimeler": [
+    "edild",
+    "egiti",
+    "engel",
+    "ilced",
+    "kar",
+    "okull",
+    "sayid",
+    "tatil"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "4ec286dd9c14"
   }
  },
  "kayit": [
+  "02.12 09:16:01  3 yeni haber",
   "02.12 09:01:29  6 yeni haber",
   "02.12 08:45:55  3 yeni haber",
   "02.12 08:31:07  1 yeni haber",
@@ -28248,8 +28352,7 @@
   "30.11 01:33:42  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): AA · İspanyollar genel seçimlerde tercihlerini 8 yıl sonra sağ bloktan yana",
   "30.11 01:31:48  1 yeni haber",
   "30.11 01:15:58  2 yeni haber",
-  "30.11 01:03:56  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): TRT Haber · Asgari ücret maratonu başlıyor",
-  "30.11 01:01:21  2 yeni haber"
+  "30.11 01:03:56  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): TRT Haber · Asgari ücret maratonu başlıyor"
  ],
  "otomatik": false
 }
