@@ -1,24 +1,5 @@
 {
  "haberler": {
-  "510d0e530cf7": {
-   "id": "510d0e530cf7",
-   "kaynak": "AA",
-   "baslik": "Premier Lig'deki Merseyside derbisinde kazanan çıkmadı",
-   "ozet": "İngiltere Premier Lig'deki Merseyside derbisinde, Everton ile Liverpool 1-1 berabere kaldı.",
-   "link": "https://www.aa.com.tr/tr/spor/premier-ligdeki-merseyside-derbisinde-kazanan-cikmadi/4142164",
-   "zaman": "2026-11-29T17:47:42+03:00",
-   "kelimeler": [
-    "cikma",
-    "deki",
-    "derbi",
-    "kazan",
-    "lig",
-    "merse",
-    "premi"
-   ],
-   "durum": "yeni",
-   "oncelikli": true
-  },
   "be5dd2f72022": {
    "id": "be5dd2f72022",
    "kaynak": "BBC Türkçe",
@@ -21879,7 +21860,10 @@
     "yukse"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "AA"
+   ]
   },
   "fb0ff9570bca": {
    "id": "fb0ff9570bca",
@@ -31599,7 +31583,10 @@
     "yil"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "281890d0d2ed": {
    "id": "281890d0d2ed",
@@ -31724,9 +31711,177 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "736b95d2895a": {
+   "id": "736b95d2895a",
+   "kaynak": "TRT Haber",
+   "baslik": "Suriye'nin Ankara Büyükelçiliği 14 yıl aradan sonra faaliyetlerine başladı",
+   "ozet": "Suriye'nin Ankara Büyükelçiliği, 14 yıl aradan sonra elçilik faaliyetlerine yeniden başladı.",
+   "link": "https://www.trthaber.com/haber/turkiye/suriyenin-ankara-buyukelciligi-14-yil-aradan-sonra-faaliyetlerine-basladi-965226.html",
+   "zaman": "2026-12-02T16:56:00+03:00",
+   "kelimeler": [
+    "14",
+    "ankar",
+    "arada",
+    "basla",
+    "buyuk",
+    "faali",
+    "nin",
+    "suriy",
+    "yil"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "b09ddd9d89f1"
+  },
+  "db1fcea0253d": {
+   "id": "db1fcea0253d",
+   "kaynak": "TRT Haber",
+   "baslik": "Türk dünyasının üniversiteleri İstanbul'da ortak gelecek için buluşuyor",
+   "ozet": "Türk Devletleri Teşkilatı çatısı altındaki Türk Üniversiteler Birliğinin TÜRKÜNİB 9. Genel Kurulu, 7 Aralık'ta İstanbul'da gerçekleştirilecek.",
+   "link": "https://www.trthaber.com/haber/turk-dunyasi/turk-dunyasinin-universiteleri-istanbulda-ortak-gelecek-icin-bulusuyor-965231.html",
+   "zaman": "2026-12-02T17:21:00+03:00",
+   "kelimeler": [
+    "bulus",
+    "dunya",
+    "gelec",
+    "istan",
+    "ortak",
+    "turk",
+    "unive"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "33561c4ed6e3": {
+   "id": "33561c4ed6e3",
+   "kaynak": "TRT Haber",
+   "baslik": "DMM'den Türkiye ile İsrail arasındaki ticaretin devam ettiği iddialarına yalanlama",
+   "ozet": "İletişim Başkanlığı Dezenformasyonla Mücadele Merkezi DMM, bazı basın yayın organlarında ve sosyal medya hesaplarında yer alan \"Türkiye ile İsrail arasındaki ticaretin devam ettiği ve arttığı\" yönündeki iddiaların tamamen gerçek dışı olduğunu açıkladı.",
+   "link": "https://www.trthaber.com/haber/gundem/dmmden-turkiye-ile-israil-arasindaki-ticaretin-devam-ettigi-iddialarina-yalanlama-965230.html",
+   "zaman": "2026-12-02T17:38:00+03:00",
+   "kelimeler": [
+    "arasi",
+    "den",
+    "devam",
+    "dmm",
+    "ettig",
+    "iddia",
+    "israi",
+    "ticar",
+    "turki",
+    "yalan"
+   ],
+   "durum": "yeni",
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "AA"
+   ]
+  },
+  "c451189d3b98": {
+   "id": "c451189d3b98",
+   "kaynak": "AA",
+   "baslik": "Çanakkale'nin Yenice ilçesinde eğitime 1 gün ara verildi",
+   "ozet": "Çanakkale'nin Yenice ilçesinde olumsuz hava koşulları nedeniyle eğitime bir gün ara verildi.",
+   "link": "https://www.aa.com.tr/tr/gundem/canakkalenin-yenice-ilcesinde-egitime-1-gun-ara-verildi/4145668",
+   "zaman": "2026-12-02T17:44:02+03:00",
+   "kelimeler": [
+    "ara",
+    "canak",
+    "egiti",
+    "gun",
+    "ilces",
+    "nin",
+    "veril",
+    "yenic"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "00d21f99f8d1"
+  },
+  "cab8138af544": {
+   "id": "cab8138af544",
+   "kaynak": "Hürriyet",
+   "baslik": "Haraç çetesi akaryakıt istasyonunu kurşunladı: 8 şüpheli gözaltına alındı",
+   "ozet": "Haraç çetesi, Bolu'daki bir akaryakıt istasyonunu hedef aldı. Akaryakıt istasyonuna gelip işletmecilerden haraç isteyen 8 şüpheliden 2'si, istekleri reddedilince çıkan kavgada iş yerine 7 kez ateş etti. Şüpheliler gözaltına alındı.",
+   "link": "https://www.hurriyet.com.tr/gundem/harac-cetesi-akaryakit-istasyonunu-kursunladi-8-supheli-gozaltina-alindi-43398970",
+   "zaman": "2026-12-02T17:50:00+03:00",
+   "kelimeler": [
+    "akary",
+    "alind",
+    "cetes",
+    "gozal",
+    "harac",
+    "istas",
+    "kursu",
+    "suphe"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "0b75c92522b1": {
+   "id": "0b75c92522b1",
+   "kaynak": "TRT Haber",
+   "baslik": "Cumhurbaşkanı Erdoğan, DEM Parti heyetini kabul etti",
+   "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, Halkların Eşitlik ve Demokrasi Partisi DEM Parti heyetinde yer alan TBMM Başkanvekili ve DEM Parti Van Milletvekili Pervin Buldan, DEM Parti Eş Genel Başkanı Tuncer Bakırhan ve DEM Parti Sözcüsü Ayşegül Doğan'ı Cumhurbaşkanlığı Külliyesinde…",
+   "link": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-dem-parti-heyetini-kabul-etti-965232.html",
+   "zaman": "2026-12-02T17:52:00+03:00",
+   "kelimeler": [
+    "cumhu",
+    "dem",
+    "erdog",
+    "etti",
+    "heyet",
+    "kabul",
+    "parti"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "74834180f838"
+  },
+  "0465b63a4e6d": {
+   "id": "0465b63a4e6d",
+   "kaynak": "Sözcü",
+   "baslik": "Mecidiyeköy'de İETT otobüsü ile otomobil çarpıştı: Yaralılar var",
+   "ozet": "",
+   "link": "https://www.sozcu.com.tr/mecidiyekoy-de-kaza-otobus-ile-otomobil-carpisti-p386214",
+   "zaman": "2026-12-02T17:53:31+03:00",
+   "kelimeler": [
+    "carpi",
+    "iett",
+    "mecid",
+    "otobu",
+    "otomo",
+    "yaral"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "eda8c7b0e85d": {
+   "id": "eda8c7b0e85d",
+   "kaynak": "AA",
+   "baslik": "DMM, \"Türkiye ile İsrail arasındaki ticaretin devam ettiği\" iddiasını yalanladı",
+   "ozet": "Cumhurbaşkanlığı İletişim Başkanlığı Dezenformasyonla Mücadele Merkezi (DMM), bazı basın yayın organlarında yer alan \"Türkiye ile İsrail arasındaki ticaretin devam ettiği ve arttığı\" yönündeki iddiaların doğru olmadığını bildirdi.",
+   "link": "https://www.aa.com.tr/tr/gundem/dmm-turkiye-ile-israil-arasindaki-ticaretin-devam-ettigi-iddiasini-yalanladi/4145688",
+   "zaman": "2026-12-02T17:57:42+03:00",
+   "kelimeler": [
+    "arasi",
+    "devam",
+    "dmm",
+    "ettig",
+    "iddia",
+    "israi",
+    "ticar",
+    "turki",
+    "yalan"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "33561c4ed6e3"
   }
  },
  "kayit": [
+  "02.12 18:01:31  4 yeni haber",
   "02.12 17:46:04  5 yeni haber",
   "02.12 17:31:21  2 yeni haber",
   "02.12 17:18:32  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): TRT Haber · Bakan Gürlek: 6 faili meçhul dosyada 15 şüpheli tutuklandı",
@@ -31925,8 +32080,7 @@
   "30.11 14:01:18  4 yeni haber",
   "30.11 13:45:59  4 yeni haber",
   "30.11 13:31:30  2 yeni haber",
-  "30.11 13:15:58  3 yeni haber",
-  "30.11 13:01:29  4 yeni haber"
+  "30.11 13:15:58  3 yeni haber"
  ],
  "otomatik": false
 }
