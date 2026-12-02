@@ -1,30 +1,5 @@
 {
  "haberler": {
-  "b78228a3ed06": {
-   "id": "b78228a3ed06",
-   "kaynak": "NTV",
-   "baslik": "Süper Loto çekiliş sonuçları belli oldu: 25 Ağustos 2026 MPİ Süper Loto kazandıran numaraları sorgulama ekranı",
-   "ozet": "Süper Loto sonuçları için beklenen an geldi. Milyonlarca liralık büyük ikramiyenin sahibini bulup bulmadığı merak ediliyor. Süper Loto oyununda 6 bilen büyük ikramiyeyi almaya hak kazanırken; 5, 4, 3 ve 2 bilenler de farklı oranlarda ikramiye kazanıyor.",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-super-loto-cekilis-sonuclari-belli-oldu-mpi-super-loto-kazandiran-numaralari-sorgulama-ekrani-1753187",
-   "zaman": "2026-11-29T21:40:10+03:00",
-   "kelimeler": [
-    "2026",
-    "25",
-    "agust",
-    "belli",
-    "cekil",
-    "ekran",
-    "kazan",
-    "loto",
-    "mpi",
-    "numar",
-    "sonuc",
-    "sorgu",
-    "super"
-   ],
-   "durum": "engelli",
-   "oncelikli": true
-  },
   "2d42f42ade80": {
    "id": "2d42f42ade80",
    "kaynak": "AA",
@@ -31544,7 +31519,8 @@
     "vatan"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "81e28cf3d6cd": {
    "id": "81e28cf3d6cd",
@@ -32119,7 +32095,8 @@
    "durum": "yeni",
    "oncelikli": false,
    "diger_kaynaklar": [
-    "AA"
+    "AA",
+    "NTV"
    ]
   },
   "6a559e78f820": {
@@ -32262,7 +32239,10 @@
     "yatir"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "Hürriyet"
+   ]
   },
   "242cb99027bd": {
    "id": "242cb99027bd",
@@ -32844,6 +32824,87 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "235c5af3fd65"
+  },
+  "f250180b2517": {
+   "id": "f250180b2517",
+   "kaynak": "AA",
+   "baslik": "Fransız bankası siber saldırıya uğradı",
+   "ozet": "Fransa'da bankacılık grubu BPCE bünyesinde faaliyet gösteren kooperatif bankası BRED Banque Populaire'in siber saldırıya uğradığı bildirildi.",
+   "link": "https://www.aa.com.tr/tr/dunya/fransiz-bankasi-siber-saldiriya-ugradi/4145889",
+   "zaman": "2026-12-02T21:31:53+03:00",
+   "kelimeler": [
+    "banka",
+    "frans",
+    "saldi",
+    "siber",
+    "ugrad"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "125a4a8d91a0"
+  },
+  "1ae11a6d7dfe": {
+   "id": "1ae11a6d7dfe",
+   "kaynak": "Hürriyet",
+   "baslik": "SPK’dan yatırımcılara dolandırıcılık uyarısı",
+   "ozet": "Sermaye Piyasası Kurulu (SPK), yatırımcılara Kurul yöneticisi ve personelinin adını kullanarak kendileriyle iletişime geçen ve haksız menfaat sağlamaya çalışan kişilere itibar etmemeleri yönünde uyarıda bulundu.",
+   "link": "https://www.hurriyet.com.tr/gundem/spkdan-yatirimcilara-dolandiricilik-uyarisi-43399143",
+   "zaman": "2026-12-02T21:35:00+03:00",
+   "kelimeler": [
+    "dan",
+    "dolan",
+    "spk",
+    "uyari",
+    "yatir"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "db2cdd24681f"
+  },
+  "7bf673db80e8": {
+   "id": "7bf673db80e8",
+   "kaynak": "TRT Haber",
+   "baslik": "ABD Senatosu, Epstein dosyalarının açıklanmasını kolaylaştıracak yasa tasarısını kabul etti",
+   "ozet": "ABD Senatosu, çocuklara yönelik cinsel istismar ve insan kaçakçılığı suçları yöneltilen Jeffrey Epstein hakkındaki soruşturma dosyalarının daha kapsamlı şekilde açıklanmasını sağlamayı amaçlayan yasa tasarısını oy birliğiyle kabul etti.",
+   "link": "https://www.trthaber.com/haber/dunya/abd-senatosu-epstein-dosyalarinin-aciklanmasini-kolaylastiracak-yasa-tasarisini-kabul-etti-965248.html",
+   "zaman": "2026-12-02T21:37:00+03:00",
+   "kelimeler": [
+    "abd",
+    "acikl",
+    "dosya",
+    "epste",
+    "etti",
+    "kabul",
+    "kolay",
+    "senat",
+    "tasar",
+    "yasa"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "9e9ffd3d1345"
+  },
+  "1e5f72fc8ff5": {
+   "id": "1e5f72fc8ff5",
+   "kaynak": "NTV",
+   "baslik": "Bakan Fidan'dan NATO mesajı: Türkiye katkılarını kararlılıkla sürdürecek",
+   "ozet": "Dışişleri Bakanı Hakan Fidan, NATO'da Avrupalı müttefiklerin daha fazla sorumluluk üstlenmesi gerektiğini belirterek Türkiye'nin bölgesel güvenliğe katkılarını sürdüreceğini söyledi.",
+   "link": "https://www.ntv.com.tr/turkiye/bakan-fidandan-nato-mesaji-turkiye-katkilarini-kararlilikla-surdurecek-1753663",
+   "zaman": "2026-12-02T21:41:44+03:00",
+   "kelimeler": [
+    "bakan",
+    "dan",
+    "fidan",
+    "karar",
+    "katki",
+    "mesaj",
+    "nato",
+    "surdu",
+    "turki"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "843a4da706b3"
   }
  },
  "kayit": [
