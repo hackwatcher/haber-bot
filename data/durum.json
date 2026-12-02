@@ -1,46 +1,5 @@
 {
  "haberler": {
-  "3e944cca62cf": {
-   "id": "3e944cca62cf",
-   "kaynak": "TRT Haber",
-   "baslik": "İstanbul'da midibüsün devrilmesi sonucu 5 kişi yaralandı",
-   "ozet": "İstanbul Büyükçekmece'de midibüsün devrilmesi sonucu 5 kişi yaralandı.",
-   "link": "https://www.trthaber.com/haber/turkiye/istanbulda-midibusun-devrilmesi-sonucu-5-kisi-yaralandi-964814.html",
-   "zaman": "2026-11-29T19:07:00+03:00",
-   "kelimeler": [
-    "devri",
-    "istan",
-    "kisi",
-    "midib",
-    "sonuc",
-    "yaral"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "d2630560363f": {
-   "id": "d2630560363f",
-   "kaynak": "AA",
-   "baslik": "Al Sharq Forum 2026'da Arapçanın dijital dünyadaki yeri ele alındı",
-   "ozet": "İstanbul'da düzenlenen ve Anadolu Ajansının (AA) global iletişim ortağı olduğu Al Sharq Forum 2026 kapsamında \"BilAraby: Kendi Bilgisini Üreten Bir Bölge\" paneli düzenlendi.",
-   "link": "https://www.aa.com.tr/tr/gundem/al-sharq-forum-2026da-arapcanin-dijital-dunyadaki-yeri-ele-alindi/4142210",
-   "zaman": "2026-11-29T19:10:34+03:00",
-   "kelimeler": [
-    "2026",
-    "al",
-    "alind",
-    "arapc",
-    "dijit",
-    "dunya",
-    "ele",
-    "forum",
-    "sharq",
-    "yeri"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "7d780e24019b"
-  },
   "2f95679f648f": {
    "id": "2f95679f648f",
    "kaynak": "NTV",
@@ -31687,7 +31646,8 @@
    "oncelikli": false,
    "diger_kaynaklar": [
     "TRT Haber",
-    "Hürriyet"
+    "Hürriyet",
+    "AA"
    ]
   },
   "eda8c7b0e85d": {
@@ -32190,7 +32150,10 @@
     "yildi"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "993c2d37cf3a": {
    "id": "993c2d37cf3a",
@@ -32229,9 +32192,141 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "c77bfd07c76e": {
+   "id": "c77bfd07c76e",
+   "kaynak": "TRT Haber",
+   "baslik": "Mecidiyeköy'de İETT otobüsü ile otomobil çarpıştı: 10 yaralı",
+   "ozet": "İstanbul Mecidiyeköy'de otomobil ile özel halk otobüsünün çarpışması sonucu 10 kişi yaralandı.",
+   "link": "https://www.trthaber.com/haber/turkiye/mecidiyekoyde-iett-otobusu-ile-otomobil-carpisti-10-yarali-965234.html",
+   "zaman": "2026-12-02T18:01:00+03:00",
+   "kelimeler": [
+    "10",
+    "carpi",
+    "iett",
+    "mecid",
+    "otobu",
+    "otomo",
+    "yaral"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "0465b63a4e6d"
+  },
+  "55b3b4825c3b": {
+   "id": "55b3b4825c3b",
+   "kaynak": "TRT Haber",
+   "baslik": "AK Parti'de Siyasi ve Hukuki İşler Başkanlığına Yıldız atandı",
+   "ozet": "AK Parti Sözcüsü Ömer Çelik, Cumhurbaşkanı ve AK Parti Genel Başkanı Recep Tayyip Erdoğan'ın takdirleriyle MKYK Üyesi Haydar Ali Yıldız'ın Siyasi ve Hukuki İşler Başkanlığına atandığını duyurdu.",
+   "link": "https://www.trthaber.com/haber/gundem/ak-partide-siyasi-ve-hukuki-isler-baskanligina-yildiz-atandi-965237.html",
+   "zaman": "2026-12-02T18:52:00+03:00",
+   "kelimeler": [
+    "ak",
+    "atand",
+    "baska",
+    "hukuk",
+    "isler",
+    "parti",
+    "siyas",
+    "yildi"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "e929dfd5daf7"
+  },
+  "2fea3b602d64": {
+   "id": "2fea3b602d64",
+   "kaynak": "AA",
+   "baslik": "Şişli'de otomobil ile özel halk otobüsünün çarpıştığı kazada 10 kişi yaralandı",
+   "ozet": "Şişli Mecidiyeköy'de otomobil ile özel halk otobüsünün çarpışması sonucu 10 kişi yaralandı.",
+   "link": "https://www.aa.com.tr/tr/gundem/sislide-otomobil-ile-ozel-halk-otobusunun-carpistigi-kazada-10-kisi-yaralandi/4145768",
+   "zaman": "2026-12-02T18:57:47+03:00",
+   "kelimeler": [
+    "10",
+    "carpi",
+    "halk",
+    "kazad",
+    "kisi",
+    "otobu",
+    "otomo",
+    "ozel",
+    "sisli",
+    "yaral"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "0465b63a4e6d"
+  },
+  "3b0830477d44": {
+   "id": "3b0830477d44",
+   "kaynak": "AA",
+   "baslik": "BM üyesi 38 ülkeden Taiz'deki Husi kuşatmasının kaldırılması çağrısı",
+   "ozet": "Birleşmiş Milletlere (BM) üye 38 ülke, BM Güvenlik Konseyinden Husilerin Yemen'in Taiz kentindeki kuşatmasının kaldırılmasını talep etmesi çağrısında bulundu.",
+   "link": "https://www.aa.com.tr/tr/dunya/bm-uyesi-38-ulkeden-taizdeki-husi-kusatmasinin-kaldirilmasi-cagrisi/4145769",
+   "zaman": "2026-12-02T18:57:48+03:00",
+   "kelimeler": [
+    "38",
+    "bm",
+    "cagri",
+    "deki",
+    "husi",
+    "kaldi",
+    "kusat",
+    "taiz",
+    "ulked",
+    "uyesi"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "712dbcd9af07": {
+   "id": "712dbcd9af07",
+   "kaynak": "AA",
+   "baslik": "Boğaziçi Üniversitesi, Belçika'daki Vrije Universiteit Brussel ile tüm ikili işbirliklerini askıya aldı",
+   "ozet": "Boğaziçi Üniversitesi, Belçika'daki Vrije Universiteit Brussel (VUB) ile yürüttüğü tüm ikili işbirliği faaliyetlerini tek taraflı olarak askıya aldığını bildirdi.",
+   "link": "https://www.aa.com.tr/tr/gundem/bogazici-universitesi-belcikadaki-vrije-universiteit-brussel-ile-tum-ikili-isbirliklerini-askiya-aldi/4145777",
+   "zaman": "2026-12-02T19:06:35+03:00",
+   "kelimeler": [
+    "aldi",
+    "askiy",
+    "belci",
+    "bogaz",
+    "bruss",
+    "daki",
+    "ikili",
+    "isbir",
+    "tum",
+    "unive",
+    "vrije"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "d7c1b8611ae1": {
+   "id": "d7c1b8611ae1",
+   "kaynak": "Sözcü",
+   "baslik": "AK Parti'de Hayati Yazıcı'nın yerine Haydar Ali Yıldız atandı",
+   "ozet": "",
+   "link": "https://www.sozcu.com.tr/hayati-yazici-nin-yerine-gelen-isim-belli-oldu-p386221",
+   "zaman": "2026-12-02T19:08:36+03:00",
+   "kelimeler": [
+    "ak",
+    "ali",
+    "atand",
+    "hayat",
+    "hayda",
+    "nin",
+    "parti",
+    "yazic",
+    "yerin",
+    "yildi"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "02.12 19:16:19  3 yeni haber",
   "02.12 19:01:24  2 yeni haber",
   "02.12 18:51:18  6 yeni haber",
   "02.12 18:33:20  8 yeni haber",
@@ -32430,8 +32525,7 @@
   "30.11 15:01:29  4 yeni haber",
   "30.11 14:46:13  6 yeni haber",
   "30.11 14:31:14  10 yeni haber",
-  "30.11 14:18:11  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Story + Facebook_reels): XHABER · ▬ Asgari ücret: 28 bin 75 TL",
-  "30.11 14:16:10  5 yeni haber"
+  "30.11 14:18:11  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Story + Facebook_reels): XHABER · ▬ Asgari ücret: 28 bin 75 TL"
  ],
  "otomatik": false
 }
