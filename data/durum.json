@@ -1,32 +1,5 @@
 {
  "haberler": {
-  "2d42f42ade80": {
-   "id": "2d42f42ade80",
-   "kaynak": "AA",
-   "baslik": "Husiler: Suudi Arabistan'da El-Osmaniye Gaz Tesisi ile Şedgum Gaz İstasyonu'nu hedef aldık",
-   "ozet": "Husiler, Suudi Arabistan'da El-Ahsa'daki El-Osmaniye Gaz Tesisi ile Doğu Bölgesi'ndeki Şedgum Gaz İstasyonu'nu hedef aldıklarını bildirdi.",
-   "link": "https://www.aa.com.tr/tr/dunya/husiler-suudi-arabistanda-el-osmaniye-gaz-tesisi-ile-sedgum-gaz-istasyonunu-hedef-aldik/4142311",
-   "zaman": "2026-11-29T22:09:19+03:00",
-   "kelimeler": [
-    "aldik",
-    "arabi",
-    "el",
-    "gaz",
-    "hedef",
-    "husil",
-    "istas",
-    "nu",
-    "osman",
-    "sedgu",
-    "suudi",
-    "tesis"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "TRT Haber"
-   ]
-  },
   "ad7dbcdd443f": {
    "id": "ad7dbcdd443f",
    "kaynak": "NTV",
@@ -87,28 +60,6 @@
    "durum": "yeni",
    "oncelikli": false,
    "diger_kaynaklar": []
-  },
-  "61052f2665b3": {
-   "id": "61052f2665b3",
-   "kaynak": "AA",
-   "baslik": "Husiler: Suudi Arabistan'da gaz istasyonları da dahil 5 noktayı hedef aldık",
-   "ozet": "Yemen'de İran destekli Husiler, Suudi Arabistan'ın El-Ahsa bölgesindeki El-Osmaniyye Gaz Tesisi ile Doğu Bölgesi'ndeki Şedgum Gaz İstasyonu'nun da aralarında bulunduğu hedeflere 5 saldırı düzenlediklerini duyurdu.",
-   "link": "https://www.aa.com.tr/tr/dunya/husiler-suudi-arabistanda-gaz-istasyonlari-da-dahil-5-noktayi-hedef-aldik/4142311",
-   "zaman": "2026-11-29T22:09:19+03:00",
-   "kelimeler": [
-    "aldik",
-    "arabi",
-    "dahil",
-    "gaz",
-    "hedef",
-    "husil",
-    "istas",
-    "nokta",
-    "suudi"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "2d42f42ade80"
   },
   "b806b980572c": {
    "id": "b806b980572c",
@@ -21035,7 +20986,10 @@
     "yagis"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "e08c0a725cfd": {
    "id": "e08c0a725cfd",
@@ -32290,7 +32244,8 @@
    "oncelikli": true,
    "diger_kaynaklar": [
     "Sözcü",
-    "TRT Haber"
+    "TRT Haber",
+    "AA"
    ]
   },
   "4a8ed2d81536": {
@@ -32981,9 +32936,141 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "062352100d74"
+  },
+  "84ed676a8d7b": {
+   "id": "84ed676a8d7b",
+   "kaynak": "TRT Haber",
+   "baslik": "Bazı il ve ilçelerde eğitime kar tatili",
+   "ozet": "Yoğun kar yağışı ve soğuk hava nedeniyle bazı illerde yarın eğitime ara verildi.",
+   "link": "https://www.trthaber.com/haber/turkiye/bazi-il-ve-ilcelerde-egitime-kar-tatili-965242.html",
+   "zaman": "2026-12-02T20:00:00+03:00",
+   "kelimeler": [
+    "bazi",
+    "egiti",
+    "il",
+    "ilcel",
+    "kar",
+    "tatil"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "3bb2c2a36be0"
+  },
+  "2482623c4d5d": {
+   "id": "2482623c4d5d",
+   "kaynak": "AA",
+   "baslik": "Dünya çapında toplu deniz canlısı ölümleri süper El Nino ile ilişkilendirildi",
+   "ozet": "Dünya çapında farklı bölgelerde görülen toplu deniz canlısı ölümleri, Doğu Pasifik Okyanusu'na alışılmadık derecede sıcak sular taşıyan ve besin ağlarını bozan bu yılki süper El Nino ile ilişkilendirildi.",
+   "link": "https://www.aa.com.tr/tr/dunya/dunya-capinda-toplu-deniz-canlisi-olumleri-super-el-nino-ile-iliskilendirildi/4145913",
+   "zaman": "2026-12-02T22:00:36+03:00",
+   "kelimeler": [
+    "canli",
+    "capin",
+    "deniz",
+    "dunya",
+    "el",
+    "ilisk",
+    "nino",
+    "oluml",
+    "super",
+    "toplu"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "1c07492c0ccb": {
+   "id": "1c07492c0ccb",
+   "kaynak": "AA",
+   "baslik": "İran: ABD'nin deniz ablukası uluslararası hukuku ihlal ediyor",
+   "ozet": "İran Dışişleri Bakanlığı, ABD'nin ekonomik yaptırımları ve deniz ablukasını uluslararası hukukun ihlali olarak nitelendirerek, Tahran'ın ulusal çıkarlarını ve güvenliğini korumak için gerekli tedbirleri alma hakkına sahip olduğunu bildirdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/iran-abdnin-deniz-ablukasi-uluslararasi-hukuku-ihlal-ediyor/4145914",
+   "zaman": "2026-12-02T22:00:45+03:00",
+   "kelimeler": [
+    "abd",
+    "abluk",
+    "deniz",
+    "ediyo",
+    "hukuk",
+    "ihlal",
+    "iran",
+    "nin",
+    "ulusl"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "e3777e4c0489": {
+   "id": "e3777e4c0489",
+   "kaynak": "Hürriyet",
+   "baslik": "Bakan Bolat: Türkiye'den de BAE'ye 800 milyon dolarlık doğrudan yatırım akışı olmuştur",
+   "ozet": "Ticaret Bakanı Ömer Bolat, Birleşik Arap Emirlikleri'nden (BAE) Türkiye'ye 9,2 milyar dolarlık yabancı doğrudan yatırım geldiğini belirterek, \"Türkiye'den de BAE'ye 800 milyon dolarlık doğrudan yatırım akışı olmuştur.\" dedi.",
+   "link": "https://www.hurriyet.com.tr/gundem/bakan-bolat-turkiyeden-de-baeye-800-milyon-dolarlik-dogrudan-yatirim-akisi-olmustur-43399169",
+   "zaman": "2026-12-02T22:01:49+03:00",
+   "kelimeler": [
+    "800",
+    "akisi",
+    "bae",
+    "bakan",
+    "bolat",
+    "den",
+    "dogru",
+    "dolar",
+    "milyo",
+    "olmus",
+    "turki",
+    "yatir",
+    "ye"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "cdba0f8e6927": {
+   "id": "cdba0f8e6927",
+   "kaynak": "AA",
+   "baslik": "Trump'ın Suriye'ye silah satışının önünü açan kararı yürürlüğe girdi",
+   "ozet": "ABD Başkanı Donald Trump'ın imzaladığı ve Suriye'nin ABD askeri yardımlarından, savunma ekipmanından ve savunma hizmetlerinden yararlanabilmesine imkan tanıyan kararı yürürlüğe girdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/trumpin-suriyeye-silah-satisinin-onunu-acan-karari-yururluge-girdi/4145917",
+   "zaman": "2026-12-02T22:05:37+03:00",
+   "kelimeler": [
+    "acan",
+    "girdi",
+    "in",
+    "karar",
+    "onunu",
+    "satis",
+    "silah",
+    "suriy",
+    "trump",
+    "ye",
+    "yurur"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "86202c710777": {
+   "id": "86202c710777",
+   "kaynak": "AA",
+   "baslik": "Bakan Işıkhan: Asgari ücrette ortak aklı esas alacağız",
+   "ozet": "Çalışma ve Sosyal Güvenlik Bakanı Işıkhan, 2027'de geçerli olacak asgari ücreti belirlemek üzere Asgari Ücret Tespit Komisyonu'nun 9 Aralık'ta toplanacağını belirterek, süreçte sosyal diyalog ve ortak aklın esas alınacağını bildirdi.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/bakan-isikhan-asgari-ucrette-ortak-akli-esas-alacagiz/4145918",
+   "zaman": "2026-12-02T22:06:07+03:00",
+   "kelimeler": [
+    "akli",
+    "alaca",
+    "asgar",
+    "bakan",
+    "esas",
+    "isikh",
+    "ortak",
+    "ucret"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "28fdd5fd3a7c"
   }
  },
  "kayit": [
+  "02.12 22:16:10  4 yeni haber",
   "02.12 22:01:26  2 yeni haber",
   "02.12 21:34:00  3 yeni haber",
   "02.12 21:16:20  4 yeni haber",
@@ -33182,8 +33269,7 @@
   "30.11 17:46:25  3 yeni haber",
   "30.11 17:31:17  4 yeni haber",
   "30.11 17:16:17  1 yeni haber",
-  "30.11 17:01:21  4 yeni haber",
-  "30.11 16:46:00  6 yeni haber"
+  "30.11 17:01:21  4 yeni haber"
  ],
  "otomatik": false
 }
