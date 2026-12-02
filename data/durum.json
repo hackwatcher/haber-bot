@@ -1,28 +1,5 @@
 {
  "haberler": {
-  "2f95679f648f": {
-   "id": "2f95679f648f",
-   "kaynak": "NTV",
-   "baslik": "Sipariş götürdüğü kadını yumruklayan kurye tutuklandı. Saldırıya uğrayan kadın o anları anlattı",
-   "ozet": "Antalya'da sipariş götürdüğü kadını yumruklayarak bayıltan kurye yakalanarak tutuklandı. Saldırıya uğrayan F.A. o anları hatırlamadığını, burnunda ve elmacık kemiğinde çatlak olduğunu söyledi.",
-   "link": "https://www.ntv.com.tr/turkiye/siparis-goturdugu-kadini-yumruklayan-kurye-tutuklandi-saldiriya-ugrayan-kadin-o-anlari-anlatti-1753141",
-   "zaman": "2026-11-29T19:25:17+03:00",
-   "kelimeler": [
-    "anlar",
-    "anlat",
-    "gotur",
-    "kadin",
-    "kurye",
-    "saldi",
-    "sipar",
-    "tutuk",
-    "ugray",
-    "yumru"
-   ],
-   "durum": "yeni",
-   "oncelikli": true,
-   "diger_kaynaklar": []
-  },
   "42f40a200937": {
    "id": "42f40a200937",
    "kaynak": "AA",
@@ -32300,7 +32277,10 @@
     "vrije"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "d7c1b8611ae1": {
    "id": "d7c1b8611ae1",
@@ -32323,9 +32303,129 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "30d94acdce25": {
+   "id": "30d94acdce25",
+   "kaynak": "AA",
+   "baslik": "Sanayi ve Teknoloji Bakanı Kacır: 2027'de sanayiyi çok daha güçlü şekilde destekleyeceğiz",
+   "ozet": "Bakan Kacır, 2027'de sanayiyi çok daha güçlü şekilde destekleyeceklerini belirterek, \"Finansman maliyetlerinde ve finansmana erişimde ve emek maliyetleri konusunda sanayimiz için yeni destek paketlerini yakında sizlerle paylaşacağız.\" dedi.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/sanayi-ve-teknoloji-bakani-kacir-2027de-sanayiyi-cok-daha-guclu-sekilde-destekleyecegiz/4145697",
+   "zaman": "2026-12-02T18:04:17+03:00",
+   "kelimeler": [
+    "2027",
+    "bakan",
+    "deste",
+    "guclu",
+    "kacir",
+    "sanay",
+    "sekil",
+    "tekno"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "2c0575e5c346": {
+   "id": "2c0575e5c346",
+   "kaynak": "TRT Haber",
+   "baslik": "Çin, deney platformu olarak kullanılacak uzay aracı kompleksini fırlattı",
+   "ozet": "Çin, özel şirket tarafından yörünge deneyleri için platform olarak geliştirilen 2 kapsülden oluşan uzay aracı kompleksini uzaya gönderdi.",
+   "link": "https://www.trthaber.com/haber/dunya/cin-deney-platformu-olarak-kullanilacak-uzay-araci-kompleksini-firlatti-965238.html",
+   "zaman": "2026-12-02T18:31:00+03:00",
+   "kelimeler": [
+    "araci",
+    "cin",
+    "deney",
+    "firla",
+    "kompl",
+    "kulla",
+    "platf",
+    "uzay"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "5a65515e3e1c": {
+   "id": "5a65515e3e1c",
+   "kaynak": "TRT Haber",
+   "baslik": "Boğaziçi Üniversitesi, Vrije Universiteit Brussel ile ilişkilerini askıya aldı",
+   "ozet": "Boğaziçi Üniversitesi, Belçika'daki Vrije Universiteit Brussel VUB ile yürüttüğü tüm ikili iş birliği faaliyetlerini tek taraflı olarak askıya aldığını açıkladı.",
+   "link": "https://www.trthaber.com/haber/gundem/bogazici-universitesi-vrije-universiteit-brussel-ile-iliskilerini-askiya-aldi-965239.html",
+   "zaman": "2026-12-02T19:11:00+03:00",
+   "kelimeler": [
+    "aldi",
+    "askiy",
+    "bogaz",
+    "bruss",
+    "ilisk",
+    "unive",
+    "vrije"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "712dbcd9af07"
+  },
+  "4577af6d8efd": {
+   "id": "4577af6d8efd",
+   "kaynak": "AA",
+   "baslik": "IMF: Suriye'nin toparlanması ivme kazandı",
+   "ozet": "Uluslararası Para Fonu (IMF), Suriye'nin toparlanmasının ivme kazandığını, ekonomik büyümenin bu yıl çift haneli rakamlara ulaşabileceğini bildirdi.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/imf-suriyenin-toparlanmasi-ivme-kazandi/4145779",
+   "zaman": "2026-12-02T19:12:14+03:00",
+   "kelimeler": [
+    "imf",
+    "ivme",
+    "kazan",
+    "nin",
+    "suriy",
+    "topar"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
+  },
+  "71c875291709": {
+   "id": "71c875291709",
+   "kaynak": "AA",
+   "baslik": "ABD, İran yaptırımları kapsamında Pakistan merkezli bankanın BAE şubelerini hedef aldı",
+   "ozet": "ABD Hazine Bakanlığı, İran'ın yaptırımları delmesine yardımcı olduğu gerekçesiyle Pakistan merkezli United Bank Limited'in Birleşik Arap Emirlikleri (BAE) şubelerinin ABD muhabir bankacılığına erişimini kesecek düzenleme önerisinde bulundu.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/abd-iran-yaptirimlari-kapsaminda-pakistan-merkezli-bankanin-bae-subelerini-hedef-aldi/4145786",
+   "zaman": "2026-12-02T19:17:32+03:00",
+   "kelimeler": [
+    "abd",
+    "aldi",
+    "bae",
+    "banka",
+    "hedef",
+    "iran",
+    "kapsa",
+    "merke",
+    "pakis",
+    "subel",
+    "yapti"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "2ccee527f973": {
+   "id": "2ccee527f973",
+   "kaynak": "AA",
+   "baslik": "Türkiye ile Filistin güreş federasyonları işbirliği yapacak",
+   "ozet": "Türkiye Güreş Federasyonu ile Filistin Güreş Federasyonu arasında işbirliği protokolü imzalandı.",
+   "link": "https://www.aa.com.tr/tr/spor/turkiye-ile-filistin-gures-federasyonlari-isbirligi-yapacak/4145790",
+   "zaman": "2026-12-02T19:19:30+03:00",
+   "kelimeler": [
+    "feder",
+    "filis",
+    "gures",
+    "isbir",
+    "turki",
+    "yapac"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "02.12 19:31:26  5 yeni haber",
   "02.12 19:16:19  3 yeni haber",
   "02.12 19:01:24  2 yeni haber",
   "02.12 18:51:18  6 yeni haber",
@@ -32524,8 +32624,7 @@
   "30.11 15:16:01  3 yeni haber",
   "30.11 15:01:29  4 yeni haber",
   "30.11 14:46:13  6 yeni haber",
-  "30.11 14:31:14  10 yeni haber",
-  "30.11 14:18:11  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Story + Facebook_reels): XHABER · ▬ Asgari ücret: 28 bin 75 TL"
+  "30.11 14:31:14  10 yeni haber"
  ],
  "otomatik": false
 }
