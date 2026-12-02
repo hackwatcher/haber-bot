@@ -26344,7 +26344,10 @@
     "sefer"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "NTV"
+   ]
   },
   "9952806c97b0": {
    "id": "9952806c97b0",
@@ -27376,6 +27379,41 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "d631e57825c6"
+  },
+  "5177fb07305a": {
+   "id": "5177fb07305a",
+   "kaynak": "TRT Haber",
+   "baslik": "Başkentte kar etkili oldu",
+   "ozet": "Ankara'da gece saatlerinde kar yağışı etkisini gösterdi.",
+   "link": "https://www.trthaber.com/haber/turkiye/baskentte-kar-etkili-oldu-965100.html",
+   "zaman": "2026-12-02T04:55:00+03:00",
+   "kelimeler": [
+    "baske",
+    "etkil",
+    "kar"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "d631e57825c6"
+  },
+  "e0190a325e0e": {
+   "id": "e0190a325e0e",
+   "kaynak": "NTV",
+   "baslik": "BUDO’nun 12 seferi iptal edildi",
+   "ozet": "Bursa ile İstanbul arasında deniz ulaşımını sağlayan BUDO’nun, olumsuz hava şartları nedeniyle 2 Aralık Çarşamba günü gerçekleştireceği 12 sefer iptal edildi.",
+   "link": "https://www.ntv.com.tr/turkiye/budonun-12-seferi-iptal-edildi-1753521",
+   "zaman": "2026-12-02T06:11:08+03:00",
+   "kelimeler": [
+    "12",
+    "budo",
+    "edild",
+    "iptal",
+    "nun",
+    "sefer"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "38c792ab4a4f"
   }
  },
  "kayit": [
