@@ -20603,7 +20603,10 @@
     "unive"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "BBC Türkçe"
+   ]
   },
   "364a74fc6882": {
    "id": "364a74fc6882",
@@ -33397,6 +33400,25 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "6faf194a0f56"
+  },
+  "a3f86d9e24c1": {
+   "id": "a3f86d9e24c1",
+   "kaynak": "BBC Türkçe",
+   "baslik": "Ekrem İmamoğlu hakkında hangi soruşturma ve davalar var?",
+   "ozet": "Görevinden uzaklaştırılan İstanbul Büyükşehir Belediye Başkanı Ekrem İmamoğlu hakkında birçok soruşturma ve dava görülmeye devam ediyor",
+   "link": "https://www.bbc.com/turkce/articles/cgj5gq387wlo",
+   "zaman": "2026-12-03T03:00:57+03:00",
+   "kelimeler": [
+    "daval",
+    "ekrem",
+    "hakki",
+    "hangi",
+    "imamo",
+    "sorus"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "5149cb68bc68"
   }
  },
  "kayit": [
