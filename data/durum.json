@@ -1,48 +1,5 @@
 {
  "haberler": {
-  "da8c9a84191d": {
-   "id": "da8c9a84191d",
-   "kaynak": "Sözcü",
-   "baslik": "CHP Kurultay davasında gerekçeli karar açıklandı",
-   "ozet": "",
-   "link": "https://www.sozcu.com.tr/chp-kurultay-davasinda-gerekceli-karar-aciklandi-p385655",
-   "zaman": "2026-11-30T18:02:09+03:00",
-   "kelimeler": [
-    "acikl",
-    "chp",
-    "davas",
-    "gerek",
-    "karar",
-    "kurul"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "Hürriyet",
-    "NTV"
-   ]
-  },
-  "5672da068b97": {
-   "id": "5672da068b97",
-   "kaynak": "TRT Haber",
-   "baslik": "İsveç'te Kristersson yeniden başbakan seçildi",
-   "ozet": "İsveç Parlamentosunda Riksdag yapılan başbakanlık oylamasında, Ilımlı Muhafazakar Parti lideri Ulf Kristersson bir kez daha başbakanlık görevine seçildi.",
-   "link": "https://www.trthaber.com/haber/dunya/isvecte-kristersson-yeniden-basbakan-secildi-964922.html",
-   "zaman": "2026-11-30T18:04:00+03:00",
-   "kelimeler": [
-    "basba",
-    "isvec",
-    "krist",
-    "secil",
-    "te",
-    "yenid"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "AA"
-   ]
-  },
   "2ff7492fe245": {
    "id": "2ff7492fe245",
    "kaynak": "AA",
@@ -549,27 +506,6 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "da8c9a84191d"
-  },
-  "7629301fce79": {
-   "id": "7629301fce79",
-   "kaynak": "AA",
-   "baslik": "İsveç Parlamentosunda yapılan oylamada Kristersson yeniden başbakan seçildi",
-   "ozet": "İsveç Parlamentosunda (Riksdag) yapılan başbakanlık oylamasında, Ilımlı Muhafazakar Parti lideri Ulf Kristersson bir kez daha başbakanlık görevine seçildi.",
-   "link": "https://www.aa.com.tr/tr/dunya/isvec-parlamentosunda-yapilan-oylamada-kristersson-yeniden-basbakan-secildi/4143100",
-   "zaman": "2026-11-30T18:03:49+03:00",
-   "kelimeler": [
-    "basba",
-    "isvec",
-    "krist",
-    "oylam",
-    "parla",
-    "secil",
-    "yapil",
-    "yenid"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "5672da068b97"
   },
   "9c8f420c3e75": {
    "id": "9c8f420c3e75",
@@ -35457,9 +35393,91 @@
    "durum": "tekrar",
    "oncelikli": true,
    "tekrar_of": "a75f4073902e"
+  },
+  "d31f535bf81e": {
+   "id": "d31f535bf81e",
+   "kaynak": "TRT Haber",
+   "baslik": "Sarıyer'de karaya oturan gemideki 6 kişi kurtarıldı",
+   "ozet": "İstanbul Sarıyer'de olumsuz hava koşulları nedeniyle karaya oturan \"ALYA BEREN\" isimli kuru yük gemisindeki 10 kişilik mürettebatın tahliyesi için başlatılan kurtarma çalışmaları kapsamında 6 kişi halat yardımıyla gemiden alındı.",
+   "link": "https://www.trthaber.com/haber/turkiye/sariyerde-karaya-oturan-gemideki-6-kisi-kurtarildi-965359.html",
+   "zaman": "2026-12-03T17:24:00+03:00",
+   "kelimeler": [
+    "gemid",
+    "karay",
+    "kisi",
+    "kurta",
+    "otura",
+    "sariy"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "971b43fcffb2"
+  },
+  "6511f95f29ea": {
+   "id": "6511f95f29ea",
+   "kaynak": "AA",
+   "baslik": "Gazze Sağlık Bakanlığı, yakıt krizi nedeniyle sağlık ulaşımının durduğunu duyurdu",
+   "ozet": "Gazze'deki Sağlık Bakanlığı ambulanslara ve sağlık çalışanlarını taşıyan araçlara yakıt tedarik edilememesi nedeniyle tıbbi nakil hizmetlerinin durduğunu duyurdu ve uluslararası kurumlara acil müdahale çağrısı yaptı.",
+   "link": "https://www.aa.com.tr/tr/dunya/gazze-saglik-bakanligi-yakit-krizi-nedeniyle-saglik-ulasiminin-durdugunu-duyurdu/4146971",
+   "zaman": "2026-12-03T17:51:51+03:00",
+   "kelimeler": [
+    "bakan",
+    "durdu",
+    "duyur",
+    "gazze",
+    "krizi",
+    "neden",
+    "sagli",
+    "ulasi",
+    "yakit"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "4dbb6fb16250": {
+   "id": "4dbb6fb16250",
+   "kaynak": "Hürriyet",
+   "baslik": "Özgür Özel'den İmamoğlu'nun diplomasına ilişkin soruya yanıt",
+   "ozet": "Yeni Parti Genel Başkanı Özgür Özel, Türk Tabipleri Birliği'ni (TTB) ve Kamu Emekçileri Sendikaları Konfederasyonu'nu (KESK) ziyaret etti. Özel, Ekrem İmamoğlu'nun Belçika diplomasına ilişkin sorulan soruya yanıt verdi.",
+   "link": "https://www.hurriyet.com.tr/gundem/ozgur-ozelden-imamoglunun-diplomasina-iliskin-soruya-yanit-43400452",
+   "zaman": "2026-12-03T18:05:00+03:00",
+   "kelimeler": [
+    "den",
+    "diplo",
+    "ilisk",
+    "imamo",
+    "nun",
+    "ozel",
+    "ozgur",
+    "soruy",
+    "yanit"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "388c43135515": {
+   "id": "388c43135515",
+   "kaynak": "NTV",
+   "baslik": "Bakan Çiftçi, Diyarbakır'da kaykamlara Terörsüz Türkiye'yi anlatacak",
+   "ozet": "İçişleri Bakanı Mustafa Çiftçi, Terörsüz Türkiye süreci kapsamında saha ve koordinasyon toplantılarına Diyarbakır’da devam edecek. Bakan Çiftçi, yarın 28 ilden 116 kaymakamla bir araya gelecek.",
+   "link": "https://www.ntv.com.tr/turkiye/bakan-ciftci-diyarbakirda-kaykamlara-terorsuz-turkiyeyi-anlatacak-1753817",
+   "zaman": "2026-12-03T18:05:54+03:00",
+   "kelimeler": [
+    "anlat",
+    "bakan",
+    "ciftc",
+    "diyar",
+    "kayka",
+    "teror",
+    "turki",
+    "yi"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "03.12 18:16:15  3 yeni haber",
   "03.12 18:01:29  2 yeni haber",
   "03.12 17:46:12  6 yeni haber",
   "03.12 17:31:27  5 yeni haber",
@@ -35658,8 +35676,7 @@
   "01.12 14:46:11  6 yeni haber",
   "01.12 14:31:23  2 yeni haber",
   "01.12 14:16:06  5 yeni haber",
-  "01.12 14:02:13  7 yeni haber",
-  "01.12 13:45:59  8 yeni haber"
+  "01.12 14:02:13  7 yeni haber"
  ],
  "otomatik": false
 }
