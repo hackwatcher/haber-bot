@@ -1,42 +1,5 @@
 {
  "haberler": {
-  "4c47b5f642dc": {
-   "id": "4c47b5f642dc",
-   "kaynak": "TRT Haber",
-   "baslik": "Kamerun'da fil saldırısı: 1 turist hayatını kaybetti, 2 turist yaralandı",
-   "ozet": "Kamerun'da Mount Cameroon Milli Parkı yakınlarında yürüyüş yapan turist grubu, yaklaşık 15 filden oluşan bir sürünün saldırısına uğradı. Olayda İsviçreli turist hayatını kaybederken, İngiliz ve ABD'li turistler yaralandı.",
-   "link": "https://www.trthaber.com/haber/dunya/kamerunda-fil-saldirisi-1-turist-hayatini-kaybetti-2-turist-yaralandi-964838.html",
-   "zaman": "2026-11-30T07:46:00+03:00",
-   "kelimeler": [
-    "fil",
-    "hayat",
-    "kamer",
-    "kaybe",
-    "saldi",
-    "turis",
-    "yaral"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "305c9cb80570": {
-   "id": "305c9cb80570",
-   "kaynak": "Sözcü",
-   "baslik": "Haliç Köprüsü’nde 5 araçlı zincirleme kaza",
-   "ozet": "",
-   "link": "https://www.sozcu.com.tr/son-dakika-halic-koprusu-nde-5-aracli-zincirleme-kaza-p385435",
-   "zaman": "2026-11-30T07:55:26+03:00",
-   "kelimeler": [
-    "aracl",
-    "halic",
-    "kaza",
-    "kopru",
-    "nde",
-    "zinci"
-   ],
-   "durum": "yeni",
-   "oncelikli": true
-  },
   "cddfa8a1b757": {
    "id": "cddfa8a1b757",
    "kaynak": "Hürriyet",
@@ -33661,7 +33624,10 @@
     "tuzag"
    ],
    "durum": "yeni",
-   "oncelikli": true
+   "oncelikli": true,
+   "diger_kaynaklar": [
+    "Hürriyet"
+   ]
   },
   "3c4fcfb3b6ff": {
    "id": "3c4fcfb3b6ff",
@@ -33688,9 +33654,52 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "989156bb7e31": {
+   "id": "989156bb7e31",
+   "kaynak": "TRT Haber",
+   "baslik": "Edirne'de motosiklet ve motokuryelerin trafiğe çıkışı yasaklandı",
+   "ozet": "Edirnede etkili olan kar yağışı nedeniyle motosiklet, elektrikli scooter, motorlu bisiklet ve motokuryeler trafiğe geçici olarak çıkamayacak.",
+   "link": "https://www.trthaber.com/haber/turkiye/edirnede-motosiklet-ve-motokuryelerin-trafige-cikisi-yasaklandi-965279.html",
+   "zaman": "2026-12-03T07:43:00+03:00",
+   "kelimeler": [
+    "cikis",
+    "edirn",
+    "motok",
+    "motos",
+    "trafi",
+    "yasak"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "2abbe58f26fa": {
+   "id": "2abbe58f26fa",
+   "kaynak": "Hürriyet",
+   "baslik": "Ankara'da 'avcı kız' dolandırıcılığı: Sosyal medyadan tuzağa düşürüp fahiş hesap ödettiler",
+   "ozet": "Ankara'da sosyal medyadan tuzağa düşürülen kişilere restoranda fahiş hesap ödettikleri iddiasıyla gözaltına alınan 10 kişiden 8'i tutuklandı.",
+   "link": "https://www.hurriyet.com.tr/gundem/ankarada-avci-kiz-dolandiriciligi-sosyal-medyadan-tuzaga-dusurup-fahis-hesap-odettiler-43399305",
+   "zaman": "2026-12-03T07:45:01+03:00",
+   "kelimeler": [
+    "ankar",
+    "avci",
+    "dolan",
+    "dusur",
+    "fahis",
+    "hesap",
+    "kiz",
+    "medya",
+    "odett",
+    "sosya",
+    "tuzag"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "9b28193d1103"
   }
  },
  "kayit": [
+  "03.12 08:02:20  1 yeni haber",
   "03.12 07:45:55  2 yeni haber",
   "03.12 07:31:13  2 yeni haber",
   "03.12 07:15:56  16 yeni haber",
@@ -33889,8 +33898,7 @@
   "01.12 01:16:00  1 yeni haber",
   "01.12 00:59:52  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): NTV · Yargıtay hapis cezasını işe devamsızlık olarak görmedi, işçi tazminata",
   "01.12 00:57:52  2 yeni haber",
-  "01.12 00:46:03  1 yeni haber",
-  "01.12 00:33:36  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): TRT Haber · Fon soruşturmasında 2 kişi daha tutuklandı"
+  "01.12 00:46:03  1 yeni haber"
  ],
  "otomatik": false
 }
