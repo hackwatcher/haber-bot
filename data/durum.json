@@ -1,25 +1,5 @@
 {
  "haberler": {
-  "083f993daaa8": {
-   "id": "083f993daaa8",
-   "kaynak": "NTV",
-   "baslik": "X hesaplarına siber saldırı soruşturması. Gözaltına alınan 3 zanlı tutuklandı",
-   "ozet": "Sosyal medya platformu X'e yönelik siber saldırı düzenledikleri ve çok sayıda hesabı ele geçirdikleri iddiasıyla gözaltına alınan dört şüpheliden üçü tutuklandı.",
-   "link": "https://www.ntv.com.tr/turkiye/x-hesaplarina-siber-saldiri-sorusturmasi-gozaltina-alinan-3-zanli-tutuklandi-1753328",
-   "zaman": "2026-11-30T19:59:24+03:00",
-   "kelimeler": [
-    "alina",
-    "gozal",
-    "hesap",
-    "saldi",
-    "siber",
-    "sorus",
-    "tutuk",
-    "zanli"
-   ],
-   "durum": "yeni",
-   "oncelikli": true
-  },
   "395a37d61469": {
    "id": "395a37d61469",
    "kaynak": "XHABER",
@@ -41,26 +21,6 @@
     "nigde",
     "ordu",
     "sehit"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "332ff166d4f5": {
-   "id": "332ff166d4f5",
-   "kaynak": "TRT Haber",
-   "baslik": "Cumhurbaşkanı Erdoğan, Akdeniz Üniversitesi Rektörü Özkan'ı kabul etti",
-   "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, Akdeniz Üniversitesi Rektörü Prof. Dr. Özlenen Özkan ve Prof. Dr. Ömer Özkan'ı kabul etti.",
-   "link": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-akdeniz-universitesi-rektoru-ozkani-kabul-etti-964927.html",
-   "zaman": "2026-11-30T19:56:00+03:00",
-   "kelimeler": [
-    "akden",
-    "cumhu",
-    "erdog",
-    "etti",
-    "kabul",
-    "ozkan",
-    "rekto",
-    "unive"
    ],
    "durum": "yeni",
    "oncelikli": false
@@ -255,24 +215,6 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "41b3124379e2"
-  },
-  "513b817334f3": {
-   "id": "513b817334f3",
-   "kaynak": "AA",
-   "baslik": "Trabzonspor, deplasmanda Göztepe'yi mağlup etti",
-   "ozet": "Trendyol Süper Lig'in 13. haftasında Trabzonspor, deplasmanda Göztepe'yi 1-0 mağlup etti.",
-   "link": "https://www.aa.com.tr/tr/spor/trabzonspor-deplasmanda-goztepeyi-maglup-etti/4143177",
-   "zaman": "2026-11-30T19:58:30+03:00",
-   "kelimeler": [
-    "depla",
-    "etti",
-    "gozte",
-    "maglu",
-    "trabz",
-    "yi"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
   },
   "9984deda3a46": {
    "id": "9984deda3a46",
@@ -22485,7 +22427,8 @@
     "ziraa"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "2c33cc8c11e5": {
    "id": "2c33cc8c11e5",
@@ -35503,7 +35446,8 @@
     "ulusl"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "2db606f894f0": {
    "id": "2db606f894f0",
@@ -35650,9 +35594,92 @@
    "durum": "tekrar",
    "oncelikli": true,
    "tekrar_of": "39e14217371e"
+  },
+  "01b94b55e8de": {
+   "id": "01b94b55e8de",
+   "kaynak": "AA",
+   "baslik": "DOSYA: Sessiz Salgın",
+   "ozet": "Mobil teknolojinin yaygınlaşması ve Kovid-19 salgınıyla günlük yaşamın vazgeçilmezi haline gelen sosyal medya, insanoğlunun sosyalleşme ve kabul görme ihtiyacına hitap ederken, paylaşma ve beğenilme arzusunu bağımlılığa dönüştürebiliyor.",
+   "link": "https://www.aa.com.tr/tr/dosya-haber/dosya-sessiz-salgin/4146663",
+   "zaman": "2026-12-03T14:56:29+03:00",
+   "kelimeler": [
+    "dosya",
+    "salgi",
+    "sessi"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "2d6cab205de1": {
+   "id": "2d6cab205de1",
+   "kaynak": "AA",
+   "baslik": "Husiler, Riyad'daki uluslararası havalimanı ile Doğu-Batı Petrol Boru Hattı'nı hedef aldıklarını açıkladı",
+   "ozet": "Yemen'deki Husiler, Suudi Arabistan'ın başkenti Riyad'daki uluslararası havalimanı, Doğu-Batı Petrol Boru Hattı ve diğer kritik noktalara saldırılar düzenlediklerini duyurdu.",
+   "link": "https://www.aa.com.tr/tr/dunya/husiler-riyaddaki-uluslararasi-havalimani-ile-dogu-bati-petrol-boru-hattini-hedef-aldiklarini-acikladi/4147095",
+   "zaman": "2026-12-03T19:28:54+03:00",
+   "kelimeler": [
+    "aldik",
+    "bati",
+    "boru",
+    "daki",
+    "dogu",
+    "hatti",
+    "haval",
+    "hedef",
+    "husil",
+    "ni",
+    "petro",
+    "riyad",
+    "ulusl"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "884f407d24d5"
+  },
+  "dff248e65da6": {
+   "id": "dff248e65da6",
+   "kaynak": "AA",
+   "baslik": "İstanbul Havalimanı ekimdeki yolcu trafiğiyle Avrupa'nın zirvesinde",
+   "ozet": "İstanbul Havalimanı ekim ayındaki 7,52 milyon yolcu trafiğiyle Avrupa havalimanları arasında ilk sırada yer aldı.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/istanbul-havalimani-ekimdeki-yolcu-trafigiyle-avrupanin-zirvesinde/4147120",
+   "zaman": "2026-12-03T19:50:14+03:00",
+   "kelimeler": [
+    "avrup",
+    "ekimd",
+    "haval",
+    "istan",
+    "nin",
+    "trafi",
+    "yolcu",
+    "zirve"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "5256f8eebcf3": {
+   "id": "5256f8eebcf3",
+   "kaynak": "AA",
+   "baslik": "Gençlerbirliği, Ziraat Türkiye Kupası'nda 5. eleme turuna yükseldi",
+   "ozet": "Ziraat Türkiye Kupası 4. eleme turunda Gençlerbirliği, başkent derbisinde MKE Ankaragücü'nü 3-1 mağlup ederek 5. tura yükseldi.",
+   "link": "https://www.aa.com.tr/tr/spor/genclerbirligi-ziraat-turkiye-kupasinda-5-eleme-turuna-yukseldi/4147123",
+   "zaman": "2026-12-03T19:57:29+03:00",
+   "kelimeler": [
+    "eleme",
+    "gencl",
+    "kupas",
+    "nda",
+    "turki",
+    "turun",
+    "yukse",
+    "ziraa"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "99bcca87ed40"
   }
  },
  "kayit": [
+  "03.12 20:01:23  2 yeni haber",
   "03.12 19:47:02  3 yeni haber",
   "03.12 19:33:01  5 yeni haber",
   "03.12 19:18:22  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): NTV · Nevşehir'de trafik kazası: Bir asker şehit",
@@ -35851,8 +35878,7 @@
   "01.12 16:31:14  8 yeni haber",
   "01.12 16:16:15  3 yeni haber",
   "01.12 16:01:34  5 yeni haber",
-  "01.12 15:45:56  4 yeni haber",
-  "01.12 15:31:22  4 yeni haber"
+  "01.12 15:45:56  4 yeni haber"
  ],
  "otomatik": false
 }
