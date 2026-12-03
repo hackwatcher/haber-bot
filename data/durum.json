@@ -1,88 +1,5 @@
 {
  "haberler": {
-  "d61919a9b05f": {
-   "id": "d61919a9b05f",
-   "kaynak": "Hürriyet",
-   "baslik": "3 çocuğun şüpheli ölümüne ilişkin soruşturmada Ayşe Akyol'un ifadesi ortaya çıktı",
-   "ozet": "İstanbul'un Kağıthane ilçesinde 2004 ve 2005 yıllarında aynı aileye mensup 3 çocuğun şüpheli ölümüne ilişkin yeniden başlatılan soruşturmada Ayşe Akyol'un emniyette verdiği ifade ortaya çıktı.",
-   "link": "https://www.hurriyet.com.tr/gundem/3-cocugun-supheli-olumune-iliskin-sorusturmada-ayse-akyolun-ifadesi-ortaya-cikti-43396701",
-   "zaman": "2026-11-30T23:22:42+03:00",
-   "kelimeler": [
-    "akyol",
-    "ayse",
-    "cikti",
-    "cocug",
-    "ifade",
-    "ilisk",
-    "olumu",
-    "ortay",
-    "sorus",
-    "suphe",
-    "un"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "dc98dde4ddef": {
-   "id": "dc98dde4ddef",
-   "kaynak": "TRT Haber",
-   "baslik": "Nvidia, İsrail'de yapay zeka fabrikası kuracak",
-   "ozet": "ABD'li çip üreticisi Nvidia, İsrail'de 200 binin üzerinde ileri teknoloji yapay zeka çipinin kullanılacağı \"yapay zeka fabrikası\" kuracağını duyurdu.",
-   "link": "https://www.trthaber.com/haber/dunya/nvidia-israilde-yapay-zeka-fabrikasi-kuracak-964941.html",
-   "zaman": "2026-11-30T23:19:00+03:00",
-   "kelimeler": [
-    "fabri",
-    "israi",
-    "kurac",
-    "nvidi",
-    "yapay",
-    "zeka"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "a7fc633bfc05"
-  },
-  "db58630e55ba": {
-   "id": "db58630e55ba",
-   "kaynak": "TRT Haber",
-   "baslik": "14. Ufka Yolculuk Bilgi ve Kültür Yarışması'nın kayıtları başladı",
-   "ozet": "Ufka Yolculuk Bilgi ve Kültür Yarışması Koordinasyon Merkezince düzenlenen \"14. Ufka Yolculuk Bilgi ve Kültür Yarışması\"nın kayıtları başladı.",
-   "link": "https://www.trthaber.com/haber/kultur-sanat/14-ufka-yolculuk-bilgi-ve-kultur-yarismasinin-kayitlari-basladi-964940.html",
-   "zaman": "2026-11-30T23:22:00+03:00",
-   "kelimeler": [
-    "14",
-    "basla",
-    "bilgi",
-    "kayit",
-    "kultu",
-    "nin",
-    "ufka",
-    "yaris",
-    "yolcu"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "4f684b110c63"
-  },
-  "b2261116c338": {
-   "id": "b2261116c338",
-   "kaynak": "Hürriyet",
-   "baslik": "BUDO'nun 12 seferi iptal edildi",
-   "ozet": "BUDO'nun 12 seferi olumsuz hava koşulları nedeniyle iptal edildi.",
-   "link": "https://www.hurriyet.com.tr/gundem/budonun-12-seferi-iptal-edildi-43396705",
-   "zaman": "2026-11-30T23:26:03+03:00",
-   "kelimeler": [
-    "12",
-    "budo",
-    "edild",
-    "iptal",
-    "nun",
-    "sefer"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "d2478681689d"
-  },
   "658f8db7dd03": {
    "id": "658f8db7dd03",
    "kaynak": "Hürriyet",
@@ -35134,7 +35051,10 @@
     "yildi"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "AA"
+   ]
   },
   "a7bb6b56a6a7": {
    "id": "a7bb6b56a6a7",
@@ -35426,9 +35346,52 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "492ed648a6f1": {
+   "id": "492ed648a6f1",
+   "kaynak": "AA",
+   "baslik": "Michelin Rehberi'nin Türkiye genelini kapsayan ilk seçkisi açıklandı",
+   "ozet": "Dünyanın prestijli restoran değerlendirme sistemlerinden Michelin Rehberi'nin Türkiye'nin 7 bölgesini kapsayan 2027 seçkisi, Kültür ve Turizm Bakanı Mehmet Nuri Ersoy'un katılımıyla düzenlenen törende açıklandı.",
+   "link": "https://www.aa.com.tr/tr/kultur/michelin-rehberinin-turkiye-genelini-kapsayan-ilk-seckisi-aciklandi/4147235",
+   "zaman": "2026-12-03T22:27:07+03:00",
+   "kelimeler": [
+    "acikl",
+    "genel",
+    "ilk",
+    "kapsa",
+    "miche",
+    "nin",
+    "rehbe",
+    "secki",
+    "turki"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "ede64fefbfd0"
+  },
+  "09f0b22c89de": {
+   "id": "09f0b22c89de",
+   "kaynak": "AA",
+   "baslik": "Hatay'ın Samandağ ilçesinde sağanak hayatı olumsuz etkiledi",
+   "ozet": "Hatay'ın Samandağ ilçesinde sağanak nedeniyle dere taştı, cadde ve sokaklarda su birikintileri oluştu.",
+   "link": "https://www.aa.com.tr/tr/gundem/hatayin-samandag-ilcesinde-saganak-hayati-olumsuz-etkiledi/4147257",
+   "zaman": "2026-12-03T23:18:20+03:00",
+   "kelimeler": [
+    "etkil",
+    "hatay",
+    "hayat",
+    "ilces",
+    "in",
+    "olums",
+    "sagan",
+    "saman"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "03.12 23:31:13  1 yeni haber",
   "03.12 23:16:04  3 yeni haber",
   "03.12 23:01:24  1 yeni haber",
   "03.12 22:46:00  1 yeni haber",
@@ -35627,8 +35590,7 @@
   "01.12 20:01:48  3 yeni haber",
   "01.12 19:35:52  4 yeni haber",
   "01.12 19:23:30  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): Hürriyet · Kan donduran vahşet… Başını duvar ve kalorifer peteğine vurarak öldürm",
-  "01.12 19:20:58  4 yeni haber",
-  "01.12 18:46:06  9 yeni haber"
+  "01.12 19:20:58  4 yeni haber"
  ],
  "otomatik": false
 }
