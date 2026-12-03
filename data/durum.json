@@ -1,85 +1,5 @@
 {
  "haberler": {
-  "02221dd23f4d": {
-   "id": "02221dd23f4d",
-   "kaynak": "TRT Haber",
-   "baslik": "Gayrimenkul alım satımında Güvenli Ödeme Sistemi yarın devreye giriyor",
-   "ozet": "Taşınmaz satışlarında alıcı ve satıcıların dolandırıcılık ve hırsızlık risklerine karşı korunması, kayıt dışılığın azaltılması amacıyla geliştirilen \"Güvenli Ödeme Sistemi\" yarın uygulamaya girecek.",
-   "link": "https://www.trthaber.com/haber/gundem/gayrimenkul-alim-satiminda-guvenli-odeme-sistemi-yarin-devreye-giriyor-964916.html",
-   "zaman": "2026-11-30T16:48:00+03:00",
-   "kelimeler": [
-    "alim",
-    "devre",
-    "gayri",
-    "giriy",
-    "guven",
-    "odeme",
-    "satim",
-    "siste",
-    "yarin"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "ae938650cd49": {
-   "id": "ae938650cd49",
-   "kaynak": "AA",
-   "baslik": "Halep kırsalında enkaz kaldırma çalışmaları sırasında toplu mezar bulundu",
-   "ozet": "Suriye'nin Halep ilinin güneydoğu kırsalında yürütülen enkaz kaldırma çalışmaları sırasında 5 ila 10 kişiye ait olduğu tahmin edilen ceset kalıntılarının bulunduğu bir toplu mezar ortaya çıkarıldı.",
-   "link": "https://www.aa.com.tr/tr/dunya/halep-kirsalinda-enkaz-kaldirma-calismalari-sirasinda-toplu-mezar-bulundu/4143002",
-   "zaman": "2026-11-30T16:54:06+03:00",
-   "kelimeler": [
-    "bulun",
-    "calis",
-    "enkaz",
-    "halep",
-    "kaldi",
-    "kirsa",
-    "mezar",
-    "siras",
-    "toplu"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "0b4636769d2d": {
-   "id": "0b4636769d2d",
-   "kaynak": "TRT Haber",
-   "baslik": "Süper Lig ve 1. Lig yayın ihalesi sonuçlandı",
-   "ozet": "Futbolda Süper Lig ve 1. Lig yayın hakları ihalesini, 342 milyon dolar bedelle beIN Media Group kazandı.",
-   "link": "https://www.trthaber.com/haber/gundem/super-lig-ve-1-lig-yayin-ihalesi-sonuclandi-964918.html",
-   "zaman": "2026-11-30T16:56:00+03:00",
-   "kelimeler": [
-    "ihale",
-    "lig",
-    "sonuc",
-    "super",
-    "yayin"
-   ],
-   "durum": "tekrar",
-   "oncelikli": true,
-   "tekrar_of": "564ccec1ca76"
-  },
-  "3868ced9f502": {
-   "id": "3868ced9f502",
-   "kaynak": "Hürriyet",
-   "baslik": "AK Parti'nin 'İzleme Komisyonu' üyeleri belli oldu",
-   "ozet": "AK Parti, 'Terörsüz Türkiye' süreci kapsamında kurulması planlanan İzleme Komisyonu üyelerini açıkladı.",
-   "link": "https://www.hurriyet.com.tr/gundem/ak-partinin-izleme-komisyonu-uyeleri-belli-oldu-43396444",
-   "zaman": "2026-11-30T16:58:00+03:00",
-   "kelimeler": [
-    "ak",
-    "belli",
-    "izlem",
-    "komis",
-    "nin",
-    "parti",
-    "uyele"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "658b1f60e878"
-  },
   "468bf5cb8f4e": {
    "id": "468bf5cb8f4e",
    "kaynak": "TRT Haber",
@@ -34928,7 +34848,10 @@
     "topla"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "AA"
+   ]
   },
   "820e76093f4b": {
    "id": "820e76093f4b",
@@ -34996,7 +34919,10 @@
     "yurt"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "97118f0cd283": {
    "id": "97118f0cd283",
@@ -35036,7 +34962,10 @@
     "trafi"
    ],
    "durum": "yeni",
-   "oncelikli": true
+   "oncelikli": true,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "71541fcbefdc": {
    "id": "71541fcbefdc",
@@ -35166,9 +35095,199 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "abc525093809"
+  },
+  "8cb50561a617": {
+   "id": "8cb50561a617",
+   "kaynak": "AA",
+   "baslik": "TBMM Başkanı Kurtulmuş: Türkiye’nin her yerinde barışa ve kardeşliğe sahip çıkacak olan Türkiye’nin kadınları olacaktır",
+   "ozet": "TBMM Başkanı Numan Kurtulmuş, \"Türkiye’nin her yerinde barışa ve kardeşliğe sahip çıkacak olan Türkiye’nin kadınları olacaktır.\" ifadesini kullandı.",
+   "link": "https://www.aa.com.tr/tr/gundem/tbmm-baskani-kurtulmus-turkiye-nin-her-yerinde-barisa-ve-kardeslige-sahip-cikacak-olan-turkiye-nin-kadinlari-olacaktir/4146747",
+   "zaman": "2026-12-03T15:29:48+03:00",
+   "kelimeler": [
+    "baris",
+    "baska",
+    "cikac",
+    "her",
+    "kadin",
+    "karde",
+    "kurtu",
+    "nin",
+    "olaca",
+    "sahip",
+    "tbmm",
+    "turki",
+    "yerin"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "0d26b6918451": {
+   "id": "0d26b6918451",
+   "kaynak": "AA",
+   "baslik": "60 saniyede bugün (03 Aralık 2026)",
+   "ozet": "Türkiye ve dünya gündeminin 60 saniyelik özeti. AJet'in katkılarıyla...",
+   "link": "https://www.aa.com.tr/tr/gundem/60-saniyede-bugun-03-aralik-2026/4146816",
+   "zaman": "2026-12-03T16:19:09+03:00",
+   "kelimeler": [
+    "03",
+    "2026",
+    "60",
+    "arali",
+    "bugun",
+    "saniy"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "2011cba99c28"
+  },
+  "3fe09889e346": {
+   "id": "3fe09889e346",
+   "kaynak": "TRT Haber",
+   "baslik": "Jandarma Uzman Çavuş Ali Kandemir trafik kazasında şehit oldu",
+   "ozet": "Jandarma Uzman Çavuş Ali Kandemir, AnkaraNiğde Otoyolunda meydana gelen trafik kazasında şehit oldu.",
+   "link": "https://www.trthaber.com/haber/gundem/jandarma-uzman-cavus-ali-kandemir-trafik-kazasinda-sehit-oldu-965355.html",
+   "zaman": "2026-12-03T16:39:00+03:00",
+   "kelimeler": [
+    "ali",
+    "cavus",
+    "janda",
+    "kande",
+    "kazas",
+    "sehit",
+    "trafi",
+    "uzman"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "a75f4073902e"
+  },
+  "e9fe52a295e5": {
+   "id": "e9fe52a295e5",
+   "kaynak": "TRT Haber",
+   "baslik": "MEB, 509 öğrenciyi yurt dışına gönderecek",
+   "ozet": "Milli Eğitim Bakanlığınca MEB, lisansüstü öğrenim görmek üzere \"2026 Yılı 1416 Bursları\" kapsamında 509 öğrenci yurt dışına gönderilecek.",
+   "link": "https://www.trthaber.com/haber/egitim/meb-509-ogrenciyi-yurt-disina-gonderecek-965354.html",
+   "zaman": "2026-12-03T16:40:00+03:00",
+   "kelimeler": [
+    "509",
+    "disin",
+    "gonde",
+    "meb",
+    "ogren",
+    "yurt"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "0bf89323b7c7"
+  },
+  "056cdbd0cb1e": {
+   "id": "056cdbd0cb1e",
+   "kaynak": "AA",
+   "baslik": "AK Parti MKYK toplantısı başladı",
+   "ozet": "AK Parti Merkez Karar ve Yönetim Kurulu (MKYK), Cumhurbaşkanı ve AK Parti Genel Başkanı Recep Tayyip Erdoğan başkanlığında toplandı.",
+   "link": "https://www.aa.com.tr/tr/gundem/ak-parti-mkyk-toplantisi-basladi/4146858",
+   "zaman": "2026-12-03T16:44:53+03:00",
+   "kelimeler": [
+    "ak",
+    "basla",
+    "mkyk",
+    "parti",
+    "topla"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "f8d9e5a4e6ee"
+  },
+  "68e405015e99": {
+   "id": "68e405015e99",
+   "kaynak": "Hürriyet",
+   "baslik": "AK Parti MKYK sona erdi: Parti Sözcüsü Çelik'ten ilk açıklamalar",
+   "ozet": "AK Parti MKYK toplantısı sona erdi. Parti Sözcüsü Ömer Çelik, toplantı sonrasında açıklamalarda bulunuyor.",
+   "link": "https://www.hurriyet.com.tr/gundem/ak-parti-mkyk-sona-erdi-parti-sozcusu-celikten-ilk-aciklamalar-43400298",
+   "zaman": "2026-12-03T16:49:30+03:00",
+   "kelimeler": [
+    "acikl",
+    "ak",
+    "celik",
+    "erdi",
+    "ilk",
+    "mkyk",
+    "parti",
+    "sona",
+    "sozcu",
+    "ten"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "f8d9e5a4e6ee"
+  },
+  "7a11e8821eef": {
+   "id": "7a11e8821eef",
+   "kaynak": "AA",
+   "baslik": "AB'den İsrail'e UNRWA'nın faaliyetlerine izin verme çağrısı",
+   "ozet": "Avrupa Birliği (AB), İsrail'e Birleşmiş Milletler (BM) Filistinli Mültecilere Yardım ve Bayındırlık Ajansının (UNRWA) faaliyetlerine izin verme çağrısı yaptı.",
+   "link": "https://www.aa.com.tr/tr/dunya/abden-israile-unrwanin-faaliyetlerine-izin-verme-cagrisi/4146878",
+   "zaman": "2026-12-03T16:52:10+03:00",
+   "kelimeler": [
+    "ab",
+    "cagri",
+    "den",
+    "faali",
+    "israi",
+    "izin",
+    "nin",
+    "unrwa",
+    "verme"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "9e5ebb1e0174": {
+   "id": "9e5ebb1e0174",
+   "kaynak": "AA",
+   "baslik": "Avrupa Kros Şampiyonası'nda Türkiye'yi 28 atlet temsil edecek",
+   "ozet": "Sırbistan'ın başkenti Belgrad'da 13 Aralık'ta düzenlenecek Avrupa Kros Şampiyonası'nda Türkiye'yi 28 atlet temsil edecek.",
+   "link": "https://www.aa.com.tr/tr/spor/avrupa-kros-sampiyonasinda-turkiyeyi-28-atlet-temsil-edecek/4146881",
+   "zaman": "2026-12-03T16:53:38+03:00",
+   "kelimeler": [
+    "28",
+    "atlet",
+    "avrup",
+    "edece",
+    "kros",
+    "nda",
+    "sampi",
+    "temsi",
+    "turki",
+    "yi"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
+  },
+  "9f9060da5b78": {
+   "id": "9f9060da5b78",
+   "kaynak": "NTV",
+   "baslik": "Yarın okullar tatil mi? Hangi illerde okullar tatil? 4 Aralık Cuma günü tatil olan iller",
+   "ozet": "3 Aralık Perşembe günü yurt genelinde etkisini gösteren soğuk hava ve kar yağışı nedeniyle bazı illerde okullar tatil edildi. Peki yarın okullar tatil mi? 4 Aralık tarihinde okulların tatil olduğu iller.",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-yarin-okullar-tatil-mi-4-aralik-cuma-okullar-tatil-mi-kar-tatili-olan-iller-hangileri-1753812",
+   "zaman": "2026-12-03T16:54:13+03:00",
+   "kelimeler": [
+    "arali",
+    "cuma",
+    "gunu",
+    "hangi",
+    "iller",
+    "okull",
+    "tatil",
+    "yarin"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "c47ee2f005f2"
   }
  },
  "kayit": [
+  "03.12 17:01:43  3 yeni haber",
   "03.12 16:46:10  1 yeni haber",
   "03.12 16:33:47  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): TRT Haber · Ankara'da hissedilen bir deprem oldu",
   "03.12 16:31:19  9 yeni haber",
@@ -35367,8 +35486,7 @@
   "01.12 13:31:15  8 yeni haber",
   "01.12 13:21:40  1 yeni haber",
   "01.12 13:15:56  8 yeni haber",
-  "01.12 13:03:19  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): AA · Küresel merkez bankaları yılın son faiz kararına hazırlanıyor",
-  "01.12 13:01:21  5 yeni haber"
+  "01.12 13:03:19  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): AA · Küresel merkez bankaları yılın son faiz kararına hazırlanıyor"
  ],
  "otomatik": false
 }
