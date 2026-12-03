@@ -1,27 +1,5 @@
 {
  "haberler": {
-  "96cba1470cb5": {
-   "id": "96cba1470cb5",
-   "kaynak": "AA",
-   "baslik": "Anthropic CEO'su Amodei, yapay zeka mevzuatına yönelik 5 ilke önerdi",
-   "ozet": "Anthropic'in üst yöneticisi (CEO) Dario Amodei, yapay zeka mevzuatına ilişkin 5 ilke önerisini açıkladı.",
-   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/anthropic-ceosu-amodei-yapay-zeka-mevzuatina-yonelik-5-ilke-onerdi/4143174",
-   "zaman": "2026-11-30T19:43:02+03:00",
-   "kelimeler": [
-    "amode",
-    "anthr",
-    "ceo",
-    "ilke",
-    "mevzu",
-    "onerd",
-    "su",
-    "yapay",
-    "yonel",
-    "zeka"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "083f993daaa8": {
    "id": "083f993daaa8",
    "kaynak": "NTV",
@@ -66,24 +44,6 @@
    ],
    "durum": "yeni",
    "oncelikli": false
-  },
-  "9475f6fef6f4": {
-   "id": "9475f6fef6f4",
-   "kaynak": "TRT Haber",
-   "baslik": "Çekya'da kamu hizmetlerine siber saldırı",
-   "ozet": "Çekya'da vatandaşların resmi işlemlerini internetten yapabildiği kamu sitesine yönelik siber saldırının ardından 3 dijital kamu hizmetine erişim sağlanamıyor.",
-   "link": "https://www.trthaber.com/haber/dunya/cekyada-kamu-hizmetlerine-siber-saldiri-964928.html",
-   "zaman": "2026-11-30T19:40:00+03:00",
-   "kelimeler": [
-    "cekya",
-    "hizme",
-    "kamu",
-    "saldi",
-    "siber"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": []
   },
   "332ff166d4f5": {
    "id": "332ff166d4f5",
@@ -35492,7 +35452,10 @@
     "ye"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "Hürriyet"
+   ]
   },
   "39e14217371e": {
    "id": "39e14217371e",
@@ -35512,7 +35475,10 @@
     "turki"
    ],
    "durum": "yeni",
-   "oncelikli": true
+   "oncelikli": true,
+   "diger_kaynaklar": [
+    "AA"
+   ]
   },
   "884f407d24d5": {
    "id": "884f407d24d5",
@@ -35579,9 +35545,115 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "04f3bc62819b": {
+   "id": "04f3bc62819b",
+   "kaynak": "Hürriyet",
+   "baslik": "Türkiye'den Suriye'ye taziye mesajı",
+   "ozet": "Dışişleri Bakanlığı, Suudi Arabistan'da düzenlenen askeri eğitim programı sırasında meydana gelen kazada, Suriye Savunma Bakanlığı mensubu personelin hayatını kaybetmesi nedeniyle Suriye halkına başsağlığı diledi.",
+   "link": "https://www.hurriyet.com.tr/gundem/turkiyeden-suriyeye-taziye-mesaji-43400530",
+   "zaman": "2026-12-03T18:56:00+03:00",
+   "kelimeler": [
+    "den",
+    "mesaj",
+    "suriy",
+    "taziy",
+    "turki",
+    "ye"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
+  },
+  "c587983b4bbd": {
+   "id": "c587983b4bbd",
+   "kaynak": "Hürriyet",
+   "baslik": "Togg hisseleri TVF'ye devredildi",
+   "ozet": "Togg hisselerinin Türkiye Varlık Fonuna (TVF) devri tamamlandı.",
+   "link": "https://www.hurriyet.com.tr/gundem/togg-hisseleri-tvfye-devredildi-43400551",
+   "zaman": "2026-12-03T19:28:50+03:00",
+   "kelimeler": [
+    "devre",
+    "hisse",
+    "togg",
+    "tvf",
+    "ye"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "338318a671df"
+  },
+  "95487ed48ba0": {
+   "id": "95487ed48ba0",
+   "kaynak": "Hürriyet",
+   "baslik": "Cumhurbaşkanı Erdoğan, 3 Aralık Dünya Engelliler Günü programına katıldı",
+   "ozet": "Cumhurbaşkanı Erdoğan eşi Emine Erdoğan 3 Aralık Dünya Engelliler Günü programına katıldı.",
+   "link": "https://www.hurriyet.com.tr/gundem/cumhurbaskani-erdogan-3-aralik-dunya-engelliler-gunu-programina-katildi-43400555",
+   "zaman": "2026-12-03T19:32:15+03:00",
+   "kelimeler": [
+    "arali",
+    "cumhu",
+    "dunya",
+    "engel",
+    "erdog",
+    "gunu",
+    "katil",
+    "progr"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "af9f862bef62": {
+   "id": "af9f862bef62",
+   "kaynak": "AA",
+   "baslik": "Çin'den \"borca dayalı yapay zeka yatırımlarının küresel finansal risk oluşturabileceği\" uyarısı",
+   "ozet": "Çin Merkez Bankası (PBoC) Başkanı Pan Gongşıng, yüksek riskli borçlanmaya dayanan yapay zeka yatırımlarının küresel finansal risk oluşturabileceği uyarısında bulundu.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/cinden-borca-dayali-yapay-zeka-yatirimlarinin-kuresel-finansal-risk-olusturabilecegi-uyarisi/4147107",
+   "zaman": "2026-12-03T19:39:54+03:00",
+   "kelimeler": [
+    "borca",
+    "cin",
+    "dayal",
+    "den",
+    "finan",
+    "kures",
+    "olust",
+    "risk",
+    "uyari",
+    "yapay",
+    "yatir",
+    "zeka"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "d178002c8396": {
+   "id": "d178002c8396",
+   "kaynak": "AA",
+   "baslik": "Dışişleri Bakanlığı, Suudi Arabistan'daki kazada ölen Suriyeli askeri personel için başsağlığı diledi",
+   "ozet": "Dışişleri Bakanlığı, Suudi Arabistan'da düzenlenen askeri eğitim programı sırasında meydana gelen kazada, Suriye Savunma Bakanlığı mensubu personelin hayatını kaybetmesi nedeniyle Suriye halkına başsağlığı diledi.",
+   "link": "https://www.aa.com.tr/tr/gundem/disisleri-bakanligi-suudi-arabistandaki-kazada-olen-suriyeli-askeri-personel-icin-bassagligi-diledi/4147114",
+   "zaman": "2026-12-03T19:42:30+03:00",
+   "kelimeler": [
+    "arabi",
+    "asker",
+    "bakan",
+    "bassa",
+    "daki",
+    "diled",
+    "disis",
+    "kazad",
+    "olen",
+    "perso",
+    "suriy",
+    "suudi"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "39e14217371e"
   }
  },
  "kayit": [
+  "03.12 19:47:02  3 yeni haber",
   "03.12 19:33:01  5 yeni haber",
   "03.12 19:18:22  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): NTV · Nevşehir'de trafik kazası: Bir asker şehit",
   "03.12 19:16:11  4 yeni haber",
@@ -35780,8 +35852,7 @@
   "01.12 16:16:15  3 yeni haber",
   "01.12 16:01:34  5 yeni haber",
   "01.12 15:45:56  4 yeni haber",
-  "01.12 15:31:22  4 yeni haber",
-  "01.12 15:16:41  9 yeni haber"
+  "01.12 15:31:22  4 yeni haber"
  ],
  "otomatik": false
 }
