@@ -1,84 +1,5 @@
 {
  "haberler": {
-  "7e6061e05741": {
-   "id": "7e6061e05741",
-   "kaynak": "TRT Haber",
-   "baslik": "Emlak vergisi ödemeleri bugün sona eriyor",
-   "ozet": "Milyonlarca taşınmaz sahibini ilgilendiren emlak vergisinin 2. taksit ödemelerinde sona gelindi. Ödeme süresi bugün sona eriyor. Vergisini zamanında ödemeyenlere gecikme zammı uygulanacak. Peki, kimler emlak vergisinden muaf tutuluyor? Ödemeler nereden yapılıyor?",
-   "link": "https://www.trthaber.com/haber/gundem/emlak-vergisi-odemeleri-bugun-sona-eriyor-964847.html",
-   "zaman": "2026-11-30T09:23:00+03:00",
-   "kelimeler": [
-    "bugun",
-    "emlak",
-    "eriyo",
-    "odeme",
-    "sona",
-    "vergi"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "c982776b0193"
-  },
-  "ab1aa5d7a3b9": {
-   "id": "ab1aa5d7a3b9",
-   "kaynak": "TRT Haber",
-   "baslik": "Altın haftaya yükselişle başladı",
-   "ozet": "Gram altın, haftanın ilk işlem gününe yükselişle başlamasının ardından 5 bin 990 liradan işlem görüyor. Çeyrek altın 10 bin 180 liradan, cumhuriyet altını 40 bin 601 liradan satılıyor.",
-   "link": "https://www.trthaber.com/haber/ekonomi/altin-haftaya-yukselisle-basladi-964849.html",
-   "zaman": "2026-11-30T09:25:00+03:00",
-   "kelimeler": [
-    "altin",
-    "basla",
-    "hafta",
-    "yukse"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "9c3968b91009": {
-   "id": "9c3968b91009",
-   "kaynak": "Hürriyet",
-   "baslik": "Adana’da kaçak tütün operasyonu: 204,7 milyon liralık ürün ve ekipman ele geçirildi",
-   "ozet": "Ticaret Bakanlığı Gümrükler Muhafaza ekiplerinin Adana’da kaçak tütün mamulleri üretimi yaptığı belirlenen iki fabrikaya düzenlediği operasyonlarda, gümrüklenmiş değeri 204 milyon 760 bin lira olan çok sayıda kaçak ürün ve üretim ekipmanı ele geçirildi.",
-   "link": "https://www.hurriyet.com.tr/gundem/adanada-kacak-tutun-operasyonu-204-7-milyon-liralik-urun-ve-ekipman-ele-gecirildi-43395672",
-   "zaman": "2026-11-30T09:26:41+03:00",
-   "kelimeler": [
-    "204",
-    "adana",
-    "ekipm",
-    "ele",
-    "gecir",
-    "kacak",
-    "liral",
-    "milyo",
-    "opera",
-    "tutun",
-    "urun"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "2bb12d524db2": {
-   "id": "2bb12d524db2",
-   "kaynak": "TRT Haber",
-   "baslik": "Kırklareli'nde fabrikada patlama",
-   "ozet": "Kırklareli Organize Sanayi Bölgesindeki bir fabrikada sebebi henüz belirlenemeyen patlama meydana geldi. Olay yerine emniyet, sağlık ve AFAD ekipleri sevk edildi.",
-   "link": "https://www.trthaber.com/haber/turkiye/kirklarelinde-fabrikada-patlama-964848.html",
-   "zaman": "2026-11-30T09:29:00+03:00",
-   "kelimeler": [
-    "fabri",
-    "kirkl",
-    "nde",
-    "patla"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "Hürriyet",
-    "AA",
-    "NTV"
-   ]
-  },
   "3dfa40e728cd": {
    "id": "3dfa40e728cd",
    "kaynak": "TRT Haber",
@@ -22995,7 +22916,8 @@
     "yarin"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "f308e03619e6": {
    "id": "f308e03619e6",
@@ -33498,7 +33420,8 @@
     "tatil"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "d573416fc673": {
    "id": "d573416fc673",
@@ -33662,7 +33585,10 @@
     "yerin"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "75c13bcf2e57": {
    "id": "75c13bcf2e57",
@@ -33682,9 +33608,174 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "f787c79138f7": {
+   "id": "f787c79138f7",
+   "kaynak": "TRT Haber",
+   "baslik": "İETT otobüsü ile servis aracı çarpıştı: 7 yaralı",
+   "ozet": "İstanbul Gaziosmanpaşada yolcusu bulunmayan İETT otobüsü ile özel servis aracı çarpıştı. Kazada 7 kişi yaralandı.",
+   "link": "https://www.trthaber.com/haber/turkiye/iett-otobusu-ile-servis-araci-carpisti-7-yarali-965282.html",
+   "zaman": "2026-12-03T09:11:00+03:00",
+   "kelimeler": [
+    "araci",
+    "carpi",
+    "iett",
+    "otobu",
+    "servi",
+    "yaral"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "0465b63a4e6d"
+  },
+  "498cbb4d4dcd": {
+   "id": "498cbb4d4dcd",
+   "kaynak": "TRT Haber",
+   "baslik": "WSJ: Trump, çevresine Savunma Bakanlığı için Hegseth'in yerine kimin geçebileceğini sordu",
+   "ozet": "ABD Başkanı Donald Trump'ın, son dönemde eleştirilerin odağındaki Savunma Bakanı Pete Hegseth'in yerine kimin gelebileceğine dair danışmanlarına ve müttefiklerine danıştığı iddia edildi.",
+   "link": "https://www.trthaber.com/haber/dunya/wsj-trump-cevresine-savunma-bakanligi-icin-hegsethin-yerine-kimin-gecebilecegini-sordu-965283.html",
+   "zaman": "2026-12-03T09:13:00+03:00",
+   "kelimeler": [
+    "bakan",
+    "cevre",
+    "geceb",
+    "hegse",
+    "in",
+    "kimin",
+    "savun",
+    "sordu",
+    "trump",
+    "wsj",
+    "yerin"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "6c14a29d2f22"
+  },
+  "84b222de0f73": {
+   "id": "84b222de0f73",
+   "kaynak": "Hürriyet",
+   "baslik": "Kazada canını kurtardı, yanan otomobilinin ardından gözyaşı döktü",
+   "ozet": "Bursa’nın Osmangazi ilçesinde kontrolden çıkarak ağaca çarpan otomobil alev aldı. Kazada yaralanan sürücü, sağlık ekiplerini beklediği sırada kullanılamaz hale gelen otomobilinin yanışını gözyaşlarıyla izledi.",
+   "link": "https://www.hurriyet.com.tr/gundem/kazada-canini-kurtardi-yanan-otomobilinin-ardindan-gozyasi-doktu-43399354",
+   "zaman": "2026-12-03T09:14:30+03:00",
+   "kelimeler": [
+    "ardin",
+    "canin",
+    "doktu",
+    "gozya",
+    "kazad",
+    "kurta",
+    "otomo",
+    "yanan"
+   ],
+   "durum": "paylasildi",
+   "oncelikli": true,
+   "paylasildi": "2026-12-03T09:33:27.701773+03:00",
+   "ig_id": "17932337784425945",
+   "reels_id": "18042146261900218",
+   "story_id": null,
+   "yorum_id": null,
+   "fb_id": null,
+   "fb_reels_id": "1153064253754470",
+   "slayt": 4,
+   "kanca": "ARACI ALEV ALDI"
+  },
+  "1023401095f5": {
+   "id": "1023401095f5",
+   "kaynak": "NTV",
+   "baslik": "İBB yöneticisi Erhan Karaal'ı kaçıran zanlılar hakim karşısına çıkıyor",
+   "ozet": "İstanbul Büyükşehir Belediyesi (İBB) Kültür AŞ Genel Müdür Yardımcısı Erhan Karaal'ın kaçırılmasına ilişkin 24 sanığa zanlı 28 Aralık'ta hakim karşısına çıkıyor.",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-ibb-yoneticisi-erhan-karaali-kaciran-zanlilar-hakim-karsisina-cikiyor-1753723",
+   "zaman": "2026-12-03T09:23:48+03:00",
+   "kelimeler": [
+    "cikiy",
+    "erhan",
+    "hakim",
+    "ibb",
+    "kacir",
+    "karaa",
+    "karsi",
+    "yonet",
+    "zanli"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "23c6ec5901ec": {
+   "id": "23c6ec5901ec",
+   "kaynak": "Hürriyet",
+   "baslik": "Gizli tehlike: Iğdır'dan giriş yaptı, ülkeye yayıldı! Gece rahat hareket ediyor, devasa bir fareye benziyor",
+   "ozet": "Sovyetler dönemindeki kürk çiftliklerinden kaçıp Iğdır’dan giriş yaptı, bugün Trakya’dan Doğu Anadolu’ya kadar yayıldı. Kuş yumurtalarını tüketerek ekolojik dengeyi bozan devasa kemirgen olan sumaymunu ve Türkiye'yi saran 880'den fazla yabancı türün alarm veren tablosu...",
+   "link": "https://www.hurriyet.com.tr/gundem/gizli-tehlike-igdirdan-giris-yapti-ulkeye-yayildi-gece-rahat-hareket-ediyor-devasa-bir-fareye-benziyor-43391828",
+   "zaman": "2026-12-03T09:25:02+03:00",
+   "kelimeler": [
+    "benzi",
+    "dan",
+    "devas",
+    "ediyo",
+    "farey",
+    "gece",
+    "giris",
+    "gizli",
+    "harek",
+    "igdir",
+    "rahat",
+    "tehli",
+    "ulkey",
+    "yapti",
+    "yayil"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "95a86522b481": {
+   "id": "95a86522b481",
+   "kaynak": "NTV",
+   "baslik": "Bugün okullar tatil mi? Hangi illerde okullar tatil? 3 Aralık Perşembe günü tatil olan iller",
+   "ozet": "3 Aralık Perşembe günü yurt genelinde etkisini gösteren soğuk hava ve kar yağışı nedeniyle bazı illerde okullar tatil edildi. Bugün okullar tatil mi? 3 Aralık tarihinde okulların tatil olduğu iller.",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-bugun-okullar-tatil-mi-3-aralikta-okullarin-tatil-edildigi-il-ve-ilceler-1753665",
+   "zaman": "2026-12-03T09:25:48+03:00",
+   "kelimeler": [
+    "arali",
+    "bugun",
+    "gunu",
+    "hangi",
+    "iller",
+    "okull",
+    "perse",
+    "tatil"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "c47ee2f005f2"
+  },
+  "e06ec80a7a2c": {
+   "id": "e06ec80a7a2c",
+   "kaynak": "AA",
+   "baslik": "Beşiktaş Fuzul, Avrupa Ligi'nde yarın Panathinaikos'u konuk edecek",
+   "ozet": "Beşiktaş Fuzul, Basketbol Avrupa Ligi'nin (EuroLeague) 15. haftasında yarın sahasında Yunanistan ekibi Panathinaikos ile karşı karşıya gelecek.",
+   "link": "https://www.aa.com.tr/tr/spor/besiktas-fuzul-avrupa-liginde-yarin-panathinaikosu-konuk-edecek/4146107",
+   "zaman": "2026-12-03T09:26:29+03:00",
+   "kelimeler": [
+    "avrup",
+    "besik",
+    "edece",
+    "fuzul",
+    "konuk",
+    "ligi",
+    "nde",
+    "panat",
+    "yarin"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "6cff4973f740"
   }
  },
  "kayit": [
+  "03.12 09:33:27  Paylaşıldı (otomatik, 4 slaytlık karusel + Reels + Facebook_reels): Hürriyet · Kazada canını kurtardı, yanan otomobilinin ardından gözyaşı döktü",
+  "03.12 09:31:20  3 yeni haber",
   "03.12 09:15:58  4 yeni haber",
   "03.12 09:01:45  3 yeni haber",
   "03.12 08:46:02  5 yeni haber",
@@ -33882,9 +33973,7 @@
   "01.12 04:15:57  1 yeni haber",
   "01.12 03:46:21  1 yeni haber",
   "01.12 03:31:19  2 yeni haber",
-  "01.12 02:31:11  1 yeni haber",
-  "01.12 02:01:23  1 yeni haber",
-  "01.12 01:47:36  Paylaşıldı (otomatik, 4 slaytlık karusel + Story + Facebook): XHABER · #SONDAKİKA | Türkiye'de diploması iptal edildiği için Cumhurbaşkanı Ad"
+  "01.12 02:31:11  1 yeni haber"
  ],
  "otomatik": false
 }
