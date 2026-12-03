@@ -1,87 +1,5 @@
 {
  "haberler": {
-  "97ea9d947f4f": {
-   "id": "97ea9d947f4f",
-   "kaynak": "Hürriyet",
-   "baslik": "Fon soruşturmasında 2 şüpheli tutuklandı",
-   "ozet": "Sermaye piyasalarında gerçekleştirilen işlemlere ilişkin yürütülen \"fon soruşturması\" kapsamında 2 şüpheli tutuklandı.",
-   "link": "https://www.hurriyet.com.tr/gundem/fon-sorusturmasinda-2-supheli-tutuklandi-43396685",
-   "zaman": "2026-11-30T22:34:14+03:00",
-   "kelimeler": [
-    "fon",
-    "sorus",
-    "suphe",
-    "tutuk"
-   ],
-   "durum": "tekrar",
-   "oncelikli": true,
-   "tekrar_of": "cc50032c3a5a"
-  },
-  "3cf44008b2d8": {
-   "id": "3cf44008b2d8",
-   "kaynak": "NTV",
-   "baslik": "Cezaevi ve Tevkif Müdürlüğü: İmamoğlu'na ders notu getirilmedi",
-   "ozet": "Ceza ve Tevkifevleri Genel Müdürlüğü (CTE), Ekrem İmamoğlu'nun tutuklu bulunduğu cezaevinde herhangi bir eğitim programına kayıt yaptırmadığını ve sınava katılmadığını bildirdi.",
-   "link": "https://www.ntv.com.tr/turkiye/cezaevi-ve-tevkif-mudurlugu-imamogluna-ders-notu-getirilmedi-1753335",
-   "zaman": "2026-11-30T22:37:38+03:00",
-   "kelimeler": [
-    "cezae",
-    "ders",
-    "getir",
-    "imamo",
-    "mudur",
-    "na",
-    "notu",
-    "tevki"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "22a99f46ee59": {
-   "id": "22a99f46ee59",
-   "kaynak": "AA",
-   "baslik": "Kırklareli'nin iki ilçesinde kar yağışı nedeniyle yarın eğitime bir gün ara verildi",
-   "ozet": "Kırklareli'nin Kofçaz ve Vize ilçelerinde yoğun kar yağışı nedeniyle yarın eğitime ara verildi.",
-   "link": "https://www.aa.com.tr/tr/gundem/kirklarelinin-iki-ilcesinde-kar-yagisi-nedeniyle-yarin-egitime-bir-gun-ara-verildi/4143287",
-   "zaman": "2026-11-30T22:42:19+03:00",
-   "kelimeler": [
-    "ara",
-    "egiti",
-    "gun",
-    "iki",
-    "ilces",
-    "kar",
-    "kirkl",
-    "neden",
-    "nin",
-    "veril",
-    "yagis",
-    "yarin"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "41b3124379e2"
-  },
-  "0b1caee1f034": {
-   "id": "0b1caee1f034",
-   "kaynak": "BBC Türkçe",
-   "baslik": "Cezaevleri Genel Müdürlüğü: İmamoğlu herhangi bir üniversiteye kayıt yaptırmadı",
-   "ozet": "Ceza ve Tevkifevleri Genel Müdürlüğü, Brüksel'deki üniversiteden aldığı diploması kamuoyuna duyurulan Ekrem İmamoğlu'nun, tutuklu olduğu süre boyunca herhangi bir üniversiteye kayıt yaptırmadığı açıklamasını yaptı.",
-   "link": "https://www.bbc.com/turkce/articles/cqd014398859o",
-   "zaman": "2026-11-30T22:44:05+03:00",
-   "kelimeler": [
-    "cezae",
-    "genel",
-    "herha",
-    "imamo",
-    "kayit",
-    "mudur",
-    "unive",
-    "yapti"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "46d1e84ad3e8": {
    "id": "46d1e84ad3e8",
    "kaynak": "XHABER",
@@ -898,25 +816,6 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "48f5a3f3a5ee"
-  },
-  "739c2ed5a5f5": {
-   "id": "739c2ed5a5f5",
-   "kaynak": "AA",
-   "baslik": "Kars ve Kırklareli'nde eğitime kar engeli",
-   "ozet": "Kars'ta olumsuz hava koşulları nedeniyle taşımalı eğitim kapsamındaki okullarda, Kırklareli'nin Kofçaz ve Vize ilçelerinde ise yoğun kar yağışı nedeniyle eğitime ara verildi.",
-   "link": "https://www.aa.com.tr/tr/gundem/kars-ve-kirklarelinde-egitime-kar-engeli/4143287",
-   "zaman": "2026-11-30T22:42:19+03:00",
-   "kelimeler": [
-    "egiti",
-    "engel",
-    "kar",
-    "kars",
-    "kirkl",
-    "nde"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "41b3124379e2"
   },
   "ad0d91d55169": {
    "id": "ad0d91d55169",
@@ -34852,7 +34751,10 @@
     "zinci"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "4ce4e2598ac4": {
    "id": "4ce4e2598ac4",
@@ -35497,9 +35399,62 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "d62ce244eb80"
+  },
+  "f12fa0d0738b": {
+   "id": "f12fa0d0738b",
+   "kaynak": "AA",
+   "baslik": "MİT, organize suç örgütü elebaşı Mehmet Ali Bahçeci'yi Lazkiye'de yakalayarak Türkiye'ye getirdi",
+   "ozet": "MİT ve Suriye İstihbarat Teşkilatının ortak operasyonuyla Lazkiye'de yakalanan organize suç örgütü elebaşı Mehmet Ali Bahçeci, Türkiye'ye getirildi.",
+   "link": "https://www.aa.com.tr/tr/gundem/mit-organize-suc-orgutu-elebasi-mehmet-ali-bahceciyi-lazkiyede-yakalayarak-turkiyeye-getirdi/4147226",
+   "zaman": "2026-12-03T22:15:32+03:00",
+   "kelimeler": [
+    "ali",
+    "bahce",
+    "eleba",
+    "getir",
+    "lazki",
+    "mehme",
+    "mit",
+    "organ",
+    "orgut",
+    "suc",
+    "turki",
+    "yakal",
+    "ye",
+    "yi"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "abe3cfd11e44": {
+   "id": "abe3cfd11e44",
+   "kaynak": "TRT Haber",
+   "baslik": "Nvidia CEO'su Huang, karmaşık ve geniş tedarik zincirinin, çip kaçakçılığına zemin hazırladığını söyledi",
+   "ozet": "Nvidia Üst Yöneticisi CEO Jensen Huang, \"karmaşık ve geniş\" olarak nitelendirdiği tedarik zincirinde sızıntı kaynakları bulunduğunu belirterek, \"Ne yazık ki, çiplerimizin bulunduğu bilgisayarların kaçak yollarla taşındığına inanıyorum.\" dedi.",
+   "link": "https://www.trthaber.com/haber/dunya/nvidia-ceosu-huang-karmasik-ve-genis-tedarik-zincirinin-cip-kacakciligina-zemin-hazirladigini-soyledi-965378.html",
+   "zaman": "2026-12-03T22:22:00+03:00",
+   "kelimeler": [
+    "ceo",
+    "cip",
+    "genis",
+    "hazir",
+    "huang",
+    "kacak",
+    "karma",
+    "nvidi",
+    "soyle",
+    "su",
+    "tedar",
+    "zemin",
+    "zinci"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "d7226b60749f"
   }
  },
  "kayit": [
+  "03.12 22:46:00  1 yeni haber",
   "03.12 22:31:23  1 yeni haber",
   "03.12 22:16:14  1 yeni haber",
   "03.12 22:01:51  5 yeni haber",
@@ -35698,8 +35653,7 @@
   "01.12 19:20:58  4 yeni haber",
   "01.12 18:46:06  9 yeni haber",
   "01.12 18:21:23  4 yeni haber",
-  "01.12 18:02:14  3 yeni haber",
-  "01.12 17:46:01  1 yeni haber"
+  "01.12 18:02:14  3 yeni haber"
  ],
  "otomatik": false
 }
