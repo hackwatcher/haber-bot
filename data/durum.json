@@ -33237,7 +33237,8 @@
     "zeka"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "5d8d1562c3bc": {
    "id": "5d8d1562c3bc",
@@ -33419,9 +33420,53 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "5149cb68bc68"
+  },
+  "13f1fd831ebb": {
+   "id": "13f1fd831ebb",
+   "kaynak": "BBC Türkçe",
+   "baslik": "İmamoğlu'nun diploma hamlesi, iktidar ve muhalefet partilerinde nasıl tartışılıyor?",
+   "ozet": "Tutuklu İstanbul Büyükşehir Belediye Başkanı Ekrem İmamoğlu'nun, cumhurbaşkanı adaylığının yolunu açabilmek için Belçika'daki bir üniversiteden aldığı diplomanın hukuki boyutunun yanı sıra siyasi sonuçları da tartışılıyor.",
+   "link": "https://www.bbc.com/turkce/articles/c60evd0gly01o",
+   "zaman": "2026-12-03T03:14:49+03:00",
+   "kelimeler": [
+    "diplo",
+    "hamle",
+    "iktid",
+    "imamo",
+    "muhal",
+    "nasil",
+    "nun",
+    "parti",
+    "tarti"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "e0a0af66e567": {
+   "id": "e0a0af66e567",
+   "kaynak": "TRT Haber",
+   "baslik": "İletişim Başkanlığı'nda \"Yapay Zeka Çağında İletişimin Dönüşümü\" paneli düzenlendi",
+   "ozet": "İletişim Başkanlığı tarafından düzenlenen \"Yapay Zeka ve İletişim Forumu\"nun ikinci paneli, \"Yapay Zeka Çağında İletişimin Dönüşümü\" başlığıyla gerçekleştirildi.",
+   "link": "https://www.trthaber.com/haber/gundem/iletisim-baskanliginda-yapay-zeka-caginda-iletisimin-donusumu-paneli-duzenlendi-965263.html",
+   "zaman": "2026-12-03T03:16:00+03:00",
+   "kelimeler": [
+    "baska",
+    "cagin",
+    "donus",
+    "duzen",
+    "ileti",
+    "nda",
+    "panel",
+    "yapay",
+    "zeka"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "926ff69caa73"
   }
  },
  "kayit": [
+  "03.12 03:31:07  1 yeni haber",
   "03.12 02:31:19  1 yeni haber",
   "03.12 02:16:12  1 yeni haber",
   "03.12 02:01:48  1 yeni haber",
@@ -33620,8 +33665,7 @@
   "30.11 23:31:08  4 yeni haber",
   "30.11 23:16:09  1 yeni haber",
   "30.11 22:46:16  3 yeni haber",
-  "30.11 22:31:17  4 yeni haber",
-  "30.11 22:16:05  4 yeni haber"
+  "30.11 22:31:17  4 yeni haber"
  ],
  "otomatik": false
 }
