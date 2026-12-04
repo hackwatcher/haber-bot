@@ -1,25 +1,5 @@
 {
  "haberler": {
-  "2fbccaa052c7": {
-   "id": "2fbccaa052c7",
-   "kaynak": "BBC Türkçe",
-   "baslik": "Trump: 'Türkiye S-400'leri elden çıkarmayı kabul etti'",
-   "ozet": "ABD Başkanı Donald Trump, Türkiye'nin sahip olduğu Rus savunma sistemi S-400'leri elden çıkarmayı kabul ettiği için ülkeye F-35 savaş uçaklarını satacaklarını söyledi.",
-   "link": "https://www.bbc.com/turkce/articles/cm98x9lj2yxno",
-   "zaman": "2026-12-01T19:55:36+03:00",
-   "kelimeler": [
-    "400",
-    "cikar",
-    "elden",
-    "etti",
-    "kabul",
-    "leri",
-    "trump",
-    "turki"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "06aad34de1b7": {
    "id": "06aad34de1b7",
    "kaynak": "XHABER",
@@ -35323,7 +35303,10 @@
     "uygul"
    ],
    "durum": "yeni",
-   "oncelikli": true
+   "oncelikli": true,
+   "diger_kaynaklar": [
+    "Hürriyet"
+   ]
   },
   "f8f91f832bb4": {
    "id": "f8f91f832bb4",
@@ -35362,9 +35345,76 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "8d2e1998deee"
+  },
+  "f13f1a3683ed": {
+   "id": "f13f1a3683ed",
+   "kaynak": "TRT Haber",
+   "baslik": "Fransa'daki saldırıda öldürülen Wangi'nin annesi: Siyahi olduğu için hedef alındı",
+   "ozet": "Fransa'da ekim ayındaki terör saldırısında öldürülen Pengo Bossio Wangi'nin annesi Valerie Brouziza, oğlunun siyahi olduğu için öldürüldüğünü söyledi.",
+   "link": "https://www.trthaber.com/haber/dunya/fransadaki-saldirida-oldurulen-wanginin-annesi-siyahi-oldugu-icin-hedef-alindi-965484.html",
+   "zaman": "2026-12-04T19:38:00+03:00",
+   "kelimeler": [
+    "alind",
+    "annes",
+    "daki",
+    "frans",
+    "hedef",
+    "nin",
+    "oldug",
+    "oldur",
+    "saldi",
+    "siyah",
+    "wangi"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "b62fdb5a7c3b": {
+   "id": "b62fdb5a7c3b",
+   "kaynak": "Hürriyet",
+   "baslik": "Bakan Memişoğlu: Ülkemizde 95 GETAT uygulama merkezi bulunuyor",
+   "ozet": "Sağlık Bakanı Kemal Memişoğlu, \"Son bir yılda 11 yeni uygulama merkezi ve 57 yeni uygulama ünitesini sağlık sistemimize kazandırdık. Bugün ülkemizde 95 GETAT uygulama merkezi ve 2 bin 200'ü aşkın uygulama ünitesi bulunuyor.\" dedi.",
+   "link": "https://www.hurriyet.com.tr/gundem/bakan-memisoglu-ulkemizde-95-getat-uygulama-merkezi-bulunuyor-43401952",
+   "zaman": "2026-12-04T19:49:33+03:00",
+   "kelimeler": [
+    "95",
+    "bakan",
+    "bulun",
+    "getat",
+    "memis",
+    "merke",
+    "ulkem",
+    "uygul"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "8934e6afda23"
+  },
+  "a3e83ace1c7f": {
+   "id": "a3e83ace1c7f",
+   "kaynak": "AA",
+   "baslik": "TÜME Vakfı Mütevelli Heyeti Başkanı Karagöz: Türkiye dev bir üretim ülkesi",
+   "ozet": "TÜME Vakfı Mütevelli Heyeti Başkanı Karagöz, Türkiye'nin tarım ve hayvancılıkta üretimle ilgili bir sorununun bulunmadığını ve tarımsal hasılasının 83 milyar doları geçtiğini belirterek \"Türkiye dev bir üretim ülkesi\" dedi.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/tume-vakfi-mutevelli-heyeti-baskani-karagoz-turkiye-dev-bir-uretim-ulkesi/4148232",
+   "zaman": "2026-12-04T19:49:55+03:00",
+   "kelimeler": [
+    "baska",
+    "dev",
+    "heyet",
+    "karag",
+    "mutev",
+    "tume",
+    "turki",
+    "ulkes",
+    "ureti",
+    "vakfi"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "04.12 20:01:25  2 yeni haber",
   "04.12 19:48:15  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): AA · Borsa günü yükselişle tamamladı",
   "04.12 19:46:21  4 yeni haber",
   "04.12 19:31:24  5 yeni haber",
@@ -35563,8 +35613,7 @@
   "02.12 17:18:32  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): TRT Haber · Bakan Gürlek: 6 faili meçhul dosyada 15 şüpheli tutuklandı",
   "02.12 17:16:02  8 yeni haber",
   "02.12 17:01:29  8 yeni haber",
-  "02.12 16:45:56  5 yeni haber",
-  "02.12 16:31:06  4 yeni haber"
+  "02.12 16:45:56  5 yeni haber"
  ],
  "otomatik": false
 }
