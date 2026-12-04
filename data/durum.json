@@ -1,26 +1,5 @@
 {
  "haberler": {
-  "ad0d91d55169": {
-   "id": "ad0d91d55169",
-   "kaynak": "BBC Türkçe",
-   "baslik": "İspanya'nın seçimi Avrupa için ne anlama geliyor?",
-   "ozet": "İspanya'da seçmenler, sadece kendi ülkelerinin geleceğini düşerek oy kullandılar belki ama onların tercihinin tüm Avrupa'ya etkileri olacak. İspanya seçimleri Avrupa'da sağa doğru bir eğilimin habercisi olarak mı hatırlanacak? BBC'den James Landale'in analizi.",
-   "link": "https://www.bbc.com/turkce/articles/c8zx9nryk1r6o",
-   "zaman": "2026-12-01T03:16:32+03:00",
-   "kelimeler": [
-    "anlam",
-    "avrup",
-    "geliy",
-    "ispan",
-    "nin",
-    "secim"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "AA"
-   ]
-  },
   "80d27ce26f04": {
    "id": "80d27ce26f04",
    "kaynak": "NTV",
@@ -21428,7 +21407,9 @@
    ],
    "durum": "yeni",
    "oncelikli": false,
-   "diger_kaynaklar": []
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "fbd987522278": {
    "id": "fbd987522278",
@@ -35415,9 +35396,55 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "93b244cc05e9"
+  },
+  "954322337225": {
+   "id": "954322337225",
+   "kaynak": "TRT Haber",
+   "baslik": "Suudi Arabistan'da saldırı tehdidine karşı erken uyarı sistemi devreye girdi",
+   "ozet": "Yemen'deki İran destekli Husilerin hedefindeki Suudi Arabistan'ın Sulayyil kentinde saldırı tehdidine karşı erken uyarı sisteminin devreye alındığı belirtildi.",
+   "link": "https://www.trthaber.com/haber/dunya/suudi-arabistanda-saldiri-tehdidine-karsi-erken-uyari-sistemi-devreye-girdi-965386.html",
+   "zaman": "2026-12-04T03:01:00+03:00",
+   "kelimeler": [
+    "arabi",
+    "devre",
+    "erken",
+    "girdi",
+    "karsi",
+    "saldi",
+    "siste",
+    "suudi",
+    "tehdi",
+    "uyari"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "02c9140035ae"
+  },
+  "c1305c43b2b6": {
+   "id": "c1305c43b2b6",
+   "kaynak": "AA",
+   "baslik": "Haiti'de güvenlik güçleri, 2 yıldır çetelerin kontrolündeki Ulusal Cezaevini geri aldı",
+   "ozet": "Haiti Silahlı Kuvvetleri (FAd'H), düzenlenen operasyonla, yaklaşık iki yıldır çetelerin kontrolünde bulunan başkent Port-au-Prince'teki ülkenin en büyük cezaevi olan Ulusal Cezaevi'nin kontrolünü yeniden ele geçirdiklerini duyurdu.",
+   "link": "https://www.aa.com.tr/tr/dunya/haitide-guvenlik-gucleri-2-yildir-cetelerin-kontrolundeki-ulusal-cezaevini-geri-aldi/4147324",
+   "zaman": "2026-12-04T03:11:13+03:00",
+   "kelimeler": [
+    "aldi",
+    "cetel",
+    "cezae",
+    "geri",
+    "gucle",
+    "guven",
+    "haiti",
+    "kontr",
+    "ulusa",
+    "yildi"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "04.12 03:16:49  1 yeni haber",
   "04.12 02:16:00  1 yeni haber",
   "04.12 02:01:37  2 yeni haber",
   "04.12 01:49:27  Paylaşıldı (otomatik, 4 slaytlık karusel + Reels + Story + Facebook_reels): XHABER · TikTok'ta 10 bin kişinin izlediği canlı yayın.",
@@ -35616,8 +35643,7 @@
   "01.12 23:31:09  1 yeni haber",
   "01.12 23:16:21  2 yeni haber",
   "01.12 23:01:20  9 yeni haber",
-  "01.12 22:31:34  2 yeni haber",
-  "01.12 22:16:12  5 yeni haber"
+  "01.12 22:31:34  2 yeni haber"
  ],
  "otomatik": false
 }
