@@ -1,50 +1,5 @@
 {
  "haberler": {
-  "56538230c418": {
-   "id": "56538230c418",
-   "kaynak": "BBC Türkçe",
-   "baslik": "Beşiktaş'ta 29 kişinin öldüğü gece kulübü yangını davasında olası kasttan ceza istendi",
-   "ozet": "İstanbul Beşiktaş'ta bulunan Masquerade adlı gece kulübündeki yangına dair davada savcılık mütalaasını açıkladı ve olası kasttan ceza istedi. Davanın 17. duruşması 2 Aralık Çarşamba günü görülecek.",
-   "link": "https://www.bbc.com/turkce/articles/cq4gnpr47vlzo",
-   "zaman": "2026-12-02T01:16:03+03:00",
-   "kelimeler": [
-    "29",
-    "besik",
-    "ceza",
-    "davas",
-    "gece",
-    "isten",
-    "kastt",
-    "kisin",
-    "kulub",
-    "olasi",
-    "oldug",
-    "ta",
-    "yangi"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "0fd74faeed87"
-  },
-  "76eab802b9cd": {
-   "id": "76eab802b9cd",
-   "kaynak": "TRT Haber",
-   "baslik": "Libya'da düşen askeri uçaktaki mürettebat hayatını kaybetti",
-   "ozet": "Libya'nın doğusunda, Libya Ulusal Ordusu Hava Kuvvetlerine ait askeri bir uçağın düştüğü ve mürettebatın hayatını kaybettiği belirtildi.",
-   "link": "https://www.trthaber.com/haber/dunya/libyada-dusen-askeri-ucaktaki-murettebat-hayatini-kaybetti-965095.html",
-   "zaman": "2026-12-02T01:31:00+03:00",
-   "kelimeler": [
-    "asker",
-    "dusen",
-    "hayat",
-    "kaybe",
-    "libya",
-    "muret",
-    "ucakt"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "f2b53d92f9cd": {
    "id": "f2b53d92f9cd",
    "kaynak": "TRT Haber",
@@ -34982,8 +34937,17 @@
     "tl",
     "tutuk"
    ],
-   "durum": "yeni",
-   "oncelikli": true
+   "durum": "paylasildi",
+   "oncelikli": true,
+   "paylasildi": "2026-12-05T01:33:01.176168+03:00",
+   "ig_id": "18117832880038225",
+   "reels_id": "17918602722500589",
+   "story_id": null,
+   "yorum_id": null,
+   "fb_id": null,
+   "fb_reels_id": "2707398376397484",
+   "slayt": 5,
+   "kanca": "119 kişi"
   },
   "9ce776fbf69b": {
    "id": "9ce776fbf69b",
@@ -35084,7 +35048,10 @@
    "fb_id": null,
    "fb_reels_id": "1000109659378009",
    "slayt": 6,
-   "kanca": "5 MİLYON KİŞİYE EĞİTİM"
+   "kanca": "5 MİLYON KİŞİYE EĞİTİM",
+   "diger_kaynaklar": [
+    "Hürriyet"
+   ]
   },
   "2255ee73a84d": {
    "id": "2255ee73a84d",
@@ -35235,9 +35202,96 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "3d882a1b1e78": {
+   "id": "3d882a1b1e78",
+   "kaynak": "AA",
+   "baslik": "İskilip'te depreme yakalanan madenciler yaşadıklarını anlattı",
+   "ozet": "Çorum'un İskilip ilçesindeki bir maden ocağında çalışan madenciler, ilçede dün meydana gelen 5,5 büyüklüğündeki depreme vardiya değişiminde yakalandı.",
+   "link": "https://www.aa.com.tr/tr/gundem/iskilipte-depreme-yakalanan-madenciler-yasadiklarini-anlatti/4148460",
+   "zaman": "2026-12-05T00:06:47+03:00",
+   "kelimeler": [
+    "anlat",
+    "depre",
+    "iskil",
+    "maden",
+    "te",
+    "yakal",
+    "yasad"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
+  },
+  "18fbc5c4a73b": {
+   "id": "18fbc5c4a73b",
+   "kaynak": "TRT Haber",
+   "baslik": "Bursa'da dairede patlama: 1 kişi ağır yaralandı",
+   "ozet": "Bursa'nın Gürsu ilçesinde, bir binada meydana gelen patlamada 1 kişi ağır yaralandı.",
+   "link": "https://www.trthaber.com/haber/turkiye/bursada-dairede-patlama-1-kisi-agir-yaralandi-965503.html",
+   "zaman": "2026-12-05T01:10:00+03:00",
+   "kelimeler": [
+    "agir",
+    "bursa",
+    "daire",
+    "kisi",
+    "patla",
+    "yaral"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "163eda77a1d1": {
+   "id": "163eda77a1d1",
+   "kaynak": "AA",
+   "baslik": "Suudi Arabistan'ın başkenti Riyad'da saldırı tehdidine karşı erken uyarı sistemi devreye girdi",
+   "ozet": "Husilerin hedefindeki Suudi Arabistan'ın başkenti Riyad'da saldırı tehdidine karşı erken uyarı sistemi devreye girdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/suudi-arabistanin-baskenti-riyadda-saldiri-tehdidine-karsi-erken-uyari-sistemi-devreye-girdi/4148493",
+   "zaman": "2026-12-05T01:22:46+03:00",
+   "kelimeler": [
+    "arabi",
+    "baske",
+    "devre",
+    "erken",
+    "girdi",
+    "in",
+    "karsi",
+    "riyad",
+    "saldi",
+    "siste",
+    "suudi",
+    "tehdi",
+    "uyari"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "47a54312b4b7": {
+   "id": "47a54312b4b7",
+   "kaynak": "Hürriyet",
+   "baslik": "Sanayi ve Teknoloji Bakanı Kacır, \"Platin Global 100 Ödülleri\" etkinliğinde konuştu",
+   "ozet": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, Avrupa ekonomisinin yükselişinin yolunun Türkiye ile daha güçlü işbirliğinden geçtiğini belirterek, \"Avrupa sanayisinin toparlanmasının yolu, Kocaeli'den, Bursa'dan, Sakarya'dan, Konya'dan, Kayseri'den, Gaziantep'ten, Mersin'den…",
+   "link": "https://www.hurriyet.com.tr/gundem/sanayi-ve-teknoloji-bakani-kacir-platin-global-100-odulleri-etkinliginde-konustu-43402149",
+   "zaman": "2026-12-05T01:28:00+03:00",
+   "kelimeler": [
+    "100",
+    "bakan",
+    "etkin",
+    "globa",
+    "kacir",
+    "konus",
+    "odull",
+    "plati",
+    "sanay",
+    "tekno"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "c5e111df7ac4"
   }
  },
  "kayit": [
+  "05.12 01:33:01  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): NTV · TikTok’tan 119 kişiyi 10 milyon TL dolandırdılar. 8 kişi tutuklandı",
+  "05.12 01:31:09  3 yeni haber",
   "05.12 01:15:58  5 yeni haber",
   "05.12 01:03:35  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): AA · Cumhurbaşkanlığı Yatırım ve Finans Ofisi Başkanı Dağlıoğlu, \"Platin Gl",
   "05.12 01:01:24  4 yeni haber",
@@ -35435,9 +35489,7 @@
   "02.12 23:15:59  4 yeni haber",
   "02.12 23:01:37  1 yeni haber",
   "02.12 22:35:43  8 yeni haber",
-  "02.12 22:16:10  4 yeni haber",
-  "02.12 22:01:26  2 yeni haber",
-  "02.12 21:34:00  3 yeni haber"
+  "02.12 22:16:10  4 yeni haber"
  ],
  "otomatik": false
 }
