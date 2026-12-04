@@ -1,52 +1,5 @@
 {
  "haberler": {
-  "52fd3ea29ea6": {
-   "id": "52fd3ea29ea6",
-   "kaynak": "AA",
-   "baslik": "Süper Lig'den 9 kulüp PFDK'ye sevk edildi",
-   "ozet": "Türkiye Futbol Federasyonu (TFF) Hukuk Müşavirliği, Süper Lig'den 9 kulübü Profesyonel Futbol Disiplin Kuruluna (PFDK) sevk etti.",
-   "link": "https://www.aa.com.tr/tr/spor/super-ligden-9-kulup-pfdkye-sevk-edildi/4144504",
-   "zaman": "2026-12-01T21:04:51+03:00",
-   "kelimeler": [
-    "den",
-    "edild",
-    "kulup",
-    "lig",
-    "pfdk",
-    "sevk",
-    "super",
-    "ye"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "428ab1bfe255": {
-   "id": "428ab1bfe255",
-   "kaynak": "AA",
-   "baslik": "İsrail ordusu, yapay zeka sistemleri ile Gazze Şeridi'ndeki kitlesel yıkımını sistematik hale getirdi",
-   "ozet": "İsrail'de yapılan bir araştırma, ordunun 7 Ekim 2023'ten bu yana Gazze Şeridi’nde yürüttüğü saldırılarda yapay zeka destekli algoritmaları kullanarak kitlesel yıkımı ve sivil ölümleri nasıl sistematik hale getirdiğini gözler önüne serdi.",
-   "link": "https://www.aa.com.tr/tr/dunya/israil-ordusu-yapay-zeka-sistemleri-ile-gazze-seridindeki-kitlesel-yikimini-sistematik-hale-getirdi/4144507",
-   "zaman": "2026-12-01T21:08:09+03:00",
-   "kelimeler": [
-    "gazze",
-    "getir",
-    "hale",
-    "israi",
-    "kitle",
-    "ndeki",
-    "ordus",
-    "serid",
-    "siste",
-    "yapay",
-    "yikim",
-    "zeka"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "TRT Haber"
-   ]
-  },
   "0c97e0c88799": {
    "id": "0c97e0c88799",
    "kaynak": "AA",
@@ -35332,7 +35285,10 @@
     "tunc"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "NTV"
+   ]
   },
   "87e4db9b1e71": {
    "id": "87e4db9b1e71",
@@ -35493,10 +35449,123 @@
     "yuzde"
    ],
    "durum": "yeni",
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "AA"
+   ]
+  },
+  "212fff699043": {
+   "id": "212fff699043",
+   "kaynak": "AA",
+   "baslik": "ABD'de camileri hedef alan nefret eylemleri geçen yıla kıyasla yüzde 112 arttı",
+   "ozet": "Amerikan-İslam İlişkileri Konseyi (CAIR), ABD genelinde camileri hedef alan nefret vakalarının bu yıl 2025'e kıyasla yüzde 112 arttığını bildirdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/abdde-camileri-hedef-alan-nefret-eylemleri-gecen-yila-kiyasla-yuzde-112-artti/4148287",
+   "zaman": "2026-12-04T20:51:25+03:00",
+   "kelimeler": [
+    "112",
+    "abd",
+    "alan",
+    "artti",
+    "camil",
+    "eylem",
+    "gecen",
+    "hedef",
+    "kiyas",
+    "nefre",
+    "yila",
+    "yuzde"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "14d3499e98b7"
+  },
+  "3492cc49e8f7": {
+   "id": "3492cc49e8f7",
+   "kaynak": "Hürriyet",
+   "baslik": "Bakan Çiftçi, Hatay'da engelli vatandaşı sırtında taşıyan polise teşekkür etti",
+   "ozet": "İçişleri Bakanı Mustafa Çiftçi, Hatay'ın Samandağ ilçesinde meydana gelen selde engelli bir vatandaşı sırtında taşıyarak güvenli bölgeye ulaştıran polis memuruna teşekkür etti.",
+   "link": "https://www.hurriyet.com.tr/gundem/bakan-ciftci-hatayda-engelli-vatandasi-sirtinda-tasiyan-polise-tesekkur-etti-43402004",
+   "zaman": "2026-12-04T20:56:39+03:00",
+   "kelimeler": [
+    "bakan",
+    "ciftc",
+    "engel",
+    "etti",
+    "hatay",
+    "polis",
+    "sirti",
+    "tasiy",
+    "tesek",
+    "vatan"
+   ],
+   "durum": "yeni",
    "oncelikli": false
+  },
+  "7c9712c1c6f8": {
+   "id": "7c9712c1c6f8",
+   "kaynak": "Hürriyet",
+   "baslik": "Bakan Tekin: PISA’da 2015'ten itibaren istikrarlı bir yükseliş trendindeyiz",
+   "ozet": "MİLLİ Eğitim Bakanı Yusuf Tekin Muğla programında konuşurken, \"2003'ten beri her yıl PISA sınavları yapıldığında muhalefet, sendikalar, ulusal basın öğretmenlerimize, eğitim sistemimize, okullarımıza etmedik laf bırakmazlardı.",
+   "link": "https://www.hurriyet.com.tr/gundem/bakan-tekin-pisada-2015ten-itibaren-istikrarli-bir-yukselis-trendindeyiz-43402015",
+   "zaman": "2026-12-04T21:06:38+03:00",
+   "kelimeler": [
+    "2015",
+    "bakan",
+    "istik",
+    "itiba",
+    "pisa",
+    "tekin",
+    "ten",
+    "trend",
+    "yukse"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "157420c1cf02": {
+   "id": "157420c1cf02",
+   "kaynak": "NTV",
+   "baslik": "Kooperatif davası. Tunç Soyer dahil 14 sanığa tahliye kararı",
+   "ozet": "İzmir'deki kooperatif davasında eski İzmir Büyükşehir Belediye Başkanı Tunç Soyer dahil 14 sanık tahliye edildi.",
+   "link": "https://www.ntv.com.tr/turkiye/kooperatif-davasi-tunc-soyer-dahil-14-saniga-tahliye-karari-1753970",
+   "zaman": "2026-12-04T21:12:24+03:00",
+   "kelimeler": [
+    "14",
+    "dahil",
+    "davas",
+    "karar",
+    "koope",
+    "sanig",
+    "soyer",
+    "tahli",
+    "tunc"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "5abe1fbe5264"
+  },
+  "8925ad9d2be1": {
+   "id": "8925ad9d2be1",
+   "kaynak": "Hürriyet",
+   "baslik": "Çifte cinayetin şüphelisi yapay zeka desteğiyle yakalandı",
+   "ozet": "İÇİŞLERİ Bakanlığı, Diyarbakır'da 2011 yılında 2 kişinin silahla öldürüldüğü olayın firari şüphelisi Onur Karaarslan'ın, yapay zeka desteğiyle Bursa'da yakalanarak tutuklandığını açıkladı.",
+   "link": "https://www.hurriyet.com.tr/gundem/cifte-cinayetin-suphelisi-yapay-zeka-destegiyle-yakalandi-43402025",
+   "zaman": "2026-12-04T21:12:46+03:00",
+   "kelimeler": [
+    "cifte",
+    "cinay",
+    "deste",
+    "suphe",
+    "yakal",
+    "yapay",
+    "zeka"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
   }
  },
  "kayit": [
+  "04.12 21:16:07  3 yeni haber",
   "04.12 21:01:27  5 yeni haber",
   "04.12 20:46:06  6 yeni haber",
   "04.12 20:31:12  2 yeni haber",
@@ -35695,8 +35764,7 @@
   "02.12 18:33:20  8 yeni haber",
   "02.12 18:16:09  1 yeni haber",
   "02.12 18:01:31  4 yeni haber",
-  "02.12 17:46:04  5 yeni haber",
-  "02.12 17:31:21  2 yeni haber"
+  "02.12 17:46:04  5 yeni haber"
  ],
  "otomatik": false
 }
