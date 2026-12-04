@@ -1,28 +1,5 @@
 {
  "haberler": {
-  "00d21f99f8d1": {
-   "id": "00d21f99f8d1",
-   "kaynak": "TRT Haber",
-   "baslik": "Hakkari'nin Yüksekova ilçesinde eğitime bir gün ara verildi",
-   "ozet": "Hakkari'nin Yüksekova ilçesinde olumsuz hava koşulları nedeniyle eğitime bir gün ara verildi.",
-   "link": "https://www.trthaber.com/haber/turkiye/hakkarinin-yuksekova-ilcesinde-egitime-bir-gun-ara-verildi-965094.html",
-   "zaman": "2026-12-02T00:58:00+03:00",
-   "kelimeler": [
-    "ara",
-    "egiti",
-    "gun",
-    "hakka",
-    "ilces",
-    "nin",
-    "veril",
-    "yukse"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "AA"
-   ]
-  },
   "fb0ff9570bca": {
    "id": "fb0ff9570bca",
    "kaynak": "AA",
@@ -33100,7 +33077,10 @@
     "turki"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "01b950237822": {
    "id": "01b950237822",
@@ -35076,9 +35056,137 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "5ef6a770408b": {
+   "id": "5ef6a770408b",
+   "kaynak": "AA",
+   "baslik": "Vance'in İran'la temasları koordine etmek için Katar ve BAE'li yetkililerle görüştüğü iddia edildi",
+   "ozet": "ABD Başkan Yardımcısı JD Vance'in, İran'la yürütülen diplomatik temasları koordine etmek amacıyla Katar ve Birleşik Arap Emirlikleri'nden (BAE) üst düzey yetkililerle bir araya geldiği öne sürüldü.",
+   "link": "https://www.aa.com.tr/tr/dunya/vancein-iranla-temaslari-koordine-etmek-icin-katar-ve-baeli-yetkililerle-gorustugu-iddia-edildi/4148452",
+   "zaman": "2026-12-05T00:03:32+03:00",
+   "kelimeler": [
+    "bae",
+    "edild",
+    "etmek",
+    "gorus",
+    "iddia",
+    "in",
+    "iran",
+    "katar",
+    "koord",
+    "la",
+    "li",
+    "temas",
+    "vance",
+    "yetki"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "76190c695e48": {
+   "id": "76190c695e48",
+   "kaynak": "TRT Haber",
+   "baslik": "Türkiye ile Kosova arasında sosyal güvenlik anlaşması imzalandı",
+   "ozet": "Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan ile Kosova Çalışma, Aile ve Kurtuluş Savaşı Değerleri Bakanı Andin Hoti, iki ülke arasında sosyal güvenlik anlaşması imzaladı.",
+   "link": "https://www.trthaber.com/haber/gundem/turkiye-ile-kosova-arasinda-sosyal-guvenlik-anlasmasi-imzalandi-965501.html",
+   "zaman": "2026-12-05T00:32:00+03:00",
+   "kelimeler": [
+    "anlas",
+    "arasi",
+    "guven",
+    "imzal",
+    "kosov",
+    "sosya",
+    "turki"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "724ffe9cc3c6"
+  },
+  "c5e111df7ac4": {
+   "id": "c5e111df7ac4",
+   "kaynak": "AA",
+   "baslik": "Cumhurbaşkanlığı Yatırım ve Finans Ofisi Başkanı Dağlıoğlu, \"Platin Global 100 Ödülleri\" etkinliğinde konuştu",
+   "ozet": "Cumhurbaşkanlığı Yatırım ve Finans Ofisi Başkanı Ahmet Burak Dağlıoğlu, \"5 milyon vatandaşımızın yapay zeka okuryazarlığı kazanması için olan program, bütün bu çalışmalar içerisinde en anlamlı olan.\" dedi.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/cumhurbaskanligi-yatirim-ve-finans-ofisi-baskani-daglioglu-platin-global-100-odulleri-etkinliginde-konustu/4148478",
+   "zaman": "2026-12-05T00:47:13+03:00",
+   "kelimeler": [
+    "100",
+    "baska",
+    "cumhu",
+    "dagli",
+    "etkin",
+    "finan",
+    "globa",
+    "konus",
+    "odull",
+    "ofisi",
+    "plati",
+    "yatir"
+   ],
+   "durum": "paylasildi",
+   "oncelikli": true,
+   "paylasildi": "2026-12-05T01:03:35.724926+03:00",
+   "ig_id": "17953516008360427",
+   "reels_id": "18348188347275631",
+   "story_id": null,
+   "yorum_id": null,
+   "fb_id": null,
+   "fb_reels_id": "1000109659378009",
+   "slayt": 6,
+   "kanca": "5 MİLYON KİŞİYE EĞİTİM"
+  },
+  "2255ee73a84d": {
+   "id": "2255ee73a84d",
+   "kaynak": "AA",
+   "baslik": "Trump, TSMC'nin ABD'deki toplam yatırımının 365 milyar dolara ulaştığını açıkladı",
+   "ozet": "ABD Başkanı Donald Trump, Tayvan merkezli yarı iletken şirketi TSMC'nin Arizona eyaletindeki yeni üretim tesisiyle ülkesindeki toplam yatırım tutarının 365 milyar dolara ulaştığını bildirdi.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/trump-tsmcnin-abddeki-toplam-yatiriminin-365-milyar-dolara-ulastigini-acikladi/4148479",
+   "zaman": "2026-12-05T00:47:19+03:00",
+   "kelimeler": [
+    "365",
+    "abd",
+    "deki",
+    "dolar",
+    "milya",
+    "nin",
+    "topla",
+    "trump",
+    "tsmc",
+    "ulast",
+    "yatir"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "f144c5273c6f": {
+   "id": "f144c5273c6f",
+   "kaynak": "AA",
+   "baslik": "Sanayi ve Teknoloji Bakanı Kacır: Avrupa ekonomisinin yükselişinin yolu, Türkiye ile daha güçlü işbirliğinden geçer",
+   "ozet": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, Avrupa ekonomisinin yükselişinin yolunun Türkiye ile daha güçlü işbirliğinden geçtiğini belirtti.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/sanayi-ve-teknoloji-bakani-kacir-avrupa-ekonomisinin-yukselisinin-yolu-turkiye-ile-daha-guclu-isbirliginden-gecer/4148480",
+   "zaman": "2026-12-05T00:47:28+03:00",
+   "kelimeler": [
+    "avrup",
+    "bakan",
+    "ekono",
+    "gecer",
+    "guclu",
+    "isbir",
+    "kacir",
+    "sanay",
+    "tekno",
+    "turki",
+    "yolu",
+    "yukse"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "05.12 01:03:35  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): AA · Cumhurbaşkanlığı Yatırım ve Finans Ofisi Başkanı Dağlıoğlu, \"Platin Gl",
+  "05.12 01:01:24  4 yeni haber",
   "05.12 00:45:54  2 yeni haber",
   "05.12 00:34:12  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): TRT Haber · Bakan Bolat: TDT üyeleriyle dış ticaret hacmimiz yaklaşık 25 kat arttı",
   "05.12 00:03:14  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): TRT Haber · Bakan Memişoğlu: Son bir yılda 11 yeni uygulama merkezini sağlık siste",
@@ -35276,9 +35384,7 @@
   "02.12 22:16:10  4 yeni haber",
   "02.12 22:01:26  2 yeni haber",
   "02.12 21:34:00  3 yeni haber",
-  "02.12 21:16:20  4 yeni haber",
-  "02.12 21:01:26  3 yeni haber",
-  "02.12 20:45:56  1 yeni haber"
+  "02.12 21:16:20  4 yeni haber"
  ],
  "otomatik": false
 }
