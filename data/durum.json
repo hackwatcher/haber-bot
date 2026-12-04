@@ -1,49 +1,5 @@
 {
  "haberler": {
-  "cfacc26d8bc6": {
-   "id": "cfacc26d8bc6",
-   "kaynak": "AA",
-   "baslik": "Anadolu Ajansı ile Türk Tarih Kurumu arasında işbirliği protokolü imzalandı",
-   "ozet": "Anadolu Ajansı (AA) ile Türk Tarih Kurumu (TTK) arasında, arşiv birikiminin ortak kullanılması ve Türk tarihine ilişkin akademik çalışmaların daha geniş kitlelere ulaştırılması amacıyla işbirliği protokolü imzalandı.",
-   "link": "https://www.aa.com.tr/tr/kurumsal-haberler/anadolu-ajansi-ile-turk-tarih-kurumu-arasinda-isbirligi-protokolu-imzalandi/4144493",
-   "zaman": "2026-12-01T20:53:03+03:00",
-   "kelimeler": [
-    "ajans",
-    "anado",
-    "arasi",
-    "imzal",
-    "isbir",
-    "kurum",
-    "proto",
-    "tarih",
-    "turk"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "e0d7e9361bce": {
-   "id": "e0d7e9361bce",
-   "kaynak": "AA",
-   "baslik": "ABD'de Şükran Günü tatilini kapsayan 5 günde rekor sayıda tüketici alışveriş yaptı",
-   "ozet": "ABD Ulusal Perakendeciler Birliği (NRF), geçen hafta perşembe günü kutlanan Şükran Günü'nden itibaren beş gün boyunca yaklaşık 220 milyon ile rekor sayıda tüketicinin alışveriş yaptığını bildirdi.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/abdde-sukran-gunu-tatilini-kapsayan-5-gunde-rekor-sayida-tuketici-alisveris-yapti/4144497",
-   "zaman": "2026-12-01T20:59:50+03:00",
-   "kelimeler": [
-    "abd",
-    "alisv",
-    "gunde",
-    "gunu",
-    "kapsa",
-    "rekor",
-    "sayid",
-    "sukra",
-    "tatil",
-    "tuket",
-    "yapti"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "52fd3ea29ea6": {
    "id": "52fd3ea29ea6",
    "kaynak": "AA",
@@ -32104,7 +32060,10 @@
     "yakal"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "fe9bc646a704": {
    "id": "fe9bc646a704",
@@ -35314,7 +35273,10 @@
     "na"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "Hürriyet"
+   ]
   },
   "e9e63bb67c06": {
    "id": "e9e63bb67c06",
@@ -35371,9 +35333,171 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "87e4db9b1e71": {
+   "id": "87e4db9b1e71",
+   "kaynak": "TRT Haber",
+   "baslik": "9 ilde yeni nesil suç örgütü operasyonu: 75 şüpheli yakalandı",
+   "ozet": "Antalya merkezli 9 ilde \"yeni nesil suç örgütüne\" yönelik eş zamanlı düzenlenen operasyonlarda 75 şüpheli yakalandı.",
+   "link": "https://www.trthaber.com/haber/turkiye/9-ilde-yeni-nesil-suc-orgutu-operasyonu-75-supheli-yakalandi-965487.html",
+   "zaman": "2026-12-04T20:21:00+03:00",
+   "kelimeler": [
+    "75",
+    "ilde",
+    "nesil",
+    "opera",
+    "orgut",
+    "suc",
+    "suphe",
+    "yakal",
+    "yeni"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "314d26ba694f"
+  },
+  "dfd7715d3a51": {
+   "id": "dfd7715d3a51",
+   "kaynak": "AA",
+   "baslik": "Milli halterciler, Balkan şampiyonu oldu",
+   "ozet": "Balkan Halter Şampiyonası'nda milli sporcular, 24'ü altın, 48 madalya kazanarak takım halinde şampiyonluğa ulaştı.",
+   "link": "https://www.aa.com.tr/tr/spor/milli-halterciler-balkan-sampiyonu-oldu/4148261",
+   "zaman": "2026-12-04T20:22:27+03:00",
+   "kelimeler": [
+    "balka",
+    "halte",
+    "milli",
+    "sampi"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
+  },
+  "2731f7ee7092": {
+   "id": "2731f7ee7092",
+   "kaynak": "Hürriyet",
+   "baslik": "Kayseri’de 'yasa dışı bahis' operasyonu: 20 gözaltı! Banka hesaplarında 411 milyon TL işlem hacmi tespit edildi",
+   "ozet": "Kayseri’de polis ekipleri tarafından yapılan ‘yasa dışı bahis’ operasyonunda 20 şüpheli gözaltına alındı.",
+   "link": "https://www.hurriyet.com.tr/gundem/kayseride-yasa-disi-bahis-operasyonu-20-gozalti-banka-hesaplarinda-411-milyon-tl-islem-hacmi-tespit-edildi-43401992",
+   "zaman": "2026-12-04T20:40:00+03:00",
+   "kelimeler": [
+    "20",
+    "411",
+    "bahis",
+    "banka",
+    "disi",
+    "edild",
+    "gozal",
+    "hacmi",
+    "hesap",
+    "islem",
+    "kayse",
+    "milyo",
+    "opera",
+    "tespi",
+    "tl",
+    "yasa"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "087032a90a99": {
+   "id": "087032a90a99",
+   "kaynak": "AA",
+   "baslik": "Cumhurbaşkanlığı Yatırım ve Finans Ofisi Başkanı Dağlıoğlu: Türkiye'de girişim sermayesi için 2,6 milyar dolar fon var",
+   "ozet": "Dağlıoğlu, girişim sermayesi fonlarının teknoloji girişimleri ve büyüme sermayesine ihtiyaç duyan şirketlere finansman sağladığını belirterek \"Şu anda Türkiye'de 2,6 milyar dolarlık bu alanda yatırım yapmak üzere kurulmuş fon var.\" dedi.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/cumhurbaskanligi-yatirim-ve-finans-ofisi-baskani-daglioglu-turkiyede-girisim-sermayesi-icin-2-6-milyar-dolar-fon-var/4148279",
+   "zaman": "2026-12-04T20:40:09+03:00",
+   "kelimeler": [
+    "baska",
+    "cumhu",
+    "dagli",
+    "dolar",
+    "finan",
+    "fon",
+    "giris",
+    "milya",
+    "ofisi",
+    "serma",
+    "turki",
+    "yatir"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "7d737274279a": {
+   "id": "7d737274279a",
+   "kaynak": "Hürriyet",
+   "baslik": "İletişim Başkanı Burhanettin Duran'dan İzleme Komisyonu açıklaması",
+   "ozet": "İletişim Başkanı Burhanettin Duran, \"Türkiye Büyük Millet Meclisimizde kurulan İzleme Komisyonu'nun ilk toplantısında çalışma usul ve esaslarını belirleyerek faaliyete geçmesi, Terörsüz Türkiye sürecinin işleyişi bakımından önemli bir aşamadır.\" açıklamasında bulundu.",
+   "link": "https://www.hurriyet.com.tr/gundem/iletisim-baskani-burhanettin-durandan-izleme-komisyonu-aciklamasi-43401994",
+   "zaman": "2026-12-04T20:44:00+03:00",
+   "kelimeler": [
+    "acikl",
+    "baska",
+    "burha",
+    "dan",
+    "duran",
+    "ileti",
+    "izlem",
+    "komis"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "af738b5d5f04"
+  },
+  "14fcf6735303": {
+   "id": "14fcf6735303",
+   "kaynak": "AA",
+   "baslik": "İletişim Başkanı Duran: Tüm siyasi partilerin sağduyu ve sorumluluk bilinciyle hareket etmeleri büyük önem taşımaktadır",
+   "ozet": "İletişim Başkanı Duran, TBMM'de kurulan İzleme Komisyonu'na ilişkin, \"Bu tarihi süreçte tüm siyasi partilerin sağduyu ve sorumluluk bilinciyle hareket etmeleri, yapıcı katkılar sunmaları büyük önem taşımaktadır.\" ifadesini kullandı.",
+   "link": "https://www.aa.com.tr/tr/gundem/iletisim-baskani-duran-tum-siyasi-partilerin-sagduyu-ve-sorumluluk-bilinciyle-hareket-etmeleri-buyuk-onem-tasimaktadir/4148286",
+   "zaman": "2026-12-04T20:46:45+03:00",
+   "kelimeler": [
+    "baska",
+    "bilin",
+    "buyuk",
+    "duran",
+    "etmel",
+    "harek",
+    "ileti",
+    "onem",
+    "parti",
+    "sagdu",
+    "siyas",
+    "sorum",
+    "tasim",
+    "tum"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "14d3499e98b7": {
+   "id": "14d3499e98b7",
+   "kaynak": "TRT Haber",
+   "baslik": "ABD'de camileri hedef alan nefret eylemleri geçen yıla kıyasla yüzde 112 arttı",
+   "ozet": "Amerikanİslam İlişkileri Konseyi CAIR, ABD genelinde camileri hedef alan nefret vakalarının bu yıl 2025'e kıyasla yüzde 112 arttığını bildirdi.",
+   "link": "https://www.trthaber.com/haber/dunya/abdde-camileri-hedef-alan-nefret-eylemleri-gecen-yila-kiyasla-yuzde-112-artti-965489.html",
+   "zaman": "2026-12-04T20:52:00+03:00",
+   "kelimeler": [
+    "112",
+    "abd",
+    "alan",
+    "artti",
+    "camil",
+    "eylem",
+    "gecen",
+    "hedef",
+    "kiyas",
+    "nefre",
+    "yila",
+    "yuzde"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "04.12 21:01:27  5 yeni haber",
   "04.12 20:46:06  6 yeni haber",
   "04.12 20:31:12  2 yeni haber",
   "04.12 20:16:12  2 yeni haber",
@@ -35572,8 +35696,7 @@
   "02.12 18:16:09  1 yeni haber",
   "02.12 18:01:31  4 yeni haber",
   "02.12 17:46:04  5 yeni haber",
-  "02.12 17:31:21  2 yeni haber",
-  "02.12 17:18:32  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): TRT Haber · Bakan Gürlek: 6 faili meçhul dosyada 15 şüpheli tutuklandı"
+  "02.12 17:31:21  2 yeni haber"
  ],
  "otomatik": false
 }
