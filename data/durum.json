@@ -1,45 +1,5 @@
 {
  "haberler": {
-  "8f5224fc5a4c": {
-   "id": "8f5224fc5a4c",
-   "kaynak": "TRT Haber",
-   "baslik": "Trafikte kavga eden iki sürücüye 360 bin lira ceza",
-   "ozet": "İstanbul Beykozda trafikte araçlarından inerek birbirlerine saldıran iki sürücüye toplam 360 bin lira idari para cezası uygulandı. Sürücülerden birinin sürücü belgesi iptal edilirken, diğerinin sürücü belgesine 60 gün el konuldu.",
-   "link": "https://www.trthaber.com/haber/turkiye/trafikte-kavga-eden-iki-surucuye-360-bin-lira-ceza-964952.html",
-   "zaman": "2026-12-01T06:19:00+03:00",
-   "kelimeler": [
-    "360",
-    "bin",
-    "ceza",
-    "eden",
-    "iki",
-    "kavga",
-    "lira",
-    "suruc",
-    "trafi"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "f7cd2290244b": {
-   "id": "f7cd2290244b",
-   "kaynak": "TRT Haber",
-   "baslik": "Türkiye ekonomisinin büyüme verileri bugün belli olacak",
-   "ozet": "Türkiye ekonomisinin bu yılın üçüncü çeyreğine ilişkin büyüme rakamları bugün kamuoyuyla paylaşılacak.",
-   "link": "https://www.trthaber.com/haber/ekonomi/turkiye-ekonomisinin-buyume-verileri-bugun-belli-olacak-964953.html",
-   "zaman": "2026-12-01T06:25:00+03:00",
-   "kelimeler": [
-    "belli",
-    "bugun",
-    "buyum",
-    "ekono",
-    "olaca",
-    "turki",
-    "veril"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "425444824444": {
    "id": "425444824444",
    "kaynak": "TRT Haber",
@@ -27751,7 +27711,10 @@
     "terk"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "0d289a5af8e8": {
    "id": "0d289a5af8e8",
@@ -35412,9 +35375,75 @@
    "durum": "tekrar",
    "oncelikli": true,
    "tekrar_of": "39e14217371e"
+  },
+  "f8870fd7a2c9": {
+   "id": "f8870fd7a2c9",
+   "kaynak": "TRT Haber",
+   "baslik": "İsrail'de Netanyahu ile hükümet kurulmasını isteyen Bennett'e partisinden Bu adam delirmiş tepkisi",
+   "ozet": "İsrail'de \"Değişim Bloğu\"nda yer alan Birlikte Partisi yetkililerinin, İsrail vatandaşı Filistinlileri temsil eden Ortak Liste'nin desteklediği bir azınlık hükümetinde yer almayacağını açıklayan parti lideri Naftali Bennett hakkında \"Bu adam delirmiş.\" dediği bildirildi.",
+   "link": "https://www.trthaber.com/haber/dunya/israilde-netanyahu-ile-hukumet-kurulmasini-isteyen-bennette-partisinden-bu-adam-delirmis-tepkisi-965388.html",
+   "zaman": "2026-12-04T06:15:00+03:00",
+   "kelimeler": [
+    "adam",
+    "benne",
+    "delir",
+    "hukum",
+    "israi",
+    "istey",
+    "kurul",
+    "netan",
+    "parti",
+    "tepki"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "0cf34bcf86bb"
+  },
+  "f655214202d3": {
+   "id": "f655214202d3",
+   "kaynak": "TRT Haber",
+   "baslik": "AB'de satılan elektrikli otomobillerin yüzde 71'i teşvik dışında kalabilir",
+   "ozet": "Avrupa Otomobil Üreticileri Birliği ACEA, mevcut tedarik ve montaj düzeninin sürmesi halinde Avrupa Birliği'nde AB satılan tam elektrikli ve şarj edilebilir hibrit otomobillerin yüzde 71'inin AB Komisyonunun önerdiği \"Avrupa'da üretildi\" teşviklerinin dışında kalabileceği…",
+   "link": "https://www.trthaber.com/haber/dunya/abde-satilan-elektrikli-otomobillerin-yuzde-71i-tesvik-disinda-kalabilir-965389.html",
+   "zaman": "2026-12-04T06:17:00+03:00",
+   "kelimeler": [
+    "71",
+    "ab",
+    "disin",
+    "elekt",
+    "kalab",
+    "otomo",
+    "satil",
+    "tesvi",
+    "yuzde"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "9f89ce0b38c5": {
+   "id": "9f89ce0b38c5",
+   "kaynak": "TRT Haber",
+   "baslik": "Vatikan Çocukları Koruma Komisyonu, Kilise'de istismarla mücadeledeki yetersizlikleri eleştirdi",
+   "ozet": "Vatikan'ın Papalık Çocukları Koruma Komisyonu, Kilise içindeki cinsel istismar hadiseleri karşısında \"örtbas etme\" gibi uygulamalara son verilmesi ve hadiseleri ihbar etmeyenlere de yaptırım uygulanması çağrısında bulundu.",
+   "link": "https://www.trthaber.com/haber/dunya/vatikan-cocuklari-koruma-komisyonu-kilisede-istismarla-mucadeledeki-yetersizlikleri-elestirdi-965390.html",
+   "zaman": "2026-12-04T06:18:00+03:00",
+   "kelimeler": [
+    "cocuk",
+    "elest",
+    "istis",
+    "kilis",
+    "komis",
+    "korum",
+    "mucad",
+    "vatik",
+    "yeter"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "04.12 06:31:27  2 yeni haber",
   "04.12 04:31:40  Akış okunamadı: AA: HTTPSConnectionPool(host='www.aa.com.tr', port=443): Max retries exceeded with url: /tr/rss/default?cat=guncel (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.aa.com.tr', port=443) at 0x7ed2485c3aa0>, 'Connection to www.aa.com.tr timed out. (connect timeout=20)'))",
   "04.12 04:02:01  3 yeni haber",
   "04.12 03:16:49  1 yeni haber",
@@ -35613,8 +35642,7 @@
   "02.12 00:02:45  Paylaşıldı (otomatik, tek kart + Reels + Facebook_reels): AA · VakıfBank, Fransa'nın Volley Mulhouse Alsace takımını deplasmanda yend",
   "02.12 00:01:21  3 yeni haber",
   "01.12 23:46:09  3 yeni haber",
-  "01.12 23:31:09  1 yeni haber",
-  "01.12 23:16:21  2 yeni haber"
+  "01.12 23:31:09  1 yeni haber"
  ],
  "otomatik": false
 }
