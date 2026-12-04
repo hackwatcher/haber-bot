@@ -1,46 +1,5 @@
 {
  "haberler": {
-  "8836c632b07c": {
-   "id": "8836c632b07c",
-   "kaynak": "TRT Haber",
-   "baslik": "SPK, 26 fonu yeniden alım ve satım işlemlerine açtı",
-   "ozet": "Sermaye Piyasası Kurulu SPK, A1 Capital, Bulls ve Pardus portföy yönetim şirketlerinin kurucusu olduğu toplam 26 fonun alım ve satım işlemlerine yeniden açıldığını duyurdu.",
-   "link": "https://www.trthaber.com/haber/ekonomi/spk-26-fonu-yeniden-alim-ve-satim-islemlerine-acti-965088.html",
-   "zaman": "2026-12-01T23:17:00+03:00",
-   "kelimeler": [
-    "26",
-    "acti",
-    "alim",
-    "fonu",
-    "islem",
-    "satim",
-    "spk",
-    "yenid"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "f6f1d35e4cbc"
-  },
-  "5f763c155075": {
-   "id": "5f763c155075",
-   "kaynak": "AA",
-   "baslik": "Diyarbakır'da Dicle Nehri'nde su seviyesi yağışlarla yükseldi",
-   "ozet": "Diyarbakır'da son günlerde etkili olan yağışlar Dicle Nehri'nin su seviyesini yükseltti.",
-   "link": "https://www.aa.com.tr/tr/gundem/diyarbakirda-dicle-nehrinde-su-seviyesi-yagislarla-yukseldi-/4144637",
-   "zaman": "2026-12-01T23:25:56+03:00",
-   "kelimeler": [
-    "dicle",
-    "diyar",
-    "nde",
-    "nehri",
-    "seviy",
-    "su",
-    "yagis",
-    "yukse"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "dc5ac541f9a4": {
    "id": "dc5ac541f9a4",
    "kaynak": "AA",
@@ -35186,7 +35145,10 @@
     "tanke"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "a43e7b406013": {
    "id": "a43e7b406013",
@@ -35251,9 +35213,57 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "49247666f8f2": {
+   "id": "49247666f8f2",
+   "kaynak": "TRT Haber",
+   "baslik": "Bakan Memişoğlu: Son bir yılda 11 yeni uygulama merkezini sağlık sistemimize kazandırdık",
+   "ozet": "Sağlık Bakanı Kemal Memişoğlu, \"Son bir yılda 11 yeni uygulama merkezi ve 57 yeni uygulama ünitesini sağlık sistemimize kazandırdık. Bugün ülkemizde 95 GETAT uygulama merkezi ve 2 bin 200'ü aşkın uygulama ünitesi bulunuyor\" dedi.",
+   "link": "https://www.trthaber.com/haber/gundem/bakan-memisoglu-son-bir-yilda-11-yeni-uygulama-merkezini-saglik-sistemimize-kazandirdik-965496.html",
+   "zaman": "2026-12-04T23:02:00+03:00",
+   "kelimeler": [
+    "11",
+    "bakan",
+    "kazan",
+    "memis",
+    "merke",
+    "sagli",
+    "siste",
+    "uygul",
+    "yeni",
+    "yilda"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
+  },
+  "9f384c69ce36": {
+   "id": "9f384c69ce36",
+   "kaynak": "TRT Haber",
+   "baslik": "İran: Hürmüz Boğazı'nın doğusunda petrol transferi yapan tankerde patlama meydana geldi",
+   "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazının doğusunda ham petrol transferi sırasında bir petrol tankerinde patlama yaşandığını bildirdi.",
+   "link": "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinin-dogusunda-petrol-transferi-yapan-tankerde-patlama-meydana-geldi-965497.html",
+   "zaman": "2026-12-04T23:13:00+03:00",
+   "kelimeler": [
+    "bogaz",
+    "dogus",
+    "geldi",
+    "hurmu",
+    "iran",
+    "meyda",
+    "nin",
+    "patla",
+    "petro",
+    "tanke",
+    "trans",
+    "yapan"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "13f397e9841a"
   }
  },
  "kayit": [
+  "04.12 23:31:13  1 yeni haber",
   "04.12 23:15:57  2 yeni haber",
   "04.12 23:01:46  2 yeni haber",
   "04.12 22:31:17  1 yeni haber",
@@ -35452,8 +35462,7 @@
   "02.12 20:16:29  1 yeni haber",
   "02.12 20:01:22  5 yeni haber",
   "02.12 19:47:34  Paylaşıldı (otomatik, tek kart + Reels + Facebook_reels): AA · IMF: Suriye'nin toparlanması ivme kazandı",
-  "02.12 19:46:06  3 yeni haber",
-  "02.12 19:31:26  5 yeni haber"
+  "02.12 19:46:06  3 yeni haber"
  ],
  "otomatik": false
 }
