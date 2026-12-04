@@ -1,21 +1,5 @@
 {
  "haberler": {
-  "f580cc178804": {
-   "id": "f580cc178804",
-   "kaynak": "NTV",
-   "baslik": "Soğuk hava ne kadar sürecek?",
-   "ozet": "Soğuk ve yağışlı hava yurdun büyük bölümünde etkisini sürdürüyor. İstanbul'da rüzgarın etkisiyle sıcaklık iki gün daha 0 derece hissedilecek. Ayrıca, 8-10 dereceyi bulan ani değişimler bekleniyor.",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-soguk-ve-yagisli-hava-surecek-istanbulda-iki-gun-daha-0-derece-hissedilecek-1753352",
-   "zaman": "2026-12-01T02:47:51+03:00",
-   "kelimeler": [
-    "hava",
-    "soguk",
-    "surec"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "48f5a3f3a5ee"
-  },
   "ad0d91d55169": {
    "id": "ad0d91d55169",
    "kaynak": "BBC Türkçe",
@@ -34213,7 +34197,10 @@
     "tekli"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "Hürriyet"
+   ]
   },
   "80f7ba8f064c": {
    "id": "80f7ba8f064c",
@@ -35408,6 +35395,26 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "a2012caefcd0": {
+   "id": "a2012caefcd0",
+   "kaynak": "Hürriyet",
+   "baslik": "TBMM’de kabul edildi... GSS prim borçları siliniyor",
+   "ozet": "GSS prim borçlarının silinmesini de içeren enerjiye ilişkin düzenlemeleri de içeren kanun teklifi kabul edildi.",
+   "link": "https://www.hurriyet.com.tr/gundem/tbmmde-kabul-edildi-gss-prim-borclari-siliniyor-43400788",
+   "zaman": "2026-12-04T02:51:45+03:00",
+   "kelimeler": [
+    "borcl",
+    "edild",
+    "gss",
+    "kabul",
+    "prim",
+    "silin",
+    "tbmm"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "93b244cc05e9"
   }
  },
  "kayit": [
