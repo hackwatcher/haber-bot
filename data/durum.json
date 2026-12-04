@@ -1,45 +1,5 @@
 {
  "haberler": {
-  "d01db86d71f6": {
-   "id": "d01db86d71f6",
-   "kaynak": "Hürriyet",
-   "baslik": "Zincirleme kazaya karışan otomobil yandı",
-   "ozet": "Hatay'ın İskenderun ilçesinde 3 otomobilin karıştığı zincirleme kazada araçlardan biri alev alıp yandı. Yanan otomobil, itfaiye ekibinin müdahalesiyle söndürülürken, kazada yaralanan olmadı.",
-   "link": "https://www.hurriyet.com.tr/gundem/zincirleme-kazaya-karisan-otomobil-yandi-43396783",
-   "zaman": "2026-12-01T03:53:59+03:00",
-   "kelimeler": [
-    "karis",
-    "kazay",
-    "otomo",
-    "yandi",
-    "zinci"
-   ],
-   "durum": "yeni",
-   "oncelikli": true
-  },
-  "db64df37f62f": {
-   "id": "db64df37f62f",
-   "kaynak": "Hürriyet",
-   "baslik": "Derbiyi izlemeye gelen Beşiktaşlı taraftar kalp krizi sonrası hayatını kaybetti",
-   "ozet": "Beşiktaş, Galatasaray derbisi için Tüpraş Stadyumu'na gelen bir taraftarın kalp krizi sonucu hayatını kaybettiğini açıkladı.",
-   "link": "https://www.hurriyet.com.tr/gundem/derbiyi-izlemeye-gelen-besiktasli-taraftar-kalp-krizi-sonrasi-hayatini-kaybetti-43396784",
-   "zaman": "2026-12-01T03:55:59+03:00",
-   "kelimeler": [
-    "besik",
-    "derbi",
-    "gelen",
-    "hayat",
-    "izlem",
-    "kalp",
-    "kaybe",
-    "krizi",
-    "sonra",
-    "taraf"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "6dbfc87db8bd"
-  },
   "3aa7c520f054": {
    "id": "3aa7c520f054",
    "kaynak": "TRT Haber",
@@ -35035,7 +34995,10 @@
     "yeni"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "BBC Türkçe"
+   ]
   },
   "d32ca7325973": {
    "id": "d32ca7325973",
@@ -35380,9 +35343,98 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "9dc08065be72": {
+   "id": "9dc08065be72",
+   "kaynak": "BBC Türkçe",
+   "baslik": "Çin'de insanların robotlara aşık olmasını önlemek için yeni tasarı",
+   "ozet": "Çin, kullanıcıların insansı robotlara duygusal olarak bağımlı hâle gelmesini önlemek için robotların insan olmadıklarını düzenli olarak hatırlatmasını ve fiziksel temas öncesinde kullanıcıdan onay alınmasını öngören bir taslak hazırladı.",
+   "link": "https://www.bbc.com/turkce/articles/c6qx5ygr88j2o",
+   "zaman": "2026-12-04T03:42:19+03:00",
+   "kelimeler": [
+    "asik",
+    "cin",
+    "insan",
+    "olmas",
+    "onlem",
+    "robot",
+    "tasar",
+    "yeni"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "401a6a878555"
+  },
+  "b5b13fd149a0": {
+   "id": "b5b13fd149a0",
+   "kaynak": "BBC Türkçe",
+   "baslik": "Rusya, Burnham ile Macron arasındaki sahte görüşme metnine neden bu kadar tepki gösteriyor?",
+   "ozet": "İngiltere ve Fransa’nın sahte olduğunu açıkladığı görüşme dökümü Kremlin ve Rus devlet medyasında geniş yer buldu. Peki bunun arka planında neler olabilir?",
+   "link": "https://www.bbc.com/turkce/articles/c51k9lz12r8eo",
+   "zaman": "2026-12-04T03:42:54+03:00",
+   "kelimeler": [
+    "arasi",
+    "burnh",
+    "gorus",
+    "goste",
+    "macro",
+    "metni",
+    "neden",
+    "rusya",
+    "sahte",
+    "tepki"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "449680bd1f03": {
+   "id": "449680bd1f03",
+   "kaynak": "BBC Türkçe",
+   "baslik": "Nvidia CEO'su Huang: Yapay zeka çipleri Çin'e kaçak yollarla sokulmuş olabilir",
+   "ozet": "ABD Senatosu Bankacılık Komitesi'nin sorularına 3 Aralık'ta yanıt veren Huang, yapay zeka çiplerinin büyük olasılıkla Çin'e kaçak yollarla sokulduğuna inandığını söyledi.",
+   "link": "https://www.bbc.com/turkce/articles/cr782vzz720wo",
+   "zaman": "2026-12-04T03:43:10+03:00",
+   "kelimeler": [
+    "ceo",
+    "cin",
+    "ciple",
+    "huang",
+    "kacak",
+    "nvidi",
+    "olabi",
+    "sokul",
+    "su",
+    "yapay",
+    "yolla",
+    "zeka"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "79b75c1f2e60": {
+   "id": "79b75c1f2e60",
+   "kaynak": "BBC Türkçe",
+   "baslik": "Rekor kıran El Nino, küresel sıcaklıkları yeni zirvelere taşıyor",
+   "ozet": "Birleşmiş Milletler'in (BM) hava ve iklim kuruluşu, bu yılki El Niño'nun kayıtların tutulmaya başlamasından bu yana görülen en güçlü El Niño olduğunu açıkladı.",
+   "link": "https://www.bbc.com/turkce/articles/cmn908rprpj9o",
+   "zaman": "2026-12-04T03:51:40+03:00",
+   "kelimeler": [
+    "el",
+    "kiran",
+    "kures",
+    "nino",
+    "rekor",
+    "sicak",
+    "tasiy",
+    "yeni",
+    "zirve"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "04.12 04:02:01  3 yeni haber",
   "04.12 03:16:49  1 yeni haber",
   "04.12 02:16:00  1 yeni haber",
   "04.12 02:01:37  2 yeni haber",
@@ -35581,8 +35633,7 @@
   "01.12 23:46:09  3 yeni haber",
   "01.12 23:31:09  1 yeni haber",
   "01.12 23:16:21  2 yeni haber",
-  "01.12 23:01:20  9 yeni haber",
-  "01.12 22:31:34  2 yeni haber"
+  "01.12 23:01:20  9 yeni haber"
  ],
  "otomatik": false
 }
