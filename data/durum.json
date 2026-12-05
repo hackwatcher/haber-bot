@@ -1,78 +1,5 @@
 {
  "haberler": {
-  "a3cfadc0d0c4": {
-   "id": "a3cfadc0d0c4",
-   "kaynak": "AA",
-   "baslik": "Filistin'den dünya kiliselerine İsrail saldırganlığına karşı kutsal mekanları koruma çağrısı",
-   "ozet": "Filistin Kilise İşleri Yüksek Komitesi, işgal altındaki Batı Şeria'da tırmanan İsrail saldırılarına karşı Filistin'deki kiliselerin ve kutsal mekanların korunması için dünya kiliselerine kararlı ve somut adımlar atmaları çağrısında bulundu.",
-   "link": "https://www.aa.com.tr/tr/dunya/filistinden-dunya-kiliselerine-israil-saldirganligina-karsi-kutsal-mekanlari-koruma-cagrisi/4145738",
-   "zaman": "2026-12-02T18:34:06+03:00",
-   "kelimeler": [
-    "cagri",
-    "den",
-    "dunya",
-    "filis",
-    "israi",
-    "karsi",
-    "kilis",
-    "korum",
-    "kutsa",
-    "mekan",
-    "saldi"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "02c9140035ae": {
-   "id": "02c9140035ae",
-   "kaynak": "AA",
-   "baslik": "Suudi Arabistan’ın Cazan ve Hamis Muşayt kentlerinde erken uyarı sistemleri devreye girdi",
-   "ozet": "Husilerin hedefindeki Suudi Arabistan’ın Cazan ve Hamis Muşayt kentlerinde saldırı tehdidine karşı erken uyarı sistemleri devreye girdi.",
-   "link": "https://www.aa.com.tr/tr/dunya/suudi-arabistan-in-cazan-ve-hamis-musayt-kentlerinde-erken-uyari-sistemleri-devreye-girdi/4145747",
-   "zaman": "2026-12-02T18:38:03+03:00",
-   "kelimeler": [
-    "arabi",
-    "cazan",
-    "devre",
-    "erken",
-    "girdi",
-    "hamis",
-    "in",
-    "kentl",
-    "musay",
-    "siste",
-    "suudi",
-    "uyari"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "TRT Haber"
-   ]
-  },
-  "fbd987522278": {
-   "id": "fbd987522278",
-   "kaynak": "Hürriyet",
-   "baslik": "CHP Sözcüsü Sarı: Mahkeme, kurultayda bir şaibe olduğunu cezai yönden de tescil etti",
-   "ozet": "CHP Genel Başkan Yardımcısı ve Parti Sözcüsü Müslim Sarı, \"Libya ile yapmış olduğumuz Deniz Yetki Anlaşması, uluslararası hukuk açısından meşru bir anlaşmadır her boyutuyla. Türkiye'nin ulusal çıkarlarına uygun bir anlaşmadır.",
-   "link": "https://www.hurriyet.com.tr/gundem/chp-sozcusu-sari-mahkeme-kurultayda-bir-saibe-oldugunu-cezai-yonden-de-tescil-etti-43399037",
-   "zaman": "2026-12-02T18:39:55+03:00",
-   "kelimeler": [
-    "cezai",
-    "chp",
-    "etti",
-    "kurul",
-    "mahke",
-    "oldug",
-    "saibe",
-    "sari",
-    "sozcu",
-    "tesci",
-    "yonde"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "e830cc0f0190": {
    "id": "e830cc0f0190",
    "kaynak": "AA",
@@ -364,31 +291,6 @@
    ],
    "durum": "yeni",
    "oncelikli": false
-  },
-  "e8e07af7be90": {
-   "id": "e8e07af7be90",
-   "kaynak": "AA",
-   "baslik": "Suudi Arabistan'ın Cazan ve Hamis Muşayt kentlerinde erken uyarı sistemi devreye girdi",
-   "ozet": "Yemen'deki İran destekli Husilerin hedefindeki Suudi Arabistan'ın Cazan ve Hamis Muşayt kentlerinde saldırı tehdidine karşı erken uyarı sisteminin devreye alındığı bildirildi.",
-   "link": "https://www.aa.com.tr/tr/dunya/suudi-arabistanin-cazan-ve-hamis-musayt-kentlerinde-erken-uyari-sistemi-devreye-girdi/4145747",
-   "zaman": "2026-12-02T18:38:03+03:00",
-   "kelimeler": [
-    "arabi",
-    "cazan",
-    "devre",
-    "erken",
-    "girdi",
-    "hamis",
-    "in",
-    "kentl",
-    "musay",
-    "siste",
-    "suudi",
-    "uyari"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "02c9140035ae"
   },
   "d63269acebb7": {
    "id": "d63269acebb7",
@@ -26234,7 +26136,10 @@
     "zeka"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "AA"
+   ]
   },
   "caa11ae1186c": {
    "id": "caa11ae1186c",
@@ -30622,9 +30527,77 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "b625616130f6"
+  },
+  "4ee4d9a65189": {
+   "id": "4ee4d9a65189",
+   "kaynak": "TRT Haber",
+   "baslik": "Mersin açıklarında arızalanan teknede mahsur kalan 2 kişi kurtarıldı",
+   "ozet": "İçişleri Bakanlığı, Mersin'in Silifke ilçesi açıklarında makine arızası nedeniyle sürüklenen, içinde 2 kişinin bulunduğu yelkenli teknenin, Sahil Güvenlik ekiplerince kurtarıldığını açıkladı.",
+   "link": "https://www.trthaber.com/haber/turkiye/mersin-aciklarinda-arizalanan-teknede-mahsur-kalan-2-kisi-kurtarildi-965559.html",
+   "zaman": "2026-12-05T18:18:00+03:00",
+   "kelimeler": [
+    "acikl",
+    "ariza",
+    "kalan",
+    "kisi",
+    "kurta",
+    "mahsu",
+    "mersi",
+    "tekne"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "9a97de37adf3": {
+   "id": "9a97de37adf3",
+   "kaynak": "AA",
+   "baslik": "Erzincanspor'dan Ziraat Türkiye Kupası'ndaki Fenerbahçe maçını Erzincan'da oynama talebi",
+   "ozet": "Erzincanspor Kulübü Başkanı Alaattin Yavuz Güneş, Ziraat Türkiye Kupası 5. eleme turunda Fenerbahçe ile karşılaşacakları maçın Erzincan'da oynanmasını istediklerini söyledi.",
+   "link": "https://www.aa.com.tr/tr/spor/erzincanspordan-ziraat-turkiye-kupasindaki-fenerbahce-macini-erzincanda-oynama-talebi/4149026",
+   "zaman": "2026-12-05T18:31:22+03:00",
+   "kelimeler": [
+    "dan",
+    "erzin",
+    "fener",
+    "kupas",
+    "macin",
+    "ndaki",
+    "oynam",
+    "taleb",
+    "turki",
+    "ziraa"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "b72b8bce15aa": {
+   "id": "b72b8bce15aa",
+   "kaynak": "AA",
+   "baslik": "Anthropic yatırımcısı Tallinn, \"yapay zeka kontrol altına alınmazsa insanlığın yok olacağı\" uyarısında bulundu",
+   "ozet": "ABD merkezli yapay zeka şirketi Anthropic'in başlıca yatırımcılarından Jaan Tallinn, yapay zekanın insan kontrolünü aşmasını engelleyecek herhangi bir önlem alınmazsa gelecek birkaç yıl içinde \"insanlığın yok olacağını\" öngördüğünü belirtti.",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/anthropic-yatirimcisi-tallinn-yapay-zeka-kontrol-altina-alinmazsa-insanligin-yok-olacagi-uyarisinda-bulundu/4149030",
+   "zaman": "2026-12-05T18:39:32+03:00",
+   "kelimeler": [
+    "alinm",
+    "altin",
+    "anthr",
+    "bulun",
+    "insan",
+    "kontr",
+    "olaca",
+    "talli",
+    "uyari",
+    "yapay",
+    "yatir",
+    "zeka"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "0ca67ff431c3"
   }
  },
  "kayit": [
+  "05.12 18:45:57  2 yeni haber",
   "05.12 18:31:43  1 yeni haber",
   "05.12 18:16:24  2 yeni haber",
   "05.12 18:03:31  Paylaşıldı (otomatik, tek kart + Reels + Facebook_reels): AA · Milli sporcu Emre Sakçı, Çin'deki Dünya Kısa Kulvar Yüzme Şampiyonası'",
@@ -30823,8 +30796,7 @@
   "03.12 15:46:02  7 yeni haber",
   "03.12 15:31:16  5 yeni haber",
   "03.12 15:16:01  5 yeni haber",
-  "03.12 15:01:23  7 yeni haber",
-  "03.12 14:46:14  5 yeni haber"
+  "03.12 15:01:23  7 yeni haber"
  ],
  "otomatik": false
 }
