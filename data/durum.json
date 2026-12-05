@@ -1,41 +1,5 @@
 {
  "haberler": {
-  "879c1ec5b0fe": {
-   "id": "879c1ec5b0fe",
-   "kaynak": "AA",
-   "baslik": "DOSYA HABER: Güneş Enerjisindeki Yeni Teknolojiler",
-   "ozet": "Karbon emisyonunu azaltma hedefleri doğrultusunda temiz enerjiye yönelen ülkeler, kısıtlı alanları verimli kullanmak için yenilikçi çözümler arıyor.",
-   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/dosya-haber-gunes-enerjisindeki-yeni-teknolojiler/4144739",
-   "zaman": "2026-12-02T07:16:17+03:00",
-   "kelimeler": [
-    "dosya",
-    "enerj",
-    "gunes",
-    "tekno",
-    "yeni"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "599d7899c74c": {
-   "id": "599d7899c74c",
-   "kaynak": "NTV",
-   "baslik": "Çanakkale Boğazı'nda karaya oturan gemi kurtarıldı",
-   "ozet": "Çanakkale Boğazı'nda arızalanan bir tanker sürüklenerek 1915 Çanakkale Köprüsü'nün ayağına sürttü. Karaya oturan gemi kurtarıldı.",
-   "link": "https://www.ntv.com.tr/turkiye/canakkale-bogazinda-karaya-oturan-gemi-kurtarildi-1753523",
-   "zaman": "2026-12-02T07:17:53+03:00",
-   "kelimeler": [
-    "bogaz",
-    "canak",
-    "gemi",
-    "karay",
-    "kurta",
-    "nda",
-    "otura"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "710f9987ac87": {
    "id": "710f9987ac87",
    "kaynak": "TRT Haber",
@@ -107,28 +71,6 @@
    "diger_kaynaklar": [
     "AA"
    ]
-  },
-  "00ef1d722589": {
-   "id": "00ef1d722589",
-   "kaynak": "TRT Haber",
-   "baslik": "Çanakkale Boğazı'nda karaya oturan 274 metrelik tanker kurtarıldı",
-   "ozet": "Çanakkale Boğazı'nda makineleri arızalandıktan sonra sürüklenerek karaya oturan 274 metre uzunluğundaki boş tanker, Kıyı Emniyeti Genel Müdürlüğü ekiplerinin operasyonuyla kurtarıldı. Kurtarma operasyonunun ardından Çanakkale Boğazı çift yönlü gemi geçişlerine açıldı.",
-   "link": "https://www.trthaber.com/haber/turkiye/canakkale-bogazinda-karaya-oturan-274-metrelik-tanker-kurtarildi-965116.html",
-   "zaman": "2026-12-02T07:17:00+03:00",
-   "kelimeler": [
-    "274",
-    "bogaz",
-    "canak",
-    "karay",
-    "kurta",
-    "metre",
-    "nda",
-    "otura",
-    "tanke"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "b3c80a8a5c0d"
   },
   "2efda85da32e": {
    "id": "2efda85da32e",
@@ -34818,9 +34760,54 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "05b24b268399": {
+   "id": "05b24b268399",
+   "kaynak": "TRT Haber",
+   "baslik": "Fatih'te 3 katlı binada yangın: 1 çocuk hayatını kaybetti",
+   "ozet": "İstanbul Fatih'te 3 katlı binada çıkan yangında 1 çocuk hayatını kaybetti, 2 kişi dumandan etkilendi.",
+   "link": "https://www.trthaber.com/haber/turkiye/fatihte-3-katli-binada-yangin-1-cocuk-hayatini-kaybetti-965508.html",
+   "zaman": "2026-12-05T06:51:00+03:00",
+   "kelimeler": [
+    "binad",
+    "cocuk",
+    "fatih",
+    "hayat",
+    "katli",
+    "kaybe",
+    "te",
+    "yangi"
+   ],
+   "durum": "yeni",
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "Hürriyet"
+   ]
+  },
+  "a10fd2fa79cd": {
+   "id": "a10fd2fa79cd",
+   "kaynak": "Hürriyet",
+   "baslik": "Fatih’te 3 katlı binada yangın: 1 çocuk hayatını kaybetti",
+   "ozet": "Fatih’te 3 katlı binanın 2'nci katında çıkan yangın, itfaiye ekiplerinin müdahalesiyle söndürüldü. Yangında 1 çocuk hayatını kaybetti, 2 kişi dumandan etkilendi.",
+   "link": "https://www.hurriyet.com.tr/gundem/fatihte-3-katli-binada-yangin-1-cocuk-hayatini-kaybetti-43402178",
+   "zaman": "2026-12-05T07:18:19+03:00",
+   "kelimeler": [
+    "binad",
+    "cocuk",
+    "fatih",
+    "hayat",
+    "katli",
+    "kaybe",
+    "te",
+    "yangi"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "05b24b268399"
   }
  },
  "kayit": [
+  "05.12 07:31:19  1 yeni haber",
   "05.12 07:16:02  8 yeni haber",
   "05.12 07:04:12  Paylaşıldı (otomatik, 4 slaytlık karusel + Reels + Story + Facebook_reels): XHABER · Gazze'de çadırlarda hayatta kalmaya çalışan insanlar.",
   "05.12 07:01:23  3 yeni haber",
@@ -35019,8 +35006,7 @@
   "03.12 02:16:12  1 yeni haber",
   "03.12 02:01:48  1 yeni haber",
   "03.12 01:46:19  1 yeni haber",
-  "03.12 01:32:56  Paylaşıldı (otomatik, tek kart + Reels + Facebook_reels): AA · Kerem Kazaz'ın Türkiye Ralli Şampiyonası'ndaki üst üste üçüncü zaferi ",
-  "03.12 01:31:11  1 yeni haber"
+  "03.12 01:32:56  Paylaşıldı (otomatik, tek kart + Reels + Facebook_reels): AA · Kerem Kazaz'ın Türkiye Ralli Şampiyonası'ndaki üst üste üçüncü zaferi "
  ],
  "otomatik": false
 }
