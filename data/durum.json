@@ -1,28 +1,5 @@
 {
  "haberler": {
-  "b51af04ff070": {
-   "id": "b51af04ff070",
-   "kaynak": "AA",
-   "baslik": "Engelsiz yaşam için 2026-2030 döneminin yol haritası belirlendi",
-   "ozet": "Aile ve Sosyal Hizmetler Bakanlığınca hazırlanan 2026-2030 II. Engelli Hakları Ulusal Eylem Planı ile eğitim, sağlık, istihdam, adalete erişim ve bağımsız yaşam alanlarında engellerin kaldırılması, eşit katılım hedefleniyor.",
-   "link": "https://www.aa.com.tr/tr/gundem/engelsiz-yasam-icin-2026-2030-doneminin-yol-haritasi-belirlendi/4146016",
-   "zaman": "2026-12-03T00:28:53+03:00",
-   "kelimeler": [
-    "2026",
-    "2030",
-    "belir",
-    "donem",
-    "engel",
-    "harit",
-    "yasam",
-    "yol"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "TRT Haber"
-   ]
-  },
   "b587ba2e6946": {
    "id": "b587ba2e6946",
    "kaynak": "NTV",
@@ -28092,7 +28069,8 @@
     "yildi"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "d9cc0f1e64cf": {
    "id": "d9cc0f1e64cf",
@@ -29063,8 +29041,17 @@
     "kacir",
     "te"
    ],
-   "durum": "yeni",
-   "oncelikli": true
+   "durum": "paylasildi",
+   "oncelikli": true,
+   "paylasildi": "2026-12-06T00:34:04.775990+03:00",
+   "ig_id": "18106436270344078",
+   "reels_id": "18012449325006283",
+   "story_id": null,
+   "yorum_id": null,
+   "fb_id": null,
+   "fb_reels_id": "1173072441748271",
+   "slayt": 5,
+   "kanca": "87. DAKİKADA GELEN BERABERLİK"
   },
   "8d616ff0c5f7": {
    "id": "8d616ff0c5f7",
@@ -29626,10 +29613,81 @@
     "tecel"
    ],
    "durum": "yeni",
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "Hürriyet"
+   ]
+  },
+  "66f596649735": {
+   "id": "66f596649735",
+   "kaynak": "TRT Haber",
+   "baslik": "New York'ta '5 Aralık Dünya Türk Kahvesi Günü' etkinliği düzenlendi",
+   "ozet": "ABD'nin New York kentinde 5 Aralık Dünya Türk Kahvesi Günü dolayısıyla düzenlenen etkinlikte katılımcılar Türk kahvesinin tadına bakma imkanı buldu.",
+   "link": "https://www.trthaber.com/haber/kultur-sanat/new-yorkta-5-aralik-dunya-turk-kahvesi-gunu-etkinligi-duzenlendi-965574.html",
+   "zaman": "2026-12-06T00:02:00+03:00",
+   "kelimeler": [
+    "arali",
+    "dunya",
+    "duzen",
+    "etkin",
+    "gunu",
+    "kahve",
+    "new",
+    "ta",
+    "turk",
+    "york"
+   ],
+   "durum": "yeni",
    "oncelikli": false
+  },
+  "89935fbc7e33": {
+   "id": "89935fbc7e33",
+   "kaynak": "TRT Haber",
+   "baslik": "'Osmanlı Yıldız Sarayı Albümünde Endonezya Fotoğrafları' sergisi Endonezya'da açıldı",
+   "ozet": "Cumhurbaşkanlığı İletişim Başkanlığı ile Türkiye'nin Endonezya Büyükelçiliği iş birliğinde hazırlanan \"Osmanlı Yıldız Sarayı Albümünde Endonezya Fotoğrafları 18761909\" adlı kitabın tanıtımı ve aynı adlı fotoğraf sergisinin açılışı, Endonezya'nın başkenti Cakarta'da…",
+   "link": "https://www.trthaber.com/haber/kultur-sanat/osmanli-yildiz-sarayi-albumunde-endonezya-fotograflari-sergisi-endonezyada-acildi-965575.html",
+   "zaman": "2026-12-06T00:10:00+03:00",
+   "kelimeler": [
+    "acild",
+    "album",
+    "endon",
+    "fotog",
+    "osman",
+    "saray",
+    "sergi",
+    "yildi"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "75faa7329d88"
+  },
+  "7131a66e9b0a": {
+   "id": "7131a66e9b0a",
+   "kaynak": "Hürriyet",
+   "baslik": "Bakan Gürlek'ten Rabia Naz Vatan'ın ölümüne ilişkin açıklama",
+   "ozet": "Adalet Bakanı Akın Gürlek, 2018 yılında Giresun'un Eynesil ilçesinde hayatını kaybeden Rabia Naz Vatan'ın ölümüne ilişkin, \"Anayasa Mahkemesinin ihlal kararındaki tespitler de gözetilerek dosyadaki tüm bilgi, belge ve deliller yeniden değerlendirilmekte, olayın aydınlatılmasına…",
+   "link": "https://www.hurriyet.com.tr/gundem/bakan-gurlekten-rabia-naz-vatanin-olumune-iliskin-aciklama-43403117",
+   "zaman": "2026-12-06T00:18:01+03:00",
+   "kelimeler": [
+    "acikl",
+    "bakan",
+    "gurle",
+    "ilisk",
+    "in",
+    "naz",
+    "olumu",
+    "rabia",
+    "ten",
+    "vatan"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "f3e7119fdd19"
   }
  },
  "kayit": [
+  "06.12 00:34:04  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): AA · İstanbul Başakşehir, 5'te 5'i son dakikalarda kaçırdı",
+  "06.12 00:31:44  1 yeni haber",
   "06.12 00:15:57  1 yeni haber",
   "06.12 00:03:29  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): AA · Taraftar protestosu nedeniyle geç başlayan maçta kazanan Manchester Un",
   "06.12 00:01:14  1 yeni haber",
@@ -29827,9 +29885,7 @@
   "03.12 20:46:12  4 yeni haber",
   "03.12 20:31:15  2 yeni haber",
   "03.12 20:16:13  4 yeni haber",
-  "03.12 20:01:23  2 yeni haber",
-  "03.12 19:47:02  3 yeni haber",
-  "03.12 19:33:01  5 yeni haber"
+  "03.12 20:01:23  2 yeni haber"
  ],
  "otomatik": false
 }
