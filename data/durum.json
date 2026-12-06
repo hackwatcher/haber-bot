@@ -1,44 +1,5 @@
 {
  "haberler": {
-  "09f0b22c89de": {
-   "id": "09f0b22c89de",
-   "kaynak": "AA",
-   "baslik": "Hatay'ın Samandağ ilçesinde sağanak hayatı olumsuz etkiledi",
-   "ozet": "Hatay'ın Samandağ ilçesinde sağanak nedeniyle dere taştı, cadde ve sokaklarda su birikintileri oluştu.",
-   "link": "https://www.aa.com.tr/tr/gundem/hatayin-samandag-ilcesinde-saganak-hayati-olumsuz-etkiledi/4147257",
-   "zaman": "2026-12-03T23:18:20+03:00",
-   "kelimeler": [
-    "etkil",
-    "hatay",
-    "hayat",
-    "ilces",
-    "in",
-    "olums",
-    "sagan",
-    "saman"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "22e853f04cce": {
-   "id": "22e853f04cce",
-   "kaynak": "AA",
-   "baslik": "Kars ve Ardahan'da kar yağışı etkili oluyor",
-   "ozet": "",
-   "link": "https://www.aa.com.tr/tr/gundem/kars-ve-ardahanda-kar-yagisi-etkili-oluyor/4147259",
-   "zaman": "2026-12-03T23:22:59+03:00",
-   "kelimeler": [
-    "ardah",
-    "etkil",
-    "kar",
-    "kars",
-    "oluyo",
-    "yagis"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "12a363753ab0"
-  },
   "bd0a3bd40351": {
    "id": "bd0a3bd40351",
    "kaynak": "AA",
@@ -6138,26 +6099,6 @@
    ],
    "durum": "yeni",
    "oncelikli": false
-  },
-  "7ccb21e1458c": {
-   "id": "7ccb21e1458c",
-   "kaynak": "AA",
-   "baslik": "Türkiye Alçı Üreticileri Derneğinden \"deprem güvenliği ve sürdürülebilir üretim\" vurgusu",
-   "ozet": "Türkiye Alçı Üreticileri Derneği (ALÇIDER) Başkanı Asilhan Arslan, alçı levha sistemleriyle depremde binaların yıkılma oranını azaltmak, statik yapıları rahatlatmak ve bu yapılara binen yükü hafifletmek amacıyla çalışmalar yürüttüklerini bildirdi.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/turkiye-alci-ureticileri-derneginden-deprem-guvenligi-ve-surdurulebilir-uretim-vurgusu/4147262",
-   "zaman": "2026-12-03T23:29:05+03:00",
-   "kelimeler": [
-    "alci",
-    "depre",
-    "derne",
-    "guven",
-    "surdu",
-    "turki",
-    "ureti",
-    "vurgu"
-   ],
-   "durum": "yeni",
-   "oncelikli": true
   },
   "c042f26992e5": {
    "id": "c042f26992e5",
@@ -25713,7 +25654,9 @@
    ],
    "durum": "yeni",
    "oncelikli": false,
-   "diger_kaynaklar": []
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "f012feefeff5": {
    "id": "f012feefeff5",
@@ -26142,9 +26085,106 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "139f13d4c3b6": {
+   "id": "139f13d4c3b6",
+   "kaynak": "AA",
+   "baslik": "Axios: NSA, yapay zeka şirketlerinden şifreleme çalışmalarını yavaşlatmalarını istedi",
+   "ozet": "ABD Ulusal Güvenlik Ajansının, yapay zeka şirketlerinin geliştirdiği ileri düzey modellerin mevcut dijital şifreleme sistemlerini aşabilecek seviyelere yaklaşması üzerine şirketlerden bu alandaki çalışmalarını yavaşlatmalarını istediği belirtildi.",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/axios-nsa-yapay-zeka-sirketlerinden-sifreleme-calismalarini-yavaslatmalarini-istedi/4149847",
+   "zaman": "2026-12-06T22:34:52+03:00",
+   "kelimeler": [
+    "axios",
+    "calis",
+    "isted",
+    "nsa",
+    "sifre",
+    "sirke",
+    "yapay",
+    "yavas",
+    "zeka"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "31393114a3af": {
+   "id": "31393114a3af",
+   "kaynak": "TRT Haber",
+   "baslik": "Adana'da dağlık alanda mahsur kalan 36 kişi aranıyor",
+   "ozet": "Adana'da Pozantı ile Karaisalı ilçeleri arasındaki dağlık alanda mahsur kalan 36 kişinin kurtarılması için çalışma başlatıldı. Bakan Çiftçi, \"Toplam 22 araç ve 57 personelimizle arama kurtarma çalışmalarımız sürüyor. Gelişmeleri anbean takip ediyoruz\" açıklamasını yaptı.",
+   "link": "https://www.trthaber.com/haber/turkiye/adanada-daglik-alanda-mahsur-kalan-36-kisi-araniyor-965642.html",
+   "zaman": "2026-12-06T23:06:00+03:00",
+   "kelimeler": [
+    "36",
+    "adana",
+    "aland",
+    "arani",
+    "dagli",
+    "kalan",
+    "kisi",
+    "mahsu"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "abde9b564fae": {
+   "id": "abde9b564fae",
+   "kaynak": "BBC Türkçe",
+   "baslik": "Eisenkot: Hükümeti kurdum, güvenoyuna hazırım",
+   "ozet": "İsrail'de hükümeti kurmakla görevlendirilen Yashar Partisi lideri Gadi Eisenkot, İsrail Cumhurbaşkanı Isaac Herzog'a hükümeti kurmaya hazır olduğunu bildirdi. \"Sayın Cumhurbaşkanı, İsrail Devleti'nin 38.",
+   "link": "https://www.bbc.com/turkce/articles/cw772mjmmn1ro",
+   "zaman": "2026-12-06T23:16:37+03:00",
+   "kelimeler": [
+    "eisen",
+    "guven",
+    "hazir",
+    "hukum",
+    "kurdu"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "39478d8de7c3": {
+   "id": "39478d8de7c3",
+   "kaynak": "TRT Haber",
+   "baslik": "Muğla'da öğrenci yurdunda yangın",
+   "ozet": "Muğla'nın Fethiye ilçesindeki öğrenci yurdunun çatısında çıkan yangın kontrol altına alındı.",
+   "link": "https://www.trthaber.com/haber/turkiye/muglada-ogrenci-yurdunda-yangin-965643.html",
+   "zaman": "2026-12-06T23:18:00+03:00",
+   "kelimeler": [
+    "mugla",
+    "ogren",
+    "yangi",
+    "yurdu"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "b141c19d957b"
+  },
+  "76cbd8b50147": {
+   "id": "76cbd8b50147",
+   "kaynak": "AA",
+   "baslik": "ABD kamuoyunun yüzde 60’ı İran'la savaşa destek vermiyor",
+   "ozet": "ABD’de kamuoyunun büyük bölümünün İran’a yönelik askeri müdahaleye karşı tutumu devam ederken, Amerikalıların yüzde 60’ının savaşa karşı çıktığı bildirildi.",
+   "link": "https://www.aa.com.tr/tr/dunya/abd-kamuoyunun-yuzde-60-i-iranla-savasa-destek-vermiyor/4149896",
+   "zaman": "2026-12-06T23:25:50+03:00",
+   "kelimeler": [
+    "60",
+    "abd",
+    "deste",
+    "iran",
+    "kamuo",
+    "la",
+    "savas",
+    "vermi",
+    "yuzde"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "06.12 23:31:20  4 yeni haber",
   "06.12 23:15:56  3 yeni haber",
   "06.12 23:01:18  4 yeni haber",
   "06.12 22:46:00  4 yeni haber",
@@ -26343,8 +26383,7 @@
   "04.12 18:16:25  3 yeni haber",
   "04.12 18:01:26  6 yeni haber",
   "04.12 17:46:32  4 yeni haber",
-  "04.12 17:31:18  6 yeni haber",
-  "04.12 17:17:46  Paylaşıldı (otomatik, tek kart + Reels + Facebook_reels): NTV · Ömer Çelik: İzleme Komisyonu'nun faaliyete geçmesi yeni kazanımdır"
+  "04.12 17:31:18  6 yeni haber"
  ],
  "otomatik": false
 }
