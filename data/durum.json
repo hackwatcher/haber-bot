@@ -1,208 +1,5 @@
 {
  "haberler": {
-  "db411a6e789d": {
-   "id": "db411a6e789d",
-   "kaynak": "TRT Haber",
-   "baslik": "Ankara'da hissedilen bir deprem oldu",
-   "ozet": "",
-   "link": "https://www.trthaber.com/haber/gundem/ankarada-hissedilen-bir-deprem-oldu-965342.html",
-   "zaman": "2026-12-03T15:04:00+03:00",
-   "kelimeler": [
-    "ankar",
-    "depre",
-    "hisse"
-   ],
-   "durum": "paylasildi",
-   "oncelikli": true,
-   "diger_kaynaklar": [
-    "Hürriyet",
-    "AA",
-    "XHABER",
-    "NTV",
-    "Sözcü"
-   ],
-   "paylasildi": "2026-12-03T16:33:47.959014+03:00",
-   "ig_id": "18477376837189212",
-   "reels_id": "17982560913154841",
-   "story_id": null,
-   "yorum_id": null,
-   "fb_id": null,
-   "fb_reels_id": "1718481486548763",
-   "slayt": 6,
-   "kanca": "MERKEZ ÜSSÜ İSKİLİP"
-  },
-  "6babc83b7c81": {
-   "id": "6babc83b7c81",
-   "kaynak": "Hürriyet",
-   "baslik": "Ankara'da hissedilen deprem",
-   "ozet": "Ankara'da hissedilen bir deprem meydana geldi. Avrupa Avrupa Akdeniz Sismoloji Merkezi (EMSC) depremi 5.3 olarak paylaştı. Deprem çevre illerden de hissedildi.",
-   "link": "https://www.hurriyet.com.tr/gundem/son-dakika-ankarada-hissedilen-deprem-43400090",
-   "zaman": "2026-12-03T15:04:00+03:00",
-   "kelimeler": [
-    "ankar",
-    "depre",
-    "hisse"
-   ],
-   "durum": "tekrar",
-   "oncelikli": true,
-   "tekrar_of": "db411a6e789d"
-  },
-  "b65aaea11d5f": {
-   "id": "b65aaea11d5f",
-   "kaynak": "AA",
-   "baslik": "Ankara ve çevre illerde hissedilen bir deprem meydana geldi",
-   "ozet": "",
-   "link": "https://www.aa.com.tr/tr/gundem/ankara-ve-cevre-illerde-hissedilen-bir-deprem-meydana-geldi/4146683",
-   "zaman": "2026-12-03T15:05:57+03:00",
-   "kelimeler": [
-    "ankar",
-    "cevre",
-    "depre",
-    "geldi",
-    "hisse",
-    "iller",
-    "meyda"
-   ],
-   "durum": "tekrar",
-   "oncelikli": true,
-   "tekrar_of": "db411a6e789d"
-  },
-  "1aa6b2c250fc": {
-   "id": "1aa6b2c250fc",
-   "kaynak": "XHABER",
-   "baslik": "Ankara ve çevre illerde hissedilen bir deprem meydana geldi.",
-   "ozet": "",
-   "link": "https://t.me/sahinozkan000/31088",
-   "zaman": "2026-12-03T15:09:24+03:00",
-   "tg_kanal": "sahinozkan000",
-   "tg_metin": "Ankara ve çevre illerde hissedilen bir deprem meydana geldi.",
-   "tg_foto_url": "https://cdn4.telesco.pe/file/eSzLy27CeOZZK-J3WUB-AztYf7EFlIh2YwufyFYaiQA545twWt7IVDNA16Sm4z-dmByzzbk0ZKzmNaDeHYAJ5DD5XhgK8AebiiEtEANPJZjsFdn5XDQk4AN5SCSo0XlM75DpPkAa6LWwWrZysrDRb-5PXcvWxZ6LO3-qbimUoRSb1UAcjttVQPpPQ8xIgYKQLzeW75E8s2P96H_aDd2AAqevEjqyUypgEU69qA-KwbVOaQYoRzEB2yr2-maUKMGOWljyifrJBrGlHfjHKODeHAKeUGdLWfU3KWO1oGoHadY5XjcVTEp64b9vJG9hQeuUTb5yqgZUupEl0xeVuKR4Bw.jpg",
-   "tg_video_url": "",
-   "kelimeler": [
-    "ankar",
-    "cevre",
-    "depre",
-    "geldi",
-    "hisse",
-    "iller",
-    "meyda"
-   ],
-   "durum": "tekrar",
-   "oncelikli": true,
-   "tekrar_of": "db411a6e789d"
-  },
-  "d4d545d779e2": {
-   "id": "d4d545d779e2",
-   "kaynak": "AA",
-   "baslik": "Bankacılık sektörünün kredi hacmi 29 trilyon 595 milyar lira oldu",
-   "ozet": "Bankacılık sektörünün toplam kredi hacmi, 27 Kasım itibarıyla 29 trilyon 595 milyar liraya yükseldi.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/bankacilik-sektorunun-kredi-hacmi-29-trilyon-595-milyar-lira-oldu/4146700",
-   "zaman": "2026-12-03T15:12:19+03:00",
-   "kelimeler": [
-    "29",
-    "595",
-    "banka",
-    "hacmi",
-    "kredi",
-    "lira",
-    "milya",
-    "sekto",
-    "trily"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "e515e4c0df63": {
-   "id": "e515e4c0df63",
-   "kaynak": "NTV",
-   "baslik": "Ankara ve Çorum'da hissedilen bir deprem oldu",
-   "ozet": "Ankara'da ve Çorum'da hissedilen bir deprem oldu. Deprem çevre illerden de hissedilirken AFAD'dan resmi açıklama bekleniyor.",
-   "link": "https://www.ntv.com.tr/turkiye/son-dakika-ankarada-hissedilen-bir-deprem-oldu-1753804",
-   "zaman": "2026-12-03T15:12:25+03:00",
-   "kelimeler": [
-    "ankar",
-    "corum",
-    "depre",
-    "hisse"
-   ],
-   "durum": "tekrar",
-   "oncelikli": true,
-   "tekrar_of": "db411a6e789d"
-  },
-  "13640cc9977f": {
-   "id": "13640cc9977f",
-   "kaynak": "Sözcü",
-   "baslik": "Ankara'da hissedilen bir deprem oldu",
-   "ozet": "",
-   "link": "https://www.sozcu.com.tr/son-dakika-veya-ankara-da-hissedilen-bir-deprem-oldu-p386465",
-   "zaman": "2026-12-03T15:15:08+03:00",
-   "kelimeler": [
-    "ankar",
-    "depre",
-    "hisse"
-   ],
-   "durum": "tekrar",
-   "oncelikli": true,
-   "tekrar_of": "db411a6e789d"
-  },
-  "036b5c996458": {
-   "id": "036b5c996458",
-   "kaynak": "AA",
-   "baslik": "İstanbul Başakşehir'de Fenerbahçe maçı öncesi stoper sıkıntısı",
-   "ozet": "Trendyol Süper Lig'in 14. haftasında 5 Aralık Cumartesi günü Fenerbahçe'yi konuk edecek İstanbul Başakşehir'de stoper bölgesinde yaşanan sakatlıklar dikkati çekiyor.",
-   "link": "https://www.aa.com.tr/tr/spor/istanbul-basaksehirde-fenerbahce-maci-oncesi-stoper-sikintisi/4146678",
-   "zaman": "2026-12-03T15:01:47+03:00",
-   "kelimeler": [
-    "basak",
-    "fener",
-    "istan",
-    "maci",
-    "onces",
-    "sikin",
-    "stope"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": []
-  },
-  "d85b35fde65a": {
-   "id": "d85b35fde65a",
-   "kaynak": "TRT Haber",
-   "baslik": "Çorum'da 5,5 büyüklüğünde deprem",
-   "ozet": "Çorum'da, merkez üssü İskilip ilçesi olan 5,5 büyüklüğünde deprem meydana geldi. Deprem, Ankara ve çevre illerde de hissedildi.",
-   "link": "https://www.trthaber.com/haber/gundem/corumda-55-buyuklugunde-deprem-965342.html",
-   "zaman": "2026-12-03T15:04:00+03:00",
-   "kelimeler": [
-    "buyuk",
-    "corum",
-    "depre"
-   ],
-   "durum": "yeni",
-   "oncelikli": true,
-   "diger_kaynaklar": [
-    "AA",
-    "BBC Türkçe",
-    "NTV",
-    "Hürriyet",
-    "Sözcü"
-   ]
-  },
-  "e2ffe1acdbc2": {
-   "id": "e2ffe1acdbc2",
-   "kaynak": "AA",
-   "baslik": "Çorum'da 5,5 büyüklüğünde deprem",
-   "ozet": "Çorum'da saat 15.01'de 5,5 büyüklüğünde deprem meydana geldi. Sarsıntı Ankara, Çankırı, Kırıkkale, Samsun, Kayseri, Amasya ve Kastamonu'da da hissedildi.",
-   "link": "https://www.aa.com.tr/tr/gundem/corumda-5-5-buyuklugunde-deprem/4146683",
-   "zaman": "2026-12-03T15:05:57+03:00",
-   "kelimeler": [
-    "buyuk",
-    "corum",
-    "depre"
-   ],
-   "durum": "tekrar",
-   "oncelikli": true,
-   "tekrar_of": "d85b35fde65a"
-  },
   "a389e13abc9d": {
    "id": "a389e13abc9d",
    "kaynak": "AA",
@@ -380,64 +177,6 @@
    "durum": "tekrar",
    "oncelikli": true,
    "tekrar_of": "d85b35fde65a"
-  },
-  "2ad1a15a1048": {
-   "id": "2ad1a15a1048",
-   "kaynak": "Hürriyet",
-   "baslik": "Ankara'da hissedilen deprem... AFAD: 5.5 büyüklüğünde, merkez üssü Çorum",
-   "ozet": "Ankara'da hissedilen bir deprem meydana geldi. AFAD, depremin büyüklüğünün 5.5, merkez üssünün de Çorum İskilip olduğunu duyurdu.",
-   "link": "https://www.hurriyet.com.tr/gundem/live-son-dakika-ankarada-hissedilen-deprem-43400090",
-   "zaman": "2026-12-03T15:04:00+03:00",
-   "kelimeler": [
-    "afad",
-    "ankar",
-    "buyuk",
-    "corum",
-    "depre",
-    "hisse",
-    "merke",
-    "ussu"
-   ],
-   "durum": "tekrar",
-   "oncelikli": true,
-   "tekrar_of": "db411a6e789d"
-  },
-  "66280d0950a2": {
-   "id": "66280d0950a2",
-   "kaynak": "AA",
-   "baslik": "Çorum'da 5,5 büyüklüğünde deprem",
-   "ozet": "Çorum'da saat 15.01'de 5,5 büyüklüğünde deprem meydana geldi. Sarsıntı çevre illerde de hissedildi.",
-   "link": "https://www.aa.com.tr/tr/live-blog/corumda-5-5-buyuklugunde-deprem/7351",
-   "zaman": "2026-12-03T15:05:57+03:00",
-   "kelimeler": [
-    "buyuk",
-    "corum",
-    "depre"
-   ],
-   "durum": "tekrar",
-   "oncelikli": true,
-   "tekrar_of": "d85b35fde65a"
-  },
-  "4308c3f588b6": {
-   "id": "4308c3f588b6",
-   "kaynak": "AA",
-   "baslik": "Çocuk medyasının geleceği TRT tarafından düzenlenen zirvede ele alınacak",
-   "ozet": "Dijital dünyanın çocuklar ve aileler üzerindeki etkilerini kapsamlı bir şekilde gündeme taşıyacak \"TRT Uluslararası Çocuk Medyası Zirvesi\" Ankara'da gerçekleştirilecek.",
-   "link": "https://www.aa.com.tr/tr/kultur/cocuk-medyasinin-gelecegi-trt-tarafindan-duzenlenen-zirvede-ele-alinacak/4146697",
-   "zaman": "2026-12-03T15:11:10+03:00",
-   "kelimeler": [
-    "alina",
-    "cocuk",
-    "duzen",
-    "ele",
-    "gelec",
-    "medya",
-    "taraf",
-    "trt",
-    "zirve"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
   },
   "384c356913f0": {
    "id": "384c356913f0",
@@ -26757,8 +26496,17 @@
     "yarin",
     "zam"
    ],
-   "durum": "yeni",
-   "oncelikli": true
+   "durum": "paylasildi",
+   "oncelikli": true,
+   "paylasildi": "2026-12-06T15:18:31.045060+03:00",
+   "ig_id": "17962019058266977",
+   "reels_id": "18421853923081044",
+   "story_id": null,
+   "yorum_id": null,
+   "fb_id": null,
+   "fb_reels_id": "1678253207015820",
+   "slayt": 5,
+   "kanca": "ASGARİ ÜCRET MASADA"
   },
   "aa3b4c71305c": {
    "id": "aa3b4c71305c",
@@ -26808,9 +26556,32 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "13a80c2f92e0": {
+   "id": "13a80c2f92e0",
+   "kaynak": "AA",
+   "baslik": "Orta Koridor'un gelişmesiyle Erzurum'da yatırım ve istihdamın artması bekleniyor",
+   "ozet": "Prof. Dr. Mustafa Ilıcalı, \"Zengezur Koridoru, Kalkınma Yolu Projesi bunlar gerçekleştiğinde Orta Koridor'daki talepler arttıkça bu bölgeye bu iş olarak, istihdam olarak, üretim olarak gelecek.\" dedi.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/orta-koridorun-gelismesiyle-erzurumda-yatirim-ve-istihdamin-artmasi-bekleniyor/4149513",
+   "zaman": "2026-12-06T14:59:15+03:00",
+   "kelimeler": [
+    "artma",
+    "bekle",
+    "erzur",
+    "gelis",
+    "istih",
+    "korid",
+    "orta",
+    "un",
+    "yatir"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "06.12 15:18:31  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): NTV · Kabine yarın toplanıyor. Asgari ücret ve emekli aylıklarına planlanan ",
+  "06.12 15:15:59  1 yeni haber",
   "06.12 15:01:31  5 yeni haber",
   "06.12 14:46:00  3 yeni haber",
   "06.12 14:31:03  6 yeni haber",
@@ -27008,9 +26779,7 @@
   "04.12 11:16:08  10 yeni haber",
   "04.12 11:01:42  6 yeni haber",
   "04.12 10:47:51  Paylaşıldı (otomatik, tek kart + Reels + Facebook_reels): TRT Haber · ABD'nin New York kentinde yüksek hızlı elektrikli bisikletlere yasak g",
-  "04.12 10:46:37  9 yeni haber",
-  "04.12 10:31:11  11 yeni haber",
-  "04.12 10:15:55  5 yeni haber"
+  "04.12 10:46:37  9 yeni haber"
  ],
  "otomatik": false
 }
