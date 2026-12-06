@@ -1,26 +1,5 @@
 {
  "haberler": {
-  "f7ce8b070c57": {
-   "id": "f7ce8b070c57",
-   "kaynak": "Hürriyet",
-   "baslik": "Edirne'de kar yağışını fırsata çevirdiler! Karın keyfini böyle çıkardılar",
-   "ozet": "Edirne’de etkili olan kar yağışı kentte renkli görüntülere sahne oldu. Kar yağışını fırsata çeviren vatandaşlar, klarnet ve darbuka eşliğinde doyasıya eğlenerek karın keyfini çıkardı.",
-   "link": "https://www.hurriyet.com.tr/gundem/edirnede-kar-yagisini-firsata-cevirdiler-karin-keyfini-boyle-cikardilar-43399308",
-   "zaman": "2026-12-03T07:51:47+03:00",
-   "kelimeler": [
-    "boyle",
-    "cevir",
-    "cikar",
-    "edirn",
-    "firsa",
-    "kar",
-    "karin",
-    "keyfi",
-    "yagis"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "bc6529bc9339": {
    "id": "bc6529bc9339",
    "kaynak": "Hürriyet",
@@ -28889,7 +28868,8 @@
     "zongu"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "02c0a01bcf72": {
    "id": "02c0a01bcf72",
@@ -29436,6 +29416,25 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "1b8526124d04": {
+   "id": "1b8526124d04",
+   "kaynak": "AA",
+   "baslik": "Zonguldak ve Kahramanmaraş'ta kar yağışı etkili oldu",
+   "ozet": "Zonguldak'ın yüksek kesimleri ile Kahramanmaraş'ın Göksun ilçesinin merkezi ve yüksek kesimlerinde kar yağışı etkili oldu.",
+   "link": "https://www.aa.com.tr/tr/gundem/zonguldak-ve-kahramanmarasta-kar-yagisi-etkili-oldu/4149244",
+   "zaman": "2026-12-06T02:24:40+03:00",
+   "kelimeler": [
+    "etkil",
+    "kahra",
+    "kar",
+    "ta",
+    "yagis",
+    "zongu"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "fe533846b4c5"
   }
  },
  "kayit": [
