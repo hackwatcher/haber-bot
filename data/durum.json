@@ -1,69 +1,5 @@
 {
  "haberler": {
-  "bd0a3bd40351": {
-   "id": "bd0a3bd40351",
-   "kaynak": "AA",
-   "baslik": "İran: Bölgesel güvenliğe yönelik her türlü girişimi memnuniyetle karşılıyoruz",
-   "ozet": "İran Meclis Başkanı Muhammed Bakır Kalibaf, ülkesinin tüm tarafların meşru kaygılarını dikkate alan bölgesel güvenlik girişimlerini desteklediğini ve bu konuda işbirliğine hazır olduğunu belirtti.",
-   "link": "https://www.aa.com.tr/tr/dunya/iran-bolgesel-guvenlige-yonelik-her-turlu-girisimi-memnuniyetle-karsiliyoruz/4147264",
-   "zaman": "2026-12-03T23:33:54+03:00",
-   "kelimeler": [
-    "bolge",
-    "giris",
-    "guven",
-    "her",
-    "iran",
-    "karsi",
-    "memnu",
-    "turlu",
-    "yonel"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "456ca4058a4e": {
-   "id": "456ca4058a4e",
-   "kaynak": "NTV",
-   "baslik": "Süper Loto çekiliş sonuçları belli oldu: 3 Aralık 2026 MPİ Süper Loto kazandıran numaraları sorgulama ekranı",
-   "ozet": "Süper Loto sonuçları için beklenen an geldi. Milyonlarca liralık büyük ikramiyenin sahibini bulup bulmadığı merak ediliyor. Süper Loto oyununda 6 bilen büyük ikramiyeyi almaya hak kazanırken; 5, 4, 3 ve 2 bilenler de farklı oranlarda ikramiye kazanıyor.",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-super-loto-cekilis-sonuclari-belli-oldu-mpi-super-loto-kazandiran-numaralari-sorgulama-ekrani-1753824",
-   "zaman": "2026-12-03T23:37:02+03:00",
-   "kelimeler": [
-    "2026",
-    "arali",
-    "belli",
-    "cekil",
-    "ekran",
-    "kazan",
-    "loto",
-    "mpi",
-    "numar",
-    "sonuc",
-    "sorgu",
-    "super"
-   ],
-   "durum": "engelli",
-   "oncelikli": true
-  },
-  "677c39e55552": {
-   "id": "677c39e55552",
-   "kaynak": "AA",
-   "baslik": "Fenerbahçe Tarfin, Kızılyıldız'ı 95-85 mağlup etti",
-   "ozet": "Basketbol Avrupa Ligi'nin 15. haftasında Fenerbahçe Tarfin, sahasında Kızılyıldız'ı 95-85 mağlup etti.",
-   "link": "https://www.aa.com.tr/tr/spor/fenerbahce-tarfin-kizilyildizi-95-85-maglup-etti/4147268",
-   "zaman": "2026-12-03T23:43:09+03:00",
-   "kelimeler": [
-    "85",
-    "95",
-    "etti",
-    "fener",
-    "kizil",
-    "maglu",
-    "tarfi"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "f1acc8c656eb": {
    "id": "f1acc8c656eb",
    "kaynak": "XHABER",
@@ -25416,7 +25352,10 @@
     "savas"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "11bdafbd2059": {
    "id": "11bdafbd2059",
@@ -26125,7 +26064,8 @@
     "mahsu"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "abde9b564fae": {
    "id": "abde9b564fae",
@@ -26181,6 +26121,67 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "90a8cf431a21": {
+   "id": "90a8cf431a21",
+   "kaynak": "TRT Haber",
+   "baslik": "Bakan Fidan: İran savaşının durması için var gücümüzle çalışıyoruz",
+   "ozet": "Cumhurbaşkanı Erdoğan'ın İran savaşının durması için yoğun bir diplomasi trafiği yürüttüğünü ve ABD Başkanı Trump ile yaptığı görüşmelerle bölgedeki devam eden arabuluculuk görüşmelerinin bir noktaya evrilmesini hedeflediğini söyleyen Bakan Fidan, \"İran savaşının durması ve…",
+   "link": "https://www.trthaber.com/haber/gundem/bakan-fidan-iran-savasinin-durmasi-icin-var-gucumuzle-calisiyoruz-965639.html",
+   "zaman": "2026-12-06T22:04:00+03:00",
+   "kelimeler": [
+    "bakan",
+    "calis",
+    "durma",
+    "fidan",
+    "gucum",
+    "iran",
+    "savas"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "fb4f2c4be2a6"
+  },
+  "2f61ea00b3a4": {
+   "id": "2f61ea00b3a4",
+   "kaynak": "AA",
+   "baslik": "Adana'da dağda mahsur kalan 36 kişi bulundu",
+   "ozet": "İçişleri Bakanı Mustafa Çiftçi, Adana'nın Pozantı ve Karaisalı ilçeleri arasında yollarını kaybeden 36 kişilik dağcı ekibinin yürütülen titiz çalışmalar sonucunda sağ salim bulunduğunu bildirdi.",
+   "link": "https://www.aa.com.tr/tr/gundem/adanada-dagda-mahsur-kalan-36-kisi-bulundu/4149858",
+   "zaman": "2026-12-06T22:40:40+03:00",
+   "kelimeler": [
+    "36",
+    "adana",
+    "bulun",
+    "dagda",
+    "kalan",
+    "kisi",
+    "mahsu"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "976918315b79"
+  },
+  "05df74af23ab": {
+   "id": "05df74af23ab",
+   "kaynak": "TRT Haber",
+   "baslik": "Adana'da dağlık alanda mahsur kalan 36 kişi bulundu",
+   "ozet": "Adana'da Pozantı ile Karaisalı ilçeleri arasındaki dağlık alanda mahsur kalan 36 kişi arama çalışmaları neticesinde bulundu.",
+   "link": "https://www.trthaber.com/haber/turkiye/adanada-daglik-alanda-mahsur-kalan-36-kisi-bulundu-965642.html",
+   "zaman": "2026-12-06T23:06:00+03:00",
+   "kelimeler": [
+    "36",
+    "adana",
+    "aland",
+    "bulun",
+    "dagli",
+    "kalan",
+    "kisi",
+    "mahsu"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "31393114a3af"
   }
  },
  "kayit": [
