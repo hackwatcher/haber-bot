@@ -1,26 +1,5 @@
 {
  "haberler": {
-  "a340a2cdc161": {
-   "id": "a340a2cdc161",
-   "kaynak": "Hürriyet",
-   "baslik": "SPK, Metro Menkul Değerler'in faaliyetlerini 2 yıl süre durdurdu",
-   "ozet": "SERMAYE Piyasası Kurulu (SPK), Metro Menkul Değerler AŞ'nin faaliyetlerinin şirketin talebi üzerine 4 Aralık 2026 tarihinden itibaren 2 yıl süreyle geçici olarak durdurulmasına karar verdi.",
-   "link": "https://www.hurriyet.com.tr/gundem/spk-metro-menkul-degerlerin-faaliyetlerini-2-yil-sure-durdurdu-43400775",
-   "zaman": "2026-12-04T01:31:47+03:00",
-   "kelimeler": [
-    "deger",
-    "durdu",
-    "faali",
-    "in",
-    "menku",
-    "metro",
-    "spk",
-    "sure",
-    "yil"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "7250f73df42a": {
    "id": "7250f73df42a",
    "kaynak": "Hürriyet",
@@ -26139,7 +26118,8 @@
     "yolu"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "0a390224faad": {
    "id": "0a390224faad",
@@ -26162,6 +26142,26 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "40f702f3af2f"
+  },
+  "4adc7f33f3fe": {
+   "id": "4adc7f33f3fe",
+   "kaynak": "TRT Haber",
+   "baslik": "GöksunKayseri kara yolu tır ve çekiciler için ulaşıma kapandı",
+   "ozet": "GöksunKayseri kara yolu yoğun kar yağışı nedeniyle tır ve çekiciler için ulaşıma kapandı.",
+   "link": "https://www.trthaber.com/haber/turkiye/goksun-kayseri-kara-yolu-tir-ve-cekiciler-icin-ulasima-kapandi-965650.html",
+   "zaman": "2026-12-07T01:07:00+03:00",
+   "kelimeler": [
+    "cekic",
+    "goksu",
+    "kapan",
+    "kara",
+    "tir",
+    "ulasi",
+    "yolu"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "397bb271c0fe"
   }
  },
  "kayit": [
