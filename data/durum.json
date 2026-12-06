@@ -1,115 +1,5 @@
 {
  "haberler": {
-  "1023401095f5": {
-   "id": "1023401095f5",
-   "kaynak": "NTV",
-   "baslik": "İBB yöneticisi Erhan Karaal'ı kaçıran zanlılar hakim karşısına çıkıyor",
-   "ozet": "İstanbul Büyükşehir Belediyesi (İBB) Kültür AŞ Genel Müdür Yardımcısı Erhan Karaal'ın kaçırılmasına ilişkin 24 sanığa zanlı 28 Aralık'ta hakim karşısına çıkıyor.",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-ibb-yoneticisi-erhan-karaali-kaciran-zanlilar-hakim-karsisina-cikiyor-1753723",
-   "zaman": "2026-12-03T09:23:48+03:00",
-   "kelimeler": [
-    "cikiy",
-    "erhan",
-    "hakim",
-    "ibb",
-    "kacir",
-    "karaa",
-    "karsi",
-    "yonet",
-    "zanli"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "23c6ec5901ec": {
-   "id": "23c6ec5901ec",
-   "kaynak": "Hürriyet",
-   "baslik": "Gizli tehlike: Iğdır'dan giriş yaptı, ülkeye yayıldı! Gece rahat hareket ediyor, devasa bir fareye benziyor",
-   "ozet": "Sovyetler dönemindeki kürk çiftliklerinden kaçıp Iğdır’dan giriş yaptı, bugün Trakya’dan Doğu Anadolu’ya kadar yayıldı. Kuş yumurtalarını tüketerek ekolojik dengeyi bozan devasa kemirgen olan sumaymunu ve Türkiye'yi saran 880'den fazla yabancı türün alarm veren tablosu...",
-   "link": "https://www.hurriyet.com.tr/gundem/gizli-tehlike-igdirdan-giris-yapti-ulkeye-yayildi-gece-rahat-hareket-ediyor-devasa-bir-fareye-benziyor-43391828",
-   "zaman": "2026-12-03T09:25:02+03:00",
-   "kelimeler": [
-    "benzi",
-    "dan",
-    "devas",
-    "ediyo",
-    "farey",
-    "gece",
-    "giris",
-    "gizli",
-    "harek",
-    "igdir",
-    "rahat",
-    "tehli",
-    "ulkey",
-    "yapti",
-    "yayil"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "95a86522b481": {
-   "id": "95a86522b481",
-   "kaynak": "NTV",
-   "baslik": "Bugün okullar tatil mi? Hangi illerde okullar tatil? 3 Aralık Perşembe günü tatil olan iller",
-   "ozet": "3 Aralık Perşembe günü yurt genelinde etkisini gösteren soğuk hava ve kar yağışı nedeniyle bazı illerde okullar tatil edildi. Bugün okullar tatil mi? 3 Aralık tarihinde okulların tatil olduğu iller.",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-bugun-okullar-tatil-mi-3-aralikta-okullarin-tatil-edildigi-il-ve-ilceler-1753665",
-   "zaman": "2026-12-03T09:25:48+03:00",
-   "kelimeler": [
-    "arali",
-    "bugun",
-    "gunu",
-    "hangi",
-    "iller",
-    "okull",
-    "perse",
-    "tatil"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "c47ee2f005f2"
-  },
-  "e06ec80a7a2c": {
-   "id": "e06ec80a7a2c",
-   "kaynak": "AA",
-   "baslik": "Beşiktaş Fuzul, Avrupa Ligi'nde yarın Panathinaikos'u konuk edecek",
-   "ozet": "Beşiktaş Fuzul, Basketbol Avrupa Ligi'nin (EuroLeague) 15. haftasında yarın sahasında Yunanistan ekibi Panathinaikos ile karşı karşıya gelecek.",
-   "link": "https://www.aa.com.tr/tr/spor/besiktas-fuzul-avrupa-liginde-yarin-panathinaikosu-konuk-edecek/4146107",
-   "zaman": "2026-12-03T09:26:29+03:00",
-   "kelimeler": [
-    "avrup",
-    "besik",
-    "edece",
-    "fuzul",
-    "konuk",
-    "ligi",
-    "nde",
-    "panat",
-    "yarin"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "6cff4973f740"
-  },
-  "029586e520fa": {
-   "id": "029586e520fa",
-   "kaynak": "AA",
-   "baslik": "Voleybol Efeler Ligi'nde 9. hafta maçları oynanacak",
-   "ozet": "Voleybol SMS Grup Efeler Ligi'nde 9. hafta karşılaşmaları, yarın ve 5 Aralık Cumartesi günü yapılacak.",
-   "link": "https://www.aa.com.tr/tr/spor/-voleybol-efeler-liginde-9-hafta-maclari-oynanacak/4146104",
-   "zaman": "2026-12-03T09:26:19+03:00",
-   "kelimeler": [
-    "efele",
-    "hafta",
-    "ligi",
-    "macla",
-    "nde",
-    "oynan",
-    "voley"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "ca73920cf81f": {
    "id": "ca73920cf81f",
    "kaynak": "TRT Haber",
@@ -28534,7 +28424,10 @@
     "sokak"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "NTV"
+   ]
   },
   "ccdf111e3238": {
    "id": "ccdf111e3238",
@@ -28747,8 +28640,17 @@
     "uctu",
     "yaris"
    ],
-   "durum": "yeni",
-   "oncelikli": true
+   "durum": "paylasildi",
+   "oncelikli": true,
+   "paylasildi": "2026-12-06T09:32:47.107688+03:00",
+   "ig_id": "18650197357001987",
+   "reels_id": "18181167373449387",
+   "story_id": null,
+   "yorum_id": null,
+   "fb_id": null,
+   "fb_reels_id": "1165800405941743",
+   "slayt": 5,
+   "kanca": "MİNİBÜS ŞARAMPOLE DEVRİLDİ"
   },
   "39f13f0ee8b5": {
    "id": "39f13f0ee8b5",
@@ -29195,9 +29097,116 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "1a0a4d56f048": {
+   "id": "1a0a4d56f048",
+   "kaynak": "AA",
+   "baslik": "Beyaza bürünen Yıldız Dağları ve Balkan köyleri havadan görüntülendi",
+   "ozet": "Kırklareli'nde yoğun kar yağışının ardından beyaza bürünen Yıldız Dağları, Istranca ormanları ve çevresindeki Balkan köyleri dronla görüntülendi.",
+   "link": "https://www.aa.com.tr/tr/gundem/beyaza-burunen-yildiz-daglari-ve-balkan-koyleri-havadan-goruntulendi/4149268",
+   "zaman": "2026-12-06T08:52:05+03:00",
+   "kelimeler": [
+    "balka",
+    "beyaz",
+    "burun",
+    "dagla",
+    "gorun",
+    "havad",
+    "koyle",
+    "yildi"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "211a9b2467ee": {
+   "id": "211a9b2467ee",
+   "kaynak": "AA",
+   "baslik": "KKTC'de milletvekilliği ve yerel seçimler için halk sandık başında",
+   "ozet": "Kuzey Kıbrıs Türk Cumhuriyeti'nde (KKTC), Cumhuriyet Meclisinde görev yapacak milletvekilleri ile yerel yöneticilerin belirlenmesi için düzenlenen seçimlerde oy verme işlemi başladı.",
+   "link": "https://www.aa.com.tr/tr/dunya/kktcde-milletvekilligi-ve-yerel-secimler-icin-halk-sandik-basinda/4149277",
+   "zaman": "2026-12-06T09:12:20+03:00",
+   "kelimeler": [
+    "basin",
+    "halk",
+    "kktc",
+    "mille",
+    "sandi",
+    "secim",
+    "yerel"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "3b8a71e93107"
+  },
+  "99415dc93ee1": {
+   "id": "99415dc93ee1",
+   "kaynak": "Hürriyet",
+   "baslik": "Denizde koşan at bir anda durdu, binicisi suya uçtu",
+   "ozet": "Hatay sahilinde ayak kaslarını güçlendirmek amacıyla denizde koşturulan \"Efsane\" isimli at, ani şekilde durunca üzerindeki binicisini suya fırlattı. Eğlenceli ve bir o kadar da şaşırtan anlar cep telefonu kamerasıyla görüntülendi.",
+   "link": "https://www.hurriyet.com.tr/gundem/denizde-kosan-at-bir-anda-durdu-binicisi-suya-uctu-43403208",
+   "zaman": "2026-12-06T09:14:13+03:00",
+   "kelimeler": [
+    "anda",
+    "at",
+    "binic",
+    "deniz",
+    "durdu",
+    "kosan",
+    "suya",
+    "uctu"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "6af00fa0a2f2": {
+   "id": "6af00fa0a2f2",
+   "kaynak": "NTV",
+   "baslik": "İstanbul'da kar yağışı; Sarıyer'de sokaklar beyaza büründü",
+   "ozet": "İstanbul'da kar yağışı başladı. Sarıyer'de gecenin ilerleyen saatlerinde sokaklar beyaza büründü.",
+   "link": "https://www.ntv.com.tr/turkiye/video-istanbulda-kar-yagisi-sariyerde-sokaklar-beyaza-burundu-1754157",
+   "zaman": "2026-12-06T09:21:04+03:00",
+   "kelimeler": [
+    "beyaz",
+    "burun",
+    "istan",
+    "kar",
+    "sariy",
+    "sokak",
+    "yagis"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "229aeb59879c"
+  },
+  "244860829a1d": {
+   "id": "244860829a1d",
+   "kaynak": "AA",
+   "baslik": "WSJ: ABD, Hürmüz Boğazı yakınlarında F-16'nın \"dost ateşi\" sonucu düşüp düşmediğini araştırıyor",
+   "ozet": "ABD'nin, Hürmüz Boğazı yakınlarında F-16 savaş uçağının \"dost ateşi sonucu\" düşüp düşmediğini araştırdığı iddia edildi.",
+   "link": "https://www.aa.com.tr/tr/dunya/wsj-abd-hurmuz-bogazi-yakinlarinda-f-16nin-dost-atesi-sonucu-dusup-dusmedigini-arastiriyor/4149280",
+   "zaman": "2026-12-06T09:22:43+03:00",
+   "kelimeler": [
+    "16",
+    "abd",
+    "arast",
+    "atesi",
+    "bogaz",
+    "dost",
+    "dusme",
+    "dusup",
+    "hurmu",
+    "nin",
+    "sonuc",
+    "wsj",
+    "yakin"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "06.12 09:32:47  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): Hürriyet · Manisa’da gece yarısı korkutan kaza: Minibüs şarampole uçtu",
+  "06.12 09:31:04  3 yeni haber",
   "06.12 09:16:02  1 yeni haber",
   "06.12 08:18:48  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): Hürriyet · 5 Aralık mesajları",
   "06.12 08:15:58  2 yeni haber",
@@ -29395,9 +29404,7 @@
   "04.12 02:16:00  1 yeni haber",
   "04.12 02:01:37  2 yeni haber",
   "04.12 01:49:27  Paylaşıldı (otomatik, 4 slaytlık karusel + Reels + Story + Facebook_reels): XHABER · TikTok'ta 10 bin kişinin izlediği canlı yayın.",
-  "04.12 01:46:04  2 yeni haber",
-  "04.12 00:48:36  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): Hürriyet · HSK kararları Resmi Gazete’de… 101 hakim ve savcı adayı atandı",
-  "04.12 00:46:10  1 yeni haber"
+  "04.12 01:46:04  2 yeni haber"
  ],
  "otomatik": false
 }
