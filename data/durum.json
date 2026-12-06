@@ -1,48 +1,5 @@
 {
  "haberler": {
-  "d8efe0a2c96a": {
-   "id": "d8efe0a2c96a",
-   "kaynak": "Hürriyet",
-   "baslik": "19 yıl önce 2 çocuğun ölümüne ilişkin firari hükümlü yakalandı",
-   "ozet": "Şanlıurfa'nın Birecik ilçesinde 19 yıl önce 2 çocuğun ölümüne yönelik hakkında kesinleşmiş hapis cezası bulunan firari yakalandı.",
-   "link": "https://www.hurriyet.com.tr/gundem/19-yil-once-2-cocugun-olumune-iliskin-firari-hukumlu-yakalandi-43400652",
-   "zaman": "2026-12-03T21:42:53+03:00",
-   "kelimeler": [
-    "19",
-    "cocug",
-    "firar",
-    "hukum",
-    "ilisk",
-    "olumu",
-    "yakal",
-    "yil"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "980cb1aca11f": {
-   "id": "980cb1aca11f",
-   "kaynak": "TRT Haber",
-   "baslik": "Prens Harry'nin İngiltere'de devlet tarafından sağlanan polis koruması talebi reddedildi",
-   "ozet": "İngiltere Kralı 3. Charles'ın oğlu Sussex Dükü Prens Harry'nin, kendisi ve ailesi için kamu kaynaklarıyla finanse edilen polis koruması sağlanması talebi reddedildi.",
-   "link": "https://www.trthaber.com/haber/dunya/prens-harrynin-ingilterede-devlet-tarafindan-saglanan-polis-korumasi-talebi-reddedildi-965376.html",
-   "zaman": "2026-12-03T21:43:00+03:00",
-   "kelimeler": [
-    "devle",
-    "harry",
-    "ingil",
-    "korum",
-    "nin",
-    "polis",
-    "prens",
-    "redde",
-    "sagla",
-    "taleb",
-    "taraf"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "548d01d3377e": {
    "id": "548d01d3377e",
    "kaynak": "AA",
@@ -18958,7 +18915,8 @@
    "durum": "yeni",
    "oncelikli": false,
    "diger_kaynaklar": [
-    "AA"
+    "AA",
+    "Hürriyet"
    ]
   },
   "1c7723e449c3": {
@@ -19717,7 +19675,8 @@
    "durum": "yeni",
    "oncelikli": false,
    "diger_kaynaklar": [
-    "TRT Haber"
+    "TRT Haber",
+    "NTV"
    ]
   },
   "6944cc42bdc4": {
@@ -25608,7 +25567,10 @@
     "yolcu"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "NTV"
+   ]
   },
   "d9cdae6193e5": {
    "id": "d9cdae6193e5",
@@ -25717,7 +25679,8 @@
     "yangi"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "36f35a8b0c32": {
    "id": "36f35a8b0c32",
@@ -25760,9 +25723,177 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "5f16af697c81": {
+   "id": "5f16af697c81",
+   "kaynak": "AA",
+   "baslik": "Trabzonspor, zirve takibini sürdürdü",
+   "ozet": "Trendyol Süper Lig'in 14. haftasında Arca Çorum FK'yı 3-0 yenerek art arda 9. karşılaşmasından galibiyetle ayrılan Trabzonspor, zirve takibini sürdürdü.",
+   "link": "https://www.aa.com.tr/tr/spor/trabzonspor-zirve-takibini-surdurdu/4149731",
+   "zaman": "2026-12-06T20:03:38+03:00",
+   "kelimeler": [
+    "surdu",
+    "takib",
+    "trabz",
+    "zirve"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "536880571768": {
+   "id": "536880571768",
+   "kaynak": "AA",
+   "baslik": "İran ordusu: Umman Denizi'nin batısında bir petrol tankerinde mayına çarpması sonucu yangın çıktı",
+   "ozet": "İran ordusu, Umman Denizi'nin batısında yasak bölgede seyreden bir petrol tankerinde deniz mayınına çarpması sonucu yangın çıktığını bildirdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/iran-ordusu-umman-denizinin-batisinda-bir-petrol-tankerinde-mayina-carpmasi-sonucu-yangin-cikti/4149787",
+   "zaman": "2026-12-06T21:21:35+03:00",
+   "kelimeler": [
+    "batis",
+    "carpm",
+    "cikti",
+    "deniz",
+    "iran",
+    "mayin",
+    "nin",
+    "ordus",
+    "petro",
+    "sonuc",
+    "tanke",
+    "umman",
+    "yangi"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "350c8c77faff"
+  },
+  "92491791be50": {
+   "id": "92491791be50",
+   "kaynak": "NTV",
+   "baslik": "Haliç’te tur teknesi su aldı, yolcular tahliye edildi",
+   "ozet": "İstanbul’da Haliç Köprüsü'nün altında ilerleyen tur teknesi, suda bulunan kazığa çarparak su almaya başladı. Tekne kıyıya yanaşırken, 6 kişi tahliye edildi.",
+   "link": "https://www.ntv.com.tr/turkiye/halicte-tur-teknesi-su-aldi-yolcular-tahliye-edildi-1754247",
+   "zaman": "2026-12-06T21:31:20+03:00",
+   "kelimeler": [
+    "aldi",
+    "edild",
+    "halic",
+    "su",
+    "tahli",
+    "te",
+    "tekne",
+    "tur",
+    "yolcu"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "1bd2939747a3"
+  },
+  "20abca894853": {
+   "id": "20abca894853",
+   "kaynak": "Hürriyet",
+   "baslik": "BUDO’nun 8 seferi iptal edildi",
+   "ozet": "BURSA Deniz Otobüslerinin (BUDO) pazartesi günü yapılması planlanan 8 seferi olumsuz hava koşulları nedeniyle iptal edildi.",
+   "link": "https://www.hurriyet.com.tr/gundem/budonun-8-seferi-iptal-edildi-43403989",
+   "zaman": "2026-12-06T21:31:33+03:00",
+   "kelimeler": [
+    "budo",
+    "edild",
+    "iptal",
+    "nun",
+    "sefer"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "7d4a7cc902ca"
+  },
+  "fb4f2c4be2a6": {
+   "id": "fb4f2c4be2a6",
+   "kaynak": "AA",
+   "baslik": "Bakan Fidan: İran savaşının durması ve bölgedeki istikrarsızlığın son bulması için var gücümüzle çalışıyoruz",
+   "ozet": "Dışişleri Bakanı Hakan Fidan, \"İran savaşının durması ve bölgedeki istikrarsızlığın son bulması için var gücümüzle çalışıyoruz.\" dedi.",
+   "link": "https://www.aa.com.tr/tr/gundem/bakan-fidan-iran-savasinin-durmasi-ve-bolgedeki-istikrarsizligin-son-bulmasi-icin-var-gucumuzle-calisiyoruz/4149796",
+   "zaman": "2026-12-06T21:31:45+03:00",
+   "kelimeler": [
+    "bakan",
+    "bolge",
+    "bulma",
+    "calis",
+    "durma",
+    "fidan",
+    "gucum",
+    "iran",
+    "istik",
+    "savas"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "11bdafbd2059": {
+   "id": "11bdafbd2059",
+   "kaynak": "Hürriyet",
+   "baslik": "Dışişleri Bakanı Hakan Fidan: Umarız İsrail'de yeni kurulacak hükümet bu stratejiden vazgeçecektir",
+   "ozet": "Dışişleri Bakanı Hakan Fidan, İsrail'in geçici Başbakanı Binyamin Netanyahu döneminde komşu ülkelerin istikrarsızlığından ve zayıflığından kendi güvenliğini oluşturmaya yönelik bir politika izlediğini belirterek, \"Umarız İsrail'de yeni kurulacak hükümet bu stratejiden…",
+   "link": "https://www.hurriyet.com.tr/gundem/disisleri-bakani-hakan-fidan-umariz-israilde-yeni-kurulacak-hukumet-bu-stratejiden-vazgececektir-43403994",
+   "zaman": "2026-12-06T21:36:13+03:00",
+   "kelimeler": [
+    "bakan",
+    "disis",
+    "fidan",
+    "hakan",
+    "hukum",
+    "israi",
+    "kurul",
+    "strat",
+    "umari",
+    "vazge",
+    "yeni"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "e757fcbcc1ca": {
+   "id": "e757fcbcc1ca",
+   "kaynak": "AA",
+   "baslik": "MİT Başkanı Kalın, 24. Doha Forumu kapsamında çeşitli temaslarda bulundu",
+   "ozet": "Milli İstihbarat Teşkilatı (MİT) Başkanı İbrahim Kalın, Katar'ın başkenti Doha'da düzenlenen 24. Doha Forumu kapsamında çeşitli temaslar gerçekleştirdi.",
+   "link": "https://www.aa.com.tr/tr/gundem/mit-baskani-kalin-24-doha-forumu-kapsaminda-cesitli-temaslarda-bulundu/4149803",
+   "zaman": "2026-12-06T21:41:20+03:00",
+   "kelimeler": [
+    "24",
+    "baska",
+    "bulun",
+    "cesit",
+    "doha",
+    "forum",
+    "kalin",
+    "kapsa",
+    "mit",
+    "temas"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "8a1fc34a9534": {
+   "id": "8a1fc34a9534",
+   "kaynak": "NTV",
+   "baslik": "Marmara'da fırtına. Feribot seferlerinde iptaller var",
+   "ozet": "Bursa Deniz Otobüsleri (BUDO) ve İstanbul Deniz Otobüslerinin (İDO) yarınki bazı seferleri olumsuz hava şartları nedeniyle iptal edildi.",
+   "link": "https://www.ntv.com.tr/turkiye/marmarada-firtina-feribot-seferlerinde-iptaller-var-1754248",
+   "zaman": "2026-12-06T21:41:43+03:00",
+   "kelimeler": [
+    "ferib",
+    "firti",
+    "iptal",
+    "marma",
+    "sefer"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "d96e03ccc482"
   }
  },
  "kayit": [
+  "06.12 21:45:56  4 yeni haber",
   "06.12 21:31:22  6 yeni haber",
   "06.12 21:16:29  1 yeni haber",
   "06.12 20:31:12  2 yeni haber",
@@ -25961,8 +26092,7 @@
   "04.12 16:46:29  9 yeni haber",
   "04.12 16:31:21  6 yeni haber",
   "04.12 16:15:55  3 yeni haber",
-  "04.12 16:01:23  9 yeni haber",
-  "04.12 15:46:15  2 yeni haber"
+  "04.12 16:01:23  9 yeni haber"
  ],
  "otomatik": false
 }
