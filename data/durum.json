@@ -25140,8 +25140,17 @@
     "ta",
     "tenis"
    ],
-   "durum": "yeni",
-   "oncelikli": true
+   "durum": "paylasildi",
+   "oncelikli": true,
+   "paylasildi": "2026-12-07T00:34:09.770426+03:00",
+   "ig_id": "17980821276159243",
+   "reels_id": "18114742304202507",
+   "story_id": null,
+   "yorum_id": null,
+   "fb_id": null,
+   "fb_reels_id": "1595744959251055",
+   "slayt": 5,
+   "kanca": "İLK WTA ŞAMPİYONLUĞU"
   },
   "8e458b9466df": {
    "id": "8e458b9466df",
@@ -26042,9 +26051,78 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "3d9ff7ae670f": {
+   "id": "3d9ff7ae670f",
+   "kaynak": "AA",
+   "baslik": "İstanbul'da okullarda eğitime devam edilecek",
+   "ozet": "İstanbul Valisi Davut Gül, kentte hayatı olumsuz etkileyecek kar yağışı beklenmediğinden eğitim ve öğretime devam edileceğini bildirdi.",
+   "link": "https://www.aa.com.tr/tr/gundem/istanbulda-okullarda-egitime-devam-edilecek/4149784",
+   "zaman": "2026-12-06T21:20:13+03:00",
+   "kelimeler": [
+    "devam",
+    "edile",
+    "egiti",
+    "istan",
+    "okull"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "d3d3d9a8c9b7"
+  },
+  "7d0aa5f96b79": {
+   "id": "7d0aa5f96b79",
+   "kaynak": "TRT Haber",
+   "baslik": "Hürmüz Boğazı yakınlarında düşen ABD'ye ait F16 başka bir ABD uçağı tarafından düşürüldü",
+   "ozet": "ABD ordusu, Hürmüz Boğazı yakınlarında 4 Aralıkta düşen F16 savaş uçağının, başka bir Amerikan hava aracının \"yanlış hedefleme\" yapması sonucu düştüğünü belirtti.",
+   "link": "https://www.trthaber.com/haber/dunya/hurmuz-bogazi-yakinlarinda-dusen-abdye-ait-f-16-baska-bir-abd-ucagi-tarafindan-dusuruldu-965647.html",
+   "zaman": "2026-12-07T00:19:00+03:00",
+   "kelimeler": [
+    "abd",
+    "ait",
+    "baska",
+    "bogaz",
+    "dusen",
+    "dusur",
+    "f16",
+    "hurmu",
+    "taraf",
+    "ucagi",
+    "yakin",
+    "ye"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "ead352fb4544": {
+   "id": "ead352fb4544",
+   "kaynak": "AA",
+   "baslik": "ABD ordusu: Hürmüz Boğazı yakınlarında düşen F-16, başka bir ABD uçağının \"yanlış hedeflemesi\" sonucu düştü",
+   "ozet": "ABD ordusu, Hürmüz Boğazı yakınlarında 4 Aralık’ta düşen F-16 savaş uçağının, başka bir Amerikan hava aracının \"yanlış hedefleme\" yapması sonucu düştüğünü bildirdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/abd-ordusu-hurmuz-bogazi-yakinlarinda-dusen-f-16-baska-bir-abd-ucaginin-yanlis-hedeflemesi-sonucu-dustu/4149934",
+   "zaman": "2026-12-07T00:25:39+03:00",
+   "kelimeler": [
+    "16",
+    "abd",
+    "baska",
+    "bogaz",
+    "dusen",
+    "dustu",
+    "hedef",
+    "hurmu",
+    "ordus",
+    "sonuc",
+    "ucagi",
+    "yakin",
+    "yanli"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "07.12 00:34:09  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): AA · Milli tenisçi İpek Öz, Quito Açık'ta şampiyon oldu",
+  "07.12 00:31:15  2 yeni haber",
   "07.12 00:15:53  1 yeni haber",
   "07.12 00:03:29  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): AA · Badminton Milli Takımı, Avrupa Şampiyonası finallerine yükseldi",
   "07.12 00:01:27  2 yeni haber",
@@ -26242,9 +26320,7 @@
   "04.12 19:31:24  5 yeni haber",
   "04.12 19:17:02  6 yeni haber",
   "04.12 18:52:56  3 yeni haber",
-  "04.12 18:46:07  4 yeni haber",
-  "04.12 18:31:19  6 yeni haber",
-  "04.12 18:16:25  3 yeni haber"
+  "04.12 18:46:07  4 yeni haber"
  ],
  "otomatik": false
 }
