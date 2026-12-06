@@ -1,24 +1,5 @@
 {
  "haberler": {
-  "fd648ef4d391": {
-   "id": "fd648ef4d391",
-   "kaynak": "TRT Haber",
-   "baslik": "Balık tutmaya çıktı, alabora olan teknede hayatını kaybetti",
-   "ozet": "İzmir'in Çiğli ilçesi açıklarında balık tutmaya çıkan 2 kişinin içinde olduğu tekne alabora oldu. Teknedeki 2 kişiden biri hayatını kaybetti, diğeri yüzerek kıyıya çıktı.",
-   "link": "https://www.trthaber.com/haber/turkiye/balik-tutmaya-cikti-alabora-olan-teknede-hayatini-kaybetti-965266.html",
-   "zaman": "2026-12-03T06:10:00+03:00",
-   "kelimeler": [
-    "alabo",
-    "balik",
-    "cikti",
-    "hayat",
-    "kaybe",
-    "tekne",
-    "tutma"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "a5bf4d62e3bb": {
    "id": "a5bf4d62e3bb",
    "kaynak": "TRT Haber",
@@ -27036,7 +27017,10 @@
     "yerel"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "573a9d0ac7ef": {
    "id": "573a9d0ac7ef",
@@ -29766,9 +29750,44 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "7148b7912c38": {
+   "id": "7148b7912c38",
+   "kaynak": "TRT Haber",
+   "baslik": "Yemen ordusu Husilere hava saldırıları düzenledi",
+   "ozet": "Yemen ordusu, ülkenin güneybatısındaki Taiz ilinde 6 bölgede İran destekli Husilerin mevzileri ve toplandığı noktalara yönelik bir dizi hava saldırısı düzenlediğini duyurdu.",
+   "link": "https://www.trthaber.com/haber/dunya/yemen-ordusu-husilere-hava-saldirilari-duzenledi-965580.html",
+   "zaman": "2026-12-06T06:01:00+03:00",
+   "kelimeler": [
+    "duzen",
+    "hava",
+    "husil",
+    "ordus",
+    "saldi",
+    "yemen"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "bf2b5b5ef386": {
+   "id": "bf2b5b5ef386",
+   "kaynak": "TRT Haber",
+   "baslik": "KKTC sandık başında",
+   "ozet": "Kuzey Kıbrıs Türk Cumhuriyeti'nde halk, milletvekilliği genel seçimi ve yerel yöneticileri belirlemek için sandık başında. Ülke tarihinde ilk kez iki seçim birlikte gerçekleştiriliyor.",
+   "link": "https://www.trthaber.com/haber/dunya/kktc-sandik-basinda-965581.html",
+   "zaman": "2026-12-06T06:05:00+03:00",
+   "kelimeler": [
+    "basin",
+    "kktc",
+    "sandi"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "3b8a71e93107"
   }
  },
  "kayit": [
+  "06.12 06:15:58  1 yeni haber",
   "06.12 06:01:22  1 yeni haber",
   "06.12 05:15:55  1 yeni haber",
   "06.12 03:31:07  1 yeni haber",
@@ -29967,8 +29986,7 @@
   "03.12 23:53:42  4 yeni haber",
   "03.12 23:31:13  1 yeni haber",
   "03.12 23:16:04  3 yeni haber",
-  "03.12 23:01:24  1 yeni haber",
-  "03.12 22:46:00  1 yeni haber"
+  "03.12 23:01:24  1 yeni haber"
  ],
  "otomatik": false
 }
