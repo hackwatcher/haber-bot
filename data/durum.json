@@ -1,25 +1,5 @@
 {
  "haberler": {
-  "b501633ed0ac": {
-   "id": "b501633ed0ac",
-   "kaynak": "TRT Haber",
-   "baslik": "Riyad'da saldırı uyarısının ardından şiddetli patlama sesi duyuldu",
-   "ozet": "Yemen'deki İran destekli Husilerin hedefindeki Suudi Arabistan'ın başkenti Riyad'da saldırı uyarısı yapılmasının ardından şiddetli bir patlama sesi duyuldu.",
-   "link": "https://www.trthaber.com/haber/dunya/riyadda-saldiri-uyarisinin-ardindan-siddetli-patlama-sesi-duyuldu-965504.html",
-   "zaman": "2026-12-05T02:06:00+03:00",
-   "kelimeler": [
-    "ardin",
-    "duyul",
-    "patla",
-    "riyad",
-    "saldi",
-    "sesi",
-    "sidde",
-    "uyari"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "4e50072eef10": {
    "id": "4e50072eef10",
    "kaynak": "TRT Haber",
@@ -24912,7 +24892,8 @@
     "tutma"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "5f5e3c99ba96": {
    "id": "5f5e3c99ba96",
@@ -24955,9 +24936,80 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "6b8c9fbb723f": {
+   "id": "6b8c9fbb723f",
+   "kaynak": "AA",
+   "baslik": "Lübnan ile İsrail arasındaki görüşmelerin iki ay aradan sonra bu hafta yeniden başlayacağı iddia edildi",
+   "ozet": "İsrail ve Lübnan arasında ABD arabuluculuğunda yürütülen askeri ve güvenlik görüşmelerinin yaklaşık iki aylık bir aranın ardından bu hafta çevrim içi olarak yeniden başlayacağı belirtildi.",
+   "link": "https://www.aa.com.tr/tr/dunya/lubnan-ile-israil-arasindaki-gorusmelerin-iki-ay-aradan-sonra-bu-hafta-yeniden-baslayacagi-iddia-edildi/4151210",
+   "zaman": "2026-12-08T00:48:36+03:00",
+   "kelimeler": [
+    "arada",
+    "arasi",
+    "ay",
+    "basla",
+    "edild",
+    "gorus",
+    "hafta",
+    "iddia",
+    "iki",
+    "israi",
+    "lubna",
+    "yenid"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "7ae6b2a8093c": {
+   "id": "7ae6b2a8093c",
+   "kaynak": "BBC Türkçe",
+   "baslik": "NASA'nın yeni nesil teleskobundan uzayın ilk görüntüleri",
+   "ozet": "NASA'nın süper güçlü Nancy Grace Roman teleskobunun evrenimizden çektiği ilk fotoğraflar.",
+   "link": "https://www.bbc.com/turkce/articles/c3ly7x50yldvo",
+   "zaman": "2026-12-08T02:04:57+03:00",
+   "kelimeler": [
+    "gorun",
+    "ilk",
+    "nasa",
+    "nesil",
+    "nin",
+    "teles",
+    "uzayi",
+    "yeni"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "1540c5aeb692": {
+   "id": "1540c5aeb692",
+   "kaynak": "NTV",
+   "baslik": "Terkos Gölü’nde tekne alabora oldu. Balık tutmaya giden 3 kişiden birinin cansız bedeni bulundu",
+   "ozet": "Balık tutmak amacıyla Terkos Gölü’ne giden 3 kişiden haber alınamaması üzerine ekipler harekete geçti. Tekneleri alabora olan gruptan bir kişinin cansız bedenine ulaşıldı, bir kişi sağ kurtarıldı.",
+   "link": "https://www.ntv.com.tr/turkiye/terkos-golunde-tekne-alabora-oldu-balik-tutmaya-giden-3-kisiden-birinin-cansiz-bedeni-bulundu-1754415",
+   "zaman": "2026-12-08T02:07:06+03:00",
+   "kelimeler": [
+    "alabo",
+    "balik",
+    "beden",
+    "birin",
+    "bulun",
+    "cansi",
+    "giden",
+    "golu",
+    "kisid",
+    "nde",
+    "tekne",
+    "terko",
+    "tutma"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "6facfa653821"
   }
  },
  "kayit": [
+  "08.12 02:16:03  2 yeni haber",
   "08.12 02:01:22  2 yeni haber",
   "08.12 01:46:47  1 yeni haber",
   "08.12 01:34:05  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): TRT Haber · Cumhurbaşkanı Erdoğan'dan bestekar Sayan için başsağlığı mesajı",
@@ -25156,8 +25208,7 @@
   "05.12 20:31:07  2 yeni haber",
   "05.12 20:17:57  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): Hürriyet · Kırıkkale'nin Karakeçili Belediye Başkanı ve 2 yakını tutuklandı",
   "05.12 20:15:57  1 yeni haber",
-  "05.12 20:01:21  3 yeni haber",
-  "05.12 19:31:10  1 yeni haber"
+  "05.12 20:01:21  3 yeni haber"
  ],
  "otomatik": false
 }
