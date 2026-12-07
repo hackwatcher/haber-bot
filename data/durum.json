@@ -1,88 +1,5 @@
 {
  "haberler": {
-  "23210889a214": {
-   "id": "23210889a214",
-   "kaynak": "Hürriyet",
-   "baslik": "5,5’lik depremin ardından Çorum’da hasar mesaisi: Tarihi bina nedeniyle sokak kapatıldı",
-   "ozet": "İskilip’te dün yaşanan depremin ardından ekipler hem ilçe merkezinde hem köylerde hasar başvurusu yapılan yapıları tek tek inceliyor.",
-   "link": "https://www.hurriyet.com.tr/gundem/5-5lik-depremin-ardindan-corumda-hasar-mesaisi-tarihi-bina-nedeniyle-sokak-kapatildi-43401322",
-   "zaman": "2026-12-04T12:51:08+03:00",
-   "kelimeler": [
-    "ardin",
-    "bina",
-    "corum",
-    "depre",
-    "hasar",
-    "kapat",
-    "lik",
-    "mesai",
-    "neden",
-    "sokak",
-    "tarih"
-   ],
-   "durum": "tekrar",
-   "oncelikli": true,
-   "tekrar_of": "d85b35fde65a"
-  },
-  "82990080bac4": {
-   "id": "82990080bac4",
-   "kaynak": "TRT Haber",
-   "baslik": "DKMP: Görüntülerde yer alan hayvan Anadolu parsı",
-   "ozet": "Tarım ve Orman Bakanlığı Doğa Koruma ve Milli Parklar Genel Müdürlüğü, sosyal medyada paylaşılan görüntülerde yer alan hayvanın Anadolu parsı olduğunun değerlendirildiğini açıkladı.",
-   "link": "https://www.trthaber.com/haber/gundem/dkmp-goruntulerde-yer-alan-hayvan-anadolu-parsi-965445.html",
-   "zaman": "2026-12-04T12:56:00+03:00",
-   "kelimeler": [
-    "alan",
-    "anado",
-    "dkmp",
-    "gorun",
-    "hayva",
-    "parsi",
-    "yer"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "b87f917c3bb1": {
-   "id": "b87f917c3bb1",
-   "kaynak": "Hürriyet",
-   "baslik": "Artvin'de ayı saldırısına uğrayan 4 arkadaş kurtarıldı",
-   "ozet": "Artvin'de ayı saldırısına uğrayınca kullandıkları ATV’leri bırakıp kaçan 4 kişi, ekipler tarafından kurtarıldı.",
-   "link": "https://www.hurriyet.com.tr/gundem/artvinde-ayi-saldirisina-ugrayan-4-arkadas-kurtarildi-43401337",
-   "zaman": "2026-12-04T12:56:18+03:00",
-   "kelimeler": [
-    "arkad",
-    "artvi",
-    "ayi",
-    "kurta",
-    "saldi",
-    "ugray"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "54bfd2f07990": {
-   "id": "54bfd2f07990",
-   "kaynak": "Hürriyet",
-   "baslik": "İstanbul’da çatı katı alev aldı: Söndürme çalışmalarını yan çatıdan izlediler",
-   "ozet": "Küçükçekmece'de boş binanın çatı katına çıkan evsiz bir kişinin ısınmak amacıyla yaktığı ateş kısa sürede büyüyerek yangına dönüştü.",
-   "link": "https://www.hurriyet.com.tr/gundem/istanbulda-cati-kati-alev-aldi-sondurme-calismalarini-yan-catidan-izlediler-43401345",
-   "zaman": "2026-12-04T12:58:56+03:00",
-   "kelimeler": [
-    "aldi",
-    "alev",
-    "calis",
-    "cati",
-    "catid",
-    "istan",
-    "izled",
-    "kati",
-    "sondu",
-    "yan"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "a9862d02ea24": {
    "id": "a9862d02ea24",
    "kaynak": "TRT Haber",
@@ -426,25 +343,6 @@
     "in",
     "meral",
     "sasir"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "c042f26992e5": {
-   "id": "c042f26992e5",
-   "kaynak": "AA",
-   "baslik": "İçişleri Bakanı Çiftçi: Artık önümüzde Terörsüz Türkiye var",
-   "ozet": "İçişleri Bakanı Çiftçi, \"Artık önümüzde Terörsüz Türkiye var. Bir zamanlar evladının yola çıkmasına kaygılanan bir ailenin, bugün aynı evlat için kendi memleketinde bir gelecek kurabilmesi, huzurun en kıymetli meyvesidir.\" dedi.",
-   "link": "https://www.aa.com.tr/tr/gundem/icisleri-bakani-ciftci-artik-onumuzde-terorsuz-turkiye-var/4147683",
-   "zaman": "2026-12-04T12:54:58+03:00",
-   "kelimeler": [
-    "artik",
-    "bakan",
-    "ciftc",
-    "icisl",
-    "onumu",
-    "teror",
-    "turki"
    ],
    "durum": "yeni",
    "oncelikli": false
@@ -17158,7 +17056,8 @@
     "yagis"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "f5b97c7df340": {
    "id": "f5b97c7df340",
@@ -18594,7 +18493,10 @@
     "yagis"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "Hürriyet"
+   ]
   },
   "278943eb3778": {
    "id": "278943eb3778",
@@ -25168,9 +25070,181 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "bb93c57f5792": {
+   "id": "bb93c57f5792",
+   "kaynak": "Hürriyet",
+   "baslik": "İstanbul'da kar bastırdı: 3 ilçede eğitime ara verildi! Donduran soğuklar geldi: İşte okulların tatil edildiği iller | Kar yağışı için beklenen saat açıklandı",
+   "ozet": "Meteoroloji Genel Müdürlüğü, bugün beklenen kuvvetli yağış nedeniyle 6 il için turuncu, İstanbul dahil 43 il için sarı kodlu uyarıda bulundu. İstanbul Valiliği de, Marmara Denizi'nde görülecek fırtınanın yarın öğle saatlerine kadar etkili olacağını bildirdi.",
+   "link": "https://www.hurriyet.com.tr/gundem/live-istanbulda-kar-bastirdi-3-ilcede-egitime-ara-verildi-donduran-soguklar-geldi-iste-okullarin-tatil-edildigi-iller-kar-yagisi-icin-43404193",
+   "zaman": "2026-12-07T07:49:00+03:00",
+   "kelimeler": [
+    "acikl",
+    "ara",
+    "basti",
+    "bekle",
+    "dondu",
+    "edild",
+    "egiti",
+    "geldi",
+    "ilced",
+    "iller",
+    "istan",
+    "iste",
+    "kar",
+    "okull",
+    "saat",
+    "soguk",
+    "tatil",
+    "veril",
+    "yagis"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "5dfcea47caa5"
+  },
+  "7f434146df52": {
+   "id": "7f434146df52",
+   "kaynak": "AA",
+   "baslik": "Yurdun büyük kesiminde kar ve soğuk hava etkisini sürdürüyor",
+   "ozet": "Yurdun büyük kesiminde etkisini sürdüren kar ve soğuk hava hayatı olumsuz etkiliyor.",
+   "link": "https://www.aa.com.tr/tr/gundem/yurdun-buyuk-kesiminde-kar-ve-soguk-hava-etkisini-surduruyor/4150233",
+   "zaman": "2026-12-07T12:10:22+03:00",
+   "kelimeler": [
+    "buyuk",
+    "etkis",
+    "hava",
+    "kar",
+    "kesim",
+    "soguk",
+    "surdu",
+    "yurdu"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "ad777b7fe264"
+  },
+  "a6f2c084951e": {
+   "id": "a6f2c084951e",
+   "kaynak": "AA",
+   "baslik": "Erzurum'un 160 yıllık tarihi Taş Ambarlar'ı yeni kimliğine kavuşuyor",
+   "ozet": "Yaklaşık 7 bin metrekare kapalı alana sahip tarihi Taş Ambarlar'da yürütülen restorasyon çalışmalarıyla 66 dükkan, 6 diorama müzesi, konferans salonu, restoran ve kafe oluşturulacak.",
+   "link": "https://www.aa.com.tr/tr/kultur/erzurumun-160-yillik-tarihi-tas-ambarlari-yeni-kimligine-kavusuyor/4150250",
+   "zaman": "2026-12-07T12:22:35+03:00",
+   "kelimeler": [
+    "160",
+    "ambar",
+    "erzur",
+    "kavus",
+    "kimli",
+    "tarih",
+    "tas",
+    "un",
+    "yeni",
+    "yilli"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "31b0d353bbd5": {
+   "id": "31b0d353bbd5",
+   "kaynak": "TRT Haber",
+   "baslik": "Yasağa rağmen Belçika hava sahasından İsrail'e 67 askeri sevkiyatın geçtiği öne sürüldü",
+   "ozet": "Soykırımcı İsrail'e gönderilen ve askeri malzeme içerdiğinden şüphelenilen en az 67 kargonun, federal hükümetin bu tür uçuşlara getirdiği yasağa rağmen Belçika hava sahasından geçtiği öne sürüldü.",
+   "link": "https://www.trthaber.com/haber/dunya/yasaga-ragmen-belcika-hava-sahasindan-israile-67-askeri-sevkiyatin-gectigi-one-suruldu-965703.html",
+   "zaman": "2026-12-07T12:39:00+03:00",
+   "kelimeler": [
+    "67",
+    "asker",
+    "belci",
+    "gecti",
+    "hava",
+    "israi",
+    "one",
+    "ragme",
+    "sahas",
+    "sevki",
+    "surul",
+    "yasag"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "de11ba0c6eac": {
+   "id": "de11ba0c6eac",
+   "kaynak": "AA",
+   "baslik": "The Guardian: Dijital müzik platformlarında yapay zekayla üretilen şarkıların etiketlenmediği belirlendi",
+   "ozet": "The Guardian'ın incelediği müzik sektörü raporuna göre Deezer, Tidal, Apple Music, Spotify ve YouTube gibi önde gelen dijital müzik platformlarındaki yapay zekayla üretilen şarkıların uygun şekilde etiketlenmediği tespit edildi.",
+   "link": "https://www.aa.com.tr/tr/kultur/the-guardian-dijital-muzik-platformlarinda-yapay-zekayla-uretilen-sarkilarin-etiketlenmedigi-belirlendi/4150287",
+   "zaman": "2026-12-07T12:46:32+03:00",
+   "kelimeler": [
+    "belir",
+    "dijit",
+    "etike",
+    "guard",
+    "muzik",
+    "platf",
+    "sarki",
+    "the",
+    "ureti",
+    "yapay",
+    "zekay"
+   ],
+   "durum": "yeni",
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
+  },
+  "8b257360a300": {
+   "id": "8b257360a300",
+   "kaynak": "TRT Haber",
+   "baslik": "The Guardian: Dijital müzik platformlarında yapay zekayla üretilen şarkıların etiketlenmediği belirlendi",
+   "ozet": "The Guardian'ın incelediği müzik sektörü raporuna göre Deezer, Tidal, Apple Music, Spotify ve YouTube gibi önde gelen dijital müzik platformlarındaki yapay zekayla üretilen şarkıların uygun şekilde etiketlenmediği tespit edildi.",
+   "link": "https://www.trthaber.com/haber/dunya/the-guardian-dijital-muzik-platformlarinda-yapay-zekayla-uretilen-sarkilarin-etiketlenmedigi-belirlendi-965704.html",
+   "zaman": "2026-12-07T12:52:00+03:00",
+   "kelimeler": [
+    "belir",
+    "dijit",
+    "etike",
+    "guard",
+    "muzik",
+    "platf",
+    "sarki",
+    "the",
+    "ureti",
+    "yapay",
+    "zekay"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "de11ba0c6eac"
+  },
+  "fd6f6c8a4207": {
+   "id": "fd6f6c8a4207",
+   "kaynak": "AA",
+   "baslik": "İran'dan ABD'ye \"bölgedeki bataklıktan çıkış yolu bul\" çağrısı",
+   "ozet": "İran Dışişleri Bakanlığı Sözcüsü İsmail Bekayi, ABD'nin bölgede oluşturduğu bataklıktan çıkış yolu bulması gerektiğini belirterek, Tahran'ın Washington yönetimiyle müzakere etmekten çekinmediğini söyledi.",
+   "link": "https://www.aa.com.tr/tr/dunya/irandan-abdye-bolgedeki-batakliktan-cikis-yolu-bul-cagrisi/4150292",
+   "zaman": "2026-12-07T12:54:07+03:00",
+   "kelimeler": [
+    "abd",
+    "batak",
+    "bolge",
+    "bul",
+    "cagri",
+    "cikis",
+    "dan",
+    "iran",
+    "ye",
+    "yolu"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "07.12 13:01:18  4 yeni haber",
   "07.12 12:46:07  6 yeni haber",
   "07.12 12:31:09  5 yeni haber",
   "07.12 12:16:00  4 yeni haber",
@@ -25369,8 +25443,7 @@
   "05.12 07:01:23  3 yeni haber",
   "05.12 06:15:59  1 yeni haber",
   "05.12 05:16:00  1 yeni haber",
-  "05.12 04:31:08  1 yeni haber",
-  "05.12 04:16:29  1 yeni haber"
+  "05.12 04:31:08  1 yeni haber"
  ],
  "otomatik": false
 }
