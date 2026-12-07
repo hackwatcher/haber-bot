@@ -1,48 +1,5 @@
 {
  "haberler": {
-  "81a22c61cf40": {
-   "id": "81a22c61cf40",
-   "kaynak": "AA",
-   "baslik": "Rekabet Kurulu, vize başvuru hizmetleri alanında faaliyet gösteren teşebbüse soruşturma açtı",
-   "ozet": "Rekabet Kurulu, VF Vize Danışmanlık Hizmetleri Ticaret Ltd. Şti. (VFS) hakkında soruşturma açılmasına ve geçici tedbir uygulanmasına karar verdi.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/rekabet-kurulu-vize-basvuru-hizmetleri-alaninda-faaliyet-gosteren-tesebbuse-sorusturma-acti/4147887",
-   "zaman": "2026-12-04T15:20:59+03:00",
-   "kelimeler": [
-    "acti",
-    "alani",
-    "basvu",
-    "faali",
-    "goste",
-    "hizme",
-    "kurul",
-    "rekab",
-    "sorus",
-    "teseb",
-    "vize"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "a236494fc47d": {
-   "id": "a236494fc47d",
-   "kaynak": "AA",
-   "baslik": "Engelli çocukların dünyasına dokunabilmek için sıra dışı eğitimden geçiyorlar",
-   "ozet": "Özel testlerden geçirilen terapi atları, engelli çocukların ani hareketleri ve beklenmedik tepkileri karşısında sakin kalabilmeleri için şemsiye, poşet ve renkli kumaş gibi farklı uyaranlara alıştırılarak güvenli bir yol arkadaşlığına hazırlanıyor.",
-   "link": "https://www.aa.com.tr/tr/gundem/engelli-cocuklarin-dunyasina-dokunabilmek-icin-sira-disi-egitimden-geciyorlar/4147890",
-   "zaman": "2026-12-04T15:23:39+03:00",
-   "kelimeler": [
-    "cocuk",
-    "disi",
-    "dokun",
-    "dunya",
-    "egiti",
-    "engel",
-    "geciy",
-    "sira"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "1e8e6c469f71": {
    "id": "1e8e6c469f71",
    "kaynak": "XHABER",
@@ -271,27 +228,6 @@
    ],
    "durum": "yeni",
    "oncelikli": false
-  },
-  "1209620ec1f9": {
-   "id": "1209620ec1f9",
-   "kaynak": "AA",
-   "baslik": "EURO 2028 Elemeleri'nde grup kuraları Belfast'ta çekilecek",
-   "ozet": "A Milli Futbol Takımı'nın da yer alacağı 2028 Avrupa Şampiyonası (EURO 2028) Elemeleri'nde grup kura çekimi, 6 Aralık Pazar günü gerçekleştirilecek.",
-   "link": "https://www.aa.com.tr/tr/spor/euro-2028-elemelerinde-grup-kuralari-belfastta-cekilecek/4147901",
-   "zaman": "2026-12-04T15:30:18+03:00",
-   "kelimeler": [
-    "2028",
-    "belfa",
-    "cekil",
-    "eleme",
-    "euro",
-    "grup",
-    "kural",
-    "nde",
-    "ta"
-   ],
-   "durum": "yeni",
-   "oncelikli": true
   },
   "9d85aaa15b0d": {
    "id": "9d85aaa15b0d",
@@ -24670,7 +24606,10 @@
     "valil"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "AA"
+   ]
   },
   "e2f13e71c194": {
    "id": "e2f13e71c194",
@@ -25301,7 +25240,10 @@
     "ye"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "8850e0856d6a": {
    "id": "8850e0856d6a",
@@ -25325,9 +25267,100 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "525b1bc9a167": {
+   "id": "525b1bc9a167",
+   "kaynak": "TRT Haber",
+   "baslik": "Anthropic, toplu telif davası kapsamında Harry Potter yayıncısı Bloomsburyye ilk ödemesini yaptı",
+   "ozet": "ABD'li teknoloji şirketi Anthropic, yapay zeka modeli Claude'u eğitmek amacıyla korsan kitapları izin almadan ve içerik sahiplerine ödeme yapmadan indirmesi nedeniyle açılan dava kapsamında Harry Potter'ın yayıncısı Bloomsbury'ye 9,3 milyon dolarlık ilk ödemesini yaptı.",
+   "link": "https://www.trthaber.com/haber/dunya/anthropic-toplu-telif-davasi-kapsaminda-harry-potter-yayincisi-bloomsburyye-ilk-odemesini-yapti-965720.html",
+   "zaman": "2026-12-07T15:10:00+03:00",
+   "kelimeler": [
+    "anthr",
+    "bloom",
+    "davas",
+    "harry",
+    "ilk",
+    "kapsa",
+    "odeme",
+    "potte",
+    "telif",
+    "toplu",
+    "yapti",
+    "yayin"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "e17821b56d85"
+  },
+  "17140500f490": {
+   "id": "17140500f490",
+   "kaynak": "AA",
+   "baslik": "WP: ABD yönetimi, başkentteki inşaat projeleri için TikTok'un ödediği tazminattan yararlanmayı planlıyor",
+   "ozet": "ABD'de Trump yönetiminin, \"çocukların çevrim içi gizliliğinin korunmasına\" yönelik TikTok davasından elde edilen tazminat gelirlerini, Washington'da inşası planlanan Zafer Takı'nın masraflarını karşılamak için kullanmayı planladığı öne sürüldü.",
+   "link": "https://www.aa.com.tr/tr/dunya/wp-abd-yonetimi-baskentteki-insaat-projeleri-icin-tiktokun-odedigi-tazminattan-yararlanmayi-planliyor/4150466",
+   "zaman": "2026-12-07T15:11:03+03:00",
+   "kelimeler": [
+    "abd",
+    "baske",
+    "insaa",
+    "odedi",
+    "planl",
+    "proje",
+    "tazmi",
+    "tikto",
+    "un",
+    "wp",
+    "yarar",
+    "yonet"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "74bdb47b8c57": {
+   "id": "74bdb47b8c57",
+   "kaynak": "AA",
+   "baslik": "Bakan Çiftçi'den mülki idare amirlerine karşılama ve uğurlama genelgesi",
+   "ozet": "İçişleri Bakanı Mustafa Çiftçi, mülki idare amirlerine gönderdiği genelgeyle göreve başlayış ve ayrılışlarında düzenlenecek programlarda gösterişli törenlerden ve kişisel tanıtım niteliğindeki uygulamalardan kaçınılmasını istedi.",
+   "link": "https://www.aa.com.tr/tr/gundem/bakan-ciftciden-mulki-idare-amirlerine-karsilama-ve-ugurlama-genelgesi/4150470",
+   "zaman": "2026-12-07T15:14:56+03:00",
+   "kelimeler": [
+    "amirl",
+    "bakan",
+    "ciftc",
+    "den",
+    "genel",
+    "idare",
+    "karsi",
+    "mulki",
+    "ugurl"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "afda75cb70b7"
+  },
+  "0933dea121f2": {
+   "id": "0933dea121f2",
+   "kaynak": "AA",
+   "baslik": "AA Finans Ödemeler Dengesi Beklenti Anketi sonuçlandı",
+   "ozet": "AA Finans Ödemeler Dengesi Beklenti Anketi'ne katılan ekonomistler, cari işlemler hesabının ekimde 1 milyar 167 milyon dolar fazla vereceği tahmininde bulundu.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/aa-finans-odemeler-dengesi-beklenti-anketi-sonuclandi/4150492",
+   "zaman": "2026-12-07T15:28:52+03:00",
+   "kelimeler": [
+    "aa",
+    "anket",
+    "bekle",
+    "denge",
+    "finan",
+    "odeme",
+    "sonuc"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "07.12 15:31:15  2 yeni haber",
   "07.12 15:19:06  Paylaşıldı (otomatik, 4 slaytlık karusel + Reels + Facebook_reels): AA · LASK-Fenerbahçe maçını Portekizli hakem Joao Pinheiro yönetecek",
   "07.12 15:16:08  4 yeni haber",
   "07.12 15:01:28  7 yeni haber",
@@ -25526,8 +25559,7 @@
   "05.12 10:01:18  3 yeni haber",
   "05.12 09:46:09  3 yeni haber",
   "05.12 09:31:12  1 yeni haber",
-  "05.12 09:15:57  2 yeni haber",
-  "05.12 08:46:03  1 yeni haber"
+  "05.12 09:15:57  2 yeni haber"
  ],
  "otomatik": false
 }
