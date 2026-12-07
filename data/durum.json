@@ -26031,7 +26031,10 @@
     "veril"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "ee62d548d794": {
    "id": "ee62d548d794",
@@ -26099,9 +26102,115 @@
    ],
    "durum": "yeni",
    "oncelikli": true
+  },
+  "4149bd3e0c8e": {
+   "id": "4149bd3e0c8e",
+   "kaynak": "TRT Haber",
+   "baslik": "Bakan Çiftçi eğitime ara verilen il ve ilçeleri açıkladı",
+   "ozet": "İçişleri Bakanı Mustafa Çiftçi, olumsuz hava koşulları nedeniyle 11 ilin tamamında, 19 ilin çeşitli ilçelerinde eğitime 1 gün ara verildiğini belirtti.",
+   "link": "https://www.trthaber.com/haber/gundem/bakan-ciftci-egitime-ara-verilen-il-ve-ilceleri-acikladi-965652.html",
+   "zaman": "2026-12-07T03:52:00+03:00",
+   "kelimeler": [
+    "ara",
+    "bakan",
+    "ciftc",
+    "egiti",
+    "il",
+    "ilcel",
+    "veril"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "a7ca55417117"
+  },
+  "349585eb778e": {
+   "id": "349585eb778e",
+   "kaynak": "TRT Haber",
+   "baslik": "İstanbul'un bazı ilçelerinde eğitime ara verildi",
+   "ozet": "İstanbul Valisi Davut Gül, olumsuz hava koşulları nedeniyle Çatalca ve Silivri'de eğitim ve öğretime 1 gün ara verildiğini duyurdu",
+   "link": "https://www.trthaber.com/haber/turkiye/istanbulun-bazi-ilcelerinde-egitime-ara-verildi-965653.html",
+   "zaman": "2026-12-07T03:57:00+03:00",
+   "kelimeler": [
+    "ara",
+    "bazi",
+    "egiti",
+    "ilcel",
+    "istan",
+    "un",
+    "veril"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "9c18eb2ea6a0": {
+   "id": "9c18eb2ea6a0",
+   "kaynak": "AA",
+   "baslik": "KKTC'de genel seçimin resmi olmayan sonuçlarına göre CTP birinci parti oldu",
+   "ozet": "Kuzey Kıbrıs Türk Cumhuriyeti'nde (KKTC) pazar günü yapılan genel seçimlerde ülke genelinde kurulan 998 sandıkta sayım işlemi tamamlandı, gayriresmi ilk sonuçlara göre Cumhuriyetçi Türk Partisi (CTP) yüzde 40,18 oy oranı ile birinci parti oldu.",
+   "link": "https://www.aa.com.tr/tr/dunya/kktcde-genel-secimin-resmi-olmayan-sonuclarina-gore-ctp-birinci-parti-oldu/4149975",
+   "zaman": "2026-12-07T03:59:25+03:00",
+   "kelimeler": [
+    "birin",
+    "ctp",
+    "genel",
+    "gore",
+    "kktc",
+    "olmay",
+    "parti",
+    "resmi",
+    "secim",
+    "sonuc"
+   ],
+   "durum": "yeni",
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
+  },
+  "4db557ee80c6": {
+   "id": "4db557ee80c6",
+   "kaynak": "AA",
+   "baslik": "Sarıyer'de kuru yük gemisi karaya oturdu",
+   "ozet": "Sarıyer Kilyos açıklarında olumsuz hava koşulları nedeniyle sürüklenen Komorlar bayraklı kuru yük gemisi karaya oturdu.",
+   "link": "https://www.aa.com.tr/tr/gundem/sariyerde-kuru-yuk-gemisi-karaya-oturdu/4149976",
+   "zaman": "2026-12-07T04:02:44+03:00",
+   "kelimeler": [
+    "gemis",
+    "karay",
+    "kuru",
+    "oturd",
+    "sariy",
+    "yuk"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "1f4722d0d2fb": {
+   "id": "1f4722d0d2fb",
+   "kaynak": "TRT Haber",
+   "baslik": "KKTC'de genel seçimin resmi olmayan sonuçlarına göre CTP birinci parti oldu",
+   "ozet": "Kuzey Kıbrıs Türk Cumhuriyeti'nde KKTC pazar günü yapılan genel seçimlerde ülke genelinde kurulan 998 sandıkta sayım işlemi tamamlandı, gayriresmi ilk sonuçlara göre Cumhuriyetçi Türk Partisi CTP yüzde 40,18 oy oranı ile birinci parti oldu.",
+   "link": "https://www.trthaber.com/haber/dunya/kktcde-genel-secimin-resmi-olmayan-sonuclarina-gore-ctp-birinci-parti-oldu-965654.html",
+   "zaman": "2026-12-07T04:03:00+03:00",
+   "kelimeler": [
+    "birin",
+    "ctp",
+    "genel",
+    "gore",
+    "kktc",
+    "olmay",
+    "parti",
+    "resmi",
+    "secim",
+    "sonuc"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "9c18eb2ea6a0"
   }
  },
  "kayit": [
+  "07.12 04:15:55  3 yeni haber",
   "07.12 04:01:19  1 yeni haber",
   "07.12 03:45:53  3 yeni haber",
   "07.12 03:16:08  1 yeni haber",
@@ -26300,8 +26409,7 @@
   "04.12 21:46:42  2 yeni haber",
   "04.12 21:31:23  5 yeni haber",
   "04.12 21:16:07  3 yeni haber",
-  "04.12 21:01:27  5 yeni haber",
-  "04.12 20:46:06  6 yeni haber"
+  "04.12 21:01:27  5 yeni haber"
  ],
  "otomatik": false
 }
