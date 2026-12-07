@@ -1,61 +1,5 @@
 {
  "haberler": {
-  "49247666f8f2": {
-   "id": "49247666f8f2",
-   "kaynak": "TRT Haber",
-   "baslik": "Bakan Memişoğlu: Son bir yılda 11 yeni uygulama merkezini sağlık sistemimize kazandırdık",
-   "ozet": "Sağlık Bakanı Kemal Memişoğlu, \"Son bir yılda 11 yeni uygulama merkezi ve 57 yeni uygulama ünitesini sağlık sistemimize kazandırdık. Bugün ülkemizde 95 GETAT uygulama merkezi ve 2 bin 200'ü aşkın uygulama ünitesi bulunuyor\" dedi.",
-   "link": "https://www.trthaber.com/haber/gundem/bakan-memisoglu-son-bir-yilda-11-yeni-uygulama-merkezini-saglik-sistemimize-kazandirdik-965496.html",
-   "zaman": "2026-12-04T23:02:00+03:00",
-   "kelimeler": [
-    "11",
-    "bakan",
-    "kazan",
-    "memis",
-    "merke",
-    "sagli",
-    "siste",
-    "uygul",
-    "yeni",
-    "yilda"
-   ],
-   "durum": "paylasildi",
-   "oncelikli": true,
-   "paylasildi": "2026-12-05T00:03:14.424053+03:00",
-   "ig_id": "18443125255182797",
-   "reels_id": "18649801804052774",
-   "story_id": null,
-   "yorum_id": null,
-   "fb_id": null,
-   "fb_reels_id": "1497026362337505",
-   "slayt": 6,
-   "kanca": "11 YENİ UYGULAMA MERKEZİ"
-  },
-  "9f384c69ce36": {
-   "id": "9f384c69ce36",
-   "kaynak": "TRT Haber",
-   "baslik": "İran: Hürmüz Boğazı'nın doğusunda petrol transferi yapan tankerde patlama meydana geldi",
-   "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazının doğusunda ham petrol transferi sırasında bir petrol tankerinde patlama yaşandığını bildirdi.",
-   "link": "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinin-dogusunda-petrol-transferi-yapan-tankerde-patlama-meydana-geldi-965497.html",
-   "zaman": "2026-12-04T23:13:00+03:00",
-   "kelimeler": [
-    "bogaz",
-    "dogus",
-    "geldi",
-    "hurmu",
-    "iran",
-    "meyda",
-    "nin",
-    "patla",
-    "petro",
-    "tanke",
-    "trans",
-    "yapan"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "13f397e9841a"
-  },
   "2390ec4bcc46": {
    "id": "2390ec4bcc46",
    "kaynak": "TRT Haber",
@@ -24909,7 +24853,10 @@
     "zeka"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "AA"
+   ]
   },
   "1f456f694383": {
    "id": "1f456f694383",
@@ -24972,9 +24919,75 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "9f174fe03db4": {
+   "id": "9f174fe03db4",
+   "kaynak": "AA",
+   "baslik": "NATO Genel Sekreteri Rutte: Yapay zeka ittifakın şifreleme sistemlerini beklenenden daha erken kırabilir",
+   "ozet": "NATO Genel Sekreteri Mark Rutte, yapay zekadaki hızlı gelişmelerin ittifakın askeri iletişim ve istihbarat bilgilerinin korunmasında kullanılan şifreleme sistemlerini beklenenden erken kırabileceği uyarısını \"son derece ciddiye aldıklarını\" bildirdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/nato-genel-sekreteri-rutte-yapay-zeka-ittifakin-sifreleme-sistemlerini-beklenenden-daha-erken-kirabilir/4151093",
+   "zaman": "2026-12-07T22:53:37+03:00",
+   "kelimeler": [
+    "bekle",
+    "erken",
+    "genel",
+    "ittif",
+    "kirab",
+    "nato",
+    "rutte",
+    "sekre",
+    "sifre",
+    "siste",
+    "yapay",
+    "zeka"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "7d8fff969f86"
+  },
+  "f6090ae5c33c": {
+   "id": "f6090ae5c33c",
+   "kaynak": "AA",
+   "baslik": "Galatasaray Teknik Direktörü Okan Buruk: Zor bir atmosfer olacak",
+   "ozet": "UEFA Şampiyonlar Ligi'nin altıncı haftasında yarın Yunanistan ekibi AEK'e konuk olacak Galatasaray'da teknik direktör Okan Buruk, kendilerini zor bir atmosferin beklediğini söyledi.",
+   "link": "https://www.aa.com.tr/tr/spor/galatasaray-teknik-direktoru-okan-buruk-zor-bir-atmosfer-olacak/4151106",
+   "zaman": "2026-12-07T23:03:17+03:00",
+   "kelimeler": [
+    "atmos",
+    "buruk",
+    "direk",
+    "galat",
+    "okan",
+    "olaca",
+    "tekni",
+    "zor"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
+  },
+  "84a7ec341bbb": {
+   "id": "84a7ec341bbb",
+   "kaynak": "AA",
+   "baslik": "Kayseri'de mobilya imalathanesinde çıkan yangına müdahale ediliyor",
+   "ozet": "Kayseri Organize Sanayi Bölgesi'nde faaliyet gösteren mobilya imalathanesinde çıkan yangına ekipler müdahale ediyor.",
+   "link": "https://www.aa.com.tr/tr/gundem/kayseride-mobilya-imalathanesinde-cikan-yangina-mudahale-ediliyor/4151112",
+   "zaman": "2026-12-07T23:06:27+03:00",
+   "kelimeler": [
+    "cikan",
+    "edili",
+    "imala",
+    "kayse",
+    "mobil",
+    "mudah",
+    "yangi"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "b141c19d957b"
   }
  },
  "kayit": [
+  "07.12 23:16:10  1 yeni haber",
   "07.12 23:01:14  4 yeni haber",
   "07.12 22:45:59  3 yeni haber",
   "07.12 22:34:45  5 yeni haber",
@@ -25173,8 +25186,7 @@
   "05.12 17:01:26  3 yeni haber",
   "05.12 16:46:00  5 yeni haber",
   "05.12 16:31:52  4 yeni haber",
-  "05.12 16:18:18  Paylaşıldı (otomatik, 4 slaytlık karusel + Story + Facebook): XHABER · ABD'li oyuncu Jennifer Lawrence :",
-  "05.12 16:15:50  1 yeni haber"
+  "05.12 16:18:18  Paylaşıldı (otomatik, 4 slaytlık karusel + Story + Facebook): XHABER · ABD'li oyuncu Jennifer Lawrence :"
  ],
  "otomatik": false
 }
