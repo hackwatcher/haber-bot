@@ -1,72 +1,5 @@
 {
  "haberler": {
-  "2390ec4bcc46": {
-   "id": "2390ec4bcc46",
-   "kaynak": "TRT Haber",
-   "baslik": "Cevdet Yılmaz: Hürmüz ve Babulmendeb boğazlarında serbest geçişlerin yeniden sağlanması önemli",
-   "ozet": "Cumhurbaşkanı Yardımcısı Cevdet Yılmaz, Körfez bölgesinin güvenlik sorunlarının kapsayıcı bir güvenlik mimarisinin geliştirilmesini gerekli kıldığını belirterek, \"Uluslararası hukuk temelinde Hürmüz ve Babulmendeb boğazlarında güvenli, kesintisiz ve serbest geçişlerin yeniden…",
-   "link": "https://www.trthaber.com/haber/gundem/cevdet-yilmaz-hurmuz-ve-babulmendeb-bogazlarinda-serbest-gecislerin-yeniden-saglanmasi-onemli-965499.html",
-   "zaman": "2026-12-04T23:17:00+03:00",
-   "kelimeler": [
-    "babul",
-    "bogaz",
-    "cevde",
-    "gecis",
-    "hurmu",
-    "oneml",
-    "sagla",
-    "serbe",
-    "yenid",
-    "yilma"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "1ce33654550e"
-  },
-  "ad168639fb0e": {
-   "id": "ad168639fb0e",
-   "kaynak": "AA",
-   "baslik": "Fransa, Rusya'nın Paris maslahatgüzarını Dışişleri Bakanlığına çağırdı",
-   "ozet": "Fransa, İngiliz ve Fransız liderleri arasında yapıldığı öne sürülen telefon görüşmesine ilişkin Rusya'nın Paris maslahatgüzarını dışişleri bakanlığına çağırdı.",
-   "link": "https://www.aa.com.tr/tr/dunya/fransa-rusyanin-paris-maslahatguzarini-disisleri-bakanligina-cagirdi/4148411",
-   "zaman": "2026-12-04T23:22:12+03:00",
-   "kelimeler": [
-    "bakan",
-    "cagir",
-    "disis",
-    "frans",
-    "masla",
-    "nin",
-    "paris",
-    "rusya"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "30a7608450e3"
-  },
-  "f1f0fc7e5a78": {
-   "id": "f1f0fc7e5a78",
-   "kaynak": "TRT Haber",
-   "baslik": "Rusya: ABD'nin uzay alanındaki yıkıcı adımları dünyayı tehlikeli noktaya sürüklüyor",
-   "ozet": "Rusya Dışişleri Bakanlığı Sözcüsü Mariya Zaharova, ABD'nin uzay alanında yıkıcı adımlar attığını ve bunların dünyayı tehlikeli noktaya sürüklediğini belirtti.",
-   "link": "https://www.trthaber.com/haber/dunya/rusya-abdnin-uzay-alanindaki-yikici-adimlari-dunyayi-tehlikeli-noktaya-surukluyor-965498.html",
-   "zaman": "2026-12-04T23:27:00+03:00",
-   "kelimeler": [
-    "abd",
-    "adiml",
-    "alani",
-    "dunya",
-    "nin",
-    "nokta",
-    "rusya",
-    "suruk",
-    "tehli",
-    "uzay",
-    "yikic"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "6c70a797034c": {
    "id": "6c70a797034c",
    "kaynak": "BBC Türkçe",
@@ -15083,7 +15016,10 @@
     "kurdu"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "AA"
+   ]
   },
   "39478d8de7c3": {
    "id": "39478d8de7c3",
@@ -24984,9 +24920,71 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "b141c19d957b"
+  },
+  "36699431c389": {
+   "id": "36699431c389",
+   "kaynak": "Hürriyet",
+   "baslik": "Bartın'da maden ocağında patlama! İçişleri Bakanı Çiftçi: Madenciler kurtarıldı",
+   "ozet": "Bartın'da Hema'ya ait maden ocağında patlama meydana geldi. İçişleri Bakanı Mustafa Çiftçi yaptığı açıklamada, \"Bartın'ımızın Amasra ilçesinde özel bir kömür madeni işletmesinde meydana gelen kazanın ardından, yer altında mahsur kalan 46 madencimize çok şükür ulaşılmış ve…",
+   "link": "https://www.hurriyet.com.tr/gundem/son-dakika-bartinda-maden-ocaginda-patlama-icisleri-bakani-ciftci-madenciler-kurtarildi-43405392",
+   "zaman": "2026-12-07T19:57:00+03:00",
+   "kelimeler": [
+    "bakan",
+    "barti",
+    "ciftc",
+    "icisl",
+    "kurta",
+    "maden",
+    "ocagi",
+    "patla"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
+  },
+  "cb493465c345": {
+   "id": "cb493465c345",
+   "kaynak": "AA",
+   "baslik": "Netanyahu'dan Eisenkot'un partisindeki milletvekillerine hükümete güvenoyu vermeyin çağrısı",
+   "ozet": "Geçici İsrail Başbakanı Binyamin Netanyahu, yeni koalisyon hükümetini kurduğunu açıklayan Gadi Eisenkot'un Yashar Partisi'ndeki milletvekillerine hükümete güvenoyu vermeme çağrısında bulundu.",
+   "link": "https://www.aa.com.tr/tr/dunya/netanyahudan-eisenkotun-partisindeki-milletvekillerine-hukumete-guvenoyu-vermeyin-cagrisi/4151065",
+   "zaman": "2026-12-07T22:31:03+03:00",
+   "kelimeler": [
+    "cagri",
+    "dan",
+    "eisen",
+    "guven",
+    "hukum",
+    "mille",
+    "netan",
+    "parti",
+    "un",
+    "verme"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "abde9b564fae"
+  },
+  "95e17d8778ba": {
+   "id": "95e17d8778ba",
+   "kaynak": "TRT Haber",
+   "baslik": "Kara para aklama soruşturmasında 4 zanlı tutuklandı",
+   "ozet": "Mustafa Sarıgül ailesine yönelik başlatılan kara para aklama soruşturması sürüyor. Adliyeye sevk edilen 9 şüpheliden 4'ü tutuklandı.",
+   "link": "https://www.trthaber.com/haber/turkiye/kara-para-aklama-sorusturmasinda-4-zanli-tutuklandi-965749.html",
+   "zaman": "2026-12-07T23:10:00+03:00",
+   "kelimeler": [
+    "aklam",
+    "kara",
+    "para",
+    "sorus",
+    "tutuk",
+    "zanli"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
   }
  },
  "kayit": [
+  "07.12 23:33:49  2 yeni haber",
   "07.12 23:16:10  1 yeni haber",
   "07.12 23:01:14  4 yeni haber",
   "07.12 22:45:59  3 yeni haber",
@@ -25185,8 +25183,7 @@
   "05.12 17:15:55  2 yeni haber",
   "05.12 17:01:26  3 yeni haber",
   "05.12 16:46:00  5 yeni haber",
-  "05.12 16:31:52  4 yeni haber",
-  "05.12 16:18:18  Paylaşıldı (otomatik, 4 slaytlık karusel + Story + Facebook): XHABER · ABD'li oyuncu Jennifer Lawrence :"
+  "05.12 16:31:52  4 yeni haber"
  ],
  "otomatik": false
 }
