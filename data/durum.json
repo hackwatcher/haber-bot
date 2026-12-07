@@ -15702,7 +15702,8 @@
    "durum": "yeni",
    "oncelikli": false,
    "diger_kaynaklar": [
-    "TRT Haber"
+    "TRT Haber",
+    "BBC Türkçe"
    ]
   },
   "ee62d548d794": {
@@ -24981,9 +24982,78 @@
    ],
    "durum": "yeni",
    "oncelikli": true
+  },
+  "cf31cc06d299": {
+   "id": "cf31cc06d299",
+   "kaynak": "AA",
+   "baslik": "Cumhurbaşkanı Erdoğan, KKTC'deki seçim sonuçları dolayısıyla CTP Genel Başkanı İncirli'yi kutladı",
+   "ozet": "",
+   "link": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-kktcdeki-secim-sonuclari-dolayisiyla-ctp-genel-baskani-incirliyi-kutladi/4151146",
+   "zaman": "2026-12-07T23:34:39+03:00",
+   "kelimeler": [
+    "baska",
+    "ctp",
+    "cumhu",
+    "deki",
+    "dolay",
+    "erdog",
+    "genel",
+    "incir",
+    "kktc",
+    "kutla",
+    "secim",
+    "sonuc",
+    "yi"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "9a3fd73ed75b": {
+   "id": "9a3fd73ed75b",
+   "kaynak": "BBC Türkçe",
+   "baslik": "Kar yağışı nedeniyle bazı il ve ilçelerde eğitime ara verildi",
+   "ozet": "Türkiye genelinde etkisini sürdüren kar yağışı ve don koşulları nedeniyle 11 ilde ve çok sayıda ilçede eğitime ara verildi.",
+   "link": "https://www.bbc.com/turkce/articles/cqwy03d6n56yo",
+   "zaman": "2026-12-07T23:35:02+03:00",
+   "kelimeler": [
+    "ara",
+    "bazi",
+    "egiti",
+    "il",
+    "ilcel",
+    "kar",
+    "neden",
+    "veril",
+    "yagis"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "a7ca55417117"
+  },
+  "fd93de124c2b": {
+   "id": "fd93de124c2b",
+   "kaynak": "BBC Türkçe",
+   "baslik": "Eisenkot'un 'kumarı' İsrail'in yeni başbakanı olmasını sağlayabilir mi?",
+   "ozet": "Eisenkot'un, Arap partilerinin desteklediği bir azınlık hükümetiyle İsrail'in en uzun süre görev yapan başbakanına meydan okuma kararı da oldukça cesur bir hamle olarak görülüyor. Bir İsrailli gazeteci bunun \"olağanüstü bir siyasi kumar\" olduğunu söyledi.",
+   "link": "https://www.bbc.com/turkce/articles/c3vg2ljez1l4o",
+   "zaman": "2026-12-07T23:36:58+03:00",
+   "kelimeler": [
+    "basba",
+    "eisen",
+    "in",
+    "israi",
+    "kumar",
+    "olmas",
+    "sagla",
+    "un",
+    "yeni"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "07.12 23:45:53  2 yeni haber",
   "07.12 23:33:49  2 yeni haber",
   "07.12 23:16:10  1 yeni haber",
   "07.12 23:01:14  4 yeni haber",
@@ -25182,8 +25252,7 @@
   "05.12 17:31:11  4 yeni haber",
   "05.12 17:15:55  2 yeni haber",
   "05.12 17:01:26  3 yeni haber",
-  "05.12 16:46:00  5 yeni haber",
-  "05.12 16:31:52  4 yeni haber"
+  "05.12 16:46:00  5 yeni haber"
  ],
  "otomatik": false
 }
