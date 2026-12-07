@@ -1,27 +1,5 @@
 {
  "haberler": {
-  "c1305c43b2b6": {
-   "id": "c1305c43b2b6",
-   "kaynak": "AA",
-   "baslik": "Haiti'de güvenlik güçleri, 2 yıldır çetelerin kontrolündeki Ulusal Cezaevini geri aldı",
-   "ozet": "Haiti Silahlı Kuvvetleri (FAd'H), düzenlenen operasyonla, yaklaşık iki yıldır çetelerin kontrolünde bulunan başkent Port-au-Prince'teki ülkenin en büyük cezaevi olan Ulusal Cezaevi'nin kontrolünü yeniden ele geçirdiklerini duyurdu.",
-   "link": "https://www.aa.com.tr/tr/dunya/haitide-guvenlik-gucleri-2-yildir-cetelerin-kontrolundeki-ulusal-cezaevini-geri-aldi/4147324",
-   "zaman": "2026-12-04T03:11:13+03:00",
-   "kelimeler": [
-    "aldi",
-    "cetel",
-    "cezae",
-    "geri",
-    "gucle",
-    "guven",
-    "haiti",
-    "kontr",
-    "ulusa",
-    "yildi"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "9dc08065be72": {
    "id": "9dc08065be72",
    "kaynak": "BBC Türkçe",
@@ -23720,7 +23698,8 @@
     "verst"
    ],
    "durum": "yeni",
-   "oncelikli": true
+   "oncelikli": true,
+   "diger_kaynaklar": []
   },
   "fc1ce95dc053": {
    "id": "fc1ce95dc053",
@@ -26056,9 +26035,55 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "3a8d815fb025": {
+   "id": "3a8d815fb025",
+   "kaynak": "AA",
+   "baslik": "Abu Dabi Grand Prix'si, 2040'a kadar Formula 1'de",
+   "ozet": "Abu Dabi Grand Prix'si, Formula 1 Dünya Şampiyonası'nda 2040'a kadar yer almaya devam edecek.",
+   "link": "https://www.aa.com.tr/tr/spor/abu-dabi-grand-prixsi-2040a-kadar-formula-1de/4149969",
+   "zaman": "2026-12-07T02:53:52+03:00",
+   "kelimeler": [
+    "2040",
+    "abu",
+    "dabi",
+    "formu",
+    "grand",
+    "prix",
+    "si"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "96425f57d505"
+  },
+  "1d7cdf7baf91": {
+   "id": "1d7cdf7baf91",
+   "kaynak": "AA",
+   "baslik": "11 ilde olumsuz hava koşulları nedeniyle 7 Aralık Pazartesi günü eğitim öğretime ara verildi",
+   "ozet": "İçişleri Bakanı Mustafa Çiftçi, olumsuz hava koşulları nedeniyle Bayburt, Düzce, Erzurum, Gümüşhane, Karaman, Kırşehir, Kocaeli, Malatya, Nevşehir, Niğde ve Sivas'ta 7 Aralık Pazartesi günü eğitim öğretime ara verildiğini bildirdi.",
+   "link": "https://www.aa.com.tr/tr/gundem/11-ilde-olumsuz-hava-kosullari-nedeniyle-7-aralik-pazartesi-gunu-egitim-ogretime-ara-verildi/4149971",
+   "zaman": "2026-12-07T02:57:26+03:00",
+   "kelimeler": [
+    "11",
+    "ara",
+    "arali",
+    "egiti",
+    "gunu",
+    "hava",
+    "ilde",
+    "kosul",
+    "neden",
+    "ogret",
+    "olums",
+    "pazar",
+    "veril"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "07.12 03:16:08  1 yeni haber",
   "07.12 02:46:02  1 yeni haber",
   "07.12 01:32:03  Paylaşıldı (otomatik, tek kart + Story + Facebook): XHABER · KKTC'de genel seçimleri Cumhuriyetçi Türk Partisi (CTP) ilk sırada tam",
   "07.12 01:31:04  1 yeni haber",
@@ -26257,8 +26282,7 @@
   "04.12 21:01:27  5 yeni haber",
   "04.12 20:46:06  6 yeni haber",
   "04.12 20:31:12  2 yeni haber",
-  "04.12 20:16:12  2 yeni haber",
-  "04.12 20:01:25  2 yeni haber"
+  "04.12 20:16:12  2 yeni haber"
  ],
  "otomatik": false
 }
