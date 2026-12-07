@@ -1,111 +1,5 @@
 {
  "haberler": {
-  "fd651465f37f": {
-   "id": "fd651465f37f",
-   "kaynak": "NTV",
-   "baslik": "Karadeniz'de SİPER 1-D testi: Hedef uçak başarıyla vuruldu",
-   "ozet": "SİPER 1-D güdümlü mermisinin test ve kalifikasyon atışı başarıyla gerçekleştirildi. Atış sırasında hedef uçak, başarıyla vuruldu.",
-   "link": "https://www.ntv.com.tr/turkiye/karadenizde-siper-1-d-testi-hedef-ucak-basariyla-vuruldu-1753901",
-   "zaman": "2026-12-04T12:37:41+03:00",
-   "kelimeler": [
-    "basar",
-    "hedef",
-    "karad",
-    "siper",
-    "testi",
-    "ucak",
-    "vurul"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "c370e487227a": {
-   "id": "c370e487227a",
-   "kaynak": "Hürriyet",
-   "baslik": "Tunceli'de korkunç olay! Kayıp Mert Demir metruk binada ölü bulundu",
-   "ozet": "Tunceli'de kayıp olarak aranan 21 yaşındaki Mert Demir metruk bir binada ölü bulundu.",
-   "link": "https://www.hurriyet.com.tr/gundem/tuncelide-korkunc-olay-kayip-mert-demir-metruk-binada-olu-bulundu-43401288",
-   "zaman": "2026-12-04T12:35:27+03:00",
-   "kelimeler": [
-    "binad",
-    "bulun",
-    "demir",
-    "kayip",
-    "korku",
-    "mert",
-    "metru",
-    "olay",
-    "olu",
-    "tunce"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "f15abc420729": {
-   "id": "f15abc420729",
-   "kaynak": "Hürriyet",
-   "baslik": "Bakan Çiftçi Diyarbakır'da 115 kaymakama seslendi: 3T anlayışı ve mahremiyet uyarısı",
-   "ozet": "‘Kaymakamlar Hizmet İçi Eğitim Semineri’nde konuşan İçişleri Bakanı Mustafa Çiftçi, terörün doğrudan ve dolaylı maliyetinin 2 trilyon doları aştığını vurgulayarak silah bırakma ve örgütsel tasfiyeye dair taahhütlerin sahada izleneceğini belirtti.",
-   "link": "https://www.hurriyet.com.tr/gundem/bakan-ciftci-diyarbakirda-115-kaymakama-seslendi-3t-anlayisi-ve-mahremiyet-uyarisi-43401290",
-   "zaman": "2026-12-04T12:36:44+03:00",
-   "kelimeler": [
-    "115",
-    "3t",
-    "anlay",
-    "bakan",
-    "ciftc",
-    "diyar",
-    "kayma",
-    "mahre",
-    "sesle",
-    "uyari"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "0f58b8f6fe8e": {
-   "id": "0f58b8f6fe8e",
-   "kaynak": "Hürriyet",
-   "baslik": "Güngören'de vinç parka devrildi! Araçlar zarar gördü",
-   "ozet": "İstanbul'da Güngören Ali Rıza Gürcan Caddesi'nde bulunan bir vinç henüz belirlenemeyen nedenle devrildi. Büyük gürültüyle devrilen vinçin bir kısmı çocuk parkına bir kısmı ise caddede park halinde bulunan araçların üzerine düştü.",
-   "link": "https://www.hurriyet.com.tr/gundem/gungorende-vinc-parka-devrildi-araclar-zarar-gordu-43401296",
-   "zaman": "2026-12-04T12:42:00+03:00",
-   "kelimeler": [
-    "aracl",
-    "devri",
-    "gordu",
-    "gungo",
-    "parka",
-    "vinc",
-    "zarar"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "TRT Haber"
-   ]
-  },
-  "ac03fed1c2dd": {
-   "id": "ac03fed1c2dd",
-   "kaynak": "Hürriyet",
-   "baslik": "Başak Gürkan Arslan davasında karar: Kayınpedere indirimsiz ağırlaştırılmış müebbet",
-   "ozet": "Ankara’da gelini Başak Gürkan Arslan’ı (46) 5 yaşındaki kızının gözü önünde bıçaklayarak öldüren Kudret Arslan (63), haksız tahrik ve takdiri indirim uygulanmaksızın ağırlaştırılmış müebbet hapis cezasına çarptırıldı.",
-   "link": "https://www.hurriyet.com.tr/gundem/basak-gurkan-arslan-davasinda-karar-kayinpedere-indirimsiz-agirlastirilmis-muebbet-43401306",
-   "zaman": "2026-12-04T12:44:27+03:00",
-   "kelimeler": [
-    "agirl",
-    "arsla",
-    "basak",
-    "davas",
-    "gurka",
-    "indir",
-    "karar",
-    "kayin",
-    "muebb"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "23210889a214": {
    "id": "23210889a214",
    "kaynak": "Hürriyet",
@@ -25046,7 +24940,10 @@
     "yunan"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "1e237eef1284": {
    "id": "1e237eef1284",
@@ -25116,9 +25013,165 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "3857109e54c2"
+  },
+  "f3ae93e5bcb4": {
+   "id": "f3ae93e5bcb4",
+   "kaynak": "TRT Haber",
+   "baslik": "Kilyos'ta karaya oturan gemideki mürettebatın tamamı kurtarıldı",
+   "ozet": "Sarıyer Kilyos açıklarında olumsuz hava koşulları nedeniyle karaya oturan 115 metre uzunluğundaki Komorlar bayraklı kuru yük gemisinin 15 kişilik ekibi kurtarmak için süren çalışmalar sonucunda mürettebatın tamamı tahliye edildi.",
+   "link": "https://www.trthaber.com/haber/turkiye/kilyosta-karaya-oturan-gemideki-murettebatin-tamami-kurtarildi-965673.html",
+   "zaman": "2026-12-07T09:48:00+03:00",
+   "kelimeler": [
+    "gemid",
+    "karay",
+    "kilyo",
+    "kurta",
+    "muret",
+    "otura",
+    "ta",
+    "tamam"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "ee283581bbeb": {
+   "id": "ee283581bbeb",
+   "kaynak": "AA",
+   "baslik": "Halep'te yaşayan Hristiyanlar, devrik Esed rejimi sonrasında korkusuzca konuşabildikleri yeni dönemden umutlu",
+   "ozet": "Suriye'nin Halep ilinde yaşayan Hristiyanlar, devrik Beşşar Esed rejiminin yıkılmasının ardından düşüncelerini korkusuzca dile getirebildikleri ve toplumsal hayata katılabildikleri yeni sürece umutla baktıklarını anlattı.",
+   "link": "https://www.aa.com.tr/tr/dunya/halepte-yasayan-hristiyanlar-devrik-esed-rejimi-sonrasinda-korkusuzca-konusabildikleri-yeni-donemden-umutlu/4150230",
+   "zaman": "2026-12-07T12:09:01+03:00",
+   "kelimeler": [
+    "devri",
+    "donem",
+    "esed",
+    "halep",
+    "hrist",
+    "konus",
+    "korku",
+    "rejim",
+    "sonra",
+    "te",
+    "umutl",
+    "yasay",
+    "yeni"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "10cabc2bf965": {
+   "id": "10cabc2bf965",
+   "kaynak": "TRT Haber",
+   "baslik": "ASELSAN, 100 ülkede Türk mühendisliğinin imzasını taşıyor",
+   "ozet": "ASELSAN'ın ürün ve sistemlerini ihraç ettiği ülke sayısı 100'e yükseldi. Şirket, yüksek teknolojiye dayalı ürünleriyle küresel pazardaki varlığını genişletirken bazı ileri teknoloji sistemlerinde kilogram başına ihracat değeri 2 bin doları aştı.",
+   "link": "https://www.trthaber.com/haber/ekonomi/aselsan-100-ulkede-turk-muhendisliginin-imzasini-tasiyor-965700.html",
+   "zaman": "2026-12-07T12:28:00+03:00",
+   "kelimeler": [
+    "100",
+    "asels",
+    "imzas",
+    "muhen",
+    "tasiy",
+    "turk",
+    "ulked"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "96c93fce2087": {
+   "id": "96c93fce2087",
+   "kaynak": "TRT Haber",
+   "baslik": "İsrail Savunma Bakanı, Eisenkot'un İran'a olası saldırıları önlemek için yeni hükümeti duyurduğunu öne sürdü",
+   "ozet": "İsrail Savunma Bakanı Yisrael Katz, \"Değişim Bloku\" lideri Gadi Eisenkot'un, ABD ve İsrail'in İran'a yönelik olası ortak saldırılarını önlemek için koalisyon hükümeti kurduğunu \"aceleyle\" duyurduğunu iddia etti.",
+   "link": "https://www.trthaber.com/haber/dunya/israil-savunma-bakani-eisenkotun-irana-olasi-saldirilari-onlemek-icin-yeni-hukumeti-duyurdugunu-one-surdu-965702.html",
+   "zaman": "2026-12-07T12:36:00+03:00",
+   "kelimeler": [
+    "bakan",
+    "duyur",
+    "eisen",
+    "hukum",
+    "iran",
+    "israi",
+    "olasi",
+    "one",
+    "onlem",
+    "saldi",
+    "savun",
+    "surdu",
+    "un",
+    "yeni"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "5dd15e61beb1": {
+   "id": "5dd15e61beb1",
+   "kaynak": "TRT Haber",
+   "baslik": "Yunanistan'da siber saldırı nedeniyle vatandaşlara şifre değiştirme tavsiyesi",
+   "ozet": "Enformasyon Sistemleri Genel Sekreterliğinin geçen hafta siber saldırıya uğradığı Yunanistan'da dijital vatandaşlık hizmetlerinin verildiği platforma girişte kullanılan şifrelerin sık sık değiştirilmesi tavsiye edildi.",
+   "link": "https://www.trthaber.com/haber/dunya/yunanistanda-siber-saldiri-nedeniyle-vatandaslara-sifre-degistirme-tavsiyesi-965701.html",
+   "zaman": "2026-12-07T12:36:00+03:00",
+   "kelimeler": [
+    "degis",
+    "neden",
+    "saldi",
+    "siber",
+    "sifre",
+    "tavsi",
+    "vatan",
+    "yunan"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "dcd00a6fa229"
+  },
+  "44b419077fa7": {
+   "id": "44b419077fa7",
+   "kaynak": "AA",
+   "baslik": "Araç kiralamalarına yönelik kapsamlı düzenlemeler 1 Ocak 2027'de yürürlüğe girecek",
+   "ozet": "Ticaret Bakanlığı, 1 Ocak 2027'de yürürlüğe girecek yeni yönetmelikle taşıt kiralama sektöründe hizmet kalitesini artırmayı, tüketici haklarını güçlendirmeyi, kayıt dışılığı ve haksız rekabeti önlemeyi hedeflediğini bildirdi.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/arac-kiralamalarina-yonelik-kapsamli-duzenlemeler-1-ocak-2027de-yururluge-girecek/4150269",
+   "zaman": "2026-12-07T12:37:02+03:00",
+   "kelimeler": [
+    "2027",
+    "arac",
+    "duzen",
+    "girec",
+    "kapsa",
+    "kiral",
+    "ocak",
+    "yonel",
+    "yurur"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "46963ee651cf": {
+   "id": "46963ee651cf",
+   "kaynak": "AA",
+   "baslik": "Hazreti Mevlana'nın 753. Vuslat Yıl Dönümü Uluslararası Anma Törenleri başladı",
+   "ozet": "Hazreti Mevlana'nın 753. Vuslat Yıl Dönümü Uluslararası Anma Törenleri kapsamında \"İnsan Vakti\" yürüyüşü gerçekleştirildi.",
+   "link": "https://www.aa.com.tr/tr/kultur/hazreti-mevlananin-753-vuslat-yil-donumu-uluslararasi-anma-torenleri-basladi/4150274",
+   "zaman": "2026-12-07T12:40:19+03:00",
+   "kelimeler": [
+    "753",
+    "anma",
+    "basla",
+    "donum",
+    "hazre",
+    "mevla",
+    "nin",
+    "toren",
+    "ulusl",
+    "vusla",
+    "yil"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "07.12 12:46:07  6 yeni haber",
   "07.12 12:31:09  5 yeni haber",
   "07.12 12:16:00  4 yeni haber",
   "07.12 12:10:08  7 yeni haber",
@@ -25317,8 +25370,7 @@
   "05.12 06:15:59  1 yeni haber",
   "05.12 05:16:00  1 yeni haber",
   "05.12 04:31:08  1 yeni haber",
-  "05.12 04:16:29  1 yeni haber",
-  "05.12 03:45:59  1 yeni haber"
+  "05.12 04:16:29  1 yeni haber"
  ],
  "otomatik": false
 }
