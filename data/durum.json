@@ -1,27 +1,5 @@
 {
  "haberler": {
-  "6292765121e6": {
-   "id": "6292765121e6",
-   "kaynak": "TRT Haber",
-   "baslik": "MSB, kazada hayatını kaybeden Suriyeli askeri personel için başsağlığı diledi",
-   "ozet": "Milli Savunma Bakanlığı MSB, Suudi Arabistan'da düzenlenen askeri eğitim programı sırasında meydana gelen kazada yaşamını yitiren Suriyeli askeri personel için başsağlığı mesajı paylaştı.",
-   "link": "https://www.trthaber.com/haber/gundem/msb-kazada-hayatini-kaybeden-suriyeli-askeri-personel-icin-bassagligi-diledi-965387.html",
-   "zaman": "2026-12-04T05:13:00+03:00",
-   "kelimeler": [
-    "asker",
-    "bassa",
-    "diled",
-    "hayat",
-    "kaybe",
-    "kazad",
-    "msb",
-    "perso",
-    "suriy"
-   ],
-   "durum": "tekrar",
-   "oncelikli": true,
-   "tekrar_of": "39e14217371e"
-  },
   "f8870fd7a2c9": {
    "id": "f8870fd7a2c9",
    "kaynak": "TRT Haber",
@@ -26183,7 +26161,10 @@
     "yuk"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "1f4722d0d2fb": {
    "id": "1f4722d0d2fb",
@@ -26225,9 +26206,44 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "0b6090445503"
+  },
+  "e6594ac112a1": {
+   "id": "e6594ac112a1",
+   "kaynak": "TRT Haber",
+   "baslik": "Sarıyer'de gemi karaya oturdu",
+   "ozet": "Sarıyer Kilyos açıklarında olumsuz hava koşulları nedeniyle sürüklenen Komorlar bayraklı kuru yük gemisi karaya oturdu.",
+   "link": "https://www.trthaber.com/haber/turkiye/sariyerde-gemi-karaya-oturdu-965655.html",
+   "zaman": "2026-12-07T04:07:00+03:00",
+   "kelimeler": [
+    "gemi",
+    "karay",
+    "oturd",
+    "sariy"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "4db557ee80c6"
+  },
+  "d5de9cac632c": {
+   "id": "d5de9cac632c",
+   "kaynak": "TRT Haber",
+   "baslik": "Kabine yoğun gündemle Beştepe'de toplanacak",
+   "ozet": "Kabine, Cumhurbaşkanı Recep Tayyip Erdoğan'ın başkanlığında Beştepe'de toplanacak. Toplantının öncelikli gündemi Terörsüz Türkiye ve bölge hedefi için atılan adımlar olacak. Bölgesel ve küresel gelişmeler ile fon meselesi kapsamında yürütülen çalışmalar da Kabinede ele alınacak.",
+   "link": "https://www.trthaber.com/haber/gundem/kabine-yogun-gundemle-bestepede-toplanacak-965656.html",
+   "zaman": "2026-12-07T05:02:00+03:00",
+   "kelimeler": [
+    "beste",
+    "gunde",
+    "kabin",
+    "topla",
+    "yogun"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "07.12 05:15:58  1 yeni haber",
   "07.12 04:15:55  3 yeni haber",
   "07.12 04:01:19  1 yeni haber",
   "07.12 03:45:53  3 yeni haber",
@@ -26426,8 +26442,7 @@
   "04.12 22:01:26  3 yeni haber",
   "04.12 21:46:42  2 yeni haber",
   "04.12 21:31:23  5 yeni haber",
-  "04.12 21:16:07  3 yeni haber",
-  "04.12 21:01:27  5 yeni haber"
+  "04.12 21:16:07  3 yeni haber"
  ],
  "otomatik": false
 }
