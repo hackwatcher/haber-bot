@@ -1,24 +1,5 @@
 {
  "haberler": {
-  "5ff438228f31": {
-   "id": "5ff438228f31",
-   "kaynak": "NTV",
-   "baslik": "Manisa'da bodrumunda yangın: 3 kişi hayatını kaybetti",
-   "ozet": "Manisa'nın Akhisar ilçesinde 4 katlı bir apartmanın bodrum katında çıkan yangında 3 kişi yaşamını yitirdi.",
-   "link": "https://www.ntv.com.tr/turkiye/manisada-bodrumunda-yangin-3-kisi-hayatini-kaybetti-1753984",
-   "zaman": "2026-12-05T00:22:59+03:00",
-   "kelimeler": [
-    "bodru",
-    "hayat",
-    "kaybe",
-    "kisi",
-    "manis",
-    "yangi"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "131e585191a0"
-  },
   "23ffeaa3fa26": {
    "id": "23ffeaa3fa26",
    "kaynak": "NTV",
@@ -71,26 +52,6 @@
    ],
    "durum": "yeni",
    "oncelikli": false
-  },
-  "76190c695e48": {
-   "id": "76190c695e48",
-   "kaynak": "TRT Haber",
-   "baslik": "Türkiye ile Kosova arasında sosyal güvenlik anlaşması imzalandı",
-   "ozet": "Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan ile Kosova Çalışma, Aile ve Kurtuluş Savaşı Değerleri Bakanı Andin Hoti, iki ülke arasında sosyal güvenlik anlaşması imzaladı.",
-   "link": "https://www.trthaber.com/haber/gundem/turkiye-ile-kosova-arasinda-sosyal-guvenlik-anlasmasi-imzalandi-965501.html",
-   "zaman": "2026-12-05T00:32:00+03:00",
-   "kelimeler": [
-    "anlas",
-    "arasi",
-    "guven",
-    "imzal",
-    "kosov",
-    "sosya",
-    "turki"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "724ffe9cc3c6"
   },
   "c5e111df7ac4": {
    "id": "c5e111df7ac4",
@@ -24371,8 +24332,17 @@
     "ya",
     "yol"
    ],
-   "durum": "yeni",
-   "oncelikli": true
+   "durum": "paylasildi",
+   "oncelikli": true,
+   "paylasildi": "2026-12-08T00:35:16.484498+03:00",
+   "ig_id": "18039714410906496",
+   "reels_id": "17993772342110228",
+   "story_id": "18006161141806779",
+   "yorum_id": null,
+   "fb_id": null,
+   "fb_reels_id": "1520851673228287",
+   "slayt": 5,
+   "kanca": "YA İSTİFA YA SANDIK"
   },
   "f3430bba5d1b": {
    "id": "f3430bba5d1b",
@@ -24822,7 +24792,8 @@
    "durum": "yeni",
    "oncelikli": false,
    "diger_kaynaklar": [
-    "Hürriyet"
+    "Hürriyet",
+    "TRT Haber"
    ]
   },
   "9a3fd73ed75b": {
@@ -24910,7 +24881,10 @@
     "uzakl"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "ae008e84a2c4": {
    "id": "ae008e84a2c4",
@@ -24992,9 +24966,50 @@
    ],
    "durum": "yeni",
    "oncelikli": true
+  },
+  "3f7954a7ebf6": {
+   "id": "3f7954a7ebf6",
+   "kaynak": "TRT Haber",
+   "baslik": "Karakeçili Belediye Başkanı görevden uzaklaştırıldı",
+   "ozet": "Tutuklanan Kırıkkale Karakeçili Belediye Başkanı Hüseyin Özçelik görevden uzaklaştırıldı.",
+   "link": "https://www.trthaber.com/haber/gundem/karakecili-belediye-baskani-gorevden-uzaklastirildi-965752.html",
+   "zaman": "2026-12-08T00:07:00+03:00",
+   "kelimeler": [
+    "baska",
+    "beled",
+    "gorev",
+    "karak",
+    "uzakl"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "91f1d4f1753d"
+  },
+  "61a4b221cebc": {
+   "id": "61a4b221cebc",
+   "kaynak": "TRT Haber",
+   "baslik": "Cumhurbaşkanı Erdoğan, KKTC'deki seçimler dolayısıyla İncirli'yi kutladı",
+   "ozet": "Cumhurbaşkanı Erdoğan, Kuzey Kıbrıs Türk Cumhuriyeti'nde KKTC gerçekleştirilen genel seçimlerde elde edilen sonuçlar dolayısıyla Cumhuriyetçi Türk Partisi CTP Genel Başkanı Sıla Usar İncirli'yi tebrik etti.",
+   "link": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-kktcdeki-secimler-dolayisiyla-incirliyi-kutladi-965753.html",
+   "zaman": "2026-12-08T00:12:00+03:00",
+   "kelimeler": [
+    "cumhu",
+    "deki",
+    "dolay",
+    "erdog",
+    "incir",
+    "kktc",
+    "kutla",
+    "secim",
+    "yi"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "cf31cc06d299"
   }
  },
  "kayit": [
+  "08.12 00:35:16  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Story + Facebook_reels): XHABER · Özgür Özel, Cumhurbaşkanı Erdoğan'a seslendi: Ya istifa ya sandık, üçü",
   "08.12 00:16:04  3 yeni haber",
   "08.12 00:02:43  Paylaşıldı (otomatik, tek kart + Reels + Story + Facebook_reels): XHABER · Özgür Özel :",
   "08.12 00:01:37  1 yeni haber",
@@ -25193,8 +25208,7 @@
   "05.12 18:16:24  2 yeni haber",
   "05.12 18:03:31  Paylaşıldı (otomatik, tek kart + Reels + Facebook_reels): AA · Milli sporcu Emre Sakçı, Çin'deki Dünya Kısa Kulvar Yüzme Şampiyonası'",
   "05.12 18:01:35  1 yeni haber",
-  "05.12 17:46:00  5 yeni haber",
-  "05.12 17:31:11  4 yeni haber"
+  "05.12 17:46:00  5 yeni haber"
  ],
  "otomatik": false
 }
