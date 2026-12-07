@@ -1,54 +1,5 @@
 {
  "haberler": {
-  "2316d33fae06": {
-   "id": "2316d33fae06",
-   "kaynak": "BBC Türkçe",
-   "baslik": "Eski İzmir Büyükşehir Belediye Başkanı Tunç Soyer hakkında tahliye kararı",
-   "ozet": "Eski İzmir Büyükşehir Belediye Başkanı Tunç Soyer hakkında tutuklu yargılandığı Gaziemir Konut Yapı Kooperatifi davasında tahliye kararı verildi",
-   "link": "https://www.bbc.com/turkce/articles/cq8e05ekw5y3o",
-   "zaman": "2026-12-04T21:43:09+03:00",
-   "kelimeler": [
-    "baska",
-    "beled",
-    "buyuk",
-    "eski",
-    "hakki",
-    "izmir",
-    "karar",
-    "soyer",
-    "tahli",
-    "tunc"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "5abe1fbe5264"
-  },
-  "b749b56f2ecc": {
-   "id": "b749b56f2ecc",
-   "kaynak": "AA",
-   "baslik": "CENTCOM: Hürmüz Boğazı'nda mayın döşemeye çalışan İran'a ait insansız deniz aracı imha edildi",
-   "ozet": "ABD Merkez Kuvvetler Komutanlığı (CENTCOM), Hürmüz Boğazı'nda deniz mayınları döşemeye çalışan İran'a ait insansız deniz aracını (İDA) hedef aldığını duyurdu.",
-   "link": "https://www.aa.com.tr/tr/dunya/centcom-hurmuz-bogazinda-mayin-dosemeye-calisan-irana-ait-insansiz-deniz-araci-imha-edildi/4148325",
-   "zaman": "2026-12-04T21:39:27+03:00",
-   "kelimeler": [
-    "ait",
-    "araci",
-    "bogaz",
-    "calis",
-    "centc",
-    "deniz",
-    "dosem",
-    "edild",
-    "hurmu",
-    "imha",
-    "insan",
-    "iran",
-    "mayin",
-    "nda"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "bbba5a7a3e6c": {
    "id": "bbba5a7a3e6c",
    "kaynak": "AA",
@@ -119,29 +70,6 @@
    ],
    "durum": "yeni",
    "oncelikli": false
-  },
-  "e3f3693ba76c": {
-   "id": "e3f3693ba76c",
-   "kaynak": "TRT Haber",
-   "baslik": "Emine Erdoğan: Hedefimiz, ülkemizi tıp alanında referans merkezi haline getirmek",
-   "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan'ın eşi Emine Erdoğan, Hedefimiz, medeniyet birikimimizi çağımızın bilimsel imkanlarıyla buluşturarak ülkemizi geleneksel, tamamlayıcı ve integratif tıp alanında, dünya çapında bir bilimsel referans merkezi haline getirmektir\" dedi.",
-   "link": "https://www.trthaber.com/haber/gundem/emine-erdogan-hedefimiz-ulkemizi-tip-alaninda-referans-merkezi-haline-getirmek-965493.html",
-   "zaman": "2026-12-04T21:36:00+03:00",
-   "kelimeler": [
-    "alani",
-    "emine",
-    "erdog",
-    "getir",
-    "halin",
-    "hedef",
-    "merke",
-    "refer",
-    "tip",
-    "ulkem"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "7bc86233dc02"
   },
   "246ae56d592f": {
    "id": "246ae56d592f",
@@ -24757,7 +24685,10 @@
     "yagis"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "44a4bbae1199": {
    "id": "44a4bbae1199",
@@ -24886,9 +24817,54 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "699a4f84aa1e": {
+   "id": "699a4f84aa1e",
+   "kaynak": "TRT Haber",
+   "baslik": "Gazze'de yağış ve soğuk hava nedeniyle hastalık ve can kaybı uyarısı",
+   "ozet": "Gazze Hükümeti Medya Ofisi Genel Müdürü İsmail esSevabite, alçak basınç dalgalarının etkilerinin çadırları su basmasının ötesine geçerek bulaşıcı ve bakteriyel hastalıkların yayılmasına yol açtığı, yeni can kayıplarına da neden olabileceği uyarısında bulundu.",
+   "link": "https://www.trthaber.com/haber/dunya/gazzede-yagis-ve-soguk-hava-nedeniyle-hastalik-ve-can-kaybi-uyarisi-965746.html",
+   "zaman": "2026-12-07T21:12:00+03:00",
+   "kelimeler": [
+    "can",
+    "gazze",
+    "hasta",
+    "hava",
+    "kaybi",
+    "neden",
+    "soguk",
+    "uyari",
+    "yagis"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "8462f5d3170a"
+  },
+  "36c2e561fa90": {
+   "id": "36c2e561fa90",
+   "kaynak": "Hürriyet",
+   "baslik": "Bakan Fidan, Irak Yüksek Yargı Konseyi Başkanı Zeydan ile bir araya geldi",
+   "ozet": "Dışişleri Bakanı Hakan Fidan, Bağdat'ta Irak Yüksek Yargı Konseyi Başkanı Faik Zeydan ile bir araya geldi.",
+   "link": "https://www.hurriyet.com.tr/gundem/bakan-fidan-irak-yuksek-yargi-konseyi-baskani-zeydan-ile-bir-araya-geldi-43405484",
+   "zaman": "2026-12-07T21:29:44+03:00",
+   "kelimeler": [
+    "araya",
+    "bakan",
+    "baska",
+    "fidan",
+    "geldi",
+    "irak",
+    "konse",
+    "yargi",
+    "yukse",
+    "zeyda"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "07.12 21:46:13  1 yeni haber",
   "07.12 21:31:19  3 yeni haber",
   "07.12 21:16:03  2 yeni haber",
   "07.12 21:01:35  2 yeni haber",
@@ -25087,8 +25063,7 @@
   "05.12 16:01:30  3 yeni haber",
   "05.12 15:46:03  4 yeni haber",
   "05.12 15:31:09  4 yeni haber",
-  "05.12 15:16:00  4 yeni haber",
-  "05.12 15:01:20  5 yeni haber"
+  "05.12 15:16:00  4 yeni haber"
  ],
  "otomatik": false
 }
