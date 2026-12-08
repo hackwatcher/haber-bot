@@ -16283,7 +16283,8 @@
     "un"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "70c5e9fa5a15": {
    "id": "70c5e9fa5a15",
@@ -22516,7 +22517,10 @@
     "tutuk"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "Hürriyet"
+   ]
   },
   "5a06b1a98a4e": {
    "id": "5a06b1a98a4e",
@@ -24876,9 +24880,276 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "0d6aad2a6c3a": {
+   "id": "0d6aad2a6c3a",
+   "kaynak": "Hürriyet",
+   "baslik": "Valilere ‘gösteriş’ genelgesi",
+   "ozet": "İçişleri Bakanı Mustafa Çiftçi imzasıyla mülki idare amirlerine gönderilen genelgede, “gösterişli tören ve araç konvoylarından kaçınılması” istenerek, “Şehir içi ulaşım ve günlük hizmetlerde ihtiyaç ve kullanım şartları dikkate alınarak yerli üretim araçları tercih edin” uyarısı…",
+   "link": "https://www.hurriyet.com.tr/gundem/valilere-gosteris-genelgesi-43405654",
+   "zaman": "2026-12-08T07:00:00+03:00",
+   "kelimeler": [
+    "genel",
+    "goste",
+    "valil"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "afda75cb70b7"
+  },
+  "ef83f62b01e1": {
+   "id": "ef83f62b01e1",
+   "kaynak": "Hürriyet",
+   "baslik": "Diploma soruşturmasında 3 kişiye ‘bilgisi’ sorulacak",
+   "ozet": "İstanbul Büyükşehir Belediye (İBB) Başkanlığı görevinden uzaklaştırılan Ekrem İmamoğlu adına Belçika’daki Vrije Universiteit Brussel (VUB) tarafından düzenlenen lisans diplomasına ilişkin Ankara Cumhuriyet Başsavcılığı’nca yürütülen soruşturma kapsamında 3 kişinin “bilgi sahibi”…",
+   "link": "https://www.hurriyet.com.tr/gundem/diploma-sorusturmasinda-3-kisiye-bilgisi-sorulacak-43405657",
+   "zaman": "2026-12-08T07:00:00+03:00",
+   "kelimeler": [
+    "bilgi",
+    "diplo",
+    "kisiy",
+    "sorul",
+    "sorus"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "d48ae630449c": {
+   "id": "d48ae630449c",
+   "kaynak": "Hürriyet",
+   "baslik": "1 metrelik oy pusulasına ‘kısaltma’",
+   "ozet": "AK Parti, oy pusulasının 1 metreden fazla basılamaması nedeniyle kısaltılabilmesi için Yüksek Seçim Kurulu’na yetki verecek bir düzenleme üzerinde çalışıyor.",
+   "link": "https://www.hurriyet.com.tr/gundem/1-metrelik-oy-pusulasina-kisaltma-43405658",
+   "zaman": "2026-12-08T07:00:00+03:00",
+   "kelimeler": [
+    "kisal",
+    "metre",
+    "oy",
+    "pusul"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "8d3ce935e5db": {
+   "id": "8d3ce935e5db",
+   "kaynak": "Hürriyet",
+   "baslik": "Sarıgül dosyasında 4 tutuklama",
+   "ozet": "İstanbul’da Sarıgül Ailesi’ne yönelik ‘kara para aklama’ iddiasıyla başlatılan soruşturma kapsamında gözaltına alınan 10 şüpheli adliyeye sevk edildi. Şüphelilerden 4'ü tutuklanırken, 6 kişi adli kontrol şartıyla serbest bırakıldı.",
+   "link": "https://www.hurriyet.com.tr/gundem/sarigul-dosyasinda-4-tutuklama-43405660",
+   "zaman": "2026-12-08T07:00:00+03:00",
+   "kelimeler": [
+    "dosya",
+    "sarig",
+    "tutuk"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "9cc1a9393a7f"
+  },
+  "d6f71b6baf13": {
+   "id": "d6f71b6baf13",
+   "kaynak": "Hürriyet",
+   "baslik": "‘Çeyrek asır’ bütçesi... Meclis’te 14 günlük bütçe maratonu başladı",
+   "ozet": "AK Parti iktidarlarının 25’inci bütçesi olan 2027 Merkezi Yönetim Bütçe Yasası’nın Meclis Genel Kurulu’nda 14 günlük görüşme maratonu dün başladı.",
+   "link": "https://www.hurriyet.com.tr/gundem/ceyrek-asir-butcesi-mecliste-14-gunluk-butce-maratonu-basladi-43405662",
+   "zaman": "2026-12-08T07:00:00+03:00",
+   "kelimeler": [
+    "14",
+    "asir",
+    "basla",
+    "butce",
+    "ceyre",
+    "gunlu",
+    "marat",
+    "mecli",
+    "te"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "eb5a3843706c": {
+   "id": "eb5a3843706c",
+   "kaynak": "Hürriyet",
+   "baslik": "Özel TBMM kürsüsünden seslendi: Para puldan ucuz hale geldi",
+   "ozet": "YENİ Parti Genel Başkanı Özel, elinde 200 TL’lik banknot ve 300 TL’lik pul ile çıktığı TBMM kürsüsündeki konuşmasında “Birçok cumhuriyet hükümetine ‘Paramızı pul ettiniz’ denilmiştir; ama hiçbirinin parayı puldan ucuz hâle getirdiği görülmemiştir” dedi.",
+   "link": "https://www.hurriyet.com.tr/gundem/ozel-tbmm-kursusunden-seslendi-para-puldan-ucuz-hale-geldi-43405668",
+   "zaman": "2026-12-08T07:00:00+03:00",
+   "kelimeler": [
+    "geldi",
+    "hale",
+    "kursu",
+    "ozel",
+    "para",
+    "pulda",
+    "sesle",
+    "tbmm",
+    "ucuz"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "2df199e021bc": {
+   "id": "2df199e021bc",
+   "kaynak": "Hürriyet",
+   "baslik": "Cevdet Yılmaz: Refah ve dönüşüm bütçesi",
+   "ozet": "Cumhurbaşkanı Yardımcısı Cevdet Yılmaz, 2027’nin bir refah ve dönüşüm bütçesi olduğunu söyleyerek, “Verimlilik odaklı politikalarla potansiyel büyümeyi yaklaşık 0.5 puan artırarak, büyümenin 2027’de yüzde 4.2’ye çıkmasını ve enflasyonunun 2027 yılı sonunda yüzde 21’e…",
+   "link": "https://www.hurriyet.com.tr/gundem/cevdet-yilmaz-refah-ve-donusum-butcesi-43405669",
+   "zaman": "2026-12-08T07:00:00+03:00",
+   "kelimeler": [
+    "butce",
+    "cevde",
+    "donus",
+    "refah",
+    "yilma"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "8a617159b177": {
+   "id": "8a617159b177",
+   "kaynak": "Hürriyet",
+   "baslik": "Erdoğan’dan ‘Terörsüz Türkiye’ mesajı: Süreç ivme kazanacak",
+   "ozet": "Cumhurbaşkanı Tayyip Erdoğan, ‘Terörsüz Türkiye’ sürecine ilişkin, “Tedbiri asla elden bırakmıyoruz. Yol kazasına mahal vermeden menziline selametle ulaştırmak istiyoruz. Önümüzdeki dönemde sürecin biraz daha ivme kazanacağına inanıyor, bunu tüm kalbimle temenni ediyorum” dedi.",
+   "link": "https://www.hurriyet.com.tr/gundem/erdogandan-terorsuz-turkiye-mesaji-surec-ivme-kazanacak-43405701",
+   "zaman": "2026-12-08T07:00:00+03:00",
+   "kelimeler": [
+    "dan",
+    "erdog",
+    "ivme",
+    "kazan",
+    "mesaj",
+    "surec",
+    "teror",
+    "turki"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
+  },
+  "7bdff667a9d2": {
+   "id": "7bdff667a9d2",
+   "kaynak": "Hürriyet",
+   "baslik": "Bir hafta arayla aynı operasyon: Denizden makaralı kurtarma",
+   "ozet": "Kilyos açıklarında olumsuz hava koşulları nedeniyle sürüklenerek karaya oturan ‘OMAYA’ isimli kuru yük gemisinde mahsur kalan 15 personel varagele sistemiyle kurtarıldı.",
+   "link": "https://www.hurriyet.com.tr/gundem/bir-hafta-arayla-ayni-operasyon-denizden-makarali-kurtarma-43405702",
+   "zaman": "2026-12-08T07:00:00+03:00",
+   "kelimeler": [
+    "arayl",
+    "ayni",
+    "deniz",
+    "hafta",
+    "kurta",
+    "makar",
+    "opera"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "4c1f33d03081": {
+   "id": "4c1f33d03081",
+   "kaynak": "Hürriyet",
+   "baslik": "Her yer Sibirya beyazı: Bugün donduracak yarın ısınacak",
+   "ozet": "Türkiye, Sibirya’dan gelen soğuk hava dalgasıyla birlikte yağan kara teslim. Yurt genelinde 33 ilde bazı kent merkezleri ve ilçelerinde eğitime bugün ara verildi. Soğuk hava yarın etkisini kaybedecek, sıcaklıklar 8-10 dereceye çıkacak.",
+   "link": "https://www.hurriyet.com.tr/gundem/her-yer-sibirya-beyazi-bugun-donduracak-yarin-isinacak-43405704",
+   "zaman": "2026-12-08T07:00:00+03:00",
+   "kelimeler": [
+    "beyaz",
+    "bugun",
+    "dondu",
+    "her",
+    "isina",
+    "sibir",
+    "yarin",
+    "yer"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "ac9a501db8c4": {
+   "id": "ac9a501db8c4",
+   "kaynak": "Hürriyet",
+   "baslik": "Bartın’da maden ocağında patlama: 16 madenci yaralı",
+   "ozet": "BARTIN’ın Amasra ilçesinde HEMA’ya ait maden ocağında dün 19.00 sıralarında patlama meydana geldi. İhbar üzerine bölgeye sağlık, polis, jandarma, AFAD ve Türkiye Taşkömürü Kurumu (TTK) tahlisiye ekipleri sevk edildi.",
+   "link": "https://www.hurriyet.com.tr/gundem/bartinda-maden-ocaginda-patlama-16-madenci-yarali-43405706",
+   "zaman": "2026-12-08T07:00:00+03:00",
+   "kelimeler": [
+    "16",
+    "barti",
+    "maden",
+    "ocagi",
+    "patla",
+    "yaral"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "a1018f94ffdd"
+  },
+  "80948e4af334": {
+   "id": "80948e4af334",
+   "kaynak": "Hürriyet",
+   "baslik": "Rize 4 gündür teyakkuzda",
+   "ozet": "Rize’de bir kişiyi öldürüp para ve otomobilini gasp ettiği öne sürülen Ali Apar, dört gündür aranıyor. 390 personelin havadan ve karadan yürüttüğü arama çalışmalarında 2 bin civarında ev kontrol edildi.",
+   "link": "https://www.hurriyet.com.tr/gundem/rize-4-gundur-teyakkuzda-43405715",
+   "zaman": "2026-12-08T07:00:00+03:00",
+   "kelimeler": [
+    "gundu",
+    "rize",
+    "teyak"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "1a3df0a5f75f": {
+   "id": "1a3df0a5f75f",
+   "kaynak": "Hürriyet",
+   "baslik": "‘Polise tokat’a soruşturma",
+   "ozet": "İSTANBUL’da inşaat ve emlak sektöründe işletmesi olan Yalçın D. (38), iddiaya göre, kişisel husumet nedeniyle önceden tartışma yaşadığı Çekmeköy İlçe Emniyet Müdürlüğü’nde görevli polis memuru T.Y.O.’yu ofisine çağırdı.",
+   "link": "https://www.hurriyet.com.tr/gundem/polise-tokata-sorusturma-43405718",
+   "zaman": "2026-12-08T07:00:00+03:00",
+   "kelimeler": [
+    "polis",
+    "sorus",
+    "tokat"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "fb3421cf26c1": {
+   "id": "fb3421cf26c1",
+   "kaynak": "Hürriyet",
+   "baslik": "Umut’un ailesinden bakımevi isyanı",
+   "ozet": "Özel bakım ve rehabilitasyon merkezinde iple bağlandığı tekerlekli sandalyede nefessiz kalarak hayatını kaybeden 16 yaşındaki özel gereksinimli Umut Erol’un babası Maksut Erol, “Boynundan bile bağlamışlar. Bizim buralarda hayvanı bile böyle bağlamazlar ki ıstırap çekmesin.",
+   "link": "https://www.hurriyet.com.tr/gundem/umutun-ailesinden-bakimevi-isyani-43405721",
+   "zaman": "2026-12-08T07:00:00+03:00",
+   "kelimeler": [
+    "ailes",
+    "bakim",
+    "isyan",
+    "umut",
+    "un"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "962a4678cf4f"
+  },
+  "80b19c5ad1c2": {
+   "id": "80b19c5ad1c2",
+   "kaynak": "Hürriyet",
+   "baslik": "Şarkılar anıları geri çağırıyor",
+   "ozet": "Alzheimer hastalarının kendi adlarını, eşlerini ve çocuklarını unutsalar bile sevdikleri şarkıları hatırlayabildiklerini belirten Prof. Dr. Şükrü Torun, müzik terapisiyle geçmişe ait anıların yeniden canlandırılabildiğini söyledi.",
+   "link": "https://www.hurriyet.com.tr/gundem/sarkilar-anilari-geri-cagiriyor-43405724",
+   "zaman": "2026-12-08T07:00:00+03:00",
+   "kelimeler": [
+    "anila",
+    "cagir",
+    "geri",
+    "sarki"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "08.12 07:15:57  11 yeni haber",
   "08.12 07:04:19  Paylaşıldı (otomatik, 4 slaytlık karusel + Reels + Story + Facebook_reels): XHABER · #SONDAKİKA | Bartın'da bir maden ocağında patlama meydana geldi.",
   "08.12 07:01:32  3 yeni haber",
   "08.12 06:46:03  2 yeni haber",
@@ -25077,8 +25348,7 @@
   "06.12 00:03:29  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): AA · Taraftar protestosu nedeniyle geç başlayan maçta kazanan Manchester Un",
   "06.12 00:01:14  1 yeni haber",
   "05.12 23:45:54  2 yeni haber",
-  "05.12 23:31:13  3 yeni haber",
-  "05.12 23:01:21  2 yeni haber"
+  "05.12 23:31:13  3 yeni haber"
  ],
  "otomatik": false
 }
