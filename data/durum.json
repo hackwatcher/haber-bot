@@ -1,44 +1,5 @@
 {
  "haberler": {
-  "ea2aa850798f": {
-   "id": "ea2aa850798f",
-   "kaynak": "XHABER",
-   "baslik": "İstanbul Valisi Davut Gül:",
-   "ozet": "━ İstanbul'da kar yağışının şiddeti yarın belli olacak. ━ Tatil kararı yarın akşam saatlerinde netleşebilir.",
-   "link": "https://t.me/sahinozkan000/31121",
-   "zaman": "2026-12-05T22:44:53+03:00",
-   "tg_kanal": "sahinozkan000",
-   "tg_metin": "İstanbul Valisi Davut Gül:\n━ İstanbul'da kar yağışının şiddeti yarın belli olacak.\n━ Tatil kararı yarın akşam saatlerinde netleşebilir.",
-   "tg_foto_url": "https://cdn4.telesco.pe/file/HZTHcDdCzmrNgaKtUYwQ4ArhOJ060XODpJ_sMZ0f340Y1t12akL0Wz9FENrDxD3ibf3XHU_McsmdxyZeA08fh-7aGEF3uzna101nDIINDwOrcNXEjM7nXEzDX2fzDz1J7AxG7Fwjn4mwH_prGET0Qk5NQON5QfLWP9eshzVsdUojMau9VpLJJpXrkzIjji_lAPEXH1YL6-FZuDsUdwiqkNv9AM38_m0qk1E-N9O_Df97SZJr3y6OMp3TiWl2YLMKn1IN-x5mamW4ekySuYfnZr2gEyWXxacbxJNom-GXgQDwYX7hqiYOV3tNpLoEHe_BgykzstsmfIY0elZ0pVEOpw.jpg",
-   "tg_video_url": "",
-   "kelimeler": [
-    "davut",
-    "gul",
-    "istan",
-    "valis"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "a1e88f67f35a"
-  },
-  "a52e3a1082ac": {
-   "id": "a52e3a1082ac",
-   "kaynak": "AA",
-   "baslik": "\"2 Aile Arasında\" filminin Ankara galası yapıldı",
-   "ozet": "2 Aile Arasında filminin Ankara galası, oyuncular Gülse Birsel, Devin Özgür Çınar ve Derya Karadaş'ın katılımıyla gerçekleştirildi.",
-   "link": "https://www.aa.com.tr/tr/kultur/2-aile-arasinda-filminin-ankara-galasi-yapildi/4149173",
-   "zaman": "2026-12-05T22:38:41+03:00",
-   "kelimeler": [
-    "aile",
-    "ankar",
-    "arasi",
-    "filmi",
-    "galas",
-    "yapil"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "586b86495866": {
    "id": "586b86495866",
    "kaynak": "NTV",
@@ -28875,7 +28836,11 @@
     "yalan"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber",
+    "Hürriyet"
+   ]
   },
   "a7895c65dd49": {
    "id": "a7895c65dd49",
@@ -29041,9 +29006,113 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "f0511ae9eec9": {
+   "id": "f0511ae9eec9",
+   "kaynak": "AA",
+   "baslik": "Birçok ilde kar nedeniyle eğitime ara verildi",
+   "ozet": "Kar yağışı nedeniyle birçok il ve ilçede yarın eğitime bir gün ara verildi.",
+   "link": "https://www.aa.com.tr/tr/gundem/bircok-ilde-kar-nedeniyle-egitime-ara-verildi/4152219",
+   "zaman": "2026-12-08T19:37:01+03:00",
+   "kelimeler": [
+    "ara",
+    "birco",
+    "egiti",
+    "ilde",
+    "kar",
+    "neden",
+    "veril"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "0930abc0cf03": {
+   "id": "0930abc0cf03",
+   "kaynak": "TRT Haber",
+   "baslik": "Türkiye'de kullanıma sunulan doğal gazın kalitesinin düşürüldüğü iddiasına yalanlama",
+   "ozet": "İletişim Başkanlığı Dezenformasyonla Mücadele Merkezi DMM, \"Türkiye'de kullanıma sunulan doğal gazın kalitesinin, içeriğinin ve miktarının düşürüldüğü veya değiştirildiği\" yönündeki iddiaları yalanladı.",
+   "link": "https://www.trthaber.com/haber/gundem/turkiyede-kullanima-sunulan-dogal-gazin-kalitesinin-dusuruldugu-iddiasina-yalanlama-965884.html",
+   "zaman": "2026-12-08T22:22:00+03:00",
+   "kelimeler": [
+    "dogal",
+    "dusur",
+    "gazin",
+    "iddia",
+    "kalit",
+    "kulla",
+    "sunul",
+    "turki",
+    "yalan"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "ab74a26ffe35"
+  },
+  "10b57bc80bc1": {
+   "id": "10b57bc80bc1",
+   "kaynak": "AA",
+   "baslik": "BM: Somali'de 5 yaşın altında 2 milyon çocuk akut yetersiz beslenmeden muzdarip",
+   "ozet": "Birleşmiş Milletler (BM), Somali'de 5 yaşın altında 2 milyon çocuğun akut yetersiz beslenmeden muzdarip olduğunu belirterek, ülke için 2026'da yapılan yardım çağrılarının da sadece yüzde 36'sının finanse edildiği bilgisini paylaştı.",
+   "link": "https://www.aa.com.tr/tr/dunya/bm-somalide-5-yasin-altinda-2-milyon-cocuk-akut-yetersiz-beslenmeden-muzdarip/4152374",
+   "zaman": "2026-12-08T22:29:32+03:00",
+   "kelimeler": [
+    "akut",
+    "altin",
+    "besle",
+    "bm",
+    "cocuk",
+    "milyo",
+    "muzda",
+    "somal",
+    "yasin",
+    "yeter"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "2364058eb81b": {
+   "id": "2364058eb81b",
+   "kaynak": "Hürriyet",
+   "baslik": "DMM'den 'doğal gaz' iddialarına yalanlama",
+   "ozet": "İletişim Başkanlığı Dezenformasyonla Mücadele Merkezi (DMM), 'Türkiye’de kullanıma sunulan doğal gazın kalitesinin, içeriğinin ve miktarının düşürüldüğü veya değiştirildiği' yönündeki iddiaların gerçeği yansıtmadığını duyurdu.",
+   "link": "https://www.hurriyet.com.tr/gundem/dmmden-dogal-gaz-iddialarina-yalanlama-43407050",
+   "zaman": "2026-12-08T22:33:15+03:00",
+   "kelimeler": [
+    "den",
+    "dmm",
+    "dogal",
+    "gaz",
+    "iddia",
+    "yalan"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "ab74a26ffe35"
+  },
+  "1e8cf0c0a88e": {
+   "id": "1e8cf0c0a88e",
+   "kaynak": "AA",
+   "baslik": "Filistin topraklarını gasbeden İsraillilerden Mescid-i Aksa'ya \"Hanuka\" baskını",
+   "ozet": "Filistin topraklarını gasbeden İsrailliler, işgal altındaki Doğu Kudüs'te bulunan Mescid-i Aksa'ya \"Hanuka (Işıklar) Bayramı\" bahanesiyle baskın düzenledi.",
+   "link": "https://www.aa.com.tr/tr/dunya/filistin-topraklarini-gasbeden-israillilerden-mescid-i-aksaya-hanuka-baskini/4152378",
+   "zaman": "2026-12-08T22:34:27+03:00",
+   "kelimeler": [
+    "aksa",
+    "baski",
+    "filis",
+    "gasbe",
+    "hanuk",
+    "israi",
+    "mesci",
+    "topra",
+    "ya"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "08.12 22:46:04  3 yeni haber",
   "08.12 22:31:07  7 yeni haber",
   "08.12 22:15:53  4 yeni haber",
   "08.12 22:01:27  1 yeni haber",
@@ -29242,8 +29311,7 @@
   "06.12 19:48:03  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): AA · ABD Başkanı Trump'tan Fed toplantısı öncesi faiz indirimi çağrısı",
   "06.12 19:45:53  4 yeni haber",
   "06.12 19:31:21  6 yeni haber",
-  "06.12 19:16:05  2 yeni haber",
-  "06.12 19:01:49  5 yeni haber"
+  "06.12 19:16:05  2 yeni haber"
  ],
  "otomatik": false
 }
