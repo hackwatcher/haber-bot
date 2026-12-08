@@ -28308,7 +28308,8 @@
    "durum": "yeni",
    "oncelikli": false,
    "diger_kaynaklar": [
-    "NTV"
+    "NTV",
+    "TRT Haber"
    ]
   },
   "8767cb645d59": {
@@ -28328,9 +28329,72 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "defa299bfd86"
+  },
+  "5c9359397576": {
+   "id": "5c9359397576",
+   "kaynak": "TRT Haber",
+   "baslik": "Cumhurbaşkanı Erdoğan, Şara ile görüştü",
+   "ozet": "Cumhurbaşkanı Erdoğan, Suriye Cumhurbaşkanı Şara ile telefonda görüştü. Erdoğan görüşmede, Suriye devriminin ikinci yıl dönümünü tebrik etti.",
+   "link": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-sara-ile-gorustu-965868.html",
+   "zaman": "2026-12-08T18:01:00+03:00",
+   "kelimeler": [
+    "cumhu",
+    "erdog",
+    "gorus",
+    "sara"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "defa299bfd86"
+  },
+  "19182e612c59": {
+   "id": "19182e612c59",
+   "kaynak": "AA",
+   "baslik": "Dışişleri Bakanı Fidan'dan Irak ziyaretine ilişkin paylaşım",
+   "ozet": "Dışişleri Bakanı Hakan Fidan, Irak ziyareti kapsamında Bağdat ve Erbil'de verimli görüşmeler yaptıklarını belirterek Türkiye'nin, Irak'ın istikrarı, huzuru ve refahına yönelik hassasiyetini ve desteğini vurguladıklarını ifade etti.",
+   "link": "https://www.aa.com.tr/tr/gundem/disisleri-bakani-fidandan-irak-ziyaretine-iliskin-paylasim/4152076",
+   "zaman": "2026-12-08T18:01:09+03:00",
+   "kelimeler": [
+    "bakan",
+    "dan",
+    "disis",
+    "fidan",
+    "ilisk",
+    "irak",
+    "payla",
+    "ziyar"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "99849fa00234"
+  },
+  "e8efaa13622f": {
+   "id": "e8efaa13622f",
+   "kaynak": "AA",
+   "baslik": "BM: Yemen'de çatışmalar nedeniyle ağustostan bu yana yaklaşık 400 bin kişi yerinden edildi",
+   "ozet": "Birleşmiş Milletler İnsani İşler Koordinasyon Ofisi (OCHA), Yemen'de devam eden çatışmalar nedeniyle ağustos ayı başından bu yana ülke genelinde yerinden edilenlerin sayısının yaklaşık 400 bine ulaştığını bildirdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/bm-yemende-catismalar-nedeniyle-agustostan-bu-yana-yaklasik-400-bin-kisi-yerinden-edildi/4152102",
+   "zaman": "2026-12-08T18:07:25+03:00",
+   "kelimeler": [
+    "400",
+    "agust",
+    "bin",
+    "bm",
+    "catis",
+    "edild",
+    "kisi",
+    "neden",
+    "yakla",
+    "yana",
+    "yemen",
+    "yerin"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "08.12 18:16:02  1 yeni haber",
   "08.12 18:03:55  2 yeni haber",
   "08.12 17:45:58  4 yeni haber",
   "08.12 17:31:09  2 yeni haber",
@@ -28529,8 +28593,7 @@
   "06.12 15:18:31  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): NTV · Kabine yarın toplanıyor. Asgari ücret ve emekli aylıklarına planlanan ",
   "06.12 15:15:59  1 yeni haber",
   "06.12 15:01:31  5 yeni haber",
-  "06.12 14:46:00  3 yeni haber",
-  "06.12 14:31:03  6 yeni haber"
+  "06.12 14:46:00  3 yeni haber"
  ],
  "otomatik": false
 }
