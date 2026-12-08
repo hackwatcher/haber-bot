@@ -1,35 +1,5 @@
 {
  "haberler": {
-  "58451a2cd8c6": {
-   "id": "58451a2cd8c6",
-   "kaynak": "TRT Haber",
-   "baslik": "Diyarbakır merkezli dolandırıcılık operasyonunda 12 tutuklama",
-   "ozet": "Diyarbakır merkezli 12 ilde düzenlenen dolandırıcılık operasyonunda gözaltına alınan 19 şüpheliden 6'sı tutuklandı.",
-   "link": "https://www.trthaber.com/haber/turkiye/diyarbakir-merkezli-dolandiricilik-operasyonunda-12-tutuklama-965509.html",
-   "zaman": "2026-12-05T08:02:00+03:00",
-   "kelimeler": [
-    "12",
-    "diyar",
-    "dolan",
-    "merke",
-    "opera",
-    "tutuk"
-   ],
-   "durum": "paylasildi",
-   "oncelikli": true,
-   "paylasildi": "2026-12-05T08:19:27.779709+03:00",
-   "ig_id": "18022586912961297",
-   "reels_id": "18210960343372499",
-   "story_id": null,
-   "yorum_id": null,
-   "fb_id": null,
-   "fb_reels_id": "4675318476034838",
-   "slayt": 5,
-   "kanca": "Son dakika",
-   "diger_kaynaklar": [
-    "Hürriyet"
-   ]
-  },
   "bb9ff039ffc0": {
    "id": "bb9ff039ffc0",
    "kaynak": "NTV",
@@ -24381,7 +24351,8 @@
     "yurur"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "fd087acde8f8": {
    "id": "fd087acde8f8",
@@ -25208,9 +25179,78 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "90c8c7ae60d5": {
+   "id": "90c8c7ae60d5",
+   "kaynak": "AA",
+   "baslik": "Cumhurbaşkanı Yardımcısı Yılmaz: Türkiye, kritik bir eşiğe geldi, artık farklı bir lige doğru yürür durumda",
+   "ozet": "Cumhurbaşkanı Yardımcısı Cevdet Yılmaz, \"Türkiye, kritik bir eşiğe geldi. Artık farklı bir lige doğru yürür durumda. Türkiye, bu üst ligde kalıcı olmak durumunda. Kalıcı olmasının şartı da niteliksel değişimleri de başarabilmesi.\" dedi.",
+   "link": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-yardimcisi-yilmaz-turkiye-kritik-bir-esige-geldi-artik-farkli-bir-lige-dogru-yurur-durumda/4151232",
+   "zaman": "2026-12-08T02:46:53+03:00",
+   "kelimeler": [
+    "artik",
+    "cumhu",
+    "dogru",
+    "durum",
+    "esige",
+    "farkl",
+    "geldi",
+    "kriti",
+    "lige",
+    "turki",
+    "yardi",
+    "yilma",
+    "yurur"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "cb9b58db6bfa"
+  },
+  "545e78594dd1": {
+   "id": "545e78594dd1",
+   "kaynak": "TRT Haber",
+   "baslik": "İsrail'de katil Netanyahu'nun koltuğu tehlikede: Gözler güven oylamasına çevrildi",
+   "ozet": "İsrail'de eski Genelkurmay Başkanı Gadi Eisenkot'un yeni hükümeti kurduğunu açıklamasının ardından gözler Meclis'te yapılacak güven oylamasına çevrildi. Meclis'te çoğunluğu sağlayamayan Eisenkot'un başbakanlık koltuğuna oturabilmesi için diğer partilerin desteğine ihtiyacı var.",
+   "link": "https://www.trthaber.com/haber/dunya/israilde-katil-netanyahunun-koltugu-tehlikede-gozler-guven-oylamasina-cevrildi-965769.html",
+   "zaman": "2026-12-08T08:00:00+03:00",
+   "kelimeler": [
+    "cevri",
+    "gozle",
+    "guven",
+    "israi",
+    "katil",
+    "koltu",
+    "netan",
+    "nun",
+    "oylam",
+    "tehli"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "106fb928aac1": {
+   "id": "106fb928aac1",
+   "kaynak": "TRT Haber",
+   "baslik": "Bitlis'te karda mahsur kalan öğrencileri jandarma kurtardı",
+   "ozet": "Bitlis'in Ahlat ilçesinde yoğun kar yağışı ve tipi nedeniyle kara saplanan öğrenci minibüsündeki çocuklar, jandarma ve İl Özel İdaresi ekiplerinin çalışmasıyla kurtarılarak köylerine ulaştırıldı.",
+   "link": "https://www.trthaber.com/haber/turkiye/bitliste-karda-mahsur-kalan-ogrencileri-jandarma-kurtardi-965770.html",
+   "zaman": "2026-12-08T08:06:00+03:00",
+   "kelimeler": [
+    "bitli",
+    "janda",
+    "kalan",
+    "karda",
+    "kurta",
+    "mahsu",
+    "ogren",
+    "te"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "08.12 08:16:05  2 yeni haber",
   "08.12 08:01:26  2 yeni haber",
   "08.12 07:45:57  2 yeni haber",
   "08.12 07:15:57  11 yeni haber",
@@ -25409,8 +25449,7 @@
   "06.12 00:34:04  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): AA · İstanbul Başakşehir, 5'te 5'i son dakikalarda kaçırdı",
   "06.12 00:31:44  1 yeni haber",
   "06.12 00:15:57  1 yeni haber",
-  "06.12 00:03:29  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): AA · Taraftar protestosu nedeniyle geç başlayan maçta kazanan Manchester Un",
-  "06.12 00:01:14  1 yeni haber"
+  "06.12 00:03:29  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): AA · Taraftar protestosu nedeniyle geç başlayan maçta kazanan Manchester Un"
  ],
  "otomatik": false
 }
