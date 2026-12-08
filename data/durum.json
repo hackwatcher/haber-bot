@@ -1,24 +1,5 @@
 {
  "haberler": {
-  "74056ba448a3": {
-   "id": "74056ba448a3",
-   "kaynak": "BBC Türkçe",
-   "baslik": "'Akışta kalmak' nedir ve neden mutluluğun anahtarı olarak görülüyor?",
-   "ozet": "Bazı insanlar bir konuya öylesine derinlemesine dalarlar ki zaman adeta yok olmuş gibi görünür ve en iyi çalışmalarını bu durumdayken ortaya koyduklarını söylerler. Açlık hissetmezler ve dikkat dağıtıcı unsurlardan uzak durmayı başarırlar.",
-   "link": "https://www.bbc.com/turkce/articles/c893rnglx05do",
-   "zaman": "2026-12-05T21:13:59+03:00",
-   "kelimeler": [
-    "akist",
-    "anaht",
-    "gorul",
-    "kalma",
-    "mutlu",
-    "neden",
-    "nedir"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "f2ee9d870e6f": {
    "id": "f2ee9d870e6f",
    "kaynak": "AA",
@@ -15119,7 +15100,10 @@
     "yeni"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "NTV"
+   ]
   },
   "c9c6fce2568c": {
    "id": "c9c6fce2568c",
@@ -28628,7 +28612,10 @@
     "yanit"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "b3a171b837dc": {
    "id": "b3a171b837dc",
@@ -28844,9 +28831,108 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "4e72aee900a3": {
+   "id": "4e72aee900a3",
+   "kaynak": "TRT Haber",
+   "baslik": "Bakan Güler: ABD ile görüşmede F35 programına dönüş konusunda olumlu yanıt aldık",
+   "ozet": "Milli Savunma Bakanı Güler, ABD'ye gerçekleştirdiği ziyarette F35 programına dönüş konusunun ele alındığını açıkladı. Eurofighter tedariki ve bakım altyapısına ilişkin sürecin de planlandığı şekilde sürdüğünü belirtti.",
+   "link": "https://www.trthaber.com/haber/gundem/bakan-guler-abd-ile-gorusmede-f-35-programina-donus-konusunda-olumlu-yanit-aldik-965879.html",
+   "zaman": "2026-12-08T20:48:00+03:00",
+   "kelimeler": [
+    "abd",
+    "aldik",
+    "bakan",
+    "donus",
+    "f35",
+    "gorus",
+    "guler",
+    "konus",
+    "oluml",
+    "progr",
+    "yanit"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "f6ff79096163"
+  },
+  "14f0828e880d": {
+   "id": "14f0828e880d",
+   "kaynak": "TRT Haber",
+   "baslik": "İran Devrim Muhafızları: Hürmüz Boğazı'nın doğusunda mayına çarpan 2 petrol tankerinde patlama meydana geldi",
+   "ozet": "İran Devrim Muhafızları Ordusu Deniz Kuvvetleri, Hürmüz Boğazı'nın doğusunda izinsiz güzergahı kullanarak geçiş yapmaya çalışan 2 petrol tankerinin deniz mayınlarına çarptığını ve gemilerde patlama ile yangın meydana geldiğini duyurdu.",
+   "link": "https://www.trthaber.com/haber/dunya/iran-devrim-muhafizlari-hurmuz-bogazinin-dogusunda-mayina-carpan-2-petrol-tankerinde-patlama-meydana-geldi-965878.html",
+   "zaman": "2026-12-08T21:01:00+03:00",
+   "kelimeler": [
+    "bogaz",
+    "carpa",
+    "devri",
+    "dogus",
+    "geldi",
+    "hurmu",
+    "iran",
+    "mayin",
+    "meyda",
+    "muhaf",
+    "nin",
+    "patla",
+    "petro",
+    "tanke"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "ced89775c228"
+  },
+  "67ef53f19fa6": {
+   "id": "67ef53f19fa6",
+   "kaynak": "AA",
+   "baslik": "ABD'de 3 kişi Nvidia teknolojisi içeren sunucuları yasa dışı yollarla Çin'e aktarmakla suçlandı",
+   "ozet": "ABD Adalet Bakanlığı; aralarında Singapur merkezli Megaspeed bağlantılı bir ismin de bulunduğu 3 kişiyi, ABD ihracat kontrol yasalarını ihlal ederek Nvidia çipli yüksek performanslı sunucuları Çin'e aktarma komplosu kurmakla suçladı.",
+   "link": "https://www.aa.com.tr/tr/dunya/abdde-3-kisi-nvidia-teknolojisi-iceren-sunuculari-yasa-disi-yollarla-cine-aktarmakla-suclandi/4152303",
+   "zaman": "2026-12-08T21:04:52+03:00",
+   "kelimeler": [
+    "abd",
+    "aktar",
+    "cin",
+    "disi",
+    "icere",
+    "kisi",
+    "nvidi",
+    "sucla",
+    "sunuc",
+    "tekno",
+    "yasa",
+    "yolla"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "3886302610bf": {
+   "id": "3886302610bf",
+   "kaynak": "NTV",
+   "baslik": "Yeni Parti Genel Başkanı Özgür Özel, DEM Parti İmralı Heyeti ile görüşecek",
+   "ozet": "Yeni Parti Genel Başkanı Özgür Özel, DEM Parti İmralı Heyeti'ni yarın saat 15.00'te partisinin genel merkezinde kabul edecek.",
+   "link": "https://www.ntv.com.tr/turkiye/yeni-parti-genel-baskani-ozgur-ozel-dem-parti-imrali-heyeti-ile-gorusecek-1754568",
+   "zaman": "2026-12-08T21:08:01+03:00",
+   "kelimeler": [
+    "baska",
+    "dem",
+    "genel",
+    "gorus",
+    "heyet",
+    "imral",
+    "ozel",
+    "ozgur",
+    "parti",
+    "yeni"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "0edec1d2b17e"
   }
  },
  "kayit": [
+  "08.12 21:19:26  1 yeni haber",
   "08.12 21:01:32  4 yeni haber",
   "08.12 20:45:59  3 yeni haber",
   "08.12 20:31:07  3 yeni haber",
@@ -29045,8 +29131,7 @@
   "06.12 18:15:55  2 yeni haber",
   "06.12 18:01:27  3 yeni haber",
   "06.12 17:46:02  2 yeni haber",
-  "06.12 17:31:17  5 yeni haber",
-  "06.12 17:18:57  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): Hürriyet · Zonguldak’ta otomobil takla attı: 1 ölü, 3 yaralı"
+  "06.12 17:31:17  5 yeni haber"
  ],
  "otomatik": false
 }
