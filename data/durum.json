@@ -1,24 +1,5 @@
 {
  "haberler": {
-  "cb17918df9d0": {
-   "id": "cb17918df9d0",
-   "kaynak": "NTV",
-   "baslik": "İstanbul'da film gibi olay: Estetik operasyonla göçmen kaçakçılığı",
-   "ozet": "İstanbul'da İngiltere'ye gitmek isteyen yabancı uyruklu göçmenlere, İngiliz pasaportlarındaki kişilere benzemeleri amacıyla estetik operasyon yaptıran şebekeye operasyon yapıldı.",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-istanbulda-film-gibi-olay-estetik-operasyonla-gocmen-kacakciligi-1754073",
-   "zaman": "2026-12-05T14:19:44+03:00",
-   "kelimeler": [
-    "estet",
-    "film",
-    "gocme",
-    "istan",
-    "kacak",
-    "olay",
-    "opera"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "affd0d481ca3": {
    "id": "affd0d481ca3",
    "kaynak": "AA",
@@ -12139,7 +12120,8 @@
    "durum": "yeni",
    "oncelikli": true,
    "diger_kaynaklar": [
-    "TRT Haber"
+    "TRT Haber",
+    "BBC Türkçe"
    ]
   },
   "1b2e33071e6a": {
@@ -17045,7 +17027,10 @@
     "ye"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "AA"
+   ]
   },
   "e940e1ba8536": {
    "id": "e940e1ba8536",
@@ -27482,7 +27467,10 @@
     "veril"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "AA"
+   ]
   },
   "d2465a05201f": {
    "id": "d2465a05201f",
@@ -27691,8 +27679,17 @@
     "tezga",
     "vatan"
    ],
-   "durum": "yeni",
-   "oncelikli": true
+   "durum": "paylasildi",
+   "oncelikli": true,
+   "paylasildi": "2026-12-08T14:33:22.937259+03:00",
+   "ig_id": "18609946903071693",
+   "reels_id": "18132208441984648",
+   "story_id": null,
+   "yorum_id": null,
+   "fb_id": null,
+   "fb_reels_id": "1494302135983015",
+   "slayt": 5,
+   "kanca": "ÖLÜLER ADINA MAKBUZ"
   },
   "93ee98ea6034": {
    "id": "93ee98ea6034",
@@ -27727,10 +27724,347 @@
     "yi"
    ],
    "durum": "yeni",
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "AA"
+   ]
+  },
+  "aaca75cda591": {
+   "id": "aaca75cda591",
+   "kaynak": "TRT Haber",
+   "baslik": "Bodrum'da otomobil park halindeki kamyonete çarptı: Kaza anı kamerada",
+   "ozet": "Muğla'nın Bodrum ilçesinde sürücüsünün kontrolünden çıkan otomobil park halindeki kamyonete çarptı. 2 kişinin yaralandığı kaza, güvenlik kamerasına yansıdı.",
+   "link": "https://www.trthaber.com/haber/turkiye/bodrumda-otomobil-park-halindeki-kamyonete-carpti-kaza-ani-kamerada-965843.html",
+   "zaman": "2026-12-08T13:51:00+03:00",
+   "kelimeler": [
+    "ani",
+    "bodru",
+    "carpt",
+    "halin",
+    "kamer",
+    "kamyo",
+    "kaza",
+    "otomo",
+    "park"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
+  },
+  "5331b264bf8a": {
+   "id": "5331b264bf8a",
+   "kaynak": "AA",
+   "baslik": "AB bütçesinde tarıma öncelik vermeyi sürdürecek",
+   "ozet": "Avrupa Birliği (AB) Komisyonu Başkanı Ursula von der Leyen, gıda güvenliğinin sağlanması ve çiftçi gelirlerinin korunması için tarımın AB'nin gelecek bütçesinin temel unsurlarından biri olacağını söyledi.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/ab-butcesinde-tarima-oncelik-vermeyi-surdurecek/4151752",
+   "zaman": "2026-12-08T14:05:44+03:00",
+   "kelimeler": [
+    "ab",
+    "butce",
+    "oncel",
+    "surdu",
+    "tarim",
+    "verme"
+   ],
+   "durum": "yeni",
    "oncelikli": false
+  },
+  "c1b84516d1e7": {
+   "id": "c1b84516d1e7",
+   "kaynak": "TRT Haber",
+   "baslik": "Cumhurbaşkanı Erdoğan, Suriye Hürriyet Günü'nü tebrik etti",
+   "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, 8 Aralık Suriye Hürriyet Günü'nü kutlayarak, Türkiye'nin Suriye'yi savunma, ulaştırma ve enerji başta olmak üzere her alanda güçlü bir şekilde desteklemeye devam edeceğini bildirdi.",
+   "link": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-suriye-hurriyet-gununu-tebrik-etti-965845.html",
+   "zaman": "2026-12-08T14:10:00+03:00",
+   "kelimeler": [
+    "cumhu",
+    "erdog",
+    "etti",
+    "gunu",
+    "hurri",
+    "nu",
+    "suriy",
+    "tebri"
+   ],
+   "durum": "yeni",
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "Hürriyet"
+   ]
+  },
+  "873be04345d1": {
+   "id": "873be04345d1",
+   "kaynak": "AA",
+   "baslik": "İsrail'in ateşkese rağmen Gazze'ye düzenlediği saldırılarda son 24 saatte 2 Filistinli hayatını kaybetti",
+   "ozet": "İsrail ordusunun ateşkese rağmen Gazze Şeridi'ne düzenlediği saldırılarda son 24 saatte 2 kişi yaşamını yitirdi, 9 kişi yaralandı.",
+   "link": "https://www.aa.com.tr/tr/dunya/israilin-ateskese-ragmen-gazzeye-duzenledigi-saldirilarda-son-24-saatte-2-filistinli-hayatini-kaybetti/4151764",
+   "zaman": "2026-12-08T14:13:53+03:00",
+   "kelimeler": [
+    "24",
+    "atesk",
+    "duzen",
+    "filis",
+    "gazze",
+    "hayat",
+    "in",
+    "israi",
+    "kaybe",
+    "ragme",
+    "saatt",
+    "saldi",
+    "ye"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "3172f6b3ea05"
+  },
+  "efe63b39aa0b": {
+   "id": "efe63b39aa0b",
+   "kaynak": "BBC Türkçe",
+   "baslik": "Galatasaray, Atina deplasmanında AEK karşısında",
+   "ozet": "Galatasaray, UEFA Şampiyonlar Ligi'nin altıncı hafta maçında Yunan temsilcisi AEK ile deplasmanda oynayacak",
+   "link": "https://www.bbc.com/turkce/articles/cr62yxwp5jdyo",
+   "zaman": "2026-12-08T14:14:02+03:00",
+   "kelimeler": [
+    "aek",
+    "atina",
+    "depla",
+    "galat",
+    "karsi"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "04baca065e3c"
+  },
+  "b1be67e487d8": {
+   "id": "b1be67e487d8",
+   "kaynak": "AA",
+   "baslik": "Antalya için zirai don uyarısı",
+   "ozet": "Antalya'nın sahil kesimleri için hafif zirai don uyarısı yapıldı.",
+   "link": "https://www.aa.com.tr/tr/gundem/antalya-icin-zirai-don-uyarisi/4151766",
+   "zaman": "2026-12-08T14:15:21+03:00",
+   "kelimeler": [
+    "antal",
+    "don",
+    "uyari",
+    "zirai"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "6aa7b8e72c11": {
+   "id": "6aa7b8e72c11",
+   "kaynak": "AA",
+   "baslik": "Avustralya'da posta şirketine yönelik siber saldırıda 5 milyondan fazla kişinin verileri çalındı",
+   "ozet": "Avustralya'nın ulusal posta şirketi Australia Post, düzenlenen siber saldırıda 5 milyondan fazla kişinin kişisel bilgilerinin ele geçirildiğini belirtti.",
+   "link": "https://www.aa.com.tr/tr/dunya/avustralyada-posta-sirketine-yonelik-siber-saldirida-5-milyondan-fazla-kisinin-verileri-calindi/4151769",
+   "zaman": "2026-12-08T14:17:25+03:00",
+   "kelimeler": [
+    "avust",
+    "calin",
+    "fazla",
+    "kisin",
+    "milyo",
+    "posta",
+    "saldi",
+    "siber",
+    "sirke",
+    "veril",
+    "yonel"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "39e6fc62ef9a"
+  },
+  "7c2dc93a31c1": {
+   "id": "7c2dc93a31c1",
+   "kaynak": "TRT Haber",
+   "baslik": "Kanada'nın Toronto kentinde artan maymun çiçeği vakaları nedeniyle salgın ilan edildi",
+   "ozet": "Kanada'nın Ontario eyaletine bağlı Toronto şehrinde, maymun çiçeği vakalarının artması nedeniyle kent çapında salgın ilan edildi.",
+   "link": "https://www.trthaber.com/haber/dunya/kanadanin-toronto-kentinde-artan-maymun-cicegi-vakalari-nedeniyle-salgin-ilan-edildi-965846.html",
+   "zaman": "2026-12-08T14:18:00+03:00",
+   "kelimeler": [
+    "artan",
+    "ciceg",
+    "edild",
+    "ilan",
+    "kanad",
+    "kenti",
+    "maymu",
+    "neden",
+    "nin",
+    "salgi",
+    "toron",
+    "vakal"
+   ],
+   "durum": "yeni",
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "AA"
+   ]
+  },
+  "2e7d62d8019f": {
+   "id": "2e7d62d8019f",
+   "kaynak": "Hürriyet",
+   "baslik": "Cumhurbaşkanı Erdoğan’dan Suriye mesajı: 8 Aralık Hürriyet Günü kutlu olsun",
+   "ozet": "Cumhurbaşkanı Erdoğan, 8 Aralık Suriye Hürriyet Günü dolayısıyla yayımladığı mesajda Suriye halkını tebrik ederek umut vurgusu yaptı.",
+   "link": "https://www.hurriyet.com.tr/gundem/cumhurbaskani-erdogandan-suriye-mesaji-8-aralik-hurriyet-gunu-kutlu-olsun-43406496",
+   "zaman": "2026-12-08T14:19:54+03:00",
+   "kelimeler": [
+    "arali",
+    "cumhu",
+    "dan",
+    "erdog",
+    "gunu",
+    "hurri",
+    "kutlu",
+    "mesaj",
+    "olsun",
+    "suriy"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "c1b84516d1e7"
+  },
+  "d928f2b3de51": {
+   "id": "d928f2b3de51",
+   "kaynak": "TRT Haber",
+   "baslik": "Balıkesir'de tarım arazisini kirleten tesise 105 milyon lira ceza",
+   "ozet": "Balıkesir'in Gönen ilçesindeki tarım arazisine tehlikeli atık döktüğü tespit edilen atık işleme tesisine 105 milyon TL idari cezası kesildi. Sorumlular hakkında suç duyurusunda bulunuldu ve tesisin kapatılması için işlem başlatıldı.",
+   "link": "https://www.trthaber.com/haber/turkiye/balikesirde-tarim-arazisini-kirleten-tesise-105-milyon-lira-ceza-965847.html",
+   "zaman": "2026-12-08T14:21:00+03:00",
+   "kelimeler": [
+    "105",
+    "arazi",
+    "balik",
+    "ceza",
+    "kirle",
+    "lira",
+    "milyo",
+    "tarim",
+    "tesis"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "6342333a9917": {
+   "id": "6342333a9917",
+   "kaynak": "AA",
+   "baslik": "Brüksel'de gazeteciler, AB belgelerine erişimde yaşanan güçlükleri protesto etti",
+   "ozet": "Belçika'nın başkenti Brüksel'de gazeteciler, Avrupa Birliği (AB) Komisyonunun resmi belgelere erişimde çıkardığı engelleri protesto etti.",
+   "link": "https://www.aa.com.tr/tr/dunya/brukselde-gazeteciler-ab-belgelerine-erisimde-yasanan-guclukleri-protesto-etti/4151775",
+   "zaman": "2026-12-08T14:21:27+03:00",
+   "kelimeler": [
+    "ab",
+    "belge",
+    "bruks",
+    "erisi",
+    "etti",
+    "gazet",
+    "guclu",
+    "prote",
+    "yasan"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "7df74c4737c4": {
+   "id": "7df74c4737c4",
+   "kaynak": "AA",
+   "baslik": "Kanada'nın Toronto kentinde artan maymun çiçeği vakaları nedeniyle salgın ilan edildi",
+   "ozet": "Kanada'nın Ontario eyaletine bağlı Toronto şehrinde, maymun çiçeği vakalarının artması nedeniyle kent çapında salgın ilan edildi.",
+   "link": "https://www.aa.com.tr/tr/dunya/kanadanin-toronto-kentinde-artan-maymun-cicegi-vakalari-nedeniyle-salgin-ilan-edildi/4151777",
+   "zaman": "2026-12-08T14:21:42+03:00",
+   "kelimeler": [
+    "artan",
+    "ciceg",
+    "edild",
+    "ilan",
+    "kanad",
+    "kenti",
+    "maymu",
+    "neden",
+    "nin",
+    "salgi",
+    "toron",
+    "vakal"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "7c2dc93a31c1"
+  },
+  "a012ff6886e5": {
+   "id": "a012ff6886e5",
+   "kaynak": "AA",
+   "baslik": "Almanya'da Saksonya-Anhalt Eyalet Meclisi'ndeki başbakanlık seçimi ikinci tura kaldı",
+   "ozet": "Almanya'nın Saksonya-Anhalt Eyalet Meclisi'nde yapılan başbakanlık seçiminde adaylardan hiçbirinin yeterli oya ulaşamaması nedeniyle seçim ikinci tura kaldı.",
+   "link": "https://www.aa.com.tr/tr/dunya/almanyada-saksonya-anhalt-eyalet-meclisindeki-basbakanlik-secimi-ikinci-tura-kaldi/4151779",
+   "zaman": "2026-12-08T14:22:43+03:00",
+   "kelimeler": [
+    "alman",
+    "anhal",
+    "basba",
+    "eyale",
+    "ikinc",
+    "kaldi",
+    "mecli",
+    "ndeki",
+    "sakso",
+    "secim",
+    "tura"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "12ec00ac6160": {
+   "id": "12ec00ac6160",
+   "kaynak": "AA",
+   "baslik": "Ulaştırma ve Altyapı Bakanı Uraloğlu, AA Genel Müdürü Karagöz ile görüştü",
+   "ozet": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, Anadolu Ajansı (AA) Yönetim Kurulu Başkanı ve Genel Müdürü Serdar Karagöz'ü kabul etti.",
+   "link": "https://www.aa.com.tr/tr/gundem/ulastirma-ve-altyapi-bakani-uraloglu-aa-genel-muduru-karagoz-ile-gorustu/4151782",
+   "zaman": "2026-12-08T14:24:44+03:00",
+   "kelimeler": [
+    "aa",
+    "altya",
+    "bakan",
+    "genel",
+    "gorus",
+    "karag",
+    "mudur",
+    "ulast",
+    "uralo"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "a92531fbe53e": {
+   "id": "a92531fbe53e",
+   "kaynak": "AA",
+   "baslik": "Cumhurbaşkanı Erdoğan: Türkiye olarak Suriye'yi her alanda güçlü bir şekilde desteklemeye devam edeceğiz",
+   "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, \"Türkiye olarak Suriye'yi, Suriyeli kardeşlerimizi savunma, ulaştırma ve enerji başta olmak üzere her alanda güçlü bir şekilde desteklemeye devam edeceğiz.\" ifadesini kullandı.",
+   "link": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-turkiye-olarak-suriyeyi-her-alanda-guclu-bir-sekilde-desteklemeye-devam-edecegiz/4151786",
+   "zaman": "2026-12-08T14:25:57+03:00",
+   "kelimeler": [
+    "aland",
+    "cumhu",
+    "deste",
+    "devam",
+    "edece",
+    "erdog",
+    "guclu",
+    "her",
+    "sekil",
+    "suriy",
+    "turki",
+    "yi"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "fe6b77a32cb2"
   }
  },
  "kayit": [
+  "08.12 14:33:22  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): Hürriyet · Mezardaki vatandaşa ve aşçıya milyonluk makbuz kesmişler: Tarladan mar",
+  "08.12 14:31:10  9 yeni haber",
   "08.12 14:15:52  6 yeni haber",
   "08.12 14:01:21  9 yeni haber",
   "08.12 13:45:55  5 yeni haber",
@@ -27928,9 +28262,7 @@
   "06.12 12:01:25  15 yeni haber",
   "06.12 11:31:08  7 yeni haber",
   "06.12 11:16:20  9 yeni haber",
-  "06.12 11:01:19  2 yeni haber",
-  "06.12 10:48:44  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Story + Facebook_reels): XHABER · Kazakistan'da kıyafetleri alev almasına rağmen 4'ü çocuk 11 kişinin ku",
-  "06.12 10:45:56  4 yeni haber"
+  "06.12 11:01:19  2 yeni haber"
  ],
  "otomatik": false
 }
