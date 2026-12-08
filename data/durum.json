@@ -1,26 +1,5 @@
 {
  "haberler": {
-  "0025dedf0c4f": {
-   "id": "0025dedf0c4f",
-   "kaynak": "AA",
-   "baslik": "D-100 kara yolunun Bolu Dağı geçişinde kar etkili oluyor",
-   "ozet": "D-100 kara yolunun Bolu Dağı kesiminde kar yağışı başladı.",
-   "link": "https://www.aa.com.tr/tr/gundem/d-100-kara-yolunun-bolu-dagi-gecisinde-kar-etkili-oluyor/4149069",
-   "zaman": "2026-12-05T19:17:27+03:00",
-   "kelimeler": [
-    "100",
-    "bolu",
-    "dagi",
-    "etkil",
-    "gecis",
-    "kar",
-    "kara",
-    "oluyo",
-    "yolun"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "8ef213c487ac": {
    "id": "8ef213c487ac",
    "kaynak": "Hürriyet",
@@ -105,29 +84,6 @@
    "durum": "tekrar",
    "oncelikli": true,
    "tekrar_of": "7498a116b8e8"
-  },
-  "3e523c948c32": {
-   "id": "3e523c948c32",
-   "kaynak": "AA",
-   "baslik": "AK Parti Genel Başkan Yardımcısı Zorlu Yozgat'ta ziyaretlerde bulundu",
-   "ozet": "AK Parti Genel Başkan Yardımcısı ve Türk Devletleri ile İlişkiler Başkanı Kürşad Zorlu, Yozgat'ın Yerköy ilçesinde çeşitli ziyaretlerde bulundu.",
-   "link": "https://www.aa.com.tr/tr/gundem/ak-parti-genel-baskan-yardimcisi-zorlu-yozgatta-ziyaretlerde-bulundu/4149072",
-   "zaman": "2026-12-05T19:25:48+03:00",
-   "kelimeler": [
-    "ak",
-    "baska",
-    "bulun",
-    "genel",
-    "parti",
-    "ta",
-    "yardi",
-    "yozga",
-    "ziyar",
-    "zorlu"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "2c6715503a2e"
   },
   "5f8f387cb024": {
    "id": "5f8f387cb024",
@@ -27725,7 +27681,10 @@
     "yaz"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "Hürriyet"
+   ]
   },
   "acfd6c8dd707": {
    "id": "acfd6c8dd707",
@@ -28493,9 +28452,91 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "1ef26d38e096": {
+   "id": "1ef26d38e096",
+   "kaynak": "Hürriyet",
+   "baslik": "RTÜK \"Susuz Yaz\" dizisi hakkında inceleme başlattı",
+   "ozet": "Radyo ve Televizyon Üst Kurulu (RTÜK), \"Susuz Yaz\" dizisi hakkında inceleme başlatıldığını bildirdi.",
+   "link": "https://www.hurriyet.com.tr/gundem/rtuk-susuz-yaz-dizisi-hakkinda-inceleme-baslatti-43406910",
+   "zaman": "2026-12-08T19:18:00+03:00",
+   "kelimeler": [
+    "basla",
+    "dizis",
+    "hakki",
+    "incel",
+    "rtuk",
+    "susuz",
+    "yaz"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "4492ce5f01a7"
+  },
+  "b4467b082d7e": {
+   "id": "b4467b082d7e",
+   "kaynak": "AA",
+   "baslik": "Gazeteci-yazar Esra Elönü, Gazze'de yaşananların unutulmamasında şiirin rolünü anlattı",
+   "ozet": "Gazze'de yaşananlar, yalnızca şehrin yıkımı, yerinden edilen insanlar ve kayıplarla değil, geride kalanların hafızasında açtığı derin yaralarla da tarihe geçiyor.",
+   "link": "https://www.aa.com.tr/tr/kultur/gazeteci-yazar-esra-elonu-gazzede-yasananlarin-unutulmamasinda-siirin-rolunu-anlatti/4152188",
+   "zaman": "2026-12-08T19:19:14+03:00",
+   "kelimeler": [
+    "anlat",
+    "elonu",
+    "esra",
+    "gazet",
+    "gazze",
+    "rolun",
+    "siiri",
+    "unutu",
+    "yasan",
+    "yazar"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "2e3a4011df25": {
+   "id": "2e3a4011df25",
+   "kaynak": "AA",
+   "baslik": "Dışişleri Bakanı Fidan, ABD Dışişleri Bakanı Rubio ile telefonda görüştü",
+   "ozet": "Dışişleri Bakanı Fidan'ın, ABD Dışişleri Bakanı Rubio ile yaptığı telefon görüşmesinde bölgesel gelişmeler ele alındı.",
+   "link": "https://www.aa.com.tr/tr/gundem/disisleri-bakani-fidan-abd-disisleri-bakani-rubio-ile-telefonda-gorustu/4152195",
+   "zaman": "2026-12-08T19:25:34+03:00",
+   "kelimeler": [
+    "abd",
+    "bakan",
+    "disis",
+    "fidan",
+    "gorus",
+    "rubio",
+    "telef"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "ee9b034613a1"
+  },
+  "1725ddb6c615": {
+   "id": "1725ddb6c615",
+   "kaynak": "Sözcü",
+   "baslik": "Eğitime kar engeli! Tatil haberleri art arda geldi",
+   "ozet": "",
+   "link": "https://www.sozcu.com.tr/turkiye-de-9-aralik-2026-hangi-illerde-okullar-tatil-edildi-p387905",
+   "zaman": "2026-12-08T19:29:17+03:00",
+   "kelimeler": [
+    "arda",
+    "art",
+    "egiti",
+    "engel",
+    "geldi",
+    "kar",
+    "tatil"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "08.12 19:31:19  2 yeni haber",
   "08.12 19:18:27  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): Sözcü · Asgari ücret görüşmelerinde ilk günün saati değişti!",
   "08.12 19:16:00  6 yeni haber",
   "08.12 19:01:36  5 yeni haber",
@@ -28694,8 +28735,7 @@
   "06.12 16:46:01  4 yeni haber",
   "06.12 16:31:16  5 yeni haber",
   "06.12 16:15:59  3 yeni haber",
-  "06.12 16:01:24  1 yeni haber",
-  "06.12 15:45:58  3 yeni haber"
+  "06.12 16:01:24  1 yeni haber"
  ],
  "otomatik": false
 }
