@@ -1,100 +1,5 @@
 {
  "haberler": {
-  "2e90e07e2978": {
-   "id": "2e90e07e2978",
-   "kaynak": "NTV",
-   "baslik": "Tek dalı bile hayattan koparabilir. Aile ölümden dönünce uyarılar arttı, dikkat edilmesi gerekenler",
-   "ozet": "Baldıran otu nedeniyle bir aile ölümden döndü. Uzmanlar, maydanoz ile çok benzeyen bu bitkiye karşı uyarıyor.",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-tek-dali-bile-hayattan-koparabilir-aile-olumden-donunce-uyarilar-artti-dikkat-edilmesi-gerekenler-1754020",
-   "zaman": "2026-12-05T10:10:18+03:00",
-   "kelimeler": [
-    "aile",
-    "artti",
-    "bile",
-    "dali",
-    "dikka",
-    "donun",
-    "edilm",
-    "gerek",
-    "hayat",
-    "kopar",
-    "olumd",
-    "tek",
-    "uyari"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "f745c01545b2": {
-   "id": "f745c01545b2",
-   "kaynak": "NTV",
-   "baslik": "İstanbul'da kar yağışı alarmı. AKOM uyardı, kar en yoğun saatte şehir merkezine inecek",
-   "ozet": "İstanbul'da kar yağışı pazar gecesi başlayacak. Pazartesi sabahı şehir merkezinde beyaz örtü oluşma ihtimali var.",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-istanbulda-kar-yagisi-alarmi-akom-uyardi-kar-en-yogun-saatte-sehir-merkezine-inecek-1754025",
-   "zaman": "2026-12-05T10:11:07+03:00",
-   "kelimeler": [
-    "akom",
-    "alarm",
-    "inece",
-    "istan",
-    "kar",
-    "merke",
-    "saatt",
-    "sehir",
-    "uyard",
-    "yagis",
-    "yogun"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "c06061d35e55"
-  },
-  "6c06190969d1": {
-   "id": "6c06190969d1",
-   "kaynak": "TRT Haber",
-   "baslik": "Dış ticaret denetimlerinde 18,6 milyar lira ek tahakkuk ve ceza uygulandı",
-   "ozet": "Ticaret Bakanlığı bu yılın 11 ayında dış ticaret işlemleri kapsamında yapılan sonradan ve ikincil kontrol denetimleri sonucunda toplam 18,6 milyar liralık ek tahakkuk ve ceza kararı düzenlendiğini açıkladı.",
-   "link": "https://www.trthaber.com/haber/ekonomi/dis-ticaret-denetimlerinde-186-milyar-lira-ek-tahakkuk-ve-ceza-uygulandi-965512.html",
-   "zaman": "2026-12-05T10:08:00+03:00",
-   "kelimeler": [
-    "18",
-    "ceza",
-    "denet",
-    "dis",
-    "ek",
-    "lira",
-    "milya",
-    "tahak",
-    "ticar",
-    "uygul"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "edcf31214941"
-  },
-  "ec5ad9f352af": {
-   "id": "ec5ad9f352af",
-   "kaynak": "AA",
-   "baslik": "Edirne'de özel vize başvuru merkezine silahlı saldırıya ilişkin 2 şüpheli gözaltına alındı",
-   "ozet": "Edirne'de özel vize başvuru merkezine silahlı saldırı düzenleyen şüpheli ile olayda kullanılan aracın sürücüsü gözaltına alındı.",
-   "link": "https://www.aa.com.tr/tr/gundem/edirnede-ozel-vize-basvuru-merkezine-silahli-saldiriya-iliskin-2-supheli-gozaltina-alindi/4148605",
-   "zaman": "2026-12-05T10:12:26+03:00",
-   "kelimeler": [
-    "alind",
-    "basvu",
-    "edirn",
-    "gozal",
-    "ilisk",
-    "merke",
-    "ozel",
-    "saldi",
-    "silah",
-    "suphe",
-    "vize"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "4c9479470d96": {
    "id": "4c9479470d96",
    "kaynak": "Hürriyet",
@@ -15318,7 +15223,8 @@
     "voley"
    ],
    "durum": "yeni",
-   "oncelikli": true
+   "oncelikli": true,
+   "diger_kaynaklar": []
   },
   "046c7f816832": {
    "id": "046c7f816832",
@@ -15644,7 +15550,8 @@
     "gune"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "6f9748e25656": {
    "id": "6f9748e25656",
@@ -25565,7 +25472,8 @@
     "tbmm"
    ],
    "durum": "yeni",
-   "oncelikli": true
+   "oncelikli": true,
+   "diger_kaynaklar": []
   },
   "bcb5c42d5a66": {
    "id": "bcb5c42d5a66",
@@ -26095,9 +26003,136 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "f89edff5d9e7": {
+   "id": "f89edff5d9e7",
+   "kaynak": "TRT Haber",
+   "baslik": "İletişim Başkanı Duran'dan Bekir Bozdağ için başsağlığı mesajı",
+   "ozet": "İletişim Başkanı Burhanettin Duran, sosyal medya hesabından paylaştığı mesajla AK Parti Şanlıurfa Milletvekili Bekir Bozdağ'ın vefatı dolayısıyla taziyelerini iletti.",
+   "link": "https://www.trthaber.com/haber/gundem/iletisim-baskani-durandan-bekir-bozdag-icin-bassagligi-mesaji-965792.html",
+   "zaman": "2026-12-08T09:57:00+03:00",
+   "kelimeler": [
+    "baska",
+    "bassa",
+    "bekir",
+    "bozda",
+    "dan",
+    "duran",
+    "ileti",
+    "mesaj"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "f7858c456aed"
+  },
+  "a9e88b5899cd": {
+   "id": "a9e88b5899cd",
+   "kaynak": "Hürriyet",
+   "baslik": "Kitaplık ardında gizli oda, ikinci kattan halatla kaçış: Masaj salonuna yapılan denetim kamerada",
+   "ozet": "Hatay'da polisin denetlediği masaj salonunda ortaya çıkarılan gizli geçit ve ipe tutunarak binadan kaçma girişimi polis ekiplerince anbean kayda alındı; kaçmaya çalışan şahıslar yan binada yakalandı.",
+   "link": "https://www.hurriyet.com.tr/gundem/kitaplik-ardinda-gizli-oda-ikinci-kattan-halatla-kacis-masaj-salonuna-yapilan-denetim-kamerada-43405880",
+   "zaman": "2026-12-08T10:01:29+03:00",
+   "kelimeler": [
+    "ardin",
+    "denet",
+    "gizli",
+    "halat",
+    "ikinc",
+    "kacis",
+    "kamer",
+    "katta",
+    "kitap",
+    "masaj",
+    "oda",
+    "salon",
+    "yapil"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "8d1d34d590d9": {
+   "id": "8d1d34d590d9",
+   "kaynak": "AA",
+   "baslik": "VakıfBank, FIVB Kulüpler Dünya Şampiyonası'nda yarın Al Ahly ile karşılaşacak",
+   "ozet": "VakıfBank Voleybol Takımı, FIVB Kadınlar Kulüpler Dünya Şampiyonası'ndaki ikinci maçında yarın Mısır'ın Al Ahly ekibiyle karşı karşıya gelecek.",
+   "link": "https://www.aa.com.tr/tr/spor/vakifbank-fivb-kulupler-dunya-sampiyonasinda-yarin-al-ahly-ile-karsilasacak/4151339",
+   "zaman": "2026-12-08T10:01:38+03:00",
+   "kelimeler": [
+    "ahly",
+    "al",
+    "dunya",
+    "fivb",
+    "karsi",
+    "kulup",
+    "nda",
+    "sampi",
+    "vakif",
+    "yarin"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "6c182fead7fb"
+  },
+  "8b3532a78656": {
+   "id": "8b3532a78656",
+   "kaynak": "AA",
+   "baslik": "Borsa güne yükselişle başladı",
+   "ozet": "Borsa İstanbul'da BIST 100 endeksi, güne yüzde 0,32 yükselişle 10.726,42 puandan başladı.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/borsa-gune-yukselisle-basladi/4151340",
+   "zaman": "2026-12-08T10:01:47+03:00",
+   "kelimeler": [
+    "basla",
+    "borsa",
+    "gune",
+    "yukse"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "2423fc4539a9"
+  },
+  "baafbbb2b9c0": {
+   "id": "baafbbb2b9c0",
+   "kaynak": "AA",
+   "baslik": "Başkentte terör örgütü DEAŞ'a yönelik soruşturmada 9 şüpheli gözaltına alındı",
+   "ozet": "Ankara'da terör örgütü DEAŞ'a yönelik soruşturma kapsamında düzenlenen operasyonda 9 şüpheli gözaltına alındı.",
+   "link": "https://www.aa.com.tr/tr/gundem/baskentte-teror-orgutu-deasa-yonelik-sorusturmada-9-supheli-gozaltina-alindi/4151345",
+   "zaman": "2026-12-08T10:05:41+03:00",
+   "kelimeler": [
+    "alind",
+    "baske",
+    "deas",
+    "gozal",
+    "orgut",
+    "sorus",
+    "suphe",
+    "teror",
+    "yonel"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "10b6ae2c57f3": {
+   "id": "10b6ae2c57f3",
+   "kaynak": "AA",
+   "baslik": "Samsun'da işçi servisi devrildi, 23 kişi yaralandı",
+   "ozet": "Samsun'un Çarşamba ilçesinde işçi servis midibüsünün devrilmesi sonucu 23 kişi yaralandı.",
+   "link": "https://www.aa.com.tr/tr/gundem/samsunda-isci-servisi-devrildi-23-kisi-yaralandi/4151352",
+   "zaman": "2026-12-08T10:10:49+03:00",
+   "kelimeler": [
+    "23",
+    "devri",
+    "isci",
+    "kisi",
+    "samsu",
+    "servi",
+    "yaral"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "08.12 10:15:53  3 yeni haber",
   "08.12 10:01:22  8 yeni haber",
   "08.12 09:48:43  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): Hürriyet · Siyaset dünyasını yasa boğan kayıp: Bekir Bozdağ hayatını kaybetti",
   "08.12 09:45:57  5 yeni haber",
@@ -26296,8 +26331,7 @@
   "06.12 06:01:22  1 yeni haber",
   "06.12 05:15:55  1 yeni haber",
   "06.12 03:31:07  1 yeni haber",
-  "06.12 03:15:59  1 yeni haber",
-  "06.12 03:01:25  3 yeni haber"
+  "06.12 03:15:59  1 yeni haber"
  ],
  "otomatik": false
 }
