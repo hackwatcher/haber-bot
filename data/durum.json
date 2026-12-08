@@ -1,24 +1,5 @@
 {
  "haberler": {
-  "24b84b9c382a": {
-   "id": "24b84b9c382a",
-   "kaynak": "TRT Haber",
-   "baslik": "Gazze'de 12 çadır kampı sular altında kaldı",
-   "ozet": "Gazze Şeridi'nde etkili olan şiddetli yağışlar nedeniyle çoğunu kadın, çocuk ve yaşlıların oluşturduğu yerinden edilmiş 4 binden fazla Filistinlinin yaşadığı 12 çadır kampının sular altında kaldığı belirtildi.",
-   "link": "https://www.trthaber.com/haber/dunya/gazzede-12-cadir-kampi-sular-altinda-kaldi-965506.html",
-   "zaman": "2026-12-05T04:07:00+03:00",
-   "kelimeler": [
-    "12",
-    "altin",
-    "cadir",
-    "gazze",
-    "kaldi",
-    "kampi",
-    "sular"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "7498a116b8e8": {
    "id": "7498a116b8e8",
    "kaynak": "NTV",
@@ -24915,9 +24896,34 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "46bd210dce08": {
+   "id": "46bd210dce08",
+   "kaynak": "AA",
+   "baslik": "NASA, Nancy Grace Roman Uzay Teleskobu'nun elde ettiği ilk görüntüleri yayınladı",
+   "ozet": "ABD Ulusal Havacılık ve Uzay Dairesi (NASA) \"geniş görüş alanına sahip\" Nancy Grace Roman Uzay Teleskobu'nun elde ettiği ilk görüntüleri yayınladı.",
+   "link": "https://www.aa.com.tr/tr/gundem/nasa-nancy-grace-roman-uzay-teleskobunun-elde-ettigi-ilk-goruntuleri-yayinladi/4151239",
+   "zaman": "2026-12-08T03:51:22+03:00",
+   "kelimeler": [
+    "elde",
+    "ettig",
+    "gorun",
+    "grace",
+    "ilk",
+    "nancy",
+    "nasa",
+    "nun",
+    "roman",
+    "teles",
+    "uzay",
+    "yayin"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "08.12 04:15:56  1 yeni haber",
   "08.12 03:45:54  4 yeni haber",
   "08.12 03:45:54  Akış okunamadı: AA: HTTPSConnectionPool(host='www.aa.com.tr', port=443): Max retries exceeded with url: /tr/rss/default?cat=guncel (Caused by NameResolutionError(\"HTTPSConnection(host='www.aa.com.tr', port=443): Failed to resolve 'www.aa.com.tr' ([Errno -2] Name or service not known)\"))",
   "08.12 03:01:40  1 yeni haber",
@@ -25116,8 +25122,7 @@
   "05.12 21:46:04  2 yeni haber",
   "05.12 21:31:29  1 yeni haber",
   "05.12 21:16:09  3 yeni haber",
-  "05.12 21:01:20  1 yeni haber",
-  "05.12 20:45:54  1 yeni haber"
+  "05.12 21:01:20  1 yeni haber"
  ],
  "otomatik": false
 }
