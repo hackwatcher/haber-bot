@@ -1,24 +1,5 @@
 {
  "haberler": {
-  "db10e4902714": {
-   "id": "db10e4902714",
-   "kaynak": "TRT Haber",
-   "baslik": "İstanbul ve Gümüşhane'deki bazı taşınmazlar acele kamulaştırılacak",
-   "ozet": "İstanbul ve Gümüşhane'de yürütülen projeler nedeniyle bazı taşınmazların acele kamulaştırılması kararlaştırıldı.",
-   "link": "https://www.trthaber.com/haber/ekonomi/istanbul-ve-gumushanedeki-bazi-tasinmazlar-acele-kamulastirilacak-965510.html",
-   "zaman": "2026-12-05T08:56:00+03:00",
-   "kelimeler": [
-    "acele",
-    "bazi",
-    "deki",
-    "gumus",
-    "istan",
-    "kamul",
-    "tasin"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "663ebfeaae69": {
    "id": "663ebfeaae69",
    "kaynak": "Hürriyet",
@@ -25402,7 +25383,10 @@
     "yapil"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "460bb6e1b735": {
    "id": "460bb6e1b735",
@@ -25423,10 +25407,166 @@
     "vefat"
    ],
    "durum": "yeni",
+   "oncelikli": true,
+   "diger_kaynaklar": []
+  },
+  "efe2a8fee370": {
+   "id": "efe2a8fee370",
+   "kaynak": "AA",
+   "baslik": "Eski Bakan ve AK Parti Şanlıurfa Milletvekili Bekir Bozdağ vefat etti",
+   "ozet": "Eski Adalet Bakanı ve AK Parti Şanlıurfa Milletvekili Bekir Bozdağ 61 yaşında vefat etti.",
+   "link": "https://www.aa.com.tr/tr/gundem/eski-bakan-ve-ak-parti-sanliurfa-milletvekili-bekir-bozdag-vefat-etti/4151273",
+   "zaman": "2026-12-08T08:29:50+03:00",
+   "kelimeler": [
+    "ak",
+    "bakan",
+    "bekir",
+    "bozda",
+    "eski",
+    "etti",
+    "mille",
+    "parti",
+    "sanli",
+    "vefat"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "460bb6e1b735"
+  },
+  "676f38f1769e": {
+   "id": "676f38f1769e",
+   "kaynak": "TRT Haber",
+   "baslik": "Gazze'de şiddetli fırtına 100 binden fazla çadıra zarar verdi",
+   "ozet": "Gazze, bu kışın şu ana kadarki en şiddetli hava koşullarına maruz kalırken, şiddetli rüzgar ve sağanak yağış yüz binlerce yerinden edilmiş Filistinlinin barınağını sular altında bıraktı veya kullanılamaz hale getirdi.",
+   "link": "https://www.trthaber.com/haber/dunya/gazzede-siddetli-firtina-100-binden-fazla-cadira-zarar-verdi-965777.html",
+   "zaman": "2026-12-08T08:37:00+03:00",
+   "kelimeler": [
+    "100",
+    "binde",
+    "cadir",
+    "fazla",
+    "firti",
+    "gazze",
+    "sidde",
+    "verdi",
+    "zarar"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "a5b36c6b7342": {
+   "id": "a5b36c6b7342",
+   "kaynak": "AA",
+   "baslik": "Fenerbahçe, UEFA Şampiyonlar Ligi'nde yarın LASK'a konuk olacak",
+   "ozet": "Fenerbahçe, UEFA Şampiyonlar Ligi'nin altıncı haftasında yarın Avusturya'nın LASK ekibiyle deplasmanda karşı karşıya gelecek.",
+   "link": "https://www.aa.com.tr/tr/spor/fenerbahce-uefa-sampiyonlar-liginde-yarin-laska-konuk-olacak/4151278",
+   "zaman": "2026-12-08T08:41:23+03:00",
+   "kelimeler": [
+    "fener",
+    "konuk",
+    "lask",
+    "ligi",
+    "nde",
+    "olaca",
+    "sampi",
+    "uefa",
+    "yarin"
+   ],
+   "durum": "yeni",
    "oncelikli": true
+  },
+  "f9c77be54a8c": {
+   "id": "f9c77be54a8c",
+   "kaynak": "TRT Haber",
+   "baslik": "Diyarbakır'da FETÖ operasyonunda 4 tutuklama",
+   "ozet": "Diyarbakır'da Fetullahçı Terör Örgütü'nün FETÖ güncel ve öğrenci yapılanmasına yönelik düzenlenen operasyonda gözaltına alınan 18 şüpheliden 4'ü tutuklandı.",
+   "link": "https://www.trthaber.com/haber/turkiye/diyarbakirda-feto-operasyonunda-4-tutuklama-965778.html",
+   "zaman": "2026-12-08T08:49:00+03:00",
+   "kelimeler": [
+    "diyar",
+    "feto",
+    "opera",
+    "tutuk"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "3fd5e7673620"
+  },
+  "9a585a26308b": {
+   "id": "9a585a26308b",
+   "kaynak": "TRT Haber",
+   "baslik": "Michael Jackson'ın ikonik Thriller ceketi açık artırma rekoru kırarak 13,3 milyon dolara satıldı",
+   "ozet": "Michael Jackson'ın \"Thriller\" klibinde giydiği ünlü kırmızı deri ceket, rekor kırarak 13,3 milyon dolara alıcı buldu.",
+   "link": "https://www.trthaber.com/haber/dunya/michael-jacksonin-ikonik-thriller-ceketi-acik-artirma-rekoru-kirarak-133-milyon-dolara-satildi-965779.html",
+   "zaman": "2026-12-08T08:50:00+03:00",
+   "kelimeler": [
+    "13",
+    "acik",
+    "artir",
+    "ceket",
+    "dolar",
+    "ikoni",
+    "in",
+    "jacks",
+    "kirar",
+    "micha",
+    "milyo",
+    "rekor",
+    "satil",
+    "thril"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "337365aaff11": {
+   "id": "337365aaff11",
+   "kaynak": "NTV",
+   "baslik": "Bekir Bozdağ kimdir, neden öldü? Eski Adalet Bakanı Bekir Bozdağ'ın hastalığı neydi?",
+   "ozet": "Türk siyasetinin uzun yıllar kilit noktalarında görev alan isimlerinden eski Adalet Bakanı, eski Başbakan Yardımcısı ve AK Parti Şanlıurfa Milletvekili Bekir Bozdağ, bugün sabah saatlerinde 61 yaşında hayatını kaybetti. Peki, Bekir Bozdağ kimdir, neden öldü?",
+   "link": "https://www.ntv.com.tr/turkiye/bekir-bozdag-kimdir-neden-oldu-eski-adalet-bakani-bekir-bozdagin-hastaligi-neydi-1754438",
+   "zaman": "2026-12-08T08:50:28+03:00",
+   "kelimeler": [
+    "adale",
+    "bakan",
+    "bekir",
+    "bozda",
+    "eski",
+    "hasta",
+    "in",
+    "kimdi",
+    "neden",
+    "neydi"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "515b451d8ec5"
+  },
+  "346d75f5d471": {
+   "id": "346d75f5d471",
+   "kaynak": "NTV",
+   "baslik": "Siyasilerden Bekir Bozdağ için taziye mesajları. \"Vakur duruşu her daim saygıyla anılacak\"",
+   "ozet": "Eski Adalet Bakanı Bekir Bozdağ'ın 61 yaşında hayatını kaybetmesinin ardından siyasetçiler, üzüntülerini dile getiren ve baş sağlığı dileyen mesajlar yayımladı.",
+   "link": "https://www.ntv.com.tr/turkiye/siyasilerden-bekir-bozdag-icin-taziye-mesajlari-vakur-durusu-her-daim-saygiyla-anilacak-1754434",
+   "zaman": "2026-12-08T08:57:57+03:00",
+   "kelimeler": [
+    "anila",
+    "bekir",
+    "bozda",
+    "daim",
+    "durus",
+    "her",
+    "mesaj",
+    "saygi",
+    "siyas",
+    "taziy",
+    "vakur"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "08.12 09:01:33  4 yeni haber",
   "08.12 08:46:02  3 yeni haber",
   "08.12 08:34:29  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): TRT Haber · Gözler Merkez Bankası'nın faiz kararında olacak",
   "08.12 08:31:30  5 yeni haber",
@@ -25625,8 +25765,7 @@
   "06.12 01:18:03  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): AA · Çocuklarda sağlıksız beslenme diyabet riskini artırıyor",
   "06.12 01:16:01  5 yeni haber",
   "06.12 01:01:19  3 yeni haber",
-  "06.12 00:46:16  3 yeni haber",
-  "06.12 00:34:04  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): AA · İstanbul Başakşehir, 5'te 5'i son dakikalarda kaçırdı"
+  "06.12 00:46:16  3 yeni haber"
  ],
  "otomatik": false
 }
