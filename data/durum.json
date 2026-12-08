@@ -1,51 +1,5 @@
 {
  "haberler": {
-  "1209f7fb55d2": {
-   "id": "1209f7fb55d2",
-   "kaynak": "AA",
-   "baslik": "İstanbul Başakşehir, 5'te 5'i son dakikalarda kaçırdı",
-   "ozet": "İstanbul Başakşehir, Trendyol Süper Lig'in 14. haftasında ağırladığı Fenerbahçe ile 2-2 berabere kaldı.",
-   "link": "https://www.aa.com.tr/tr/spor/istanbul-basaksehir-5te-5i-son-dakikalarda-kacirdi/4149136",
-   "zaman": "2026-12-05T21:38:07+03:00",
-   "kelimeler": [
-    "basak",
-    "dakik",
-    "istan",
-    "kacir",
-    "te"
-   ],
-   "durum": "paylasildi",
-   "oncelikli": true,
-   "paylasildi": "2026-12-06T00:34:04.775990+03:00",
-   "ig_id": "18106436270344078",
-   "reels_id": "18012449325006283",
-   "story_id": null,
-   "yorum_id": null,
-   "fb_id": null,
-   "fb_reels_id": "1173072441748271",
-   "slayt": 5,
-   "kanca": "87. DAKİKADA GELEN BERABERLİK"
-  },
-  "8d616ff0c5f7": {
-   "id": "8d616ff0c5f7",
-   "kaynak": "Hürriyet",
-   "baslik": "Dalaman'da silahlı saldırı: BBP İlçe Başkanı ile 1 kişi yaralandı",
-   "ozet": "Muğla'nın Dalaman ilçesinde düzenlenen silahlı saldırıda, Büyük Birlik Partisi (BBP) İlçe Başkanı Çetin Kubilay ile 1 kişi yaralandı.",
-   "link": "https://www.hurriyet.com.tr/gundem/dalamanda-silahli-saldiri-bbp-ilce-baskani-ile-1-kisi-yaralandi-43403054",
-   "zaman": "2026-12-05T21:41:25+03:00",
-   "kelimeler": [
-    "baska",
-    "bbp",
-    "dalam",
-    "ilce",
-    "kisi",
-    "saldi",
-    "silah",
-    "yaral"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "446bcde57663": {
    "id": "446bcde57663",
    "kaynak": "AA",
@@ -63,26 +17,6 @@
     "komsu",
     "sekre",
     "sucla"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "c07f4d998aa0": {
-   "id": "c07f4d998aa0",
-   "kaynak": "TRT Haber",
-   "baslik": "R4 Grubu Dışişleri Bakanları Toplantısı sonrası ortak açıklama",
-   "ozet": "R4 Grubu ülkelerinin dışişleri bakanları, bölge ülkelerinin egemenlik ve bağımsızlıklarını korurken çıkarlarını ve güvenlik kaygılarını da gözeten siyasi ve diplomatik çözümleri destekleme ile ortak eşgüdüm ve istişareyi güçlendirme konusundaki kararlılıklarını vurguladı.",
-   "link": "https://www.trthaber.com/haber/gundem/r4-grubu-disisleri-bakanlari-toplantisi-sonrasi-ortak-aciklama-965565.html",
-   "zaman": "2026-12-05T21:33:00+03:00",
-   "kelimeler": [
-    "acikl",
-    "bakan",
-    "disis",
-    "grubu",
-    "ortak",
-    "r4",
-    "sonra",
-    "topla"
    ],
    "durum": "yeni",
    "oncelikli": false
@@ -28682,7 +28616,10 @@
     "yonet"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "NTV"
+   ]
   },
   "56946c7a3274": {
    "id": "56946c7a3274",
@@ -28896,9 +28833,51 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "b680d62927a7": {
+   "id": "b680d62927a7",
+   "kaynak": "NTV",
+   "baslik": "Dışişleri Bakanı Fidan, Bağdat ve Erbil yönetimlerine diyalog mesajını taşıdı",
+   "ozet": "Dışişleri Bakanı Hakan Fidan, Bağdat ve Erbil'de yaptığı görüşmelerde, taraflara, anlaşmazlıkları diyalog ve müzakereyle çözme mesajını ilettiğini söyledi.",
+   "link": "https://www.ntv.com.tr/turkiye/disisleri-bakani-fidan-bagdat-ve-erbil-yonetimlerine-diyalog-mesajini-tasidi-1754569",
+   "zaman": "2026-12-08T21:32:46+03:00",
+   "kelimeler": [
+    "bagda",
+    "bakan",
+    "disis",
+    "diyal",
+    "erbil",
+    "fidan",
+    "mesaj",
+    "tasid",
+    "yonet"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "28b961afebaf"
+  },
+  "381987e38fe3": {
+   "id": "381987e38fe3",
+   "kaynak": "Sözcü",
+   "baslik": "Futbolda bahis ve şike operasyonu! 4 hakem ve19 futbolcu gözaltında",
+   "ozet": "",
+   "link": "https://www.sozcu.com.tr/futbolda-bahis-ve-sike-operasyonu-8-aralik-2026-p387925",
+   "zaman": "2026-12-08T21:38:42+03:00",
+   "kelimeler": [
+    "bahis",
+    "futbo",
+    "gozal",
+    "hakem",
+    "opera",
+    "sike",
+    "ve19"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "08.12 21:46:04  1 yeni haber",
   "08.12 21:31:21  2 yeni haber",
   "08.12 21:19:26  1 yeni haber",
   "08.12 21:01:32  4 yeni haber",
@@ -29097,8 +29076,7 @@
   "06.12 19:01:49  5 yeni haber",
   "06.12 18:45:54  3 yeni haber",
   "06.12 18:15:55  2 yeni haber",
-  "06.12 18:01:27  3 yeni haber",
-  "06.12 17:46:02  2 yeni haber"
+  "06.12 18:01:27  3 yeni haber"
  ],
  "otomatik": false
 }
