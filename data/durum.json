@@ -28161,7 +28161,8 @@
    "durum": "yeni",
    "oncelikli": false,
    "diger_kaynaklar": [
-    "Hürriyet"
+    "Hürriyet",
+    "TRT Haber"
    ]
   },
   "3fbfd9e36bac": {
@@ -28333,11 +28334,170 @@
     "saati",
     "ucret"
    ],
+   "durum": "paylasildi",
+   "oncelikli": true,
+   "paylasildi": "2026-12-08T19:18:27.918054+03:00",
+   "ig_id": "17979264882171466",
+   "reels_id": "18104038361424153",
+   "story_id": null,
+   "yorum_id": null,
+   "fb_id": null,
+   "fb_reels_id": "1695767009002675",
+   "slayt": 5,
+   "kanca": "TOPLANTI SAATİ DEĞİŞTİ"
+  },
+  "61ed872da0b9": {
+   "id": "61ed872da0b9",
+   "kaynak": "TRT Haber",
+   "baslik": "Bitlis'te otobüs devrildi: 1 ölü",
+   "ozet": "Bitlis'te yolcu otobüsünün devrilmesi sonucu ilk belirlemelere göre 1 kişi öldü, 10 kişi yaralandı.",
+   "link": "https://www.trthaber.com/haber/turkiye/bitliste-otobus-devrildi-1-olu-965870.html",
+   "zaman": "2026-12-08T18:58:00+03:00",
+   "kelimeler": [
+    "bitli",
+    "devri",
+    "olu",
+    "otobu",
+    "te"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "7410f4b1451a"
+  },
+  "3771f360fbcc": {
+   "id": "3771f360fbcc",
+   "kaynak": "AA",
+   "baslik": "İran Devrim Muhafızları Ordusu: Bugüne kadar ABD'ye ait 91 İHA düşürüldü veya ele geçirildi",
+   "ozet": "İran Devrim Muhafızları Ordusu Sözcüsü Hüseyin Muhibbi, bugüne kadar çatışmalarda ABD'ye ait 91 insansız hava aracının (İHA) düşürüldüğünü veya ele geçirildiğini söyledi.",
+   "link": "https://www.aa.com.tr/tr/dunya/iran-devrim-muhafizlari-ordusu-bugune-kadar-abdye-ait-91-iha-dusuruldu-veya-ele-gecirildi/4152174",
+   "zaman": "2026-12-08T19:03:08+03:00",
+   "kelimeler": [
+    "91",
+    "abd",
+    "ait",
+    "bugun",
+    "devri",
+    "dusur",
+    "ele",
+    "gecir",
+    "iha",
+    "iran",
+    "muhaf",
+    "ordus",
+    "veya",
+    "ye"
+   ],
    "durum": "yeni",
-   "oncelikli": true
+   "oncelikli": false
+  },
+  "43d5a4fdc6dc": {
+   "id": "43d5a4fdc6dc",
+   "kaynak": "AA",
+   "baslik": "Mersin'de şiddetli rüzgar nedeniyle bir apartmanın çatısı uçtu",
+   "ozet": "Mersin'de etkili olan şiddetli rüzgar nedeniyle bir apartmanın çatısı uçtu, bazı ağaçlar devrildi.",
+   "link": "https://www.aa.com.tr/tr/gundem/mersinde-siddetli-ruzgar-nedeniyle-bir-apartmanin-catisi-uctu/4152176",
+   "zaman": "2026-12-08T19:05:41+03:00",
+   "kelimeler": [
+    "apart",
+    "catis",
+    "mersi",
+    "neden",
+    "ruzga",
+    "sidde",
+    "uctu"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "5299d58290eb": {
+   "id": "5299d58290eb",
+   "kaynak": "BBC Türkçe",
+   "baslik": "Suriye'de rejim değişikliğinin ikinci yılı: Türkiye'yle ilişkiler nasıl gelişti?",
+   "ozet": "Beşar Esad yönetiminin devrilmesinin ardından geçen iki yılda Türkiye ile yeni Suriye yönetimi arasındaki ilişkiler; güvenlik işbirliği, enerji ve yeniden imar adımları ile bölgesel dengeler ekseninde şekillendi.",
+   "link": "https://www.bbc.com/turkce/articles/cklylpv41q9po",
+   "zaman": "2026-12-08T19:06:00+03:00",
+   "kelimeler": [
+    "degis",
+    "gelis",
+    "ikinc",
+    "ilisk",
+    "nasil",
+    "rejim",
+    "suriy",
+    "turki",
+    "yili",
+    "yle"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "1837064d4d61": {
+   "id": "1837064d4d61",
+   "kaynak": "AA",
+   "baslik": "Diyarbakır'da KADEM Kadın Destek Merkezi'nin açılışı yapıldı",
+   "ozet": "Diyarbakır'da Kadın ve Demokrasi Vakfı (KADEM) Kadın Destek Merkezi'nin açılışı gerçekleştirildi.",
+   "link": "https://www.aa.com.tr/tr/gundem/diyarbakirda-kadem-kadin-destek-merkezinin-acilisi-yapildi/4152185",
+   "zaman": "2026-12-08T19:10:23+03:00",
+   "kelimeler": [
+    "acili",
+    "deste",
+    "diyar",
+    "kadem",
+    "kadin",
+    "merke",
+    "nin",
+    "yapil"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "e80d5ab93dfe": {
+   "id": "e80d5ab93dfe",
+   "kaynak": "BBC Türkçe",
+   "baslik": "Birleşik Tevrat Yahudiliği: Netanyahu iktidarına son verebilecek ultra-Ortodoks ittifak",
+   "ozet": "Birleşik Tevrat Yahudiliğinin elinde bulunan yedi sandalye, Eisenkot'un desteğini genişletebilir, ancak bunları güvence altına almak, müttefiklerinin çoğunun karşı çıktığı askerlik hizmeti konusunda tavizler vermeyi gerektirebilir.",
+   "link": "https://www.bbc.com/turkce/articles/cwly4p781rzzo",
+   "zaman": "2026-12-08T19:12:04+03:00",
+   "kelimeler": [
+    "birle",
+    "iktid",
+    "ittif",
+    "netan",
+    "ortod",
+    "tevra",
+    "ultra",
+    "vereb",
+    "yahud"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "df862d113482": {
+   "id": "df862d113482",
+   "kaynak": "AA",
+   "baslik": "ABD'den İran petrolünün taşınmasına aracılık eden uluslararası ağa yaptırım",
+   "ozet": "ABD Hazine Bakanlığı, İran petrolünün taşınmasına ve satışına aracılık eden, eski Ukraynalı milletvekili ve Rusya vatandaşı Viktor Baranskyi ile bağlantılı uluslararası deniz taşımacılığı ağına yaptırım uyguladı.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/abdden-iran-petrolunun-tasinmasina-aracilik-eden-uluslararasi-aga-yaptirim/4152187",
+   "zaman": "2026-12-08T19:12:56+03:00",
+   "kelimeler": [
+    "abd",
+    "aga",
+    "araci",
+    "den",
+    "eden",
+    "iran",
+    "petro",
+    "tasin",
+    "ulusl",
+    "yapti"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "08.12 19:18:27  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): Sözcü · Asgari ücret görüşmelerinde ilk günün saati değişti!",
+  "08.12 19:16:00  6 yeni haber",
   "08.12 19:01:36  5 yeni haber",
   "08.12 18:46:04  1 yeni haber",
   "08.12 18:33:34  1 yeni haber",
@@ -28535,9 +28695,7 @@
   "06.12 16:31:16  5 yeni haber",
   "06.12 16:15:59  3 yeni haber",
   "06.12 16:01:24  1 yeni haber",
-  "06.12 15:45:58  3 yeni haber",
-  "06.12 15:31:07  4 yeni haber",
-  "06.12 15:18:31  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): NTV · Kabine yarın toplanıyor. Asgari ücret ve emekli aylıklarına planlanan "
+  "06.12 15:45:58  3 yeni haber"
  ],
  "otomatik": false
 }
