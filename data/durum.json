@@ -1,28 +1,5 @@
 {
  "haberler": {
-  "274694f410e6": {
-   "id": "274694f410e6",
-   "kaynak": "NTV",
-   "baslik": "Bu sabah başlıyor. İstanbul'un 14 ilçesinde saatlerce elektrik kesintisi yaşanacak",
-   "ozet": "Boğaziçi Elektrik Dağıtım A.Ş. (BEDAŞ) tarafından yayımlanan 5 Aralık tarihli kesinti programına göre İstanbul'un 14 ilçesinde elektrik kesintisi yaşanacak.",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-bu-sabah-basliyor-istanbulun-14-ilcesinde-saatlerce-elektrik-kesintisi-yasanacak-1754004",
-   "zaman": "2026-12-05T08:34:52+03:00",
-   "kelimeler": [
-    "14",
-    "basli",
-    "elekt",
-    "ilces",
-    "istan",
-    "kesin",
-    "saatl",
-    "sabah",
-    "un",
-    "yasan"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": []
-  },
   "db10e4902714": {
    "id": "db10e4902714",
    "kaynak": "TRT Haber",
@@ -25318,7 +25295,8 @@
     "kiziy"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "2c6413655b01": {
    "id": "2c6413655b01",
@@ -25364,9 +25342,92 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "515b451d8ec5"
+  },
+  "c7beac9ec75f": {
+   "id": "c7beac9ec75f",
+   "kaynak": "TRT Haber",
+   "baslik": "Cinayet hükümlüsü kadın, kızıyla kıyafet değiştirerek hapishaneden kaçtı",
+   "ozet": "Belçika'da cinayetten hüküm giyen bir kadın, kendisini ziyarete gelen genç kızıyla kıyafet ve yer değiştirerek hapishaneden firar etti.",
+   "link": "https://www.trthaber.com/haber/dunya/cinayet-hukumlusu-kadin-kiziyla-kiyafet-degistirerek-hapishaneden-kacti-965774.html",
+   "zaman": "2026-12-08T08:20:00+03:00",
+   "kelimeler": [
+    "cinay",
+    "degis",
+    "hapis",
+    "hukum",
+    "kacti",
+    "kadin",
+    "kiyaf",
+    "kiziy"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "3f1198b3524c"
+  },
+  "ac0f8aeb98ab": {
+   "id": "ac0f8aeb98ab",
+   "kaynak": "TRT Haber",
+   "baslik": "Almanya'da aşırı sağcı AfD ilk kez eyalet hükümeti kurmaya hazırlanıyor",
+   "ozet": "The Independent gazetesinin aktardığına göre, ulusal kamuoyu yoklamalarında ilk sıraya yükselen aşırı sağcı Almanya İçin Alternatif AfD partisi, bu hafta tarihinde ilk kez bir eyalet hükümeti kurmaya hazırlanıyor.",
+   "link": "https://www.trthaber.com/haber/dunya/almanyada-asiri-sagci-afd-ilk-kez-eyalet-hukumeti-kurmaya-hazirlaniyor-965776.html",
+   "zaman": "2026-12-08T08:24:00+03:00",
+   "kelimeler": [
+    "afd",
+    "alman",
+    "asiri",
+    "eyale",
+    "hazir",
+    "hukum",
+    "ilk",
+    "kez",
+    "kurma",
+    "sagci"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "3fd5e7673620": {
+   "id": "3fd5e7673620",
+   "kaynak": "Hürriyet",
+   "baslik": "FETÖ'nün öğrenci yapılanmasına operasyon: 4 tutuklama",
+   "ozet": "Diyarbakır'da FETÖ/PDY'nin güncel yapılanması ve öğrenci yapılanmasına yönelik düzenlenen eş zamanlı operasyonlarda 18 şüpheli gözaltına alındı. Şüphelilerden 4'ü çıkarıldıkları mahkemece tutuklanırken, diğerleri adli kontrol ve serbestlik şartlarıyla bırakıldı.",
+   "link": "https://www.hurriyet.com.tr/gundem/fetonun-ogrenci-yapilanmasina-operasyon-4-tutuklama-43405773",
+   "zaman": "2026-12-08T08:27:00+03:00",
+   "kelimeler": [
+    "feto",
+    "nun",
+    "ogren",
+    "opera",
+    "tutuk",
+    "yapil"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "460bb6e1b735": {
+   "id": "460bb6e1b735",
+   "kaynak": "AA",
+   "baslik": "Eski Bakan ve AK Parti Şanlıurfa Milletvekili Bozdağ vefat etti",
+   "ozet": "Eski Adalet Bakanı ve AK Parti Şanlıurfa Milletvekili Bekir Bozdağ 61 yaşında vefat etti.",
+   "link": "https://www.aa.com.tr/tr/gundem/eski-bakan-ve-ak-parti-sanliurfa-milletvekili-bozdag-vefat-etti/4151273",
+   "zaman": "2026-12-08T08:29:50+03:00",
+   "kelimeler": [
+    "ak",
+    "bakan",
+    "bozda",
+    "eski",
+    "etti",
+    "mille",
+    "parti",
+    "sanli",
+    "vefat"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
   }
  },
  "kayit": [
+  "08.12 08:46:02  3 yeni haber",
   "08.12 08:34:29  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): TRT Haber · Gözler Merkez Bankası'nın faiz kararında olacak",
   "08.12 08:31:30  5 yeni haber",
   "08.12 08:16:05  2 yeni haber",
@@ -25565,8 +25626,7 @@
   "06.12 01:16:01  5 yeni haber",
   "06.12 01:01:19  3 yeni haber",
   "06.12 00:46:16  3 yeni haber",
-  "06.12 00:34:04  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): AA · İstanbul Başakşehir, 5'te 5'i son dakikalarda kaçırdı",
-  "06.12 00:31:44  1 yeni haber"
+  "06.12 00:34:04  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): AA · İstanbul Başakşehir, 5'te 5'i son dakikalarda kaçırdı"
  ],
  "otomatik": false
 }
