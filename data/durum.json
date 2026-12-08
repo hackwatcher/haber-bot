@@ -1,28 +1,5 @@
 {
  "haberler": {
-  "42c713541c88": {
-   "id": "42c713541c88",
-   "kaynak": "TRT Haber",
-   "baslik": "İran: Hürmüz Boğazı'nın doğusunda 5 petrol tankerinde patlama meydana geldi",
-   "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nın doğusunda gemiden gemiye STS petrol transferi yapan 5 petrol tankerinde patlama meydana geldiğini duyurdu.",
-   "link": "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinin-dogusunda-5-petrol-tankerinde-patlama-meydana-geldi-965568.html",
-   "zaman": "2026-12-05T22:20:00+03:00",
-   "kelimeler": [
-    "bogaz",
-    "dogus",
-    "geldi",
-    "hurmu",
-    "iran",
-    "meyda",
-    "nin",
-    "patla",
-    "petro",
-    "tanke"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "13f397e9841a"
-  },
   "ea2aa850798f": {
    "id": "ea2aa850798f",
    "kaynak": "XHABER",
@@ -28854,7 +28831,10 @@
     "yonel"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "b05755bad9c6": {
    "id": "b05755bad9c6",
@@ -28896,9 +28876,175 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "a7895c65dd49": {
+   "id": "a7895c65dd49",
+   "kaynak": "AA",
+   "baslik": "JPMorgan Chase, veri sızıntısı iddialarına dair kanıt bulamadığını bildirdi",
+   "ozet": "ABD'nin büyük bankalarından JPMorgan Chase, \"karanlık ağ\" (dark web) forumlarında şirket verilerinin sızdırıldığına ilişkin iddiaların gerçek olduğuna dair herhangi bir kanıt bulamadığını açıkladı.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/jpmorgan-chase-veri-sizintisi-iddialarina-dair-kanit-bulamadigini-bildirdi/4152283",
+   "zaman": "2026-12-08T20:51:09+03:00",
+   "kelimeler": [
+    "bildi",
+    "bulam",
+    "chase",
+    "dair",
+    "iddia",
+    "jpmor",
+    "kanit",
+    "sizin",
+    "veri"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "e7f202830fe6": {
+   "id": "e7f202830fe6",
+   "kaynak": "TRT Haber",
+   "baslik": "Anthropic, Claude'un kriptografik sistemleri kırmaya yönelik kullanımını yasakladı",
+   "ozet": "Yapay zeka şirketi Anthropic, Claude'un yaygın olarak kullanılan kriptografik sistemleri kırmaya yönelik yeni yöntemler geliştirmek veya mevcut yöntemleri iyileştirmek amacıyla kullanılmasını yasaklayarak siber güvenlik önlemlerini genişletti.",
+   "link": "https://www.trthaber.com/haber/dunya/anthropic-claudeun-kriptografik-sistemleri-kirmaya-yonelik-kullanimini-yasakladi-965883.html",
+   "zaman": "2026-12-08T22:13:00+03:00",
+   "kelimeler": [
+    "anthr",
+    "claud",
+    "kirma",
+    "kript",
+    "kulla",
+    "siste",
+    "un",
+    "yasak",
+    "yonel"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "bdeb99e61790"
+  },
+  "96b617c45147": {
+   "id": "96b617c45147",
+   "kaynak": "AA",
+   "baslik": "Galatasaray Madeş Mobilya, Panathinaikos Athens'i 3-0 mağlup etti",
+   "ozet": "CEV Erkekler Şampiyonlar Ligi A Grubu ilk maçında Galatasaray Madeş Mobilya, konuk ettiği Yunanistan'ın Panathinaikos takımını 3-0 yendi.",
+   "link": "https://www.aa.com.tr/tr/spor/galatasaray-mades-mobilya-panathinaikos-athensi-3-0-maglup-etti/4152366",
+   "zaman": "2026-12-08T22:18:31+03:00",
+   "kelimeler": [
+    "athen",
+    "etti",
+    "galat",
+    "mades",
+    "maglu",
+    "mobil",
+    "panat"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
+  },
+  "d42a12140bca": {
+   "id": "d42a12140bca",
+   "kaynak": "Hürriyet",
+   "baslik": "Mersin'de 270 kişiyi dolandıran şebekeye operasyon: 11 gözaltı",
+   "ozet": "Mersin Cumhuriyet Başsavcılığı koordinesinde polisin düzenlediği eş zamanlı operasyonda 270 kişiyi dolandıran 11 şüpheli gözaltına alındı.",
+   "link": "https://www.hurriyet.com.tr/gundem/mersinde-270-kisiyi-dolandiran-sebekeye-operasyon-11-gozalti-43407042",
+   "zaman": "2026-12-08T22:20:11+03:00",
+   "kelimeler": [
+    "11",
+    "270",
+    "dolan",
+    "gozal",
+    "kisiy",
+    "mersi",
+    "opera",
+    "sebek"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "172fcd6176cd": {
+   "id": "172fcd6176cd",
+   "kaynak": "AA",
+   "baslik": "Lübnan'da Hizbullah destekçilerinin hükümet karşıtı gösterileri sekizinci gününde sürüyor",
+   "ozet": "Lübnan'da Bakanlar Kurulunun, Dahr el-Baydar bölgesinde ele geçirilen Hizbullah'a ait patlayıcılara ilişkin dosyanın Adalet Konseyine sevk edilmesi kararına tepki gösteren Hizbullah destekçilerinin gösterileri sekizinci gününde devam etti.",
+   "link": "https://www.aa.com.tr/tr/dunya/lubnanda-hizbullah-destekcilerinin-hukumet-karsiti-gosterileri-sekizinci-gununde-suruyor/4152368",
+   "zaman": "2026-12-08T22:23:42+03:00",
+   "kelimeler": [
+    "deste",
+    "goste",
+    "gunun",
+    "hizbu",
+    "hukum",
+    "karsi",
+    "lubna",
+    "sekiz",
+    "suruy"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "3788fe430002": {
+   "id": "3788fe430002",
+   "kaynak": "AA",
+   "baslik": "SPK'den borçlanma aracı ve kira sertifikası ihraçlarına onay",
+   "ozet": "Sermaye Piyasası Kurulu (SPK), çeşitli şirketlerin borçlanma aracı ihracı ile kira sertifikası ve varlığa dayalı menkul kıymet (VDMK) ihracı başvurularını onayladı.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/spkden-borclanma-araci-ve-kira-sertifikasi-ihraclarina-onay/4152372",
+   "zaman": "2026-12-08T22:26:38+03:00",
+   "kelimeler": [
+    "araci",
+    "borcl",
+    "den",
+    "ihrac",
+    "kira",
+    "onay",
+    "serti",
+    "spk"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "1e8d0f3cce06": {
+   "id": "1e8d0f3cce06",
+   "kaynak": "NTV",
+   "baslik": "Süper Loto çekiliş sonuçları belli oldu: 8 Aralık 2026 MPİ Süper Loto kazandıran numaraları sorgulama ekranı",
+   "ozet": "Süper Loto sonuçları için beklenen an geldi. Milyonlarca liralık büyük ikramiyenin sahibini bulup bulmadığı merak ediliyor. Süper Loto oyununda 6 bilen büyük ikramiyeyi almaya hak kazanırken; 5, 4, 3 ve 2 bilenler de farklı oranlarda ikramiye kazanıyor.",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-super-loto-cekilis-sonuclari-belli-oldu-mpi-super-loto-kazandiran-numaralari-sorgulama-ekrani-1754571",
+   "zaman": "2026-12-08T22:28:41+03:00",
+   "kelimeler": [
+    "2026",
+    "arali",
+    "belli",
+    "cekil",
+    "ekran",
+    "kazan",
+    "loto",
+    "mpi",
+    "numar",
+    "sonuc",
+    "sorgu",
+    "super"
+   ],
+   "durum": "engelli",
+   "oncelikli": true
+  },
+  "d381b5f79684": {
+   "id": "d381b5f79684",
+   "kaynak": "AA",
+   "baslik": "Çamlıca Kulesi Suriye bayrağının renkleriyle ışıklandırıldı",
+   "ozet": "İstanbul'un simge yapılarından Çamlıca Kulesi, Suriye bayrağının renkleriyle ışıklandırıldı.",
+   "link": "https://www.aa.com.tr/tr/gundem/camlica-kulesi-suriye-bayraginin-renkleriyle-isiklandirildi/4152373",
+   "zaman": "2026-12-08T22:29:07+03:00",
+   "kelimeler": [
+    "bayra",
+    "camli",
+    "isikl",
+    "kules",
+    "renkl",
+    "suriy"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "08.12 22:31:07  7 yeni haber",
   "08.12 22:15:53  4 yeni haber",
   "08.12 22:01:27  1 yeni haber",
   "08.12 21:46:04  1 yeni haber",
@@ -29097,8 +29243,7 @@
   "06.12 19:45:53  4 yeni haber",
   "06.12 19:31:21  6 yeni haber",
   "06.12 19:16:05  2 yeni haber",
-  "06.12 19:01:49  5 yeni haber",
-  "06.12 18:45:54  3 yeni haber"
+  "06.12 19:01:49  5 yeni haber"
  ],
  "otomatik": false
 }
