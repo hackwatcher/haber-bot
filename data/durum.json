@@ -1,69 +1,5 @@
 {
  "haberler": {
-  "affd0d481ca3": {
-   "id": "affd0d481ca3",
-   "kaynak": "AA",
-   "baslik": "Meteorolojiden denizlerde fırtına uyarısı",
-   "ozet": "Meteoroloji Genel Müdürlüğü, Batı Karadeniz, Marmara, Ege ve Batı Akdeniz için fırtına uyarısı yaptı.",
-   "link": "https://www.aa.com.tr/tr/gundem/meteorolojiden-denizlerde-firtina-uyarisi/4148845",
-   "zaman": "2026-12-05T14:35:52+03:00",
-   "kelimeler": [
-    "deniz",
-    "firti",
-    "meteo",
-    "uyari"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "TRT Haber"
-   ]
-  },
-  "4e234deee6cb": {
-   "id": "4e234deee6cb",
-   "kaynak": "XHABER",
-   "baslik": "Amerika'da yaşayan bir Türk, arkadaşlarına cağ kebabı tattırıp puanlattı:",
-   "ozet": "\"Artık Türk'üm!\"",
-   "link": "https://t.me/sahinozkan000/31112",
-   "zaman": "2026-12-05T14:38:22+03:00",
-   "tg_kanal": "sahinozkan000",
-   "tg_metin": "Amerika'da yaşayan bir Türk, arkadaşlarına cağ kebabı tattırıp puanlattı:\n\"Artık Türk'üm!\"",
-   "tg_foto_url": "https://cdn4.telesco.pe/file/semNj4Qjrebj0CYq3ojb28V0i30NhRufHQK_sIpKO-7ZXzGzWHTkxwzC5f7A7XFBtj5_SLtH6bGgM3q34IOuWUHWHDSLJ1_QHcwz7vVxDYNbF8Nds8EoTVeBhZdpZexoXDkdy-NkNhk0uA0OQ2_es_q2PsKUSt2VD3BOZv8EBS8FpoJO-LzjhgXPnqkcVtf_7wBb_zVWrMS1-zAWM7N1zyWvO0QMnAgT1wUMaXaVe-g8CuGzZmKJVI7lPl-ikVYYgUP2ntEhG_PcomBDfrmp6ukvsqlNZm4TB2g3NAJtveYeyhmTCHM1FqysDhIg7bmKG1y-zMqHDkoRELdNu0cJzA",
-   "tg_video_url": "",
-   "kelimeler": [
-    "ameri",
-    "arkad",
-    "cag",
-    "kebab",
-    "puanl",
-    "tatti",
-    "turk",
-    "yasay"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "5f7c8842096e": {
-   "id": "5f7c8842096e",
-   "kaynak": "TRT Haber",
-   "baslik": "Hamas: Yakıt girişinin engellenmesi Gazzede sağlık sistemini çöküşe sürüklüyor",
-   "ozet": "Hamas, İsrailin Gazze Şeridine uyguladığı ablukayı sürdürmesinin ve bölgeye yakıt, insani yardım ve barınma malzemesi girişini engellemesinin insani felaketi derinleştirdiğini açıkladı.",
-   "link": "https://www.trthaber.com/haber/dunya/hamas-yakit-girisinin-engellenmesi-gazzede-saglik-sistemini-cokuse-surukluyor-965550.html",
-   "zaman": "2026-12-05T14:37:00+03:00",
-   "kelimeler": [
-    "cokus",
-    "engel",
-    "gazze",
-    "giris",
-    "hamas",
-    "sagli",
-    "siste",
-    "suruk",
-    "yakit"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "fd6905bfb01d": {
    "id": "fd6905bfb01d",
    "kaynak": "Hürriyet",
@@ -378,27 +314,6 @@
     "ulkes",
     "ureti",
     "ussud"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": []
-  },
-  "3d917a93d8a0": {
-   "id": "3d917a93d8a0",
-   "kaynak": "AA",
-   "baslik": "Konyaspor konuk ettiği Gaziantep FK'yi 2 golle yendi",
-   "ozet": "Trendyol Süper Lig'in 14. haftasında TÜMOSAN Konyaspor, konuk ettiği Gaziantep FK'yi 2-0 mağlup etti.",
-   "link": "https://www.aa.com.tr/tr/spor/konyaspor-konuk-ettigi-gaziantep-fkyi-2-golle-yendi/4148843",
-   "zaman": "2026-12-05T14:33:11+03:00",
-   "kelimeler": [
-    "ettig",
-    "fk",
-    "gazia",
-    "golle",
-    "konuk",
-    "konya",
-    "yendi",
-    "yi"
    ],
    "durum": "yeni",
    "oncelikli": false,
@@ -25305,7 +25220,10 @@
     "turki"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "66c0d6b7dc24": {
    "id": "66c0d6b7dc24",
@@ -27849,7 +27767,10 @@
     "zirai"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "6aa7b8e72c11": {
    "id": "6aa7b8e72c11",
@@ -28060,9 +27981,169 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "fe6b77a32cb2"
+  },
+  "f6d906d8734b": {
+   "id": "f6d906d8734b",
+   "kaynak": "AA",
+   "baslik": "Teknoloji fuarı GITEX Global Dubai'de kapılarını açtı",
+   "ozet": "Dünyanın önde gelen teknoloji ve girişimcilik fuarlarından GITEX Global, bu yıl 46. kez Birleşik Arap Emirlikleri'nin (BAE) Dubai kentinde kapılarını açtı.",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/teknoloji-fuari-gitex-global-dubaide-kapilarini-acti/4151741",
+   "zaman": "2026-12-08T14:00:20+03:00",
+   "kelimeler": [
+    "acti",
+    "dubai",
+    "fuari",
+    "gitex",
+    "globa",
+    "kapil",
+    "tekno"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "ab52e05185ed": {
+   "id": "ab52e05185ed",
+   "kaynak": "TRT Haber",
+   "baslik": "Tek kullanımlık plastik yasağı ile 1,5 milyon tonluk emisyon azaltımı hedefliyor",
+   "ozet": "Tek Kullanımlık Plastiklere İlişkin Yönetmelik ile birçok tek kullanımlık plastik ürünün piyasaya arzı kademeli olarak yasaklanacak.",
+   "link": "https://www.trthaber.com/haber/ekonomi/tek-kullanimlik-plastik-yasagi-ile-15-milyon-tonluk-emisyon-azaltimi-hedefliyor-965848.html",
+   "zaman": "2026-12-08T14:20:00+03:00",
+   "kelimeler": [
+    "azalt",
+    "emisy",
+    "hedef",
+    "kulla",
+    "milyo",
+    "plast",
+    "tek",
+    "tonlu",
+    "yasag"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "ca23e10b0309"
+  },
+  "8aecf4254c70": {
+   "id": "8aecf4254c70",
+   "kaynak": "TRT Haber",
+   "baslik": "Antalya ve Muğla için zirai don uyarısı",
+   "ozet": "Antalya ve Muğla'nın sahil kesimleri için hafif zirai don uyarısı yapıldı.",
+   "link": "https://www.trthaber.com/haber/turkiye/antalya-ve-mugla-icin-zirai-don-uyarisi-965849.html",
+   "zaman": "2026-12-08T14:25:00+03:00",
+   "kelimeler": [
+    "antal",
+    "don",
+    "mugla",
+    "uyari",
+    "zirai"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "b1be67e487d8"
+  },
+  "4504d95a5114": {
+   "id": "4504d95a5114",
+   "kaynak": "AA",
+   "baslik": "Beşiktaş'ta Agbadou'nun sağ ayak bileğinde kırık tespit edildi",
+   "ozet": "Beşiktaş Kulübü, savunma oyuncusu Emmanuel Agbadou'nun evinde geçirdiği bir kazanın ardından sağ ayak bileğinde kırık tespit edildiğini bildirdi.",
+   "link": "https://www.aa.com.tr/tr/spor/besiktasta-agbadounun-sag-ayak-bileginde-kirik-tespit-edildi/4151791",
+   "zaman": "2026-12-08T14:28:49+03:00",
+   "kelimeler": [
+    "agbad",
+    "ayak",
+    "besik",
+    "bileg",
+    "edild",
+    "kirik",
+    "nun",
+    "sag",
+    "ta",
+    "tespi"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
+  },
+  "923b8635a207": {
+   "id": "923b8635a207",
+   "kaynak": "AA",
+   "baslik": "TFF'den \"Riva'da saldırı\" açıklaması",
+   "ozet": "Türkiye Futbol Federasyonu (TFF), Riva'daki Hasan Doğan Milli Takımlar Kamp ve Eğitim Tesisleri'ne gelen bir grubun taşkınlık çıkardığını duyurdu.",
+   "link": "https://www.aa.com.tr/tr/spor/tffden-rivada-saldiri-aciklamasi/4151803",
+   "zaman": "2026-12-08T14:35:10+03:00",
+   "kelimeler": [
+    "acikl",
+    "den",
+    "riva",
+    "saldi",
+    "tff"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "566f2c81274e": {
+   "id": "566f2c81274e",
+   "kaynak": "NTV",
+   "baslik": "Meteorolojiden yarın sabah için uyarı: Kar yağışı fırtınayla birlikte gelecek",
+   "ozet": "Sibirya kökenli soğuk hava dalgası yurt genelinde etkisini sürdürüyor. Meteoroloji Genel Müdürlüğü, altı şehir için sarı kodlu kar yağışı uyarısı yaptı.",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-meteorolojiden-yarin-sabah-icin-uyari-kar-yagisi-firtinayla-birlikte-gelecek-1754539",
+   "zaman": "2026-12-08T14:38:54+03:00",
+   "kelimeler": [
+    "birli",
+    "firti",
+    "gelec",
+    "kar",
+    "meteo",
+    "sabah",
+    "uyari",
+    "yagis",
+    "yarin"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "edbf3023b98b": {
+   "id": "edbf3023b98b",
+   "kaynak": "AA",
+   "baslik": "İsrail'de Birleşik Tevrat Yahudiliği dini lideri, Yashar'la koalisyon görüşmelerinin ilerletilmesini istedi",
+   "ozet": "İsrail'de Ultra-Ortodoks \"Birleşik Tevrat Yahudiliği\"nin dini liderlerinden Haham Dov Lando, hükümeti kurduğunu duyuran Gadi Eisenkot liderliğindeki koalisyon görüşmelerini ilerletme talimatı verdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/israilde-birlesik-tevrat-yahudiligi-dini-lideri-yasharla-koalisyon-gorusmelerinin-ilerletilmesini-istedi/4151809",
+   "zaman": "2026-12-08T14:39:28+03:00",
+   "kelimeler": [
+    "birle",
+    "dini",
+    "gorus",
+    "ilerl",
+    "israi",
+    "isted",
+    "koali",
+    "la",
+    "lider",
+    "tevra",
+    "yahud",
+    "yasha"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "a7c268fc634e": {
+   "id": "a7c268fc634e",
+   "kaynak": "NTV",
+   "baslik": "Plakalarda ücretsiz değişim başlıyor",
+   "ozet": "APP plaka değişimi için süre başlıyor",
+   "link": "https://www.ntv.com.tr/turkiye/app-plakada-son-18-gun-ucretsiz-degisim-yapilacak-sureyi-kaciran-ceza-yiyecek-1754540",
+   "zaman": "2026-12-08T14:45:40+03:00",
+   "kelimeler": [
+    "basli",
+    "degis",
+    "plaka",
+    "ucret"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "08.12 14:46:01  6 yeni haber",
   "08.12 14:33:22  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): Hürriyet · Mezardaki vatandaşa ve aşçıya milyonluk makbuz kesmişler: Tarladan mar",
   "08.12 14:31:10  9 yeni haber",
   "08.12 14:15:52  6 yeni haber",
@@ -28261,8 +28342,7 @@
   "06.12 12:03:37  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): Hürriyet · Çiftlikleri uyuşturucu serasına çevirmişler: 10 kişi tutuklandı",
   "06.12 12:01:25  15 yeni haber",
   "06.12 11:31:08  7 yeni haber",
-  "06.12 11:16:20  9 yeni haber",
-  "06.12 11:01:19  2 yeni haber"
+  "06.12 11:16:20  9 yeni haber"
  ],
  "otomatik": false
 }
