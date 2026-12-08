@@ -1,114 +1,5 @@
 {
  "haberler": {
-  "a09b61bad55d": {
-   "id": "a09b61bad55d",
-   "kaynak": "TRT Haber",
-   "baslik": "Kuzey Ege'de deniz ulaşımına fırtına engeli",
-   "ozet": "Ege Denizi'nin kuzeyindeki hava koşulları nedeniyle Gökçeada ve Bozcaada hatlarında yarın yapılacak bazı feribot seferleri iptal edildi.",
-   "link": "https://www.trthaber.com/haber/turkiye/kuzey-egede-deniz-ulasimina-firtina-engeli-965552.html",
-   "zaman": "2026-12-05T15:22:00+03:00",
-   "kelimeler": [
-    "deniz",
-    "ege",
-    "engel",
-    "firti",
-    "kuzey",
-    "ulasi"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "NTV"
-   ]
-  },
-  "86da1cdce601": {
-   "id": "86da1cdce601",
-   "kaynak": "NTV",
-   "baslik": "Kartal'da toprak kayması: Beş katlı binada inceleme başlatıldı",
-   "ozet": "İstanbul Kartal'da etkili olan sağanak sonrası beş katlı binanın önündeki toprak kaydı.",
-   "link": "https://www.ntv.com.tr/turkiye/kartalda-toprak-kaymasi-bes-katli-binada-inceleme-baslatildi-1754081",
-   "zaman": "2026-12-05T15:22:36+03:00",
-   "kelimeler": [
-    "basla",
-    "bes",
-    "binad",
-    "incel",
-    "karta",
-    "katli",
-    "kayma",
-    "topra"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "62db03e7224a"
-  },
-  "19abcdb0252c": {
-   "id": "19abcdb0252c",
-   "kaynak": "AA",
-   "baslik": "Ticaret Bakanı Bolat: Türkiye, önemli bir imalat, üretim ülkesidir ve tedarik üssüdür",
-   "ozet": "Ticaret Bakanı Ömer Bolat, Türkiye'nin önemli bir imalat, üretim ve tedarik üssü olduğunu belirterek, \"Sıcak savaş krizlerinin olumsuz etkilerini, Sayın Cumhurbaşkanı'mızın liderliğinde ekonomimize ve ticaretimize fazla yansıtmamayı başardık.\" dedi.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/ticaret-bakani-bolat-turkiye-onemli-bir-imalat-uretim-ulkesidir-ve-tedarik-ussudur/4148870",
-   "zaman": "2026-12-05T15:22:41+03:00",
-   "kelimeler": [
-    "bakan",
-    "bolat",
-    "imala",
-    "oneml",
-    "tedar",
-    "ticar",
-    "turki",
-    "ulkes",
-    "ureti",
-    "ussud"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": []
-  },
-  "0303bac036a1": {
-   "id": "0303bac036a1",
-   "kaynak": "AA",
-   "baslik": "Ticaret Bakanı Bolat: Türkiye, önemli bir üretim ülkesidir ve tedarik üssüdür",
-   "ozet": "Ticaret Bakanı Ömer Bolat, Türkiye'nin önemli bir imalat, üretim ve tedarik üssü olduğunu belirterek, \"Sıcak savaş krizlerinin olumsuz etkilerini, Sayın Cumhurbaşkanı'mızın liderliğinde ekonomimize ve ticaretimize fazla yansıtmamayı başardık.\" dedi.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/ticaret-bakani-bolat-turkiye-onemli-bir-uretim-ulkesidir-ve-tedarik-ussudur/4148870",
-   "zaman": "2026-12-05T15:22:41+03:00",
-   "kelimeler": [
-    "bakan",
-    "bolat",
-    "oneml",
-    "tedar",
-    "ticar",
-    "turki",
-    "ulkes",
-    "ureti",
-    "ussud"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "19abcdb0252c"
-  },
-  "bdc4d1fc086b": {
-   "id": "bdc4d1fc086b",
-   "kaynak": "TRT Haber",
-   "baslik": "Bakan Bolat: Savaş krizlerinin olumsuz etkilerini ekonomimize fazla yansıtmamayı başardık",
-   "ozet": "Ticaret Bakanı Ömer Bolat, Türkiye'nin önemli bir imalat, üretim ve tedarik üssü olduğunu belirterek, \"Bunların getirdiği avantajlarla, karşılaştığımız sıcak savaş krizlerinin olumsuz etkilerini, Sayın Cumhurbaşkanı'mızın liderliğinde ekonomimize ve ticaretimize fazla…",
-   "link": "https://www.trthaber.com/haber/gundem/bakan-bolat-savas-krizlerinin-olumsuz-etkilerini-ekonomimize-fazla-yansitmamayi-basardik-965553.html",
-   "zaman": "2026-12-05T15:24:00+03:00",
-   "kelimeler": [
-    "bakan",
-    "basar",
-    "bolat",
-    "ekono",
-    "etkil",
-    "fazla",
-    "krizl",
-    "olums",
-    "savas",
-    "yansi"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "d164452c2364": {
    "id": "d164452c2364",
    "kaynak": "XHABER",
@@ -25795,7 +25686,8 @@
    "durum": "yeni",
    "oncelikli": false,
    "diger_kaynaklar": [
-    "TRT Haber"
+    "TRT Haber",
+    "XHABER"
    ]
   },
   "a3d01e48bee5": {
@@ -28073,7 +27965,8 @@
    "durum": "yeni",
    "oncelikli": false,
    "diger_kaynaklar": [
-    "Hürriyet"
+    "Hürriyet",
+    "TRT Haber"
    ]
   },
   "1eedd22fe391": {
@@ -28236,9 +28129,119 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "10729ff8e5ff": {
+   "id": "10729ff8e5ff",
+   "kaynak": "AA",
+   "baslik": "Kar kalınlığının 60 santimetreye ulaştığı Erciyes'te kayak keyfi yarın başlıyor",
+   "ozet": "Türkiye'nin önde gelen kış sporları ve turizm merkezlerinden Erciyes, yarından itibaren kayakseverleri ağırlamaya başlayacak.",
+   "link": "https://www.aa.com.tr/tr/gundem/kar-kalinliginin-60-santimetreye-ulastigi-erciyeste-kayak-keyfi-yarin-basliyor/4151581",
+   "zaman": "2026-12-08T12:23:04+03:00",
+   "kelimeler": [
+    "60",
+    "basli",
+    "erciy",
+    "kalin",
+    "kar",
+    "kayak",
+    "keyfi",
+    "santi",
+    "te",
+    "ulast",
+    "yarin"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "a42a377ae0c6": {
+   "id": "a42a377ae0c6",
+   "kaynak": "TRT Haber",
+   "baslik": "İstanbul'da çağrı merkezli dolandırıcılığa operasyon: 16 gözaltı",
+   "ozet": "İstanbul'da çağrı merkezi kurarak kendilerini bankacı, avukat ve icra dairesi görevlisi olarak tanıtarak dolandırıcılık yaptıkları belirlenen 16 şüpheli gözaltına alındı.",
+   "link": "https://www.trthaber.com/haber/turkiye/istanbulda-cagri-merkezli-dolandiriciliga-operasyon-16-gozalti-965853.html",
+   "zaman": "2026-12-08T14:59:00+03:00",
+   "kelimeler": [
+    "16",
+    "cagri",
+    "dolan",
+    "gozal",
+    "istan",
+    "merke",
+    "opera"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "8ed245a12d7f": {
+   "id": "8ed245a12d7f",
+   "kaynak": "TRT Haber",
+   "baslik": "Türk ve Gürcü emniyet güçlerinden ortak operasyon: 19 şüpheli yakalandı",
+   "ozet": "İçişleri Bakanı Mustafa Çiftçi, Türk ve Gürcü emniyet güçlerinin Gürcistan'da yeni nesil suç örgütlerine karşı düzenlediği ortak operasyonda 8'i kırmızı bültenle aranan 19 şüphelinin yakalandığını açıkladı.",
+   "link": "https://www.trthaber.com/haber/gundem/turk-ve-gurcu-emniyet-guclerinden-ortak-operasyon-19-supheli-yakalandi-965854.html",
+   "zaman": "2026-12-08T15:05:00+03:00",
+   "kelimeler": [
+    "19",
+    "emniy",
+    "gucle",
+    "gurcu",
+    "opera",
+    "ortak",
+    "suphe",
+    "turk",
+    "yakal"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "252be6464283"
+  },
+  "d2bed90718e7": {
+   "id": "d2bed90718e7",
+   "kaynak": "AA",
+   "baslik": "AB, ticaret savunma araçlarını güçlendirmeye hazırlanıyor",
+   "ozet": "Avrupa Birliği (AB) Komisyonu, kritik ürünlerde Çin başta olmak üzere dış tedarikçilere bağımlılığı azaltmak ve üçüncü ülkelerin ekonomik baskısına daha hızlı karşılık vermek amacıyla yeni ticaret önlemleri teklif etmeye hazırlanıyor.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/ab-ticaret-savunma-araclarini-guclendirmeye-hazirlaniyor/4151866",
+   "zaman": "2026-12-08T15:18:43+03:00",
+   "kelimeler": [
+    "ab",
+    "aracl",
+    "gucle",
+    "hazir",
+    "savun",
+    "ticar"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "343d73d18493": {
+   "id": "343d73d18493",
+   "kaynak": "XHABER",
+   "baslik": "Dışişleri Bakanı Hakan Fidan, Erbil'de KDP Başkanı Mesud Barzani ile görüştü.",
+   "ozet": "",
+   "link": "https://t.me/sahinozkan000/31173",
+   "zaman": "2026-12-08T15:24:38+03:00",
+   "tg_kanal": "sahinozkan000",
+   "tg_metin": "Dışişleri Bakanı Hakan Fidan, Erbil'de KDP Başkanı Mesud Barzani ile görüştü.",
+   "tg_foto_url": "https://cdn4.telesco.pe/file/VFjS6TG3J6V5ScsdeRczUaDZTs3WDnmcR-8Pe61pBTpxJuyB0Dl50htbEUgCbhMd93z5d6KncEYj0Ld8wxX3f968SJIWm20kBHhrV8D2eWMVTv7pHv4c6Hn2GFxeHTWFsTjBi_-pHh7k8rGHan_Hm3YlXAfwHrMv_vy1lIyaRJ0E8Wy6DXv0Aipc4ptHCVe02OlzzWCUY1zxK-OES9oBXjh_gPOYQl3yVKyNYvBjMAaERQiAAuNEX9StmTiV3TQGMV4IoigMZIdlRLGwesnBqfqTqXJbKzPKb9oc6DzQgBM36XEp1qK4gpkh0He64QddV-RS-zh-fN4jaot53wU3KA",
+   "tg_video_url": "https://cdn4.telesco.pe/file/9ff2f0459d.mp4?token=lS6sr-4lpgEpar-zG4MBsAnLKsRYphybteiS3I-_Ty9rnbZL5RStiWSW0f7hsN5ecZ2dIG0EhyX5j7gdPBrhHnUdn9trmklqADo9mTFD48QVPB4jQKPwj6A51XRX7z5aDuWYZsqK7DVLmlDaAp1PDs-7jG9JeC6DQkj8u9C819oZVqLCrZbsmhQ8DxSjuPI4iCm38x72FUjTNyjXt08rehb1qUmjhXvWOWu7DVf6VmZPpT_kBYPdjDVlkA4L4B6hp927rAQNLNApy5WJnZY9yXDIRzpMi8uEr9nNf7EfgAZ9KreqmQRrsvVsHJ3sEu-7fDuT4PMXRUpgkce0tQV_FasrjM8qklef-4bTlsF7FQuj4xdzLS-BV_ZlWcHA7ppPhBXjTLNytdBb_W6LrDrGYIVXGBEVcco6TQYii5SRFYM4GvOuWatPArzavn8D6_8uoNgH47Yh2HTiqjKocgsbUfl7ADc-hFC80aBEr3r7Rr80TOAGEfFdSeXAVHTAVkVatIcnKlVOIGJCXXIhC1MYE3JSJUu0zizQpYAgIX4xyvd-UjlMtA-pHqRAOuXnA8WzdRpzkjePm3w87kqS-LGOXaMyCi04NOosQ8NNc4H6UAB1N10V127ROXnJlP6IunuaKMK4HB0EQnZ_xne-MhwxhUDcKGxZ7TmP6XAWkAxmE8M",
+   "kelimeler": [
+    "bakan",
+    "barza",
+    "baska",
+    "disis",
+    "erbil",
+    "fidan",
+    "gorus",
+    "hakan",
+    "kdp",
+    "mesud"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "ee9b034613a1"
   }
  },
  "kayit": [
+  "08.12 15:31:21  3 yeni haber",
   "08.12 15:16:00  3 yeni haber",
   "08.12 15:01:24  5 yeni haber",
   "08.12 14:46:01  6 yeni haber",
@@ -28437,8 +28440,7 @@
   "06.12 12:45:58  5 yeni haber",
   "06.12 12:31:08  4 yeni haber",
   "06.12 12:16:01  5 yeni haber",
-  "06.12 12:03:37  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): Hürriyet · Çiftlikleri uyuşturucu serasına çevirmişler: 10 kişi tutuklandı",
-  "06.12 12:01:25  15 yeni haber"
+  "06.12 12:03:37  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): Hürriyet · Çiftlikleri uyuşturucu serasına çevirmişler: 10 kişi tutuklandı"
  ],
  "otomatik": false
 }
