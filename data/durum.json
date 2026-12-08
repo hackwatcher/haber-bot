@@ -23184,7 +23184,8 @@
    "kanca": "TAMBUR SANATÇISI HAYATINI KAYBETTİ",
    "diger_kaynaklar": [
     "Hürriyet",
-    "NTV"
+    "NTV",
+    "AA"
    ]
   },
   "3f7954a7ebf6": {
@@ -25900,7 +25901,8 @@
    "durum": "yeni",
    "oncelikli": false,
    "diger_kaynaklar": [
-    "Hürriyet"
+    "Hürriyet",
+    "TRT Haber"
    ]
   },
   "52856c29a87f": {
@@ -26510,7 +26512,8 @@
     "veril"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "d1a99dc27fa3": {
    "id": "d1a99dc27fa3",
@@ -26600,9 +26603,208 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "7720f5afcf71"
+  },
+  "85456325af56": {
+   "id": "85456325af56",
+   "kaynak": "TRT Haber",
+   "baslik": "Samsun'da işçi servisi devrildi: 23 yaralı",
+   "ozet": "Samsun'un Çarşamba ilçesinde işçi servis midibüsünün devrilmesi sonucu 2'si ağır 23 kişi yaralandı.",
+   "link": "https://www.trthaber.com/haber/turkiye/samsunda-isci-servisi-devrildi-23-yarali-965808.html",
+   "zaman": "2026-12-08T10:41:00+03:00",
+   "kelimeler": [
+    "23",
+    "devri",
+    "isci",
+    "samsu",
+    "servi",
+    "yaral"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "10b6ae2c57f3"
+  },
+  "8f9ebcabc5b9": {
+   "id": "8f9ebcabc5b9",
+   "kaynak": "AA",
+   "baslik": "Ziraat Bankkart, CEV Erkekler Şampiyonlar Ligi'nde Montpellier'yi ağırlayacak",
+   "ozet": "Ziraat Bankkart Erkek Voleybol Takımı, CEV Şampiyonlar Ligi B Grubu'ndaki ilk maçında yarın sahasında Fransız kulübü Montpellier ile karşılaşacak.",
+   "link": "https://www.aa.com.tr/tr/spor/ziraat-bankkart-cev-erkekler-sampiyonlar-liginde-montpellieryi-agirlayacak/4151389",
+   "zaman": "2026-12-08T10:42:25+03:00",
+   "kelimeler": [
+    "agirl",
+    "bankk",
+    "cev",
+    "erkek",
+    "ligi",
+    "montp",
+    "nde",
+    "sampi",
+    "yi",
+    "ziraa"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
+  },
+  "65c5a8088505": {
+   "id": "65c5a8088505",
+   "kaynak": "AA",
+   "baslik": "Nevşehir'deki Gökçetoprak köyü sıfırın altında 19,1 dereceyle Türkiye'nin en soğuk yeri oldu",
+   "ozet": "Nevşehir'in Gülşehir ilçesine bağlı Gökçetoprak köyü gece sıfırın altında 19,1 dereceyle Türkiye'nin en soğuk yeri olarak kayıtlara geçti.",
+   "link": "https://www.aa.com.tr/tr/gundem/nevsehirdeki-gokcetoprak-koyu-sifirin-altinda-19-1-dereceyle-turkiyenin-en-soguk-yeri-oldu/4151396",
+   "zaman": "2026-12-08T10:44:03+03:00",
+   "kelimeler": [
+    "19",
+    "altin",
+    "deki",
+    "derec",
+    "gokce",
+    "koyu",
+    "nevse",
+    "nin",
+    "sifir",
+    "soguk",
+    "turki",
+    "yeri"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "db8c588fd531": {
+   "id": "db8c588fd531",
+   "kaynak": "AA",
+   "baslik": "Cumhurbaşkanı Erdoğan'dan eski Bakan Bozdağ için başsağlığı mesajı",
+   "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, tedavi gördüğü hastanede hayatını kaybeden eski Adalet Bakanı ve AK Parti Şanlıurfa Milletvekili Bekir Bozdağ için başsağlığı mesajı yayımladı.",
+   "link": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogandan-eski-bakan-bozdag-icin-bassagligi-mesaji/4151397",
+   "zaman": "2026-12-08T10:44:45+03:00",
+   "kelimeler": [
+    "bakan",
+    "bassa",
+    "bozda",
+    "cumhu",
+    "dan",
+    "erdog",
+    "eski",
+    "mesaj"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "7720f5afcf71"
+  },
+  "4301888ee2ff": {
+   "id": "4301888ee2ff",
+   "kaynak": "NTV",
+   "baslik": "İstanbul barajlarına kar etkisi. Son 10 yılın zirvesi görüldü",
+   "ozet": "İstanbul'da etkili olan kar yağışı, barajların doluluk oranını artırdı. Aralık ayının başında yapılan ölçümlerle barajların doluluk oranının son 10 yılın zirvesinde olduğu belirlendi.",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-istanbul-barajlarina-kar-etkisi-son-10-yilin-zirvesi-goruldu-1754457",
+   "zaman": "2026-12-08T10:45:41+03:00",
+   "kelimeler": [
+    "10",
+    "baraj",
+    "etkis",
+    "gorul",
+    "istan",
+    "kar",
+    "yilin",
+    "zirve"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "cf2a318860db": {
+   "id": "cf2a318860db",
+   "kaynak": "TRT Haber",
+   "baslik": "WhatsApp dolandırıcılık amaçlı mesajlara karşı yeni uyarı özelliğini kullanıma sunuyor",
+   "ozet": "WhatsApp, tanınmayan numaralardan gelen dolandırıcılık amaçlı mesajlara karşı kullanıcıları uyarmak için \"Dolandırıcılık Uyarısı\" adlı yeni bir özelliği kullanıma sunmaya başladığını duyurdu.",
+   "link": "https://www.trthaber.com/haber/dunya/whatsapp-dolandiricilik-amacli-mesajlara-karsi-yeni-uyari-ozelligini-kullanima-sunuyor-965809.html",
+   "zaman": "2026-12-08T10:46:00+03:00",
+   "kelimeler": [
+    "amacl",
+    "dolan",
+    "karsi",
+    "kulla",
+    "mesaj",
+    "ozell",
+    "sunuy",
+    "uyari",
+    "whats",
+    "yeni"
+   ],
+   "durum": "yeni",
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "AA"
+   ]
+  },
+  "88ffd4ed9638": {
+   "id": "88ffd4ed9638",
+   "kaynak": "AA",
+   "baslik": "WhatsApp dolandırıcılık amaçlı mesajlara karşı yeni uyarı özelliğini kullanıma sunuyor",
+   "ozet": "WhatsApp, tanınmayan numaralardan gelen dolandırıcılık amaçlı mesajlara karşı kullanıcıları uyarmak için \"Dolandırıcılık Uyarısı\" adlı yeni bir özelliği kullanıma sunmaya başladığını duyurdu.",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/whatsapp-dolandiricilik-amacli-mesajlara-karsi-yeni-uyari-ozelligini-kullanima-sunuyor/4151402",
+   "zaman": "2026-12-08T10:46:46+03:00",
+   "kelimeler": [
+    "amacl",
+    "dolan",
+    "karsi",
+    "kulla",
+    "mesaj",
+    "ozell",
+    "sunuy",
+    "uyari",
+    "whats",
+    "yeni"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "cf2a318860db"
+  },
+  "697b06d878a7": {
+   "id": "697b06d878a7",
+   "kaynak": "NTV",
+   "baslik": "30 bin liralık para cezası, istinaftan döndü: 5 yıl hapis cezası verildi",
+   "ozet": "Antalya'da yolun karşısına geçmeye çalışan Aliya Kulmagambetova'ya çarparak ölümüne neden olan Fatma E.'ye verilen para cezası, istinaftan döndü.",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-30-bin-liralik-para-cezasi-istinaftan-dondu-5-yil-hapis-cezasi-verildi-1754478",
+   "zaman": "2026-12-08T10:47:34+03:00",
+   "kelimeler": [
+    "30",
+    "bin",
+    "cezas",
+    "dondu",
+    "hapis",
+    "istin",
+    "liral",
+    "para",
+    "veril",
+    "yil"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "2d1b5ed8094e"
+  },
+  "6652f759db66": {
+   "id": "6652f759db66",
+   "kaynak": "AA",
+   "baslik": "Kayak merkezlerinde en fazla kar kalınlığı 121 santimetreyle Palandöken'de ölçüldü",
+   "ozet": "Kayak merkezleri arasında en fazla kar kalınlığı 121 santimetreyle Palandöken'de kaydedildi.",
+   "link": "https://www.aa.com.tr/tr/gundem/kayak-merkezlerinde-en-fazla-kar-kalinligi-121-santimetreyle-palandokende-olculdu/4151406",
+   "zaman": "2026-12-08T10:48:45+03:00",
+   "kelimeler": [
+    "121",
+    "fazla",
+    "kalin",
+    "kar",
+    "kayak",
+    "merke",
+    "olcul",
+    "palan",
+    "santi"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "08.12 10:56:54  5 yeni haber",
   "08.12 10:46:09  9 yeni haber",
   "08.12 10:31:11  10 yeni haber",
   "08.12 10:15:53  3 yeni haber",
@@ -26801,8 +27003,7 @@
   "06.12 06:45:56  2 yeni haber",
   "06.12 06:31:03  1 yeni haber",
   "06.12 06:15:58  1 yeni haber",
-  "06.12 06:01:22  1 yeni haber",
-  "06.12 05:15:55  1 yeni haber"
+  "06.12 06:01:22  1 yeni haber"
  ],
  "otomatik": false
 }
