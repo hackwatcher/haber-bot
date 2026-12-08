@@ -1,29 +1,5 @@
 {
  "haberler": {
-  "8aea29801588": {
-   "id": "8aea29801588",
-   "kaynak": "NTV",
-   "baslik": "Deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 06 Aralık 2026",
-   "ozet": "Son depremler...Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler.. 06 Aralık 2026 deprem son dakika haberleri haberin detayında...Artçı deprem mi oldu? Son deprem büyüklüğü ne kadar? Yakınımdaki depremler nelerdir?",
-   "link": "https://www.ntv.com.tr/turkiye/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-izmir-ve-il-il-afad-son-depremler-06-aralik-2026-1754129",
-   "zaman": "2026-12-06T00:00:00+03:00",
-   "kelimeler": [
-    "06",
-    "2026",
-    "afad",
-    "ankar",
-    "arali",
-    "az",
-    "depre",
-    "il",
-    "istan",
-    "izmir",
-    "nered"
-   ],
-   "durum": "engelli",
-   "oncelikli": true,
-   "diger_kaynaklar": []
-  },
   "f3e7119fdd19": {
    "id": "f3e7119fdd19",
    "kaynak": "NTV",
@@ -27656,7 +27632,8 @@
     "zorla"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "4450825b965c": {
    "id": "4450825b965c",
@@ -28717,8 +28694,17 @@
     "mobil",
     "panat"
    ],
-   "durum": "yeni",
-   "oncelikli": true
+   "durum": "paylasildi",
+   "oncelikli": true,
+   "paylasildi": "2026-12-09T00:04:15.804545+03:00",
+   "ig_id": "18136237090704195",
+   "reels_id": "18115178741216197",
+   "story_id": null,
+   "yorum_id": null,
+   "fb_id": null,
+   "fb_reels_id": "1819049982680387",
+   "slayt": 5,
+   "kanca": "SET VERMEDEN KAZANDI"
   },
   "d42a12140bca": {
    "id": "d42a12140bca",
@@ -29218,7 +29204,8 @@
    "durum": "yeni",
    "oncelikli": false,
    "diger_kaynaklar": [
-    "AA"
+    "AA",
+    "NTV"
    ]
   },
   "8e2d9ccfbc15": {
@@ -29269,9 +29256,104 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "9f56bd066bd0"
+  },
+  "844ce0197bb1": {
+   "id": "844ce0197bb1",
+   "kaynak": "TRT Haber",
+   "baslik": "TFF'nin Riva'daki tesislerine zorla giren 58 kişi gözaltına alındı",
+   "ozet": "Türkiye Futbol Federasyonunun TFF Riva'daki Hasan Doğan Milli Takımlar Kamp ve Eğitim Tesislerine zorla giren 58 kişi gözaltına alındı.",
+   "link": "https://www.trthaber.com/haber/turkiye/tffnin-rivadaki-tesislerine-zorla-giren-58-kisi-gozaltina-alindi-965871.html",
+   "zaman": "2026-12-08T19:21:00+03:00",
+   "kelimeler": [
+    "58",
+    "alind",
+    "daki",
+    "giren",
+    "gozal",
+    "kisi",
+    "nin",
+    "riva",
+    "tesis",
+    "tff",
+    "zorla"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "36ba9940b794"
+  },
+  "4213e78c2aa3": {
+   "id": "4213e78c2aa3",
+   "kaynak": "AA",
+   "baslik": "ABD'de Demokrat senatörlerden İran'a yönelik saldırılarda kullanılan fonların kesilmesi çağrısı",
+   "ozet": "ABD'de bazı Demokrat Partili senatörler, Kongrede 11 Aralık son tarihinden önce hükümet fonlama paketi üzerinde görüşmeler sürerken İran'a karşı saldırı amaçlı askeri operasyonlar için fonların kesilmesi konusunda çağrıda bulundu.",
+   "link": "https://www.aa.com.tr/tr/dunya/abdde-demokrat-senatorlerden-irana-yonelik-saldirilarda-kullanilan-fonlarin-kesilmesi-cagrisi/4152450",
+   "zaman": "2026-12-08T23:47:43+03:00",
+   "kelimeler": [
+    "abd",
+    "cagri",
+    "demok",
+    "fonla",
+    "iran",
+    "kesil",
+    "kulla",
+    "saldi",
+    "senat",
+    "yonel"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "c43b9fb29aa8": {
+   "id": "c43b9fb29aa8",
+   "kaynak": "NTV",
+   "baslik": "Dışişleri Bakanlığı, Husilerin Suudi Arabistan'daki saldırılarını en güçlü şekilde kınadı",
+   "ozet": "Dışişleri Bakanlığı, Husilerin son dönemde Suudi Arabistan'ın çeşitli bölgelerine gerçekleştirdiği saldırıları en güçlü şekilde kınadı.",
+   "link": "https://www.ntv.com.tr/turkiye/disisleri-bakanligi-husilerin-suudi-arabistandaki-saldirilarini-en-guclu-sekilde-kinadi-1754573",
+   "zaman": "2026-12-08T23:57:42+03:00",
+   "kelimeler": [
+    "arabi",
+    "bakan",
+    "daki",
+    "disis",
+    "guclu",
+    "husil",
+    "kinad",
+    "saldi",
+    "sekil",
+    "suudi"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "9f56bd066bd0"
+  },
+  "543f8dcafede": {
+   "id": "543f8dcafede",
+   "kaynak": "NTV",
+   "baslik": "Deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 09 Aralık 2026",
+   "ozet": "Son depremler...Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler.. 09 Aralık 2026 deprem son dakika haberleri haberin detayında...Artçı deprem mi oldu? Son deprem büyüklüğü ne kadar? Yakınımdaki depremler nelerdir?",
+   "link": "https://www.ntv.com.tr/turkiye/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-izmir-ve-il-il-afad-son-depremler-09-aralik-2026-1754574",
+   "zaman": "2026-12-09T00:00:00+03:00",
+   "kelimeler": [
+    "09",
+    "2026",
+    "afad",
+    "ankar",
+    "arali",
+    "az",
+    "depre",
+    "il",
+    "istan",
+    "izmir",
+    "nered"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "a38e3374a0f6"
   }
  },
  "kayit": [
+  "09.12 00:04:15  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): AA · Galatasaray Madeş Mobilya, Panathinaikos Athens'i 3-0 mağlup etti",
+  "09.12 00:01:20  1 yeni haber",
   "08.12 23:46:04  2 yeni haber",
   "08.12 23:31:22  2 yeni haber",
   "08.12 23:16:02  7 yeni haber",
@@ -29469,9 +29551,7 @@
   "06.12 21:45:56  4 yeni haber",
   "06.12 21:31:22  6 yeni haber",
   "06.12 21:16:29  1 yeni haber",
-  "06.12 20:31:12  2 yeni haber",
-  "06.12 20:16:14  3 yeni haber",
-  "06.12 20:01:14  1 yeni haber"
+  "06.12 20:31:12  2 yeni haber"
  ],
  "otomatik": false
 }
