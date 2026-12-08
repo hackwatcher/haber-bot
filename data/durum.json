@@ -1,27 +1,5 @@
 {
  "haberler": {
-  "b06c3eaaeb5e": {
-   "id": "b06c3eaaeb5e",
-   "kaynak": "TRT Haber",
-   "baslik": "Tek kullanımlık plastik ürünler yasaklanıyor: Takvim belli oldu",
-   "ozet": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığınca hazırlanan \"Tek Kullanımlık Plastiklere İlişkin Yönetmelik\" ile oksobozunur plastikler başta olmak üzere birçok tek kullanımlık plastik ürünün piyasaya arzı 2028 ve 2029 yıllarında kademeli olarak yasaklanacak.",
-   "link": "https://www.trthaber.com/haber/ekonomi/tek-kullanimlik-plastik-urunler-yasaklaniyor-takvim-belli-oldu-965507.html",
-   "zaman": "2026-12-05T06:41:00+03:00",
-   "kelimeler": [
-    "belli",
-    "kulla",
-    "plast",
-    "takvi",
-    "tek",
-    "urunl",
-    "yasak"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "AA"
-   ]
-  },
   "ab9d54137439": {
    "id": "ab9d54137439",
    "kaynak": "Hürriyet",
@@ -24537,7 +24515,10 @@
     "zeka"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "3c5ee54c7bf2": {
    "id": "3c5ee54c7bf2",
@@ -25025,9 +25006,71 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "b3ca35c62a8a": {
+   "id": "b3ca35c62a8a",
+   "kaynak": "TRT Haber",
+   "baslik": "Kar 30 metreye yaklaştı, araçların geçişi yasaklandı",
+   "ozet": "D100 kara yolunun Bolu Dağı kesiminde etkili olan kar yağışı ve buzlanma nedeniyle ağır tonajlı araçların İstanbul istikametine geçişi yasaklandı. Bölgede kar kalınlığı 30 santimetreye yaklaştı.",
+   "link": "https://www.trthaber.com/haber/turkiye/kar-30-metreye-yaklasti-araclarin-gecisi-yasaklandi-965759.html",
+   "zaman": "2026-12-08T06:24:00+03:00",
+   "kelimeler": [
+    "30",
+    "aracl",
+    "gecis",
+    "kar",
+    "metre",
+    "yakla",
+    "yasak"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "691e491c312e": {
+   "id": "691e491c312e",
+   "kaynak": "TRT Haber",
+   "baslik": "Erzurum'daki iki üniversitede uzaktan eğitim kararı",
+   "ozet": "Atatürk Üniversitesi ve Erzurum Teknik Üniversitesinde kar yağışı, soğuk hava, don ve buzlanma riski nedeniyle eğitim çevrim içi yapılacak.",
+   "link": "https://www.trthaber.com/haber/turkiye/erzurumdaki-iki-universitede-uzaktan-egitim-karari-965760.html",
+   "zaman": "2026-12-08T06:32:00+03:00",
+   "kelimeler": [
+    "daki",
+    "egiti",
+    "erzur",
+    "iki",
+    "karar",
+    "unive",
+    "uzakt"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "98da68d4aa24": {
+   "id": "98da68d4aa24",
+   "kaynak": "TRT Haber",
+   "baslik": "OpenAI, Nvidia ve Microsoft'tan yapay zeka ajanlarının birlikte çalışabilirliği için işbirliği",
+   "ozet": "OpenAI, Nvidia, Microsoft ve Notion, kullanıcıların bilgi ve bağlamlarını farklı yapay zeka ajanları arasında paylaşabilmesini sağlayacak standartların geliştirilmesi için işbirliği yapma taahhüdünde bulundu.",
+   "link": "https://www.trthaber.com/haber/dunya/openai-nvidia-ve-microsofttan-yapay-zeka-ajanlarinin-birlikte-calisabilirligi-icin-isbirligi-965761.html",
+   "zaman": "2026-12-08T06:36:00+03:00",
+   "kelimeler": [
+    "ajanl",
+    "birli",
+    "calis",
+    "isbir",
+    "micro",
+    "nvidi",
+    "opena",
+    "tan",
+    "yapay",
+    "zeka"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "d6c66687cac1"
   }
  },
  "kayit": [
+  "08.12 06:46:03  2 yeni haber",
   "08.12 06:31:09  1 yeni haber",
   "08.12 05:32:07  1 yeni haber",
   "08.12 05:01:42  1 yeni haber",
@@ -25226,8 +25269,7 @@
   "05.12 23:31:13  3 yeni haber",
   "05.12 23:01:21  2 yeni haber",
   "05.12 22:31:09  1 yeni haber",
-  "05.12 22:15:59  2 yeni haber",
-  "05.12 22:01:15  3 yeni haber"
+  "05.12 22:15:59  2 yeni haber"
  ],
  "otomatik": false
 }
