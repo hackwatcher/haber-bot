@@ -1,22 +1,5 @@
 {
  "haberler": {
-  "2af75e22d24f": {
-   "id": "2af75e22d24f",
-   "kaynak": "AA",
-   "baslik": "YediHilal Derneğinin 8. Genel Kurulu yapıldı",
-   "ozet": "YediHilal Derneğinin 8. Genel Kurulu'nda Samet Paçacı yeniden genel başkanlığa seçildi.",
-   "link": "https://www.aa.com.tr/tr/gundem/yedihilal-derneginin-8-genel-kurulu-yapildi/4149081",
-   "zaman": "2026-12-05T19:51:26+03:00",
-   "kelimeler": [
-    "derne",
-    "genel",
-    "kurul",
-    "yapil",
-    "yedih"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "d47c958e9780": {
    "id": "d47c958e9780",
    "kaynak": "NTV",
@@ -160,24 +143,6 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "91976d8b84bd"
-  },
-  "d0eeffc980ec": {
-   "id": "d0eeffc980ec",
-   "kaynak": "AA",
-   "baslik": "Fenerbahçe zirve yarışında büyük yara aldı",
-   "ozet": "Trendyol Süper Lig'in 14. haftasında İstanbul Başakşehir ile Fenerbahçe 2-2 berabere kaldı.",
-   "link": "https://www.aa.com.tr/tr/spor/fenerbahce-zirve-yarisinda-buyuk-yara-aldi/4149083",
-   "zaman": "2026-12-05T19:55:48+03:00",
-   "kelimeler": [
-    "aldi",
-    "buyuk",
-    "fener",
-    "yara",
-    "yaris",
-    "zirve"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
   },
   "8473cd5b7187": {
    "id": "8473cd5b7187",
@@ -9720,7 +9685,8 @@
    "oncelikli": false,
    "diger_kaynaklar": [
     "NTV",
-    "Sözcü"
+    "Sözcü",
+    "AA"
    ]
   },
   "73198303a810": {
@@ -28303,7 +28269,10 @@
     "ye"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "43d5a4fdc6dc": {
    "id": "43d5a4fdc6dc",
@@ -28678,9 +28647,122 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "d392bda5fdd5": {
+   "id": "d392bda5fdd5",
+   "kaynak": "AA",
+   "baslik": "Bazı illerde kar nedeniyle eğitime ara verildi",
+   "ozet": "Kar yağışı nedeniyle bazı il ve ilçelerde yarın eğitime bir gün ara verildi.",
+   "link": "https://www.aa.com.tr/tr/gundem/bazi-illerde-kar-nedeniyle-egitime-ara-verildi/4152219",
+   "zaman": "2026-12-08T19:37:01+03:00",
+   "kelimeler": [
+    "ara",
+    "bazi",
+    "egiti",
+    "iller",
+    "kar",
+    "neden",
+    "veril"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "3857109e54c2"
+  },
+  "20b522912ca2": {
+   "id": "20b522912ca2",
+   "kaynak": "TRT Haber",
+   "baslik": "İran Devrim Muhafızları Ordusu: Bugüne kadar ABD'ye ait 91 İHA düşürüldü veya ele geçirildi",
+   "ozet": "İran Devrim Muhafızları Ordusu Sözcüsü Hüseyin Muhibbi, bugüne kadar çatışmalarda ABD'ye ait 91 insansız hava aracının İHA düşürüldüğünü veya ele geçirildiğini söyledi.",
+   "link": "https://www.trthaber.com/haber/dunya/iran-devrim-muhafizlari-ordusu-bugune-kadar-abdye-ait-91-iha-dusuruldu-veya-ele-gecirildi-965874.html",
+   "zaman": "2026-12-08T19:41:00+03:00",
+   "kelimeler": [
+    "91",
+    "abd",
+    "ait",
+    "bugun",
+    "devri",
+    "dusur",
+    "ele",
+    "gecir",
+    "iha",
+    "iran",
+    "muhaf",
+    "ordus",
+    "veya",
+    "ye"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "3771f360fbcc"
+  },
+  "7735e73b2892": {
+   "id": "7735e73b2892",
+   "kaynak": "AA",
+   "baslik": "İsrail hapishanelerinde 837 Filistinli esire uyuz teşhisi konuldu",
+   "ozet": "İsrail merkezli İnsan Hakları İçin Hekimler Örgütü (PHR-I), yılın başından kasım ayı sonuna kadar İsrail hapishanelerinde tutulan 837 Filistinli esire uyuz teşhisi konulduğunu bildirdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/israil-hapishanelerinde-837-filistinli-esire-uyuz-teshisi-konuldu/4152230",
+   "zaman": "2026-12-08T19:46:32+03:00",
+   "kelimeler": [
+    "837",
+    "esire",
+    "filis",
+    "hapis",
+    "israi",
+    "konul",
+    "teshi",
+    "uyuz"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "1549a63ed961": {
+   "id": "1549a63ed961",
+   "kaynak": "AA",
+   "baslik": "Fransa'da hükümet, 2027 sosyal güvenlik bütçesini Mecliste oylamadan geçirmek için anayasal yetkisini kullandı",
+   "ozet": "Fransa’da 2027 sosyal güvenlik bütçesinin gelirlere ilişkin ilk kısmını Mecliste oylama yapmadan geçirmek için anayasal yetkisini kullanan Sebastien Lecornu hükümeti, düşürülme riski ile karşı karşıya kaldı.",
+   "link": "https://www.aa.com.tr/tr/dunya/fransada-hukumet-2027-sosyal-guvenlik-butcesini-mecliste-oylamadan-gecirmek-icin-anayasal-yetkisini-kullandi/4152239",
+   "zaman": "2026-12-08T19:54:54+03:00",
+   "kelimeler": [
+    "2027",
+    "anaya",
+    "butce",
+    "frans",
+    "gecir",
+    "guven",
+    "hukum",
+    "kulla",
+    "mecli",
+    "oylam",
+    "sosya",
+    "yetki"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "7650cf5aaa04": {
+   "id": "7650cf5aaa04",
+   "kaynak": "AA",
+   "baslik": "İŞKUR, 11 ayda 1,4 milyona yakın işe yerleştirmeye aracılık etti",
+   "ozet": "Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, Türkiye İş Kurumu (İŞKUR) aracılığıyla 11 ayda 1,4 milyona yakın işe yerleştirmeye aracılık ettiklerini bildirdi.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/iskur-11-ayda-1-4-milyona-yakin-ise-yerlestirmeye-aracilik-etti/4152243",
+   "zaman": "2026-12-08T19:58:04+03:00",
+   "kelimeler": [
+    "11",
+    "araci",
+    "ayda",
+    "etti",
+    "ise",
+    "iskur",
+    "milyo",
+    "yakin",
+    "yerle"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "08.12 20:01:30  3 yeni haber",
   "08.12 19:46:20  5 yeni haber",
   "08.12 19:31:19  2 yeni haber",
   "08.12 19:18:27  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): Sözcü · Asgari ücret görüşmelerinde ilk günün saati değişti!",
@@ -28879,8 +28961,7 @@
   "06.12 17:16:08  1 yeni haber",
   "06.12 17:01:23  4 yeni haber",
   "06.12 16:46:01  4 yeni haber",
-  "06.12 16:31:16  5 yeni haber",
-  "06.12 16:15:59  3 yeni haber"
+  "06.12 16:31:16  5 yeni haber"
  ],
  "otomatik": false
 }
