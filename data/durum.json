@@ -28606,7 +28606,10 @@
     "zeka"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "AA"
+   ]
   },
   "ff7b13f82879": {
    "id": "ff7b13f82879",
@@ -29331,9 +29334,74 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "b5746d358286"
+  },
+  "7d13f01d6256": {
+   "id": "7d13f01d6256",
+   "kaynak": "AA",
+   "baslik": "Galatasaray, AEK deplasmanında son dakikada yediği golle galibiyeti kaçırdı",
+   "ozet": "Galatasaray, UEFA Şampiyonlar Ligi'nin altıncı haftasında konuk olduğu Yunanistan temsilcisi AEK ile 3-3 berabere kaldı.",
+   "link": "https://www.aa.com.tr/tr/spor/galatasaray-aek-deplasmaninda-son-dakikada-yedigi-golle-galibiyeti-kacirdi/4152517",
+   "zaman": "2026-12-09T01:03:40+03:00",
+   "kelimeler": [
+    "aek",
+    "dakik",
+    "depla",
+    "galat",
+    "galib",
+    "golle",
+    "kacir",
+    "yedig"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
+  },
+  "e57111cffa1b": {
+   "id": "e57111cffa1b",
+   "kaynak": "AA",
+   "baslik": "Microsoft'tan \"yapay zeka ajanlarının insanların anlamadığı bir dilde iletişim kurmaya başladığı\" uyarısı",
+   "ozet": "Microsoft Yönetim Kurulu Başkan Yardımcısı ve Şirket Başkanı Brad Smith, \"yapay zeka ajanlarının beklenmedik şekilde diğer ajanlarla bağlantı kurarak insanlar tarafından anlaşılamayan bir dilde iletişim kurmaya başladığı\" uyarısını yaptı.",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/microsofttan-yapay-zeka-ajanlarinin-insanlarin-anlamadigi-bir-dilde-iletisim-kurmaya-basladigi-uyarisi/4152527",
+   "zaman": "2026-12-09T01:29:08+03:00",
+   "kelimeler": [
+    "ajanl",
+    "anlam",
+    "basla",
+    "dilde",
+    "ileti",
+    "insan",
+    "kurma",
+    "micro",
+    "tan",
+    "uyari",
+    "yapay",
+    "zeka"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "c442f3fb43ed"
+  },
+  "94eb5e992236": {
+   "id": "94eb5e992236",
+   "kaynak": "AA",
+   "baslik": "UEFA Şampiyonlar Ligi'nin 6. haftasında 9 maç oynandı",
+   "ozet": "Avrupa futbolunun kulüp düzeyindeki bir numaralı turnuvasının lig aşamasında 6. hafta heyecanı başladı.",
+   "link": "https://www.aa.com.tr/tr/spor/uefa-sampiyonlar-liginin-6-haftasinda-9-mac-oynandi/4152532",
+   "zaman": "2026-12-09T01:39:46+03:00",
+   "kelimeler": [
+    "hafta",
+    "ligi",
+    "mac",
+    "nin",
+    "oynan",
+    "sampi",
+    "uefa"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
   }
  },
  "kayit": [
+  "09.12 01:46:16  2 yeni haber",
   "09.12 01:33:31  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): AA · Galatasaray, AEK ile berabere kaldı",
   "09.12 01:16:05  3 yeni haber",
   "09.12 01:02:49  Paylaşıldı (otomatik, 4 slaytlık karusel + Story + Facebook): XHABER · #SONDAKİKA | Aek oyuncusu Rota, Okan Buruk'u itti.",
@@ -29532,8 +29600,7 @@
   "06.12 23:15:56  3 yeni haber",
   "06.12 23:01:18  4 yeni haber",
   "06.12 22:46:00  4 yeni haber",
-  "06.12 22:31:31  2 yeni haber",
-  "06.12 22:16:02  3 yeni haber"
+  "06.12 22:31:31  2 yeni haber"
  ],
  "otomatik": false
 }
