@@ -22141,7 +22141,9 @@
    ],
    "durum": "engelli",
    "oncelikli": true,
-   "diger_kaynaklar": []
+   "diger_kaynaklar": [
+    "Hürriyet"
+   ]
   },
   "232e2542e202": {
    "id": "232e2542e202",
@@ -25002,6 +25004,22 @@
     "kandi",
     "liste",
     "nered",
+    "van"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "a38e3374a0f6"
+  },
+  "a50d0ad0ac1a": {
+   "id": "a50d0ad0ac1a",
+   "kaynak": "Hürriyet",
+   "baslik": "Van'da 3,6 büyüklüğünde deprem",
+   "ozet": "AFAD'ın verilerine göre, Van Çatak'ta 3,6 büyüklüğünde deprem meydana geldi.",
+   "link": "https://www.hurriyet.com.tr/gundem/vanda-3-6-buyuklugunde-deprem-43405740",
+   "zaman": "2026-12-08T05:49:36+03:00",
+   "kelimeler": [
+    "buyuk",
+    "depre",
     "van"
    ],
    "durum": "tekrar",
