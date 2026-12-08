@@ -15911,7 +15911,10 @@
     "ulusl"
    ],
    "durum": "yeni",
-   "oncelikli": true
+   "oncelikli": true,
+   "diger_kaynaklar": [
+    "XHABER"
+   ]
   },
   "9cc1a9393a7f": {
    "id": "9cc1a9393a7f",
@@ -26600,7 +26603,8 @@
     "yas"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "7a85af0dad03": {
    "id": "7a85af0dad03",
@@ -28714,7 +28718,8 @@
     "tekni"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "37bdd1d00714": {
    "id": "37bdd1d00714",
@@ -29166,9 +29171,135 @@
    "fb_reels_id": null,
    "slayt": 4,
    "kanca": "ROTA OKAN BURUK'U İTTİ"
+  },
+  "ff7ce528b3ef": {
+   "id": "ff7ce528b3ef",
+   "kaynak": "AA",
+   "baslik": "Gençlerbirliği, Çağdaş Atan ile 1,5 yıllık anlaşma sağladı",
+   "ozet": "Trendyol Süper Lig ekiplerinden Gençlerbirliği, teknik direktörlük görevine Çağdaş Atan'ın getirildiğini duyurdu.",
+   "link": "https://www.aa.com.tr/tr/spor/genclerbirligi-cagdas-atan-ile-1-5-yillik-anlasma-sagladi/4152400",
+   "zaman": "2026-12-08T23:08:37+03:00",
+   "kelimeler": [
+    "anlas",
+    "atan",
+    "cagda",
+    "gencl",
+    "sagla",
+    "yilli"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "23c895108b68"
+  },
+  "a980945ae49b": {
+   "id": "a980945ae49b",
+   "kaynak": "AA",
+   "baslik": "İngiliz Bakan Nandy: Sosyal medyada 16 yaş sınırı, çocukları korumak için 'acil durum freni' olacak",
+   "ozet": "İngiltere Dijital, Kültür, Medya ve Spor Bakanı Lisa Nandy, 16 yaş altının sosyal medya kullanımına yönelik Mayıs 2027'de yürürlüğe girecek düzenlemenin, çocukların çevrim içi zararlara karşı \"acil durum freni\" olacağını belirtti.",
+   "link": "https://www.aa.com.tr/tr/dunya/ingiliz-bakan-nandy-sosyal-medyada-16-yas-siniri-cocuklari-korumak-icin-acil-durum-freni-olacak/4152494",
+   "zaman": "2026-12-09T00:19:21+03:00",
+   "kelimeler": [
+    "16",
+    "bakan",
+    "cocuk",
+    "durum",
+    "freni",
+    "ingil",
+    "korum",
+    "medya",
+    "nandy",
+    "olaca",
+    "sinir",
+    "sosya",
+    "yas"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "699daa340735"
+  },
+  "8103d5ade453": {
+   "id": "8103d5ade453",
+   "kaynak": "AA",
+   "baslik": "Katar, LNG tankerine yönelik saldırı ile ilgili BM’ye mektup gönderdi",
+   "ozet": "Katar, İran’ın \"Umm Salal\" adlı sıvılaştırılmış doğal gaz (LNG) tankerine yönelik saldırısı nedeniyle Birleşmiş Milletler (BM) Genel Sekreteri ve BM Güvenlik Konseyi (BMGK) Başkanına iki ayrı mektup iletti.",
+   "link": "https://www.aa.com.tr/tr/dunya/-katar-lng-tankerine-yonelik-saldiri-ile-ilgili-bm-ye-mektup-gonderdi/4152503",
+   "zaman": "2026-12-09T00:35:12+03:00",
+   "kelimeler": [
+    "bm",
+    "gonde",
+    "ilgil",
+    "katar",
+    "lng",
+    "mektu",
+    "saldi",
+    "tanke",
+    "ye",
+    "yonel"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "0179a1a82efd": {
+   "id": "0179a1a82efd",
+   "kaynak": "AA",
+   "baslik": "Gazze Belediyesi: Altyapı onarımı için ulaşan ekipman ihtiyaçlar karşısında denizde bir damla",
+   "ozet": "Gazze Belediyesi, Şeyh Rıdvan Göleti'nin onarılması ve kanalizasyon hizmetlerinin iyileştirilmesi amacıyla Gazze'ye ulaştırılan ekipmanın mevcut ihtiyaçları karşılamaktan uzak olduğunu bildirdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/gazze-belediyesi-altyapi-onarimi-icin-ulasan-ekipman-ihtiyaclar-karsisinda-denizde-bir-damla/4152514",
+   "zaman": "2026-12-09T00:56:49+03:00",
+   "kelimeler": [
+    "altya",
+    "beled",
+    "damla",
+    "deniz",
+    "ekipm",
+    "gazze",
+    "ihtiy",
+    "karsi",
+    "onari",
+    "ulasa"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "f10e3f1b8d11": {
+   "id": "f10e3f1b8d11",
+   "kaynak": "AA",
+   "baslik": "Galatasaray, AEK ile berabere kaldı",
+   "ozet": "UEFA Şampiyonlar Ligi'nin altıncı haftasında Galatasaray, deplasmanda AEK ile 3-3 berabere kaldı.",
+   "link": "https://www.aa.com.tr/tr/spor/galatasaray-aek-ile-berabere-kaldi/4152517",
+   "zaman": "2026-12-09T01:03:40+03:00",
+   "kelimeler": [
+    "aek",
+    "berab",
+    "galat",
+    "kaldi"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
+  },
+  "8635ed5f4217": {
+   "id": "8635ed5f4217",
+   "kaynak": "XHABER",
+   "baslik": "MS | 🇬🇷 AEK 3-3 Galatasaray 🇹🇷",
+   "ozet": "",
+   "link": "https://t.me/sahinozkan000/31179",
+   "zaman": "2026-12-09T01:04:34+03:00",
+   "tg_kanal": "sahinozkan000",
+   "tg_metin": "MS | 🇬🇷 AEK 3-3 Galatasaray 🇹🇷",
+   "tg_foto_url": "https://cdn4.telesco.pe/file/XdS_sCdfWZwjeBnbTrj10UwWWL6U9R7Pf8ubkTWt-BXdFkHIlCuadjGWhYV0Ou-kKkE2zdgutqtbLQLBZkbiSBGfw84i-rdw0st3E_dCLkpkW8Z7zlvAFeLk2W_luZEynyoa5YHh59umyczkUi2c7QsNt0J6NJU6swzBINV_sxOTKaEkhQIdxXvPcY76hIDe7R3ff0gxsisqRVqFX0axoVhfnCtx6VyNXinwTS2lv4Q5UHJpiclJsVT3ymvDnfhqH5jqFNBxpPWsGVk4h-kK-ok5pcb7Vk8orWoBnAOb3oEdC5RE9kWjFmPKlqK9XH9WRYr4QpVnHpW3D-HvETrMxA.jpg",
+   "tg_video_url": "",
+   "kelimeler": [
+    "aek",
+    "galat",
+    "ms"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "08c94b6d11dd"
   }
  },
  "kayit": [
+  "09.12 01:16:05  3 yeni haber",
   "09.12 01:02:49  Paylaşıldı (otomatik, 4 slaytlık karusel + Story + Facebook): XHABER · #SONDAKİKA | Aek oyuncusu Rota, Okan Buruk'u itti.",
   "09.12 01:01:24  3 yeni haber",
   "09.12 00:15:59  1 yeni haber",
@@ -29367,8 +29498,7 @@
   "06.12 22:46:00  4 yeni haber",
   "06.12 22:31:31  2 yeni haber",
   "06.12 22:16:02  3 yeni haber",
-  "06.12 22:01:15  4 yeni haber",
-  "06.12 21:45:56  4 yeni haber"
+  "06.12 22:01:15  4 yeni haber"
  ],
  "otomatik": false
 }
