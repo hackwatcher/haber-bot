@@ -1,66 +1,5 @@
 {
  "haberler": {
-  "de15f9688865": {
-   "id": "de15f9688865",
-   "kaynak": "AA",
-   "baslik": "Anadolu Otoyolu'nun Bolu Dağı geçişi kışa hazır",
-   "ozet": "Anadolu Otoyolu'nun Bolu Dağı geçişinde kış mevsimine yönelik tedbirler alındı.",
-   "link": "https://www.aa.com.tr/tr/gundem/anadolu-otoyolunun-bolu-dagi-gecisi-kisa-hazir/4148927",
-   "zaman": "2026-12-05T16:33:39+03:00",
-   "kelimeler": [
-    "anado",
-    "bolu",
-    "dagi",
-    "gecis",
-    "hazir",
-    "kisa",
-    "nun",
-    "otoyo"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "382543248c9b": {
-   "id": "382543248c9b",
-   "kaynak": "AA",
-   "baslik": "60 saniyede bugün (05 Aralık 2026)",
-   "ozet": "Türkiye ve dünya gündeminin 60 saniyelik özeti. AJet'in katkılarıyla...",
-   "link": "https://www.aa.com.tr/tr/gundem/60-saniyede-bugun-05-aralik-2026/4148932",
-   "zaman": "2026-12-05T16:38:17+03:00",
-   "kelimeler": [
-    "05",
-    "2026",
-    "60",
-    "arali",
-    "bugun",
-    "saniy"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "28179a0c557a"
-  },
-  "492fa4e4010c": {
-   "id": "492fa4e4010c",
-   "kaynak": "AA",
-   "baslik": "YÜZAG'ın \"Geniş Aile Projesi\"nin ikinci etabı İstanbul'da tanıtıldı",
-   "ozet": "Yüzyılın Aile ve Gençlik Hareketi (YÜZAG) tarafından aile bağlarının güçlendirilmesi, kuşaklar arası iletişimin artırılması ve gençlerin desteklenmesi amacıyla hayata geçirilen \"Geniş Aile Projesi\"nin ikinci etabı İstanbul'da tanıtıldı.",
-   "link": "https://www.aa.com.tr/tr/gundem/yuzagin-genis-aile-projesinin-ikinci-etabi-istanbulda-tanitildi/4148949",
-   "zaman": "2026-12-05T16:45:48+03:00",
-   "kelimeler": [
-    "aile",
-    "etabi",
-    "genis",
-    "ikinc",
-    "in",
-    "istan",
-    "nin",
-    "proje",
-    "tanit",
-    "yuzag"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "10f4838ada98": {
    "id": "10f4838ada98",
    "kaynak": "TRT Haber",
@@ -340,25 +279,6 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "ec32b60060f8"
-  },
-  "a950013a7cc6": {
-   "id": "a950013a7cc6",
-   "kaynak": "AA",
-   "baslik": "\"4. Milli Sinema Günleri\", Rami Kütüphanesi'nde başladı",
-   "ozet": "Uluslararası Sinema Derneği tarafından Kültür ve Turizm Bakanlığı Sinema Genel Müdürlüğünün desteğiyle düzenlenen \"4. Milli Sinema Günleri\", Rami Kütüphanesi'nde başladı.",
-   "link": "https://www.aa.com.tr/tr/kultur/4-milli-sinema-gunleri-rami-kutuphanesinde-basladi/4148951",
-   "zaman": "2026-12-05T16:46:40+03:00",
-   "kelimeler": [
-    "basla",
-    "gunle",
-    "kutup",
-    "milli",
-    "nde",
-    "rami",
-    "sinem"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
   },
   "75faa7329d88": {
    "id": "75faa7329d88",
@@ -23769,7 +23689,8 @@
     "yil"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "fbb574ead4ec": {
    "id": "fbb574ead4ec",
@@ -24753,7 +24674,10 @@
     "yilin"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "9c02e934801d": {
    "id": "9c02e934801d",
@@ -28279,10 +28203,228 @@
     "uyari"
    ],
    "durum": "yeni",
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
+  },
+  "660c5acc4999": {
+   "id": "660c5acc4999",
+   "kaynak": "AA",
+   "baslik": "DTÖ: AB'nin ticaret politikası ekonomik güvenlik ve rekabet gücü kaygılarıyla yeniden şekilleniyor",
+   "ozet": "Dünya Ticaret Örgütü (DTÖ), Avrupa Birliği'nin (AB) ticaret politikasının ekonomik güvenlik ve rekabet gücü kaygılarıyla yeniden şekillendiğini bildirdi.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/dto-abnin-ticaret-politikasi-ekonomik-guvenlik-ve-rekabet-gucu-kaygilariyla-yeniden-sekilleniyor/4151924",
+   "zaman": "2026-12-08T16:09:49+03:00",
+   "kelimeler": [
+    "ab",
+    "dto",
+    "ekono",
+    "gucu",
+    "guven",
+    "kaygi",
+    "nin",
+    "polit",
+    "rekab",
+    "sekil",
+    "ticar",
+    "yenid"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "b28f97845d76": {
+   "id": "b28f97845d76",
+   "kaynak": "TRT Haber",
+   "baslik": "Filistin'de Birinci İntifada'nın 39. yılında Batı Şeria'da benzer koşullar yaşanıyor",
+   "ozet": "Filistin'de \"Taş İntifadası\" olarak bilinen Birinci İntifada'nın 39. yıl dönümünde işgal altındaki Batı Şeria'da İsrail'in ihlalleri, Filistin topraklarını gasbeden İsraillilerin saldırıları, yıkımlar ve zorla yerinden etmelerin arttığı, intifada öncesi siyasi ve sahadaki…",
+   "link": "https://www.trthaber.com/haber/dunya/filistinde-birinci-intifadanin-39-yilinda-bati-seriada-benzer-kosullar-yasaniyor-965863.html",
+   "zaman": "2026-12-08T16:24:00+03:00",
+   "kelimeler": [
+    "39",
+    "bati",
+    "benze",
+    "birin",
+    "filis",
+    "intif",
+    "kosul",
+    "nin",
+    "seria",
+    "yasan",
+    "yilin"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "3dc035bc1d07"
+  },
+  "8688f248f18f": {
+   "id": "8688f248f18f",
+   "kaynak": "TRT Haber",
+   "baslik": "İstanbul için lodos ve kuvvetli rüzgar uyarısı",
+   "ozet": "İstanbul Valiliği, kentte bu akşam ve gece saatlerinde lodosun etkili olmasının beklendiğini belirterek, soba ve doğal gaz kaynaklı zehirlenmelere karşı dikkatli olunması uyarısında bulundu.",
+   "link": "https://www.trthaber.com/haber/turkiye/istanbul-icin-lodos-ve-kuvvetli-ruzgar-uyarisi-965861.html",
+   "zaman": "2026-12-08T16:24:00+03:00",
+   "kelimeler": [
+    "istan",
+    "kuvve",
+    "lodos",
+    "ruzga",
+    "uyari"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "8986763cdeae"
+  },
+  "2b44ce71aadc": {
+   "id": "2b44ce71aadc",
+   "kaynak": "Hürriyet",
+   "baslik": "Günübirlik villada uyuşturucu partisi yarıda kaldı: Jandarma bastı, işletmeye mühür yolu göründü",
+   "ozet": "Sakarya Sapanca'da ihbar üzerine günlük kiralık işletmeyi kuşatan jandarma ekipleri, eğlence adı altında uyuşturucu kullanan 21 kişiyi suçüstü yakaladı; uyuşturucu maddeleri temin eden şüpheli cezaevine gönderildi.",
+   "link": "https://www.hurriyet.com.tr/gundem/gunubirlik-villada-uyusturucu-partisi-yarida-kaldi-jandarma-basti-isletmeye-muhur-yolu-gorundu-43406708",
+   "zaman": "2026-12-08T16:25:00+03:00",
+   "kelimeler": [
+    "basti",
+    "gorun",
+    "gunub",
+    "islet",
+    "janda",
+    "kaldi",
+    "muhur",
+    "parti",
+    "uyust",
+    "villa",
+    "yarid",
+    "yolu"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "d8c66993a8d5": {
+   "id": "d8c66993a8d5",
+   "kaynak": "BBC Türkçe",
+   "baslik": "Esad'ın devrilmesinin ikinci yılında umut yerini gerçeklere bıraktı: 'Günde bir öğün yiyoruz'",
+   "ozet": "Beşar Esad'ın devrilmesinin ikinci yıldönümünde Suriye daha istikrarlı ve güvenli olabilir, ancak birçok Suriyeli, hayatın eskiye kıyasla daha zor olduğunu söylüyor.",
+   "link": "https://www.bbc.com/turkce/articles/cw1432l1jpero",
+   "zaman": "2026-12-08T16:27:05+03:00",
+   "kelimeler": [
+    "birak",
+    "devri",
+    "esad",
+    "gerce",
+    "gunde",
+    "ikinc",
+    "in",
+    "ogun",
+    "umut",
+    "yerin",
+    "yilin",
+    "yiyor"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "606f0e6ec41e": {
+   "id": "606f0e6ec41e",
+   "kaynak": "TRT Haber",
+   "baslik": "Altın fiyatlarında son durum",
+   "ozet": "Borsa İstanbul Kıymetli Madenler ve Kıymetli Taşlar Piyasası'nda KMKTP standart altının kilogram fiyatı, günün sonunda 6 milyon 227 bin liraya çıktı.",
+   "link": "https://www.trthaber.com/haber/ekonomi/altin-fiyatlarinda-son-durum-965862.html",
+   "zaman": "2026-12-08T16:33:00+03:00",
+   "kelimeler": [
+    "altin",
+    "durum",
+    "fiyat"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "bbc851e6d215"
+  },
+  "4f1a190e2453": {
+   "id": "4f1a190e2453",
+   "kaynak": "AA",
+   "baslik": "Bandırma'da Jandarma İHA Filo Komutanlığı kuruldu",
+   "ozet": "Balıkesir'in Bandırma ilçesinde Jandarma İnsansız Hava Aracı (İHA) Filo Komutanlığı kurularak ilk uçuş gerçekleştirildi.",
+   "link": "https://www.aa.com.tr/tr/gundem/bandirmada-jandarma-iha-filo-komutanligi-kuruldu/4151969",
+   "zaman": "2026-12-08T16:35:08+03:00",
+   "kelimeler": [
+    "bandi",
+    "filo",
+    "iha",
+    "janda",
+    "komut",
+    "kurul"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "51593e825952": {
+   "id": "51593e825952",
+   "kaynak": "AA",
+   "baslik": "Suriye’de Baas rejiminin devrilmesinin ikinci yıl dönümü çeşitli etkinliklerle kutlandı",
+   "ozet": "Suriye’de 8 Aralık Özgürlük Günü dolayısıyla düzenlenen kutlamalarda binlerce kişi meydanlara çıkarak 61 yıllık Baas rejiminin devrilmesini kutladı.",
+   "link": "https://www.aa.com.tr/tr/dunya/suriye-de-baas-rejiminin-devrilmesinin-ikinci-yil-donumu-cesitli-etkinliklerle-kutlandi/4151972",
+   "zaman": "2026-12-08T16:37:39+03:00",
+   "kelimeler": [
+    "baas",
+    "cesit",
+    "devri",
+    "donum",
+    "etkin",
+    "ikinc",
+    "kutla",
+    "rejim",
+    "suriy",
+    "yil"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "31561ef07a31"
+  },
+  "7360242bf479": {
+   "id": "7360242bf479",
+   "kaynak": "NTV",
+   "baslik": "Üç aylar başlangıç tarihi 2026. Üç aylar ne zaman başlıyor, Regaip Kandili ne zaman?",
+   "ozet": "İslam aleminde rahmet ve bereket kapılarını aralayan Recep, Şaban ve Ramazan aylarının başlangıcı olan üç aylar için geri sayım başladı. Diyanet İşleri Başkanlığı tarafından yayımlanan 2026-2027 dini günler takvimine göre, mübarek üç ayların başlangıç ve bitiş tarihi belli oldu.",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-uc-aylar-baslangic-tarihi-2026-uc-aylar-ne-zaman-basliyor-regaip-kandili-ne-zaman-1754557",
+   "zaman": "2026-12-08T16:42:17+03:00",
+   "kelimeler": [
+    "2026",
+    "aylar",
+    "basla",
+    "basli",
+    "kandi",
+    "regai",
+    "tarih",
+    "uc",
+    "zaman"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "1c1824a6528e": {
+   "id": "1c1824a6528e",
+   "kaynak": "AA",
+   "baslik": "ABD Temsilciler Meclisi Üyesi Ocasio-Cortez 2028 için senatör adayı olacağını açıkladı",
+   "ozet": "ABD Temsilciler Meclisinde öne çıkan isimlerden Demokrat Alexandria Ocasio-Cortez, 2028'deki seçimlerde New York Senatörü olmak için yarışacağını duyurdu.",
+   "link": "https://www.aa.com.tr/tr/dunya/abd-temsilciler-meclisi-uyesi-ocasio-cortez-2028-icin-senator-adayi-olacagini-acikladi-/4151979",
+   "zaman": "2026-12-08T16:43:52+03:00",
+   "kelimeler": [
+    "2028",
+    "abd",
+    "adayi",
+    "corte",
+    "mecli",
+    "ocasi",
+    "olaca",
+    "senat",
+    "temsi",
+    "uyesi"
+   ],
+   "durum": "yeni",
    "oncelikli": false
   }
  },
  "kayit": [
+  "08.12 16:46:54  6 yeni haber",
   "08.12 16:33:13  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): NTV · AK Parti Sözcüsü Çelik: Bekir Bozdağ 15 Temmuz'da milletin kürsüsünü s",
   "08.12 16:31:18  6 yeni haber",
   "08.12 16:15:57  2 yeni haber",
@@ -28481,8 +28623,7 @@
   "06.12 14:01:23  1 yeni haber",
   "06.12 13:45:59  4 yeni haber",
   "06.12 13:33:12  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): NTV · İzmir'de korkutan kaza: Belediye otobüsü yokuştan aşağı kaydı",
-  "06.12 13:31:24  5 yeni haber",
-  "06.12 13:15:54  2 yeni haber"
+  "06.12 13:31:24  5 yeni haber"
  ],
  "otomatik": false
 }
