@@ -1,42 +1,5 @@
 {
  "haberler": {
-  "bb9ff039ffc0": {
-   "id": "bb9ff039ffc0",
-   "kaynak": "NTV",
-   "baslik": "Balat'ta yangın faciası: Bir çocuk öldü",
-   "ozet": "İstanbul Balat'ta üç katlı binada çıkan yangında bir çocuk öldü, dumandan etkilenen iki kişi hastaneye kaldırıldı.",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-balatta-yangin-faciasi-bir-cocuk-oldu-1754002",
-   "zaman": "2026-12-05T08:18:09+03:00",
-   "kelimeler": [
-    "balat",
-    "cocuk",
-    "facia",
-    "ta",
-    "yangi"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": []
-  },
-  "39d2984c6f9a": {
-   "id": "39d2984c6f9a",
-   "kaynak": "Hürriyet",
-   "baslik": "Diyarbakır merkezli dolandırıcılık operasyonu: 6 zanlı tutuklandı",
-   "ozet": "Diyarbakır merkezli 12 ilde düzenlenen dolandırıcılık operasyonunda gözaltına alınan 19 şüpheliden 6'sı tutuklandı.",
-   "link": "https://www.hurriyet.com.tr/gundem/diyarbakir-merkezli-dolandiricilik-operasyonu-6-zanli-tutuklandi-43402182",
-   "zaman": "2026-12-05T08:23:43+03:00",
-   "kelimeler": [
-    "diyar",
-    "dolan",
-    "merke",
-    "opera",
-    "tutuk",
-    "zanli"
-   ],
-   "durum": "tekrar",
-   "oncelikli": true,
-   "tekrar_of": "58451a2cd8c6"
-  },
   "274694f410e6": {
    "id": "274694f410e6",
    "kaynak": "NTV",
@@ -25247,9 +25210,165 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "e2f4f4fd4a7f": {
+   "id": "e2f4f4fd4a7f",
+   "kaynak": "TRT Haber",
+   "baslik": "OpenAI araştırmacısı istifa etti: İnsanları yapay zekadan daha zeki hale getirmek istiyor",
+   "ozet": "OpenAI araştırmacısı Vie McCoy, insan zekasını teknolojiyle geliştirmeyi amaçlayan yeni bir projeye odaklanmak için şirketten ayrıldı.",
+   "link": "https://www.trthaber.com/haber/dunya/openai-arastirmacisi-istifa-etti-insanlari-yapay-zekadan-daha-zeki-hale-getirmek-istiyor-965771.html",
+   "zaman": "2026-12-08T08:09:00+03:00",
+   "kelimeler": [
+    "arast",
+    "etti",
+    "getir",
+    "hale",
+    "insan",
+    "istif",
+    "istiy",
+    "opena",
+    "yapay",
+    "zekad",
+    "zeki"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
+  },
+  "9dbdb5e6700f": {
+   "id": "9dbdb5e6700f",
+   "kaynak": "TRT Haber",
+   "baslik": "Pentagon, ABD hükümetinin kapanması halinde Avrupa'dan asker çekmeye ve Ukrayna yardımını durdurmaya hazırlanıyor",
+   "ozet": "ABD Savunma Bakanı Pete Hegseth, ABD hükümetinin kapanması durumunda Ukrayna'ya yönelik Amerikan desteğini durdurmayı ve Avrupa ülkelerindeki askerleri geri çekmeyi öngören bir talimat taslağı hazırladı.",
+   "link": "https://www.trthaber.com/haber/dunya/pentagon-abd-hukumetinin-kapanmasi-halinde-avrupadan-asker-cekmeye-ve-ukrayna-yardimini-durdurmaya-hazirlaniyor-965773.html",
+   "zaman": "2026-12-08T08:18:00+03:00",
+   "kelimeler": [
+    "abd",
+    "asker",
+    "avrup",
+    "cekme",
+    "dan",
+    "durdu",
+    "halin",
+    "hazir",
+    "hukum",
+    "kapan",
+    "penta",
+    "ukray",
+    "yardi"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "515b451d8ec5": {
+   "id": "515b451d8ec5",
+   "kaynak": "TRT Haber",
+   "baslik": "Eski Adalet Bakanı Bekir Bozdağ hayatını kaybetti",
+   "ozet": "",
+   "link": "https://www.trthaber.com/haber/gundem/eski-adalet-bakani-bekir-bozdag-hayatini-kaybetti-965772.html",
+   "zaman": "2026-12-08T08:18:00+03:00",
+   "kelimeler": [
+    "adale",
+    "bakan",
+    "bekir",
+    "bozda",
+    "eski",
+    "hayat",
+    "kaybe"
+   ],
+   "durum": "yeni",
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "Hürriyet",
+    "NTV"
+   ]
+  },
+  "65df7d05574c": {
+   "id": "65df7d05574c",
+   "kaynak": "Hürriyet",
+   "baslik": "Bekir Bozdağ hayatını kaybetti",
+   "ozet": "Eski Adalet Bakanı Bekir Bozdağ hayatını kaybetti.",
+   "link": "https://www.hurriyet.com.tr/gundem/son-dakika-bekir-bozdag-hayatini-kaybetti-43405766",
+   "zaman": "2026-12-08T08:19:00+03:00",
+   "kelimeler": [
+    "bekir",
+    "bozda",
+    "hayat",
+    "kaybe"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "515b451d8ec5"
+  },
+  "3f1198b3524c": {
+   "id": "3f1198b3524c",
+   "kaynak": "TRT Haber",
+   "baslik": "Belçika'da cinayet hükümlüsü kadın, kızıyla kıyafet değiştirerek hapishaneden kaçtı",
+   "ozet": "Belçika'da cinayetten hüküm giyen bir kadın, kendisini ziyarete gelen genç kızıyla kıyafet ve yer değiştirerek hapishaneden firar etti.",
+   "link": "https://www.trthaber.com/haber/dunya/belcikada-cinayet-hukumlusu-kadin-kiziyla-kiyafet-degistirerek-hapishaneden-kacti-965774.html",
+   "zaman": "2026-12-08T08:20:00+03:00",
+   "kelimeler": [
+    "belci",
+    "cinay",
+    "degis",
+    "hapis",
+    "hukum",
+    "kacti",
+    "kadin",
+    "kiyaf",
+    "kiziy"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "2c6413655b01": {
+   "id": "2c6413655b01",
+   "kaynak": "TRT Haber",
+   "baslik": "Gözler Merkez Bankası'nın faiz kararında olacak",
+   "ozet": "Yurt içinde gözler Türkiye Cumhuriyet Merkez Bankasının TCMB faiz kararına çevrilirken, perşembe günü açıklanacak karar öncesi beklenti anketine katılan ekonomistler, aralık ayında TCMB'nin politika faizini yüzde 36 seviyesinde sabit tutmasını bekliyor.",
+   "link": "https://www.trthaber.com/haber/ekonomi/gozler-merkez-bankasinin-faiz-kararinda-olacak-965775.html",
+   "zaman": "2026-12-08T08:22:00+03:00",
+   "kelimeler": [
+    "banka",
+    "faiz",
+    "gozle",
+    "karar",
+    "merke",
+    "nin",
+    "olaca"
+   ],
+   "durum": "paylasildi",
+   "oncelikli": true,
+   "paylasildi": "2026-12-08T08:34:29.780106+03:00",
+   "ig_id": "17909390400354697",
+   "reels_id": "18134038885862994",
+   "story_id": null,
+   "yorum_id": null,
+   "fb_id": null,
+   "fb_reels_id": "1810170587135654",
+   "slayt": 5,
+   "kanca": "FAİZ KARARI BEKLENİYOR"
+  },
+  "e39d1e05dbb7": {
+   "id": "e39d1e05dbb7",
+   "kaynak": "NTV",
+   "baslik": "Bekir Bozdağ hayatını kaybetti",
+   "ozet": "Eski Adalet Bakanı ve AK Parti Şanlıurfa Milletvekili Bekir Bozdağ hayatını kaybetti.",
+   "link": "https://www.ntv.com.tr/turkiye/bekir-bozdag-hayatini-kaybetti-1754429",
+   "zaman": "2026-12-08T08:30:35+03:00",
+   "kelimeler": [
+    "bekir",
+    "bozda",
+    "hayat",
+    "kaybe"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "515b451d8ec5"
   }
  },
  "kayit": [
+  "08.12 08:34:29  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): TRT Haber · Gözler Merkez Bankası'nın faiz kararında olacak",
+  "08.12 08:31:30  5 yeni haber",
   "08.12 08:16:05  2 yeni haber",
   "08.12 08:01:26  2 yeni haber",
   "08.12 07:45:57  2 yeni haber",
@@ -25447,9 +25566,7 @@
   "06.12 01:01:19  3 yeni haber",
   "06.12 00:46:16  3 yeni haber",
   "06.12 00:34:04  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): AA · İstanbul Başakşehir, 5'te 5'i son dakikalarda kaçırdı",
-  "06.12 00:31:44  1 yeni haber",
-  "06.12 00:15:57  1 yeni haber",
-  "06.12 00:03:29  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): AA · Taraftar protestosu nedeniyle geç başlayan maçta kazanan Manchester Un"
+  "06.12 00:31:44  1 yeni haber"
  ],
  "otomatik": false
 }
