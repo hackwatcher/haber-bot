@@ -1,105 +1,5 @@
 {
  "haberler": {
-  "89653ba40bb9": {
-   "id": "89653ba40bb9",
-   "kaynak": "Hürriyet",
-   "baslik": "Sitede 3 bin liralık ‘park cezası’ krizi: Ödemeyenlerin sıcak suyu ve ısınması kapatıldı",
-   "ozet": "İstanbul’un Arnavutköy ilçesi Deliklikaya Mahallesi’ndeki KİPTAŞ Evleri sitesinde, peyzaj alanına park edildiği gerekçesiyle kesilen 3 bin liralık cezaları ödemeyen dairelerin merkezi ısıtma ve sıcak su sistemlerinin kapatıldığı öne sürüldü.",
-   "link": "https://www.hurriyet.com.tr/gundem/sitede-3-bin-liralik-park-cezasi-krizi-odemeyenlerin-sicak-suyu-ve-isinmasi-kapatildi-43403798",
-   "zaman": "2026-12-06T17:22:31+03:00",
-   "kelimeler": [
-    "bin",
-    "cezas",
-    "isinm",
-    "kapat",
-    "krizi",
-    "liral",
-    "odeme",
-    "park",
-    "sicak",
-    "sited",
-    "suyu"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "c995b6dcb558": {
-   "id": "c995b6dcb558",
-   "kaynak": "NTV",
-   "baslik": "Uludağ yolu kilitlendi: Tur otobüsleri ve araçlar yolda kaldı",
-   "ozet": "Uludağ'a çıkmak isteyen vatandaşlar, yoğun kar yağışı nedeniyle zor anlar yaşadı. Uludağ yolunda oluşan araç yoğunluğu nedeniyle trafik durma noktasına geldi.",
-   "link": "https://www.ntv.com.tr/turkiye/uludag-yolu-kilitlendi-tur-otobusleri-ve-araclar-yolda-kaldi-1754235",
-   "zaman": "2026-12-06T17:27:10+03:00",
-   "kelimeler": [
-    "aracl",
-    "kaldi",
-    "kilit",
-    "otobu",
-    "tur",
-    "uluda",
-    "yolda",
-    "yolu"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "0b6090445503": {
-   "id": "0b6090445503",
-   "kaynak": "Sözcü",
-   "baslik": "Kocaeli'nde eğitime bir gün ara verildi",
-   "ozet": "",
-   "link": "https://www.sozcu.com.tr/kocaeli-nde-egitime-bir-gun-ara-verildi-p387248",
-   "zaman": "2026-12-06T17:29:05+03:00",
-   "kelimeler": [
-    "ara",
-    "egiti",
-    "gun",
-    "kocae",
-    "nde",
-    "veril"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "TRT Haber",
-    "AA"
-   ]
-  },
-  "2745b1b00a97": {
-   "id": "2745b1b00a97",
-   "kaynak": "TRT Haber",
-   "baslik": "Brüksel fare sorunuyla mücadele ediyor",
-   "ozet": "Belçika'nın başkenti Brüksel'de artan fare sorunu nedeniyle belediye, temizlik ve atık yönetiminin iyileştirilmesi, önleyici tedbirlerin artırılması ve kemirgenlerle mücadele çalışmalarının güçlendirilmesini içeren yeni bir plan hazırladı.",
-   "link": "https://www.trthaber.com/haber/dunya/bruksel-fare-sorunuyla-mucadele-ediyor-965623.html",
-   "zaman": "2026-12-06T17:25:00+03:00",
-   "kelimeler": [
-    "bruks",
-    "ediyo",
-    "fare",
-    "mucad",
-    "sorun"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "b92db2e8df89"
-  },
-  "bd4faac9b5fc": {
-   "id": "bd4faac9b5fc",
-   "kaynak": "TRT Haber",
-   "baslik": "Türkiye'den Pakistan'a taziye mesajı",
-   "ozet": "Dışişleri Bakanlığı, Pakistan'ın Belucistan eyaletinde maden çalışanlarının kaldığı kampı hedef alan dünkü terör saldırısında hayatını kaybedenler için taziye mesajı paylaştı.",
-   "link": "https://www.trthaber.com/haber/gundem/turkiyeden-pakistana-taziye-mesaji-965622.html",
-   "zaman": "2026-12-06T17:26:00+03:00",
-   "kelimeler": [
-    "den",
-    "mesaj",
-    "pakis",
-    "taziy",
-    "turki"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "3fdb169a3e42": {
    "id": "3fdb169a3e42",
    "kaynak": "AA",
@@ -32058,7 +31958,10 @@
     "mahsu"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "ffea071e7c04": {
    "id": "ffea071e7c04",
@@ -32152,7 +32055,10 @@
     "sorus"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "c5cee7edc8a0": {
    "id": "c5cee7edc8a0",
@@ -32348,9 +32254,127 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "eb155c64a4db": {
+   "id": "eb155c64a4db",
+   "kaynak": "AA",
+   "baslik": "KADEM Mütevelli Heyeti Başkanı Sümeyye Erdoğan Bayraktar: Kadın güçleniyorsa aile, aile güçleniyorsa toplum güçleniyor",
+   "ozet": "Sümeyye Erdoğan Bayraktar, \"KADEM olarak elimizden geldiğince kadınların güçlenmesine hizmet ediyoruz. Çünkü kadın güçlenirse aile, aile güçlenirse toplum ve geleceğimiz güçleniyor diyerek Terörsüz Türkiye sürecine destek vermeye çalışıyoruz\" dedi.",
+   "link": "https://www.aa.com.tr/tr/gundem/kadem-mutevelli-heyeti-baskani-sumeyye-erdogan-bayraktar-kadin-gucleniyorsa-aile-aile-gucleniyorsa-toplum-gucleniyor/4153266",
+   "zaman": "2026-12-09T17:10:26+03:00",
+   "kelimeler": [
+    "aile",
+    "baska",
+    "bayra",
+    "erdog",
+    "gucle",
+    "heyet",
+    "kadem",
+    "kadin",
+    "mutev",
+    "sumey",
+    "toplu"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "e6ebb65087cc": {
+   "id": "e6ebb65087cc",
+   "kaynak": "TRT Haber",
+   "baslik": "Türkiye Kupası'nda 5. tur programı belli oldu",
+   "ozet": "Ziraat Türkiye Kupası'nda 5. eleme turu maçlarının programı belli oldu.",
+   "link": "https://www.trthaber.com/haber/spor/turkiye-kupasinda-5-tur-programi-belli-oldu-965994.html",
+   "zaman": "2026-12-09T17:11:00+03:00",
+   "kelimeler": [
+    "belli",
+    "kupas",
+    "nda",
+    "progr",
+    "tur",
+    "turki"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "5722fd15806d": {
+   "id": "5722fd15806d",
+   "kaynak": "TRT Haber",
+   "baslik": "İmamoğlu'nun diplomasına ilişkin soruşturmada 2 kişinin ifadesi alındı",
+   "ozet": "Ankara Cumhuriyet Başsavcılığınca, İstanbul Büyükşehir Belediye İBB Başkanlığı görevinden uzaklaştırılan Ekrem İmamoğlu adına Belçika'daki Vrije Universiteit Brussel VUB tarafından düzenlenen lisans diplomasına ilişkin yürütülen soruşturma kapsamında 2 kişinin \"bilgi sahibi\"…",
+   "link": "https://www.trthaber.com/haber/gundem/imamoglunun-diplomasina-iliskin-sorusturmada-2-kisinin-ifadesi-alindi-965995.html",
+   "zaman": "2026-12-09T17:12:00+03:00",
+   "kelimeler": [
+    "alind",
+    "diplo",
+    "ifade",
+    "ilisk",
+    "imamo",
+    "kisin",
+    "nun",
+    "sorus"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "61055a7fc083"
+  },
+  "5b06220207c3": {
+   "id": "5b06220207c3",
+   "kaynak": "TRT Haber",
+   "baslik": "Altın fiyatlarında son durum",
+   "ozet": "Borsa İstanbul Kıymetli Madenler ve Kıymetli Taşlar Piyasası'nda KMKTP standart altının kilogram fiyatı, günün sonunda 6 milyon 235 bin liraya çıktı.",
+   "link": "https://www.trthaber.com/haber/ekonomi/altin-fiyatlarinda-son-durum-965996.html",
+   "zaman": "2026-12-09T17:18:00+03:00",
+   "kelimeler": [
+    "altin",
+    "durum",
+    "fiyat"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "35555659a858"
+  },
+  "84e859063c24": {
+   "id": "84e859063c24",
+   "kaynak": "TRT Haber",
+   "baslik": "Bayrampaşa'da 5 katlı binada kısmi çökme",
+   "ozet": "İstanbul Bayrampaşa'da 5 katlı bir binada meydana gelen kısmi çökme nedeniyle olay yerine itfaiye, sağlık ve polis ekipleri sevk edildi.",
+   "link": "https://www.trthaber.com/haber/turkiye/bayrampasada-5-katli-binada-kismi-cokme-965997.html",
+   "zaman": "2026-12-09T17:19:00+03:00",
+   "kelimeler": [
+    "bayra",
+    "binad",
+    "cokme",
+    "katli",
+    "kismi"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "56f2cc5591bd"
+  },
+  "11f49dcb7a8c": {
+   "id": "11f49dcb7a8c",
+   "kaynak": "AA",
+   "baslik": "Sayıştay denetiminde İBB'nin reklam ihalelerindeki usulsüzlükler ortaya çıktı",
+   "ozet": "Sayıştay'ın hazırladığı raporda, İBB'nin mülkiyetinde veya tasarrufunda bulunan reklam alanlarının işletme hakkının kiraya verilmesine ilişkin ihalelerde, katılım şartlarının rekabeti kısıtlayıcı sonuçlar doğuracak şekilde belirlendiği tespit edildi.",
+   "link": "https://www.aa.com.tr/tr/gundem/sayistay-denetiminde-ibbnin-reklam-ihalelerindeki-usulsuzlukler-ortaya-cikti/4153285",
+   "zaman": "2026-12-09T17:22:48+03:00",
+   "kelimeler": [
+    "cikti",
+    "denet",
+    "ibb",
+    "ihale",
+    "nin",
+    "ortay",
+    "rekla",
+    "sayis",
+    "usuls"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "09.12 17:31:10  3 yeni haber",
   "09.12 17:18:40  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): TRT Haber · Balıkesir'de işçi servisi bariyere çarptı: 1 ölü, 18 yaralı",
   "09.12 17:16:24  4 yeni haber",
   "09.12 17:01:24  10 yeni haber",
@@ -32549,8 +32573,7 @@
   "07.12 16:32:06  11 yeni haber",
   "07.12 16:16:09  3 yeni haber",
   "07.12 16:01:42  6 yeni haber",
-  "07.12 15:46:01  8 yeni haber",
-  "07.12 15:31:15  2 yeni haber"
+  "07.12 15:46:01  8 yeni haber"
  ],
  "otomatik": false
 }
