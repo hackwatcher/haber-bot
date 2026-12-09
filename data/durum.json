@@ -1,25 +1,5 @@
 {
  "haberler": {
-  "02f3a28ae1cd": {
-   "id": "02f3a28ae1cd",
-   "kaynak": "AA",
-   "baslik": "Türkiye'nin EURO 2028 elemelerindeki rakipleri belli oldu",
-   "ozet": "A Milli Futbol Takımı, 2028 Avrupa Şampiyonası (EURO 2028) elemeleri I Grubu'nda Belçika-Almanya eşleşmesinin kaybedeni, Slovakya, San Marino ve Azerbaycan ile eşleşti.",
-   "link": "https://www.aa.com.tr/tr/spor/turkiyenin-euro-2028-elemelerindeki-rakipleri-belli-oldu/4149766",
-   "zaman": "2026-12-06T20:55:21+03:00",
-   "kelimeler": [
-    "2028",
-    "belli",
-    "eleme",
-    "euro",
-    "nin",
-    "rakip",
-    "turki"
-   ],
-   "durum": "tekrar",
-   "oncelikli": true,
-   "tekrar_of": "ab93f690dd23"
-  },
   "d3d3d9a8c9b7": {
    "id": "d3d3d9a8c9b7",
    "kaynak": "TRT Haber",
@@ -24613,7 +24593,10 @@
     "satil"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "BBC Türkçe"
+   ]
   },
   "1a5cb49a07b9": {
    "id": "1a5cb49a07b9",
@@ -32707,9 +32690,71 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "16edd6f95877": {
+   "id": "16edd6f95877",
+   "kaynak": "TRT Haber",
+   "baslik": "Prenses Diana'nın ünlü intikam elbisesi 5,8 milyon dolara satıldı",
+   "ozet": "Prenses Diana'nın 1994'te giydiği ve \"intikam elbisesi\" olarak bilinen siyah gece elbisesi, ABD'de düzenlenen müzayedede 5,8 milyon dolara 4,4 milyon sterlin alıcı buldu.",
+   "link": "https://www.trthaber.com/haber/dunya/prenses-diananin-unlu-intikam-elbisesi-58-milyon-dolara-satildi-966008.html",
+   "zaman": "2026-12-09T20:47:00+03:00",
+   "kelimeler": [
+    "diana",
+    "dolar",
+    "elbis",
+    "intik",
+    "milyo",
+    "nin",
+    "prens",
+    "satil",
+    "unlu"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "3297aa2ab604"
+  },
+  "c3fc75683930": {
+   "id": "c3fc75683930",
+   "kaynak": "Hürriyet",
+   "baslik": "Bakan Gürlek: Yeni anayasayı milletimize kazandıracağız",
+   "ozet": "Adalet Bakanı Akın Gürlek, \"Reformların kalıcı hale gelmesinin en sağlam zemini, hukukun üstünlüğünü ve insan haklarına saygıyı esas alan özgürlükçü, katılımcı ve kapsayıcı yeni ve sivil bir anayasadır.\" dedi.",
+   "link": "https://www.hurriyet.com.tr/gundem/bakan-gurlek-yeni-anayasayi-milletimize-kazandiracagiz-43408289",
+   "zaman": "2026-12-09T20:50:35+03:00",
+   "kelimeler": [
+    "anaya",
+    "bakan",
+    "gurle",
+    "kazan",
+    "mille",
+    "yeni"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
+  },
+  "3ee7a21f7dbd": {
+   "id": "3ee7a21f7dbd",
+   "kaynak": "BBC Türkçe",
+   "baslik": "Diana'nın ikonik 'intikam elbisesi' 5,8 milyon dolara satıldı",
+   "ozet": "Galler Prensesi Diana'nın ikonik \"intikam elbisesi\", New York'ta düzenlenen bir müzayedede 5,8 milyon dolara (yaklaşık 300 milyon TL) satıldı.",
+   "link": "https://www.bbc.com/turkce/articles/c9vg2zy06m18o",
+   "zaman": "2026-12-09T20:56:00+03:00",
+   "kelimeler": [
+    "diana",
+    "dolar",
+    "elbis",
+    "ikoni",
+    "intik",
+    "milyo",
+    "nin",
+    "satil"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "3297aa2ab604"
   }
  },
  "kayit": [
+  "09.12 21:01:16  1 yeni haber",
   "09.12 20:46:01  5 yeni haber",
   "09.12 20:31:28  8 yeni haber",
   "09.12 20:16:26  1 yeni haber",
@@ -32908,8 +32953,7 @@
   "07.12 19:45:59  5 yeni haber",
   "07.12 19:33:54  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): NTV · Cumhurbaşkanı Erdoğan: Önümüzdeki dönemde sürecin biraz daha ivme kaza",
   "07.12 19:31:11  4 yeni haber",
-  "07.12 19:15:55  3 yeni haber",
-  "07.12 19:01:20  2 yeni haber"
+  "07.12 19:15:55  3 yeni haber"
  ],
  "otomatik": false
 }
