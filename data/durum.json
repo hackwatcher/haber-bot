@@ -16213,7 +16213,8 @@
    "slayt": 1,
    "kanca": "Son dakika",
    "diger_kaynaklar": [
-    "TRT Haber"
+    "TRT Haber",
+    "Hürriyet"
    ]
   },
   "375ed6325f97": {
@@ -18658,7 +18659,8 @@
    "durum": "yeni",
    "oncelikli": false,
    "diger_kaynaklar": [
-    "NTV"
+    "NTV",
+    "Hürriyet"
    ]
   },
   "2b96e673ed43": {
@@ -20485,7 +20487,8 @@
     "nun"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "5ef75be88af4": {
    "id": "5ef75be88af4",
@@ -21163,7 +21166,8 @@
     "yeni"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "7d7ea50973c8": {
    "id": "7d7ea50973c8",
@@ -23982,7 +23986,8 @@
    "durum": "yeni",
    "oncelikli": false,
    "diger_kaynaklar": [
-    "AA"
+    "AA",
+    "Hürriyet"
    ]
   },
   "aaca75cda591": {
@@ -29547,9 +29552,282 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "79d24b907dc4": {
+   "id": "79d24b907dc4",
+   "kaynak": "Hürriyet",
+   "baslik": "Özel’den sendikacıya veda",
+   "ozet": "YENİ Parti Genel Başkanı Özgür Özel, Yeraltı Maden-İş Sendikası Kurucu Başkanı Çetin Uygur’un cenaze töreninde “Hatırası ve mücadelesi önünde saygıyla eğiliyorum” dedi.",
+   "link": "https://www.hurriyet.com.tr/gundem/ozelden-sendikaciya-veda-43407105",
+   "zaman": "2026-12-09T07:00:00+03:00",
+   "kelimeler": [
+    "den",
+    "ozel",
+    "sendi",
+    "veda"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "e9ae90ee746e": {
+   "id": "e9ae90ee746e",
+   "kaynak": "Hürriyet",
+   "baslik": "Özgür Özel’e Sarıgül fezlekesi",
+   "ozet": "YENİ Parti Genel Başkanı Özgür Özel ile milletvekilleri Mustafa Sarıgül, Veli Ağbaba ve Umut Akdoğan hakkında yasama dokunulmazlıklarının kaldırılması istemiyle hazırlanan fezlekeler Adalet Bakanlığı’na gönderildi.",
+   "link": "https://www.hurriyet.com.tr/gundem/ozgur-ozele-sarigul-fezlekesi-43407106",
+   "zaman": "2026-12-09T07:00:00+03:00",
+   "kelimeler": [
+    "fezle",
+    "ozel",
+    "ozgur",
+    "sarig"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "f449fdce1e06"
+  },
+  "03d448a08e56": {
+   "id": "03d448a08e56",
+   "kaynak": "Hürriyet",
+   "baslik": "Cumhurbaşkanı Yardımcısı Yılmaz: Emeklilere enflasyonun üzerinde zam",
+   "ozet": "Cumhurbaşkanı Yardımcısı Cevdet Yılmaz, emeklilere enflasyonun üzerinde iyileştirme için çalışma yürüttüklerini açıkladı. 2027 bütçesinin tümü üzerinden yapılan görüşmeler sırasında milletvekillerinin sorularına yanıt veren Yılmaz, özetle şunları söyledi:",
+   "link": "https://www.hurriyet.com.tr/gundem/cumhurbaskani-yardimcisi-yilmaz-emeklilere-enflasyonun-uzerinde-zam-43407107",
+   "zaman": "2026-12-09T07:00:00+03:00",
+   "kelimeler": [
+    "cumhu",
+    "emekl",
+    "enfla",
+    "uzeri",
+    "yardi",
+    "yilma",
+    "zam"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "ccd68c912669": {
+   "id": "ccd68c912669",
+   "kaynak": "Hürriyet",
+   "baslik": "İBB’ye yeni dalga: 20 gözaltı",
+   "ozet": "İstanbul Cumhuriyet Başsavcılığı’nın İstanbul Büyükşehir Belediyesi’ne (İBB) yönelik ‘yolsuzluk’ iddiasıyla yürüttüğü soruşturmalar kapsamında İBB Genel Sekreteri Prof. Dr. Volkan Demir’in de bulunduğu 32 şüpheli hakkında gözaltı kararı verildi. 20 şüpheli gözaltına alındı.",
+   "link": "https://www.hurriyet.com.tr/gundem/ibbye-yeni-dalga-20-gozalti-43407110",
+   "zaman": "2026-12-09T07:00:00+03:00",
+   "kelimeler": [
+    "20",
+    "dalga",
+    "gozal",
+    "ibb",
+    "ye",
+    "yeni"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "d258767d5954"
+  },
+  "6437bdeb1787": {
+   "id": "6437bdeb1787",
+   "kaynak": "Hürriyet",
+   "baslik": "Bilirkişi davası 14 Nisan’a ertelendi",
+   "ozet": "İstanbul Büyükşehir Belediyesi (İBB) Başkanı Ekrem İmamoğlu hakkında 27 Ocak 2025’te yaptığı basın toplantısında bilirkişi S.B.’yi hedef gösterdiği gerekçesiyle ‘yargı görevi yapanı, bilirkişiyi veya tanığı etkilemeye teşebbüs’ ve ‘adil yargılamayı etkilemeye teşebbüs’…",
+   "link": "https://www.hurriyet.com.tr/gundem/bilirkisi-davasi-14-nisana-ertelendi-43407111",
+   "zaman": "2026-12-09T07:00:00+03:00",
+   "kelimeler": [
+    "14",
+    "bilir",
+    "davas",
+    "ertel",
+    "nisan"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "12a5337153ee"
+  },
+  "c67213b7d90c": {
+   "id": "c67213b7d90c",
+   "kaynak": "Hürriyet",
+   "baslik": "Öldüren yumruğa indirimsiz hapis istendi",
+   "ozet": "POLİS memuru Melih Okan Keskin (44), 2 Şubat 2026 tarihinde otomobilini rutin muayeneden geçirmek için Ankara Yenimahalle İvedik’teki TÜVTÜRK araç muayene istasyonuna gitti. Keskin ile istasyon çalışanları arasında başlayan sözlü tartışma kısa sürede kavgaya dönüştü.",
+   "link": "https://www.hurriyet.com.tr/gundem/olduren-yumruga-indirimsiz-hapis-istendi-43407132",
+   "zaman": "2026-12-09T07:00:00+03:00",
+   "kelimeler": [
+    "hapis",
+    "indir",
+    "isten",
+    "oldur",
+    "yumru"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "b21bb447199d": {
+   "id": "b21bb447199d",
+   "kaynak": "Hürriyet",
+   "baslik": "Veyis Ateş’in davası ertelendi",
+   "ozet": "İSTANBUL Cumhuriyet Başsavcılığı’nın yürüttüğü soruşturma kapsamında, gazeteci Veyis Ateş hakkında ‘uyuşturucu madde kullanımını kolaylaştırmak’ ve ‘uyuşturucu veya uyarıcı madde ticareti yapma veya sağlama’ iddiasıyla 25 yıldan 40 yıla kadar hapis istemiyle dava açılmıştı.",
+   "link": "https://www.hurriyet.com.tr/gundem/veyis-atesin-davasi-ertelendi-43407135",
+   "zaman": "2026-12-09T07:00:00+03:00",
+   "kelimeler": [
+    "ates",
+    "davas",
+    "ertel",
+    "in",
+    "veyis"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "01225ce32bdb"
+  },
+  "068d286646c5": {
+   "id": "068d286646c5",
+   "kaynak": "Hürriyet",
+   "baslik": "AYM’de seçim günü",
+   "ozet": "ANAYASA Mahkemesi’nde (AYM) bugün başkanlık seçimi heyecanı yaşanacak.",
+   "link": "https://www.hurriyet.com.tr/gundem/aymde-secim-gunu-43407144",
+   "zaman": "2026-12-09T07:00:00+03:00",
+   "kelimeler": [
+    "aym",
+    "gunu",
+    "secim"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "ebd738ffedfb": {
+   "id": "ebd738ffedfb",
+   "kaynak": "Hürriyet",
+   "baslik": "Bekir Bozdağ vefat etti... 15 Temmuz gecesinin örnek duruşu",
+   "ozet": "AK Parti Şanlıurfa Milletvekili Bekir Bozdağ, 61 yaşında vefat etti. 30 yıllık siyasi hayatında kritik görevlerde bulunan Bekir Bozdağ, 15 Temmuz 2016’daki hain darbe girişiminde Meclis bombalanırken “Bizim yapacağımız burada ölmektir” sözleriyle hafızalarda yer etti.",
+   "link": "https://www.hurriyet.com.tr/gundem/bekir-bozdag-vefat-etti-15-temmuz-gecesinin-ornek-durusu-43407146",
+   "zaman": "2026-12-09T07:00:00+03:00",
+   "kelimeler": [
+    "15",
+    "bekir",
+    "bozda",
+    "durus",
+    "etti",
+    "geces",
+    "ornek",
+    "temmu",
+    "vefat"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
+  },
+  "5585fb73150a": {
+   "id": "5585fb73150a",
+   "kaynak": "Hürriyet",
+   "baslik": "Erdoğan’dan Suriye mesajı: Her alanda desteklemeye devam edeceğiz",
+   "ozet": "CUMHURBAŞKANI Tayyip Erdoğan, 8 Aralık Suriye Hürriyet Günü’nü kutlayarak, Türkiye’nin Suriye’yi savunma, ulaştırma ve enerji başta olmak üzere her alanda güçlü bir şekilde desteklemeye devam edeceğini bildirdi.",
+   "link": "https://www.hurriyet.com.tr/gundem/erdogandan-suriye-mesaji-her-alanda-desteklemeye-devam-edecegiz-43407147",
+   "zaman": "2026-12-09T07:00:00+03:00",
+   "kelimeler": [
+    "aland",
+    "dan",
+    "deste",
+    "devam",
+    "edece",
+    "erdog",
+    "her",
+    "mesaj",
+    "suriy"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "fe6b77a32cb2"
+  },
+  "24ccbcb9e0eb": {
+   "id": "24ccbcb9e0eb",
+   "kaynak": "Hürriyet",
+   "baslik": "Van Kedi Villası’nda 118 yavru doğdu",
+   "ozet": "Van'ın farklı göz renkleri ve beyaz tüyleriyle dünyaca ünlü Van kedilerinin koruma altında tutulduğu kedi villasında 2026 yılında 118 yavru dünyaya geldi.",
+   "link": "https://www.hurriyet.com.tr/gundem/van-kedi-villasinda-118-yavru-dogdu-43407152",
+   "zaman": "2026-12-09T07:00:00+03:00",
+   "kelimeler": [
+    "118",
+    "dogdu",
+    "kedi",
+    "nda",
+    "van",
+    "villa",
+    "yavru"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "96e7afebc332": {
+   "id": "96e7afebc332",
+   "kaynak": "Hürriyet",
+   "baslik": "Uzmanlardan bilinçsiz kullanım uyarısı... Bu iğneler kaslarınızı eritebilir",
+   "ozet": "Zayıflama iğnelerinin kontrolsüz kullanımının bir sonucu olarak ortaya çıkan sarkopeniye dikkat çeken uzmanlar, “Diyetle zayıflamada bile bir miktar kas kaybı olur. Bu ilaçlar biraz daha hızlı kilo verdirdiği için kas kaybı daha fazla” uyarısında bulundu...",
+   "link": "https://www.hurriyet.com.tr/gundem/uzmanlardan-bilincsiz-kullanim-uyarisi-bu-igneler-kaslarinizi-eritebilir-43407155",
+   "zaman": "2026-12-09T07:00:00+03:00",
+   "kelimeler": [
+    "bilin",
+    "erite",
+    "ignel",
+    "kasla",
+    "kulla",
+    "uyari",
+    "uzman"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "117090b8e9d8": {
+   "id": "117090b8e9d8",
+   "kaynak": "Hürriyet",
+   "baslik": "Anadolu kar altında",
+   "ozet": "SİBİRYA üzerinden gelen soğuk hava dalgasının getirdiği kar yağışı ve dondurucu soğukların Türkiye genelinde etkisi sürüyor. Doğu, Karadeniz ve İç Anadolu bölgeleri beyaz örtüyle kaplanırken; yollar, evler ve araçlar kara gömüldü, yüzlerce yerleşim yerinin yolu ulaşıma kapandı.",
+   "link": "https://www.hurriyet.com.tr/gundem/anadolu-kar-altinda-43407156",
+   "zaman": "2026-12-09T07:00:00+03:00",
+   "kelimeler": [
+    "altin",
+    "anado",
+    "kar"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "9ab137262b81": {
+   "id": "9ab137262b81",
+   "kaynak": "Hürriyet",
+   "baslik": "Terörsüz Türkiye süreci… Sahada hızlı karşılık bekliyoruz",
+   "ozet": "MİLLİ Savunma Bakanı Yaşar Güler, Terörsüz Türkiye hedefinin sahada güçlü karşılık görmesinin en kritik adım olduğunu belirterek, terör örgütünün tüm bileşenlerinin sürecin gerektirdiği yükümlülüklere hızlıca uyması gerektiğini vurguladı.",
+   "link": "https://www.hurriyet.com.tr/gundem/terorsuz-turkiye-sureci-sahada-hizli-karsilik-bekliyoruz-43407159",
+   "zaman": "2026-12-09T07:00:00+03:00",
+   "kelimeler": [
+    "bekli",
+    "hizli",
+    "karsi",
+    "sahad",
+    "surec",
+    "teror",
+    "turki"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "e8aaef22e4db": {
+   "id": "e8aaef22e4db",
+   "kaynak": "Hürriyet",
+   "baslik": "Avrupa’nın yılbaşı çiçeği Türkiye’den",
+   "ozet": "Türkiye'nin önemli kesme çiçek üretim merkezlerinden Antalya'da, Avrupa ülkelerindeki Noel ve yılbaşı kutlamaları için hazırlıklar başladı.",
+   "link": "https://www.hurriyet.com.tr/gundem/avrupanin-yilbasi-cicegi-turkiyeden-43407174",
+   "zaman": "2026-12-09T07:00:00+03:00",
+   "kelimeler": [
+    "avrup",
+    "ciceg",
+    "den",
+    "nin",
+    "turki",
+    "yilba"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "09.12 07:16:02  10 yeni haber",
   "09.12 07:04:58  Paylaşıldı (otomatik, 4 slaytlık karusel + Reels + Story + Facebook_reels): XHABER · Tekstilde çalışan bir kişi, maaşından 1.000 TL \"tuvalete gitme parası\"",
   "09.12 07:01:28  4 yeni haber",
   "09.12 06:46:07  1 yeni haber",
@@ -29748,8 +30026,7 @@
   "07.12 02:46:02  1 yeni haber",
   "07.12 01:32:03  Paylaşıldı (otomatik, tek kart + Story + Facebook): XHABER · KKTC'de genel seçimleri Cumhuriyetçi Türk Partisi (CTP) ilk sırada tam",
   "07.12 01:31:04  1 yeni haber",
-  "07.12 01:16:12  1 yeni haber",
-  "07.12 01:01:18  1 yeni haber"
+  "07.12 01:16:12  1 yeni haber"
  ],
  "otomatik": false
 }
