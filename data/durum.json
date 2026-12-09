@@ -1,33 +1,5 @@
 {
  "haberler": {
-  "3859fd3824d6": {
-   "id": "3859fd3824d6",
-   "kaynak": "AA",
-   "baslik": "Türkiye'den Suriye'ye 500 megavat elektrik sağlayacak iletim hattı Halep'te açıldı",
-   "ozet": "Türkiye'nin Suriye'ye 500 megavat elektrik ihracatını sağlayacak iletim hattı projesi, Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar ile Suriye Enerji Bakanı Muhammed el-Beşir'in katılımıyla Halep'te düzenlenen törenle hizmete açıldı.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/turkiyeden-suriyeye-500-megavat-elektrik-saglayacak-iletim-hatti-halepte-acildi/4149539",
-   "zaman": "2026-12-06T15:46:18+03:00",
-   "kelimeler": [
-    "500",
-    "acild",
-    "den",
-    "elekt",
-    "halep",
-    "hatti",
-    "ileti",
-    "megav",
-    "sagla",
-    "suriy",
-    "te",
-    "turki",
-    "ye"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "TRT Haber"
-   ]
-  },
   "c8dff4f3e22a": {
    "id": "c8dff4f3e22a",
    "kaynak": "NTV",
@@ -248,28 +220,6 @@
    "oncelikli": false,
    "tekrar_of": "c8dff4f3e22a"
   },
-  "bc40cfa07b91": {
-   "id": "bc40cfa07b91",
-   "kaynak": "TRT Haber",
-   "baslik": "Ukrayna Devlet Başkanı Zelenski: Ukrayna, cephede sağlam duruyor",
-   "ozet": "Ukrayna Devlet Başkanı Volodimir Zelenski, cephe hattında Rusya'nın saldırılarına karşılık vermeye devam ettiklerini belirterek, \"Ukrayna, cephede sağlam duruyor.\" dedi.",
-   "link": "https://www.trthaber.com/haber/dunya/ukrayna-devlet-baskani-zelenski-ukrayna-cephede-saglam-duruyor-965618.html",
-   "zaman": "2026-12-06T15:56:00+03:00",
-   "kelimeler": [
-    "baska",
-    "cephe",
-    "devle",
-    "duruy",
-    "sagla",
-    "ukray",
-    "zelen"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "AA"
-   ]
-  },
   "723f43554c73": {
    "id": "723f43554c73",
    "kaynak": "BBC Türkçe",
@@ -438,25 +388,6 @@
    ],
    "durum": "yeni",
    "oncelikli": false
-  },
-  "0ae0e87fa547": {
-   "id": "0ae0e87fa547",
-   "kaynak": "AA",
-   "baslik": "60 saniyede bugün (06 Aralık 2026)",
-   "ozet": "Türkiye ve dünya gündeminin 60 saniyelik özeti. AJet’in katkılarıyla...",
-   "link": "https://www.aa.com.tr/tr/gundem/60-saniyede-bugun-06-aralik-2026/4149542",
-   "zaman": "2026-12-06T15:52:54+03:00",
-   "kelimeler": [
-    "06",
-    "2026",
-    "60",
-    "arali",
-    "bugun",
-    "saniy"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": []
   },
   "68b3baf8535d": {
    "id": "68b3baf8535d",
@@ -5514,27 +5445,6 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "cb8cdc83537e"
-  },
-  "00503f737092": {
-   "id": "00503f737092",
-   "kaynak": "AA",
-   "baslik": "Yeni animasyon dizisi \"Yabik\" Netflix'te minik izleyicilerle buluştu",
-   "ozet": "Yapımcılığını ve yönetmenliğini İsmail Fidan'ın üstlendiği 12 bölümlük \"Yabik: Az Demli Ekip\" dizisi, Kaptan Alp ve yol arkadaşı Yabik'in \"Baykuş\" adlı uzay gemisinde yaşadığı maceraları konu alıyor.",
-   "link": "https://www.aa.com.tr/tr/kultur/yeni-animasyon-dizisi-yabik-netflixte-minik-izleyicilerle-bulustu/4149548",
-   "zaman": "2026-12-06T16:01:12+03:00",
-   "kelimeler": [
-    "anima",
-    "bulus",
-    "dizis",
-    "izley",
-    "minik",
-    "netfl",
-    "te",
-    "yabik",
-    "yeni"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
   },
   "92d4af6f338a": {
    "id": "92d4af6f338a",
@@ -30886,7 +30796,10 @@
     "tasiy"
    ],
    "durum": "yeni",
-   "oncelikli": true
+   "oncelikli": true,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "3beb80c0fc1b": {
    "id": "3beb80c0fc1b",
@@ -31476,7 +31389,8 @@
     "yazi"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "7ff2ab64694b": {
    "id": "7ff2ab64694b",
@@ -31838,9 +31752,185 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "0cb42df7e01d": {
+   "id": "0cb42df7e01d",
+   "kaynak": "Hürriyet",
+   "baslik": "Bakan Göktaş'tan bakım kuruluşlarına 'sıkı denetim' talimatı! 81 il müdürlüğüne yazı gönderildi",
+   "ozet": "Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş, engellilere yönelik hizmet veren özel bakım kuruluşlarının hizmet kalitesinin artırılması ve denetim süreçlerinin güçlendirilmesi amacıyla 81 il müdürüyle çevrim içi toplantı gerçekleştirdi.",
+   "link": "https://www.hurriyet.com.tr/gundem/bakan-goktastan-bakim-kuruluslarina-denetim-talimati-81-il-mudurlugune-yazi-gonderildi-43407885",
+   "zaman": "2026-12-09T14:59:00+03:00",
+   "kelimeler": [
+    "81",
+    "bakan",
+    "bakim",
+    "denet",
+    "gokta",
+    "gonde",
+    "il",
+    "kurul",
+    "mudur",
+    "siki",
+    "talim",
+    "tan",
+    "yazi"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "c21ed316b653"
+  },
+  "6a805e22cab2": {
+   "id": "6a805e22cab2",
+   "kaynak": "TRT Haber",
+   "baslik": "İstanbul'da 112 ekiplerinin hayat kurtaran mesaisi",
+   "ozet": "İstanbul'da gece gündüz demeden görev yapan 112 Acil Sağlık ekipleri, kimi zaman kalbi duran bir hastayı hayata döndürmek, kimi zaman trafik kazasında yaralanan bir vatandaşa ilk müdahaleyi yapmak için zamanla yarışıyor.",
+   "link": "https://www.trthaber.com/haber/saglik/istanbulda-112-ekiplerinin-hayat-kurtaran-mesaisi-965984.html",
+   "zaman": "2026-12-09T15:33:00+03:00",
+   "kelimeler": [
+    "112",
+    "ekipl",
+    "hayat",
+    "istan",
+    "kurta",
+    "mesai"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "04a5d0ba0bf4"
+  },
+  "871b35af1297": {
+   "id": "871b35af1297",
+   "kaynak": "Hürriyet",
+   "baslik": "AK Parti Sözcüsü Çelik: Kıbrıs Türk davasını milli bir dava olarak görüyoruz",
+   "ozet": "AK Parti MKYK toplantısı sona erdi. AK Parti Genel Başkan Yardımcısı ve Parti Sözcüsü Ömer Çelik, gündeme ilişkin değerlendirmelerde bulundu.",
+   "link": "https://www.hurriyet.com.tr/gundem/ak-parti-sozcusu-omer-celikten-onemli-aciklamalar-43407930",
+   "zaman": "2026-12-09T15:36:00+03:00",
+   "kelimeler": [
+    "ak",
+    "celik",
+    "dava",
+    "davas",
+    "goruy",
+    "kibri",
+    "milli",
+    "parti",
+    "sozcu",
+    "turk"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "9d957f212f78": {
+   "id": "9d957f212f78",
+   "kaynak": "TRT Haber",
+   "baslik": "Sinop, Samsun ve Ordu'da kuvvetli fırtına uyarısı",
+   "ozet": "Sinop, Samsun ve Ordu'da rüzgarın gece saatlerine kadar fırtına şeklinde esmesi bekleniyor.",
+   "link": "https://www.trthaber.com/haber/turkiye/sinop-samsun-ve-orduda-kuvvetli-firtina-uyarisi-965983.html",
+   "zaman": "2026-12-09T15:42:00+03:00",
+   "kelimeler": [
+    "firti",
+    "kuvve",
+    "ordu",
+    "samsu",
+    "sinop",
+    "uyari"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "c8a792d938b5": {
+   "id": "c8a792d938b5",
+   "kaynak": "AA",
+   "baslik": "Mahremiyet tartışmalarına yol açan \"akıllı gözlük\" teknolojisi, hükümetleri önlem almaya itiyor",
+   "ozet": "Üretimine Meta'nın öncülük ettiği yeni nesil \"akıllı gözlük\"lerin yol açtığı mahremiyet ve güvenlik endişeleri, dünya genelinde yetkilileri okullar başta olmak üzere bu cihazların kullanımını düzenlemeye yönelik adımlar atmaya sevk ediyor.",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/mahremiyet-tartismalarina-yol-acan-akilli-gozluk-teknolojisi-hukumetleri-onlem-almaya-itiyor/4153109",
+   "zaman": "2026-12-09T15:45:00+03:00",
+   "kelimeler": [
+    "acan",
+    "akill",
+    "almay",
+    "gozlu",
+    "hukum",
+    "itiyo",
+    "mahre",
+    "onlem",
+    "tarti",
+    "tekno",
+    "yol"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "b2caffdfd27d": {
+   "id": "b2caffdfd27d",
+   "kaynak": "AA",
+   "baslik": "Fransa'da ankete göre 2027 seçimlerinde Lisnard, ikinci tura kalırsa Le Pen'i geçebilir",
+   "ozet": "Fransa'da iki turlu cumhurbaşkanı seçimleri için yarışın temposu artarken yeni kamuoyu anketi, ikinci tura kalması halinde Cannes Belediye Başkanı David Lisnard'ın sağcı Ulusal Birlik (RN) partisi adayı Marine Le Pen'i geçebileceğini gösterdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/fransada-ankete-gore-2027-secimlerinde-lisnard-ikinci-tura-kalirsa-le-peni-gecebilir/4153114",
+   "zaman": "2026-12-09T15:47:18+03:00",
+   "kelimeler": [
+    "2027",
+    "anket",
+    "frans",
+    "geceb",
+    "gore",
+    "ikinc",
+    "kalir",
+    "le",
+    "lisna",
+    "pen",
+    "secim",
+    "tura"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "f26bbb53dec2": {
+   "id": "f26bbb53dec2",
+   "kaynak": "NTV",
+   "baslik": "Anaokulunda 5 yaşındaki çocuğa şiddet iddiası",
+   "ozet": "Diyarbakır'da 5 yaşındaki anaokulu öğrencisinin, öğretmeni tarafından dövüldüğü öne sürüldü. Çocuğun ailesi, öğretmen hakkında şikayetçi oldu.",
+   "link": "https://www.ntv.com.tr/turkiye/anaokulunda-5-yasindaki-cocuga-siddet-iddiasi-1754709",
+   "zaman": "2026-12-09T15:48:13+03:00",
+   "kelimeler": [
+    "anaok",
+    "cocug",
+    "iddia",
+    "sidde",
+    "yasin"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "6df3b16377ee": {
+   "id": "6df3b16377ee",
+   "kaynak": "AA",
+   "baslik": "Yemen'deki Husiler: Suudi Arabistan'ın Sana'daki trafo saldırısında 11 kişi öldü, 51 kişi yaralandı",
+   "ozet": "Yemen'deki İran destekli Husiler, Suudi Arabistan'ın dün başkent Sana'daki bir elektrik trafosu ile çevresindeki evleri hedef aldığı hava saldırısında 11 kişinin hayatını kaybettiğini, 51 kişinin yaralandığını öne sürdü.",
+   "link": "https://www.aa.com.tr/tr/dunya/yemendeki-husiler-suudi-arabistanin-sanadaki-trafo-saldirisinda-11-kisi-oldu-51-kisi-yaralandi/4153119",
+   "zaman": "2026-12-09T15:50:56+03:00",
+   "kelimeler": [
+    "11",
+    "51",
+    "arabi",
+    "daki",
+    "deki",
+    "husil",
+    "in",
+    "kisi",
+    "saldi",
+    "sana",
+    "suudi",
+    "trafo",
+    "yaral",
+    "yemen"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "09.12 16:01:31  6 yeni haber",
   "09.12 15:46:04  5 yeni haber",
   "09.12 15:31:14  4 yeni haber",
   "09.12 15:18:30  Paylaşıldı (otomatik, 4 slaytlık karusel + Reels + Facebook_reels): AA · DMM \"depremzedelerin mülklerinin ellerinden alındığı\" iddialarını yala",
@@ -32039,8 +32129,7 @@
   "07.12 15:01:28  7 yeni haber",
   "07.12 14:46:37  3 yeni haber",
   "07.12 14:31:35  8 yeni haber",
-  "07.12 14:16:01  3 yeni haber",
-  "07.12 14:01:54  7 yeni haber"
+  "07.12 14:16:01  3 yeni haber"
  ],
  "otomatik": false
 }
