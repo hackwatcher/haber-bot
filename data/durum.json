@@ -1,23 +1,5 @@
 {
  "haberler": {
-  "dfb3fd5f45b1": {
-   "id": "dfb3fd5f45b1",
-   "kaynak": "Sözcü",
-   "baslik": "Sandıklar kuruldu... KKTC tarihinde bir ilk yaşanıyor",
-   "ozet": "",
-   "link": "https://www.sozcu.com.tr/sandiklar-kuruldu-kktc-tarihinde-bir-ilk-yasaniyor-p387072",
-   "zaman": "2026-12-06T06:25:46+03:00",
-   "kelimeler": [
-    "ilk",
-    "kktc",
-    "kurul",
-    "sandi",
-    "tarih",
-    "yasan"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "52aa1fd5bc75": {
    "id": "52aa1fd5bc75",
    "kaynak": "Hürriyet",
@@ -28936,7 +28918,10 @@
     "ulasa"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "f10e3f1b8d11": {
    "id": "f10e3f1b8d11",
@@ -29137,7 +29122,10 @@
     "yaris"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "31a0f2541cf7": {
    "id": "31a0f2541cf7",
@@ -29474,9 +29462,145 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "f15652110bad": {
+   "id": "f15652110bad",
+   "kaynak": "TRT Haber",
+   "baslik": "Yangını söndürürken üzerine direk devrilen itfaiye eri yaralandı",
+   "ozet": "Sakarya'nın Arifiye ilçesinde, Sebze ve Meyve Hali'nin bahçesinde çıkan yangına müdahale eden itfaiye erinin üzerine direk devrildi. Yaralanan görevli hastaneye kaldırılırken yangın kontrol altına alındı.",
+   "link": "https://www.trthaber.com/haber/turkiye/yangini-sondururken-uzerine-direk-devrilen-itfaiye-eri-yaralandi-965892.html",
+   "zaman": "2026-12-09T06:10:00+03:00",
+   "kelimeler": [
+    "devri",
+    "direk",
+    "eri",
+    "itfai",
+    "sondu",
+    "uzeri",
+    "yangi",
+    "yaral"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "b6c4355bac90": {
+   "id": "b6c4355bac90",
+   "kaynak": "TRT Haber",
+   "baslik": "Küba, hava sahasının ihlali karşısında cezasızlığa müsamaha gösterilmeyeceğini bildirdi",
+   "ozet": "Küba, küçük bir uçağın başkent Havana üzerinde özgürlük ve serbest seçim çağrısı yapan broşürler atmasının ardından, hava sahası ihlallerine müsamaha gösterilmeyeceğini duyurdu.",
+   "link": "https://www.trthaber.com/haber/dunya/kuba-hava-sahasinin-ihlali-karsisinda-cezasizliga-musamaha-gosterilmeyecegini-bildirdi-965894.html",
+   "zaman": "2026-12-09T06:16:00+03:00",
+   "kelimeler": [
+    "bildi",
+    "cezas",
+    "goste",
+    "hava",
+    "ihlal",
+    "karsi",
+    "kuba",
+    "musam",
+    "sahas"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "66c66776f607": {
+   "id": "66c66776f607",
+   "kaynak": "TRT Haber",
+   "baslik": "Anket: Rubio, 2028 seçimlerinde Cumhuriyetçilerin başkan adaylığı yarışında Vance'in önünde",
+   "ozet": "ABD'de yapılan bir ankette, Dışişleri Bakanı Marco Rubio, 2028 başkanlık seçimlerinde Cumhuriyetçi Parti'nin başkan adayını belirlemek üzere yapılacak ön seçimde Başkan Yardımcısı JD Vance'in önünde yer aldı.",
+   "link": "https://www.trthaber.com/haber/turkiye/anket-rubio-2028-secimlerinde-cumhuriyetcilerin-baskan-adayligi-yarisinda-vancein-onunde-965893.html",
+   "zaman": "2026-12-09T06:16:00+03:00",
+   "kelimeler": [
+    "2028",
+    "adayl",
+    "anket",
+    "baska",
+    "cumhu",
+    "in",
+    "onund",
+    "rubio",
+    "secim",
+    "vance",
+    "yaris"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "cac69cf57171"
+  },
+  "b26be4edcf79": {
+   "id": "b26be4edcf79",
+   "kaynak": "TRT Haber",
+   "baslik": "Microsoft'tan yapay zeka ajanlarının insanların anlamadığı bir dilde iletişim kurmaya başladığı uyarısı",
+   "ozet": "Microsoft Yönetim Kurulu Başkan Yardımcısı ve Şirket Başkanı Brad Smith, \"yapay zeka ajanlarının beklenmedik şekilde diğer ajanlarla bağlantı kurarak insanlar tarafından anlaşılamayan bir dilde iletişim kurmaya başladığı\" uyarısını yaptı.",
+   "link": "https://www.trthaber.com/haber/dunya/microsofttan-yapay-zeka-ajanlarinin-insanlarin-anlamadigi-bir-dilde-iletisim-kurmaya-basladigi-uyarisi-965895.html",
+   "zaman": "2026-12-09T06:17:00+03:00",
+   "kelimeler": [
+    "ajanl",
+    "anlam",
+    "basla",
+    "dilde",
+    "ileti",
+    "insan",
+    "kurma",
+    "micro",
+    "tan",
+    "uyari",
+    "yapay",
+    "zeka"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "c442f3fb43ed"
+  },
+  "ddf10c42e132": {
+   "id": "ddf10c42e132",
+   "kaynak": "TRT Haber",
+   "baslik": "Bir grup işgalci İsrailli, yasa dışı yerleşim talebiyle Suriye'ye girdi",
+   "ozet": "Filistin topraklarını gasbeden İsrailliler, Suriye'nin güneyinde yasa dışı Yahudi yerleşimi kurulması talebiyle İsrail ordusunun işgal altında tuttuğu Suriye topraklarına girdi.",
+   "link": "https://www.trthaber.com/haber/dunya/bir-grup-isgalci-israilli-yasa-disi-yerlesim-talebiyle-suriyeye-girdi-965896.html",
+   "zaman": "2026-12-09T06:19:00+03:00",
+   "kelimeler": [
+    "disi",
+    "girdi",
+    "grup",
+    "isgal",
+    "israi",
+    "suriy",
+    "taleb",
+    "yasa",
+    "ye",
+    "yerle"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "17c51f2bd57b": {
+   "id": "17c51f2bd57b",
+   "kaynak": "TRT Haber",
+   "baslik": "Gazze Belediyesi: Altyapı onarımı için ulaşan ekipman ihtiyaçlar karşısında denizde bir damla",
+   "ozet": "Gazze Belediyesi, Şeyh Rıdvan Göleti'nin onarılması ve kanalizasyon hizmetlerinin iyileştirilmesi amacıyla Gazze'ye ulaştırılan ekipmanın mevcut ihtiyaçları karşılamaktan uzak olduğunu bildirdi.",
+   "link": "https://www.trthaber.com/haber/dunya/gazze-belediyesi-altyapi-onarimi-icin-ulasan-ekipman-ihtiyaclar-karsisinda-denizde-bir-damla-965897.html",
+   "zaman": "2026-12-09T06:21:00+03:00",
+   "kelimeler": [
+    "altya",
+    "beled",
+    "damla",
+    "deniz",
+    "ekipm",
+    "gazze",
+    "ihtiy",
+    "karsi",
+    "onari",
+    "ulasa"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "0179a1a82efd"
   }
  },
  "kayit": [
+  "09.12 06:31:21  3 yeni haber",
   "09.12 06:16:00  1 yeni haber",
   "09.12 05:16:00  1 yeni haber",
   "09.12 04:01:19  1 yeni haber",
@@ -29675,8 +29799,7 @@
   "07.12 01:01:18  1 yeni haber",
   "07.12 00:46:18  5 yeni haber",
   "07.12 00:34:09  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): AA · Milli tenisçi İpek Öz, Quito Açık'ta şampiyon oldu",
-  "07.12 00:31:15  2 yeni haber",
-  "07.12 00:15:53  1 yeni haber"
+  "07.12 00:31:15  2 yeni haber"
  ],
  "otomatik": false
 }
