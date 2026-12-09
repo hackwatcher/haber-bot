@@ -1,71 +1,5 @@
 {
  "haberler": {
-  "6a85b2580b65": {
-   "id": "6a85b2580b65",
-   "kaynak": "AA",
-   "baslik": "HAVELSAN, Malezya'da stratejik işbirliği anlaşması imzaladı",
-   "ozet": "HAVELSAN, Güneydoğu Asya’daki stratejik işbirliklerini geliştirmeye ve yeni projeler için teknoloji ortaklıkları yapmaya devam ediyor.",
-   "link": "https://www.aa.com.tr/tr/savunma-sanayisi/havelsan-malezyada-stratejik-isbirligi-anlasmasi-imzaladi/4149316",
-   "zaman": "2026-12-06T10:33:43+03:00",
-   "kelimeler": [
-    "anlas",
-    "havel",
-    "imzal",
-    "isbir",
-    "malez",
-    "strat"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "TRT Haber"
-   ]
-  },
-  "876b9e726b45": {
-   "id": "876b9e726b45",
-   "kaynak": "Hürriyet",
-   "baslik": "Kaçırılan tarihin peşinde: Türkiye 2002’den bu yana 13 bin 574 eseri geri aldı",
-   "ozet": "Kültür ve Turizm Bakanlığı’nın yurt dışına kaçırılan kültür varlıklarının iadesi için yürüttüğü çalışmalar kapsamında, 2002 yılından bu yana 13 bin 574 tarihi eser Türkiye’ye kazandırıldı.",
-   "link": "https://www.hurriyet.com.tr/gundem/kacirilan-tarihin-pesinde-turkiye-2002den-bu-yana-13-bin-574-eseri-geri-aldi-43403302",
-   "zaman": "2026-12-06T10:41:54+03:00",
-   "kelimeler": [
-    "13",
-    "2002",
-    "574",
-    "aldi",
-    "bin",
-    "den",
-    "eseri",
-    "geri",
-    "kacir",
-    "pesin",
-    "tarih",
-    "turki",
-    "yana"
-   ],
-   "durum": "yeni",
-   "oncelikli": true
-  },
-  "7ef996a2a22c": {
-   "id": "7ef996a2a22c",
-   "kaynak": "TRT Haber",
-   "baslik": "HAVELSAN'dan Malezya'da stratejik iş birliği anlaşması",
-   "ozet": "HAVELSAN, Güneydoğu Asyadaki stratejik işbirliklerini geliştirmeye ve yeni projeler için teknoloji ortaklıkları yapmaya devam ediyor.",
-   "link": "https://www.trthaber.com/haber/savunma/havelsandan-malezyada-stratejik-is-birligi-anlasmasi-965589.html",
-   "zaman": "2026-12-06T10:46:00+03:00",
-   "kelimeler": [
-    "anlas",
-    "birli",
-    "dan",
-    "havel",
-    "is",
-    "malez",
-    "strat"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "6a85b2580b65"
-  },
   "d3de159584b7": {
    "id": "d3de159584b7",
    "kaynak": "AA",
@@ -29943,7 +29877,8 @@
     "yarin"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "e01da1eea18e": {
    "id": "e01da1eea18e",
@@ -30402,7 +30337,8 @@
    "durum": "yeni",
    "oncelikli": false,
    "diger_kaynaklar": [
-    "AA"
+    "AA",
+    "TRT Haber"
    ]
   },
   "dca435042818": {
@@ -30503,7 +30439,10 @@
     "yuzde"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "525b7dabc956": {
    "id": "525b7dabc956",
@@ -30521,9 +30460,267 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "e9e497b420b4"
+  },
+  "905d9a250317": {
+   "id": "905d9a250317",
+   "kaynak": "TRT Haber",
+   "baslik": "Anayasa Mahkemesi'nin yeni başkanı Muhterem İnce oldu",
+   "ozet": "Anayasa Mahkemesi AYM Başkanlığı için yapılan seçimde 9 oy alan Muhterem İnce, Yüksek Mahkemenin yeni başkanı oldu.",
+   "link": "https://www.trthaber.com/haber/gundem/anayasa-mahkemesinin-yeni-baskani-muhterem-ince-oldu-965931.html",
+   "zaman": "2026-12-09T10:21:00+03:00",
+   "kelimeler": [
+    "anaya",
+    "baska",
+    "ince",
+    "mahke",
+    "muhte",
+    "nin",
+    "yeni"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "4973233dd33a"
+  },
+  "38f8d2e83cdd": {
+   "id": "38f8d2e83cdd",
+   "kaynak": "TRT Haber",
+   "baslik": "ABD'de kurumlar, basına bilgi sızdırmamak için çalışanlara gizlilik sözleşmesi imzalatabilecek",
+   "ozet": "ABD'de Donald Trump yönetimi, basına bilgi sızdırılmasını önlemek amacıyla federal kurumlara, hassas devlet bilgilerine erişen bazı çalışanlara gizlilik sözleşmesi imzalatma yetkisi verdi.",
+   "link": "https://www.trthaber.com/haber/dunya/abdde-kurumlar-basina-bilgi-sizdirmamak-icin-calisanlara-gizlilik-sozlesmesi-imzalatabilecek-965930.html",
+   "zaman": "2026-12-09T10:21:00+03:00",
+   "kelimeler": [
+    "abd",
+    "basin",
+    "bilgi",
+    "calis",
+    "gizli",
+    "imzal",
+    "kurum",
+    "sizdi",
+    "sozle"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "bf43f309e932": {
+   "id": "bf43f309e932",
+   "kaynak": "TRT Haber",
+   "baslik": "9 ilde termometreler eksi 20'nin altını gördü",
+   "ozet": "Meteoroloji Genel Müdürlüğü verilerine göre, dondurucu soğukların etkisini artırdığı yurtta sıcaklığın sıfırın altında 20 derecenin altına düştüğü 29 merkezden 15'i Erzurum'da yer alırken, gecenin en soğuk noktası sıfırın altında 27,5 dereceyle Aziziye ilçesi oldu.",
+   "link": "https://www.trthaber.com/haber/turkiye/9-ilde-termometreler-eksi-20nin-altini-gordu-965932.html",
+   "zaman": "2026-12-09T10:24:00+03:00",
+   "kelimeler": [
+    "20",
+    "altin",
+    "eksi",
+    "gordu",
+    "ilde",
+    "nin",
+    "termo"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "ef4bc9185a27": {
+   "id": "ef4bc9185a27",
+   "kaynak": "AA",
+   "baslik": "Memphis Grizzlies'i 109-91 yenen San Antonio Spurs, NBA Kupası'nda finale yükseldi",
+   "ozet": "Amerikan Basketbol Ligi (NBA) Kupası'nda Memphis Grizzlies'i 109-91 mağlup eden San Antonio Spurs, finale çıktı.",
+   "link": "https://www.aa.com.tr/tr/spor/memphis-grizzliesi-109-91-yenen-san-antonio-spurs-nba-kupasinda-finale-yukseldi/4152662",
+   "zaman": "2026-12-09T10:24:52+03:00",
+   "kelimeler": [
+    "109",
+    "91",
+    "anton",
+    "final",
+    "grizz",
+    "kupas",
+    "memph",
+    "nba",
+    "nda",
+    "san",
+    "spurs",
+    "yenen",
+    "yukse"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "5a778d806a41": {
+   "id": "5a778d806a41",
+   "kaynak": "AA",
+   "baslik": "Erzurum sıfırın altında 27,5 dereceyle Türkiye'nin en soğuk ili oldu",
+   "ozet": "Erzurum'un Aziziye ilçesi, gece sıfırın altında 27,5 dereceyle Türkiye'nin en soğuk yeri olarak kayıtlara geçti.",
+   "link": "https://www.aa.com.tr/tr/gundem/erzurum-sifirin-altinda-27-5-dereceyle-turkiyenin-en-soguk-ili-oldu/4152668",
+   "zaman": "2026-12-09T10:28:38+03:00",
+   "kelimeler": [
+    "27",
+    "altin",
+    "derec",
+    "erzur",
+    "ili",
+    "nin",
+    "sifir",
+    "soguk",
+    "turki"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "65c5a8088505"
+  },
+  "c8e980212034": {
+   "id": "c8e980212034",
+   "kaynak": "TRT Haber",
+   "baslik": "Asgari ücret maratonu başladı",
+   "ozet": "Asgari Ücret Tespit Komisyonu, 2027 yılında geçerli olacak asgari ücret rakamını belirleme çalışmaları kapsamındaki ilk toplantısını Çalışma ve Sosyal Güvenlik Bakanlığı'nda yapıyor.",
+   "link": "https://www.trthaber.com/haber/gundem/asgari-ucret-maratonu-basladi-965933.html",
+   "zaman": "2026-12-09T10:29:00+03:00",
+   "kelimeler": [
+    "asgar",
+    "basla",
+    "marat",
+    "ucret"
+   ],
+   "durum": "paylasildi",
+   "oncelikli": true,
+   "paylasildi": "2026-12-09T10:48:41.935350+03:00",
+   "ig_id": "18086359505343020",
+   "reels_id": "17980391505152749",
+   "story_id": null,
+   "yorum_id": null,
+   "fb_id": null,
+   "fb_reels_id": "2327386361375612",
+   "slayt": 5,
+   "kanca": "2027 ASGARİ ÜCRET MESAİSİ"
+  },
+  "d724e88df346": {
+   "id": "d724e88df346",
+   "kaynak": "AA",
+   "baslik": "UEFA Avrupa Ligi'nde 6. hafta maçları yarın oynanacak",
+   "ozet": "UEFA Avrupa Ligi'nde 6. hafta müsabakaları yarın yapılacak.",
+   "link": "https://www.aa.com.tr/tr/spor/uefa-avrupa-liginde-6-hafta-maclari-yarin-oynanacak/4152674",
+   "zaman": "2026-12-09T10:31:35+03:00",
+   "kelimeler": [
+    "avrup",
+    "hafta",
+    "ligi",
+    "macla",
+    "nde",
+    "oynan",
+    "uefa",
+    "yarin"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "86418c203627": {
+   "id": "86418c203627",
+   "kaynak": "TRT Haber",
+   "baslik": "İnşaat maliyet endeksi ekimde arttı",
+   "ozet": "İnşaat maliyet endeksi, ekimde aylık bazda yüzde 1,84, yıllık yüzde 31,91 artış gösterdi.",
+   "link": "https://www.trthaber.com/haber/ekonomi/insaat-maliyet-endeksi-ekimde-artti-965934.html",
+   "zaman": "2026-12-09T10:35:00+03:00",
+   "kelimeler": [
+    "artti",
+    "ekimd",
+    "endek",
+    "insaa",
+    "maliy"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "999c971aef8e"
+  },
+  "36040c44d38c": {
+   "id": "36040c44d38c",
+   "kaynak": "NTV",
+   "baslik": "Otobüslere atılan kar topları faciaya davetiye çıkarıyor",
+   "ozet": "Tokat'ta şehir içi halk otobüslerine atılan kar topları, şoförlerin ve yolcuların can güvenliğini tehdit ediyor",
+   "link": "https://www.ntv.com.tr/turkiye/video-otobuslere-atilan-kar-toplari-faciaya-davetiye-cikariyor-1754654",
+   "zaman": "2026-12-09T10:35:10+03:00",
+   "kelimeler": [
+    "atila",
+    "cikar",
+    "davet",
+    "facia",
+    "kar",
+    "otobu",
+    "topla"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "852fcb728ad7": {
+   "id": "852fcb728ad7",
+   "kaynak": "NTV",
+   "baslik": "Tilki ailesi Palandöken'de kayak pistinde gezintiye çıktı",
+   "ozet": "Palandöken Kayak Merkezi yeni sezonda kapılarını kayakçılara açarken, bir yanda da yaban hayata ev sahipliği yapıyor. Tilki ailesinin pistlerdeki görüntüsü bunun en güzel örneği oldu.",
+   "link": "https://www.ntv.com.tr/turkiye/video-tilki-ailesi-palandokende-kayak-pistinde-gezintiye-cikti-1754656",
+   "zaman": "2026-12-09T10:41:41+03:00",
+   "kelimeler": [
+    "ailes",
+    "cikti",
+    "gezin",
+    "kayak",
+    "palan",
+    "pisti",
+    "tilki"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "11147fd03f38": {
+   "id": "11147fd03f38",
+   "kaynak": "AA",
+   "baslik": "UEFA Konferans Ligi'nde 5. hafta maçları yarın yapılacak",
+   "ozet": "UEFA Konferans Ligi'nde 5. hafta karşılaşmaları yarın oynanacak.",
+   "link": "https://www.aa.com.tr/tr/spor/uefa-konferans-liginde-5-hafta-maclari-yarin-yapilacak/4152691",
+   "zaman": "2026-12-09T10:42:15+03:00",
+   "kelimeler": [
+    "hafta",
+    "konfe",
+    "ligi",
+    "macla",
+    "nde",
+    "uefa",
+    "yapil",
+    "yarin"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "eac00ba1f80a"
+  },
+  "d2a81fb28f93": {
+   "id": "d2a81fb28f93",
+   "kaynak": "AA",
+   "baslik": "Pekin'e dönen zırhlı tren: Kim Jong-un'un devlet ziyareti ve Kuzey Kore'nin çift çapalı dengesi",
+   "ozet": "Yeni bir nükleer denemenin ya da kontrolsüz bir tırmanmanın ABD'nin bölgedeki askerî varlığını meşrulaştırabileceğinin farkında olan Çin'in, Kuzey Kore'yi hem destekleyen hem de dizginleyen bir çizgi izlemeyi sürdürmesi bekleniyor.",
+   "link": "https://www.aa.com.tr/tr/analiz/pekine-donen-zirhli-tren-kim-jong-unun-devlet-ziyareti-ve-kuzey-korenin-cift-capali-dengesi/4152693",
+   "zaman": "2026-12-09T10:43:13+03:00",
+   "kelimeler": [
+    "capal",
+    "cift",
+    "denge",
+    "devle",
+    "donen",
+    "jong",
+    "kim",
+    "kore",
+    "kuzey",
+    "nin",
+    "pekin",
+    "tren",
+    "un",
+    "zirhl",
+    "ziyar"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "09.12 10:48:41  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): TRT Haber · Asgari ücret maratonu başladı",
+  "09.12 10:46:03  8 yeni haber",
   "09.12 10:31:13  6 yeni haber",
   "09.12 10:18:40  5 yeni haber",
   "09.12 10:01:22  7 yeni haber",
@@ -30721,9 +30918,7 @@
   "07.12 10:01:28  6 yeni haber",
   "07.12 09:46:01  5 yeni haber",
   "07.12 09:34:03  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): AA · Eczacıbaşı Peron İstanbul, Kulüpler Dünya Şampiyonası'nda yarın ilk ma",
-  "07.12 09:31:16  3 yeni haber",
-  "07.12 09:15:58  2 yeni haber",
-  "07.12 09:01:37  6 yeni haber"
+  "07.12 09:31:16  3 yeni haber"
  ],
  "otomatik": false
 }
