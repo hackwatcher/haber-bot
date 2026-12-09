@@ -1,32 +1,5 @@
 {
  "haberler": {
-  "40f702f3af2f": {
-   "id": "40f702f3af2f",
-   "kaynak": "TRT Haber",
-   "baslik": "Türkiye: Yeni KKTC hükümetiyle de yakın eş güdüm ve istişare içinde çalışmaya devam edeceğiz",
-   "ozet": "Dışişleri Bakanlığı, \"Ana vatan ve garantör Türkiye olarak, yeni KKTC hükümetiyle de yakın eş güdüm ve istişare içinde çalışmaya devam edeceğiz\" açıklamasında bulundu.",
-   "link": "https://www.trthaber.com/haber/gundem/turkiye-yeni-kktc-hukumetiyle-de-yakin-es-gudum-ve-istisare-icinde-calismaya-devam-edecegiz-965649.html",
-   "zaman": "2026-12-07T00:35:00+03:00",
-   "kelimeler": [
-    "calis",
-    "devam",
-    "edece",
-    "es",
-    "gudum",
-    "hukum",
-    "icind",
-    "istis",
-    "kktc",
-    "turki",
-    "yakin",
-    "yeni"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "Hürriyet"
-   ]
-  },
   "4a32aac89589": {
    "id": "4a32aac89589",
    "kaynak": "XHABER",
@@ -32569,7 +32542,8 @@
     "lask"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "23f35e0b7bcd": {
    "id": "23f35e0b7bcd",
@@ -32883,9 +32857,71 @@
    "durum": "tekrar",
    "oncelikli": true,
    "tekrar_of": "4973233dd33a"
+  },
+  "f56d32747999": {
+   "id": "f56d32747999",
+   "kaynak": "AA",
+   "baslik": "Fed Başkanı Warsh, enflasyonun hala \"çok yüksek\" olduğunu söyledi",
+   "ozet": "ABD Merkez Bankası (Fed) Başkanı Kevin Warsh, iş gücü piyasasının tam istihdama yakın olduğunu, enflasyonun ise hala \"çok yüksek\" seviyede bulunduğunu belirtti.",
+   "link": "https://www.aa.com.tr/tr/dunya/fed-baskani-warsh-enflasyonun-hala-cok-yuksek-oldugunu-soyledi/4153739",
+   "zaman": "2026-12-10T00:33:27+03:00",
+   "kelimeler": [
+    "baska",
+    "enfla",
+    "fed",
+    "hala",
+    "oldug",
+    "soyle",
+    "warsh",
+    "yukse"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "9a087929e0cb": {
+   "id": "9a087929e0cb",
+   "kaynak": "NTV",
+   "baslik": "Dondurucu soğuklar sürüyor: Hangi il ve ilçelerde okullar tatil?",
+   "ozet": "Türkiye genelinde etkili olan kar yağışı ve dondurucu soğuklar nedeniyle birçok il ve ilçede eğitime ara verildi.",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-dondurucu-soguklar-suruyor-hangi-il-ve-ilcelerde-okullar-tatil-1754749",
+   "zaman": "2026-12-10T00:35:20+03:00",
+   "kelimeler": [
+    "dondu",
+    "hangi",
+    "il",
+    "ilcel",
+    "okull",
+    "soguk",
+    "suruy",
+    "tatil"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "f3bdbba59828": {
+   "id": "f3bdbba59828",
+   "kaynak": "XHABER",
+   "baslik": "GOOLLLL | 🇦🇹 LASK Linz 1 - 2 Fenerbahçe 🇹🇷",
+   "ozet": "⚽️ 76’ Greenwood",
+   "link": "https://t.me/sahinozkan000/31201",
+   "zaman": "2026-12-10T00:35:51+03:00",
+   "tg_kanal": "sahinozkan000",
+   "tg_metin": "GOOLLLL | 🇦🇹 LASK Linz 1 - 2 Fenerbahçe 🇹🇷\n⚽️ 76’ Greenwood",
+   "tg_foto_url": "",
+   "tg_video_url": "",
+   "kelimeler": [
+    "fener",
+    "gooll",
+    "lask",
+    "linz"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "a58101e2c1b5"
   }
  },
  "kayit": [
+  "10.12 00:47:26  2 yeni haber",
   "10.12 00:33:16  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): TRT Haber · İletişim Başkanı Duran, 11 Dezenformasyonla Mücadele Kulübünü tebrik e",
   "10.12 00:31:12  2 yeni haber",
   "10.12 00:03:43  Paylaşıldı (otomatik, 4 slaytlık karusel + Reels + Story + Facebook_reels): XHABER · #SONDAKİKA | ABD Merkez Bankası faizi 25 puan artırdı.",
@@ -33084,8 +33120,7 @@
   "07.12 23:45:53  2 yeni haber",
   "07.12 23:33:49  2 yeni haber",
   "07.12 23:16:10  1 yeni haber",
-  "07.12 23:01:14  4 yeni haber",
-  "07.12 22:45:59  3 yeni haber"
+  "07.12 23:01:14  4 yeni haber"
  ],
  "otomatik": false
 }
