@@ -1,30 +1,5 @@
 {
  "haberler": {
-  "2608c17dcf40": {
-   "id": "2608c17dcf40",
-   "kaynak": "AA",
-   "baslik": "İsrail'in ateşkese rağmen Gazze kentinde apartmana düzenlediği saldırıda 3 Filistinli hayatını kaybetti",
-   "ozet": "İsrail ordusunun, ateşkese rağmen Gazze kentinde apartmana düzenlediği hava saldırısında 3 Filistinli yaşamını yitirdi, aralarında çocukların da bulunduğu 9 kişi yaralandı.",
-   "link": "https://www.aa.com.tr/tr/dunya/israilin-ateskese-ragmen-gazze-kentinde-apartmana-duzenledigi-saldirida-3-filistinli-hayatini-kaybetti/4149269",
-   "zaman": "2026-12-06T08:57:27+03:00",
-   "kelimeler": [
-    "apart",
-    "atesk",
-    "duzen",
-    "filis",
-    "gazze",
-    "hayat",
-    "in",
-    "israi",
-    "kaybe",
-    "kenti",
-    "ragme",
-    "saldi"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "1312f1b51a95"
-  },
   "69b9961292d3": {
    "id": "69b9961292d3",
    "kaynak": "AA",
@@ -38,26 +13,6 @@
     "refor",
     "satac",
     "tigem"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "1a0a4d56f048": {
-   "id": "1a0a4d56f048",
-   "kaynak": "AA",
-   "baslik": "Beyaza bürünen Yıldız Dağları ve Balkan köyleri havadan görüntülendi",
-   "ozet": "Kırklareli'nde yoğun kar yağışının ardından beyaza bürünen Yıldız Dağları, Istranca ormanları ve çevresindeki Balkan köyleri dronla görüntülendi.",
-   "link": "https://www.aa.com.tr/tr/gundem/beyaza-burunen-yildiz-daglari-ve-balkan-koyleri-havadan-goruntulendi/4149268",
-   "zaman": "2026-12-06T08:52:05+03:00",
-   "kelimeler": [
-    "balka",
-    "beyaz",
-    "burun",
-    "dagla",
-    "gorun",
-    "havad",
-    "koyle",
-    "yildi"
    ],
    "durum": "yeni",
    "oncelikli": false
@@ -997,31 +952,6 @@
    ],
    "durum": "yeni",
    "oncelikli": false
-  },
-  "a9bd657c90e3": {
-   "id": "a9bd657c90e3",
-   "kaynak": "AA",
-   "baslik": "İsrail'in ateşkese rağmen Gazze kentinde apartmana düzenlediği saldırıda 4 Filistinli hayatını kaybetti",
-   "ozet": "İsrail ordusunun, ateşkese rağmen Gazze kentinde apartmana düzenlediği hava saldırısında 4 Filistinli yaşamını yitirdi, aralarında çocukların da bulunduğu 9 kişi yaralandı.",
-   "link": "https://www.aa.com.tr/tr/dunya/israilin-ateskese-ragmen-gazze-kentinde-apartmana-duzenledigi-saldirida-4-filistinli-hayatini-kaybetti/4149269",
-   "zaman": "2026-12-06T08:57:27+03:00",
-   "kelimeler": [
-    "apart",
-    "atesk",
-    "duzen",
-    "filis",
-    "gazze",
-    "hayat",
-    "in",
-    "israi",
-    "kaybe",
-    "kenti",
-    "ragme",
-    "saldi"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "1312f1b51a95"
   },
   "b9604ed812e1": {
    "id": "b9604ed812e1",
@@ -26302,7 +26232,10 @@
    "fb_id": null,
    "fb_reels_id": "1695767009002675",
    "slayt": 5,
-   "kanca": "TOPLANTI SAATİ DEĞİŞTİ"
+   "kanca": "TOPLANTI SAATİ DEĞİŞTİ",
+   "diger_kaynaklar": [
+    "AA"
+   ]
   },
   "61ed872da0b9": {
    "id": "61ed872da0b9",
@@ -30311,9 +30244,112 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "c1f8e19e2007": {
+   "id": "c1f8e19e2007",
+   "kaynak": "AA",
+   "baslik": "Beşiktaş yarın Bayer Leverkusen'e konuk olacak",
+   "ozet": "Beşiktaş, UEFA Avrupa Ligi'nin altıncı haftasında yarın deplasmanda Almanya temsilcisi Bayer Leverkusen'le karşı karşıya gelecek.",
+   "link": "https://www.aa.com.tr/tr/spor/besiktas-yarin-bayer-leverkusene-konuk-olacak/4152581",
+   "zaman": "2026-12-09T08:46:02+03:00",
+   "kelimeler": [
+    "bayer",
+    "besik",
+    "konuk",
+    "lever",
+    "olaca",
+    "yarin"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "38b2924c6726": {
+   "id": "38b2924c6726",
+   "kaynak": "Hürriyet",
+   "baslik": "İstanbul'da trafik yoğunluğu yüzde 87'ye ulaştı",
+   "ozet": "İstanbul'da haftanın üçüncü iş gününde sabah saatlerinde trafik yoğunluğu Anadolu Yakası'nda yüzde 87'ye çıktı.",
+   "link": "https://www.hurriyet.com.tr/gundem/istanbulda-trafik-yogunlugu-yuzde-87ye-ulasti-43407224",
+   "zaman": "2026-12-09T08:47:49+03:00",
+   "kelimeler": [
+    "87",
+    "istan",
+    "trafi",
+    "ulast",
+    "ye",
+    "yogun",
+    "yuzde"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "3a4d276a57a9": {
+   "id": "3a4d276a57a9",
+   "kaynak": "AA",
+   "baslik": "Yeni asgari ücret için görüşmeler başlıyor",
+   "ozet": "Asgari Ücret Tespit Komisyonu, 2027 yılında geçerli olacak asgari ücreti belirleme çalışmaları kapsamında ilk toplantısını bugün saat 10.30'da yapacak.",
+   "link": "https://www.aa.com.tr/tr/gundem/yeni-asgari-ucret-icin-gorusmeler-basliyor/4152585",
+   "zaman": "2026-12-09T08:51:45+03:00",
+   "kelimeler": [
+    "asgar",
+    "basli",
+    "gorus",
+    "ucret",
+    "yeni"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "c9dde96f8176"
+  },
+  "9bb7e0e0b15b": {
+   "id": "9bb7e0e0b15b",
+   "kaynak": "AA",
+   "baslik": "İstanbul'da bazı vapur seferleri olumsuz hava koşulları nedeniyle iptal edildi",
+   "ozet": "İstanbul Büyükşehir Belediyesi Şehir Hatları AŞ, kentteki elverişsiz hava koşulları nedeniyle bazı vapur seferlerinin iptal edildiğini duyurdu.",
+   "link": "https://www.aa.com.tr/tr/gundem/istanbulda-bazi-vapur-seferleri-olumsuz-hava-kosullari-nedeniyle-iptal-edildi/4152586",
+   "zaman": "2026-12-09T08:52:17+03:00",
+   "kelimeler": [
+    "bazi",
+    "edild",
+    "hava",
+    "iptal",
+    "istan",
+    "kosul",
+    "neden",
+    "olums",
+    "sefer",
+    "vapur"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "77a875ba08f4"
+  },
+  "fab96fb0b236": {
+   "id": "fab96fb0b236",
+   "kaynak": "NTV",
+   "baslik": "Saat 12.00'den sonra dikkat. Kar şiddetini artıracak fırtınayla birlikte etkili olacak",
+   "ozet": "Meteoroloji Genel Müdürlüğü, Batı Karadeniz'deki 6 ile sarı kodlu uyarı verdi. Öğle saatlerinden itibaren kar yağışının şiddetini artırıp fırtınayla birlikte etkili olması bekleniyor.",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-saat-1200den-sonra-dikkat-kar-siddetini-artiracak-firtinayla-birlikte-etkili-olacak-1754611",
+   "zaman": "2026-12-09T08:58:59+03:00",
+   "kelimeler": [
+    "00",
+    "12",
+    "artir",
+    "birli",
+    "den",
+    "dikka",
+    "etkil",
+    "firti",
+    "kar",
+    "olaca",
+    "saat",
+    "sidde"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "09.12 09:01:21  3 yeni haber",
   "09.12 08:46:08  4 yeni haber",
   "09.12 08:31:16  1 yeni haber",
   "09.12 08:17:47  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): Hürriyet · Bekir Bozdağ vefat etti... 15 Temmuz gecesinin örnek duruşu",
@@ -30512,8 +30548,7 @@
   "07.12 08:01:25  1 yeni haber",
   "07.12 07:15:58  16 yeni haber",
   "07.12 07:04:11  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Story + Facebook_reels): XHABER · Fatih Erbakan: \"Asgari ücretin 60.000 TL olmasını istiyoruz.\"",
-  "07.12 05:15:58  1 yeni haber",
-  "07.12 04:15:55  3 yeni haber"
+  "07.12 05:15:58  1 yeni haber"
  ],
  "otomatik": false
 }
