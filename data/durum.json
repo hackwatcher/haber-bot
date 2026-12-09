@@ -1,27 +1,5 @@
 {
  "haberler": {
-  "5592ed37a15c": {
-   "id": "5592ed37a15c",
-   "kaynak": "Hürriyet",
-   "baslik": "Bir hafta önce açtığı kuaför dükkanı yangında küle döndü! Gözyaşları için izledi",
-   "ozet": "Kayseri’nin Melikgazi ilçesinde erkek kuaföründe çıkan yangın, itfaiye ekiplerinin müdahalesiyle söndürüldü. Yaklaşık bir hafta önce açıldığı öğrenilen iş yeri kullanılamaz hale gelirken, işletme sahibi yangın haberini alınca gözyaşlarına hakim olamadı.",
-   "link": "https://www.hurriyet.com.tr/gundem/bir-hafta-once-actigi-kuafor-dukkani-yanginda-kule-dondu-gozyaslari-icin-izledi-43403196",
-   "zaman": "2026-12-06T08:24:00+03:00",
-   "kelimeler": [
-    "actig",
-    "dondu",
-    "dukka",
-    "gozya",
-    "hafta",
-    "izled",
-    "kuafo",
-    "kule",
-    "yangi"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "6944cc42bdc4"
-  },
   "2608c17dcf40": {
    "id": "2608c17dcf40",
    "kaynak": "AA",
@@ -19270,7 +19248,10 @@
     "yakal"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "22ef25ebd257": {
    "id": "22ef25ebd257",
@@ -30179,9 +30160,52 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "7e4279fd9d2b"
+  },
+  "ef15eb891b15": {
+   "id": "ef15eb891b15",
+   "kaynak": "TRT Haber",
+   "baslik": "Diyarbakır'da çeşitli suçlardan aranan 262 kişi yakalandı",
+   "ozet": "Diyarbakır'da yürütülen çalışmalarda çeşitli suçlardan aranan 262 kişi yakalandı.",
+   "link": "https://www.trthaber.com/haber/turkiye/diyarbakirda-cesitli-suclardan-aranan-262-kisi-yakalandi-965920.html",
+   "zaman": "2026-12-09T08:14:00+03:00",
+   "kelimeler": [
+    "262",
+    "arana",
+    "cesit",
+    "diyar",
+    "kisi",
+    "sucla",
+    "yakal"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "e4ceebed1a5e"
+  },
+  "e820420bd62c": {
+   "id": "e820420bd62c",
+   "kaynak": "Hürriyet",
+   "baslik": "RTÜK duyurdu: Akşehir’de zihinsel engelli vatandaşın vefatına ilişkin yayın yasağı",
+   "ozet": "Radyo ve Televizyon Üst Kurulu (RTÜK) Akşehir’de zihinsel engelli vatandaşın vefatına ilişkin olayla ilgili yürütülen soruşturma tamamlanıncaya kadar yayın yasağı getirildiğini açıkladı.",
+   "link": "https://www.hurriyet.com.tr/gundem/rtuk-duyurdu-aksehirde-zihinsel-engelli-vatandasin-vefatina-iliskin-yayin-yasagi-43407213",
+   "zaman": "2026-12-09T08:28:29+03:00",
+   "kelimeler": [
+    "akseh",
+    "duyur",
+    "engel",
+    "ilisk",
+    "rtuk",
+    "vatan",
+    "vefat",
+    "yasag",
+    "yayin",
+    "zihin"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
   }
  },
  "kayit": [
+  "09.12 08:31:16  1 yeni haber",
   "09.12 08:17:47  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): Hürriyet · Bekir Bozdağ vefat etti... 15 Temmuz gecesinin örnek duruşu",
   "09.12 08:15:55  1 yeni haber",
   "09.12 08:01:59  1 yeni haber",
@@ -30380,8 +30404,7 @@
   "07.12 07:04:11  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Story + Facebook_reels): XHABER · Fatih Erbakan: \"Asgari ücretin 60.000 TL olmasını istiyoruz.\"",
   "07.12 05:15:58  1 yeni haber",
   "07.12 04:15:55  3 yeni haber",
-  "07.12 04:01:19  1 yeni haber",
-  "07.12 03:45:53  3 yeni haber"
+  "07.12 04:01:19  1 yeni haber"
  ],
  "otomatik": false
 }
