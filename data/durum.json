@@ -1,63 +1,5 @@
 {
  "haberler": {
-  "f6090ae5c33c": {
-   "id": "f6090ae5c33c",
-   "kaynak": "AA",
-   "baslik": "Galatasaray Teknik Direktörü Okan Buruk: Zor bir atmosfer olacak",
-   "ozet": "UEFA Şampiyonlar Ligi'nin altıncı haftasında yarın Yunanistan ekibi AEK'e konuk olacak Galatasaray'da teknik direktör Okan Buruk, kendilerini zor bir atmosferin beklediğini söyledi.",
-   "link": "https://www.aa.com.tr/tr/spor/galatasaray-teknik-direktoru-okan-buruk-zor-bir-atmosfer-olacak/4151106",
-   "zaman": "2026-12-07T23:03:17+03:00",
-   "kelimeler": [
-    "atmos",
-    "buruk",
-    "direk",
-    "galat",
-    "okan",
-    "olaca",
-    "tekni",
-    "zor"
-   ],
-   "durum": "yeni",
-   "oncelikli": true
-  },
-  "84a7ec341bbb": {
-   "id": "84a7ec341bbb",
-   "kaynak": "AA",
-   "baslik": "Kayseri'de mobilya imalathanesinde çıkan yangına müdahale ediliyor",
-   "ozet": "Kayseri Organize Sanayi Bölgesi'nde faaliyet gösteren mobilya imalathanesinde çıkan yangına ekipler müdahale ediyor.",
-   "link": "https://www.aa.com.tr/tr/gundem/kayseride-mobilya-imalathanesinde-cikan-yangina-mudahale-ediliyor/4151112",
-   "zaman": "2026-12-07T23:06:27+03:00",
-   "kelimeler": [
-    "cikan",
-    "edili",
-    "imala",
-    "kayse",
-    "mobil",
-    "mudah",
-    "yangi"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "b141c19d957b"
-  },
-  "95e17d8778ba": {
-   "id": "95e17d8778ba",
-   "kaynak": "TRT Haber",
-   "baslik": "Kara para aklama soruşturmasında 4 zanlı tutuklandı",
-   "ozet": "Mustafa Sarıgül ailesine yönelik başlatılan kara para aklama soruşturması sürüyor. Adliyeye sevk edilen 9 şüpheliden 4'ü tutuklandı.",
-   "link": "https://www.trthaber.com/haber/turkiye/kara-para-aklama-sorusturmasinda-4-zanli-tutuklandi-965749.html",
-   "zaman": "2026-12-07T23:10:00+03:00",
-   "kelimeler": [
-    "aklam",
-    "kara",
-    "para",
-    "sorus",
-    "tutuk",
-    "zanli"
-   ],
-   "durum": "yeni",
-   "oncelikli": true
-  },
   "cf31cc06d299": {
    "id": "cf31cc06d299",
    "kaynak": "AA",
@@ -390,24 +332,6 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "6355d8856528"
-  },
-  "5cb9c20f9e92": {
-   "id": "5cb9c20f9e92",
-   "kaynak": "AA",
-   "baslik": "Kayseri'de mobilya imalathanesinde çıkan yangın söndürüldü",
-   "ozet": "Kayseri Organize Sanayi Bölgesi'nde faaliyet gösteren mobilya imalathanesinde çıkan yangın söndürüldü.",
-   "link": "https://www.aa.com.tr/tr/gundem/kayseride-mobilya-imalathanesinde-cikan-yangin-sonduruldu/4151112",
-   "zaman": "2026-12-07T23:06:27+03:00",
-   "kelimeler": [
-    "cikan",
-    "imala",
-    "kayse",
-    "mobil",
-    "sondu",
-    "yangi"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
   },
   "b6c6e1a5fd2b": {
    "id": "b6c6e1a5fd2b",
@@ -35727,7 +35651,10 @@
     "ye"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "588eec2cc8f5": {
    "id": "588eec2cc8f5",
@@ -35848,9 +35775,120 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "ab430e998f79"
+  },
+  "6bc0dcd33d8d": {
+   "id": "6bc0dcd33d8d",
+   "kaynak": "TRT Haber",
+   "baslik": "Kırmızı bültenle aranan suç örgütü üyesi Türkiye'ye iade ediliyor",
+   "ozet": "İçişleri Bakanlığı, kırmızı bültenle aranan organize suç örgütü üyesi Özdemir Davran'ın Sırbistan'da yakalanarak Türkiye'ye iade edilmek üzere tutuklandığını açıkladı.",
+   "link": "https://www.trthaber.com/haber/gundem/kirmizi-bultenle-aranan-suc-orgutu-uyesi-turkiyeye-iade-ediliyor-966151.html",
+   "zaman": "2026-12-10T22:42:00+03:00",
+   "kelimeler": [
+    "arana",
+    "bulte",
+    "edili",
+    "iade",
+    "kirmi",
+    "orgut",
+    "suc",
+    "turki",
+    "uyesi",
+    "ye"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "a092b8ec576c"
+  },
+  "735598108d64": {
+   "id": "735598108d64",
+   "kaynak": "AA",
+   "baslik": "Arap Koalisyonu: Yemen'de Husilere ait eğitim kampı ve operasyon merkezini hedef aldık",
+   "ozet": "Yemen'de meşru hükümeti destekleyen Suudi Arabistan öncülüğündeki Arap Koalisyonu, İran destekli Husilere ait bir eğitim kampı ile askeri saldırıları yürütmek için kullandıkları operasyon merkezini vurduğunu açıkladı.",
+   "link": "https://www.aa.com.tr/tr/dunya/arap-koalisyonu-yemende-husilere-ait-egitim-kampi-ve-operasyon-merkezini-hedef-aldik/4155060",
+   "zaman": "2026-12-10T22:59:59+03:00",
+   "kelimeler": [
+    "ait",
+    "aldik",
+    "arap",
+    "egiti",
+    "hedef",
+    "husil",
+    "kampi",
+    "koali",
+    "merke",
+    "opera",
+    "yemen"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "0d0370763cb9": {
+   "id": "0d0370763cb9",
+   "kaynak": "AA",
+   "baslik": "Sağlık Bakanı Memişoğlu \"Sağlıklı Çocuk Sağlıklı Gelecek\" etkinliğine katıldı",
+   "ozet": "Sağlık Bakanı Kemal Memişoğlu, Ankara'da \"Sağlıklı Çocuk Sağlıklı Gelecek\" etkinliğine katıldı.",
+   "link": "https://www.aa.com.tr/tr/gundem/saglik-bakani-memisoglu-saglikli-cocuk-saglikli-gelecek-etkinligine-katildi/4155063",
+   "zaman": "2026-12-10T23:03:17+03:00",
+   "kelimeler": [
+    "bakan",
+    "cocuk",
+    "etkin",
+    "gelec",
+    "katil",
+    "memis",
+    "sagli"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "201a8b40d567": {
+   "id": "201a8b40d567",
+   "kaynak": "AA",
+   "baslik": "Fenerbahçe Tarfin, Anadolu Efes'i 86-79 mağlup etti",
+   "ozet": "Basketbol Avrupa Ligi'nin (EuroLeague) 16. haftasında Fenerbahçe Tarfin, sahasında Anadolu Efes'i 86-79 mağlup etti.",
+   "link": "https://www.aa.com.tr/tr/spor/fenerbahce-tarfin-anadolu-efesi-86-79-maglup-etti/4155069",
+   "zaman": "2026-12-10T23:08:33+03:00",
+   "kelimeler": [
+    "79",
+    "86",
+    "anado",
+    "efes",
+    "etti",
+    "fener",
+    "maglu",
+    "tarfi"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "7c5a6dc5be96": {
+   "id": "7c5a6dc5be96",
+   "kaynak": "NTV",
+   "baslik": "Süper Loto çekiliş sonuçları belli oldu: 10 Aralık 2026 MPİ Süper Loto kazandıran numaraları sorgulama ekranı",
+   "ozet": "Süper Loto sonuçları için beklenen an geldi. Milyonlarca liralık büyük ikramiyenin sahibini bulup bulmadığı merak ediliyor. Süper Loto oyununda 6 bilen büyük ikramiyeyi almaya hak kazanırken; 5, 4, 3 ve 2 bilenler de farklı oranlarda ikramiye kazanıyor.",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-super-loto-cekilis-sonuclari-belli-oldu-mpi-super-loto-kazandiran-numaralari-sorgulama-ekrani-1754910",
+   "zaman": "2026-12-10T23:13:31+03:00",
+   "kelimeler": [
+    "10",
+    "2026",
+    "arali",
+    "belli",
+    "cekil",
+    "ekran",
+    "kazan",
+    "loto",
+    "mpi",
+    "numar",
+    "sonuc",
+    "sorgu",
+    "super"
+   ],
+   "durum": "engelli",
+   "oncelikli": true
   }
  },
  "kayit": [
+  "10.12 23:16:03  4 yeni haber",
   "10.12 23:01:19  7 yeni haber",
   "10.12 22:31:31  2 yeni haber",
   "10.12 22:18:04  4 yeni haber",
@@ -36049,8 +36087,7 @@
   "08.12 20:16:06  3 yeni haber",
   "08.12 20:01:30  3 yeni haber",
   "08.12 19:46:20  5 yeni haber",
-  "08.12 19:31:19  2 yeni haber",
-  "08.12 19:18:27  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): Sözcü · Asgari ücret görüşmelerinde ilk günün saati değişti!"
+  "08.12 19:31:19  2 yeni haber"
  ],
  "otomatik": false
 }
