@@ -1,48 +1,5 @@
 {
  "haberler": {
-  "e9cf3baf7259": {
-   "id": "e9cf3baf7259",
-   "kaynak": "AA",
-   "baslik": "Borsa günü düşüşle tamamladı",
-   "ozet": "Borsa İstanbul'da BIST 100 endeksi, günü yüzde 2,11 değer kaybederek 10.692,37 puandan tamamladı.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-dususle-tamamladi/4150732",
-   "zaman": "2026-12-07T18:25:58+03:00",
-   "kelimeler": [
-    "borsa",
-    "dusus",
-    "gunu",
-    "tamam"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "XHABER"
-   ]
-  },
-  "23879f7cf76a": {
-   "id": "23879f7cf76a",
-   "kaynak": "TRT Haber",
-   "baslik": "İran ordusu: Hürmüz Boğazının doğusunda mayına çarpan petrol tankeri alev aldı",
-   "ozet": "İran ordusu, Hürmüz Boğazı'nın doğusunda izin verilmeyen bölgede ilerleyen bir petrol tankerinin deniz mayınına çarparak alev aldığını duyurdu.",
-   "link": "https://www.trthaber.com/haber/dunya/iran-ordusu-hurmuz-bogazinin-dogusunda-mayina-carpan-petrol-tankeri-alev-aldi-965736.html",
-   "zaman": "2026-12-07T18:23:00+03:00",
-   "kelimeler": [
-    "aldi",
-    "alev",
-    "bogaz",
-    "carpa",
-    "dogus",
-    "hurmu",
-    "iran",
-    "mayin",
-    "ordus",
-    "petro",
-    "tanke"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "ced89775c228"
-  },
   "62e2cbcb91c4": {
    "id": "62e2cbcb91c4",
    "kaynak": "XHABER",
@@ -368,28 +325,6 @@
     "sokak",
     "te",
     "tekme"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "df1ec9b08010": {
-   "id": "df1ec9b08010",
-   "kaynak": "AA",
-   "baslik": "İngiltere Başbakanı Burnham, dünyanın Kırım konusunda sorumluluk alması gerektiğini söyledi",
-   "ozet": "İngiltere Başbakanı Andy Burnham, Rusya'nın Kırım'ı ele geçirdiği 2014'te dünyanın bu duruma doğru şekilde tepki vermediğini belirterek, \"Dünya bu konuda eyleme geçmemenin sorumluluğunu almalı ve Ukrayna'ya olan desteğini iki katına çıkarmalı.\" dedi.",
-   "link": "https://www.aa.com.tr/tr/dunya/ingiltere-basbakani-burnham-dunyanin-kirim-konusunda-sorumluluk-almasi-gerektigini-soyledi/4150726",
-   "zaman": "2026-12-07T18:22:31+03:00",
-   "kelimeler": [
-    "almas",
-    "basba",
-    "burnh",
-    "dunya",
-    "gerek",
-    "ingil",
-    "kirim",
-    "konus",
-    "sorum",
-    "soyle"
    ],
    "durum": "yeni",
    "oncelikli": false
@@ -15810,7 +15745,10 @@
     "veril"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "559a02140661": {
    "id": "559a02140661",
@@ -28274,7 +28212,8 @@
    "oncelikli": false,
    "diger_kaynaklar": [
     "TRT Haber",
-    "Hürriyet"
+    "Hürriyet",
+    "NTV"
    ]
   },
   "6c7b0f518fda": {
@@ -35182,9 +35121,134 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "ec5aac4e6df3": {
+   "id": "ec5aac4e6df3",
+   "kaynak": "TRT Haber",
+   "baslik": "Eskişehir'de eğitime 1 gün ara verildi",
+   "ozet": "Eskişehir'de beklenen yoğun kar yağışı ve buzlanma nedeniyle il merkezi ve tüm ilçelerde eğitim öğretime yarın ara verildi.",
+   "link": "https://www.trthaber.com/haber/turkiye/eskisehirde-egitime-1-gun-ara-verildi-966135.html",
+   "zaman": "2026-12-10T18:08:00+03:00",
+   "kelimeler": [
+    "ara",
+    "egiti",
+    "eskis",
+    "gun",
+    "veril"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "ecac05362c5b"
+  },
+  "7067d8abe81a": {
+   "id": "7067d8abe81a",
+   "kaynak": "Hürriyet",
+   "baslik": "112’yi arayıp 'Dereye düştüm” diyen şahıs kurtarılamadı",
+   "ozet": "BURSA'da yaklaşık 50 metre yükseklikten dere yatağına düşen Veli Öğünç (77), cep telefonuyla 112 Acil Çağrı Merkezi’ni arayarak yardım istedi. Bölgeye sevk edilen ekiplerin müdahale ettiği Öğünç, kurtarılamadı.",
+   "link": "https://www.hurriyet.com.tr/gundem/112yi-arayip-dereye-dustum-diyen-sahis-kurtarilamadi-43409568",
+   "zaman": "2026-12-10T18:19:17+03:00",
+   "kelimeler": [
+    "112",
+    "arayi",
+    "derey",
+    "diyen",
+    "dustu",
+    "kurta",
+    "sahis",
+    "yi"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "be13c1ddc76a": {
+   "id": "be13c1ddc76a",
+   "kaynak": "AA",
+   "baslik": "Trump, İsrail'in yeni başbakanı olmaya hazırlanan Gadi Eisenkot'a güvenini dile getirdi",
+   "ozet": "ABD Başkanı Donald Trump, İsrail'de başbakanlık görevini üstlenmeye hazırlanan Gadi Eisenkot için \"Onun harika bir iş çıkaracağını düşünüyorum, onun mükemmel olacağına inanıyorum.\" değerlendirmesini yaptı.",
+   "link": "https://www.aa.com.tr/tr/dunya/trump-israilin-yeni-basbakani-olmaya-hazirlanan-gadi-eisenkota-guvenini-dile-getirdi/4154788",
+   "zaman": "2026-12-10T18:21:31+03:00",
+   "kelimeler": [
+    "basba",
+    "dile",
+    "eisen",
+    "gadi",
+    "getir",
+    "guven",
+    "hazir",
+    "in",
+    "israi",
+    "olmay",
+    "trump",
+    "yeni"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "4ae274533ef1": {
+   "id": "4ae274533ef1",
+   "kaynak": "NTV",
+   "baslik": "Cumhurbaşkanı Erdoğan'dan Dünya İnsan Hakları Günü mesajı",
+   "ozet": "Cumhurbaşkanı Erdoğan, 10 Aralık Dünya İnsan Hakları Günü mesajında, başta Filistinliler olmak üzere temel hakları ihlal edilen tüm insanlar için yeni bir dönemin başlaması temennisinde bulundu.",
+   "link": "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogandan-dunya-insan-haklari-gunu-mesaji-1754897",
+   "zaman": "2026-12-10T18:24:06+03:00",
+   "kelimeler": [
+    "cumhu",
+    "dan",
+    "dunya",
+    "erdog",
+    "gunu",
+    "hakla",
+    "insan",
+    "mesaj"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "8bf98457d61b"
+  },
+  "dc3b3bfa8f4c": {
+   "id": "dc3b3bfa8f4c",
+   "kaynak": "AA",
+   "baslik": "Beylikdüzü'nde kar topu nedeniyle çocuğu darbeden zanlı yeniden gözaltına alınarak tutuklandı",
+   "ozet": "Beylikdüzü'nde çocukların attığı kar topunun dairenin camına isabet etmesi üzerine çıkan tartışmada bir çocuğu darbettiği gerekçesiyle hakkında daha önce adli kontrol tedbiri uygulanan şüpheli, itiraz üzerine yeniden gözaltına alınarak tutuklandı.",
+   "link": "https://www.aa.com.tr/tr/gundem/beylikduzunde-kar-topu-nedeniyle-cocugu-darbeden-zanli-yeniden-gozaltina-alinarak-tutuklandi/4154801",
+   "zaman": "2026-12-10T18:26:59+03:00",
+   "kelimeler": [
+    "alina",
+    "beyli",
+    "cocug",
+    "darbe",
+    "gozal",
+    "kar",
+    "nde",
+    "neden",
+    "topu",
+    "tutuk",
+    "yenid",
+    "zanli"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
+  },
+  "f1c7beb7bc8d": {
+   "id": "f1c7beb7bc8d",
+   "kaynak": "AA",
+   "baslik": "Borsa günü yükselişle tamamladı",
+   "ozet": "Borsa İstanbul'da BIST 100 endeksi, günü yüzde 0,25 değer kazanarak 10.839,46 puandan tamamladı.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-yukselisle-tamamladi/4154804",
+   "zaman": "2026-12-10T18:29:36+03:00",
+   "kelimeler": [
+    "borsa",
+    "gunu",
+    "tamam",
+    "yukse"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "d9f259ef18e5"
   }
  },
  "kayit": [
+  "10.12 18:31:21  3 yeni haber",
   "10.12 18:16:11  5 yeni haber",
   "10.12 18:01:24  1 yeni haber",
   "10.12 17:45:59  6 yeni haber",
@@ -35383,8 +35447,7 @@
   "08.12 16:02:05  1 yeni haber",
   "08.12 15:45:56  6 yeni haber",
   "08.12 15:31:21  3 yeni haber",
-  "08.12 15:16:00  3 yeni haber",
-  "08.12 15:01:24  5 yeni haber"
+  "08.12 15:16:00  3 yeni haber"
  ],
  "otomatik": false
 }
