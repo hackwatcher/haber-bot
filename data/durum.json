@@ -1,24 +1,5 @@
 {
  "haberler": {
-  "6416f2a46e3a": {
-   "id": "6416f2a46e3a",
-   "kaynak": "Hürriyet",
-   "baslik": "İstanbul'da kuru yük gemisi karaya oturdu",
-   "ozet": "Sarıyer Kilyos açıklarında olumsuz hava koşulları nedeniyle sürüklenen Komorlar bayraklı kuru yük gemisi karaya oturdu.",
-   "link": "https://www.hurriyet.com.tr/gundem/istanbulda-kuru-yuk-gemisi-karaya-oturdu-43404204",
-   "zaman": "2026-12-07T07:26:05+03:00",
-   "kelimeler": [
-    "gemis",
-    "istan",
-    "karay",
-    "kuru",
-    "oturd",
-    "yuk"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "4db557ee80c6"
-  },
   "95c301e3e91b": {
    "id": "95c301e3e91b",
    "kaynak": "AA",
@@ -76,24 +57,6 @@
     "Sözcü",
     "AA"
    ]
-  },
-  "50043262dbec": {
-   "id": "50043262dbec",
-   "kaynak": "TRT Haber",
-   "baslik": "Bağırsaklardaki karanlık madde hastalıkların sırrını çözebilir",
-   "ozet": "Bilim insanları, insan bağırsağında bulunan ve henüz tanımlanamayan mikroorganizmaların hastalıkların gelişimindeki rolünü araştırıyor.",
-   "link": "https://www.trthaber.com/haber/dunya/bagirsaklardaki-karanlik-madde-hastaliklarin-sirrini-cozebilir-965658.html",
-   "zaman": "2026-12-07T07:17:00+03:00",
-   "kelimeler": [
-    "bagir",
-    "cozeb",
-    "hasta",
-    "karan",
-    "madde",
-    "sirri"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
   },
   "96a45c6ce5c9": {
    "id": "96a45c6ce5c9",
@@ -32331,7 +32294,10 @@
     "yayim"
    ],
    "durum": "yeni",
-   "oncelikli": true
+   "oncelikli": true,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "e0437e5d569f": {
    "id": "e0437e5d569f",
@@ -32808,7 +32774,10 @@
     "yagis"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "f0beacc7ba01": {
    "id": "f0beacc7ba01",
@@ -33263,9 +33232,69 @@
    "durum": "tekrar",
    "oncelikli": true,
    "tekrar_of": "d9d6fa5264f0"
+  },
+  "5076b4de2570": {
+   "id": "5076b4de2570",
+   "kaynak": "TRT Haber",
+   "baslik": "GSS prim borçlarını silen kanun yürürlüğe girdi",
+   "ozet": "1 Ocak 2017 öncesine ait ödenmemiş Genel Sağlık Sigortası prim borçları silindi. Enerjiden sosyal güvenlik alanına pek çok düzenlemeyi içeren 7 bin 599 Sayılı Kanun Resmi Gazete'de yayımlandı.",
+   "link": "https://www.trthaber.com/haber/ekonomi/gss-prim-borclarini-silen-kanun-yururluge-girdi-966038.html",
+   "zaman": "2026-12-10T07:01:00+03:00",
+   "kelimeler": [
+    "borcl",
+    "girdi",
+    "gss",
+    "kanun",
+    "prim",
+    "silen",
+    "yurur"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "e0c1e0062e7d"
+  },
+  "167de5436379": {
+   "id": "167de5436379",
+   "kaynak": "Hürriyet",
+   "baslik": "Ankara'da uyuşturucu operasyonu: 1 gözaltı",
+   "ozet": "Ankara'nın Sincan ilçesinde polis ekiplerince düzenlenen uyuşturucu operasyonunda 4 kilo 15 gram esrar ve 1 kilo 295 gram kokain ele geçirildi, 1 şüpheli gözaltına alındı.",
+   "link": "https://www.hurriyet.com.tr/gundem/ankarada-uyusturucu-operasyonu-1-gozalti-43408528",
+   "zaman": "2026-12-10T07:14:21+03:00",
+   "kelimeler": [
+    "ankar",
+    "gozal",
+    "opera",
+    "uyust"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "4420a08ad30f": {
+   "id": "4420a08ad30f",
+   "kaynak": "TRT Haber",
+   "baslik": "Gazze'de şiddetli yağışlar nedeniyle çok sayıda çadır kampı sular altında kaldı",
+   "ozet": "Soykırımcı İsrail'in saldırıları ve ablukası altındaki Gazze Şeridi'nde etkili olan şiddetli yağışlar, zorla yerinden edilmiş Filistinlilerin sığındığı çadır kamplarında su baskınlarına yol açtı.",
+   "link": "https://www.trthaber.com/haber/dunya/gazzede-siddetli-yagislar-nedeniyle-cok-sayida-cadir-kampi-sular-altinda-kaldi-966041.html",
+   "zaman": "2026-12-10T07:20:00+03:00",
+   "kelimeler": [
+    "altin",
+    "cadir",
+    "gazze",
+    "kaldi",
+    "kampi",
+    "neden",
+    "sayid",
+    "sidde",
+    "sular",
+    "yagis"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "a063225f0164"
   }
  },
  "kayit": [
+  "10.12 07:31:35  1 yeni haber",
   "10.12 07:15:59  17 yeni haber",
   "10.12 07:03:57  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Story + Facebook_reels): XHABER · GOOOL | LASK 0-1 Fenerbahçe",
   "10.12 07:01:42  6 yeni haber",
@@ -33464,8 +33493,7 @@
   "08.12 03:01:40  1 yeni haber",
   "08.12 02:31:09  1 yeni haber",
   "08.12 02:16:03  2 yeni haber",
-  "08.12 02:01:22  2 yeni haber",
-  "08.12 01:46:47  1 yeni haber"
+  "08.12 02:01:22  2 yeni haber"
  ],
  "otomatik": false
 }
