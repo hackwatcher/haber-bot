@@ -1,26 +1,5 @@
 {
  "haberler": {
-  "f12b30582108": {
-   "id": "f12b30582108",
-   "kaynak": "Sözcü",
-   "baslik": "Kar yağışı nedeniyle iki ilde okullar tatil edildi",
-   "ozet": "",
-   "link": "https://www.sozcu.com.tr/8-aralik-2026-sali-okullar-tatil-mi-hangi-illerde-egitime-ara-verildi-p387587",
-   "zaman": "2026-12-07T18:59:24+03:00",
-   "kelimeler": [
-    "edild",
-    "iki",
-    "ilde",
-    "kar",
-    "neden",
-    "okull",
-    "tatil",
-    "yagis"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "3857109e54c2"
-  },
   "cf942ef70206": {
    "id": "cf942ef70206",
    "kaynak": "Hürriyet",
@@ -24384,7 +24363,8 @@
    "durum": "yeni",
    "oncelikli": false,
    "diger_kaynaklar": [
-    "Sözcü"
+    "Sözcü",
+    "Hürriyet"
    ]
   },
   "5c7533654213": {
@@ -26354,7 +26334,10 @@
     "yeni"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "XHABER"
+   ]
   },
   "82973a66ba96": {
    "id": "82973a66ba96",
@@ -31938,7 +31921,8 @@
    "durum": "yeni",
    "oncelikli": false,
    "diger_kaynaklar": [
-    "AA"
+    "AA",
+    "NTV"
    ]
   },
   "bdb280563eed": {
@@ -34848,7 +34832,10 @@
     "uyari"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "d735169bc552": {
    "id": "d735169bc552",
@@ -35143,8 +35130,17 @@
     "tutuk",
     "umut"
    ],
-   "durum": "yeni",
-   "oncelikli": true
+   "durum": "paylasildi",
+   "oncelikli": true,
+   "paylasildi": "2026-12-10T19:04:08.525236+03:00",
+   "ig_id": "17917953213479549",
+   "reels_id": "18219200578368375",
+   "story_id": null,
+   "yorum_id": null,
+   "fb_id": null,
+   "fb_reels_id": "2105180116846057",
+   "slayt": 5,
+   "kanca": "TCK 214 SORUŞTURMASI"
   },
   "f90dbaee829f": {
    "id": "f90dbaee829f",
@@ -35235,9 +35231,291 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "ae228d919e3b": {
+   "id": "ae228d919e3b",
+   "kaynak": "TRT Haber",
+   "baslik": "Ankara ve Eskişehir'de eğitime 1 gün ara verildi",
+   "ozet": "Ankara ve Eskişehir'de beklenen yoğun kar yağışı ve buzlanma nedeniyle eğitim öğretime yarın ara verildi.",
+   "link": "https://www.trthaber.com/haber/turkiye/ankara-ve-eskisehirde-egitime-1-gun-ara-verildi-966135.html",
+   "zaman": "2026-12-10T18:08:00+03:00",
+   "kelimeler": [
+    "ankar",
+    "ara",
+    "egiti",
+    "eskis",
+    "gun",
+    "veril"
+   ],
+   "durum": "yeni",
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "AA"
+   ]
+  },
+  "ec3111a35a62": {
+   "id": "ec3111a35a62",
+   "kaynak": "TRT Haber",
+   "baslik": "Meteoroloji'den 22 il için sarı kodlu uyarı",
+   "ozet": "Meteoroloji Genel Müdürlüğü MGM, Ankara'nın da aralarında bulunduğu 22 il için sarı kodlu meteorolojik uyarıda bulundu.",
+   "link": "https://www.trthaber.com/haber/turkiye/meteorolojiden-22-il-icin-sari-kodlu-uyari-966137.html",
+   "zaman": "2026-12-10T18:35:00+03:00",
+   "kelimeler": [
+    "22",
+    "den",
+    "il",
+    "kodlu",
+    "meteo",
+    "sari",
+    "uyari"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "929f27cf0310"
+  },
+  "4efedc92664d": {
+   "id": "4efedc92664d",
+   "kaynak": "TRT Haber",
+   "baslik": "Gazze'de soğuk hava nedeniyle 11 günlük bebek hayatını kaybetti",
+   "ozet": "İsrail'in soykırım saldırılarıyla yıkıma uğratarak yakıt ve insani yardım girişini engellediği Gazze Şeridi'nde 11 günlük bir bebeğin soğuktan yaşamını yitirdiği bildirildi.",
+   "link": "https://www.trthaber.com/haber/dunya/gazzede-soguk-hava-nedeniyle-11-gunluk-bebek-hayatini-kaybetti-966138.html",
+   "zaman": "2026-12-10T18:41:00+03:00",
+   "kelimeler": [
+    "11",
+    "bebek",
+    "gazze",
+    "gunlu",
+    "hava",
+    "hayat",
+    "kaybe",
+    "neden",
+    "soguk"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "ffb9e9087481": {
+   "id": "ffb9e9087481",
+   "kaynak": "AA",
+   "baslik": "Bulgaristan'ın Rusya'ya yönelik yaptırım paketinde Kozloduy Santrali'ne ilişkin çekinceleri sürüyor",
+   "ozet": "Bulgaristan Dışişleri Bakanı Velislava Petrova, Avrupa Birliği'nin (AB) Rusya'ya yönelik 22. yaptırım paketine ilişkin ülkesinin çekincelerinin sürdüğünü, bunların başında nükleer güç santrali Kozloduy'a ilişkin konuların geldiğini belirtti.",
+   "link": "https://www.aa.com.tr/tr/dunya/bulgaristanin-rusyaya-yonelik-yaptirim-paketinde-kozloduy-santraline-iliskin-cekinceleri-suruyor/4154832",
+   "zaman": "2026-12-10T18:47:27+03:00",
+   "kelimeler": [
+    "bulga",
+    "cekin",
+    "ilisk",
+    "in",
+    "kozlo",
+    "paket",
+    "rusya",
+    "santr",
+    "suruy",
+    "ya",
+    "yapti",
+    "yonel"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "f971c327dc91": {
+   "id": "f971c327dc91",
+   "kaynak": "AA",
+   "baslik": "Ankara'da olumsuz hava şartları nedeniyle eğitim öğretime yarın ara verildi",
+   "ozet": "Ankara Valiliği, olumsuz hava şartları nedeniyle yarın kent genelinde eğitim öğretime ara verildiğini bildirdi.",
+   "link": "https://www.aa.com.tr/tr/gundem/ankarada-olumsuz-hava-sartlari-nedeniyle-egitim-ogretime-yarin-ara-verildi/4154834",
+   "zaman": "2026-12-10T18:48:35+03:00",
+   "kelimeler": [
+    "ankar",
+    "ara",
+    "egiti",
+    "hava",
+    "neden",
+    "ogret",
+    "olums",
+    "sartl",
+    "veril",
+    "yarin"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "ae228d919e3b"
+  },
+  "48448e96a980": {
+   "id": "48448e96a980",
+   "kaynak": "Hürriyet",
+   "baslik": "Ankara'da eğitime kar engeli",
+   "ozet": "Ankara Valiliği, olumsuz hava şartları nedeniyle yarın kent genelinde eğitim öğretime ara verildiğini açıkladı.",
+   "link": "https://www.hurriyet.com.tr/gundem/ankarada-egitime-kar-engeli-43409596",
+   "zaman": "2026-12-10T18:51:00+03:00",
+   "kelimeler": [
+    "ankar",
+    "egiti",
+    "engel",
+    "kar"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "5164c2fbe300"
+  },
+  "dd6c1d68ecfc": {
+   "id": "dd6c1d68ecfc",
+   "kaynak": "Hürriyet",
+   "baslik": "CHP Aydın Milletvekili Yıldız, kalp krizi şüphesiyle hastaneye kaldırıldı",
+   "ozet": "CHP Aydın Milletvekili Hüseyin Yıldız'ın kalp krizi şüphesiyle hastaneye kaldırıldığı bildirildi.",
+   "link": "https://www.hurriyet.com.tr/gundem/chp-aydin-milletvekili-yildiz-kalp-krizi-suphesiyle-hastaneye-kaldirildi-43409598",
+   "zaman": "2026-12-10T18:51:00+03:00",
+   "kelimeler": [
+    "aydin",
+    "chp",
+    "hasta",
+    "kaldi",
+    "kalp",
+    "krizi",
+    "mille",
+    "suphe",
+    "yildi"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "2ae3fe8d2b6f": {
+   "id": "2ae3fe8d2b6f",
+   "kaynak": "Hürriyet",
+   "baslik": "Bakan Şimşek açıkladı: 2027'de enflasyon hedefi yüzde 20-23 aralığı",
+   "ozet": "Hazine ve Maliye Bakanı Mehmet Şimşek, ekonomi gündemine ilişkin önemli açıklamalarda bulundu.",
+   "link": "https://www.hurriyet.com.tr/gundem/bakan-simsek-acikladi-2027de-enflasyon-hedefi-yuzde-20-23-araligi-43409594",
+   "zaman": "2026-12-10T18:53:00+03:00",
+   "kelimeler": [
+    "20",
+    "2027",
+    "23",
+    "arali",
+    "bakan",
+    "enfla",
+    "hedef",
+    "simse",
+    "yuzde"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "544a58a88be9": {
+   "id": "544a58a88be9",
+   "kaynak": "AA",
+   "baslik": "ABD Başkanı Trump Çin ile ticari ateşkesin uzatılacağını söyledi",
+   "ozet": "ABD Başkanı Donald Trump, Çin ile yapılan ticaret ateşkesinin uzatılacağını belirterek, Çin'in ABD'den daha fazla soya fasulyesi ve diğer ürünleri satın alacağını söyledi.",
+   "link": "https://www.aa.com.tr/tr/dunya/abd-baskani-trump-cin-ile-ticari-ateskesin-uzatilacagini-soyledi/4154847",
+   "zaman": "2026-12-10T18:55:33+03:00",
+   "kelimeler": [
+    "abd",
+    "atesk",
+    "baska",
+    "cin",
+    "soyle",
+    "ticar",
+    "trump",
+    "uzati"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "26118f193df3": {
+   "id": "26118f193df3",
+   "kaynak": "XHABER",
+   "baslik": "Eskişehir'de yarın okullar tatil edildi.",
+   "ozet": "",
+   "link": "https://t.me/sahinozkan000/31211",
+   "zaman": "2026-12-10T18:56:57+03:00",
+   "tg_kanal": "sahinozkan000",
+   "tg_metin": "Eskişehir'de yarın okullar tatil edildi.",
+   "tg_foto_url": "https://cdn4.telesco.pe/file/gD6dvtc2GNRYsmiANBCpgRdHG8fntzUkBuGrQGvXi6SbO4g7eyCXj9lJiWqcxXAxoNR47lOFVaEAuVHUMfvWahP_EFla_RVgv6Gp9AkdDjX_x2jtEnH0myUtvGbKpnoKuwowTTKWacso3XXjJLoCP-Dplesj7C_5CA1KzbAX_jWZj3JxYbjDbfdmXFxP9PPG5Gn2WDs3WSQ9AKfrUtmW1tqtv0rL39GUrnx5JdmNF77i4C7enurJiyURpiPm3bUhBtg6aXTNmJhKZYGiMKenw3ej1FPJ1Z2A_xPtd-piwzpZbEqSxHjtfv0JadqtEfv8R8f5W2L88Mlrtmnh-V6Ilw.jpg",
+   "tg_video_url": "",
+   "kelimeler": [
+    "edild",
+    "eskis",
+    "okull",
+    "tatil",
+    "yarin"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "4742d34ca488"
+  },
+  "105d3c48ad6b": {
+   "id": "105d3c48ad6b",
+   "kaynak": "AA",
+   "baslik": "Nobel Barış Ödülü'nü teslim alan Pillay: Adalet olmadan, sürdürülebilir barış olmaz",
+   "ozet": "Uluslararası Ceza Mahkemesi (UCM) eski yargıcı ve eski Birleşmiş Milletler (BM) İnsan Hakları Yüksek Komiseri Navi Pillay, adalet olmadan sürdürülebilir barışın olamayacağını söyledi.",
+   "link": "https://www.aa.com.tr/tr/dunya/nobel-baris-odulunu-teslim-alan-pillay-adalet-olmadan-surdurulebilir-baris-olmaz/4154851",
+   "zaman": "2026-12-10T18:57:50+03:00",
+   "kelimeler": [
+    "adale",
+    "alan",
+    "baris",
+    "nobel",
+    "nu",
+    "odulu",
+    "olmad",
+    "olmaz",
+    "pilla",
+    "surdu",
+    "tesli"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "554a7447eb41": {
+   "id": "554a7447eb41",
+   "kaynak": "XHABER",
+   "baslik": "#SONDAKİKA | Ankara’da olumsuz hava koşulları nedeniyle yarın okullar tatil edildi.",
+   "ozet": "",
+   "link": "https://t.me/sahinozkan000/31212",
+   "zaman": "2026-12-10T18:58:30+03:00",
+   "tg_kanal": "sahinozkan000",
+   "tg_metin": "#SONDAKİKA | Ankara’da olumsuz hava koşulları nedeniyle yarın okullar tatil edildi.",
+   "tg_foto_url": "https://cdn4.telesco.pe/file/vuv3Hy6BrAAD0IfbMQtzHkN4NvwIMn5Hi1emzvKkW9Jur4kZudtsF2AOwKw1NFwUAJhklwCDnPRmDWVFUj3fg8kuOasKRaPuUUii193fezSkMJ6_qHsNCTfC7uwVIRnfQR162TNYGXWPKpk2tTRTIgyfYKEdQ2bbUlT6PQNjFiQTl8ThuU75YzTqcnxQo6IieFllQHyldrt8e8vTU696hdENzMqQYJNNIE4k85MWaS8WVdYo3gnsgGYTI2uY1-zphZlXOQv0giQogXw3f8YVqV3W6-qtkCsF6D8e1BK3tVnXeB228KDqDIlpysF1N6TbsDWj84Bpg9cu-S14PjVqCg.jpg",
+   "tg_video_url": "",
+   "kelimeler": [
+    "ankar",
+    "edild",
+    "hava",
+    "kosul",
+    "neden",
+    "okull",
+    "olums",
+    "sonda",
+    "tatil",
+    "yarin"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "1369b1f927bd": {
+   "id": "1369b1f927bd",
+   "kaynak": "NTV",
+   "baslik": "Ankara'da beklenen kar yağışı nedeniyle okullar tatil edildi",
+   "ozet": "Ankara'da beklenen yoğun kar yağışı, buzlanma ve don nedeniyle 11 Aralık Cuma günü il genelinde eğitime bir gün ara verildi.",
+   "link": "https://www.ntv.com.tr/turkiye/ankarada-beklenen-kar-yagisi-nedeniyle-okullar-tatil-edildi-1754900",
+   "zaman": "2026-12-10T19:00:22+03:00",
+   "kelimeler": [
+    "ankar",
+    "bekle",
+    "edild",
+    "kar",
+    "neden",
+    "okull",
+    "tatil",
+    "yagis"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "9d42a2e27a95"
   }
  },
  "kayit": [
+  "10.12 19:04:08  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): NTV · Umut-Sen Örgütlenme Koordinatörü Başaran Aksu tutuklandı",
+  "10.12 19:01:24  8 yeni haber",
   "10.12 18:46:02  6 yeni haber",
   "10.12 18:31:21  3 yeni haber",
   "10.12 18:16:11  5 yeni haber",
@@ -35435,9 +35713,7 @@
   "08.12 16:33:13  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): NTV · AK Parti Sözcüsü Çelik: Bekir Bozdağ 15 Temmuz'da milletin kürsüsünü s",
   "08.12 16:31:18  6 yeni haber",
   "08.12 16:15:57  2 yeni haber",
-  "08.12 16:02:05  1 yeni haber",
-  "08.12 15:45:56  6 yeni haber",
-  "08.12 15:31:21  3 yeni haber"
+  "08.12 16:02:05  1 yeni haber"
  ],
  "otomatik": false
 }
