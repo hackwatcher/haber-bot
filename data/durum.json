@@ -1,75 +1,5 @@
 {
  "haberler": {
-  "72a734482053": {
-   "id": "72a734482053",
-   "kaynak": "AA",
-   "baslik": "New York Times, Letterboxd film platformunu 330 milyon dolara satın alıyor",
-   "ozet": "ABD merkezli medya kuruluşu The New York Times Company, dünya genelindeki sinemaseverleri bir araya getiren Letterboxd platformunu 330 milyon dolar nakit karşılığında satın almak üzere anlaşmaya vardığını duyurdu.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/new-york-times-letterboxd-film-platformunu-330-milyon-dolara-satin-aliyor/4150883",
-   "zaman": "2026-12-07T19:31:52+03:00",
-   "kelimeler": [
-    "330",
-    "aliyo",
-    "dolar",
-    "film",
-    "lette",
-    "milyo",
-    "new",
-    "platf",
-    "satin",
-    "times",
-    "york"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "08c94b6d11dd": {
-   "id": "08c94b6d11dd",
-   "kaynak": "AA",
-   "baslik": "AEK Teknik Direktörü Marko Nikolic: Galatasaray, Türkiye'de ve uluslararası alanda çok kaliteli bir takım",
-   "ozet": "UEFA Şampiyonlar Ligi'nin 6. haftasında yarın Galatasaray'ı ağırlayacak Yunanistan temsilcisi AEK'te teknik direktör Marko Nikolic, sarı-kırmızılıların çok güçlü bir ekip olduğunu belirtti.",
-   "link": "https://www.aa.com.tr/tr/spor/aek-teknik-direktoru-marko-nikolic-galatasaray-turkiyede-ve-uluslararasi-alanda-cok-kaliteli-bir-takim/4150885",
-   "zaman": "2026-12-07T19:33:44+03:00",
-   "kelimeler": [
-    "aek",
-    "aland",
-    "direk",
-    "galat",
-    "kalit",
-    "marko",
-    "nikol",
-    "takim",
-    "tekni",
-    "turki",
-    "ulusl"
-   ],
-   "durum": "yeni",
-   "oncelikli": true,
-   "diger_kaynaklar": [
-    "XHABER"
-   ]
-  },
-  "9cc1a9393a7f": {
-   "id": "9cc1a9393a7f",
-   "kaynak": "Sözcü",
-   "baslik": "'Sarıgül' soruşturmasında 5 tutuklama 4 adli kontrol istemi",
-   "ozet": "",
-   "link": "https://www.sozcu.com.tr/sarigul-sorusturmasi-yeni-gelisme-7-aralik-2026-p387594",
-   "zaman": "2026-12-07T19:40:57+03:00",
-   "kelimeler": [
-    "adli",
-    "istem",
-    "kontr",
-    "sarig",
-    "sorus",
-    "tutuk"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "Hürriyet"
-   ]
-  },
   "5c52908300d5": {
    "id": "5c52908300d5",
    "kaynak": "TRT Haber",
@@ -22344,7 +22274,8 @@
    "durum": "yeni",
    "oncelikli": false,
    "diger_kaynaklar": [
-    "AA"
+    "AA",
+    "Hürriyet"
    ]
   },
   "42f1f958a2b1": {
@@ -35549,9 +35480,157 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "d7916cff622d": {
+   "id": "d7916cff622d",
+   "kaynak": "TRT Haber",
+   "baslik": "Cumhurbaşkanı Erdoğan'dan Regaip Kandili mesajı",
+   "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, Türkiye'nin ve İslam aleminin Regaip Kandili'ni kutladı.",
+   "link": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogandan-regaip-kandili-mesaji-966140.html",
+   "zaman": "2026-12-10T19:31:00+03:00",
+   "kelimeler": [
+    "cumhu",
+    "dan",
+    "erdog",
+    "kandi",
+    "mesaj",
+    "regai"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "cf1e924116d1"
+  },
+  "267e7f9a628d": {
+   "id": "267e7f9a628d",
+   "kaynak": "Hürriyet",
+   "baslik": "Cumhurbaşkanı Erdoğan'dan Bozdağ'ın ailesine taziye ziyareti",
+   "ozet": "Cumhurbaşkanı Erdoğan, vefat eden Bekir Bozdağ'ın ailesine taziye ziyaretinde bulundu.",
+   "link": "https://www.hurriyet.com.tr/gundem/cumhurbaskani-erdogandan-bozdagin-ailesine-taziye-43409628",
+   "zaman": "2026-12-10T19:31:00+03:00",
+   "kelimeler": [
+    "ailes",
+    "bozda",
+    "cumhu",
+    "dan",
+    "erdog",
+    "in",
+    "taziy",
+    "ziyar"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "0d8ad4c07fd7"
+  },
+  "ec6a6f4e85cb": {
+   "id": "ec6a6f4e85cb",
+   "kaynak": "AA",
+   "baslik": "Avusturya'da yüzlerce bilgi teknolojileri çalışanı maaş artışı talebiyle gösteri düzenledi",
+   "ozet": "Avusturya'nın başkenti Viyana'da bilgi teknolojileri (IT) sektöründe çalışan yüzlerce kişi, işverenlerin önerdiği artışa tepki göstererek maaş artışı talebiyle gösteri düzenledi.",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/avusturyada-yuzlerce-bilgi-teknolojileri-calisani-maas-artisi-talebiyle-gosteri-duzenledi/4154912",
+   "zaman": "2026-12-10T19:32:04+03:00",
+   "kelimeler": [
+    "artis",
+    "avust",
+    "bilgi",
+    "calis",
+    "duzen",
+    "goste",
+    "maas",
+    "taleb",
+    "tekno",
+    "yuzle"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "048fd4cc838d": {
+   "id": "048fd4cc838d",
+   "kaynak": "Hürriyet",
+   "baslik": "Başakşehir’de sahte dolar operasyonu: 9 bin 700 adet yağlı kağıt ele geçirildi",
+   "ozet": "İstanbul'da 'Parada sahtecilik' suçuna yönelik yürütülen soruşturma kapsamında Başakşehir’de belirlenen adrese operasyon düzenlendi. Operasyonda, sahte para basımında kullanıldığı değerlendirilen 9 bin 700 adet yağlı A4 kağıdı ile çok sayıda materyal ele geçirildi.",
+   "link": "https://www.hurriyet.com.tr/gundem/basaksehirde-sahte-dolar-operasyonu-9-bin-700-adet-yagli-kagit-ele-gecirildi-43409631",
+   "zaman": "2026-12-10T19:36:42+03:00",
+   "kelimeler": [
+    "700",
+    "adet",
+    "basak",
+    "bin",
+    "dolar",
+    "ele",
+    "gecir",
+    "kagit",
+    "opera",
+    "sahte",
+    "yagli"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "d25b2aa79326": {
+   "id": "d25b2aa79326",
+   "kaynak": "AA",
+   "baslik": "Yunanistan ve Ermenistan 2027 için Askeri İşbirliği Programı'nı imzaladı",
+   "ozet": "Yunanistan ve Ermenistan arasında 2027 için Askeri İşbirliği Programı imzalandı.",
+   "link": "https://www.aa.com.tr/tr/dunya/yunanistan-ve-ermenistan-2027-icin-askeri-isbirligi-programini-imzaladi/4154917",
+   "zaman": "2026-12-10T19:38:20+03:00",
+   "kelimeler": [
+    "2027",
+    "asker",
+    "ermen",
+    "imzal",
+    "isbir",
+    "ni",
+    "progr",
+    "yunan"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "0d8727857e23": {
+   "id": "0d8727857e23",
+   "kaynak": "AA",
+   "baslik": "Cumhurbaşkanı Erdoğan'dan Regaip Kandili mesajı",
+   "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, Regaip Kandili'ni ve mübarek üç ayları kutladı.",
+   "link": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogandan-regaip-kandili-mesaji/4154919",
+   "zaman": "2026-12-10T19:41:47+03:00",
+   "kelimeler": [
+    "cumhu",
+    "dan",
+    "erdog",
+    "kandi",
+    "mesaj",
+    "regai"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "cf1e924116d1"
+  },
+  "e8b29f2b5678": {
+   "id": "e8b29f2b5678",
+   "kaynak": "Hürriyet",
+   "baslik": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, TBMM Genel Kurulu'nda konuşuyor",
+   "ozet": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, TBMM Genel Kurulu'nda Sanayi ve Teknoloji Bakanlığı'nın bütçesi üzerine konuşma yapıyor...",
+   "link": "https://www.hurriyet.com.tr/gundem/sanayi-ve-teknoloji-bakani-mehmet-fatih-kacir-tbmm-genel-kurulunda-konusuyor-43409635",
+   "zaman": "2026-12-10T19:43:00+03:00",
+   "kelimeler": [
+    "bakan",
+    "fatih",
+    "genel",
+    "kacir",
+    "konus",
+    "kurul",
+    "mehme",
+    "nda",
+    "sanay",
+    "tbmm",
+    "tekno"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "10.12 19:47:22  4 yeni haber",
   "10.12 19:31:22  4 yeni haber",
   "10.12 19:16:06  3 yeni haber",
   "10.12 19:04:08  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): NTV · Umut-Sen Örgütlenme Koordinatörü Başaran Aksu tutuklandı",
@@ -35750,8 +35829,7 @@
   "08.12 17:15:59  5 yeni haber",
   "08.12 17:01:33  4 yeni haber",
   "08.12 16:46:54  6 yeni haber",
-  "08.12 16:33:13  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): NTV · AK Parti Sözcüsü Çelik: Bekir Bozdağ 15 Temmuz'da milletin kürsüsünü s",
-  "08.12 16:31:18  6 yeni haber"
+  "08.12 16:33:13  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): NTV · AK Parti Sözcüsü Çelik: Bekir Bozdağ 15 Temmuz'da milletin kürsüsünü s"
  ],
  "otomatik": false
 }
