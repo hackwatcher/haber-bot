@@ -1,47 +1,5 @@
 {
  "haberler": {
-  "0ff8cecadbea": {
-   "id": "0ff8cecadbea",
-   "kaynak": "AA",
-   "baslik": "TBMM Başkanvekili Beyazıt, Uluslararası Kırım Platformu Zirvesi'ne katıldı",
-   "ozet": "TBMM Başkanvekili Yusuf Beyazıt, Londra'da düzenlenen Uluslararası Kırım Platformu 5. Parlamenter Zirvesi'nde konuştu.",
-   "link": "https://www.aa.com.tr/tr/gundem/tbmm-baskanvekili-beyazit-uluslararasi-kirim-platformu-zirvesine-katildi/4150985",
-   "zaman": "2026-12-07T21:23:14+03:00",
-   "kelimeler": [
-    "baska",
-    "beyaz",
-    "katil",
-    "kirim",
-    "platf",
-    "tbmm",
-    "ulusl",
-    "zirve"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "36c2e561fa90": {
-   "id": "36c2e561fa90",
-   "kaynak": "Hürriyet",
-   "baslik": "Bakan Fidan, Irak Yüksek Yargı Konseyi Başkanı Zeydan ile bir araya geldi",
-   "ozet": "Dışişleri Bakanı Hakan Fidan, Bağdat'ta Irak Yüksek Yargı Konseyi Başkanı Faik Zeydan ile bir araya geldi.",
-   "link": "https://www.hurriyet.com.tr/gundem/bakan-fidan-irak-yuksek-yargi-konseyi-baskani-zeydan-ile-bir-araya-geldi-43405484",
-   "zaman": "2026-12-07T21:29:44+03:00",
-   "kelimeler": [
-    "araya",
-    "bakan",
-    "baska",
-    "fidan",
-    "geldi",
-    "irak",
-    "konse",
-    "yargi",
-    "yukse",
-    "zeyda"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "711501a4d41b": {
    "id": "711501a4d41b",
    "kaynak": "XHABER",
@@ -35453,10 +35411,162 @@
     "ziyar"
    ],
    "durum": "yeni",
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
+  },
+  "1eb45c82e26f": {
+   "id": "1eb45c82e26f",
+   "kaynak": "TRT Haber",
+   "baslik": "Cumhurbaşkanı Erdoğan'dan Bekir Bozdağ'ın ailesine taziye ziyareti",
+   "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, eski Adalet Bakanı ve AK Parti Şanlıurfa Milletvekili Bekir Bozdağ'ın ailesine taziye ziyaretinde bulundu.",
+   "link": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogandan-bekir-bozdagin-ailesine-taziye-ziyareti-966145.html",
+   "zaman": "2026-12-10T21:06:00+03:00",
+   "kelimeler": [
+    "ailes",
+    "bekir",
+    "bozda",
+    "cumhu",
+    "dan",
+    "erdog",
+    "in",
+    "taziy",
+    "ziyar"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "37d87b72331a"
+  },
+  "9fa490bee6d0": {
+   "id": "9fa490bee6d0",
+   "kaynak": "Hürriyet",
+   "baslik": "Erzurum'da feci kaza…. 2 jandarma uzman çavuş hayatını kaybetti",
+   "ozet": "Erzurum'un Karayazı ilçesinde kamyonetle çarpışan otomobilde bulunan 2 jandarma uzman çavuş yaşamını yitirdi.",
+   "link": "https://www.hurriyet.com.tr/gundem/erzurumda-feci-kaza-2-jandarma-uzman-cavus-hayatini-kaybetti-43409714",
+   "zaman": "2026-12-10T21:12:00+03:00",
+   "kelimeler": [
+    "cavus",
+    "erzur",
+    "feci",
+    "hayat",
+    "janda",
+    "kaybe",
+    "kaza",
+    "uzman"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
+  },
+  "9125efb9a490": {
+   "id": "9125efb9a490",
+   "kaynak": "AA",
+   "baslik": "Türkiye için hazırlanan \"ICOM Kırmızı Listesi\"nin Fransızca baskısı Paris'te tanıtıldı",
+   "ozet": "Uluslararası Müzeler Konseyi (ICOM) Miras Koruma Birimi Sorumlusu Sophie Delepierre, \"Elde edilen iade eser sayısı, Türkiye'nin zengin kültürel mirasını koruma konusundaki seferberliğini gösteriyor.\" dedi.",
+   "link": "https://www.aa.com.tr/tr/kultur/turkiye-icin-hazirlanan-icom-kirmizi-listesinin-fransizca-baskisi-pariste-tanitildi/4154975",
+   "zaman": "2026-12-10T21:13:20+03:00",
+   "kelimeler": [
+    "baski",
+    "frans",
+    "hazir",
+    "icom",
+    "kirmi",
+    "liste",
+    "nin",
+    "paris",
+    "tanit",
+    "te",
+    "turki"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "fc98c5679834": {
+   "id": "fc98c5679834",
+   "kaynak": "AA",
+   "baslik": "Yazar Ali Haydar Haksal için anma ve vefa programı düzenlendi",
+   "ozet": "Edebiyat dergisi Yedi İklim'in kurucusu, yazar ve mütefekkir Ali Haydar Haksal, İstanbul'da Bağlarbaşı Kültür Merkezi'nde düzenlenen programla anıldı.",
+   "link": "https://www.aa.com.tr/tr/kultur/yazar-ali-haydar-haksal-icin-anma-ve-vefa-programi-duzenlendi/4154977",
+   "zaman": "2026-12-10T21:14:34+03:00",
+   "kelimeler": [
+    "ali",
+    "anma",
+    "duzen",
+    "haksa",
+    "hayda",
+    "progr",
+    "vefa",
+    "yazar"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "3f3063ceb6f2": {
+   "id": "3f3063ceb6f2",
+   "kaynak": "Hürriyet",
+   "baslik": "Türkiye ile AB arasında tarım ve gıda alanında işbirliği Brüksel'de ele alındı",
+   "ozet": "Türkiye ile Avrupa Birliği (AB) arasında tarım ve gıda ticaretinin geliştirilmesi, sektörde işbirliğinin artırılması ve tedarik zincirlerinin güçlendirilmesi amacıyla Brüksel'de etkinlik düzenlendi.",
+   "link": "https://www.hurriyet.com.tr/gundem/turkiye-ile-ab-arasinda-tarim-ve-gida-alaninda-isbirligi-brukselde-ele-alindi-43409717",
+   "zaman": "2026-12-10T21:20:00+03:00",
+   "kelimeler": [
+    "ab",
+    "alani",
+    "alind",
+    "arasi",
+    "bruks",
+    "ele",
+    "gida",
+    "isbir",
+    "tarim",
+    "turki"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "3817cd688719": {
+   "id": "3817cd688719",
+   "kaynak": "AA",
+   "baslik": "Turistler bir bölümü donan Çıldır Gölü'nde atlı kızak heyecanı yaşadı",
+   "ozet": "Kars ile Ardahan sınırında yer alan ve soğuk havanın etkisiyle bir bölümü donan Çıldır Gölü'nde faaliyetlerine başlayan atlı kızakçılar, turistlere keyifli anlar yaşattı.",
+   "link": "https://www.aa.com.tr/tr/gundem/turistler-bir-bolumu-donan-cildir-golunde-atli-kizak-heyecani-yasadi/4154987",
+   "zaman": "2026-12-10T21:20:30+03:00",
+   "kelimeler": [
+    "atli",
+    "bolum",
+    "cildi",
+    "donan",
+    "golu",
+    "heyec",
+    "kizak",
+    "nde",
+    "turis",
+    "yasad"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "bb7640689f71": {
+   "id": "bb7640689f71",
+   "kaynak": "Hürriyet",
+   "baslik": "MSB duyurdu... Bakan Güler, Suriyeli mevkidaşı ile görüştü",
+   "ozet": "Milli Savunma Bakanlığı, Milli Savunma Bakanı Yaşar Güler'in Suriye Savunma Bakanı Tümgeneral Murhaf Ebu Kasra ile bir telefon görüşmesi gerçekleştirdiğini açıkladı.",
+   "link": "https://www.hurriyet.com.tr/gundem/msb-duyurdu-bakan-guler-suriyeli-mevkidasi-ile-gorustu-43409719",
+   "zaman": "2026-12-10T21:23:00+03:00",
+   "kelimeler": [
+    "bakan",
+    "duyur",
+    "gorus",
+    "guler",
+    "mevki",
+    "msb",
+    "suriy"
+   ],
+   "durum": "yeni",
    "oncelikli": false
   }
  },
  "kayit": [
+  "10.12 21:31:10  6 yeni haber",
   "10.12 21:16:08  2 yeni haber",
   "10.12 21:01:26  3 yeni haber",
   "10.12 20:46:09  3 yeni haber",
@@ -35655,8 +35765,7 @@
   "08.12 19:01:36  5 yeni haber",
   "08.12 18:46:04  1 yeni haber",
   "08.12 18:33:34  1 yeni haber",
-  "08.12 18:16:02  1 yeni haber",
-  "08.12 18:03:55  2 yeni haber"
+  "08.12 18:16:02  1 yeni haber"
  ],
  "otomatik": false
 }
