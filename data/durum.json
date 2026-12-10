@@ -32667,7 +32667,10 @@
     "un"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "ee427281219d": {
    "id": "ee427281219d",
@@ -32929,9 +32932,72 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "5f55244764c5": {
+   "id": "5f55244764c5",
+   "kaynak": "TRT Haber",
+   "baslik": "ABDdeki camilere yönelik tehditler için federal soruşturma çağrısı",
+   "ozet": "ABDde Müslüman hakları savunucusu Amerikanİslam İlişkileri Konseyi CAIR, Michigan, Maryland, Pennsylvania ve Delaware eyaletlerindeki bazı camilere ve İslami okullara gönderilen bomba tehditlerinin federal düzeyde soruşturulması çağrısında bulundu.",
+   "link": "https://www.trthaber.com/haber/dunya/abddeki-camilere-yonelik-tehditler-icin-federal-sorusturma-cagrisi-966028.html",
+   "zaman": "2026-12-10T06:18:00+03:00",
+   "kelimeler": [
+    "abdde",
+    "cagri",
+    "camil",
+    "feder",
+    "sorus",
+    "tehdi",
+    "yonel"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "c1d77b304e58": {
+   "id": "c1d77b304e58",
+   "kaynak": "TRT Haber",
+   "baslik": "Trump, Fed'in faiz kararının ardından faiz indirimi çağrısını yineledi",
+   "ozet": "ABD Başkanı Donald Trump, ABD Merkez Bankasının Fed politika faizini 25 baz puan artırmasının ardından faiz oranlarının düşürülmesi çağrısında bulundu.",
+   "link": "https://www.trthaber.com/haber/dunya/trump-fedin-faiz-kararinin-ardindan-faiz-indirimi-cagrisini-yineledi-966029.html",
+   "zaman": "2026-12-10T06:20:00+03:00",
+   "kelimeler": [
+    "ardin",
+    "cagri",
+    "faiz",
+    "fed",
+    "in",
+    "indir",
+    "karar",
+    "trump",
+    "yinel"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
+  },
+  "8147eecdb534": {
+   "id": "8147eecdb534",
+   "kaynak": "TRT Haber",
+   "baslik": "İsrail'de Eisenkot'un koalisyon ortakları arasında bakanlıkların dağılımı belli oldu",
+   "ozet": "İsrail'de bugün yapılacak güvenoyu oturumuyla kurulması beklenen Yashar Partisi lideri Gadi Eisenkot başkanlığındaki 25 bakan ve 10 bakan yardımcısından oluşan koalisyon hükümetinde bakanlıkların partiler arasındaki dağılımı netleşti.",
+   "link": "https://www.trthaber.com/haber/dunya/israilde-eisenkotun-koalisyon-ortaklari-arasinda-bakanliklarin-dagilimi-belli-oldu-966030.html",
+   "zaman": "2026-12-10T06:22:00+03:00",
+   "kelimeler": [
+    "arasi",
+    "bakan",
+    "belli",
+    "dagil",
+    "eisen",
+    "israi",
+    "koali",
+    "ortak",
+    "un"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "e0437e5d569f"
   }
  },
  "kayit": [
+  "10.12 06:31:20  2 yeni haber",
   "10.12 05:46:18  2 yeni haber",
   "10.12 03:46:09  1 yeni haber",
   "10.12 03:01:30  2 yeni haber",
@@ -33130,8 +33196,7 @@
   "08.12 01:46:47  1 yeni haber",
   "08.12 01:34:05  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): TRT Haber · Cumhurbaşkanı Erdoğan'dan bestekar Sayan için başsağlığı mesajı",
   "08.12 01:31:55  3 yeni haber",
-  "08.12 01:16:08  3 yeni haber",
-  "08.12 01:03:53  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): Hürriyet · YKS'de derece yapan 400 imam hatip mezunu \"Şampiyonlar Buluşuyor\" prog"
+  "08.12 01:16:08  3 yeni haber"
  ],
  "otomatik": false
 }
