@@ -1,27 +1,5 @@
 {
  "haberler": {
-  "6facfa653821": {
-   "id": "6facfa653821",
-   "kaynak": "NTV",
-   "baslik": "Terkos Gölü’ne balık tutmaya giden 3 kişi aranıyor",
-   "ozet": "İstanbul’un Arnavutköy ilçesinde balık tutmak amacıyla Terkos Gölü’ne giden 3 kişiden haber alınamaması üzerine ekipler harekete geçti.",
-   "link": "https://www.ntv.com.tr/turkiye/terkos-golune-balik-tutmaya-giden-3-kisi-araniyor-1754415",
-   "zaman": "2026-12-08T01:36:57+03:00",
-   "kelimeler": [
-    "arani",
-    "balik",
-    "giden",
-    "golu",
-    "kisi",
-    "terko",
-    "tutma"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "TRT Haber"
-   ]
-  },
   "5f5e3c99ba96": {
    "id": "5f5e3c99ba96",
    "kaynak": "Hürriyet",
@@ -35971,7 +35949,10 @@
     "muhsi"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "XHABER"
+   ]
   },
   "15d942020954": {
    "id": "15d942020954",
@@ -36248,9 +36229,76 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "2fdfc74577aa": {
+   "id": "2fdfc74577aa",
+   "kaynak": "AA",
+   "baslik": "UEFA Konferans Ligi'nin 5. haftası, 8 maçla sona erdi",
+   "ozet": "Avrupa futbolunun kulüp düzeyindeki üç numaralı turnuvasının 5. haftasında TSİ 23.00'te başlayan karşılaşmalar tamamlandı.",
+   "link": "https://www.aa.com.tr/tr/spor/uefa-konferans-liginin-5-haftasi-8-macla-sona-erdi/4155188",
+   "zaman": "2026-12-11T01:05:25+03:00",
+   "kelimeler": [
+    "erdi",
+    "hafta",
+    "konfe",
+    "ligi",
+    "macla",
+    "nin",
+    "sona",
+    "uefa"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "08e5c8265139": {
+   "id": "08e5c8265139",
+   "kaynak": "AA",
+   "baslik": "UEFA Avrupa Ligi'nin 6. haftası 9 maçla sona erdi",
+   "ozet": "Avrupa futbolunun kulüp düzeyindeki iki numaralı turnuvasının 6. haftasında TSİ 23.00'te başlayan karşılaşmalar tamamlandı.",
+   "link": "https://www.aa.com.tr/tr/spor/uefa-avrupa-liginin-6-haftasi-9-macla-sona-erdi/4155202",
+   "zaman": "2026-12-11T01:23:33+03:00",
+   "kelimeler": [
+    "avrup",
+    "erdi",
+    "hafta",
+    "ligi",
+    "macla",
+    "nin",
+    "sona",
+    "uefa"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "bd83d971353c"
+  },
+  "4fb7446af8d5": {
+   "id": "4fb7446af8d5",
+   "kaynak": "XHABER",
+   "baslik": "Muhsin Köse, Cumhurbaşkanlığı Koruma Hizmetleri Genel Müdürü olarak atandı.",
+   "ozet": "",
+   "link": "https://t.me/sahinozkan000/31226",
+   "zaman": "2026-12-11T01:36:30+03:00",
+   "tg_kanal": "sahinozkan000",
+   "tg_metin": "Muhsin Köse, Cumhurbaşkanlığı Koruma Hizmetleri Genel Müdürü olarak atandı.",
+   "tg_foto_url": "https://cdn4.telesco.pe/file/coV2g7cHhlg7Bv_Ru3ruRgzZjAA266ujNLQEcWibWbwRArKQl0pEfv4uyO7qjFvp92bzyYPa0PQ1HFyO6OWw3ueLdazm-3Jc3HR49SPgTZi8VRvDQElfaTpeSowJSRvUBV17HRo9ijX8hGbxY-JebIO4luXRZHqgOrlHk-LrB5fzcrLCPZFyo4wCoxq1aXdWyCqyX4MQMY9J-k9qoGcj8qzaxNXmVmGcWA94lIGNF-h6R2x2xNHeUthkzL84racPQgPO2i57SasbzzXt1Rkh20caruQMLdByqnC8Ry0IVIlLCq9ERj3GeUtHwH6Ceg2HO2r7DvSoMQX1gsto8aY4ew.jpg",
+   "tg_video_url": "",
+   "kelimeler": [
+    "atand",
+    "cumhu",
+    "genel",
+    "hizme",
+    "korum",
+    "kose",
+    "mudur",
+    "muhsi"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "f6bbf142d8d7"
   }
  },
  "kayit": [
+  "11.12 01:46:05  1 yeni haber",
   "11.12 01:31:17  3 yeni haber",
   "11.12 01:15:55  1 yeni haber",
   "11.12 01:03:21  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): AA · Trump, borsadaki düşüşten Fed'in faiz politikasını sorumlu tuttu",
@@ -36449,8 +36497,7 @@
   "08.12 23:31:22  2 yeni haber",
   "08.12 23:16:02  7 yeni haber",
   "08.12 22:55:33  1 yeni haber",
-  "08.12 22:46:04  3 yeni haber",
-  "08.12 22:31:07  7 yeni haber"
+  "08.12 22:46:04  3 yeni haber"
  ],
  "otomatik": false
 }
