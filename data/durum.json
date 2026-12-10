@@ -24828,7 +24828,8 @@
    "durum": "yeni",
    "oncelikli": false,
    "diger_kaynaklar": [
-    "XHABER"
+    "XHABER",
+    "TRT Haber"
    ]
   },
   "82973a66ba96": {
@@ -33485,7 +33486,10 @@
     "yeni"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "BBC Türkçe"
+   ]
   },
   "4ae274533ef1": {
    "id": "4ae274533ef1",
@@ -35885,9 +35889,124 @@
    ],
    "durum": "engelli",
    "oncelikli": true
+  },
+  "c1fa9a8b655a": {
+   "id": "c1fa9a8b655a",
+   "kaynak": "TRT Haber",
+   "baslik": "Birçok ilde eğitime kar tatili",
+   "ozet": "Birçok ilde devam eden kar yağışı ve buzlanma riski nedeniyle eğitim öğretime bir gün ara verildi.",
+   "link": "https://www.trthaber.com/haber/turkiye/bircok-ilde-egitime-kar-tatili-966135.html",
+   "zaman": "2026-12-10T18:08:00+03:00",
+   "kelimeler": [
+    "birco",
+    "egiti",
+    "ilde",
+    "kar",
+    "tatil"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "4742d34ca488"
+  },
+  "7d5970925e72": {
+   "id": "7d5970925e72",
+   "kaynak": "AA",
+   "baslik": "Lübnan ile İsrail iki aylık aranın ardından ABD arabuluculuğunda yeniden görüşme masasına oturdu",
+   "ozet": "Lübnan ile İsrail arasında ABD arabuluculuğunda video konferans yöntemiyle yeni tur askeri görüşmeler yapıldı.",
+   "link": "https://www.aa.com.tr/tr/dunya/lubnan-ile-israil-iki-aylik-aranin-ardindan-abd-arabuluculugunda-yeniden-gorusme-masasina-oturdu/4155076",
+   "zaman": "2026-12-10T23:13:42+03:00",
+   "kelimeler": [
+    "abd",
+    "arabu",
+    "arani",
+    "ardin",
+    "aylik",
+    "gorus",
+    "iki",
+    "israi",
+    "lubna",
+    "masas",
+    "oturd",
+    "yenid"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "047b70753bf5": {
+   "id": "047b70753bf5",
+   "kaynak": "AA",
+   "baslik": "İsrail'de Eisenkot başkanlığındaki kabine güvenoyu aldı",
+   "ozet": "İsrail'de Eisenkot başkanlığındaki kabinenin güvenoyu almasıyla Netanyahu'nun aşırı sağcı iktidarı sona erdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/israilde-eisenkot-baskanligindaki-kabine-guvenoyu-aldi/4155082",
+   "zaman": "2026-12-10T23:18:28+03:00",
+   "kelimeler": [
+    "aldi",
+    "baska",
+    "eisen",
+    "guven",
+    "israi",
+    "kabin"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "66649321d36f": {
+   "id": "66649321d36f",
+   "kaynak": "TRT Haber",
+   "baslik": "İsrail'de Netanyahu dönemi sona erdi: Eisenkot başbakan oldu",
+   "ozet": "İsrail'de Eisenkot başkanlığındaki kabinenin güvenoyu almasıyla Netanyahu'nun aşırı sağcı iktidarı sona erdi.",
+   "link": "https://www.trthaber.com/haber/dunya/israilde-netanyahu-donemi-sona-erdi-eisenkot-basbakan-oldu-966153.html",
+   "zaman": "2026-12-10T23:19:00+03:00",
+   "kelimeler": [
+    "basba",
+    "donem",
+    "eisen",
+    "erdi",
+    "israi",
+    "netan",
+    "sona"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "bd83d971353c": {
+   "id": "bd83d971353c",
+   "kaynak": "AA",
+   "baslik": "Futbol: UEFA Avrupa Ligi",
+   "ozet": "Ligin 6. haftasındaki 9 maç tamamlandı.",
+   "link": "https://www.aa.com.tr/tr/spor/futbol-uefa-avrupa-ligi/4155090",
+   "zaman": "2026-12-10T23:21:54+03:00",
+   "kelimeler": [
+    "avrup",
+    "futbo",
+    "ligi",
+    "uefa"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "4783367a1e82": {
+   "id": "4783367a1e82",
+   "kaynak": "BBC Türkçe",
+   "baslik": "Gadi Eisenkot İsrail'in yeni başbakanı oldu",
+   "ozet": "İsrail parlamentosu Knesset'te yapılan güven oylamasını basit çoğunlukla geçen Gadi Eisenkot, Binyamin Netanyahu'yu devirerek İsrail'in yeni başbakanı oldu.",
+   "link": "https://www.bbc.com/turkce/articles/cmqx51gy4n8no",
+   "zaman": "2026-12-10T23:27:31+03:00",
+   "kelimeler": [
+    "basba",
+    "eisen",
+    "gadi",
+    "in",
+    "israi",
+    "yeni"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "be13c1ddc76a"
   }
  },
  "kayit": [
+  "10.12 23:31:30  4 yeni haber",
   "10.12 23:16:03  4 yeni haber",
   "10.12 23:01:19  7 yeni haber",
   "10.12 22:31:31  2 yeni haber",
@@ -36086,8 +36205,7 @@
   "08.12 20:31:07  3 yeni haber",
   "08.12 20:16:06  3 yeni haber",
   "08.12 20:01:30  3 yeni haber",
-  "08.12 19:46:20  5 yeni haber",
-  "08.12 19:31:19  2 yeni haber"
+  "08.12 19:46:20  5 yeni haber"
  ],
  "otomatik": false
 }
