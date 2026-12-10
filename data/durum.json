@@ -1,30 +1,5 @@
 {
  "haberler": {
-  "95c301e3e91b": {
-   "id": "95c301e3e91b",
-   "kaynak": "AA",
-   "baslik": "Husiler: Suudi Arabistan başkent Sana'ya, Dali ve İbb illerine hava saldırıları düzenledi",
-   "ozet": "Yemen'deki İran destekli Husiler, Suudi Arabistan'ın kontrollerindeki başkent Sana'nın yanı sıra ed-Dali ve İbb vilayetlerine hava saldırıları düzenlediğini iddia etti.",
-   "link": "https://www.aa.com.tr/tr/dunya/husiler-suudi-arabistan-baskent-sanaya-dali-ve-ibb-illerine-hava-saldirilari-duzenledi/4149989",
-   "zaman": "2026-12-07T07:38:20+03:00",
-   "kelimeler": [
-    "arabi",
-    "baske",
-    "dali",
-    "duzen",
-    "hava",
-    "husil",
-    "ibb",
-    "iller",
-    "saldi",
-    "sana",
-    "suudi",
-    "ya"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "7148b7912c38"
-  },
   "3857109e54c2": {
    "id": "3857109e54c2",
    "kaynak": "Hürriyet",
@@ -33291,9 +33266,71 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "a063225f0164"
+  },
+  "5cf665580152": {
+   "id": "5cf665580152",
+   "kaynak": "TRT Haber",
+   "baslik": "Ankara'da 5 kiloyu aşkın uyuşturucu madde ele geçirildi",
+   "ozet": "Ankara'nın Sincan ilçesinde düzenlenen narkotik operasyonunda 4 kilo 15 gram ile 1 kilo 295 gram uyuşturucu ele geçirildi.",
+   "link": "https://www.trthaber.com/haber/turkiye/ankarada-5-kiloyu-askin-uyusturucu-madde-ele-gecirildi-966040.html",
+   "zaman": "2026-12-10T07:06:00+03:00",
+   "kelimeler": [
+    "ankar",
+    "askin",
+    "ele",
+    "gecir",
+    "kiloy",
+    "madde",
+    "uyust"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "b26cd6c69a45": {
+   "id": "b26cd6c69a45",
+   "kaynak": "TRT Haber",
+   "baslik": "Dünya kayıtlardaki en sıcak kasım ayını açık farkla geride bıraktı",
+   "ozet": "Çok güçlü bir El Nino olayının geniş çaplı etkilerinin yoğunlaşmasıyla birlikte küresel sıcaklıklar bir kez daha yeni rekorlara ulaşıyor.",
+   "link": "https://www.trthaber.com/haber/dunya/dunya-kayitlardaki-en-sicak-kasim-ayini-acik-farkla-geride-birakti-966042.html",
+   "zaman": "2026-12-10T07:27:00+03:00",
+   "kelimeler": [
+    "acik",
+    "ayini",
+    "birak",
+    "dunya",
+    "farkl",
+    "gerid",
+    "kasim",
+    "kayit",
+    "sicak"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "86077dec2043": {
+   "id": "86077dec2043",
+   "kaynak": "TRT Haber",
+   "baslik": "ABD Kongresi, Trump'ın Savaş Bakanlığı isim değişikliğini reddetti",
+   "ozet": "ABD Kongresi, ABD Başkanı Donald Trump yönetiminin Savunma Bakanlığının adını resmi olarak Savaş Bakanlığı şeklinde değiştirme girişimini reddetti. Bu karar, Savunma Bakanı Pete Hegseth'in en önemli girişimlerinden birine darbe vurdu.",
+   "link": "https://www.trthaber.com/haber/dunya/abd-kongresi-trumpin-savas-bakanligi-isim-degisikligini-reddetti-966043.html",
+   "zaman": "2026-12-10T07:28:00+03:00",
+   "kelimeler": [
+    "abd",
+    "bakan",
+    "degis",
+    "in",
+    "isim",
+    "kongr",
+    "redde",
+    "savas",
+    "trump"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "10.12 07:45:57  3 yeni haber",
   "10.12 07:31:35  1 yeni haber",
   "10.12 07:15:59  17 yeni haber",
   "10.12 07:03:57  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Story + Facebook_reels): XHABER · GOOOL | LASK 0-1 Fenerbahçe",
@@ -33492,8 +33529,7 @@
   "08.12 03:45:54  Akış okunamadı: AA: HTTPSConnectionPool(host='www.aa.com.tr', port=443): Max retries exceeded with url: /tr/rss/default?cat=guncel (Caused by NameResolutionError(\"HTTPSConnection(host='www.aa.com.tr', port=443): Failed to resolve 'www.aa.com.tr' ([Errno -2] Name or service not known)\"))",
   "08.12 03:01:40  1 yeni haber",
   "08.12 02:31:09  1 yeni haber",
-  "08.12 02:16:03  2 yeni haber",
-  "08.12 02:01:22  2 yeni haber"
+  "08.12 02:16:03  2 yeni haber"
  ],
  "otomatik": false
 }
