@@ -1,30 +1,5 @@
 {
  "haberler": {
-  "f1d7d5e2b614": {
-   "id": "f1d7d5e2b614",
-   "kaynak": "TRT Haber",
-   "baslik": "NASA, Nancy Grace Roman Uzay Teleskobu'nun elde ettiği ilk görüntüleri yayınladı",
-   "ozet": "ABD Ulusal Havacılık ve Uzay Dairesi NASA \"geniş görüş alanına sahip\" Nancy Grace Roman Uzay Teleskobu'nun elde ettiği ilk görüntüleri yayınladı.",
-   "link": "https://www.trthaber.com/haber/dunya/nasa-nancy-grace-roman-uzay-teleskobunun-elde-ettigi-ilk-goruntuleri-yayinladi-965766.html",
-   "zaman": "2026-12-08T07:15:00+03:00",
-   "kelimeler": [
-    "elde",
-    "ettig",
-    "gorun",
-    "grace",
-    "ilk",
-    "nancy",
-    "nasa",
-    "nun",
-    "roman",
-    "teles",
-    "uzay",
-    "yayin"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "46bd210dce08"
-  },
   "f45f99d36752": {
    "id": "f45f99d36752",
    "kaynak": "TRT Haber",
@@ -22083,7 +22058,8 @@
     "yuzde"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "78dca439d4dd": {
    "id": "78dca439d4dd",
@@ -25830,7 +25806,10 @@
     "ye"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "Hürriyet"
+   ]
   },
   "33e081e4b954": {
    "id": "33e081e4b954",
@@ -26073,7 +26052,10 @@
     "sifir"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "Hürriyet"
+   ]
   },
   "d64daf5b80d1": {
    "id": "d64daf5b80d1",
@@ -35930,9 +35912,387 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "d7865d5f3993": {
+   "id": "d7865d5f3993",
+   "kaynak": "TRT Haber",
+   "baslik": "Mars tamamen ölü bir gezegen olmayabilir",
+   "ozet": "Bazı iklim modellerine göre Mars'ta 500 bin yıl gibi yakın bir tarihte dahi az miktarda kar erimesi yaşanmış olabilir. Gezegen günümüzde büyük ölçüde soğuk ve kurak olsa da izole edilmiş bazı ortamlar mikrobiyal yaşam için uygun koşulları hala sağlıyor olabilir.",
+   "link": "https://www.trthaber.com/haber/dunya/mars-tamamen-olu-bir-gezegen-olmayabilir-966171.html",
+   "zaman": "2026-12-11T06:56:00+03:00",
+   "kelimeler": [
+    "gezeg",
+    "mars",
+    "olmay",
+    "olu",
+    "tamam"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "4147d41c218d": {
+   "id": "4147d41c218d",
+   "kaynak": "TRT Haber",
+   "baslik": "Napolyon'un tarihi savaştaki kılıcı 3,2 milyon euroya satıldı",
+   "ozet": "Sotheby's müzayede evi, Napolyon'un 14 Haziran 1800 tarihinde İtalya'daki Marengo Muharebesi'nde taşıdığı kılıcın bugün düzenlenen açık artırmada 3,2 milyon euroya satıldığını duyurdu.",
+   "link": "https://www.trthaber.com/haber/dunya/napolyonun-tarihi-savastaki-kilici-32-milyon-euroya-satildi-966172.html",
+   "zaman": "2026-12-11T06:58:00+03:00",
+   "kelimeler": [
+    "euroy",
+    "kilic",
+    "milyo",
+    "napol",
+    "satil",
+    "savas",
+    "tarih",
+    "un"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "262b0593d9e4": {
+   "id": "262b0593d9e4",
+   "kaynak": "Hürriyet",
+   "baslik": "7. günde yakalandı",
+   "ozet": "Rize’nin Güneysu ilçesinde belediye çalışanı Onur Hızır’ı öldürüp, otomobilini gasp eden cezaevi firarisi Ali Apar, 7’nci günde yakalandı. Ekiplerden kaçtığı ve silahlı olduğu için vurularak etkisiz hale getirilen Apar, ağır yaralı olarak hastaneye kaldırıldı.",
+   "link": "https://www.hurriyet.com.tr/gundem/7-gunde-yakalandi-43409847",
+   "zaman": "2026-12-11T07:00:00+03:00",
+   "kelimeler": [
+    "gunde",
+    "yakal"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "25b91cb7e76d": {
+   "id": "25b91cb7e76d",
+   "kaynak": "Hürriyet",
+   "baslik": "İntihar savunmasını otopsi çökertti",
+   "ozet": "Başından tabancayla vurulup hayatını kaybeden Sıla Doğru’nun ölümüne ilişkin, eşi Birol Doğru’nun ağırlaştırılmış müebbet hapis cezası istemiyle yargılanmasına başlandı.",
+   "link": "https://www.hurriyet.com.tr/gundem/intihar-savunmasini-otopsi-cokertti-43409852",
+   "zaman": "2026-12-11T07:00:00+03:00",
+   "kelimeler": [
+    "coker",
+    "intih",
+    "otops",
+    "savun"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "f846bedb48f6": {
+   "id": "f846bedb48f6",
+   "kaynak": "Hürriyet",
+   "baslik": "Uzaklaştırma da tayin de yetmedi",
+   "ozet": "Sivas’ın Gürün ilçesinde emekli öğretmen Hasan Kaya (64) dün sabah 09.30 sıralarında, boşanma aşamasında olduğu eşi Birsel Kaya’nın (61) görev yaptığı Gürün Öğretmenevi’ne gitti.",
+   "link": "https://www.hurriyet.com.tr/gundem/uzaklastirma-da-tayin-de-yetmedi-43409858",
+   "zaman": "2026-12-11T07:00:00+03:00",
+   "kelimeler": [
+    "tayin",
+    "uzakl",
+    "yetme"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "c03e705b097c": {
+   "id": "c03e705b097c",
+   "kaynak": "Hürriyet",
+   "baslik": "Erdoğan’dan dünyaya Gazze çağrısı: Acil müdahale",
+   "ozet": "Cumhurbaşkanı Tayyip Erdoğan, 10 Aralık Dünya İnsan Hakları Günü mesajında Gazze’deki insanlık dramına dikkat çekerek, uluslararası topluma çağrıda bulundu. Erdoğan “Gazze, kış mevsiminin de gelmesiyle vicdan sahiplerinin acil müdahalesine ihtiyaç duymaktadır” dedi.",
+   "link": "https://www.hurriyet.com.tr/gundem/erdogandan-dunyaya-gazze-cagrisi-acil-mudahale-43409899",
+   "zaman": "2026-12-11T07:00:00+03:00",
+   "kelimeler": [
+    "cagri",
+    "dan",
+    "dunya",
+    "erdog",
+    "gazze",
+    "mudah"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "64baffa1e6ed"
+  },
+  "a0d02af5d844": {
+   "id": "a0d02af5d844",
+   "kaynak": "Hürriyet",
+   "baslik": "MSB: S-400’de çalışmalar devam ediyor",
+   "ozet": "Milli Savunma Bakanlığı, son günlerde hangi ülkeye satılacağı tartışma konusu olan Rus yapımı S-400 hava savunma sistemlerine dair açıklama yaptı.",
+   "link": "https://www.hurriyet.com.tr/gundem/msb-s-400de-calismalar-devam-ediyor-43409900",
+   "zaman": "2026-12-11T07:00:00+03:00",
+   "kelimeler": [
+    "400",
+    "calis",
+    "devam",
+    "ediyo",
+    "msb"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "e8dbad6f933c"
+  },
+  "91ee1d5a9236": {
+   "id": "91ee1d5a9236",
+   "kaynak": "Hürriyet",
+   "baslik": "Beştepe’de ‘Terörsüz Türkiye’ toplantısı",
+   "ozet": "CUMHURBAŞKANI Yardımcısı Cevdet Yılmaz’ın başkanlığında Milli Dayanışma ve Bütünleşme Koordinasyon Kurulu toplantısı dün Beştepe’de yapıldı.",
+   "link": "https://www.hurriyet.com.tr/gundem/bestepede-terorsuz-turkiye-toplantisi-43409902",
+   "zaman": "2026-12-11T07:00:00+03:00",
+   "kelimeler": [
+    "beste",
+    "teror",
+    "topla",
+    "turki"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "3adee0d79634": {
+   "id": "3adee0d79634",
+   "kaynak": "Hürriyet",
+   "baslik": "Dünyanın en iyi 10’uncu bilim kadını CERN’e giden yolu anlattı",
+   "ozet": "‘Dünyanın En İyi 100 Kadın Bilim İnsanı’ listesine Türkiye’den 4 kişi girdi. Listede 10’uncu sırada yer alan Prof. Dr. Hatice Duran Yıldız, CERN’de yürütülen ATLAS deneyinin de önemli isimlerinden. Prof. Dr.",
+   "link": "https://www.hurriyet.com.tr/gundem/dunyanin-en-iyi-10uncu-bilim-kadini-cerne-giden-yolu-anlatti-43409903",
+   "zaman": "2026-12-11T07:00:00+03:00",
+   "kelimeler": [
+    "10",
+    "anlat",
+    "bilim",
+    "cern",
+    "dunya",
+    "giden",
+    "iyi",
+    "kadin",
+    "uncu",
+    "yolu"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "91ef5cc57910": {
+   "id": "91ef5cc57910",
+   "kaynak": "Hürriyet",
+   "baslik": "Sağlık Bakanı: Sağlıkta memnuniyet yüzde 70",
+   "ozet": "SAĞLIK Bakanı Kemal Memişoğlu, TBMM’de bakanlığın bütçe görüşmeleri sırasında milletvekillerinin sorularını yanıtladı.",
+   "link": "https://www.hurriyet.com.tr/gundem/saglik-bakani-saglikta-memnuniyet-yuzde-70-43409904",
+   "zaman": "2026-12-11T07:00:00+03:00",
+   "kelimeler": [
+    "70",
+    "bakan",
+    "memnu",
+    "sagli",
+    "yuzde"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "f0d13097c19f"
+  },
+  "28331a985c2e": {
+   "id": "28331a985c2e",
+   "kaynak": "Hürriyet",
+   "baslik": "Bakan Gürlek: Hakkını arayan vatandaş muhatap bulmalı",
+   "ozet": "Adalet Bakanı Akın Gürlek, Türkiye İnsan Hakları ve Eşitlik Kurumu’nun (TİHEK) 10’uncu kuruluş yıldönümü programında, “Hakkını arayan her vatandaşımız kendisini dinleyecek bir muhatap bulsun” dedi ve şunları söyledi:",
+   "link": "https://www.hurriyet.com.tr/gundem/bakan-gurlek-hakkini-arayan-vatandas-muhatap-bulmali-43409906",
+   "zaman": "2026-12-11T07:00:00+03:00",
+   "kelimeler": [
+    "araya",
+    "bakan",
+    "bulma",
+    "gurle",
+    "hakki",
+    "muhat",
+    "vatan"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "7bd6059c2620": {
+   "id": "7bd6059c2620",
+   "kaynak": "Hürriyet",
+   "baslik": "81 ilde sıcaklık eksiye düştü",
+   "ozet": "SOĞUK ve yağışlı hava yurdun büyük bölümünde etkili olmaya devam ediyor.",
+   "link": "https://www.hurriyet.com.tr/gundem/81-ilde-sicaklik-eksiye-dustu-43409907",
+   "zaman": "2026-12-11T07:00:00+03:00",
+   "kelimeler": [
+    "81",
+    "dustu",
+    "eksiy",
+    "ilde",
+    "sicak"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "84c655ff1cec"
+  },
+  "970ee1798609": {
+   "id": "970ee1798609",
+   "kaynak": "Hürriyet",
+   "baslik": "Ahmet Türk ve Sofya Alağaş görevlerine iade edildi",
+   "ozet": "İÇİŞLERİ Bakanlığı, Mardin Büyükşehir Belediye Başkanı Ahmet Türk ve Siirt Belediye Başkanı Sofya Alağaş’ın görevine iade edildiğini açıkladı.",
+   "link": "https://www.hurriyet.com.tr/gundem/ahmet-turk-ve-sofya-alagas-gorevlerine-iade-edildi-43409913",
+   "zaman": "2026-12-11T07:00:00+03:00",
+   "kelimeler": [
+    "ahmet",
+    "alaga",
+    "edild",
+    "gorev",
+    "iade",
+    "sofya",
+    "turk"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "56f2ddb8b4ad"
+  },
+  "9f6a45bdf629": {
+   "id": "9f6a45bdf629",
+   "kaynak": "Hürriyet",
+   "baslik": "İBB Genel Sekreteri serbest bırakıldı",
+   "ozet": "İSTANBUL Cumhuriyet Başsavcılığı’nın, İstanbul Büyükşehir Belediyesi’ne (İBB) yönelik “yolsuzluk” iddiasıyla yürüttüğü soruşturmalar kapsamında gözaltına alınan İBB Genel Sekreteri (vekâleten) Prof. Dr.",
+   "link": "https://www.hurriyet.com.tr/gundem/ibb-genel-sekreteri-serbest-birakildi-43409914",
+   "zaman": "2026-12-11T07:00:00+03:00",
+   "kelimeler": [
+    "birak",
+    "genel",
+    "ibb",
+    "sekre",
+    "serbe"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "7dd28a6257d4"
+  },
+  "897fe4e74fa7": {
+   "id": "897fe4e74fa7",
+   "kaynak": "Hürriyet",
+   "baslik": "Beşiktaş saldırısının 10. yılında… ‘Şehit TİM 47’ gözyaşlarıyla anıldı",
+   "ozet": "İSTANBUL Beşiktaş’ta 10 Aralık 2016’da Beşiktaş-Bursaspor maçının ardından stadyum önünde silahlı terör örgütü PKK tarafından peş peşe düzenlenen iki ayrı bombalı saldırıda şehit olan 40’ı polis 47 kişi Edirnekapı Polis Şehitliği’nde anıldı.",
+   "link": "https://www.hurriyet.com.tr/gundem/besiktas-saldirisinin-10-yilinda-sehit-tim-47-gozyaslariyla-anildi-43409915",
+   "zaman": "2026-12-11T07:00:00+03:00",
+   "kelimeler": [
+    "10",
+    "47",
+    "anild",
+    "besik",
+    "gozya",
+    "saldi",
+    "sehit",
+    "tim",
+    "yilin"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "2f3af1a1986a": {
+   "id": "2f3af1a1986a",
+   "kaynak": "Hürriyet",
+   "baslik": "Özel: İhanetler unutulmaz",
+   "ozet": "YENİ Parti Genel Başkanı Özgür Özel, vefat eden Manisa Büyükşehir Belediye Başkanı Ferdi Zeyrek’i rahmetle andığını belirterek, “Anadolu’nun, Trakya’nın hafızası yapılan dostlukları da ihanetleri de hiçbir zaman unutmaz” dedi, iddiaları “Bir çöp alınmadı kimseden” diye yanıtladı.",
+   "link": "https://www.hurriyet.com.tr/gundem/ozel-ihanetler-unutulmaz-43409917",
+   "zaman": "2026-12-11T07:00:00+03:00",
+   "kelimeler": [
+    "ihane",
+    "ozel",
+    "unutu"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
+  },
+  "db2940798734": {
+   "id": "db2940798734",
+   "kaynak": "Hürriyet",
+   "baslik": "MHP lideri Bahçeli: Sağlığım gayet iyi",
+   "ozet": "MİLLİYETÇİ Hareket Partisi (MHP) Genel Başkanı Devlet Bahçeli, Hürriyet Ankara Temsilcisi ve CNN Türk Gece Görüşü programı moderatörü Hande Fırat’a özel açıklamalarda bulundu.",
+   "link": "https://www.hurriyet.com.tr/gundem/mhp-lideri-bahceli-sagligim-gayet-iyi-43409919",
+   "zaman": "2026-12-11T07:00:00+03:00",
+   "kelimeler": [
+    "bahce",
+    "gayet",
+    "iyi",
+    "lider",
+    "mhp",
+    "sagli"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "76a76805b827": {
+   "id": "76a76805b827",
+   "kaynak": "Hürriyet",
+   "baslik": "Çiftçi: Bir daha olmamalı… Valilerin makam aracı ve karşılama törenleri",
+   "ozet": "İÇİŞLERİ Bakanı Mustafa Çiftçi, TBMM’deki bütçe görüşmeleri sırasında valilerin makam araçları ile karşılama ve uğurlama törenleriyle ilgili milletvekillerinin sorularına yanıt verdi.",
+   "link": "https://www.hurriyet.com.tr/gundem/ciftci-bir-daha-olmamali-valilerin-makam-araci-ve-karsilama-torenleri-43409920",
+   "zaman": "2026-12-11T07:00:00+03:00",
+   "kelimeler": [
+    "araci",
+    "ciftc",
+    "karsi",
+    "makam",
+    "olmam",
+    "toren",
+    "valil"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "ad22077275e8": {
+   "id": "ad22077275e8",
+   "kaynak": "Hürriyet",
+   "baslik": "Uraloğlu ve Kacır’dan TBMM’de bütçe sunumu",
+   "ozet": "TBMM Genel Kurulu’nda dün Ulaştırma ve Altyapı Bakanlığı ile Sanayi ve Teknoloji Bakanlığı ve bağlı kuruşlarının 2027 yılı bütçe görüşmeleri gerçekleştirildi. Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, Genel Kurul çalışmalarına katılarak konuşma yaptı.",
+   "link": "https://www.hurriyet.com.tr/gundem/uraloglu-ve-kacirdan-tbmmde-butce-sunumu-43409921",
+   "zaman": "2026-12-11T07:00:00+03:00",
+   "kelimeler": [
+    "butce",
+    "dan",
+    "kacir",
+    "sunum",
+    "tbmm",
+    "uralo"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "1df8b22f499a": {
+   "id": "1df8b22f499a",
+   "kaynak": "Hürriyet",
+   "baslik": "Demirören Yayınları’ndan ‘İznik Çini Sanatı: Çininin Altın Çağı’",
+   "ozet": "İZZET Keribar'ın fotoğraf arşivinden doğan ‘İznik Çini Sanatı: Çininin Altın Çağı’, Demirören Yayınları etiketiyle okurlarla buluştu. 30 tarihi yapıdaki İznik çinilerini bir araya ge",
+   "link": "https://www.hurriyet.com.tr/gundem/demiroren-yayinlarindan-iznik-cini-sanati-cininin-altin-cagi-43409922",
+   "zaman": "2026-12-11T07:00:00+03:00",
+   "kelimeler": [
+    "altin",
+    "cagi",
+    "cini",
+    "cinin",
+    "demir",
+    "iznik",
+    "ndan",
+    "sanat",
+    "yayin"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "16ad9259e2ee": {
+   "id": "16ad9259e2ee",
+   "kaynak": "Hürriyet",
+   "baslik": "Kurtulmuş bugün Şam’da",
+   "ozet": "TBMM Başkanı Numan Kurtulmuş, komşu ülke Suriye’ye sürpriz bir ziyaret gerçekleştiriyor. Şam’da bugün temaslarda bulunacak olan Kurtulmuş’un cuma namazını da İslam tarihinde önemli yeri olan Emevi Camii’nde kılması planlanıyor.",
+   "link": "https://www.hurriyet.com.tr/gundem/kurtulmus-bugun-samda-43409923",
+   "zaman": "2026-12-11T07:00:00+03:00",
+   "kelimeler": [
+    "bugun",
+    "kurtu",
+    "sam"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "11.12 07:16:09  15 yeni haber",
   "11.12 07:03:24  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): Sözcü · Deniz Yavuzyılmaz, YENİ Parti'den istifa etti",
   "11.12 07:01:29  3 yeni haber",
   "11.12 06:46:00  5 yeni haber",
@@ -36131,8 +36491,7 @@
   "09.12 04:01:19  1 yeni haber",
   "09.12 03:01:29  1 yeni haber",
   "09.12 02:45:54  1 yeni haber",
-  "09.12 02:31:17  5 yeni haber",
-  "09.12 02:16:22  1 yeni haber"
+  "09.12 02:31:17  5 yeni haber"
  ],
  "otomatik": false
 }
