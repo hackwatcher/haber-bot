@@ -1,48 +1,5 @@
 {
  "haberler": {
-  "106fb928aac1": {
-   "id": "106fb928aac1",
-   "kaynak": "TRT Haber",
-   "baslik": "Bitlis'te karda mahsur kalan öğrencileri jandarma kurtardı",
-   "ozet": "Bitlis'in Ahlat ilçesinde yoğun kar yağışı ve tipi nedeniyle kara saplanan öğrenci minibüsündeki çocuklar, jandarma ve İl Özel İdaresi ekiplerinin çalışmasıyla kurtarılarak köylerine ulaştırıldı.",
-   "link": "https://www.trthaber.com/haber/turkiye/bitliste-karda-mahsur-kalan-ogrencileri-jandarma-kurtardi-965770.html",
-   "zaman": "2026-12-08T08:06:00+03:00",
-   "kelimeler": [
-    "bitli",
-    "janda",
-    "kalan",
-    "karda",
-    "kurta",
-    "mahsu",
-    "ogren",
-    "te"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "e2f4f4fd4a7f": {
-   "id": "e2f4f4fd4a7f",
-   "kaynak": "TRT Haber",
-   "baslik": "OpenAI araştırmacısı istifa etti: İnsanları yapay zekadan daha zeki hale getirmek istiyor",
-   "ozet": "OpenAI araştırmacısı Vie McCoy, insan zekasını teknolojiyle geliştirmeyi amaçlayan yeni bir projeye odaklanmak için şirketten ayrıldı.",
-   "link": "https://www.trthaber.com/haber/dunya/openai-arastirmacisi-istifa-etti-insanlari-yapay-zekadan-daha-zeki-hale-getirmek-istiyor-965771.html",
-   "zaman": "2026-12-08T08:09:00+03:00",
-   "kelimeler": [
-    "arast",
-    "etti",
-    "getir",
-    "hale",
-    "insan",
-    "istif",
-    "istiy",
-    "opena",
-    "yapay",
-    "zekad",
-    "zeki"
-   ],
-   "durum": "yeni",
-   "oncelikli": true
-  },
   "9dbdb5e6700f": {
    "id": "9dbdb5e6700f",
    "kaynak": "TRT Haber",
@@ -23716,7 +23673,10 @@
     "yeni"
    ],
    "durum": "yeni",
-   "oncelikli": true
+   "oncelikli": true,
+   "diger_kaynaklar": [
+    "Sözcü"
+   ]
   },
   "3fa4c225b601": {
    "id": "3fa4c225b601",
@@ -36387,9 +36347,73 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "9d42a2e27a95"
+  },
+  "534d0381077e": {
+   "id": "534d0381077e",
+   "kaynak": "NTV",
+   "baslik": "Bolu'da 4,3 büyüklüğünde deprem",
+   "ozet": "Bolu'da 4,3 büyüklüğünde deprem meydana geldi. Saat 08.01'de kaydedilen sarsıntı 7 kilometre derinlikte gerçekleşti.",
+   "link": "https://www.ntv.com.tr/turkiye/boluda-43-buyuklugunde-deprem-1754948",
+   "zaman": "2026-12-11T08:11:03+03:00",
+   "kelimeler": [
+    "bolu",
+    "buyuk",
+    "depre"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "b1cdcbaf8ff4"
+  },
+  "79cbad00bf4a": {
+   "id": "79cbad00bf4a",
+   "kaynak": "XHABER",
+   "baslik": "Bolu'da 4.3 büyüklüğünde deprem meydana geldi.",
+   "ozet": "",
+   "link": "https://t.me/sahinozkan000/31229",
+   "zaman": "2026-12-11T08:13:24+03:00",
+   "tg_kanal": "sahinozkan000",
+   "tg_metin": "Bolu'da 4.3 büyüklüğünde deprem meydana geldi.",
+   "tg_foto_url": "https://cdn4.telesco.pe/file/n-ZqaSjdlDz5f0KcAYYeIHQpv4G-cFWaUVCvPx6Ql98nCVGtg2QN6FIzS1NcdkI7RfijaEV2Ol7eszoCUda-3hWbTSq85O4HGlGzA3jhPyZRQqeJ8G6_j3vsem9IQEPy3pDCaoN9rtgPobMFNUuk7a17w7-jbsZumleFQvkAZWS3Du7ldTgaQwXCCnbWoSbLhYqA87VrNv9GljfVn57NWPLZGRoALWvN4Wc_m9RVWAUD5ujksJbpGVoz01deesWQfY8MIVxlqvq8oCIcjLPncW36wzB92fDxlhJeetkz4L19t2icPahUBVQUw8ku9_300mJZtKBul9ohFkvPAVoieA.jpg",
+   "tg_video_url": "",
+   "kelimeler": [
+    "bolu",
+    "buyuk",
+    "depre",
+    "geldi",
+    "meyda"
+   ],
+   "durum": "paylasildi",
+   "oncelikli": true,
+   "paylasildi": "2026-12-11T08:19:10.817776+03:00",
+   "ig_id": "18252307597310878",
+   "reels_id": "18007470878991247",
+   "story_id": "18120281993133587",
+   "yorum_id": null,
+   "fb_id": null,
+   "fb_reels_id": "1456452986475803",
+   "slayt": 4,
+   "kanca": "BOLU'DA DEPREM"
+  },
+  "6ff450f8c66a": {
+   "id": "6ff450f8c66a",
+   "kaynak": "Sözcü",
+   "baslik": "Bolu'da 4,3 büyüklüğünde deprem",
+   "ozet": "",
+   "link": "https://www.sozcu.com.tr/bolu-da-4-3-buyuklugunde-deprem-p388636",
+   "zaman": "2026-12-11T08:13:50+03:00",
+   "kelimeler": [
+    "bolu",
+    "buyuk",
+    "depre"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "b1cdcbaf8ff4"
   }
  },
  "kayit": [
+  "11.12 08:19:10  Paylaşıldı (otomatik, 4 slaytlık karusel + Reels + Story + Facebook_reels): XHABER · Bolu'da 4.3 büyüklüğünde deprem meydana geldi.",
+  "11.12 08:16:04  1 yeni haber",
   "11.12 07:46:03  4 yeni haber",
   "11.12 07:16:09  15 yeni haber",
   "11.12 07:03:24  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): Sözcü · Deniz Yavuzyılmaz, YENİ Parti'den istifa etti",
@@ -36587,9 +36611,7 @@
   "09.12 06:31:21  3 yeni haber",
   "09.12 06:16:00  1 yeni haber",
   "09.12 05:16:00  1 yeni haber",
-  "09.12 04:01:19  1 yeni haber",
-  "09.12 03:01:29  1 yeni haber",
-  "09.12 02:45:54  1 yeni haber"
+  "09.12 04:01:19  1 yeni haber"
  ],
  "otomatik": false
 }
