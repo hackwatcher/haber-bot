@@ -1,68 +1,5 @@
 {
  "haberler": {
-  "bdac62683858": {
-   "id": "bdac62683858",
-   "kaynak": "AA",
-   "baslik": "Borsa günü düşüşle tamamladı",
-   "ozet": "Borsa İstanbul'da BIST 100 endeksi, günü yüzde 0,25 değer kaybederek 10.665,30 puandan tamamladı.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-dususle-tamamladi/4152134",
-   "zaman": "2026-12-08T18:22:51+03:00",
-   "kelimeler": [
-    "borsa",
-    "dusus",
-    "gunu",
-    "tamam"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "e9cf3baf7259"
-  },
-  "7410f4b1451a": {
-   "id": "7410f4b1451a",
-   "kaynak": "Sözcü",
-   "baslik": "Bitlis'te can pazarı: Yolcu otobüsü şarampole yuvarlandı; 2 ölü, 15 yaralı var",
-   "ozet": "",
-   "link": "https://www.sozcu.com.tr/bitlis-yolcu-otobusu-devrildi-p387899",
-   "zaman": "2026-12-08T18:30:10+03:00",
-   "kelimeler": [
-    "15",
-    "bitli",
-    "can",
-    "olu",
-    "otobu",
-    "pazar",
-    "saram",
-    "te",
-    "yaral",
-    "yolcu",
-    "yuvar"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "Hürriyet",
-    "TRT Haber"
-   ]
-  },
-  "3fbfd9e36bac": {
-   "id": "3fbfd9e36bac",
-   "kaynak": "Hürriyet",
-   "baslik": "Özel halk otobüsünün çarptığı kadın hayatını kaybetti",
-   "ozet": "MANİSA'nın Şehzadeler ilçesinde yolun karşısına geçmeye çalışırken özel halk otobüsünün çarptığı Mahmure Pırtı (86), kaldırıldığı hastanede hayatını kaybetti.",
-   "link": "https://www.hurriyet.com.tr/gundem/ozel-halk-otobusunun-carptigi-kadin-hayatini-kaybetti-43406864",
-   "zaman": "2026-12-08T18:24:27+03:00",
-   "kelimeler": [
-    "carpt",
-    "halk",
-    "hayat",
-    "kadin",
-    "kaybe",
-    "otobu",
-    "ozel"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "a5edcc97e250": {
    "id": "a5edcc97e250",
    "kaynak": "Hürriyet",
@@ -35101,7 +35038,10 @@
     "tamam"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "AA"
+   ]
   },
   "08e955f5ffca": {
    "id": "08e955f5ffca",
@@ -35568,9 +35508,115 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "8cd0377cdedf": {
+   "id": "8cd0377cdedf",
+   "kaynak": "TRT Haber",
+   "baslik": "Rusya, Ukrayna'da belediye otobüsünü İHA ile vurdu: 20 ölü",
+   "ozet": "Ukrayna'nın Zaporijya Bölgesi Askeri İdaresi Başkanı Mihail Semikin, Rus ordusunun Zaporijya kentinde bir toplu taşıma aracına insansız hava aracıyla İHA düzenlediği saldırıda 20 kişinin yaşamını yitirdiğini, 16 kişinin yaralandığını bildirdi.",
+   "link": "https://www.trthaber.com/haber/dunya/rusya-ukraynada-belediye-otobusunu-iha-ile-vurdu-20-olu-966269.html",
+   "zaman": "2026-12-11T18:15:00+03:00",
+   "kelimeler": [
+    "20",
+    "beled",
+    "iha",
+    "olu",
+    "otobu",
+    "rusya",
+    "ukray",
+    "vurdu"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "f398b883b8d1": {
+   "id": "f398b883b8d1",
+   "kaynak": "TRT Haber",
+   "baslik": "Cumhurbaşkanı Erdoğan, Somali Federal Parlamentosu Halk Meclisi Başkanı ile görüştü",
+   "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, Somali Federal Parlamentosu Halk Meclisi Başkanı Abdülkadir Muhammed Nur'u İstanbul'da kabul etti.",
+   "link": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-somali-federal-parlamentosu-halk-meclisi-baskani-ile-gorustu-966270.html",
+   "zaman": "2026-12-11T18:18:00+03:00",
+   "kelimeler": [
+    "baska",
+    "cumhu",
+    "erdog",
+    "feder",
+    "gorus",
+    "halk",
+    "mecli",
+    "parla",
+    "somal"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "7dbc0eb56f2f": {
+   "id": "7dbc0eb56f2f",
+   "kaynak": "Hürriyet",
+   "baslik": "Çiftçilerin hesabına 922 milyon lira destek ödemesi yatırıldı",
+   "ozet": "Tarım ve Orman Bakanı İbrahim Yumaklı, 922 milyon lira tarımsal destek ödemesinin üreticilerin hesaplarına aktarıldığını açıkladı.",
+   "link": "https://www.hurriyet.com.tr/gundem/ciftcilerin-hesabina-922-milyon-lira-destek-odemesi-yatirildi-43410873",
+   "zaman": "2026-12-11T18:22:19+03:00",
+   "kelimeler": [
+    "922",
+    "ciftc",
+    "deste",
+    "hesab",
+    "lira",
+    "milyo",
+    "odeme",
+    "yatir"
+   ],
+   "durum": "yeni",
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "AA"
+   ]
+  },
+  "e7efc80ba8e4": {
+   "id": "e7efc80ba8e4",
+   "kaynak": "AA",
+   "baslik": "Bakan Yumaklı, 922 milyon lira tarımsal destek ödemesinin bugün yapılacağını bildirdi",
+   "ozet": "Tarım ve Orman Bakanı Yumaklı, 922 milyon liralık tarımsal destek ödemesinin bugün yapılacağını belirtti.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/bakan-yumakli-922-milyon-lira-tarimsal-destek-odemesinin-bugun-yapilacagini-bildirdi/4156050",
+   "zaman": "2026-12-11T18:23:21+03:00",
+   "kelimeler": [
+    "922",
+    "bakan",
+    "bildi",
+    "bugun",
+    "deste",
+    "lira",
+    "milyo",
+    "odeme",
+    "tarim",
+    "yapil",
+    "yumak"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "7dbc0eb56f2f"
+  },
+  "213c200e3da4": {
+   "id": "213c200e3da4",
+   "kaynak": "AA",
+   "baslik": "Borsa günü düşüşle tamamladı",
+   "ozet": "Borsa İstanbul'da BIST 100 endeksi, günü yüzde 0,59 değer kaybederek 10.775,95 puandan tamamladı.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-dususle-tamamladi/4156052",
+   "zaman": "2026-12-11T18:26:22+03:00",
+   "kelimeler": [
+    "borsa",
+    "dusus",
+    "gunu",
+    "tamam"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "9bd5ec63a70d"
   }
  },
  "kayit": [
+  "11.12 18:31:20  3 yeni haber",
   "11.12 18:20:13  2 yeni haber",
   "11.12 18:01:23  1 yeni haber",
   "11.12 17:46:07  3 yeni haber",
@@ -35769,8 +35815,7 @@
   "09.12 16:31:15  10 yeni haber",
   "09.12 16:16:05  3 yeni haber",
   "09.12 16:01:31  6 yeni haber",
-  "09.12 15:46:04  5 yeni haber",
-  "09.12 15:31:14  4 yeni haber"
+  "09.12 15:46:04  5 yeni haber"
  ],
  "otomatik": false
 }
