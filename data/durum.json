@@ -58,28 +58,6 @@
    "slayt": 4,
    "kanca": "ROTA OKAN BURUK'U İTTİ"
   },
-  "8103d5ade453": {
-   "id": "8103d5ade453",
-   "kaynak": "AA",
-   "baslik": "Katar, LNG tankerine yönelik saldırı ile ilgili BM’ye mektup gönderdi",
-   "ozet": "Katar, İran’ın \"Umm Salal\" adlı sıvılaştırılmış doğal gaz (LNG) tankerine yönelik saldırısı nedeniyle Birleşmiş Milletler (BM) Genel Sekreteri ve BM Güvenlik Konseyi (BMGK) Başkanına iki ayrı mektup iletti.",
-   "link": "https://www.aa.com.tr/tr/dunya/-katar-lng-tankerine-yonelik-saldiri-ile-ilgili-bm-ye-mektup-gonderdi/4152503",
-   "zaman": "2026-12-09T00:35:12+03:00",
-   "kelimeler": [
-    "bm",
-    "gonde",
-    "ilgil",
-    "katar",
-    "lng",
-    "mektu",
-    "saldi",
-    "tanke",
-    "ye",
-    "yonel"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "0179a1a82efd": {
    "id": "0179a1a82efd",
    "kaynak": "AA",
@@ -35390,7 +35368,10 @@
     "ye"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "Hürriyet"
+   ]
   },
   "f293126bae69": {
    "id": "f293126bae69",
@@ -35430,6 +35411,25 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "3e5ed0844a0c": {
+   "id": "3e5ed0844a0c",
+   "kaynak": "Hürriyet",
+   "baslik": "Türkiye'den Somali'ye taziye mesajı",
+   "ozet": "Dışişleri Bakanlığı, Somali Ulusal Ordusu’na ait bir helikopterin düşmesi sonucu hayatını kaybedenler için taziye mesajı yayımladı.",
+   "link": "https://www.hurriyet.com.tr/gundem/turkiyeden-somaliye-taziye-mesaji-43411104",
+   "zaman": "2026-12-12T00:31:11+03:00",
+   "kelimeler": [
+    "den",
+    "mesaj",
+    "somal",
+    "taziy",
+    "turki",
+    "ye"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "16ecd1c21a94"
   }
  },
  "kayit": [
