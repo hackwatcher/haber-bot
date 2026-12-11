@@ -63,27 +63,6 @@
    "durum": "yeni",
    "oncelikli": false
   },
-  "8862e149eb9d": {
-   "id": "8862e149eb9d",
-   "kaynak": "AA",
-   "baslik": "Başkentin simgelerinden Kuğulu Park'taki havuzun yüzeyi buz tuttu",
-   "ozet": "Başkentin simge noktalarından Kuğulu Park'ta bulunan havuzun yüzeyi dondu.",
-   "link": "https://www.aa.com.tr/tr/gundem/baskentin-simgelerinden-kugulu-parktaki-havuzun-yuzeyi-buz-tuttu/4151240",
-   "zaman": "2026-12-08T04:02:18+03:00",
-   "kelimeler": [
-    "baske",
-    "buz",
-    "havuz",
-    "kugul",
-    "park",
-    "simge",
-    "taki",
-    "tuttu",
-    "yuzey"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "f9f08b5e9041": {
    "id": "f9f08b5e9041",
    "kaynak": "NTV",
@@ -36114,7 +36093,10 @@
     "temsi"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "Sözcü"
+   ]
   },
   "ffb3b8186ecf": {
    "id": "ffb3b8186ecf",
@@ -36180,6 +36162,27 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "e93baf85ba6f": {
+   "id": "e93baf85ba6f",
+   "kaynak": "Sözcü",
+   "baslik": "ABD Temsilciler Meclisi'nden Trump kızdıracak İran kararı",
+   "ozet": "",
+   "link": "https://www.sozcu.com.tr/temsilciler-meclisinden-trump-kizdiracak-iran-karari-p388612",
+   "zaman": "2026-12-11T04:11:05+03:00",
+   "kelimeler": [
+    "abd",
+    "iran",
+    "karar",
+    "kizdi",
+    "mecli",
+    "nden",
+    "temsi",
+    "trump"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "573b5ba91c1d"
   }
  },
  "kayit": [
