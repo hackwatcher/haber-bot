@@ -1,91 +1,5 @@
 {
  "haberler": {
-  "691e491c312e": {
-   "id": "691e491c312e",
-   "kaynak": "TRT Haber",
-   "baslik": "Erzurum'daki iki üniversitede uzaktan eğitim kararı",
-   "ozet": "Atatürk Üniversitesi ve Erzurum Teknik Üniversitesinde kar yağışı, soğuk hava, don ve buzlanma riski nedeniyle eğitim çevrim içi yapılacak.",
-   "link": "https://www.trthaber.com/haber/turkiye/erzurumdaki-iki-universitede-uzaktan-egitim-karari-965760.html",
-   "zaman": "2026-12-08T06:32:00+03:00",
-   "kelimeler": [
-    "daki",
-    "egiti",
-    "erzur",
-    "iki",
-    "karar",
-    "unive",
-    "uzakt"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "98da68d4aa24": {
-   "id": "98da68d4aa24",
-   "kaynak": "TRT Haber",
-   "baslik": "OpenAI, Nvidia ve Microsoft'tan yapay zeka ajanlarının birlikte çalışabilirliği için işbirliği",
-   "ozet": "OpenAI, Nvidia, Microsoft ve Notion, kullanıcıların bilgi ve bağlamlarını farklı yapay zeka ajanları arasında paylaşabilmesini sağlayacak standartların geliştirilmesi için işbirliği yapma taahhüdünde bulundu.",
-   "link": "https://www.trthaber.com/haber/dunya/openai-nvidia-ve-microsofttan-yapay-zeka-ajanlarinin-birlikte-calisabilirligi-icin-isbirligi-965761.html",
-   "zaman": "2026-12-08T06:36:00+03:00",
-   "kelimeler": [
-    "ajanl",
-    "birli",
-    "calis",
-    "isbir",
-    "micro",
-    "nvidi",
-    "opena",
-    "tan",
-    "yapay",
-    "zeka"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "d6c66687cac1"
-  },
-  "ee0fe0039302": {
-   "id": "ee0fe0039302",
-   "kaynak": "TRT Haber",
-   "baslik": "Brezilya Amazonlarında kasıtlı yangınlar yasa dışı arazi işgalini artırıyor",
-   "ozet": "Brezilya'daki Amazon yağmur ormanlarında kasıtlı çıkarılan yangınların, kamu arazilerinin yasa dışı yollarla ele geçirilmesinde kullanıldığı bildirildi.",
-   "link": "https://www.trthaber.com/haber/dunya/brezilya-amazonlarinda-kasitli-yanginlar-yasa-disi-arazi-isgalini-artiriyor-965762.html",
-   "zaman": "2026-12-08T06:41:00+03:00",
-   "kelimeler": [
-    "amazo",
-    "arazi",
-    "artir",
-    "brezi",
-    "disi",
-    "isgal",
-    "kasit",
-    "yangi",
-    "yasa"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "3c5ee54c7bf2"
-  },
-  "91289984a2f4": {
-   "id": "91289984a2f4",
-   "kaynak": "TRT Haber",
-   "baslik": "İngiltere ve Ukrayna, barış müzakerelerine ciddiyetle katılması için Rusya'ya çağrı yaptı",
-   "ozet": "İngiltere Başbakanı Andy Burnham ile Ukrayna Devlet Başkanı Volodimir Zelenskiy, Rusya'ya barış müzakerelerine ciddi şekilde katılma çağrısında bulunarak, Ukrayna'da sağlanacak barışın somut ve açık güvenlik garantileriyle desteklenmesi gerektiğini vurguladı.",
-   "link": "https://www.trthaber.com/haber/dunya/ingiltere-ve-ukrayna-baris-muzakerelerine-ciddiyetle-katilmasi-icin-rusyaya-cagri-yapti-965763.html",
-   "zaman": "2026-12-08T06:43:00+03:00",
-   "kelimeler": [
-    "baris",
-    "cagri",
-    "ciddi",
-    "ingil",
-    "katil",
-    "muzak",
-    "rusya",
-    "ukray",
-    "ya",
-    "yapti"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "89e4dfd05c2f": {
    "id": "89e4dfd05c2f",
    "kaynak": "TRT Haber",
@@ -35238,7 +35152,10 @@
     "zeka"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "5ec8957a2827": {
    "id": "5ec8957a2827",
@@ -36182,9 +36099,138 @@
    ],
    "durum": "yeni",
    "oncelikli": true
+  },
+  "cf06d201d4e9": {
+   "id": "cf06d201d4e9",
+   "kaynak": "TRT Haber",
+   "baslik": "Getty Images'in İngiltere'de yapay zeka şirketine karşı telif davasında temyiz başvurusu reddedildi",
+   "ozet": "İngiltere'de Temyiz Mahkemesi, Getty Images'in yapay zeka şirketi Stability AI'ın Stable Diffusion görsel oluşturucusuna ilişkin telif hakkı davasında temyiz başvurusunu reddetti.",
+   "link": "https://www.trthaber.com/haber/dunya/getty-imagesin-ingilterede-yapay-zeka-sirketine-karsi-telif-davasinda-temyiz-basvurusu-reddedildi-966163.html",
+   "zaman": "2026-12-11T06:23:00+03:00",
+   "kelimeler": [
+    "basvu",
+    "davas",
+    "getty",
+    "image",
+    "in",
+    "ingil",
+    "karsi",
+    "redde",
+    "sirke",
+    "telif",
+    "temyi",
+    "yapay",
+    "zeka"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "43f9d284e55c"
+  },
+  "4279a5f36598": {
+   "id": "4279a5f36598",
+   "kaynak": "TRT Haber",
+   "baslik": "Prenses Diana'nın 5,8 milyon dolarlık intikam elbisesinin alıcısı açıklandı",
+   "ozet": "Şili'nin başkenti Santiago'da bulunan Museo de la Moda Moda Müzesi, Galler Prensesi Diana'nın otuz yıl önce giydiği \"intikam elbisesinin\" alıcısı olarak açıklandı.",
+   "link": "https://www.trthaber.com/haber/dunya/prenses-diananin-58-milyon-dolarlik-intikam-elbisesinin-alicisi-aciklandi-966164.html",
+   "zaman": "2026-12-11T06:27:00+03:00",
+   "kelimeler": [
+    "acikl",
+    "alici",
+    "diana",
+    "dolar",
+    "elbis",
+    "intik",
+    "milyo",
+    "nin",
+    "prens"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "0dbac1ab948c": {
+   "id": "0dbac1ab948c",
+   "kaynak": "TRT Haber",
+   "baslik": "FBI, Trump'ı fahri özel ajan ilan etti",
+   "ozet": "FBI merkezinde düzenlenen törende yeni mezun ajanlara hitap eden Federal Soruşturma Bürosu FBI Direktörü Kash Patel, ABD Başkanı Donald Trump'ı sahneye davet ederek, \"ABD'nin 45'inci ve 47'nci başkanının mezuniyet için gerekli tüm eğitim koşullarını yerine getirdiğini onaylamak…",
+   "link": "https://www.trthaber.com/haber/dunya/fbi-trumpi-fahri-ozel-ajan-ilan-etti-966165.html",
+   "zaman": "2026-12-11T06:30:00+03:00",
+   "kelimeler": [
+    "ajan",
+    "etti",
+    "fahri",
+    "fbi",
+    "ilan",
+    "ozel",
+    "trump"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "cfab5eac4bb4": {
+   "id": "cfab5eac4bb4",
+   "kaynak": "Sözcü",
+   "baslik": "Ankara'da bazı kamu çalışanlarına cuma günü idari izin",
+   "ozet": "",
+   "link": "https://www.sozcu.com.tr/ankarada-bazi-kamu-calisanlarina-cuma-gunu-idari-izin-p388619",
+   "zaman": "2026-12-11T06:33:00+03:00",
+   "kelimeler": [
+    "ankar",
+    "bazi",
+    "calis",
+    "cuma",
+    "gunu",
+    "idari",
+    "izin",
+    "kamu"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "d31c2ec988f4": {
+   "id": "d31c2ec988f4",
+   "kaynak": "TRT Haber",
+   "baslik": "Kanada, ticaret ve diplomasi alanında istihbarat toplamak için dış istihbarat servisi kuracak",
+   "ozet": "Kanada Başbakanı Mark Carney, perşembe günü yaptığı açıklamada ülkesinin ticaret, diplomasi ve küresel siyaset konularında yurt dışında istihbarat toplamak amacıyla bir dış istihbarat servisi kuracağını duyurdu.",
+   "link": "https://www.trthaber.com/haber/dunya/kanada-ticaret-ve-diplomasi-alaninda-istihbarat-toplamak-icin-dis-istihbarat-servisi-kuracak-966166.html",
+   "zaman": "2026-12-11T06:36:00+03:00",
+   "kelimeler": [
+    "alani",
+    "diplo",
+    "dis",
+    "istih",
+    "kanad",
+    "kurac",
+    "servi",
+    "ticar",
+    "topla"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "646a8258fb2e": {
+   "id": "646a8258fb2e",
+   "kaynak": "TRT Haber",
+   "baslik": "İngiltere ilk kez bir ülkenin tüm vatandaşlarına ziyaret yasağı getirdi",
+   "ozet": "İngiltere, Eritre vatandaşlarına yönelik ziyaretçi vizelerini askıya alarak ilk kez bir ülkenin tüm vatandaşlarının ülkeye girişini engelledi.",
+   "link": "https://www.trthaber.com/haber/dunya/ingiltere-ilk-kez-bir-ulkenin-tum-vatandaslarina-ziyaret-yasagi-getirdi-966167.html",
+   "zaman": "2026-12-11T06:37:00+03:00",
+   "kelimeler": [
+    "getir",
+    "ilk",
+    "ingil",
+    "kez",
+    "tum",
+    "ulken",
+    "vatan",
+    "yasag",
+    "ziyar"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "11.12 06:46:00  5 yeni haber",
   "11.12 06:31:20  1 yeni haber",
   "11.12 06:15:58  1 yeni haber",
   "11.12 05:16:11  1 yeni haber",
@@ -36383,8 +36429,7 @@
   "09.12 02:31:17  5 yeni haber",
   "09.12 02:16:22  1 yeni haber",
   "09.12 01:46:16  2 yeni haber",
-  "09.12 01:33:31  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): AA · Galatasaray, AEK ile berabere kaldı",
-  "09.12 01:16:05  3 yeni haber"
+  "09.12 01:33:31  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): AA · Galatasaray, AEK ile berabere kaldı"
  ],
  "otomatik": false
 }
