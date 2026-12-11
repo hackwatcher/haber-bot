@@ -1,29 +1,5 @@
 {
  "haberler": {
-  "fe84a638f8c1": {
-   "id": "fe84a638f8c1",
-   "kaynak": "AA",
-   "baslik": "ABD'deki Yahudi ve Rum lobisinden, Türkiye'nin F-35 almasını engellemek için ortak girişim",
-   "ozet": "Amerikan Yahudi Komitesi (AJC) ve Helen-Amerikan Liderlik Konseyinin (HALC), Türkiye'nin ABD'den F-35 savaş uçağı satın almasını engellemek için ABD Dışişleri ve Savunma bakanlıklarına mektup yazdığı belirtildi.",
-   "link": "https://www.aa.com.tr/tr/gundem/abddeki-yahudi-ve-rum-lobisinden-turkiyenin-f-35-almasini-engellemek-icin-ortak-girisim/4152052",
-   "zaman": "2026-12-08T17:45:21+03:00",
-   "kelimeler": [
-    "35",
-    "abd",
-    "almas",
-    "deki",
-    "engel",
-    "giris",
-    "lobis",
-    "nin",
-    "ortak",
-    "rum",
-    "turki",
-    "yahud"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "defa299bfd86": {
    "id": "defa299bfd86",
    "kaynak": "AA",
@@ -35186,7 +35162,10 @@
     "zeka"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "43d8ec871ee9": {
    "id": "43d8ec871ee9",
@@ -35562,9 +35541,104 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "ffca6f472538"
+  },
+  "6755d01417e0": {
+   "id": "6755d01417e0",
+   "kaynak": "TRT Haber",
+   "baslik": "Anthropic, yapay zeka riskini düşük tutmasına rağmen ağustostan bu yana arttığını açıkladı",
+   "ozet": "ABD'li yapay zeka şirketi Anthropic, yapay zeka uyumsuzluğundan kaynaklanan felaket riskinin halen \"düşük\" seviyede olduğunu ancak ağustostan bu yana arttığını bildirdi.",
+   "link": "https://www.trthaber.com/haber/dunya/anthropic-yapay-zeka-riskini-dusuk-tutmasina-ragmen-agustostan-bu-yana-arttigini-acikladi-966267.html",
+   "zaman": "2026-12-11T17:28:00+03:00",
+   "kelimeler": [
+    "agust",
+    "anthr",
+    "artti",
+    "dusuk",
+    "ragme",
+    "riski",
+    "tutma",
+    "yana",
+    "yapay",
+    "zeka"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "ffda2a1a5f11"
+  },
+  "8c808a113ee1": {
+   "id": "8c808a113ee1",
+   "kaynak": "AA",
+   "baslik": "DTÖ: Küresel mal ticareti yılın son çeyreği boyunca dayanıklılığını koruyacak",
+   "ozet": "Dünya Ticaret Örgütü (DTÖ), küresel mal ticaretinin yılın dördüncü çeyreği boyunca dayanıklılığını korumasını beklediğini ve yapay zekayla bağlantılı yatırımların ticareti desteklediğini bildirdi.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/dto-kuresel-mal-ticareti-yilin-son-ceyregi-boyunca-dayanikliligini-koruyacak/4155992",
+   "zaman": "2026-12-11T17:33:55+03:00",
+   "kelimeler": [
+    "boyun",
+    "ceyre",
+    "dayan",
+    "dto",
+    "koruy",
+    "kures",
+    "mal",
+    "ticar",
+    "yilin"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "6c1c9bbb5589": {
+   "id": "6c1c9bbb5589",
+   "kaynak": "Sözcü",
+   "baslik": "Mevlüt İmamoğlu'na tutuklama talebi",
+   "ozet": "",
+   "link": "https://www.sozcu.com.tr/mevlut-imamoglu-ruhsata-aykirilik-sorusturmasinda-adliyeye-sevk-edildi-p388806",
+   "zaman": "2026-12-11T17:34:45+03:00",
+   "kelimeler": [
+    "imamo",
+    "mevlu",
+    "na",
+    "taleb",
+    "tutuk"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "90d2ae8ab5a6": {
+   "id": "90d2ae8ab5a6",
+   "kaynak": "XHABER",
+   "baslik": "İzlerken utandık! Birlikte kaçtığı 19 yaşındaki erkek tarafından terk edilen evli ve 4 çocuklu kadın: \"Bir buçuk yıl önce bir adamı öldürüp...",
+   "ozet": "Birlikte kaçtığı 19 yaşındaki erkek tarafından terk edilen evli ve 4 çocuklu kadın: \"Bir buçuk yıl önce bir adamı öldürüp gömdüğünü anlatayım mı Enes? Ayrıca Enes'ten hamile olabilirim ben şu an.\"",
+   "link": "https://t.me/sahinozkan000/31233",
+   "zaman": "2026-12-11T17:40:15+03:00",
+   "tg_kanal": "sahinozkan000",
+   "tg_metin": "İzlerken utandık! Birlikte kaçtığı 19 yaşındaki erkek tarafından terk edilen evli ve 4 çocuklu kadın: \"Bir buçuk yıl önce bir adamı öldürüp gömdüğünü anlatayım mı Enes? Ayrıca Enes'ten hamile olabilirim ben şu an.\"",
+   "tg_foto_url": "https://cdn4.telesco.pe/file/DZMUJO9y1Tp-lJyHfGmen7Cc9TvzoRaW31wXvei4qBP1OPOW8e1ZWg8LEP4Ik89wAeXpInF_gYQKQXhbOpVAyVJxaASL48edk9a8qLrdIUVHPBeopYgfnjCKxTmND64kbnumxz_z1xBDvr9CB35KdyhDfkajjwb_Q0vlEFzPeoY4wqp0pniA7YoMgJZ1aBs3FEx8INH3rvlO_VanIO3Hmwi840_Do6u8VfHWdSoo22V9tibc1og1KxzKAcRJ9DPM97KHA8A_rirqS90Ccj1dt-qRiP60-q4ItlXsHb6giv0DMEMkUvOt0TMqqzstiCgG3Af4cfHw0Ffe_SmzUrM07w",
+   "tg_video_url": "https://cdn4.telesco.pe/file/0d936e0991.mp4?token=E0zaLTbSzsPzVBW8NcoqaUFprhcHwVSCm43OaH_8Ilt97ZS_L0v0QMbSOp1VD1UqWunt6uqB798ATRoCSwM_OEBaczOXNt6B1lKge_dhq5WcBr8mEzat8PzOc45F2NmDu7JlHnjaDuf3C4kDRBXBV12fGde0CaumYLY297qolGr3N-7AiW4ttX-7ha_6BIKT0GtVaUI4VpNbqLZ2LBwyXV7rLXOSycLU4QEGPy3xL8VDNDpqCM0OK2hCGRDNLvK-J5UBfUcJAPwpkNTQe4n77riSct4-pC33UHDG9pGblkZ2BqAhWXwtVBJjtoG2AI6aOjTABmQmFgNz8kWOHDgAtkAorECEIVOTXXCxRj0qB577JgBoEDu4SH5U28OL-mXzJ4et1RhSqloYRkARWRaD1TiK773ky8HIidMOBClZpXsDGOmMYTRmaXgVw-ILq5zB6aHaiJ-YxTbJNXAgMIEreaoMNVK63are4WTBB1Lma3tu2SRUrV8jYZopTuAXpR3IQLFJfQ29JUIavlLs-3SQekGDeOKOwRwRe2Pqa8y5PXVNRdfFVMRbjLXpIO9D2apt0YUQZoTrVgedoz210xb9XQe2j4Rb_NQ8qTU1pyYX8-w4GY4W1Vz-gzreKr2qZbmxpPfVC2WvbTOh-8Uv5RKZsSAJ1rnud1qvDw5LNK-lkSQ",
+   "kelimeler": [
+    "19",
+    "adami",
+    "birli",
+    "bucuk",
+    "cocuk",
+    "edile",
+    "erkek",
+    "evli",
+    "izler",
+    "kacti",
+    "kadin",
+    "oldur",
+    "taraf",
+    "terk",
+    "utand",
+    "yasin",
+    "yil"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "11.12 17:46:07  3 yeni haber",
   "11.12 17:33:36  3 yeni haber",
   "11.12 17:18:31  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): AA · TPAO, yurt dışında deneyim kazanan uzmanların birikimini projelerine t",
   "11.12 17:16:17  1 yeni haber",
@@ -35763,8 +35837,7 @@
   "09.12 15:46:04  5 yeni haber",
   "09.12 15:31:14  4 yeni haber",
   "09.12 15:18:30  Paylaşıldı (otomatik, 4 slaytlık karusel + Reels + Facebook_reels): AA · DMM \"depremzedelerin mülklerinin ellerinden alındığı\" iddialarını yala",
-  "09.12 15:15:58  11 yeni haber",
-  "09.12 15:01:41  6 yeni haber"
+  "09.12 15:15:58  11 yeni haber"
  ],
  "otomatik": false
 }
