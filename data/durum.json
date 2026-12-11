@@ -1,48 +1,5 @@
 {
  "haberler": {
-  "f0e04d8e8816": {
-   "id": "f0e04d8e8816",
-   "kaynak": "Hürriyet",
-   "baslik": "Adana'da oyun oynamak için evlerinden ayrılan 3 çocuk aranıyor",
-   "ozet": "Adana'nın merkez Yüreğir ilçesinde oyun oynamak için evlerinden çıktıkları belirtilen 3 çocuktan 2 gündür haber alınamıyor.",
-   "link": "https://www.hurriyet.com.tr/gundem/adanada-oyun-oynamak-icin-evlerinden-ayrilan-3-cocuk-araniyor-43407001",
-   "zaman": "2026-12-08T21:22:34+03:00",
-   "kelimeler": [
-    "adana",
-    "arani",
-    "ayril",
-    "cocuk",
-    "evler",
-    "oynam",
-    "oyun"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "c90345b08c48": {
-   "id": "c90345b08c48",
-   "kaynak": "AA",
-   "baslik": "BM'den Gazze'de selden etkilenen yerlerdeki koşulların daha da kötüleştiği uyarısı",
-   "ozet": "BM, Gazze'de yağmurlarla oluşan selden etkilenen, yerinden edilmiş kişilerin bulunduğu yerlerdeki koşulların daha da kötüleştiği uyarısında bulunarak İsrail'e Gazze'ye acil insani yardım malzemelerinin girişini kolaylaştırması çağrısını tekrarladı.",
-   "link": "https://www.aa.com.tr/tr/dunya/bmden-gazzede-selden-etkilenen-yerlerdeki-kosullarin-daha-da-kotulestigi-uyarisi-/4152313",
-   "zaman": "2026-12-08T21:22:57+03:00",
-   "kelimeler": [
-    "bm",
-    "den",
-    "etkil",
-    "gazze",
-    "kosul",
-    "kotul",
-    "selde",
-    "uyari",
-    "yerle"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "TRT Haber"
-   ]
-  },
   "b680d62927a7": {
    "id": "b680d62927a7",
    "kaynak": "NTV",
@@ -35119,7 +35076,10 @@
     "tutuk"
    ],
    "durum": "yeni",
-   "oncelikli": true
+   "oncelikli": true,
+   "diger_kaynaklar": [
+    "Hürriyet"
+   ]
   },
   "08d9546d5317": {
    "id": "08d9546d5317",
@@ -35493,9 +35453,47 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "16ad9259e2ee"
+  },
+  "6e3b6f043529": {
+   "id": "6e3b6f043529",
+   "kaynak": "Hürriyet",
+   "baslik": "Maden ocağında 3 işçinin ölümüyle ilgili bir tutuklama daha",
+   "ozet": "Bartın'ın Amasra ilçesindeki özel maden ocağında 3 işçinin hayatını kaybettiği, 13 işçinin de yaralandığı parlamaya ilişkin gözaltına alınan şirketin İş Sağlığı ve Güvenliği Müdürü de tutuklandı. Soruşturma kapsamında tutuklananların sayısı 5'e yükseldi.",
+   "link": "https://www.hurriyet.com.tr/gundem/maden-ocaginda-3-iscinin-olumuyle-ilgili-bir-tutuklama-daha-43410985",
+   "zaman": "2026-12-11T21:10:38+03:00",
+   "kelimeler": [
+    "ilgil",
+    "iscin",
+    "maden",
+    "ocagi",
+    "olumu",
+    "tutuk"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "5bb3af0a4fcd"
+  },
+  "fb0f06ca0f46": {
+   "id": "fb0f06ca0f46",
+   "kaynak": "AA",
+   "baslik": "Beşiktaş, Dubai Basketbol'a 103-82 mağlup oldu",
+   "ozet": "Basketbol Avrupa Ligi'nin (EuroLeague) 16. haftasında Beşiktaş, deplasmanda Birleşik Arap Emirlikleri temsilcisi Dubai Basketbol'a 103-82 mağlup oldu.",
+   "link": "https://www.aa.com.tr/tr/spor/besiktas-dubai-basketbola-103-82-maglup-oldu/4156201",
+   "zaman": "2026-12-11T21:24:25+03:00",
+   "kelimeler": [
+    "103",
+    "82",
+    "baske",
+    "besik",
+    "dubai",
+    "maglu"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "11.12 21:31:15  1 yeni haber",
   "11.12 21:16:02  3 yeni haber",
   "11.12 21:01:30  3 yeni haber",
   "11.12 20:46:13  3 yeni haber",
@@ -35694,8 +35692,7 @@
   "09.12 19:16:04  1 yeni haber",
   "09.12 19:03:11  1 yeni haber",
   "09.12 18:46:04  2 yeni haber",
-  "09.12 18:31:09  4 yeni haber",
-  "09.12 18:16:01  2 yeni haber"
+  "09.12 18:31:09  4 yeni haber"
  ],
  "otomatik": false
 }
