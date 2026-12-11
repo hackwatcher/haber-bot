@@ -1,74 +1,5 @@
 {
  "haberler": {
-  "77a875ba08f4": {
-   "id": "77a875ba08f4",
-   "kaynak": "AA",
-   "baslik": "BUDO'nun 8 seferi olumsuz hava koşulları nedeniyle yapılamayacak",
-   "ozet": "Bursa Deniz Otobüslerinin (BUDO) yarınki 8 seferi olumsuz hava şartları nedeniyle iptal edildi.",
-   "link": "https://www.aa.com.tr/tr/gundem/budonun-8-seferi-olumsuz-hava-kosullari-nedeniyle-yapilamayacak/4152415",
-   "zaman": "2026-12-08T23:16:33+03:00",
-   "kelimeler": [
-    "budo",
-    "hava",
-    "kosul",
-    "neden",
-    "nun",
-    "olums",
-    "sefer",
-    "yapil"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "TRT Haber"
-   ]
-  },
-  "eaa60499b0a6": {
-   "id": "eaa60499b0a6",
-   "kaynak": "AA",
-   "baslik": "Volkswagen'den 7 bin 500 pozisyonu azaltma ve gelir tahmini revizyonu",
-   "ozet": "Volkswagen Group, çoğu Almanya'daki dolaylı birimlerde olmak üzere, yaklaşık 7 bin 500 pozisyonu azaltmayı planladığını ve 2026 yılı satış geliri beklentisini yaklaşık 315 milyar avrodan 310 milyar avro seviyesine indirdiğini duyurdu.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/volkswagenden-7-bin-500-pozisyonu-azaltma-ve-gelir-tahmini-revizyonu/4152423",
-   "zaman": "2026-12-08T23:25:28+03:00",
-   "kelimeler": [
-    "500",
-    "azalt",
-    "bin",
-    "den",
-    "gelir",
-    "pozis",
-    "reviz",
-    "tahmi",
-    "volks"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "9f56bd066bd0": {
-   "id": "9f56bd066bd0",
-   "kaynak": "TRT Haber",
-   "baslik": "Dışişleri'nden Husilerin Suudi Arabistana yönelik saldırılarına kınama",
-   "ozet": "Dışişleri Bakanlığı, Husilerin son dönemde Suudi Arabistan'ın çeşitli bölgelerine gerçekleştirdiği saldırıları en güçlü şekilde kınadı.",
-   "link": "https://www.trthaber.com/haber/gundem/disislerinden-husilerin-suudi-arabistana-yonelik-saldirilarina-kinama-965887.html",
-   "zaman": "2026-12-08T23:27:00+03:00",
-   "kelimeler": [
-    "arabi",
-    "disis",
-    "husil",
-    "kinam",
-    "nden",
-    "saldi",
-    "suudi",
-    "yonel"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "AA",
-    "NTV",
-    "Hürriyet"
-   ]
-  },
   "8e2d9ccfbc15": {
    "id": "8e2d9ccfbc15",
    "kaynak": "Hürriyet",
@@ -33465,7 +33396,10 @@
     "tutuk"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "XHABER"
+   ]
   },
   "90d2ae8ab5a6": {
    "id": "90d2ae8ab5a6",
@@ -35220,7 +35154,10 @@
     "yil"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "Hürriyet"
+   ]
   },
   "453ffe90aa4b": {
    "id": "453ffe90aa4b",
@@ -35314,9 +35251,187 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "722e1d739eac": {
+   "id": "722e1d739eac",
+   "kaynak": "AA",
+   "baslik": "Eisenkot hükümetinin ilk gününde İsrail ordusunun Gazze'ye saldırılarında 10 Filistinli hayatını kaybetti",
+   "ozet": "İsrail'de yeni hükümetin kurulduğu ilk günde Gazze Şeridi'ne düzenlenen saldırılarda 1'i kız çocuğu, 2'si yeni evli çift olmak üzere 10 kişinin hayatını kaybettiği, en az 13 kişinin yaralandığı belirtildi.",
+   "link": "https://www.aa.com.tr/tr/dunya/eisenkot-hukumetinin-ilk-gununde-israil-ordusunun-gazzeye-saldirilarinda-10-filistinli-hayatini-kaybetti/4156130",
+   "zaman": "2026-12-11T19:54:54+03:00",
+   "kelimeler": [
+    "10",
+    "eisen",
+    "filis",
+    "gazze",
+    "gunun",
+    "hayat",
+    "hukum",
+    "ilk",
+    "israi",
+    "kaybe",
+    "ordus",
+    "saldi",
+    "ye"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "ad88398eb353"
+  },
+  "c434a16ad59e": {
+   "id": "c434a16ad59e",
+   "kaynak": "Hürriyet",
+   "baslik": "Bakan Bolat: Bu yıl 32 ilimiz 1 milyar doların üzerinde ihracat yaptı",
+   "ozet": "Ticaret Bakanı Ömer Bolat, \"Bu yılın ilk 11 ay itibarıyla 53 ilimizin ihracatı artmıştır. 32 ilimiz 1 milyar doların üzerinde ihracat yapmıştır. 25 ilimizde de çift haneli ihracat artış rakamları elde edilmiştir\" dedi.",
+   "link": "https://www.hurriyet.com.tr/gundem/bakan-bolat-bu-yil-32-ilimiz-1-milyar-dolarin-uzerinde-ihracat-yapmistir-43411042",
+   "zaman": "2026-12-11T23:10:00+03:00",
+   "kelimeler": [
+    "32",
+    "bakan",
+    "bolat",
+    "dolar",
+    "ihrac",
+    "ilimi",
+    "milya",
+    "uzeri",
+    "yapti",
+    "yil"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "00c178094443"
+  },
+  "35fb681f8096": {
+   "id": "35fb681f8096",
+   "kaynak": "AA",
+   "baslik": "ABD'nin Milwaukee eyaletindeki bir İslami merkeze silahlı saldırı düzenlendi",
+   "ozet": "ABD'nin Milwaukee eyaletindeki bir İslami merkeze silahlı saldırı düzenlendiği ve saldırıda \"çok sayıda kişinin vurulduğu\" bildirildi.",
+   "link": "https://www.aa.com.tr/tr/dunya/abdnin-milwaukee-eyaletindeki-bir-islami-merkeze-silahli-saldiri-duzenlendi/4156290",
+   "zaman": "2026-12-11T23:16:57+03:00",
+   "kelimeler": [
+    "abd",
+    "duzen",
+    "eyale",
+    "islam",
+    "merke",
+    "milwa",
+    "nin",
+    "saldi",
+    "silah"
+   ],
+   "durum": "yeni",
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber",
+    "Sözcü"
+   ]
+  },
+  "7566fe0c7fd9": {
+   "id": "7566fe0c7fd9",
+   "kaynak": "TRT Haber",
+   "baslik": "ABD'de İslami merkeze silahlı saldırı",
+   "ozet": "ABD'nin Wisconsin eyaletine bağlı Milwaukee kentindeki Islamic Dawa Center'a silahlı saldırı düzenlendiği ve saldırıda \"çok sayıda kişinin vurulduğu\" bildirildi.",
+   "link": "https://www.trthaber.com/haber/dunya/abdde-islami-merkeze-silahli-saldiri-966291.html",
+   "zaman": "2026-12-11T23:17:00+03:00",
+   "kelimeler": [
+    "abd",
+    "islam",
+    "merke",
+    "saldi",
+    "silah"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "35fb681f8096"
+  },
+  "7ee18005c5e7": {
+   "id": "7ee18005c5e7",
+   "kaynak": "Hürriyet",
+   "baslik": "Bakan Ersoy: 2026'da 67 ilde 261 kazı alanında çalışmalar yürüttük",
+   "ozet": "Kültür ve Turizm Bakanı Mehmet Nuri Ersoy, \"2026'da 67 ilde 261 kazı alanında çalışmalar yürüttük. Yabancı heyetlerce yürütülen 29 kazımızı da 12 aylık kazı programına dahil ederek her birine Türk koordinatör kazı başkanı atadık.",
+   "link": "https://www.hurriyet.com.tr/gundem/bakan-ersoy-2026da-67-ilde-261-kazi-alaninda-calismalar-yuruttuk-43411045",
+   "zaman": "2026-12-11T23:17:00+03:00",
+   "kelimeler": [
+    "2026",
+    "261",
+    "67",
+    "alani",
+    "bakan",
+    "calis",
+    "ersoy",
+    "ilde",
+    "kazi",
+    "yurut"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "0c8f067f7d26": {
+   "id": "0c8f067f7d26",
+   "kaynak": "Sözcü",
+   "baslik": "ABD'de İslami merkeze silahlı saldırı",
+   "ozet": "",
+   "link": "https://www.sozcu.com.tr/abd-de-islami-merkeze-silahli-saldiri-p388882",
+   "zaman": "2026-12-11T23:24:13+03:00",
+   "kelimeler": [
+    "abd",
+    "islam",
+    "merke",
+    "saldi",
+    "silah"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "35fb681f8096"
+  },
+  "94c3872ac3ba": {
+   "id": "94c3872ac3ba",
+   "kaynak": "XHABER",
+   "baslik": "#SONDAKİKA | Ekrem İmamoğlu’nun kuzeni Mevlüt İmamoğlu tutuklandı.",
+   "ozet": "",
+   "link": "https://t.me/sahinozkan000/31234",
+   "zaman": "2026-12-11T23:25:10+03:00",
+   "tg_kanal": "sahinozkan000",
+   "tg_metin": "#SONDAKİKA | Ekrem İmamoğlu’nun kuzeni Mevlüt İmamoğlu tutuklandı.",
+   "tg_foto_url": "https://cdn4.telesco.pe/file/lnwzotNi9Wc70cjDCtjKkphUWDuTWc8sVGqpZCJEUIybEmBxqQeVpVsaVuGY0lkhHQjYDy5_JmIetkO0J5ANuUEEKz0loTGBehsDnBTMAgaWmHrEIU5MRkLxacxNj4VtSd8MkW_dxduoO3Uyd44UErbd4cLK6VbTxvpsvz4M426ZXLYAuwderbtIHX2bJLM461lbUQIRAkUuwmeKDf5bPi8eSv_Er6PMzMJvVKKDAfgA-Axma011LKV8xUj9WVOFE2UMDHWLzfWbnyo5GdrFoD51MIlMAIMOOu0wmr9P7kU2EmaGHXA9RxbwTRmfkbMPY354ma3NiZRo0WOVEw3j2w.jpg",
+   "tg_video_url": "",
+   "kelimeler": [
+    "ekrem",
+    "imamo",
+    "kuzen",
+    "mevlu",
+    "nun",
+    "sonda",
+    "tutuk"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "6c1c9bbb5589"
+  },
+  "9e86ae4bfcfa": {
+   "id": "9e86ae4bfcfa",
+   "kaynak": "NTV",
+   "baslik": "ABD'de İslami merkez silahlı saldırı. Çok sayıda kişinin vurulduğu bildirildi",
+   "ozet": "ABD'nin Milwaukee eyaletindeki bir İslami merkeze silahlı saldırı düzenlendiği ve saldırıda \"çok sayıda kişinin vurulduğu\" bildirildi.",
+   "link": "https://www.ntv.com.tr/turkiye/abdde-islami-merkez-silahli-saldiri-cok-sayida-kisinin-vuruldugu-bildirildi-1755076",
+   "zaman": "2026-12-11T23:28:54+03:00",
+   "kelimeler": [
+    "abd",
+    "bildi",
+    "islam",
+    "kisin",
+    "merke",
+    "saldi",
+    "sayid",
+    "silah",
+    "vurul"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "11.12 23:31:17  3 yeni haber",
   "11.12 23:16:00  1 yeni haber",
   "11.12 22:55:24  6 yeni haber",
   "11.12 22:31:20  3 yeni haber",
@@ -35515,8 +35630,7 @@
   "09.12 20:31:28  8 yeni haber",
   "09.12 20:16:26  1 yeni haber",
   "09.12 20:02:19  3 yeni haber",
-  "09.12 19:47:58  3 yeni haber",
-  "09.12 19:35:37  Paylaşıldı (otomatik, 4 slaytlık karusel + Reels + Facebook_reels): TRT Haber · Cumhurbaşkanı Erdoğan, Aleksandr Stoyanoglo'yu kutladı"
+  "09.12 19:47:58  3 yeni haber"
  ],
  "otomatik": false
 }
