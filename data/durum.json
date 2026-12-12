@@ -1,46 +1,5 @@
 {
  "haberler": {
-  "03e6e4fcba26": {
-   "id": "03e6e4fcba26",
-   "kaynak": "Hürriyet",
-   "baslik": "Muğla'da evinde ölü bulunmuştu… Cinayetiyle ilgili komşusu tutuklandı",
-   "ozet": "MUĞLA'nın Menteşe ilçesinde, Aysel Demir'in (71) evinde ölü bulunmasıyla ilgili olarak komşusu Sultan Akar (37) gözaltına alındı.",
-   "link": "https://www.hurriyet.com.tr/gundem/muglada-evinde-olu-bulunmustu-cinayetiyle-ilgili-komsusu-tutuklandi-43408255",
-   "zaman": "2026-12-09T19:55:34+03:00",
-   "kelimeler": [
-    "bulun",
-    "cinay",
-    "evind",
-    "ilgil",
-    "komsu",
-    "mugla",
-    "olu",
-    "tutuk"
-   ],
-   "durum": "yeni",
-   "oncelikli": true
-  },
-  "ca0b3386f220": {
-   "id": "ca0b3386f220",
-   "kaynak": "AA",
-   "baslik": "Ermenistan, AB ve AEB arasında tercih yapmak için 2027'de referanduma gidecek",
-   "ozet": "Ermenistan Başbakanı Nikol Paşinyan, ülkesinin Avrupa Birliği (AB) ile Avrasya Ekonomik Birliği (AEB) arasında tercih yapmasına ilişkin referandumun 2027'de düzenleneceğini bildirdi.",
-   "link": "https://www.aa.com.tr/tr/dunya/ermenistan-ab-ve-aeb-arasinda-tercih-yapmak-icin-2027de-referanduma-gidecek/4153489",
-   "zaman": "2026-12-09T19:57:46+03:00",
-   "kelimeler": [
-    "2027",
-    "ab",
-    "aeb",
-    "arasi",
-    "ermen",
-    "gidec",
-    "refer",
-    "terci",
-    "yapma"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "44c1210cc4bb": {
    "id": "44c1210cc4bb",
    "kaynak": "AA",
@@ -325,25 +284,6 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "81e9b074f78a"
-  },
-  "bf289bae51a3": {
-   "id": "bf289bae51a3",
-   "kaynak": "AA",
-   "baslik": "Anadolu Ajansı foto muhabiri Şebnem Coşkun'a birincilik ödülü",
-   "ozet": "Kocaeli'de düzenlenen 6. Ulusal Fotoğraf Yarışması'nda Anadolu Ajansı (AA) foto muhabiri Şebnem Coşkun birincilik ödülüne layık görüldü.",
-   "link": "https://www.aa.com.tr/tr/kultur/anadolu-ajansi-foto-muhabiri-sebnem-coskuna-birincilik-odulu/4153483",
-   "zaman": "2026-12-09T19:53:31+03:00",
-   "kelimeler": [
-    "ajans",
-    "anado",
-    "birin",
-    "cosku",
-    "muhab",
-    "odulu",
-    "sebne"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
   },
   "8ae22f893f1a": {
    "id": "8ae22f893f1a",
@@ -32564,7 +32504,8 @@
    "durum": "yeni",
    "oncelikli": false,
    "diger_kaynaklar": [
-    "NTV"
+    "NTV",
+    "AA"
    ]
   },
   "69c1e06ba035": {
@@ -32836,7 +32777,10 @@
    "fb_id": null,
    "fb_reels_id": "40901685636145078",
    "slayt": 5,
-   "kanca": "2 ŞÜPHELİ TUTUKLANDI"
+   "kanca": "2 ŞÜPHELİ TUTUKLANDI",
+   "diger_kaynaklar": [
+    "NTV"
+   ]
   },
   "21f68ccb71e3": {
    "id": "21f68ccb71e3",
@@ -32939,9 +32883,80 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "6ce7a6bd63a5": {
+   "id": "6ce7a6bd63a5",
+   "kaynak": "AA",
+   "baslik": "Beyaz Saray: Trump, G20 Liderler Zirvesi'nde Cumhurbaşkanı Erdoğan ile ikili görüşme yapacak",
+   "ozet": "Beyaz Saray, ABD Başkanı Donald Trump'ın, 4-15 Aralık'ta Miami kentinde düzenlenecek 21. G20 Liderler Zirvesi'nde Cumhurbaşkanı Recep Tayyip Erdoğan ile ikili görüşme yapacağını belirtti.",
+   "link": "https://www.aa.com.tr/tr/dunya/beyaz-saray-trump-g20-liderler-zirvesinde-cumhurbaskani-erdogan-ile-ikili-gorusme-yapacak/4156990",
+   "zaman": "2026-12-12T19:50:12+03:00",
+   "kelimeler": [
+    "beyaz",
+    "cumhu",
+    "erdog",
+    "g20",
+    "gorus",
+    "ikili",
+    "lider",
+    "nde",
+    "saray",
+    "trump",
+    "yapac",
+    "zirve"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "6bf7559e17cd"
+  },
+  "5616643d90c1": {
+   "id": "5616643d90c1",
+   "kaynak": "Hürriyet",
+   "baslik": "Bakan Çiftçi: 27 bin 895 personel 10 bin 360 araç teyakkuz halinde",
+   "ozet": "İçişleri Bakanı Mustafa Çiftçi, \"Meteorolojik uyarılar kapsamında ülke genelinde toplam 27 bin 895 personel, 10 bin 360 araç teyakkuz halinde bulunmaktadır\" dedi.",
+   "link": "https://www.hurriyet.com.tr/gundem/bakan-ciftci-27-bin-895-personel-10-bin-360-arac-teyakkuz-halinde-43411956",
+   "zaman": "2026-12-12T19:51:08+03:00",
+   "kelimeler": [
+    "10",
+    "27",
+    "360",
+    "895",
+    "arac",
+    "bakan",
+    "bin",
+    "ciftc",
+    "halin",
+    "perso",
+    "teyak"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "4254dd32ef8b": {
+   "id": "4254dd32ef8b",
+   "kaynak": "NTV",
+   "baslik": "Çağla Tuğaltay cinayeti. 26 yıl önce işlenen cinayete ilişkin 2 kişi tutuklandı",
+   "ozet": "İstanbul Şişli'de 26 yıl önce öldürülen lise öğrencisi Çağla Tuğaltay'ın cinayetine ilişkin gözaltına alınan 7 kişiden 2'si tutuklandı.",
+   "link": "https://www.ntv.com.tr/turkiye/cagla-tugaltay-cinayeti-26-yil-once-islenen-cinayete-iliskin-2-kisi-tutuklandi-1755220",
+   "zaman": "2026-12-12T19:52:11+03:00",
+   "kelimeler": [
+    "26",
+    "cagla",
+    "cinay",
+    "ilisk",
+    "islen",
+    "kisi",
+    "tugal",
+    "tutuk",
+    "yil"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "84fc293e2c48"
   }
  },
  "kayit": [
+  "12.12 20:01:42  1 yeni haber",
   "12.12 19:48:11  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): TRT Haber · Çağla Tuğaltay cinayetinde 2 tutuklama",
   "12.12 19:46:03  7 yeni haber",
   "12.12 19:31:18  5 yeni haber",
@@ -33140,8 +33155,7 @@
   "10.12 17:01:29  6 yeni haber",
   "10.12 16:45:56  9 yeni haber",
   "10.12 16:31:58  5 yeni haber",
-  "10.12 16:18:24  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): Hürriyet · Vidanjörün freni boşaldı, feci kazada 2 kişi hayatını kaybetti",
-  "10.12 16:16:00  5 yeni haber"
+  "10.12 16:18:24  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): Hürriyet · Vidanjörün freni boşaldı, feci kazada 2 kişi hayatını kaybetti"
  ],
  "otomatik": false
 }
