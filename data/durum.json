@@ -1,66 +1,5 @@
 {
  "haberler": {
-  "d4022ed2b3c2": {
-   "id": "d4022ed2b3c2",
-   "kaynak": "TRT Haber",
-   "baslik": "Siber Güvenlik Başkanlığından kritik uyarı: Güvenlik taramaları başlatıldı",
-   "ozet": "Siber Güvenlik Başkanlığı, \"Microsoft .NET Framework\" üzerinde çalışan \"ASP.NET\" uygulamalarını etkileyen kritik güvenlik açığına karşı ulusal ölçekte güvenlik taramalarının başlatıldığını açıkladı.",
-   "link": "https://www.trthaber.com/haber/bilim-teknoloji/siber-guvenlik-baskanligindan-kritik-uyari-guvenlik-taramalari-baslatildi-966013.html",
-   "zaman": "2026-12-09T22:23:00+03:00",
-   "kelimeler": [
-    "baska",
-    "basla",
-    "guven",
-    "kriti",
-    "siber",
-    "taram",
-    "uyari"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "b22b8ac5f1a2"
-  },
-  "6f123c76bf2e": {
-   "id": "6f123c76bf2e",
-   "kaynak": "Hürriyet",
-   "baslik": "Bakan Güler, Suriye Milli Günü resepsiyonuna katıldı",
-   "ozet": "Milli Savunma Bakanı Yaşar Güler, Suriye Milli Günü dolayısıyla Ankara’da gerçekleştirilen resepsiyona katıldı.",
-   "link": "https://www.hurriyet.com.tr/gundem/bakan-guler-suriye-milli-gunu-resepsiyonuna-katildi-43408370",
-   "zaman": "2026-12-09T22:24:00+03:00",
-   "kelimeler": [
-    "bakan",
-    "guler",
-    "gunu",
-    "katil",
-    "milli",
-    "resep",
-    "suriy"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "9857d8d8ff12": {
-   "id": "9857d8d8ff12",
-   "kaynak": "Hürriyet",
-   "baslik": "Siber Güvenlik Başkanlığından Microsoft yazılımındaki kritik güvenlik açığına ilişkin uyarı",
-   "ozet": "Cumhurbaşkanlığı Siber Güvenlik Başkanlığı, \"Microsoft .NET Framework\" üzerinde çalışan \"ASP.NET\" uygulamalarını etkileyen kritik güvenlik açığına karşı ulusal ölçekte güvenlik taramalarının başlatıldığını bildirdi.",
-   "link": "https://www.hurriyet.com.tr/gundem/siber-guvenlik-baskanligindan-microsoft-yazilimindaki-kritik-guvenlik-acigina-iliskin-uyari-43408373",
-   "zaman": "2026-12-09T22:29:00+03:00",
-   "kelimeler": [
-    "acigi",
-    "baska",
-    "guven",
-    "ilisk",
-    "kriti",
-    "micro",
-    "siber",
-    "uyari",
-    "yazil"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "9de4e468715b"
-  },
   "4c311e989e86": {
    "id": "4c311e989e86",
    "kaynak": "AA",
@@ -24047,7 +23986,8 @@
     "surdu"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "08c2fa066a99": {
    "id": "08c2fa066a99",
@@ -25665,7 +25605,8 @@
     "yonel"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "6f968aba5a63": {
    "id": "6f968aba5a63",
@@ -32501,9 +32442,91 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "f3f4edc89665"
+  },
+  "e90814805e7f": {
+   "id": "e90814805e7f",
+   "kaynak": "TRT Haber",
+   "baslik": "Samsun'da uçuruma yuvarlanan minibüsteki 2 kişi öldü",
+   "ozet": "Samsun'un Canik ilçesinde uçuruma yuvarlanan minibüsteki 2 kişi hayatını kaybetti.",
+   "link": "https://www.trthaber.com/haber/turkiye/samsunda-ucuruma-yuvarlanan-minibusteki-2-kisi-oldu-966379.html",
+   "zaman": "2026-12-12T22:13:00+03:00",
+   "kelimeler": [
+    "kisi",
+    "minib",
+    "samsu",
+    "ucuru",
+    "yuvar"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "559cfb73f169": {
+   "id": "559cfb73f169",
+   "kaynak": "AA",
+   "baslik": "Lübnan'da Hizbullah destekçilerinin hükümet karşıtı gösterileri 12. gününde sürüyor",
+   "ozet": "Lübnan'da hükümet karşıtı gösterilerini 12 gündür sürdüren Hizbullah destekçileri, başkent Beyrut'ta bazı yolları lastik yakarak trafiğe kapattı.",
+   "link": "https://www.aa.com.tr/tr/dunya/lubnanda-hizbullah-destekcilerinin-hukumet-karsiti-gosterileri-12-gununde-suruyor/4157066",
+   "zaman": "2026-12-12T22:16:04+03:00",
+   "kelimeler": [
+    "12",
+    "deste",
+    "goste",
+    "gunun",
+    "hizbu",
+    "hukum",
+    "karsi",
+    "lubna",
+    "suruy"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "d057c2d0da12"
+  },
+  "daecdef177d5": {
+   "id": "daecdef177d5",
+   "kaynak": "AA",
+   "baslik": "2026 Türkiye Motosiklet Federasyonu Şampiyonlar Ödül Töreni, İstanbul'da düzenlendi",
+   "ozet": "2026 Türkiye Motosiklet Federasyonu (TMF) Şampiyonlar Ödül Töreni, İstanbul'da gerçekleştirildi.",
+   "link": "https://www.aa.com.tr/tr/spor/2026-turkiye-motosiklet-federasyonu-sampiyonlar-odul-toreni-istanbulda-duzenlendi/4157069",
+   "zaman": "2026-12-12T22:19:23+03:00",
+   "kelimeler": [
+    "2026",
+    "duzen",
+    "feder",
+    "istan",
+    "motos",
+    "odul",
+    "sampi",
+    "toren",
+    "turki"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
+  },
+  "646233c2b2f0": {
+   "id": "646233c2b2f0",
+   "kaynak": "AA",
+   "baslik": "ABD Senatosu hükümetin kapanmasını önleyecek geçici bütçeyi onayladı",
+   "ozet": "ABD Başkanı Donald Trump, federal hükümetin finansman kesintisi nedeniyle kapanmasını önlemeye yönelik geçici bütçe tasarısını onayladı.",
+   "link": "https://www.aa.com.tr/tr/dunya/abd-senatosu-hukumetin-kapanmasini-onleyecek-gecici-butceyi-onayladi/4157073",
+   "zaman": "2026-12-12T22:22:02+03:00",
+   "kelimeler": [
+    "abd",
+    "butce",
+    "gecic",
+    "hukum",
+    "kapan",
+    "onayl",
+    "onley",
+    "senat"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "7455e3ba44cd"
   }
  },
  "kayit": [
+  "12.12 22:31:21  2 yeni haber",
   "12.12 22:01:25  2 yeni haber",
   "12.12 21:45:57  3 yeni haber",
   "12.12 21:01:22  3 yeni haber",
@@ -32702,8 +32725,7 @@
   "10.12 18:46:02  6 yeni haber",
   "10.12 18:31:21  3 yeni haber",
   "10.12 18:16:11  5 yeni haber",
-  "10.12 18:01:24  1 yeni haber",
-  "10.12 17:45:59  6 yeni haber"
+  "10.12 18:01:24  1 yeni haber"
  ],
  "otomatik": false
 }
