@@ -1,45 +1,5 @@
 {
  "haberler": {
-  "860f102f1cf0": {
-   "id": "860f102f1cf0",
-   "kaynak": "Hürriyet",
-   "baslik": "İstanbul ve Antalya’da suç örgütüne operasyon: 3 gözaltı",
-   "ozet": "İstanbul ve Antalya’da yeni nesil suç örgütü tarafından gerçekleştirildiği belirlenen 12 ayrı eyleme ilişkin yürütülen soruşturma kapsamında 5 eve eş zamanlı operasyon düzenlendi. Operasyonda 3 şüpheli gözaltına alınırken, firari 1 şüphelinin yakalanması için çalışmalar sürüyor.",
-   "link": "https://www.hurriyet.com.tr/gundem/istanbul-ve-antalyada-suc-orgutune-operasyon-3-gozalti-43407258",
-   "zaman": "2026-12-09T09:27:09+03:00",
-   "kelimeler": [
-    "antal",
-    "gozal",
-    "istan",
-    "opera",
-    "orgut",
-    "suc"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "c3d0f4e3ab65": {
-   "id": "c3d0f4e3ab65",
-   "kaynak": "AA",
-   "baslik": "ABD Senatosu, Suudi Arabistan'la nükleer anlaşmayı engelleme girişimini reddetti",
-   "ozet": "Suudi Arabistan ile ABD arasında temmuzda varılan sivil nükleer anlaşmayı engellemeyi amaçlayan karar tasarısı, ABD Senatosunda reddedildi.",
-   "link": "https://www.aa.com.tr/tr/dunya/abd-senatosu-suudi-arabistanla-nukleer-anlasmayi-engelleme-girisimini-reddetti/4152619",
-   "zaman": "2026-12-09T09:30:56+03:00",
-   "kelimeler": [
-    "abd",
-    "anlas",
-    "arabi",
-    "engel",
-    "giris",
-    "la",
-    "nukle",
-    "redde",
-    "senat",
-    "suudi"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "c64d635ca641": {
    "id": "c64d635ca641",
    "kaynak": "Hürriyet",
@@ -34183,8 +34143,17 @@
     "uyust",
     "zehir"
    ],
-   "durum": "yeni",
-   "oncelikli": true
+   "durum": "paylasildi",
+   "oncelikli": true,
+   "paylasildi": "2026-12-12T09:33:40.948421+03:00",
+   "ig_id": "18123693890031811",
+   "reels_id": "18228054691355874",
+   "story_id": null,
+   "yorum_id": null,
+   "fb_id": null,
+   "fb_reels_id": "4656387797968599",
+   "slayt": 5,
+   "kanca": "636 KİLO UYUŞTURUCU"
   },
   "97974a65bd19": {
    "id": "97974a65bd19",
@@ -34326,7 +34295,10 @@
     "yangi"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "c539ef3d3f78": {
    "id": "c539ef3d3f78",
@@ -34524,7 +34496,10 @@
     "yeni"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "b0ff49c7d3fe": {
    "id": "b0ff49c7d3fe",
@@ -34548,9 +34523,92 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "62f69da19d05": {
+   "id": "62f69da19d05",
+   "kaynak": "TRT Haber",
+   "baslik": "Şehit yakınları ve gazilerin elektrik tarifesine ilişkin yeni düzenleme",
+   "ozet": "Enerji Piyasası Düzenleme Kurumu EPDK, şehit yakınları ve gazilere yönelik elektrik tarifesinden yararlanabilecek kişilerin kapsamını ve hak sahipliği koşullarını yeniden düzenledi.",
+   "link": "https://www.trthaber.com/haber/ekonomi/sehit-yakinlari-ve-gazilerin-elektrik-tarifesine-iliskin-yeni-duzenleme-966305.html",
+   "zaman": "2026-12-12T09:05:00+03:00",
+   "kelimeler": [
+    "duzen",
+    "elekt",
+    "gazil",
+    "ilisk",
+    "sehit",
+    "tarif",
+    "yakin",
+    "yeni"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "7d8a9cbe18e2"
+  },
+  "041003449e6e": {
+   "id": "041003449e6e",
+   "kaynak": "AA",
+   "baslik": "Fenerbahçe, Süper Lig'de yarın Trabzonspor'u ağırlayacak",
+   "ozet": "Fenerbahçe, Trendyol Süper Lig'in 15. haftasında yarın Trabzonspor'u konuk edecek.",
+   "link": "https://www.aa.com.tr/tr/spor/fenerbahce-super-ligde-yarin-trabzonsporu-agirlayacak/4156460",
+   "zaman": "2026-12-12T09:09:49+03:00",
+   "kelimeler": [
+    "agirl",
+    "fener",
+    "lig",
+    "super",
+    "trabz",
+    "yarin"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "0cc80743b0c6": {
+   "id": "0cc80743b0c6",
+   "kaynak": "TRT Haber",
+   "baslik": "Başakşehir'de 5 katlı binada yangın çıktı",
+   "ozet": "İstanbul Başakşehir'de 5 katlı binanın son katında çıkan ve terasa sıçrayan yangın, itfaiye ekiplerince söndürüldü.",
+   "link": "https://www.trthaber.com/haber/turkiye/basaksehirde-5-katli-binada-yangin-cikti-966306.html",
+   "zaman": "2026-12-12T09:11:00+03:00",
+   "kelimeler": [
+    "basak",
+    "binad",
+    "cikti",
+    "katli",
+    "yangi"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "f5197e2604aa"
+  },
+  "bc202af16141": {
+   "id": "bc202af16141",
+   "kaynak": "AA",
+   "baslik": "İran, ABD’nin BAE üzerinden ilaç yardımı teklif ettiğine dair iddiayı yalanladı",
+   "ozet": "İran Dışişleri Bakanlığı Sözcüsü İsmail Bekayi, ABD’nin \"savaşı sona erdirecek daha geniş bir anlaşma için müzakereleri başlatabilmek amacıyla\" İran'a ilaç yardımı teklif ettiği ve Tahran yönetiminin bu teklifi reddettiği yönündeki iddiayı yalanladı.",
+   "link": "https://www.aa.com.tr/tr/dunya/iran-abd-nin-bae-uzerinden-ilac-yardimi-teklif-ettigine-dair-iddiayi-yalanladi/4156465",
+   "zaman": "2026-12-12T09:20:16+03:00",
+   "kelimeler": [
+    "abd",
+    "bae",
+    "dair",
+    "ettig",
+    "iddia",
+    "ilac",
+    "iran",
+    "nin",
+    "tekli",
+    "uzeri",
+    "yalan",
+    "yardi"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "12.12 09:33:40  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): Hürriyet · Narkotikten zehir taciri avı: 636 kilo uyuşturucu ele geçirildi",
+  "12.12 09:31:21  2 yeni haber",
   "12.12 09:15:55  3 yeni haber",
   "12.12 09:01:28  2 yeni haber",
   "12.12 08:45:56  1 yeni haber",
@@ -34748,9 +34806,7 @@
   "10.12 07:01:42  6 yeni haber",
   "10.12 06:31:20  2 yeni haber",
   "10.12 05:46:18  2 yeni haber",
-  "10.12 03:46:09  1 yeni haber",
-  "10.12 03:01:30  2 yeni haber",
-  "10.12 02:01:34  2 yeni haber"
+  "10.12 03:46:09  1 yeni haber"
  ],
  "otomatik": false
 }
