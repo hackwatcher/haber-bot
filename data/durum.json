@@ -1,71 +1,5 @@
 {
  "haberler": {
-  "e41ae48c4a11": {
-   "id": "e41ae48c4a11",
-   "kaynak": "NTV",
-   "baslik": "Rize her yerde katil zanlısını arıyor: Saklandığı ev bulundu, son gören kişi konuştu",
-   "ozet": "Rize'de Onur Hızır'ı öldüren Ali Apar'ı arama çalışmaları beşinci gününe girdi. Firari cinayet zanlısını son gören kişi şüphelinin eşgalini anlatırken, Apar'ın saklandığı evin içi görüntülendi.",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-rize-her-yerde-katil-zanlisini-ariyor-saklandigi-ev-bulundu-son-goren-kisi-konustu-1754605",
-   "zaman": "2026-12-09T08:42:02+03:00",
-   "kelimeler": [
-    "ariyo",
-    "bulun",
-    "ev",
-    "goren",
-    "her",
-    "katil",
-    "kisi",
-    "konus",
-    "rize",
-    "sakla",
-    "yerde",
-    "zanli"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "aa6a80c151b2": {
-   "id": "aa6a80c151b2",
-   "kaynak": "Hürriyet",
-   "baslik": "Adana'da kayıp 3 çocuğun sırrı çözüldü: Otogarda bulundular",
-   "ozet": "Adana'da 2 gündür kayıp olarak aranan 3 çocuk otogarda bulundu. Ailelerine kızıp evden kaçtıkları öne sürülen çocuklar, yakınlarına teslim edildi.",
-   "link": "https://www.hurriyet.com.tr/gundem/adanada-kayip-3-cocugun-sirri-cozuldu-otogarda-bulundular-43407219",
-   "zaman": "2026-12-09T08:43:00+03:00",
-   "kelimeler": [
-    "adana",
-    "bulun",
-    "cocug",
-    "cozul",
-    "kayip",
-    "otoga",
-    "sirri"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "8107b5977825": {
-   "id": "8107b5977825",
-   "kaynak": "NTV",
-   "baslik": "Yarıyıl tatili takvimi 2026-2027. Yarıyıl tatili ne zaman başlıyor, okullar hangi gün kapanacak?",
-   "ozet": "Aralık ayına girilmesiyle birlikte hem öğrencilerin hem de velilerin gözü ilk dönemin karne heyecanına çevrildi.",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-yariyil-tatili-takvimi-2026-2027-yariyil-tatili-ne-zaman-basliyor-okullar-hangi-gun-kapanacak-1754609",
-   "zaman": "2026-12-09T08:43:03+03:00",
-   "kelimeler": [
-    "2026",
-    "2027",
-    "basli",
-    "gun",
-    "hangi",
-    "kapan",
-    "okull",
-    "takvi",
-    "tatil",
-    "yariy",
-    "zaman"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "c1f8e19e2007": {
    "id": "c1f8e19e2007",
    "kaynak": "AA",
@@ -34581,7 +34515,10 @@
     "yurdu"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "7f27751d9d92": {
    "id": "7f27751d9d92",
@@ -34687,9 +34624,49 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "cde6806efc69": {
+   "id": "cde6806efc69",
+   "kaynak": "TRT Haber",
+   "baslik": "Üsküdar'da kız öğrenci yurdunda yangın",
+   "ozet": "Üsküdar'da kız öğrenci yurdunda çıkan yangın itfaiye ekiplerince söndürüldü.",
+   "link": "https://www.trthaber.com/haber/turkiye/uskudarda-kiz-ogrenci-yurdunda-yangin-966302.html",
+   "zaman": "2026-12-12T08:27:00+03:00",
+   "kelimeler": [
+    "kiz",
+    "ogren",
+    "uskud",
+    "yangi",
+    "yurdu"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "0f8227ee5b03"
+  },
+  "848f395887f3": {
+   "id": "848f395887f3",
+   "kaynak": "NTV",
+   "baslik": "BEDAŞ tek tek açıkladı. İstanbul'un 20 ilçesinde 8 saatlik elektrik kesintisi",
+   "ozet": "Boğaziçi Elektrik Dağıtım A.Ş. (BEDAŞ) tarafından 12 Aralık tarihli planlı kesinti programı yayınlandı. İstanbul Avrupa Yakası'nda bulunan 20 ilçede 8 saatlik elektrik kesintisi yaşanacak. Peki, hangi ilçelerde elektrik kesintisi yaşanacak?",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-bedas-tek-tek-acikladi-istanbulun-20-ilcesinde-8-saatlik-elektrik-kesintisi-1755103",
+   "zaman": "2026-12-12T08:43:39+03:00",
+   "kelimeler": [
+    "20",
+    "bedas",
+    "elekt",
+    "ilces",
+    "istan",
+    "kesin",
+    "saatl",
+    "tek",
+    "un"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "12.12 08:45:56  1 yeni haber",
   "12.12 08:31:12  4 yeni haber",
   "12.12 08:18:08  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): Hürriyet · Kuzen İmamoğlu cezaevine gönderildi",
   "12.12 08:16:06  1 yeni haber",
@@ -34888,8 +34865,7 @@
   "10.12 03:01:30  2 yeni haber",
   "10.12 02:01:34  2 yeni haber",
   "10.12 01:46:00  1 yeni haber",
-  "10.12 01:34:35  Paylaşıldı (otomatik, 4 slaytlık karusel + Reels + Story + Facebook_reels): XHABER · #SONDAKİKA | Bekir Bozdağ'ı hedef alan 69 sosyal medya hesabına erişim",
-  "10.12 01:31:10  2 yeni haber"
+  "10.12 01:34:35  Paylaşıldı (otomatik, 4 slaytlık karusel + Reels + Story + Facebook_reels): XHABER · #SONDAKİKA | Bekir Bozdağ'ı hedef alan 69 sosyal medya hesabına erişim"
  ],
  "otomatik": false
 }
