@@ -1,30 +1,5 @@
 {
  "haberler": {
-  "2245053e1b65": {
-   "id": "2245053e1b65",
-   "kaynak": "AA",
-   "baslik": "Çin, CIA'in ABD'li yapay zeka şirketleriyle istihbarat paylaştığı iddiasından kaygılı",
-   "ozet": "Çin, ABD Merkezi Haberalma Teşkilatının (CIA), ülkedeki önde gelen yapay zeka şirketleriyle Çinli yapay zeka şirketlerine dair çok gizli istihbarat bilgilerini ve analizlerini paylaştığına dair iddialardan kaygı duyduğunu bildirdi.",
-   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/cin-ciain-abdli-yapay-zeka-sirketleriyle-istihbarat-paylastigi-iddiasindan-kaygili/4153411",
-   "zaman": "2026-12-09T18:49:31+03:00",
-   "kelimeler": [
-    "abd",
-    "cia",
-    "cin",
-    "iddia",
-    "in",
-    "istih",
-    "kaygi",
-    "li",
-    "payla",
-    "sirke",
-    "yapay",
-    "zeka"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "928c4c471edd"
-  },
   "5900e9c57b72": {
    "id": "5900e9c57b72",
    "kaynak": "XHABER",
@@ -32860,9 +32835,52 @@
    "durum": "tekrar",
    "oncelikli": true,
    "tekrar_of": "73ba0f0e49fe"
+  },
+  "6bf7559e17cd": {
+   "id": "6bf7559e17cd",
+   "kaynak": "XHABER",
+   "baslik": "#SONDAKİKA | Beyaz Saray:",
+   "ozet": "\"ABD Başkanı Donald Trump, pazartesi günü Cumhurbaşkanı Erdoğan ile ikili görüşme gerçekleştirecek.\"",
+   "link": "https://t.me/sahinozkan000/31236",
+   "zaman": "2026-12-12T18:52:23+03:00",
+   "tg_kanal": "sahinozkan000",
+   "tg_metin": "#SONDAKİKA | Beyaz Saray:\n\"ABD Başkanı Donald Trump, pazartesi günü Cumhurbaşkanı Erdoğan ile ikili görüşme gerçekleştirecek.\"",
+   "tg_foto_url": "https://cdn4.telesco.pe/file/VPpv2kygqHfb5qnc4S5gqjdB3I3ROcl_AtTOud31Ud0eUBbc-BtgwB2xZDcz7jcNQ5QyjZPGxS9SF1Y2R0dQC7tsxLiyzRvUwRbhwKggVmQVIAhT1yI4lT6pMpGY6p4tbuKKeM-2WLqcXDocse78n-d6JL6v-8AiVi_o7rf83DAShNuo2iUWEMvkguUnYbCiE5UFdqB0hDi-NMY0qhdwRze1Ve6f2B7NBfYhvkP2Ut20re1_l2rq2Q0sxt7AzohIXsczQpw8Gd9XMpEniFOHWxWEcGn1T-3SB837EdnICVeQAjq3nLI8F2vxBkpOOwmgS7Vi9Cf-4U9C1u2VHiQq6g.jpg",
+   "tg_video_url": "",
+   "kelimeler": [
+    "beyaz",
+    "saray",
+    "sonda"
+   ],
+   "durum": "yeni",
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "NTV"
+   ]
+  },
+  "69c1e06ba035": {
+   "id": "69c1e06ba035",
+   "kaynak": "NTV",
+   "baslik": "Beyaz Saray: Trump-Erdoğan görüşmesi Pazartesi günü",
+   "ozet": "Beyaz Saray, ABD Başkanı Donald Trump ile Cumhurbaşkanı Recep Tayyip Erdoğan'ın Pazartesi günü görüşeceğini açıkladı.",
+   "link": "https://www.ntv.com.tr/turkiye/beyaz-saray-trump-erdogan-gorusmesi-pazartesi-gunu-1755216",
+   "zaman": "2026-12-12T18:54:48+03:00",
+   "kelimeler": [
+    "beyaz",
+    "erdog",
+    "gorus",
+    "gunu",
+    "pazar",
+    "saray",
+    "trump"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "6bf7559e17cd"
   }
  },
  "kayit": [
+  "12.12 19:01:41  1 yeni haber",
   "12.12 18:46:13  2 yeni haber",
   "12.12 18:31:09  1 yeni haber",
   "12.12 18:16:05  2 yeni haber",
@@ -33061,8 +33079,7 @@
   "10.12 16:01:27  8 yeni haber",
   "10.12 15:45:59  8 yeni haber",
   "10.12 15:31:15  7 yeni haber",
-  "10.12 15:16:09  10 yeni haber",
-  "10.12 15:02:09  6 yeni haber"
+  "10.12 15:16:09  10 yeni haber"
  ],
  "otomatik": false
 }
