@@ -1,69 +1,5 @@
 {
  "haberler": {
-  "e820420bd62c": {
-   "id": "e820420bd62c",
-   "kaynak": "Hürriyet",
-   "baslik": "RTÜK duyurdu: Akşehir’de zihinsel engelli vatandaşın vefatına ilişkin yayın yasağı",
-   "ozet": "Radyo ve Televizyon Üst Kurulu (RTÜK) Akşehir’de zihinsel engelli vatandaşın vefatına ilişkin olayla ilgili yürütülen soruşturma tamamlanıncaya kadar yayın yasağı getirildiğini açıkladı.",
-   "link": "https://www.hurriyet.com.tr/gundem/rtuk-duyurdu-aksehirde-zihinsel-engelli-vatandasin-vefatina-iliskin-yayin-yasagi-43407213",
-   "zaman": "2026-12-09T08:28:29+03:00",
-   "kelimeler": [
-    "akseh",
-    "duyur",
-    "engel",
-    "ilisk",
-    "rtuk",
-    "vatan",
-    "vefat",
-    "yasag",
-    "yayin",
-    "zihin"
-   ],
-   "durum": "yeni",
-   "oncelikli": true
-  },
-  "b3492f1c0274": {
-   "id": "b3492f1c0274",
-   "kaynak": "Hürriyet",
-   "baslik": "Termometreler eksi 1'i gördü: Tescilli lezzeti kurtarmak için bahçelerde dumanlı teyakkuz",
-   "ozet": "Adana’nın Kozan ilçesinde zirai don uyarısının ardından bahçelerine inen üreticiler, coğrafi işaret tescilli Kozan portakalını korumak amacıyla sırt tipi teknolojik sisleme makineleri ve saman ateşleriyle sabaha kadar mücadele verdi.",
-   "link": "https://www.hurriyet.com.tr/gundem/termometreler-eksi-1i-gordu-tescilli-lezzeti-kurtarmak-icin-bahcelerde-dumanli-teyakkuz-43407214",
-   "zaman": "2026-12-09T08:28:46+03:00",
-   "kelimeler": [
-    "bahce",
-    "duman",
-    "eksi",
-    "gordu",
-    "kurta",
-    "lezze",
-    "termo",
-    "tesci",
-    "teyak"
-   ],
-   "durum": "engelli",
-   "oncelikli": false
-  },
-  "46425b5ca21e": {
-   "id": "46425b5ca21e",
-   "kaynak": "TRT Haber",
-   "baslik": "Üç ayların ilk kandili Regaip yarın idrak edilecek",
-   "ozet": "Recep, şaban ve ramazanı kapsayan mukaddes üç aylar yarın başlayacak. Üç ayların başladığı akşam Regaip Kandili de idrak edilecek.",
-   "link": "https://www.trthaber.com/haber/gundem/uc-aylarin-ilk-kandili-regaip-yarin-idrak-edilecek-965921.html",
-   "zaman": "2026-12-09T08:29:00+03:00",
-   "kelimeler": [
-    "aylar",
-    "edile",
-    "idrak",
-    "ilk",
-    "kandi",
-    "regai",
-    "uc",
-    "yarin"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "1413ba532621"
-  },
   "e41ae48c4a11": {
    "id": "e41ae48c4a11",
    "kaynak": "NTV",
@@ -34358,7 +34294,10 @@
     "siber"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "c630a3565e8b": {
    "id": "c630a3565e8b",
@@ -34643,9 +34582,115 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "7f27751d9d92": {
+   "id": "7f27751d9d92",
+   "kaynak": "Hürriyet",
+   "baslik": "Aralarında İstanbul ve Antalya da var: 23 ilde alarm! AKOM saat verdi, hava bir anda değişecek | Kuvvetli sağanak, sel, fırtına ve hortum...",
+   "ozet": "Meteoroloji Genel Müdürlüğü, aralarında İstanbul, İzmir ve Antalya’nın da bulunduğu 23 il için sağanak ve kar nedeniyle sarı kodlu uyarıda bulundu.",
+   "link": "https://www.hurriyet.com.tr/gundem/aralarinda-istanbul-ve-antalya-da-var-23-ilde-alarm-akom-saat-verdi-hava-bir-anda-degisecek-kuvvetli-saganak-sel-firtina-ve-hortum-43411136",
+   "zaman": "2026-12-12T08:13:19+03:00",
+   "kelimeler": [
+    "23",
+    "akom",
+    "alarm",
+    "anda",
+    "antal",
+    "arala",
+    "degis",
+    "firti",
+    "hava",
+    "hortu",
+    "ilde",
+    "istan",
+    "kuvve",
+    "saat",
+    "sagan",
+    "sel",
+    "verdi"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "8406b9343cbc": {
+   "id": "8406b9343cbc",
+   "kaynak": "TRT Haber",
+   "baslik": "ABD'de Maryland siber saldırılar nedeniyle acil durum ilan etti",
+   "ozet": "ABD'de son dönemde eyaletlere yönelik siber saldırılar sonrası, Maryland bu konuda acil durum ilan eden ilk eyalet oldu.",
+   "link": "https://www.trthaber.com/haber/dunya/abdde-maryland-siber-saldirilar-nedeniyle-acil-durum-ilan-etti-966300.html",
+   "zaman": "2026-12-12T08:14:00+03:00",
+   "kelimeler": [
+    "abd",
+    "durum",
+    "etti",
+    "ilan",
+    "maryl",
+    "neden",
+    "saldi",
+    "siber"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "6f968aba5a63"
+  },
+  "f5197e2604aa": {
+   "id": "f5197e2604aa",
+   "kaynak": "Hürriyet",
+   "baslik": "Başakşehir'de 5 katlı binada yangın: Ekipler alevlere müdahale ediyor",
+   "ozet": "Başakşehir Altınşehir Mahallesi'nde 5 katlı binanın en üst katında yangın çıktı. Ekiplerin müdahalesi sürüyor.",
+   "link": "https://www.hurriyet.com.tr/gundem/basaksehirde-5-katli-binada-yangin-ekipler-alevlere-mudahale-ediyor-43411139",
+   "zaman": "2026-12-12T08:18:00+03:00",
+   "kelimeler": [
+    "alevl",
+    "basak",
+    "binad",
+    "ediyo",
+    "ekipl",
+    "katli",
+    "mudah",
+    "yangi"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "c539ef3d3f78": {
+   "id": "c539ef3d3f78",
+   "kaynak": "TRT Haber",
+   "baslik": "Küba: ABD'ye ülkemizi teslim etmeyeceğiz",
+   "ozet": "Küba Dışişleri Bakanlığı Uluslararası Kuruluşlar Genel Müdürü Alejandro Gonzalez, ABD Dışişleri Bakanı Marco Rubio'yu kastederek, \"Biz egemenliğimizi teslim etmeyeceğiz, ülkemizi teslim etmeyeceğiz.\" ifadelerini kullandı.",
+   "link": "https://www.trthaber.com/haber/dunya/kuba-abdye-ulkemizi-teslim-etmeyecegiz-966301.html",
+   "zaman": "2026-12-12T08:20:00+03:00",
+   "kelimeler": [
+    "abd",
+    "etmey",
+    "kuba",
+    "tesli",
+    "ulkem",
+    "ye"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "d2744c37a21b": {
+   "id": "d2744c37a21b",
+   "kaynak": "NTV",
+   "baslik": "Minibüs şoförüne ateş açıp kaçtı",
+   "ozet": "İstanbul Bahçelievler'de bir minibüs şoförüne durakta yolcu aldığı sırada silahlı saldırı düzenlendi. Şoför yaralanırken saldırgan yaya olarak kaçtı.",
+   "link": "https://www.ntv.com.tr/turkiye/minibus-soforune-ates-acip-kacti-1755094",
+   "zaman": "2026-12-12T08:21:34+03:00",
+   "kelimeler": [
+    "acip",
+    "ates",
+    "kacti",
+    "minib",
+    "sofor"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "12.12 08:31:12  4 yeni haber",
   "12.12 08:18:08  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): Hürriyet · Kuzen İmamoğlu cezaevine gönderildi",
   "12.12 08:16:06  1 yeni haber",
   "12.12 07:16:03  8 yeni haber",
@@ -34844,8 +34889,7 @@
   "10.12 02:01:34  2 yeni haber",
   "10.12 01:46:00  1 yeni haber",
   "10.12 01:34:35  Paylaşıldı (otomatik, 4 slaytlık karusel + Reels + Story + Facebook_reels): XHABER · #SONDAKİKA | Bekir Bozdağ'ı hedef alan 69 sosyal medya hesabına erişim",
-  "10.12 01:31:10  2 yeni haber",
-  "10.12 01:04:55  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): TRT Haber · Temsilcimiz Fenerbahçe Avusturya'dan 1 puanla dönüyor"
+  "10.12 01:31:10  2 yeni haber"
  ],
  "otomatik": false
 }
