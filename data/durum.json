@@ -1,113 +1,5 @@
 {
  "haberler": {
-  "0d10b7f650e1": {
-   "id": "0d10b7f650e1",
-   "kaynak": "AA",
-   "baslik": "Borsa güne düşüşle başladı",
-   "ozet": "Borsa İstanbul'da BIST 100 endeksi, güne yüzde 0,32 düşüşle 10.631,18 puandan başladı.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/borsa-gune-dususle-basladi/4152645",
-   "zaman": "2026-12-09T10:01:48+03:00",
-   "kelimeler": [
-    "basla",
-    "borsa",
-    "dusus",
-    "gune"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "35555659a858"
-  },
-  "7b79dafa8f5a": {
-   "id": "7b79dafa8f5a",
-   "kaynak": "AA",
-   "baslik": "Süper Lig'den 9 kulüp PFDK'ye sevk edildi",
-   "ozet": "Türkiye Futbol Federasyonu (TFF) Hukuk Müşavirliği, Trendyol Süper Lig'den 9 kulübü Profesyonel Futbol Disiplin Kuruluna (PFDK) sevk etti.",
-   "link": "https://www.aa.com.tr/tr/spor/super-ligden-9-kulup-pfdkye-sevk-edildi/4152647",
-   "zaman": "2026-12-09T10:06:19+03:00",
-   "kelimeler": [
-    "den",
-    "edild",
-    "kulup",
-    "lig",
-    "pfdk",
-    "sevk",
-    "super",
-    "ye"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "928c4c471edd": {
-   "id": "928c4c471edd",
-   "kaynak": "AA",
-   "baslik": "WP: CIA, önde gelen ABD'li yapay zeka şirketleriyle istihbarat paylaşımı yapıyor",
-   "ozet": "ABD Merkezi Haberalma Teşkilatının (CIA), ülkedeki önde gelen yapay zeka şirketleriyle çok gizli istihbarat bilgilerini ve analizleri paylaştığı öne sürüldü.",
-   "link": "https://www.aa.com.tr/tr/dunya/wp-cia-onde-gelen-abdli-yapay-zeka-sirketleriyle-istihbarat-paylasimi-yapiyor/4152650",
-   "zaman": "2026-12-09T10:13:01+03:00",
-   "kelimeler": [
-    "abd",
-    "cia",
-    "gelen",
-    "istih",
-    "li",
-    "onde",
-    "payla",
-    "sirke",
-    "wp",
-    "yapay",
-    "yapiy",
-    "zeka"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": []
-  },
-  "a8ffeb0d7977": {
-   "id": "a8ffeb0d7977",
-   "kaynak": "Hürriyet",
-   "baslik": "Doğum günü sürprizi faciayla bitmişti! Acılı eş dehşet anlarını anlattı",
-   "ozet": "Adana'nın Yüreğir ilçesinde doğum günü sürprizi için katıldığı uçuş turunun ardından uçaktan inerken çalışır durumdaki pervaneye çarparak hayatını kaybeden 41 yaşındaki Ersan Uslu Şan'ın ölümüyle ilgili gözaltına alınan pilot Ferhat Tigrel, adli kontrol şartıyla serbest…",
-   "link": "https://www.hurriyet.com.tr/gundem/dogum-gunu-surprizi-faciayla-bitmisti-acili-es-dehset-anlarini-anlatti-43407334",
-   "zaman": "2026-12-09T10:12:00+03:00",
-   "kelimeler": [
-    "acili",
-    "anlar",
-    "anlat",
-    "bitmi",
-    "dehse",
-    "dogum",
-    "es",
-    "facia",
-    "gunu",
-    "surpr"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "ce2c19bb2244": {
-   "id": "ce2c19bb2244",
-   "kaynak": "TRT Haber",
-   "baslik": "Bakan Bayraktar: Nijer'de bu hafta ilk altın dökümü gerçekleştirilecek",
-   "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, yılda 100 ton altın üretmeyi hedeflediklerini belirterek, \"Ülkemizden binlerce kilometre uzakta Nijer'de, Niamey'de yıllardır yürüttüğümüz zorlu arama ve işletme çalışmalarının sonucunda bu hafta içerisinde ilk altın dökümünü…",
-   "link": "https://www.trthaber.com/haber/gundem/bakan-bayraktar-nijerde-bu-hafta-ilk-altin-dokumu-gerceklestirilecek-965929.html",
-   "zaman": "2026-12-09T10:15:00+03:00",
-   "kelimeler": [
-    "altin",
-    "bakan",
-    "bayra",
-    "dokum",
-    "gerce",
-    "hafta",
-    "ilk",
-    "nijer"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "AA",
-    "Hürriyet"
-   ]
-  },
   "cb8a1b24d966": {
    "id": "cb8a1b24d966",
    "kaynak": "Hürriyet",
@@ -34114,7 +34006,8 @@
     "yagis"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "7d8a9cbe18e2": {
    "id": "7d8a9cbe18e2",
@@ -34259,7 +34152,10 @@
     "ton"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "AA"
+   ]
   },
   "d779e0f52f57": {
    "id": "d779e0f52f57",
@@ -34326,9 +34222,178 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "834234689303": {
+   "id": "834234689303",
+   "kaynak": "TRT Haber",
+   "baslik": "18 il için sarı uyarı: Sağanak ve kar yağışına dikkat",
+   "ozet": "Marmara, Batı Akdeniz ile Kıyı Ege'de beklenen sağanak ve kuvvetli kar yağışı nedeniyle 18 il için \"sarı\" kodlu uyarıda bulunuldu.",
+   "link": "https://www.trthaber.com/haber/turkiye/18-il-icin-sari-uyari-saganak-ve-kar-yagisina-dikkat-966304.html",
+   "zaman": "2026-12-12T08:50:00+03:00",
+   "kelimeler": [
+    "18",
+    "dikka",
+    "il",
+    "kar",
+    "sagan",
+    "sari",
+    "uyari",
+    "yagis"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "56be334e8bf7"
+  },
+  "a206858cbd47": {
+   "id": "a206858cbd47",
+   "kaynak": "AA",
+   "baslik": "Gençlerbirliği, Süper Lig'de yarın Kocaelispor'a konuk olacak",
+   "ozet": "Gençlerbirliği, Trendyol Süper Lig'in 15. haftasında yarın deplasmanda Kocaelispor ile karşılaşacak.",
+   "link": "https://www.aa.com.tr/tr/spor/genclerbirligi-super-ligde-yarin-kocaelispora-konuk-olacak/4156474",
+   "zaman": "2026-12-12T09:50:01+03:00",
+   "kelimeler": [
+    "gencl",
+    "kocae",
+    "konuk",
+    "lig",
+    "olaca",
+    "super",
+    "yarin"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "320e0ce4647d": {
+   "id": "320e0ce4647d",
+   "kaynak": "Hürriyet",
+   "baslik": "Malatya'da korkunç olay: Cezaevinden çıktı, 16 yaşındaki kız arkadaşını vurdu",
+   "ozet": "Malatya'da cezaevinden yeni çıkan H.H.K. (20) parkta tartıştığı kız arkadaşı E.E.'yi (16) tüfekle vurarak ağır yaraladı.",
+   "link": "https://www.hurriyet.com.tr/gundem/malatyada-korkunc-olay-cezaevinden-cikti-16-yasindaki-kiz-arkadasini-vurdu-43411199",
+   "zaman": "2026-12-12T09:54:17+03:00",
+   "kelimeler": [
+    "16",
+    "arkad",
+    "cezae",
+    "cikti",
+    "kiz",
+    "korku",
+    "malat",
+    "olay",
+    "vurdu",
+    "yasin"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "bb0923d5ce59": {
+   "id": "bb0923d5ce59",
+   "kaynak": "AA",
+   "baslik": "Diyanet İşleri Başkanı Arpaguş: Aileyi tehdit eden her türlü anlayışa karşı tedbir almalıyız",
+   "ozet": "Arpaguş, aileyi tehdit eden her anlayış, düşünce ve uygulama karşısında ortak tedbirler almanın inancın yüklediği bir sorumluluk olduğunu belirterek \"Aile kurumu, insan fıtratının ve neslinin korunması noktasında vazgeçilmezimiz olmalıdır\" dedi.",
+   "link": "https://www.aa.com.tr/tr/gundem/diyanet-isleri-baskani-arpagus-rusyada-22-uluslararasi-musluman-forumuna-katildi/4156480",
+   "zaman": "2026-12-12T10:03:17+03:00",
+   "kelimeler": [
+    "ailey",
+    "almal",
+    "anlay",
+    "arpag",
+    "baska",
+    "diyan",
+    "eden",
+    "her",
+    "isler",
+    "karsi",
+    "tedbi",
+    "tehdi",
+    "turlu"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "f97cdb73fe20": {
+   "id": "f97cdb73fe20",
+   "kaynak": "AA",
+   "baslik": "Sırbistan'da savunma sanayi tesisinde patlama meydana geldi",
+   "ozet": "Sırbistan'ın başkenti Belgrad yakınlarındaki Baric'te faaliyet gösteren savunma sanayi tesisinde meydana gelen patlamanın ardından büyük çaplı yangın çıktığı bildirildi.",
+   "link": "https://www.aa.com.tr/tr/dunya/sirbistanda-savunma-sanayi-tesisinde-patlama-meydana-geldi/4156482",
+   "zaman": "2026-12-12T10:05:41+03:00",
+   "kelimeler": [
+    "geldi",
+    "meyda",
+    "patla",
+    "sanay",
+    "savun",
+    "sirbi",
+    "tesis"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "1afc106de104": {
+   "id": "1afc106de104",
+   "kaynak": "AA",
+   "baslik": "Van Gölü'nün dibinden 2 milyon 348 bin metreküp çamur çıkarıldı",
+   "ozet": "Van Büyükşehir Belediyesince yürütülen çalışmalar kapsamında Van Gölü'nün zemininden bugüne kadar 2 milyon 348 bin metreküp dip çamuru ve balçık çıkarıldı.",
+   "link": "https://www.aa.com.tr/tr/gundem/van-golunun-dibinden-2-milyon-348-bin-metrekup-camur-cikarildi/4156483",
+   "zaman": "2026-12-12T10:06:39+03:00",
+   "kelimeler": [
+    "348",
+    "bin",
+    "camur",
+    "cikar",
+    "dibin",
+    "golu",
+    "metre",
+    "milyo",
+    "nun",
+    "van"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "35debbc509fa": {
+   "id": "35debbc509fa",
+   "kaynak": "NTV",
+   "baslik": "Bakımevinde korkunç iddialar sonrası ölüm: \"İple bağladılar, yemek vermediler\"",
+   "ozet": "Samsun'da bir bakımevinde kalan Yusuf Muhan, enfeksiyon nedeniyle yaşamını yitirdi. Muhan'ın ailesi aynı merkezde başka engellilerin de aç bırakılıp iple bağlandığını ileri sürdü. (Haber: Serdar İpek)",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-bakimevinde-korkunc-iddialar-sonrasi-olum-iple-bagladilar-yemek-vermediler-1755119",
+   "zaman": "2026-12-12T10:09:34+03:00",
+   "kelimeler": [
+    "bagla",
+    "bakim",
+    "iddia",
+    "iple",
+    "korku",
+    "olum",
+    "sonra",
+    "verme",
+    "yemek"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "a5879065aa50": {
+   "id": "a5879065aa50",
+   "kaynak": "AA",
+   "baslik": "TİGEM 1120 ton mahsul buğday satacak",
+   "ozet": "Tarım İşletmeleri Genel Müdürlüğü (TİGEM) Gökhöyük Tarım İşletmesi Müdürlüğü, 1120 ton mahsul buğdayın satışını gerçekleştirecek.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/tigem-1120-ton-mahsul-bugday-satacak/4156487",
+   "zaman": "2026-12-12T10:12:57+03:00",
+   "kelimeler": [
+    "1120",
+    "bugda",
+    "mahsu",
+    "satac",
+    "tigem",
+    "ton"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "ae9b81a70167"
   }
  },
  "kayit": [
+  "12.12 10:16:01  6 yeni haber",
   "12.12 10:01:22  3 yeni haber",
   "12.12 09:45:55  1 yeni haber",
   "12.12 09:33:40  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): Hürriyet · Narkotikten zehir taciri avı: 636 kilo uyuşturucu ele geçirildi",
@@ -34527,8 +34592,7 @@
   "10.12 07:31:35  1 yeni haber",
   "10.12 07:15:59  17 yeni haber",
   "10.12 07:03:57  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Story + Facebook_reels): XHABER · GOOOL | LASK 0-1 Fenerbahçe",
-  "10.12 07:01:42  6 yeni haber",
-  "10.12 06:31:20  2 yeni haber"
+  "10.12 07:01:42  6 yeni haber"
  ],
  "otomatik": false
 }
