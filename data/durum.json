@@ -1,39 +1,5 @@
 {
  "haberler": {
-  "b781f2a38bf5": {
-   "id": "b781f2a38bf5",
-   "kaynak": "TRT Haber",
-   "baslik": "Rubio, Zelenski'yi nankörlükle suçladı",
-   "ozet": "ABD Dışişleri Bakanı Marco Rubio, Trump yönetiminin Ukrayna'nın Rusya'ya karşı savaşı kazanmasını istemediğini öne süren Volodimir Zelenski'nin \"nankörlük\" ettiğini söyledi. Yıl sonu basın toplantısında konuşan Rubio, \"Bunun nankörce bir açıklama olduğunu düşünüyorum\" dedi.",
-   "link": "https://www.trthaber.com/haber/dunya/rubio-zelenskiyi-nankorlukle-sucladi-966039.html",
-   "zaman": "2026-12-10T07:02:00+03:00",
-   "kelimeler": [
-    "nanko",
-    "rubio",
-    "sucla",
-    "yi",
-    "zelen"
-   ],
-   "durum": "tekrar",
-   "oncelikli": true,
-   "tekrar_of": "d9d6fa5264f0"
-  },
-  "167de5436379": {
-   "id": "167de5436379",
-   "kaynak": "Hürriyet",
-   "baslik": "Ankara'da uyuşturucu operasyonu: 1 gözaltı",
-   "ozet": "Ankara'nın Sincan ilçesinde polis ekiplerince düzenlenen uyuşturucu operasyonunda 4 kilo 15 gram esrar ve 1 kilo 295 gram kokain ele geçirildi, 1 şüpheli gözaltına alındı.",
-   "link": "https://www.hurriyet.com.tr/gundem/ankarada-uyusturucu-operasyonu-1-gozalti-43408528",
-   "zaman": "2026-12-10T07:14:21+03:00",
-   "kelimeler": [
-    "ankar",
-    "gozal",
-    "opera",
-    "uyust"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "4420a08ad30f": {
    "id": "4420a08ad30f",
    "kaynak": "TRT Haber",
@@ -56,25 +22,6 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "a063225f0164"
-  },
-  "5cf665580152": {
-   "id": "5cf665580152",
-   "kaynak": "TRT Haber",
-   "baslik": "Ankara'da 5 kiloyu aşkın uyuşturucu madde ele geçirildi",
-   "ozet": "Ankara'nın Sincan ilçesinde düzenlenen narkotik operasyonunda 4 kilo 15 gram ile 1 kilo 295 gram uyuşturucu ele geçirildi.",
-   "link": "https://www.trthaber.com/haber/turkiye/ankarada-5-kiloyu-askin-uyusturucu-madde-ele-gecirildi-966040.html",
-   "zaman": "2026-12-10T07:06:00+03:00",
-   "kelimeler": [
-    "ankar",
-    "askin",
-    "ele",
-    "gecir",
-    "kiloy",
-    "madde",
-    "uyust"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
   },
   "b26cd6c69a45": {
    "id": "b26cd6c69a45",
@@ -27615,7 +27562,8 @@
     "mhp"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "e4c0e64640a9": {
    "id": "e4c0e64640a9",
@@ -31041,9 +30989,290 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "298a25dda5f3": {
+   "id": "298a25dda5f3",
+   "kaynak": "Hürriyet",
+   "baslik": "Gezi dönüşü feci kaza",
+   "ozet": "Antalya’nın Manavgat ilçesinde iki otomobilin kafa kafaya çarpıştığı kazada Hatice Kurt hayatını kaybetti, eşi Tolga Kurt yaralandı. 6 aylık evli çiftin Konya’ya gezmeye gittiği öğrenildi.",
+   "link": "https://www.hurriyet.com.tr/gundem/gezi-donusu-feci-kaza-43412142",
+   "zaman": "2026-12-13T07:00:00+03:00",
+   "kelimeler": [
+    "donus",
+    "feci",
+    "gezi",
+    "kaza"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
+  },
+  "0ea36fc8b97d": {
+   "id": "0ea36fc8b97d",
+   "kaynak": "Hürriyet",
+   "baslik": "Hatalı kan nakline tazminat",
+   "ozet": "Kalça ameliyatında kimlik doğrulaması yapılmadan verilen yanlış kan nedeniyle hayatını kaybeden Ayşe Soylu’nun ailesine mahkeme tarafından 1 milyon 400 bin TL manevi tazminat ödenmesine karar verildi. İhmali bulunan üç sağlık çalışanı için ise soruşturma izni çıktı.",
+   "link": "https://www.hurriyet.com.tr/gundem/hatali-kan-nakline-tazminat-43412150",
+   "zaman": "2026-12-13T07:00:00+03:00",
+   "kelimeler": [
+    "hatal",
+    "kan",
+    "nakli",
+    "tazmi"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "81ab6335d54c": {
+   "id": "81ab6335d54c",
+   "kaynak": "Hürriyet",
+   "baslik": "‘Polisiz’ yalanıyla dev vurgun",
+   "ozet": "İstanbul Büyükçekmece’de eşi vefat eden ve yalnız yaşayan Sevgi Üstünoğlu’nu (82) 4 Aralık’ta arayan dolandırıcılar, iddiaya göre, kendilerini İzmir Emniyeti’nden polis olarak tanıtarak “Adınız bir soyguna karıştı, güvenlik için evinizdeki altınları kayıt altına alalım” diyerek…",
+   "link": "https://www.hurriyet.com.tr/gundem/polisiz-yalaniyla-dev-vurgun-43412152",
+   "zaman": "2026-12-13T07:00:00+03:00",
+   "kelimeler": [
+    "dev",
+    "polis",
+    "vurgu",
+    "yalan"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
+  },
+  "6439bfe3e751": {
+   "id": "6439bfe3e751",
+   "kaynak": "Hürriyet",
+   "baslik": "26 yıl sonra 2 tutuklama",
+   "ozet": "İstanbul Şişli’de 2000 yılında evinde öldürülmüş halde bulunan 14 yaşındaki lise öğrencisi Çağla Tuğaltay’ın faili meçhul cinayetine ilişkin soruşturmada 26 yıl sonra önemli bir gelişme yaşandı.",
+   "link": "https://www.hurriyet.com.tr/gundem/26-yil-sonra-2-tutuklama-43412154",
+   "zaman": "2026-12-13T07:00:00+03:00",
+   "kelimeler": [
+    "26",
+    "tutuk",
+    "yil"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "4f6a0ee47eb7": {
+   "id": "4f6a0ee47eb7",
+   "kaynak": "Hürriyet",
+   "baslik": "Yasadışı bahis ve şikeden 13 futbolcu tutuklandı",
+   "ozet": "25 ilde düzenlenen yasadışı bahis ve şike operasyonunda gözaltına alınan 56 şüpheliden 3’ü hakem, 13’ü futbolcu olmak üzere 43’ü tutuklandı. Soruşturmada yaklaşık 1.5 milyar TL’lik para trafiği tespit edildi.",
+   "link": "https://www.hurriyet.com.tr/gundem/yasadisi-bahis-ve-sikeden-13-futbolcu-tutuklandi-43412157",
+   "zaman": "2026-12-13T07:00:00+03:00",
+   "kelimeler": [
+    "13",
+    "bahis",
+    "futbo",
+    "siked",
+    "tutuk",
+    "yasad"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
+  },
+  "c6bddbf1d971": {
+   "id": "c6bddbf1d971",
+   "kaynak": "Hürriyet",
+   "baslik": "Sahnelerdeki doktorlar",
+   "ozet": "İkisi de Türkiye’nin önde gelen tıp insanlarından. Ünlü cerrah Karin Bozkurt, doktor önlüğünü çıkarıp konser veriyor. Nörolog Ersin Tan ise sihirbazlık ve taklitleriyle meşhur.",
+   "link": "https://www.hurriyet.com.tr/gundem/sahnelerdeki-doktorlar-43412159",
+   "zaman": "2026-12-13T07:00:00+03:00",
+   "kelimeler": [
+    "dokto",
+    "sahne"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "49dcd89fd4e0": {
+   "id": "49dcd89fd4e0",
+   "kaynak": "Hürriyet",
+   "baslik": "Difteri defteri kapandı! Türkiye’de 15 yılda tek bir vaka yok",
+   "ozet": "Başta Afrika ülkeleri olmak üzere Amerika kıtası ülkeleri ve bazı Avrupa ülkelerinde hâlâ görülen difteride (kuş palazı), Türkiye’de 2011 yılından bu yana tek bir vaka görülmedi.",
+   "link": "https://www.hurriyet.com.tr/gundem/difteri-defteri-kapandi-turkiyede-15-yilda-tek-bir-vaka-yok-43412167",
+   "zaman": "2026-12-13T07:00:00+03:00",
+   "kelimeler": [
+    "15",
+    "defte",
+    "difte",
+    "kapan",
+    "tek",
+    "turki",
+    "vaka",
+    "yilda"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "58eacf5d0190": {
+   "id": "58eacf5d0190",
+   "kaynak": "Hürriyet",
+   "baslik": "Ankara kedileri NATO Zirvesi ile dünyaya açıldı",
+   "ozet": "Ankara’da düzenlenen NATO Liderler Zirvesi’nde Ankara kedisi ‘Lokum’un yabancı basın mensupları ve görevlilerin ilgi odağı olmasının ardından Ankara Kedisini Koruma, Yaşatma ve Tanıtma Merkezi’nde kedilerin yaşamının 24 saat internet üzerinden canlı takip edilebilmesi için…",
+   "link": "https://www.hurriyet.com.tr/gundem/ankara-kedileri-nato-zirvesi-ile-dunyaya-acildi-43412168",
+   "zaman": "2026-12-13T07:00:00+03:00",
+   "kelimeler": [
+    "acild",
+    "ankar",
+    "dunya",
+    "kedil",
+    "nato",
+    "zirve"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "994776b23121": {
+   "id": "994776b23121",
+   "kaynak": "Hürriyet",
+   "baslik": "Şehzade Mustafa’nın ‘Yeniçeri Börkü’ Ukrayna’dan çıktı",
+   "ozet": "Kanuni Sultan Süleyman’ın oğlu Şehzade Mustafa, Vezir Pertev Paşa ve üst düzey bir yeniçeri ağasına ait olan üç börk (Yeniçeri başlıkları) Ukraynalı bir koleksiyonerin arşivinde çıktı.",
+   "link": "https://www.hurriyet.com.tr/gundem/sehzade-mustafanin-yeniceri-borku-ukraynadan-cikti-43412170",
+   "zaman": "2026-12-13T07:00:00+03:00",
+   "kelimeler": [
+    "borku",
+    "cikti",
+    "dan",
+    "musta",
+    "nin",
+    "sehza",
+    "ukray",
+    "yenic"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "62b1daafb265": {
+   "id": "62b1daafb265",
+   "kaynak": "Hürriyet",
+   "baslik": "Merz’in partisinde AfD krizi",
+   "ozet": "ALMANYA Başbakanı Friedrich Merz’in liderliğindeki Hıristiyan Demokrat Birlik (CDU), aşırı sağcı Almanya için Alternatif (AfD) partisinin Saksonya-Anhalt eyaletindeki hükümetinde görev almayı kabul eden eski eyalet başkanı Mike Mohring’i ihraç etme kararı aldı.",
+   "link": "https://www.hurriyet.com.tr/gundem/merzin-partisinde-afd-krizi-43412191",
+   "zaman": "2026-12-13T07:00:00+03:00",
+   "kelimeler": [
+    "afd",
+    "in",
+    "krizi",
+    "merz",
+    "parti"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "319c3569ae5f": {
+   "id": "319c3569ae5f",
+   "kaynak": "Hürriyet",
+   "baslik": "Maden kazalarına ‘Gözcü’ önlemi",
+   "ozet": "Gümüşhane Üniversitesi Eko Maraton Kulübü öğrencileri, sıklıkla yaşanan Soma benzeri maden facialarına karşı NASA’nın keşif aracından ilham alarak insanız kara aracı geliştirdi.",
+   "link": "https://www.hurriyet.com.tr/gundem/maden-kazalarina-gozcu-onlemi-43412196",
+   "zaman": "2026-12-13T07:00:00+03:00",
+   "kelimeler": [
+    "gozcu",
+    "kazal",
+    "maden",
+    "onlem"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
+  },
+  "c32d2db1469a": {
+   "id": "c32d2db1469a",
+   "kaynak": "Hürriyet",
+   "baslik": "Özal’ın gelinine veda",
+   "ozet": "Merhum 8’inci Cumhurbaşkanı Turgut Özal’ın oğlu Ahmet Özal ile 41 yıllık evliliği 2021 yılında sona eren ve bir süredir sağlık sorunları nedeniyle hastanede tedavi gören Ayşe Elvan Topçu son yolculuğuna uğurlandı.",
+   "link": "https://www.hurriyet.com.tr/gundem/ozalin-gelinine-veda-43412208",
+   "zaman": "2026-12-13T07:00:00+03:00",
+   "kelimeler": [
+    "gelin",
+    "in",
+    "ozal",
+    "veda"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "43227610842f": {
+   "id": "43227610842f",
+   "kaynak": "Hürriyet",
+   "baslik": "Cumhurbaşkanı Erdoğan’ın Şam ziyareti 2027’nin ilk çeyreğinde",
+   "ozet": "Cumhurbaşkanı Erdoğan, Başbakanlık dönemi olan Ocak 2011’de gerçekleştirdiği son Şam ziyaretinin ardından yaklaşık 16 yıl sonra Suriye’yi ziyaret edecek. Ziyaretin 2027’nin ilk çeyreğinde yapılması planlanıyor.",
+   "link": "https://www.hurriyet.com.tr/gundem/cumhurbaskani-erdoganin-sam-ziyareti-2027nin-ilk-ceyreginde-43412211",
+   "zaman": "2026-12-13T07:00:00+03:00",
+   "kelimeler": [
+    "2027",
+    "ceyre",
+    "cumhu",
+    "erdog",
+    "ilk",
+    "in",
+    "nin",
+    "sam",
+    "ziyar"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "0aed1c099375": {
+   "id": "0aed1c099375",
+   "kaynak": "Hürriyet",
+   "baslik": "Özel’den Yavuzyılmaz yorumu: Hatası varsa hesaptan kaçmaz",
+   "ozet": "Özgür Özel, Zonguldak Milletvekili Deniz Yavuzyılmaz’ın istifasıyla ilgili “Geçmişte bir hata, kusur varsa hesabını vermekten kaçacak birisi değil” yorumu yaptı.",
+   "link": "https://www.hurriyet.com.tr/gundem/ozelden-yavuzyilmaz-yorumu-hatasi-varsa-hesaptan-kacmaz-43412213",
+   "zaman": "2026-12-13T07:00:00+03:00",
+   "kelimeler": [
+    "den",
+    "hatas",
+    "hesap",
+    "kacma",
+    "ozel",
+    "varsa",
+    "yavuz",
+    "yorum"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
+  },
+  "53240c28abe3": {
+   "id": "53240c28abe3",
+   "kaynak": "Hürriyet",
+   "baslik": "MHP Lideri Bahçeli: Bir Ahmedimiz daha var o da göreve dönmeli",
+   "ozet": "MHP Genel Başkanı Devlet Bahçeli, partisinin Siyaset ve Liderlik Okulu’nun 24’üncü Dönem Sertifika Töreni’ne katıldı.",
+   "link": "https://www.hurriyet.com.tr/gundem/mhp-lideri-bahceli-bir-ahmedimiz-daha-var-o-da-goreve-donmeli-43412215",
+   "zaman": "2026-12-13T07:00:00+03:00",
+   "kelimeler": [
+    "ahmed",
+    "bahce",
+    "donme",
+    "gorev",
+    "lider",
+    "mhp"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "aae1f2739fd7"
+  },
+  "ef5a445c532b": {
+   "id": "ef5a445c532b",
+   "kaynak": "Hürriyet",
+   "baslik": "Rusya ve Ukrayna’ya anlaşma taslağI gönderdik",
+   "ozet": "Dışişleri Bakanı Hakan Fidan, Karadeniz’de seyrüsefer güvenliğinin sağlanmasının Rusya ile Ukrayna arasındaki savaşın sona erdirilmesinden geçtiğini söyledi.",
+   "link": "https://www.hurriyet.com.tr/gundem/rusya-ve-ukraynaya-anlasma-taslagi-gonderdik-43412222",
+   "zaman": "2026-12-13T07:00:00+03:00",
+   "kelimeler": [
+    "anlas",
+    "gonde",
+    "rusya",
+    "tasla",
+    "ukray",
+    "ya"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "13.12 07:16:01  15 yeni haber",
   "13.12 07:04:27  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): Hürriyet · Maltepe'de gece yarısı feci kaza! 7 kişi hastanelik oldu",
   "13.12 06:46:27  2 yeni haber",
   "13.12 04:01:24  1 yeni haber",
@@ -31242,8 +31471,7 @@
   "10.12 23:01:19  7 yeni haber",
   "10.12 22:31:31  2 yeni haber",
   "10.12 22:18:04  4 yeni haber",
-  "10.12 22:01:49  4 yeni haber",
-  "10.12 21:45:57  5 yeni haber"
+  "10.12 22:01:49  4 yeni haber"
  ],
  "otomatik": false
 }
