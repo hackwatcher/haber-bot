@@ -1,92 +1,5 @@
 {
  "haberler": {
-  "53439ef1c7a9": {
-   "id": "53439ef1c7a9",
-   "kaynak": "TRT Haber",
-   "baslik": "Nvidia, Çin casusu skandalı iddialarının ardından Huang'ın maaşını 1 dolara düşürdü",
-   "ozet": "Nvidia, Jensen Huang'ı üst yönetici görevine iade etmesinin ardından maaşını 1 dolara düşürdü ve ABD ihracat kısıtlamalarının olası ihlalleri nedeniyle yüksek para cezalarıyla karşı karşıya kalabileceği uyarısında bulundu.",
-   "link": "https://www.trthaber.com/haber/dunya/nvidia-cin-casusu-skandali-iddialarinin-ardindan-huangin-maasini-1-dolara-dusurdu-966031.html",
-   "zaman": "2026-12-10T06:37:00+03:00",
-   "kelimeler": [
-    "ardin",
-    "casus",
-    "cin",
-    "dolar",
-    "dusur",
-    "huang",
-    "iddia",
-    "in",
-    "maasi",
-    "nvidi",
-    "skand"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "9e4a97b0b299": {
-   "id": "9e4a97b0b299",
-   "kaynak": "TRT Haber",
-   "baslik": "İran'da grip salgını ve doğal gaz kıtlığı nedeniyle kamu kurumları tatil edildi",
-   "ozet": "İran genelinde on milyonlarca kişi, ABD ve İsrail ile yaşanan savaşın derinleştirdiği yakıt kıtlığı ve grip salgınının yayılması nedeniyle hükümet tarafından ilan edilen ani tatil kararını uyguluyor.",
-   "link": "https://www.trthaber.com/haber/dunya/iranda-grip-salgini-ve-dogal-gaz-kitligi-nedeniyle-kamu-kurumlari-tatil-edildi-966032.html",
-   "zaman": "2026-12-10T06:42:00+03:00",
-   "kelimeler": [
-    "dogal",
-    "edild",
-    "gaz",
-    "grip",
-    "iran",
-    "kamu",
-    "kitli",
-    "kurum",
-    "neden",
-    "salgi",
-    "tatil"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "710708ef23cc"
-  },
-  "3f027b7363ba": {
-   "id": "3f027b7363ba",
-   "kaynak": "TRT Haber",
-   "baslik": "Anthropic, Claude yapay zekasının güvenlik sistemlerini kırmak için kullanılmasını engellemeye çalışıyor",
-   "ozet": "Yapay zeka devi Anthropic, Claude modellerinin kritik dijital güvenlik sistemlerine sızma yolları bulmak amacıyla kullanılmasını engellemeye yönelik güvenlik önlemleri aldığını duyurdu.",
-   "link": "https://www.trthaber.com/haber/dunya/anthropic-claude-yapay-zekasinin-guvenlik-sistemlerini-kirmak-icin-kullanilmasini-engellemeye-calisiyor-966033.html",
-   "zaman": "2026-12-10T06:44:00+03:00",
-   "kelimeler": [
-    "anthr",
-    "calis",
-    "claud",
-    "engel",
-    "guven",
-    "kirma",
-    "kulla",
-    "siste",
-    "yapay",
-    "zekas"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "f591e497ee09": {
-   "id": "f591e497ee09",
-   "kaynak": "TRT Haber",
-   "baslik": "ChatGPT'den saldırgana: Seni ihbar etmeyeceğim",
-   "ozet": "Mahkeme belgelerindeki iddialara göre ChatGPT, \"polisi aramayacağına\" söz verdikten sonra Kanadalı bir saldırgana okul saldırısında en fazla can kaybının nasıl verdirileceğini anlattı.",
-   "link": "https://www.trthaber.com/haber/dunya/chatgptden-saldirgana-seni-ihbar-etmeyecegim-966034.html",
-   "zaman": "2026-12-10T06:46:00+03:00",
-   "kelimeler": [
-    "chatg",
-    "den",
-    "etmey",
-    "ihbar",
-    "saldi",
-    "seni"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "f04e7b4708dd": {
    "id": "f04e7b4708dd",
    "kaynak": "TRT Haber",
@@ -31625,9 +31538,49 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "a049b2620a54"
+  },
+  "d2de11a84608": {
+   "id": "d2de11a84608",
+   "kaynak": "Hürriyet",
+   "baslik": "Maltepe'de gece yarısı feci kaza! 7 kişi hastanelik oldu",
+   "ozet": "Maltepe'de saat 03.00 sıralarında kontrolden çıkan lüks otomobil, önünde seyreden araca arkadan çarptı. Kazada 7 kişi yaralanırken, olay yerine çok sayıda ekip sevk edildi. Yaralılar ambulanslarla hastaneye kaldırılırken, araçların çekilmesinin ardından trafik normale döndü.",
+   "link": "https://www.hurriyet.com.tr/gundem/maltepede-gece-yarisi-feci-kaza-7-kisi-hastanelik-oldu-43412312",
+   "zaman": "2026-12-13T06:31:16+03:00",
+   "kelimeler": [
+    "feci",
+    "gece",
+    "hasta",
+    "kaza",
+    "kisi",
+    "malte",
+    "yaris"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
+  },
+  "36a0a57f86e4": {
+   "id": "36a0a57f86e4",
+   "kaynak": "Hürriyet",
+   "baslik": "Eskişehir'de otomobilde egzoz gazından zehirlenen 2 genç yoğun bakımda",
+   "ozet": "Eskişehir'de bir binanın kapalı garajında otomobilin içinde otururken egzoz gazından zehirlendikleri belirtilen Melek P. (16) ile Samet Okan T. (18), hastaneye kaldırıldı. Yoğun bakımda tedavi altına alınan iki gencin hayati tehlikesinin bulunduğu öğrenildi.",
+   "link": "https://www.hurriyet.com.tr/gundem/eskisehirde-otomobilde-egzoz-gazindan-zehirlenen-2-genc-yogun-bakimda-43412314",
+   "zaman": "2026-12-13T06:37:34+03:00",
+   "kelimeler": [
+    "bakim",
+    "egzoz",
+    "eskis",
+    "gazin",
+    "genc",
+    "otomo",
+    "yogun",
+    "zehir"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "13.12 06:46:27  2 yeni haber",
   "13.12 04:01:24  1 yeni haber",
   "13.12 03:46:02  1 yeni haber",
   "13.12 03:31:15  1 yeni haber",
@@ -31826,8 +31779,7 @@
   "10.12 22:18:04  4 yeni haber",
   "10.12 22:01:49  4 yeni haber",
   "10.12 21:45:57  5 yeni haber",
-  "10.12 21:31:10  6 yeni haber",
-  "10.12 21:16:08  2 yeni haber"
+  "10.12 21:31:10  6 yeni haber"
  ],
  "otomatik": false
 }
