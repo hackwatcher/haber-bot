@@ -1,63 +1,5 @@
 {
  "haberler": {
-  "c91384e94564": {
-   "id": "c91384e94564",
-   "kaynak": "TRT Haber",
-   "baslik": "Temsilcimiz Beşiktaş Bayer Leverkusen'e 4 golle mağlup oldu",
-   "ozet": "Temsilcimiz Beşiktaş, UEFA Avrupa Ligi'nin 6. haftasında deplasmanda Almanya ekibi Bayer Leverkusen'e 40 mağlup oldu.",
-   "link": "https://www.trthaber.com/haber/gundem/temsilcimiz-besiktas-bayer-leverkusene-4-golle-maglup-oldu-966160.html",
-   "zaman": "2026-12-11T01:05:00+03:00",
-   "kelimeler": [
-    "bayer",
-    "besik",
-    "golle",
-    "lever",
-    "maglu",
-    "temsi"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "AA"
-   ]
-  },
-  "b258a579a95d": {
-   "id": "b258a579a95d",
-   "kaynak": "AA",
-   "baslik": "Beşiktaş, Bayer Leverkusen deplasmanından mağlup ayrılıyor",
-   "ozet": "Beşiktaş, UEFA Avrupa Ligi'nde Bayer Leverkusen'e 4-0 yenildi.",
-   "link": "https://www.aa.com.tr/tr/spor/besiktas-bayer-leverkusen-deplasmanindan-maglup-ayriliyor/4155191",
-   "zaman": "2026-12-11T01:06:42+03:00",
-   "kelimeler": [
-    "ayril",
-    "bayer",
-    "besik",
-    "depla",
-    "lever",
-    "maglu"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "c91384e94564"
-  },
-  "b593e279c9fb": {
-   "id": "b593e279c9fb",
-   "kaynak": "TRT Haber",
-   "baslik": "Temsilcimiz Beşiktaş Almanya deplasmanından puansız dönüyor",
-   "ozet": "Temsilcimiz Beşiktaş, UEFA Avrupa Ligi'nin 6. haftasında deplasmanda Almanya ekibi Bayer Leverkusen'e 40 mağlup oldu.",
-   "link": "https://www.trthaber.com/haber/gundem/temsilcimiz-besiktas-almanya-deplasmanindan-puansiz-donuyor-966160.html",
-   "zaman": "2026-12-11T01:05:00+03:00",
-   "kelimeler": [
-    "alman",
-    "besik",
-    "depla",
-    "donuy",
-    "puans",
-    "temsi"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "ff710cbfb51d": {
    "id": "ff710cbfb51d",
    "kaynak": "Hürriyet",
@@ -95,26 +37,6 @@
     "kriti",
     "ortak",
     "yuzde"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "2fdfc74577aa": {
-   "id": "2fdfc74577aa",
-   "kaynak": "AA",
-   "baslik": "UEFA Konferans Ligi'nin 5. haftası, 8 maçla sona erdi",
-   "ozet": "Avrupa futbolunun kulüp düzeyindeki üç numaralı turnuvasının 5. haftasında TSİ 23.00'te başlayan karşılaşmalar tamamlandı.",
-   "link": "https://www.aa.com.tr/tr/spor/uefa-konferans-liginin-5-haftasi-8-macla-sona-erdi/4155188",
-   "zaman": "2026-12-11T01:05:25+03:00",
-   "kelimeler": [
-    "erdi",
-    "hafta",
-    "konfe",
-    "ligi",
-    "macla",
-    "nin",
-    "sona",
-    "uefa"
    ],
    "durum": "yeni",
    "oncelikli": false
@@ -164,24 +86,6 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "f6bbf142d8d7"
-  },
-  "be432f2beedd": {
-   "id": "be432f2beedd",
-   "kaynak": "AA",
-   "baslik": "Beşiktaş, Leverkusen deplasmanından golsüz ve puansız döndü",
-   "ozet": "UEFA Avrupa Ligi'nin 6. haftasında Almanya'da Bayer Leverkusen'e 4-0 yenilen Beşiktaş, organizasyonda ikinci yenilgisini aldı.",
-   "link": "https://www.aa.com.tr/tr/spor/besiktas-leverkusen-deplasmanindan-golsuz-ve-puansiz-dondu/4155191",
-   "zaman": "2026-12-11T01:06:42+03:00",
-   "kelimeler": [
-    "besik",
-    "depla",
-    "dondu",
-    "golsu",
-    "lever",
-    "puans"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
   },
   "ecbc8e73507a": {
    "id": "ecbc8e73507a",
@@ -24865,7 +24769,8 @@
    "durum": "yeni",
    "oncelikli": false,
    "diger_kaynaklar": [
-    "Hürriyet"
+    "Hürriyet",
+    "AA"
    ]
   },
   "d3ec6fdc4844": {
@@ -25093,7 +24998,9 @@
    ],
    "durum": "yeni",
    "oncelikli": false,
-   "diger_kaynaklar": []
+   "diger_kaynaklar": [
+    "Hürriyet"
+   ]
   },
   "82dc906452d7": {
    "id": "82dc906452d7",
@@ -25328,7 +25235,8 @@
    "diger_kaynaklar": [
     "Sözcü",
     "Hürriyet",
-    "NTV"
+    "NTV",
+    "TRT Haber"
    ]
   },
   "f197658393ef": {
@@ -25454,6 +25362,67 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "c0097ee0994a"
+  },
+  "86c7449a5191": {
+   "id": "86c7449a5191",
+   "kaynak": "AA",
+   "baslik": "Çorum, Samsun ve Sinop'ta eğitime kar engeli",
+   "ozet": "Çorum, Samsun ve Sinop'ta kar yağışı ve buzlanma dolayısıyla bazı ilçelerde eğitime 1 gün ara verildi.",
+   "link": "https://www.aa.com.tr/tr/gundem/corum-samsun-ve-sinopta-egitime-kar-engeli/4157676",
+   "zaman": "2026-12-13T22:28:59+03:00",
+   "kelimeler": [
+    "corum",
+    "egiti",
+    "engel",
+    "kar",
+    "samsu",
+    "sinop",
+    "ta"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "4d1d871fb277"
+  },
+  "e41ab4b29473": {
+   "id": "e41ab4b29473",
+   "kaynak": "Hürriyet",
+   "baslik": "Cumhurbaşkanı Erdoğan, G20 Zirvesi için ABD'de",
+   "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, 14-15 Aralık'ta düzenlenecek 21. G20 Liderler Zirvesi'ne katılmak için ABD'nin Miami şehrine geldi.",
+   "link": "https://www.hurriyet.com.tr/gundem/cumhurbaskani-erdogan-g20-zirvesi-icin-abdde-43413312",
+   "zaman": "2026-12-14T00:58:00+03:00",
+   "kelimeler": [
+    "abd",
+    "cumhu",
+    "erdog",
+    "g20",
+    "zirve"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "d8dbcc5295a2"
+  },
+  "364478f54a27": {
+   "id": "364478f54a27",
+   "kaynak": "TRT Haber",
+   "baslik": "DMM'den 'Türkiyenin başka bir ülkeye uçak hibe ettiği' iddialarına yalanlama",
+   "ozet": "Cumhurbaşkanlığı İletişim Başkanlığı Dezenformasyonla Mücadele Merkezi \"Türkiyenin başka bir ülkeye uçak hibe ettiği\" iddialarını yalanladı.",
+   "link": "https://www.trthaber.com/haber/gundem/dmmden-turkiyenin-baska-bir-ulkeye-ucak-hibe-ettigi-iddialarina-yalanlama-966441.html",
+   "zaman": "2026-12-14T01:00:00+03:00",
+   "kelimeler": [
+    "baska",
+    "den",
+    "dmm",
+    "ettig",
+    "hibe",
+    "iddia",
+    "turki",
+    "ucak",
+    "ulkey",
+    "yalan"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "d7e5d2c4749e"
   }
  },
  "kayit": [
