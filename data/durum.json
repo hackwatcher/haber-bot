@@ -1,49 +1,5 @@
 {
  "haberler": {
-  "929f27cf0310": {
-   "id": "929f27cf0310",
-   "kaynak": "AA",
-   "baslik": "Meteorolojiden 22 il için sarı kodlu uyarı",
-   "ozet": "Meteoroloji Genel Müdürlüğü (MGM), Ankara'nın da aralarında bulunduğu 22 il için sarı kodlu meteorolojik uyarıda bulundu.",
-   "link": "https://www.aa.com.tr/tr/gundem/meteorolojiden-22-il-icin-sari-kodlu-uyari/4154746",
-   "zaman": "2026-12-10T17:56:39+03:00",
-   "kelimeler": [
-    "22",
-    "il",
-    "kodlu",
-    "meteo",
-    "sari",
-    "uyari"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "TRT Haber"
-   ]
-  },
-  "d735169bc552": {
-   "id": "d735169bc552",
-   "kaynak": "TRT Haber",
-   "baslik": "AK Parti Genel Sekreteri İnan, İzmir'deki iş dünyası temsilcileri ile görüştü",
-   "ozet": "AK Parti Genel Sekreteri Eyyüp Kadir İnan, İzmir Ticaret Odası Yönetim Kurulu Başkanı Mahmut Özgener, Ege Bölgesi Sanayi Odası Yönetim Kurulu Başkanı Mustafa Karabağlı ve İzmir Ticaret Borsası Yönetim Kurulu Başkanı Ömer Gökhan Tuncer ile bir araya geldi.",
-   "link": "https://www.trthaber.com/haber/guncel/ak-parti-genel-sekreteri-inan-izmirdeki-is-dunyasi-temsilcileri-ile-gorustu-966134.html",
-   "zaman": "2026-12-10T18:01:00+03:00",
-   "kelimeler": [
-    "ak",
-    "deki",
-    "dunya",
-    "genel",
-    "gorus",
-    "inan",
-    "is",
-    "izmir",
-    "parti",
-    "sekre",
-    "temsi"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "ef28d109b3a0": {
    "id": "ef28d109b3a0",
    "kaynak": "AA",
@@ -26339,7 +26295,10 @@
     "karde"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "020955666508": {
    "id": "020955666508",
@@ -26396,9 +26355,122 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "c3440cd62767": {
+   "id": "c3440cd62767",
+   "kaynak": "AA",
+   "baslik": "TBMM Başkanı Kurtulmuş, \"Kadim Dostlar Buluşması\" programına katıldı",
+   "ozet": "Türkiye Büyük Millet Meclisi Başkanı Numan Kurtulmuş, Kadim Dostlar Derneği üyeleriyle bir araya geldi.",
+   "link": "https://www.aa.com.tr/tr/gundem/tbmm-baskani-kurtulmus-kadim-dostlar-bulusmasi-programina-katildi/4157487",
+   "zaman": "2026-12-13T17:33:23+03:00",
+   "kelimeler": [
+    "baska",
+    "bulus",
+    "dostl",
+    "kadim",
+    "katil",
+    "kurtu",
+    "progr",
+    "tbmm"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "1541e8d1eb73": {
+   "id": "1541e8d1eb73",
+   "kaynak": "TRT Haber",
+   "baslik": "Antalya'da dereye düşen iki kardeş için arama çalışmaları yapılıyor",
+   "ozet": "Antalya'nın Serik ilçesindeki Tekke Deresi'ne düşen 8 ve 10 yaşlarındaki iki kardeş için arama çalışması başlatıldı.",
+   "link": "https://www.trthaber.com/haber/turkiye/antalyada-dereye-dusen-iki-kardes-icin-arama-calismalari-yapiliyor-966426.html",
+   "zaman": "2026-12-13T17:41:00+03:00",
+   "kelimeler": [
+    "antal",
+    "arama",
+    "calis",
+    "derey",
+    "dusen",
+    "iki",
+    "karde",
+    "yapil"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "fb6e8e485c4b"
+  },
+  "e61fab7d51b9": {
+   "id": "e61fab7d51b9",
+   "kaynak": "Hürriyet",
+   "baslik": "Kurtulmuş'tan \"Kadim Dostlar\" buluşmasında küresel rol vurgusu: Türkiye yeni dünya düzeninde önemli bir aktör",
+   "ozet": "TBMM Başkanı Numan Kurtulmuş, Filizi Köşk'te ortak idealleri paylaştığı yol arkadaşlarıyla buluştu; Türkiye'nin tarihi birikimi ve siyasi tecrübesiyle küresel dengelerin kurulmasında belirleyici rol oynadığını ifade etti.",
+   "link": "https://www.hurriyet.com.tr/gundem/kurtulmustan-kadim-dostlar-bulusmasinda-kuresel-rol-vurgusu-turkiye-yeni-dunya-duzeninde-onemli-bir-aktor-43413033",
+   "zaman": "2026-12-13T17:43:50+03:00",
+   "kelimeler": [
+    "aktor",
+    "bulus",
+    "dostl",
+    "dunya",
+    "duzen",
+    "kadim",
+    "kures",
+    "kurtu",
+    "oneml",
+    "rol",
+    "tan",
+    "turki",
+    "vurgu",
+    "yeni"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "6ad026a6968a": {
+   "id": "6ad026a6968a",
+   "kaynak": "TRT Haber",
+   "baslik": "Lisanslı depodaki 13 bin 100 tonluk buğday eksikliğine soruşturma",
+   "ozet": "Ticaret Bakanlığı, Muş'un Bulanık ilçesindeki lisanslı depoda tespit edilen 13 bin 100 tonluk buğday eksikliğine ilişkin, \"Şirket yetkilileri tutuklanmış olup, halihazırda savcılık ve Ticaret Bakanlığımız müfettişleri tarafından koordineli olarak yürütülen soruşturma çalışmaları…",
+   "link": "https://www.trthaber.com/haber/ekonomi/lisansli-depodaki-13-bin-100-tonluk-bugday-eksikligine-sorusturma-966427.html",
+   "zaman": "2026-12-13T17:47:00+03:00",
+   "kelimeler": [
+    "100",
+    "13",
+    "bin",
+    "bugda",
+    "depod",
+    "eksik",
+    "lisan",
+    "sorus",
+    "tonlu"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "08ade2fd19b1": {
+   "id": "08ade2fd19b1",
+   "kaynak": "BBC Türkçe",
+   "baslik": "Özgür Özel: Manisa Büyükşehir Belediye Başkanı Besim Dutlulu görevinin başında ve Yeni Parti'de",
+   "ozet": "YENİ Parti Genel Başkanı Özgür Özel, Manisa Büyükşehir Belediye Başkanı Besim Dutlulu'nun partisinden ayrılmayacağını ve görevine devam edeceğini açıkladı",
+   "link": "https://www.bbc.com/turkce/articles/cqn70p1x7jymo",
+   "zaman": "2026-12-13T17:47:42+03:00",
+   "kelimeler": [
+    "basin",
+    "baska",
+    "beled",
+    "besim",
+    "buyuk",
+    "dutlu",
+    "gorev",
+    "manis",
+    "ozel",
+    "ozgur",
+    "parti",
+    "yeni"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "13.12 18:01:26  4 yeni haber",
   "13.12 17:46:18  2 yeni haber",
   "13.12 17:31:13  1 yeni haber",
   "13.12 17:16:03  5 yeni haber",
@@ -26597,8 +26669,7 @@
   "11.12 11:31:42  11 yeni haber",
   "11.12 11:16:04  8 yeni haber",
   "11.12 11:01:22  6 yeni haber",
-  "11.12 10:48:15  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): NTV · Karayollarında kaza riskine karşı yeni uygulama başlıyor",
-  "11.12 10:46:18  10 yeni haber"
+  "11.12 10:48:15  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): NTV · Karayollarında kaza riskine karşı yeni uygulama başlıyor"
  ],
  "otomatik": false
 }
