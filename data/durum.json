@@ -26203,7 +26203,10 @@
     "trabz"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "1693f3460e3d": {
    "id": "1693f3460e3d",
@@ -31774,6 +31777,23 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "90d56160613f": {
+   "id": "90d56160613f",
+   "kaynak": "TRT Haber",
+   "baslik": "FenerbahçeTrabzonspor rekabetinde 140. randevu",
+   "ozet": "Fenerbahçe, Trendyol Süper Lig'in 15. haftasında bugün Trabzonspor'u konuk edecek. İki ekip, 19.00'da başlayacak müsabakayla toplamda 140. kez karşı karşıya gelecek.",
+   "link": "https://www.trthaber.com/haber/gundem/fenerbahce-trabzonspor-rekabetinde-140-randevu-966383.html",
+   "zaman": "2026-12-13T03:40:00+03:00",
+   "kelimeler": [
+    "140",
+    "fener",
+    "rande",
+    "rekab"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "a049b2620a54"
   }
  },
  "kayit": [
