@@ -1,25 +1,5 @@
 {
  "haberler": {
-  "3238af41f481": {
-   "id": "3238af41f481",
-   "kaynak": "TRT Haber",
-   "baslik": "Üniversite sınavının kurucusundan yapay zeka çağrısı: Bu sınav artık kaldırılmalı",
-   "ozet": "Güney Kore üniversite giriş sınavı Suneung'un tasarımcısı Park Dosoon, sınavın ezberciliği bitirme ve üniversite baskısını azaltma hedeflerinde başarısız olduğunu söyleyerek tamamen kaldırılması çağrısı yaptı.",
-   "link": "https://www.trthaber.com/haber/dunya/universite-sinavinin-kurucusundan-yapay-zeka-cagrisi-bu-sinav-artik-kaldirilmali-966156.html",
-   "zaman": "2026-12-11T00:02:00+03:00",
-   "kelimeler": [
-    "artik",
-    "cagri",
-    "kaldi",
-    "kuruc",
-    "sinav",
-    "unive",
-    "yapay",
-    "zeka"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "ebb5ad1f7882": {
    "id": "ebb5ad1f7882",
    "kaynak": "AA",
@@ -25306,9 +25286,67 @@
    ],
    "durum": "engelli",
    "oncelikli": true
+  },
+  "7c8ebb4fc2cf": {
+   "id": "7c8ebb4fc2cf",
+   "kaynak": "TRT Haber",
+   "baslik": "3 ilde eğitime ara verildi",
+   "ozet": "Samsun, Ordu ve Sinop'un bazı ilçelerinde kar yağışı ile buzlanma nedeniyle bugün eğitime ara verildi.",
+   "link": "https://www.trthaber.com/haber/turkiye/3-ilde-egitime-ara-verildi-966436.html",
+   "zaman": "2026-12-13T22:36:00+03:00",
+   "kelimeler": [
+    "ara",
+    "egiti",
+    "ilde",
+    "veril"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "b99833a98d16"
+  },
+  "cfa69012a838": {
+   "id": "cfa69012a838",
+   "kaynak": "Hürriyet",
+   "baslik": "Ordu'nun Akkuş ilçesinde eğitime 1 gün ara verildi",
+   "ozet": "Ordu'nun Akkuş ilçesinde kar yağışı nedeniyle 1 gün ara verildiği bildirildi.",
+   "link": "https://www.hurriyet.com.tr/gundem/ordunun-akkus-ilcesinde-egitime-1-gun-ara-verildi-43413275",
+   "zaman": "2026-12-14T00:01:42+03:00",
+   "kelimeler": [
+    "akkus",
+    "ara",
+    "egiti",
+    "gun",
+    "ilces",
+    "nun",
+    "ordu",
+    "veril"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "d8dbcc5295a2": {
+   "id": "d8dbcc5295a2",
+   "kaynak": "NTV",
+   "baslik": "Cumhurbaşkanı Erdoğan ABD'ye gitti. Gözler Trump görüşmesinde",
+   "ozet": "Cumhurbaşkanı Erdoğan Miami'de düzenlenecek 21. G20 Liderler Zirvesi'ne katılmak üzere ABD'ye gitti. Erdoğan'ın bugün ABD Başkanı Donald Trump ile bir görüşme gerçekleşmesi bekleniyor.",
+   "link": "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-abdye-gitti-gozler-trump-gorusmesinde-1755298",
+   "zaman": "2026-12-14T00:03:57+03:00",
+   "kelimeler": [
+    "abd",
+    "cumhu",
+    "erdog",
+    "gitti",
+    "gorus",
+    "gozle",
+    "trump",
+    "ye"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "14.12 00:16:04  2 yeni haber",
   "14.12 00:04:12  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): AA · 2026 Türkiye Satranç Şampiyonası Gaziantep'te sona erdi",
   "14.12 00:01:30  1 yeni haber",
   "13.12 23:15:59  2 yeni haber",
@@ -25507,8 +25545,7 @@
   "11.12 16:31:19  5 yeni haber",
   "11.12 16:16:02  3 yeni haber",
   "11.12 16:01:43  10 yeni haber",
-  "11.12 15:46:16  1 yeni haber",
-  "11.12 15:31:21  5 yeni haber"
+  "11.12 15:46:16  1 yeni haber"
  ],
  "otomatik": false
 }
