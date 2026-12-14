@@ -1,33 +1,5 @@
 {
  "haberler": {
-  "d981ab906948": {
-   "id": "d981ab906948",
-   "kaynak": "AA",
-   "baslik": "Bill Gates'ten \"yapay zekanın yaygınlaşmasıyla 2027'de her hafta siber saldırı yaşanacağı\" mesajı",
-   "ozet": "Microsoft'un kurucu ortağı Bill Gates, \"yapay zekanın küresel ölçekte giderek yaygınlaşmasıyla 2027'de siber saldırıların her hafta yaşanacağını\" belirtti.",
-   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/bill-gatesten-yapay-zekanin-yayginlasmasiyla-2027de-her-hafta-siber-saldiri-yasanacagi-mesaji/4156165",
-   "zaman": "2026-12-11T20:38:45+03:00",
-   "kelimeler": [
-    "2027",
-    "bill",
-    "gates",
-    "hafta",
-    "her",
-    "mesaj",
-    "saldi",
-    "siber",
-    "ten",
-    "yapay",
-    "yasan",
-    "yaygi",
-    "zekan"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "TRT Haber"
-   ]
-  },
   "5636d8464904": {
    "id": "5636d8464904",
    "kaynak": "TRT Haber",
@@ -23184,7 +23156,8 @@
    "durum": "yeni",
    "oncelikli": false,
    "diger_kaynaklar": [
-    "Sözcü"
+    "Sözcü",
+    "AA"
    ]
   },
   "df98e855a738": {
@@ -23682,9 +23655,79 @@
    "durum": "tekrar",
    "oncelikli": true,
    "tekrar_of": "f45e9ee18038"
+  },
+  "c828da36f25c": {
+   "id": "c828da36f25c",
+   "kaynak": "BBC Türkçe",
+   "baslik": "G-20 zirvesi: Putin 'Barış için AB ve ABD'yle çalışmaya hazırız' dedi",
+   "ozet": "ABD'nin Miami kentinde düzenlenen G-20 zirvesinde video bağlantısıyla katılan Rusya lideri Vladimir Putin ülkesinin Ukrayna savaşını sona erdirmek için ABD ve AB dahil diğer ortaklarla çalışmaya hazır olduğunu söyledi.",
+   "link": "https://www.bbc.com/turkce/articles/cvj6l4gnx87yo",
+   "zaman": "2026-12-14T20:31:56+03:00",
+   "kelimeler": [
+    "20",
+    "ab",
+    "abd",
+    "baris",
+    "calis",
+    "hazir",
+    "putin",
+    "yle",
+    "zirve"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "ec9369c28cfc": {
+   "id": "ec9369c28cfc",
+   "kaynak": "AA",
+   "baslik": "ABD Başkanı Trump, G20 liderlerini Miami'deki otelinde ağırlıyor",
+   "ozet": "Trump, hem ABD Başkanı hem de zirvenin gerçekleştirildiği Trump National Doral Miami golf kulübünün sahibi olarak 2 gün sürecek toplantıya ev sahipliği yapıyor.",
+   "link": "https://www.aa.com.tr/tr/dunya/abd-baskani-trump-g20-liderlerini-miamideki-otelinde-agirliyor/4158707",
+   "zaman": "2026-12-14T20:33:27+03:00",
+   "kelimeler": [
+    "abd",
+    "agirl",
+    "baska",
+    "deki",
+    "g20",
+    "lider",
+    "miami",
+    "oteli",
+    "trump"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "204860a17a38"
+  },
+  "874548bd77bf": {
+   "id": "874548bd77bf",
+   "kaynak": "AA",
+   "baslik": "ABD, Rusya'nın sivil nükleer enerji ve Sakhalin-2 projeleriyle ilgili bazı işlemlere izin verdi",
+   "ozet": "ABD yönetimi, Rusya'nın sivil nükleer enerji projeleri ile Sakhalin-2 projesiyle bağlantılı belirli işlemlere yönelik yaptırım muafiyetlerini 18 Haziran 2027'ye kadar uzattı.",
+   "link": "https://www.aa.com.tr/tr/dunya/abd-rusyanin-sivil-nukleer-enerji-ve-sakhalin-2-projeleriyle-ilgili-bazi-islemlere-izin-verdi/4158715",
+   "zaman": "2026-12-14T20:35:39+03:00",
+   "kelimeler": [
+    "abd",
+    "bazi",
+    "enerj",
+    "ilgil",
+    "islem",
+    "izin",
+    "nin",
+    "nukle",
+    "proje",
+    "rusya",
+    "sakha",
+    "sivil",
+    "verdi"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "14.12 20:47:37  2 yeni haber",
+  "14.12 20:47:37  Akış okunamadı: Hürriyet: HTTPSConnectionPool(host='www.hurriyet.com.tr', port=443): Max retries exceeded with url: /rss/gundem (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hurriyet.com.tr', port=443) at 0x7c15476cdd30>, 'Connection to www.hurriyet.com.tr timed out. (connect timeout=20)'))",
   "14.12 20:32:39  1 yeni haber",
   "14.12 20:32:39  Akış okunamadı: Hürriyet: HTTPSConnectionPool(host='www.hurriyet.com.tr', port=443): Max retries exceeded with url: /rss/gundem (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hurriyet.com.tr', port=443) at 0x70c57cbcbe00>, 'Connection to www.hurriyet.com.tr timed out. (connect timeout=20)'))",
   "14.12 20:18:24  Paylaşıldı (otomatik, tek kart + Reels + Facebook_reels): TRT Haber · Bakan Kurum: Deprem bölgesinde indirimli ödeme için süre uzatılıyor",
@@ -23882,9 +23925,7 @@
   "12.12 17:31:12  2 yeni haber",
   "12.12 17:18:01  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): Hürriyet · Bursa'da midibüs, araçlara ve dükkana çarptı: Yaralılar var",
   "12.12 17:16:03  4 yeni haber",
-  "12.12 17:01:30  2 yeni haber",
-  "12.12 16:46:01  4 yeni haber",
-  "12.12 16:31:20  2 yeni haber"
+  "12.12 17:01:30  2 yeni haber"
  ],
  "otomatik": false
 }
