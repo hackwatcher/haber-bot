@@ -1,45 +1,5 @@
 {
  "haberler": {
-  "faf71ed4bd85": {
-   "id": "faf71ed4bd85",
-   "kaynak": "NTV",
-   "baslik": "Bartın'da maden ocağındaki parlama. Tutuklu sayısı 5'e çıktı",
-   "ozet": "Bartın'da 3 kişinin hayatını kaybettiği, 13 kişinin yaralandığı özel maden ocağındaki parlama ve göçükle ilgili tutuklu sayısı 5'e yükseldi.",
-   "link": "https://www.ntv.com.tr/turkiye/bartinda-maden-ocagindaki-parlama-tutuklu-sayisi-5e-cikti-1755069",
-   "zaman": "2026-12-11T21:51:24+03:00",
-   "kelimeler": [
-    "barti",
-    "cikti",
-    "maden",
-    "ocagi",
-    "parla",
-    "sayis",
-    "tutuk"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "fc568f41dc27"
-  },
-  "ed39f3145a9c": {
-   "id": "ed39f3145a9c",
-   "kaynak": "TRT Haber",
-   "baslik": "Bartın'da maden ocağındaki göçükle ilgili bir şüpheli daha tutuklandı",
-   "ozet": "Bartın'ın Amasra ilçesinde 3 kişinin hayatını kaybettiği, 13 kişinin yaralandığı özel maden ocağındaki parlama ve göçükle ilgili dün tutuklanan 4 işletme sorumlusunun ardından bir işletme sorumlusu daha tutuklandı.",
-   "link": "https://www.trthaber.com/haber/turkiye/bartinda-maden-ocagindaki-gocukle-ilgili-bir-supheli-daha-tutuklandi-966287.html",
-   "zaman": "2026-12-11T21:58:00+03:00",
-   "kelimeler": [
-    "barti",
-    "gocuk",
-    "ilgil",
-    "maden",
-    "ocagi",
-    "suphe",
-    "tutuk"
-   ],
-   "durum": "tekrar",
-   "oncelikli": true,
-   "tekrar_of": "fc568f41dc27"
-  },
   "1a02999a5a28": {
    "id": "1a02999a5a28",
    "kaynak": "TRT Haber",
@@ -22318,7 +22278,8 @@
     "yardi"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "cb3d8386a827": {
    "id": "cb3d8386a827",
@@ -23773,9 +23734,104 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "0965a8ab99c3": {
+   "id": "0965a8ab99c3",
+   "kaynak": "TRT Haber",
+   "baslik": "İran ordusu: Hürmüz Boğazı'nda mayına çarpan 6'ncı petrol tankeri alev aldı",
+   "ozet": "İran ordusu, Hürmüz Boğazı'nın doğusunda yasaklı bölgede seyreden bir petrol tankerinin deniz mayınına çarpması sonucu alev aldığını bildirdi.",
+   "link": "https://www.trthaber.com/haber/dunya/iran-ordusu-hurmuz-bogazinda-mayina-carpan-6nci-petrol-tankeri-alev-aldi-966538.html",
+   "zaman": "2026-12-14T21:23:00+03:00",
+   "kelimeler": [
+    "aldi",
+    "alev",
+    "bogaz",
+    "carpa",
+    "hurmu",
+    "iran",
+    "mayin",
+    "nci",
+    "nda",
+    "ordus",
+    "petro",
+    "tanke"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "45515af6b9b5"
+  },
+  "4423c2824199": {
+   "id": "4423c2824199",
+   "kaynak": "Hürriyet",
+   "baslik": "İçişleri Bakanlığı'ndan Burdur Vali Yardımcısı Tuğçe Orhan hakkındaki iddialara ilşikin açıklama",
+   "ozet": "Burdur Vali Yardımcısı olarak görev yapan Tuğçe Orhan’a yönelik sosyal medyadaki iddialara yönelik İçişleri Bakanlığı'ndan açıklama geldi.",
+   "link": "https://www.hurriyet.com.tr/gundem/icisleri-bakanligindan-burdur-vali-yardimcisi-tugce-orhan-hakkindaki-iddialara-ilsikin-aciklama-43414306",
+   "zaman": "2026-12-14T21:46:00+03:00",
+   "kelimeler": [
+    "acikl",
+    "bakan",
+    "burdu",
+    "hakki",
+    "icisl",
+    "iddia",
+    "ilsik",
+    "ndan",
+    "orhan",
+    "tugce",
+    "vali",
+    "yardi"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "2ca5258a566a"
+  },
+  "1681238e243c": {
+   "id": "1681238e243c",
+   "kaynak": "AA",
+   "baslik": "Finlandiya Cumhurbaşkanı, 6 ay içinde bir yapay zeka felaketi yaşanabileceğini söyledi",
+   "ozet": "Finlandiya Cumhurbaşkanı Alexander Stubb, yapay zekanın gelecek 6 ay içinde bir felakete yol açabileceğini öngördüğünü belirterek bu teknolojinin güvenli şekilde geliştirilmesi için uluslararası işbirliği çağrısında bulundu.",
+   "link": "https://www.aa.com.tr/tr/dunya/finlandiya-cumhurbaskani-6-ay-icinde-bir-yapay-zeka-felaketi-yasanabilecegini-soyledi/4158822",
+   "zaman": "2026-12-14T21:57:03+03:00",
+   "kelimeler": [
+    "ay",
+    "cumhu",
+    "felak",
+    "finla",
+    "icind",
+    "soyle",
+    "yapay",
+    "yasan",
+    "zeka"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "5b17747aab11": {
+   "id": "5b17747aab11",
+   "kaynak": "AA",
+   "baslik": "Hindistan Başbakanı Modi'den G20'de Küresel Güney ülkeleri için somut reform çağrısı",
+   "ozet": "Hindistan Başbakanı Narendra Modi, G20'nin yeni döneminde \"insan odaklı bir büyüme yaklaşımının\" benimsenmesi ve Küresel Güney ülkeleri için somut reform mekanizmalarının hayata geçirilmesi çağrısında bulundu.",
+   "link": "https://www.aa.com.tr/tr/dunya/hindistan-basbakani-modiden-g20de-kuresel-guney-ulkeleri-icin-somut-reform-cagrisi/4158823",
+   "zaman": "2026-12-14T21:57:40+03:00",
+   "kelimeler": [
+    "basba",
+    "cagri",
+    "den",
+    "g20",
+    "guney",
+    "hindi",
+    "kures",
+    "modi",
+    "refor",
+    "somut",
+    "ulkel"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "14.12 22:02:10  2 yeni haber",
   "14.12 21:45:59  2 yeni haber",
   "14.12 21:31:11  2 yeni haber",
   "14.12 21:16:05  4 yeni haber",
@@ -23974,8 +24030,7 @@
   "12.12 19:01:41  1 yeni haber",
   "12.12 18:46:13  2 yeni haber",
   "12.12 18:31:09  1 yeni haber",
-  "12.12 18:16:05  2 yeni haber",
-  "12.12 18:01:25  4 yeni haber"
+  "12.12 18:16:05  2 yeni haber"
  ],
  "otomatik": false
 }
