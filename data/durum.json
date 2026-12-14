@@ -1,76 +1,5 @@
 {
  "haberler": {
-  "b13cda63a53b": {
-   "id": "b13cda63a53b",
-   "kaynak": "NTV",
-   "baslik": "Karakeçili Belediye Başkanı Hüseyin Özçelik görevine iade edildi",
-   "ozet": "Sağlık çalışanlarını darbettiği iddiasıyla tutuklanan ve görevden uzaklaştırılan Kırıkkale'nin Karakeçili Belediye Başkanı Hüseyin Özçelik, tahliyesinin ardından görevine iade edildi.",
-   "link": "https://www.ntv.com.tr/turkiye/karakecili-belediye-baskani-huseyin-ozcelik-gorevine-iade-edildi-1755061",
-   "zaman": "2026-12-11T19:53:01+03:00",
-   "kelimeler": [
-    "baska",
-    "beled",
-    "edild",
-    "gorev",
-    "husey",
-    "iade",
-    "karak",
-    "ozcel"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "56f2ddb8b4ad"
-  },
-  "70f78402e3b3": {
-   "id": "70f78402e3b3",
-   "kaynak": "AA",
-   "baslik": "Eisenkot hükümetinin ilk gününde İsrail ordusunun Gazze'ye saldırılarında 8 Filistinli hayatını kaybetti",
-   "ozet": "İsrail'de yeni hükümetin kurulduğu ilk günde Gazze Şeridi'ne düzenlenen saldırılarda 1'i kız çocuğu, 2'si yeni evli çift olmak üzere 8 kişinin hayatını kaybettiği, 13 kişinin yaralandığı belirtildi.",
-   "link": "https://www.aa.com.tr/tr/dunya/eisenkot-hukumetinin-ilk-gununde-israil-ordusunun-gazzeye-saldirilarinda-8-filistinli-hayatini-kaybetti/4156130",
-   "zaman": "2026-12-11T19:54:54+03:00",
-   "kelimeler": [
-    "eisen",
-    "filis",
-    "gazze",
-    "gunun",
-    "hayat",
-    "hukum",
-    "ilk",
-    "israi",
-    "kaybe",
-    "ordus",
-    "saldi",
-    "ye"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "ad88398eb353"
-  },
-  "4be7034d4dbc": {
-   "id": "4be7034d4dbc",
-   "kaynak": "Hürriyet",
-   "baslik": "FETÖ üyesi eski Danıştay Genel Sekreteri Hasan Demir yakalandı",
-   "ozet": "'FETÖ silahlı terör örgütüne üye olmak' suçundan hakkında hapis cezası bulunan, eski Danıştay Genel Sekreteri Hasan Demir yakalandı.",
-   "link": "https://www.hurriyet.com.tr/gundem/feto-uyesi-eski-danistay-genel-sekreteri-hasan-demir-yakalandi-43410933",
-   "zaman": "2026-12-11T19:54:00+03:00",
-   "kelimeler": [
-    "danis",
-    "demir",
-    "eski",
-    "feto",
-    "genel",
-    "hasan",
-    "sekre",
-    "uyesi",
-    "yakal"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "NTV",
-    "TRT Haber"
-   ]
-  },
   "a3263d560609": {
    "id": "a3263d560609",
    "kaynak": "AA",
@@ -1102,32 +1031,6 @@
    ],
    "durum": "yeni",
    "oncelikli": false
-  },
-  "722e1d739eac": {
-   "id": "722e1d739eac",
-   "kaynak": "AA",
-   "baslik": "Eisenkot hükümetinin ilk gününde İsrail ordusunun Gazze'ye saldırılarında 10 Filistinli hayatını kaybetti",
-   "ozet": "İsrail'de yeni hükümetin kurulduğu ilk günde Gazze Şeridi'ne düzenlenen saldırılarda 1'i kız çocuğu, 2'si yeni evli çift olmak üzere 10 kişinin hayatını kaybettiği, en az 13 kişinin yaralandığı belirtildi.",
-   "link": "https://www.aa.com.tr/tr/dunya/eisenkot-hukumetinin-ilk-gununde-israil-ordusunun-gazzeye-saldirilarinda-10-filistinli-hayatini-kaybetti/4156130",
-   "zaman": "2026-12-11T19:54:54+03:00",
-   "kelimeler": [
-    "10",
-    "eisen",
-    "filis",
-    "gazze",
-    "gunun",
-    "hayat",
-    "hukum",
-    "ilk",
-    "israi",
-    "kaybe",
-    "ordus",
-    "saldi",
-    "ye"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "ad88398eb353"
   },
   "c434a16ad59e": {
    "id": "c434a16ad59e",
@@ -21682,7 +21585,10 @@
     "trump"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "0f429681291f": {
    "id": "0f429681291f",
@@ -23803,9 +23709,65 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "8f02c6aed09e"
+  },
+  "60c3110166aa": {
+   "id": "60c3110166aa",
+   "kaynak": "TRT Haber",
+   "baslik": "Trump: G20 liderleri ile barışı konuşacağız",
+   "ozet": "ABD Başkanı Donald Trump, \"G20 Zirvesi'nde savaş, ticaret ve barış gibi konuları görüşeceğiz\" açıklamasını yaptı.",
+   "link": "https://www.trthaber.com/haber/dunya/trump-g20-liderleri-ile-barisi-konusacagiz-966529.html",
+   "zaman": "2026-12-14T19:43:00+03:00",
+   "kelimeler": [
+    "baris",
+    "g20",
+    "konus",
+    "lider",
+    "trump"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "bf4d21ee1756"
+  },
+  "8c390da686a6": {
+   "id": "8c390da686a6",
+   "kaynak": "AA",
+   "baslik": "Hindistan'ın doğusundaki kömür madeninde meydana gelen patlamada 2 kişi öldü",
+   "ozet": "Madende mahsur kalan 53 işçi için arama kurtarma çalışmaları sürüyor.",
+   "link": "https://www.aa.com.tr/tr/dunya/hindistanin-dogusundaki-komur-madeninde-meydana-gelen-patlamada-2-kisi-oldu/4158653",
+   "zaman": "2026-12-14T19:48:07+03:00",
+   "kelimeler": [
+    "dogus",
+    "gelen",
+    "hindi",
+    "in",
+    "kisi",
+    "komur",
+    "maden",
+    "meyda",
+    "patla"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "178166ee5bfa": {
+   "id": "178166ee5bfa",
+   "kaynak": "AA",
+   "baslik": "Meteorolojiden denizlerde fırtına uyarısı",
+   "ozet": "Meteoroloji Genel Müdürlüğü, Ege ve Doğu Akdeniz için fırtına uyarısında bulundu.",
+   "link": "https://www.aa.com.tr/tr/gundem/meteorolojiden-denizlerde-firtina-uyarisi/4158660",
+   "zaman": "2026-12-14T19:52:47+03:00",
+   "kelimeler": [
+    "deniz",
+    "firti",
+    "meteo",
+    "uyari"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "14.12 20:01:31  2 yeni haber",
   "14.12 19:46:05  1 yeni haber",
   "14.12 19:30:56  2 yeni haber",
   "14.12 19:16:19  4 yeni haber",
@@ -24004,8 +23966,7 @@
   "12.12 16:15:56  2 yeni haber",
   "12.12 16:01:40  7 yeni haber",
   "12.12 15:46:09  4 yeni haber",
-  "12.12 15:31:09  5 yeni haber",
-  "12.12 15:19:26  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): AA · Belçika Başbakanı De Wever, bütçe anlaşmazlığı nedeniyle hükümetin ist"
+  "12.12 15:31:09  5 yeni haber"
  ],
  "otomatik": false
 }
