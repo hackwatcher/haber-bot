@@ -1,102 +1,5 @@
 {
  "haberler": {
-  "534d0381077e": {
-   "id": "534d0381077e",
-   "kaynak": "NTV",
-   "baslik": "Bolu'da 4,3 büyüklüğünde deprem",
-   "ozet": "Bolu'da 4,3 büyüklüğünde deprem meydana geldi. Saat 08.01'de kaydedilen sarsıntı 7 kilometre derinlikte gerçekleşti.",
-   "link": "https://www.ntv.com.tr/turkiye/boluda-43-buyuklugunde-deprem-1754948",
-   "zaman": "2026-12-11T08:11:03+03:00",
-   "kelimeler": [
-    "bolu",
-    "buyuk",
-    "depre"
-   ],
-   "durum": "tekrar",
-   "oncelikli": true,
-   "tekrar_of": "b1cdcbaf8ff4"
-  },
-  "79cbad00bf4a": {
-   "id": "79cbad00bf4a",
-   "kaynak": "XHABER",
-   "baslik": "Bolu'da 4.3 büyüklüğünde deprem meydana geldi.",
-   "ozet": "",
-   "link": "https://t.me/sahinozkan000/31229",
-   "zaman": "2026-12-11T08:13:24+03:00",
-   "tg_kanal": "sahinozkan000",
-   "tg_metin": "Bolu'da 4.3 büyüklüğünde deprem meydana geldi.",
-   "tg_foto_url": "https://cdn4.telesco.pe/file/n-ZqaSjdlDz5f0KcAYYeIHQpv4G-cFWaUVCvPx6Ql98nCVGtg2QN6FIzS1NcdkI7RfijaEV2Ol7eszoCUda-3hWbTSq85O4HGlGzA3jhPyZRQqeJ8G6_j3vsem9IQEPy3pDCaoN9rtgPobMFNUuk7a17w7-jbsZumleFQvkAZWS3Du7ldTgaQwXCCnbWoSbLhYqA87VrNv9GljfVn57NWPLZGRoALWvN4Wc_m9RVWAUD5ujksJbpGVoz01deesWQfY8MIVxlqvq8oCIcjLPncW36wzB92fDxlhJeetkz4L19t2icPahUBVQUw8ku9_300mJZtKBul9ohFkvPAVoieA.jpg",
-   "tg_video_url": "",
-   "kelimeler": [
-    "bolu",
-    "buyuk",
-    "depre",
-    "geldi",
-    "meyda"
-   ],
-   "durum": "paylasildi",
-   "oncelikli": true,
-   "paylasildi": "2026-12-11T08:19:10.817776+03:00",
-   "ig_id": "18252307597310878",
-   "reels_id": "18007470878991247",
-   "story_id": "18120281993133587",
-   "yorum_id": null,
-   "fb_id": null,
-   "fb_reels_id": "1456452986475803",
-   "slayt": 4,
-   "kanca": "BOLU'DA DEPREM",
-   "diger_kaynaklar": [
-    "Hürriyet"
-   ]
-  },
-  "6ff450f8c66a": {
-   "id": "6ff450f8c66a",
-   "kaynak": "Sözcü",
-   "baslik": "Bolu'da 4,3 büyüklüğünde deprem",
-   "ozet": "",
-   "link": "https://www.sozcu.com.tr/bolu-da-4-3-buyuklugunde-deprem-p388636",
-   "zaman": "2026-12-11T08:13:50+03:00",
-   "kelimeler": [
-    "bolu",
-    "buyuk",
-    "depre"
-   ],
-   "durum": "tekrar",
-   "oncelikli": true,
-   "tekrar_of": "b1cdcbaf8ff4"
-  },
-  "ae192097d3b3": {
-   "id": "ae192097d3b3",
-   "kaynak": "TRT Haber",
-   "baslik": "Bolu'da 4,3 büyüklüğünde deprem",
-   "ozet": "Bolu'da saat 08.01'de 4,3 büyüklüğünde deprem meydana geldi.",
-   "link": "https://www.trthaber.com/haber/turkiye/boluda-43-buyuklugunde-deprem-966178.html",
-   "zaman": "2026-12-11T08:10:00+03:00",
-   "kelimeler": [
-    "bolu",
-    "buyuk",
-    "depre"
-   ],
-   "durum": "tekrar",
-   "oncelikli": true,
-   "tekrar_of": "b1cdcbaf8ff4"
-  },
-  "6213ba3acd75": {
-   "id": "6213ba3acd75",
-   "kaynak": "Hürriyet",
-   "baslik": "Bolu'da 4.3 büyüklüğünde deprem",
-   "ozet": "AFAD, Bolu'da saat 08.01'de 4.3 büyüklüğünde deprem olduğunu duyurdu.",
-   "link": "https://www.hurriyet.com.tr/gundem/son-dakika-boluda-4-3-buyuklugunde-deprem-43409947",
-   "zaman": "2026-12-11T08:16:00+03:00",
-   "kelimeler": [
-    "bolu",
-    "buyuk",
-    "depre"
-   ],
-   "durum": "tekrar",
-   "oncelikli": true,
-   "tekrar_of": "b1cdcbaf8ff4"
-  },
   "fca2eae1d23a": {
    "id": "fca2eae1d23a",
    "kaynak": "AA",
@@ -24581,7 +24484,10 @@
     "yangi"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "AA"
+   ]
   },
   "b58050eeba5e": {
    "id": "b58050eeba5e",
@@ -25021,11 +24927,12 @@
     "in",
     "kisi"
    ],
-   "durum": "yeni",
+   "durum": "hata",
    "oncelikli": true,
    "diger_kaynaklar": [
     "TRT Haber"
-   ]
+   ],
+   "hata": "An unknown error has occurred.  (kod 1/-)"
   },
   "1b038eebf61a": {
    "id": "1b038eebf61a",
@@ -25164,9 +25071,163 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "f6a02dc88648"
+  },
+  "ce7d059d030b": {
+   "id": "ce7d059d030b",
+   "kaynak": "AA",
+   "baslik": "Çorum, Samsun, Sinop ve Ordu'da eğitime kar engeli",
+   "ozet": "Çorum, Samsun, Sinop ve Ordu'nun bazı ilçelerinde kar yağışı ve buzlanma dolayısıyla eğitime 1 gün ara verildi.",
+   "link": "https://www.aa.com.tr/tr/gundem/corum-samsun-sinop-ve-orduda-egitime-kar-engeli/4157676",
+   "zaman": "2026-12-13T22:28:59+03:00",
+   "kelimeler": [
+    "corum",
+    "egiti",
+    "engel",
+    "kar",
+    "ordu",
+    "samsu",
+    "sinop"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "4d1d871fb277"
+  },
+  "779f425d944f": {
+   "id": "779f425d944f",
+   "kaynak": "AA",
+   "baslik": "Çin'de meydana gelen 5,8 büyüklüğünde depremde 39 kişi hayatını kaybetti",
+   "ozet": "Çin'in kuzeybatısındaki Gansu eyaletinde meydana gelen 5,8 büyüklüğündeki depremde ilk belirlemelere göre 39 kişi yaşamını yitirdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/cinde-meydana-gelen-5-8-buyuklugunde-depremde-39-kisi-hayatini-kaybetti/4157766",
+   "zaman": "2026-12-14T07:09:40+03:00",
+   "kelimeler": [
+    "39",
+    "buyuk",
+    "cin",
+    "depre",
+    "gelen",
+    "hayat",
+    "kaybe",
+    "kisi",
+    "meyda"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "7572e51b4765"
+  },
+  "948aee7152f1": {
+   "id": "948aee7152f1",
+   "kaynak": "AA",
+   "baslik": "İngiltere Deniz Ticaret Operasyonları: Umman açıklarında bir tanker tanımlanamayan cisimle vuruldu",
+   "ozet": "İngiltere Deniz Ticaret Operasyonları (UKMTO), Umman açıklarında Hürmüz Boğazı'ndan çıkış yapan bir petrol tankerinin tanımlanamayan bir cisimle vurulduğunu ve gemide yangın çıktığını bildirdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/ingiltere-deniz-ticaret-operasyonlari-umman-aciklarinda-bir-tanker-tanimlanamayan-cisimle-vuruldu/4157771",
+   "zaman": "2026-12-14T07:49:50+03:00",
+   "kelimeler": [
+    "acikl",
+    "cisim",
+    "deniz",
+    "ingil",
+    "opera",
+    "tanim",
+    "tanke",
+    "ticar",
+    "umman",
+    "vurul"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "ffb68941c91d": {
+   "id": "ffb68941c91d",
+   "kaynak": "TRT Haber",
+   "baslik": "İngiliz askerlerinin Afganistan'daki infaz iddialarına dair fotoğraflar 15 yıl sonra ilk kez incelenecek",
+   "ozet": "İngiliz ordusuna bağlı Özel Hava Servisi SAS askerlerinin, Afganistan'da aralarında çocukların da bulunduğu sivilleri infaz ettiği iddialarına ilişkin yaklaşık 10 bin fotoğraf, olaylardan 15 yıl sonra ilk kez adli incelemeye alınacak.",
+   "link": "https://www.trthaber.com/haber/dunya/ingiliz-askerlerinin-afganistandaki-infaz-iddialarina-dair-fotograflar-15-yil-sonra-ilk-kez-incelenecek-966460.html",
+   "zaman": "2026-12-14T07:53:00+03:00",
+   "kelimeler": [
+    "15",
+    "afgan",
+    "asker",
+    "dair",
+    "daki",
+    "fotog",
+    "iddia",
+    "ilk",
+    "incel",
+    "infaz",
+    "ingil",
+    "kez",
+    "yil"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "028b7453550e": {
+   "id": "028b7453550e",
+   "kaynak": "TRT Haber",
+   "baslik": "Sıcaklıklar mevsim normallerinin altında seyredecek, yağışlar sürecek",
+   "ozet": "Soğuk hava yeni haftada da etkisini sürdürecek. Yurdun büyük bölümünde yağış beklenirken, sıcaklık mevsim normallerinin altında seyredecek. Yağışlar kıyı kesimlerde yağmur, iç kesimlerde kar şeklinde görülecek.",
+   "link": "https://www.trthaber.com/haber/turkiye/sicakliklar-mevsim-normallerinin-altinda-seyredecek-yagislar-surecek-966462.html",
+   "zaman": "2026-12-14T07:56:00+03:00",
+   "kelimeler": [
+    "altin",
+    "mevsi",
+    "norma",
+    "seyre",
+    "sicak",
+    "surec",
+    "yagis"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "2a063abacee9": {
+   "id": "2a063abacee9",
+   "kaynak": "TRT Haber",
+   "baslik": "Meta platformlarında küresel erişim sorunu",
+   "ozet": "Meta bünyesindeki Instagram, Facebook ve WhatsApp'ta dünya genelinde erişim sorunları yaşanıyor. Kullanıcılar platformlara giriş yapamadıklarını, mesaj gönderemediklerini ve içerikleri görüntüleyemediklerini bildiriyor.",
+   "link": "https://www.trthaber.com/haber/dunya/meta-platformlarinda-kuresel-erisim-sorunu-966461.html",
+   "zaman": "2026-12-14T07:57:00+03:00",
+   "kelimeler": [
+    "erisi",
+    "kures",
+    "meta",
+    "platf",
+    "sorun"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "92202a08df47": {
+   "id": "92202a08df47",
+   "kaynak": "Hürriyet",
+   "baslik": "Uzmanlar ona “saatli bomba” diyor: Bir asırdır güvendiğimiz ilaçlar etkisini yitiriyor... Sessiz tehditin Türkiye’deki boyutu ne?",
+   "ozet": "Bakterilerle girdiğimiz silahlanma yarışında ibre mikroplardan yana dönerken, halk sağlığı uzmanları artık antibiyotik direncini \"terörizmden daha büyük bir tehdit\" ve \"saatli bir bomba” olarak nitelendiriyor.",
+   "link": "https://www.hurriyet.com.tr/gundem/uzmanlar-ona-saatli-bomba-diyor-bir-asirdir-guvendigimiz-ilaclar-etkisini-yitiriyor-sessiz-tehditin-turkiyedeki-boyutu-ne-43404441",
+   "zaman": "2026-12-14T08:01:29+03:00",
+   "kelimeler": [
+    "asird",
+    "bomba",
+    "boyut",
+    "deki",
+    "diyor",
+    "etkis",
+    "guven",
+    "ilacl",
+    "ona",
+    "saatl",
+    "sessi",
+    "tehdi",
+    "turki",
+    "uzman",
+    "yitir"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "14.12 08:16:56  Otomatik paylaşım başarısız: An unknown error has occurred.  (kod 1/-)",
+  "14.12 08:16:01  5 yeni haber",
   "14.12 08:02:39  Otomatik paylaşım başarısız: An unknown error has occurred.  (kod 1/-)",
   "14.12 08:02:02  Akış okunamadı: AA: HTTPSConnectionPool(host='www.aa.com.tr', port=443): Read timed out. (read timeout=20)",
   "14.12 07:46:58  Otomatik paylaşım başarısız: An unexpected error has occurred. Please retry your request later.  (kod 2/-)",
@@ -25364,9 +25425,7 @@
   "11.12 23:31:17  3 yeni haber",
   "11.12 23:16:00  1 yeni haber",
   "11.12 22:55:24  6 yeni haber",
-  "11.12 22:31:20  3 yeni haber",
-  "11.12 22:01:26  2 yeni haber",
-  "11.12 21:46:03  3 yeni haber"
+  "11.12 22:31:20  3 yeni haber"
  ],
  "otomatik": false
 }
