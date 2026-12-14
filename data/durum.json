@@ -1,25 +1,5 @@
 {
  "haberler": {
-  "a65ce1b047d4": {
-   "id": "a65ce1b047d4",
-   "kaynak": "Sözcü",
-   "baslik": "İşten dönen kocaya kanlı pusu: Eşi ve sevgilisi tutuklandı",
-   "ozet": "",
-   "link": "https://www.sozcu.com.tr/isten-donen-kocaya-kanli-pusu-esi-ve-sevgilisi-tutuklandi-p388610",
-   "zaman": "2026-12-11T05:11:52+03:00",
-   "kelimeler": [
-    "donen",
-    "esi",
-    "isten",
-    "kanli",
-    "kocay",
-    "pusu",
-    "sevgi",
-    "tutuk"
-   ],
-   "durum": "yeni",
-   "oncelikli": true
-  },
   "6cf1e0924976": {
    "id": "6cf1e0924976",
    "kaynak": "Hürriyet",
@@ -25478,6 +25458,7 @@
   }
  },
  "kayit": [
+  "14.12 05:16:26  Akış okunamadı: AA: HTTPSConnectionPool(host='www.aa.com.tr', port=443): Read timed out. (read timeout=20)",
   "14.12 05:01:31  1 yeni haber",
   "14.12 03:46:17  1 yeni haber",
   "14.12 03:31:22  1 yeni haber",
@@ -25676,8 +25657,7 @@
   "11.12 19:46:10  1 yeni haber",
   "11.12 19:31:21  5 yeni haber",
   "11.12 19:16:17  3 yeni haber",
-  "11.12 19:01:39  3 yeni haber",
-  "11.12 18:45:57  5 yeni haber"
+  "11.12 19:01:39  3 yeni haber"
  ],
  "otomatik": false
 }
