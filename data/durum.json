@@ -23237,8 +23237,9 @@
     "ahmet",
     "cubbe"
    ],
-   "durum": "yeni",
-   "oncelikli": false
+   "durum": "hata",
+   "oncelikli": false,
+   "hata": "An unknown error has occurred.  (kod 1/-)"
   },
   "3c4663ffcdb4": {
    "id": "3c4663ffcdb4",
@@ -25217,9 +25218,182 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "4394b6ba43bb": {
+   "id": "4394b6ba43bb",
+   "kaynak": "TRT Haber",
+   "baslik": "Anthropic: Yapay zeka modellerinin nasıl çalıştığını bilmiyoruz",
+   "ozet": "Yapay zeka devi Anthropic'in Üst Yöneticisi Dario Amodei, kendilerinin ve diğer teknoloji şirketlerinin yapay zeka modellerinin içinde neler olup bittiğini bilmediğini söyledi.",
+   "link": "https://www.trthaber.com/haber/dunya/anthropic-yapay-zeka-modellerinin-nasil-calistigini-bilmiyoruz-966466.html",
+   "zaman": "2026-12-14T08:22:00+03:00",
+   "kelimeler": [
+    "anthr",
+    "bilmi",
+    "calis",
+    "model",
+    "nasil",
+    "yapay",
+    "zeka"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "d6ebe5e512c6": {
+   "id": "d6ebe5e512c6",
+   "kaynak": "TRT Haber",
+   "baslik": "Sırbistan'daki patlamada can kaybı 14'e yükseldi, binlerce kişi evlerine dönemiyor",
+   "ozet": "Yetkililer, Sırbistan'daki bir patlayıcı fabrikasında meydana gelen patlamada hayatını kaybedenlerin sayısının 14'e yükseldiğini, 6 binden fazla kişinin ise hala evlerine dönemediğini açıkladı.",
+   "link": "https://www.trthaber.com/haber/dunya/sirbistandaki-patlamada-can-kaybi-14e-yukseldi-binlerce-kisi-evlerine-donemiyor-966467.html",
+   "zaman": "2026-12-14T08:26:00+03:00",
+   "kelimeler": [
+    "14",
+    "binle",
+    "can",
+    "daki",
+    "donem",
+    "evler",
+    "kaybi",
+    "kisi",
+    "patla",
+    "sirbi",
+    "yukse"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "58030d3f260d": {
+   "id": "58030d3f260d",
+   "kaynak": "TRT Haber",
+   "baslik": "İstanbul'da 10 katlı binada yangın: Mahsur kalanlar var",
+   "ozet": "İstanbul Küçükçekmece'de 10 katlı binada yangın çıktı. Yangın sırasında binada mahsur kalanların olduğu öğrenilirken, olay yerine itfaiye ekipleri sevk edildi.",
+   "link": "https://www.trthaber.com/haber/turkiye/istanbulda-10-katli-binada-yangin-mahsur-kalanlar-var-966468.html",
+   "zaman": "2026-12-14T08:27:00+03:00",
+   "kelimeler": [
+    "10",
+    "binad",
+    "istan",
+    "kalan",
+    "katli",
+    "mahsu",
+    "yangi"
+   ],
+   "durum": "yeni",
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "Hürriyet",
+    "NTV"
+   ]
+  },
+  "569abbb5e1aa": {
+   "id": "569abbb5e1aa",
+   "kaynak": "Hürriyet",
+   "baslik": "Küçükçekmece'de 10 katlı binada yangın",
+   "ozet": "Küçükçekmece'de 10 katlı binada yangın çıktı. Yangın sırasında binada mahsur kalanların olduğu öğrenilirken, olay yerine itfaiye ekipleri sevk edildi.",
+   "link": "https://www.hurriyet.com.tr/gundem/kucukcekmecede-10-katli-binada-yangin-43413388",
+   "zaman": "2026-12-14T08:31:21+03:00",
+   "kelimeler": [
+    "10",
+    "binad",
+    "katli",
+    "kucuk",
+    "yangi"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "58030d3f260d"
+  },
+  "b3b0bcfbb229": {
+   "id": "b3b0bcfbb229",
+   "kaynak": "NTV",
+   "baslik": "Türkiye Hayat Emeklilik’ten BES’te yıl sonuna özel devlet katkısı fırsatı",
+   "ozet": "Türkiye Hayat Emeklilik, BES katılımcılarının 2026 yılı için 79 bin 272 TL’lik maksimum devlet katkısından yararlanması amacıyla yıl sonu kampanyasını başlattı. (İlandır)",
+   "link": "https://www.ntv.com.tr/turkiye/turkiye-hayat-emeklilikten-beste-yil-sonuna-ozel-devlet-katkisi-firsati-1755398",
+   "zaman": "2026-12-14T08:36:23+03:00",
+   "kelimeler": [
+    "bes",
+    "devle",
+    "emekl",
+    "firsa",
+    "hayat",
+    "katki",
+    "ozel",
+    "sonun",
+    "te",
+    "ten",
+    "turki",
+    "yil"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "a1649d635890": {
+   "id": "a1649d635890",
+   "kaynak": "TRT Haber",
+   "baslik": "Eski Kanada Başbakanı ve G20'nin babası Paul Martin 88 yaşında hayatını kaybetti",
+   "ozet": "G20'nin kuruluşundaki kilit isimlerden biri olan eski Kanada Başbakanı Paul Martin, 88 yaşında hayatını kaybetti.",
+   "link": "https://www.trthaber.com/haber/dunya/eski-kanada-basbakani-ve-g20nin-babasi-paul-martin-88-yasinda-hayatini-kaybetti-966469.html",
+   "zaman": "2026-12-14T08:38:00+03:00",
+   "kelimeler": [
+    "88",
+    "babas",
+    "basba",
+    "eski",
+    "g20",
+    "hayat",
+    "kanad",
+    "kaybe",
+    "marti",
+    "nin",
+    "paul",
+    "yasin"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "39443833cd7f": {
+   "id": "39443833cd7f",
+   "kaynak": "NTV",
+   "baslik": "CHP'de adaylık hamlesi. Oğuz Kaan Salıcı bugün açıklayacak",
+   "ozet": "Cumhuriyet Halk Partisi'nde (CHP) kurultay tartışması sürerken Oğuz Kaan Salıcı, CHP Genel Başkanlığı'na aday olma kararı aldı. Kararın bugün açıklanması bekleniyor.",
+   "link": "https://www.ntv.com.tr/turkiye/chpde-adaylik-hamlesi-oguz-kaan-salici-bugun-aciklayacak-1755395",
+   "zaman": "2026-12-14T08:39:05+03:00",
+   "kelimeler": [
+    "acikl",
+    "adayl",
+    "bugun",
+    "chp",
+    "hamle",
+    "kaan",
+    "oguz",
+    "salic"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "37bcded1fa15": {
+   "id": "37bcded1fa15",
+   "kaynak": "NTV",
+   "baslik": "İstanbul'da 12 katlı binada yangın. Mahsur kalanlar var",
+   "ozet": "İstanbul Küçükçekmece'de 12 katlı binada yangın çıktı. Mahsur kalanları kurtarma çalışmaları sürüyor.",
+   "link": "https://www.ntv.com.tr/turkiye/istanbulda-12-katli-binada-yangin-mahsur-kalanlar-var-1755402",
+   "zaman": "2026-12-14T08:44:46+03:00",
+   "kelimeler": [
+    "12",
+    "binad",
+    "istan",
+    "kalan",
+    "katli",
+    "mahsu",
+    "yangi"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "58030d3f260d"
   }
  },
  "kayit": [
+  "14.12 08:46:34  Otomatik paylaşım başarısız: An unknown error has occurred.  (kod 1/-)",
+  "14.12 08:45:57  6 yeni haber",
   "14.12 08:31:51  Otomatik paylaşım başarısız: An unknown error has occurred.  (kod 1/-)",
   "14.12 08:31:23  3 yeni haber",
   "14.12 08:16:56  Otomatik paylaşım başarısız: An unknown error has occurred.  (kod 1/-)",
@@ -25417,9 +25591,7 @@
   "12.12 00:31:19  3 yeni haber",
   "12.12 00:16:38  1 yeni haber",
   "12.12 00:07:04  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): TRT Haber · 24,8 milyon liralık dolandırıcılığa 5 ilde operasyon: 6 şüpheli tutukl",
-  "12.12 00:04:54  3 yeni haber",
-  "11.12 23:31:17  3 yeni haber",
-  "11.12 23:16:00  1 yeni haber"
+  "12.12 00:04:54  3 yeni haber"
  ],
  "otomatik": false
 }
