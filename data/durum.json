@@ -1,106 +1,5 @@
 {
  "haberler": {
-  "35d6c813014b": {
-   "id": "35d6c813014b",
-   "kaynak": "NTV",
-   "baslik": "Küçükçekmece'de 482 kilogram uyuşturucu ele geçirildi. 2 şüpheli tutuklandı",
-   "ozet": "Küçükçekmece'de ihbar üzerine bir araca düzenlenen operasyonda 324 kilo 650 gram kokain ve 158 kilo 50 gram esrar ele geçirildi. Operasyonda gözaltına alınan 2 şüpheli tutuklandı.",
-   "link": "https://www.ntv.com.tr/turkiye/kucukcekmecede-482-kilogram-uyusturucu-ele-gecirildi-2-supheli-tutuklandi-1755072",
-   "zaman": "2026-12-11T22:33:20+03:00",
-   "kelimeler": [
-    "482",
-    "ele",
-    "gecir",
-    "kilog",
-    "kucuk",
-    "suphe",
-    "tutuk",
-    "uyust"
-   ],
-   "durum": "paylasildi",
-   "oncelikli": true,
-   "paylasildi": "2026-12-12T00:34:15.400055+03:00",
-   "ig_id": "18095450774215866",
-   "reels_id": "18652522195026230",
-   "story_id": null,
-   "yorum_id": null,
-   "fb_id": null,
-   "fb_reels_id": "1714094996729729",
-   "slayt": 5,
-   "kanca": "482 KİLOGRAM UYUŞTURUCU"
-  },
-  "00c178094443": {
-   "id": "00c178094443",
-   "kaynak": "AA",
-   "baslik": "Ticaret Bakanı Bolat: Bu yıl 32 ilimiz 1 milyar doların üzerinde ihracat yapmıştır",
-   "ozet": "Ticaret Bakanı Ömer Bolat, \"Bu yılın ilk 11 ayı itibarıyla 53 ilimizin ihracatı artmıştır. 32 ilimiz 1 milyar doların üzerinde ihracat yapmıştır. 25 ilimizde de çift haneli ihracat artış rakamları elde edilmiştir.\" dedi.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/ticaret-bakani-bolat-bu-yil-32-ilimiz-1-milyar-dolarin-uzerinde-ihracat-yapmistir/4156259",
-   "zaman": "2026-12-11T22:44:47+03:00",
-   "kelimeler": [
-    "32",
-    "bakan",
-    "bolat",
-    "dolar",
-    "ihrac",
-    "ilimi",
-    "milya",
-    "ticar",
-    "uzeri",
-    "yapmi",
-    "yil"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "Hürriyet"
-   ]
-  },
-  "453ffe90aa4b": {
-   "id": "453ffe90aa4b",
-   "kaynak": "AA",
-   "baslik": "Anthropic CEO'su Amodei'ye göre yapay zekanın tehditlerine dair endişeler gerçeğe dönüşüyor",
-   "ozet": "Anthropic'in üst yöneticisi (CEO) Dario Amodei, yaklaşık 10 yıl önce yapay zeka teknolojisine dair duyduğu endişelerin artık somutlaşmaya başladığını bildirdi.",
-   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/anthropic-ceosu-amodeiye-gore-yapay-zekanin-tehditlerine-dair-endiseler-gercege-donusuyor/4156260",
-   "zaman": "2026-12-11T22:45:13+03:00",
-   "kelimeler": [
-    "amode",
-    "anthr",
-    "ceo",
-    "dair",
-    "donus",
-    "endis",
-    "gerce",
-    "gore",
-    "su",
-    "tehdi",
-    "yapay",
-    "ye",
-    "zekan"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "42f8e0e8bcb7": {
-   "id": "42f8e0e8bcb7",
-   "kaynak": "TRT Haber",
-   "baslik": "Sarıyer'de karaya oturan gemiden dökülen nohutlar sahili kapladı",
-   "ozet": "Sarıyer'de fırtına nedeniyle karaya oturan kuru yük gemisinin ambarından denize dökülen nohutlar, dalgaların etkisiyle sahile yayıldı.",
-   "link": "https://www.trthaber.com/haber/turkiye/sariyerde-karaya-oturan-gemiden-dokulen-nohutlar-sahili-kapladi-966290.html",
-   "zaman": "2026-12-11T22:46:00+03:00",
-   "kelimeler": [
-    "dokul",
-    "gemid",
-    "kapla",
-    "karay",
-    "nohut",
-    "otura",
-    "sahil",
-    "sariy"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "cbd89a4f8904"
-  },
   "b8703b772e5f": {
    "id": "b8703b772e5f",
    "kaynak": "AA",
@@ -15963,7 +15862,8 @@
     "marat"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "a6d17f939940": {
    "id": "a6d17f939940",
@@ -23903,9 +23803,239 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "98fa115173c3": {
+   "id": "98fa115173c3",
+   "kaynak": "AA",
+   "baslik": "Cumhurbaşkanı Erdoğan: Büyümenin adil ve kurallara dayalı ticaret düzeniyle sürdürüleceğine inanıyoruz",
+   "ozet": "Cumhurbaşkanı Erdoğan, \"Küresel ekonomide bütünleşmeden ziyade içine kapanmanın daha fazla konuşulduğu bir dönemdeyiz. Biz ise büyümenin ancak açık, adil, öngörülebilir ve kurallara dayalı bir ticaret düzeniyle sürdürülebileceğine inanıyoruz.\" dedi.",
+   "link": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-buyumenin-adil-ve-kurallara-dayali-ticaret-duzeniyle-surdurulecegine-inaniyoruz/4158813",
+   "zaman": "2026-12-14T21:51:54+03:00",
+   "kelimeler": [
+    "adil",
+    "buyum",
+    "cumhu",
+    "dayal",
+    "duzen",
+    "erdog",
+    "inani",
+    "kural",
+    "surdu",
+    "ticar"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "08b65121a299": {
+   "id": "08b65121a299",
+   "kaynak": "TRT Haber",
+   "baslik": "Cumhurbaşkanı Erdoğan: Türkiyesiz bir Avrupa ekonomisinin tüm kıtanın rekabet gücünü azaltacağını biliyoruz",
+   "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, ABD'de düzenlenen G20 Liderler Zirvesi kapsamında Büyüme ve Deregülasyon Oturumu'nda konuştu. Cumhurbaşkanı Erdoğan, \"Küresel ölçekteki tüm belirsizliklere rağmen Türkiye ekonomisi son 25 çeyrektir büyümesini sürdürüyor\" dedi.",
+   "link": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-turkiyesiz-bir-avrupa-ekonomisinin-tum-kitanin-rekabet-gucunu-azaltacagini-biliyoruz-966540.html",
+   "zaman": "2026-12-14T22:27:00+03:00",
+   "kelimeler": [
+    "avrup",
+    "azalt",
+    "biliy",
+    "cumhu",
+    "ekono",
+    "erdog",
+    "gucun",
+    "kitan",
+    "rekab",
+    "tum",
+    "turki"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "59ed52feb8d9": {
+   "id": "59ed52feb8d9",
+   "kaynak": "Hürriyet",
+   "baslik": "Cumhurbaşkanı Erdoğan'dan G20 Zirvesi'nde dünya liderlerine hitap etti: Türkiye'siz AB ekonomisi olmaz",
+   "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, G20 Zirvesi'nde dünya liderlerine hitap etti. Cumhurbaşkanı Erdoğan, \"Türkiyesiz bir Avrupa ekonomisinin tüm kıtanın rekabet gücünü azaltacağını biliyoruz.",
+   "link": "https://www.hurriyet.com.tr/gundem/son-dakika-cumhurbaskani-erdogandan-g20-zirvesinde-onemli-aciklamalar-43414332",
+   "zaman": "2026-12-14T22:29:00+03:00",
+   "kelimeler": [
+    "ab",
+    "cumhu",
+    "dan",
+    "dunya",
+    "ekono",
+    "erdog",
+    "etti",
+    "g20",
+    "hitap",
+    "lider",
+    "nde",
+    "olmaz",
+    "siz",
+    "turki",
+    "zirve"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "cd90bbd66b6a"
+  },
+  "41e2f35240c5": {
+   "id": "41e2f35240c5",
+   "kaynak": "AA",
+   "baslik": "Fitch: Yüksek konut kredisi faizleri küresel konut piyasalarını baskılayacak",
+   "ozet": "Fitch Ratings, yüksek konut kredisi faizleri, hane halkı gelirleri üzerindeki baskı ve arz yetersizliği nedeniyle 2027'de küresel konut piyasalarında satın alınabilirlik sorununun devam edeceğini ve konut satışlarının olumsuz etkileneceğini bildirdi.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/fitch-yuksek-konut-kredisi-faizleri-kuresel-konut-piyasalarini-baskilayacak/4158887",
+   "zaman": "2026-12-14T22:29:37+03:00",
+   "kelimeler": [
+    "baski",
+    "faizl",
+    "fitch",
+    "konut",
+    "kredi",
+    "kures",
+    "piyas",
+    "yukse"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
+  },
+  "656bf716fb8d": {
+   "id": "656bf716fb8d",
+   "kaynak": "AA",
+   "baslik": "Zelenskiy: Füzeler için aylardır Pentagon'un imzasını bekliyoruz",
+   "ozet": "Ukrayna Devlet Başkanı Volodimir Zelenskiy, \"Patriot\" hava savunma sisteminde kullanılan füzelerin Ukrayna'ya tedarik edilmesi konusunda ABD Savunma Bakanlığı'nın (Pentagon) imza atmasını \"aylardır\" beklediklerini bildirdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/zelenskiy-fuzeler-icin-aylardir-pentagonun-imzasini-bekliyoruz/4158890",
+   "zaman": "2026-12-14T22:31:35+03:00",
+   "kelimeler": [
+    "aylar",
+    "bekli",
+    "fuzel",
+    "imzas",
+    "penta",
+    "un",
+    "zelen"
+   ],
+   "durum": "yeni",
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
+  },
+  "dabd2f6e8ec7": {
+   "id": "dabd2f6e8ec7",
+   "kaynak": "AA",
+   "baslik": "Norveç Başbakanı Store, Rusya-Ukrayna Savaşı'nın sona erdirilmesinde \"umut ışığı\" belirdiğini söyledi",
+   "ozet": "Norveç Başbakanı Jonas Gahr Store, Rusya-Ukrayna Savaşı'nın sona erdirilmesinde yaklaşık 5 yıl sonra bir \"umut ışığı\" belirdiği değerlendirmesinde bulundu.",
+   "link": "https://www.aa.com.tr/tr/dunya/norvec-basbakani-store-rusya-ukrayna-savasinin-sona-erdirilmesinde-umut-isigi-belirdigini-soyledi/4158899",
+   "zaman": "2026-12-14T22:33:11+03:00",
+   "kelimeler": [
+    "basba",
+    "belir",
+    "erdir",
+    "isigi",
+    "nin",
+    "norve",
+    "rusya",
+    "savas",
+    "sona",
+    "soyle",
+    "store",
+    "ukray",
+    "umut"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "0536ad72fa73": {
+   "id": "0536ad72fa73",
+   "kaynak": "AA",
+   "baslik": "İtalya Başbakanı Meloni, Rusya'yı \"kalıcı ateşkesi kabul etmeye ve masaya oturmaya\" çağırdı",
+   "ozet": "İtalya Başbakanı Giorgia Meloni, Rusya-Ukrayna Savaşı'nda Moskova'yı kalıcı ateşkesi kabul edip masaya oturmaya çağırdı ve Avrupa'nın buna hazır olduğunu söyledi.",
+   "link": "https://www.aa.com.tr/tr/dunya/italya-basbakani-meloni-rusyayi-kalici-ateskesi-kabul-etmeye-ve-masaya-oturmaya-cagirdi/4158912",
+   "zaman": "2026-12-14T22:34:50+03:00",
+   "kelimeler": [
+    "atesk",
+    "basba",
+    "cagir",
+    "etmey",
+    "italy",
+    "kabul",
+    "kalic",
+    "masay",
+    "melon",
+    "oturm",
+    "rusya",
+    "yi"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "51336ee831ac": {
+   "id": "51336ee831ac",
+   "kaynak": "TRT Haber",
+   "baslik": "Zelenski: Füzeler için aylardır Pentagon'un imzasını bekliyoruz",
+   "ozet": "Ukrayna Devlet Başkanı Volodimir Zelenski, \"Patriot\" hava savunma sisteminde kullanılan füzelerin Ukrayna'ya tedarik edilmesi konusunda ABD Savunma Bakanlığı'nın Pentagon imza atmasını \"aylardır\" beklediklerini bildirdi.",
+   "link": "https://www.trthaber.com/haber/dunya/zelenski-fuzeler-icin-aylardir-pentagonun-imzasini-bekliyoruz-966541.html",
+   "zaman": "2026-12-14T22:35:00+03:00",
+   "kelimeler": [
+    "aylar",
+    "bekli",
+    "fuzel",
+    "imzas",
+    "penta",
+    "un",
+    "zelen"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "656bf716fb8d"
+  },
+  "ae1f170b0562": {
+   "id": "ae1f170b0562",
+   "kaynak": "AA",
+   "baslik": "Endonezya Cumhurbaşkanı: Filistin'de barışa giden tek yol iki devletli çözümdür",
+   "ozet": "Endonezya Cumhurbaşkanı Prabowo Subianto, \"Filistin'de barışın tek yolunun iki devletli çözüm olduğunu\" söyledi.",
+   "link": "https://www.aa.com.tr/tr/dunya/endonezya-cumhurbaskani-filistinde-barisa-giden-tek-yol-iki-devletli-cozumdur/4158926",
+   "zaman": "2026-12-14T22:36:33+03:00",
+   "kelimeler": [
+    "baris",
+    "cozum",
+    "cumhu",
+    "devle",
+    "endon",
+    "filis",
+    "giden",
+    "iki",
+    "tek",
+    "yol"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "47ade9f04e53": {
+   "id": "47ade9f04e53",
+   "kaynak": "AA",
+   "baslik": "Katar Başbakanı Al Sani: Barış ve istikrar sürdürülebilir ekonomik büyümenin temelini oluşturuyor",
+   "ozet": "Katar Başbakanı ve Dışişleri Bakanı Muhammed bin Abdurrahman Al Sani, barış ve istikrarın sürdürülebilir ekonomik büyüme ve ortak refahın temelini oluşturduğunu belirtti.",
+   "link": "https://www.aa.com.tr/tr/dunya/katar-basbakani-al-sani-baris-ve-istikrar-surdurulebilir-ekonomik-buyumenin-temelini-olusturuyor/4158941",
+   "zaman": "2026-12-14T22:38:19+03:00",
+   "kelimeler": [
+    "al",
+    "baris",
+    "basba",
+    "buyum",
+    "ekono",
+    "istik",
+    "katar",
+    "olust",
+    "sani",
+    "surdu",
+    "temel"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "14.12 22:46:02  8 yeni haber",
   "14.12 22:31:23  5 yeni haber",
   "14.12 22:16:06  5 yeni haber",
   "14.12 22:02:10  2 yeni haber",
@@ -24104,8 +24234,7 @@
   "12.12 19:46:03  7 yeni haber",
   "12.12 19:31:18  5 yeni haber",
   "12.12 19:15:56  3 yeni haber",
-  "12.12 19:01:41  1 yeni haber",
-  "12.12 18:46:13  2 yeni haber"
+  "12.12 19:01:41  1 yeni haber"
  ],
  "otomatik": false
 }
