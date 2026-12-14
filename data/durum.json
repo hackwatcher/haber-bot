@@ -15279,7 +15279,8 @@
    "durum": "yeni",
    "oncelikli": false,
    "diger_kaynaklar": [
-    "TRT Haber"
+    "TRT Haber",
+    "XHABER"
    ]
   },
   "f6a02dc88648": {
@@ -23655,7 +23656,10 @@
     "oylad"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "Sözcü"
+   ]
   },
   "af958e30d481": {
    "id": "af958e30d481",
@@ -24032,9 +24036,124 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "5b9acb6c31ec": {
+   "id": "5b9acb6c31ec",
+   "kaynak": "TRT Haber",
+   "baslik": "Cumhurbaşkanı Erdoğan: Tüm belirsizliklere rağmen Türkiye ekonomisi son 25 çeyrektir büyümesini sürdürüyor",
+   "ozet": "Cumhurbaşkanı Erdoğan, G20 Liderler Zirvesi kapsamındaki Büyüme ve Deregülasyon Oturumu'nda yaptığı konuşmasında, \"Bugün küresel ekonomide bütünleşmeden ziyade içine kapanmanın daha fazla konuşulduğu bir dönemdeyiz.",
+   "link": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-tum-belirsizliklere-ragmen-turkiye-ekonomisi-son-25-ceyrektir-buyumesini-surduruyor-966540.html",
+   "zaman": "2026-12-14T22:27:00+03:00",
+   "kelimeler": [
+    "25",
+    "belir",
+    "buyum",
+    "ceyre",
+    "cumhu",
+    "ekono",
+    "erdog",
+    "ragme",
+    "surdu",
+    "tum",
+    "turki"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "5dc78d00ff60": {
+   "id": "5dc78d00ff60",
+   "kaynak": "AA",
+   "baslik": "İngiltere rekabet otoritesi, Meta'ya \"WhatsApp'ı rakip yapay zeka ajanlarına açık tutma\" talimatı verdi",
+   "ozet": "İngiltere Rekabet ve Piyasalar Otoritesi (CMA), rakip yapay zeka ajanlarının WhatsApp'a erişimini kısıtladığı gerekçesiyle Meta hakkındaki soruşturma devam ederken, şirkete bu ajanların platformda faaliyet göstermesine izin vermesi talimatını verdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/ingiltere-rekabet-otoritesi-metaya-whatsappi-rakip-yapay-zeka-ajanlarina-acik-tutma-talimati-verdi/4158976",
+   "zaman": "2026-12-14T22:48:45+03:00",
+   "kelimeler": [
+    "acik",
+    "ajanl",
+    "ingil",
+    "meta",
+    "otori",
+    "rakip",
+    "rekab",
+    "talim",
+    "tutma",
+    "verdi",
+    "whats",
+    "ya",
+    "yapay",
+    "zeka"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "351d9c161e98": {
+   "id": "351d9c161e98",
+   "kaynak": "Sözcü",
+   "baslik": "AP komiteleri 'Made in EU' düzenlemesini oyladı",
+   "ozet": "",
+   "link": "https://www.sozcu.com.tr/ap-komiteleri-made-in-eu-duzenlemesini-oyladi-p389641",
+   "zaman": "2026-12-14T22:54:32+03:00",
+   "kelimeler": [
+    "ap",
+    "duzen",
+    "eu",
+    "in",
+    "komit",
+    "made",
+    "oylad"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "3fa9f8f1d844"
+  },
+  "fe1a3ca80c49": {
+   "id": "fe1a3ca80c49",
+   "kaynak": "AA",
+   "baslik": "Basketbol Avrupa Ligi'nde takım sayısı 2027-28 sezonunda 24'e çıkacak",
+   "ozet": "Basketbol Avrupa Ligi'nde 2027-28 sezonundan itibaren takım sayısı 20'den 24'e yükseltilecek.",
+   "link": "https://www.aa.com.tr/tr/spor/basketbol-avrupa-liginde-takim-sayisi-2027-28-sezonunda-24e-cikacak/4158988",
+   "zaman": "2026-12-14T22:54:35+03:00",
+   "kelimeler": [
+    "2027",
+    "24",
+    "28",
+    "avrup",
+    "baske",
+    "cikac",
+    "ligi",
+    "nde",
+    "sayis",
+    "sezon",
+    "takim"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "233a4c5bdaff": {
+   "id": "233a4c5bdaff",
+   "kaynak": "XHABER",
+   "baslik": "Cumhurbaşkanı Erdoğan G20 zirvesinde konuşuyor:",
+   "ozet": "\"Büyümenin lokomotifi olarak gördüğümüz üretim ve ihracat noktasında özellikle yatırımların önündeki engellerin kaldırılmasını destekliyor, bu yönde geliştirdiğimiz politikaları kararlılıkla uyguluyoruz.",
+   "link": "https://t.me/sahinozkan000/31268",
+   "zaman": "2026-12-14T22:56:02+03:00",
+   "tg_kanal": "sahinozkan000",
+   "tg_metin": "Cumhurbaşkanı Erdoğan G20 zirvesinde konuşuyor:\n\"Büyümenin lokomotifi olarak gördüğümüz üretim ve ihracat noktasında özellikle yatırımların önündeki engellerin kaldırılmasını destekliyor, bu yönde geliştirdiğimiz politikaları kararlılıkla uyguluyoruz.\nNitekim küresel ölçekteki tüm belirsizliklere rağmen Türkiye ekonomisi son 25 çeyrektir büyümesini sürdürüyor. 2026 yılının üçüncü çeyreğinde yıllık bazda yüzde 3 oranında büyüdük.\nKamu ile özel sektör arasındaki iş birliğini ilerletmek maksadıyla Yatırım Ortamını İyileştirme Koordinasyon Kurulumuzu tesis ettik. Kurulun ortak hedeflerini belirlemesi açısından olumlu neticeler verdiğini müşahede ediyoruz.\nBüyük ölçekli altyapı projelerini hayata geçirdiğimiz bu modeli dijital dönüşüm ve yeni teknolojilere de uygulamanın gayretindeyiz.\nBununla birlikte içeride attığımız adımlara rağmen diğer ekonomiler gibi bizler de uluslararası sınamalara karşı mücadelemizi sürdürüyoruz. Şimdiye kadar son derece başarılı bir sınav verdiğimizi memnuniyetle ifade etmek isterim.\"",
+   "tg_foto_url": "https://cdn4.telesco.pe/file/mN6IstV7RUqQ1nxH_GkmzqBBNLU8BKT7Y_J49neIb7UW2W12uKkX1giXzOSVp_QW2wAmm04SHBsegGgoyyzfeDpCtfivVFGf2fGQ3eWMuZ1hdPFGVwPlpP7a1iG-CjjI70ENCQBrT9INocCH6KuXVEhQQNiDgPDceEHKX2AfQzHVy_78Dd_OfVSiT4l9Na9BuiXq4YbbPzUECZ9xz1Va0YS1xOP1GJCqK3XTF7nbALP8xKHTU4w7yjSbGxKiOAacV-MRL3AQ7sHPwaQGphRl9MPZM9HUqHdAM63yvgyxYuhVNmtk3vRNTNJZk2XVmf0NfWCXGIvd2oYi-HUHnYfV6A",
+   "tg_video_url": "",
+   "kelimeler": [
+    "cumhu",
+    "erdog",
+    "g20",
+    "konus",
+    "zirve"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "d85020ceb451"
   }
  },
  "kayit": [
+  "14.12 23:01:28  3 yeni haber",
   "14.12 22:46:02  8 yeni haber",
   "14.12 22:31:23  5 yeni haber",
   "14.12 22:16:06  5 yeni haber",
@@ -24233,8 +24352,7 @@
   "12.12 19:48:11  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): TRT Haber · Çağla Tuğaltay cinayetinde 2 tutuklama",
   "12.12 19:46:03  7 yeni haber",
   "12.12 19:31:18  5 yeni haber",
-  "12.12 19:15:56  3 yeni haber",
-  "12.12 19:01:41  1 yeni haber"
+  "12.12 19:15:56  3 yeni haber"
  ],
  "otomatik": false
 }
