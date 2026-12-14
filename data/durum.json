@@ -1,27 +1,5 @@
 {
  "haberler": {
-  "bbe8bc4608ae": {
-   "id": "bbe8bc4608ae",
-   "kaynak": "AA",
-   "baslik": "Ukrayna Devlet Başkanı Zelenskiy, ABD Başkanı Trump'ı ülkesine davet ettiğini belirtti",
-   "ozet": "Ukrayna Devlet Başkanı Volodimir Zelenskiy, ABD Başkanı Donald Trump'ı ülkesine davet ettiğini bildirdi.",
-   "link": "https://www.aa.com.tr/tr/dunya/ukrayna-devlet-baskani-zelenskiy-abd-baskani-trumpi-ulkesine-davet-ettigini-belirtti/4156399",
-   "zaman": "2026-12-12T00:54:34+03:00",
-   "kelimeler": [
-    "abd",
-    "baska",
-    "belir",
-    "davet",
-    "devle",
-    "ettig",
-    "trump",
-    "ukray",
-    "ulkes",
-    "zelen"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "9463835628f3": {
    "id": "9463835628f3",
    "kaynak": "AA",
@@ -201,28 +179,6 @@
    ],
    "durum": "yeni",
    "oncelikli": false
-  },
-  "44987e357f73": {
-   "id": "44987e357f73",
-   "kaynak": "AA",
-   "baslik": "İskilip Kaymakamlığından 5,5 büyüklüğündeki depremle ilgili hasar tespit çalışmalarına ilişkin açıklama",
-   "ozet": "Çorum'un İskilip ilçesinde meydana gelen 5,5 büyüklüğündeki depremin ardından yürütülen çalışmalar kapsamında 115 az hasarlı bina ile 3 ağır hasarlı yapının tespit edildiği bildirildi.",
-   "link": "https://www.aa.com.tr/tr/gundem/iskilip-kaymakamligindan-5-5-buyuklugundeki-depremle-ilgili-hasar-tespit-calismalarina-iliskin-aciklama/4156395",
-   "zaman": "2026-12-12T00:49:49+03:00",
-   "kelimeler": [
-    "acikl",
-    "buyuk",
-    "calis",
-    "depre",
-    "hasar",
-    "ilgil",
-    "ilisk",
-    "iskil",
-    "kayma",
-    "tespi"
-   ],
-   "durum": "yeni",
-   "oncelikli": true
   },
   "4b8d92325a22": {
    "id": "4b8d92325a22",
@@ -22939,7 +22895,10 @@
     "yigin"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "9904d7e220e2": {
    "id": "9904d7e220e2",
@@ -24066,9 +24025,173 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "da40a275ce28": {
+   "id": "da40a275ce28",
+   "kaynak": "AA",
+   "baslik": "Kafatasında sıvı biriken 9 aylık Gazzeli Emel bebek tedavi için Türkiye'ye getiriliyor",
+   "ozet": "Kafatasında sıvı birikmesi olan Gazzeli 9 aylık Emel Ebu Arar, hastalığının teşhisi ve tedavisi için Ürdün üzerinden tarifeli uçakla Türkiye'ye getiriliyor.",
+   "link": "https://www.aa.com.tr/tr/dunya/kafatasinda-sivi-biriken-9-aylik-gazzeli-emel-bebek-tedavi-icin-turkiyeye-getiriliyor/4159080",
+   "zaman": "2026-12-14T23:58:08+03:00",
+   "kelimeler": [
+    "aylik",
+    "bebek",
+    "birik",
+    "emel",
+    "gazze",
+    "getir",
+    "kafat",
+    "sivi",
+    "tedav",
+    "turki",
+    "ye"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "86acb4f4d7da": {
+   "id": "86acb4f4d7da",
+   "kaynak": "AA",
+   "baslik": "İngiltere Başbakanlık Sözcüsü: Hiçbir zaman Rusya'yı stratejik yenilgiye uğratmayı amaçlamadık",
+   "ozet": "İngiltere Başbakanı Burnham’ın Miami’de gerilimin yükselmesini ve Rusya’nın stratejik yenilgisini istemediklerini söylemesine yanıt veren Başbakanlık Sözcüsü, NATO’nun savunma ittifakı olduğunu, Rusya’yı yenilgiye uğratmayı amaçlamadıklarını dedi.",
+   "link": "https://www.aa.com.tr/tr/dunya/ingiltere-basbakanlik-sozcusu-hicbir-zaman-rusyayi-stratejik-yenilgiye-ugratmayi-amaclamadik/4159107",
+   "zaman": "2026-12-15T00:17:09+03:00",
+   "kelimeler": [
+    "amacl",
+    "basba",
+    "hicbi",
+    "ingil",
+    "rusya",
+    "sozcu",
+    "strat",
+    "ugrat",
+    "yenil",
+    "yi",
+    "zaman"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "bc719717a2f4": {
+   "id": "bc719717a2f4",
+   "kaynak": "AA",
+   "baslik": "Güney Afrika’nın Washington Büyükelçisi \"ABD’ye ticari imtiyaz teklif ettiği\" iddialarını reddetti",
+   "ozet": "Güney Afrika Cumhuriyeti'nin Washington Büyükelçisi Roelf Meyer, ülkesinin ABD ile ilişkilerini düzeltmek ve G20 Liderler Zirvesi’ne katılımını sağlamak amacıyla Washington yönetimine ticari imtiyazlar teklif ettiği yönündeki iddiaları reddetti.",
+   "link": "https://www.aa.com.tr/tr/dunya/guney-afrika-nin-washington-buyukelcisi-abd-ye-ticari-imtiyaz-teklif-ettigi-iddialarini-reddetti/4159123",
+   "zaman": "2026-12-15T00:34:54+03:00",
+   "kelimeler": [
+    "abd",
+    "afrik",
+    "buyuk",
+    "ettig",
+    "guney",
+    "iddia",
+    "imtiy",
+    "nin",
+    "redde",
+    "tekli",
+    "ticar",
+    "washi",
+    "ye"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "4fdcc5b9acd5": {
+   "id": "4fdcc5b9acd5",
+   "kaynak": "TRT Haber",
+   "baslik": "TŞOF: APP plakalar ücretsiz değişim kapsamında değil",
+   "ozet": "Türkiye Şoförler ve Otomobilciler Federasyonu TŞOF Genel Başkanı Mehmet Yiğiner, araç tescil plakalarına ilişkin yönetmelik değişikliği kapsamında ücretsiz değişim uygulamasının, APP standart dışı plakaları kapsamadığını belirtti.",
+   "link": "https://www.trthaber.com/haber/ekonomi/tsof-app-plakalar-ucretsiz-degisim-kapsaminda-degil-966545.html",
+   "zaman": "2026-12-15T00:41:00+03:00",
+   "kelimeler": [
+    "app",
+    "degil",
+    "degis",
+    "kapsa",
+    "plaka",
+    "tsof",
+    "ucret"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "789c64fcaf9e"
+  },
+  "6dcffb639b3f": {
+   "id": "6dcffb639b3f",
+   "kaynak": "TRT Haber",
+   "baslik": "İzmir'de ele geçirilen uyuşturucuyu yılbaşında piyasaya süreceklermiş",
+   "ozet": "İzmir'in Karaburun ilçesinde 429 kilogram uyuşturucu yüklü teknenin karaya oturmasına ilişkin gözaltına alınan 10 şüpheliden 9'u tutuklandı. Şüphelilerin uyuşturucu maddeyi Yunanistan'dan Türkiye'ye getirdiği ve yılbaşı öncesinde piyasaya sürmeyi planladığı öne sürüldü.",
+   "link": "https://www.trthaber.com/haber/turkiye/izmirde-ele-gecirilen-uyusturucuyu-yilbasinda-piyasaya-sureceklermis-966546.html",
+   "zaman": "2026-12-15T00:46:00+03:00",
+   "kelimeler": [
+    "ele",
+    "gecir",
+    "izmir",
+    "piyas",
+    "surec",
+    "uyust",
+    "yilba"
+   ],
+   "durum": "paylasildi",
+   "oncelikli": true,
+   "paylasildi": "2026-12-15T01:04:21.494688+03:00",
+   "ig_id": "18441081724149988",
+   "reels_id": "18150891550583823",
+   "story_id": null,
+   "yorum_id": null,
+   "fb_id": null,
+   "fb_reels_id": "1161361123207108",
+   "slayt": 6,
+   "kanca": "Son dakika"
+  },
+  "c6c781179795": {
+   "id": "c6c781179795",
+   "kaynak": "AA",
+   "baslik": "Afrika Birliği, Güney Afrika'nın G20 Zirvesi'nden dışlanmasından üzüntü duyuyor",
+   "ozet": "Afrika Birliği Dönem Başkanı ve Burundi Cumhurbaşkanı Evariste Ndayishimiye, Güney Afrika'nın ABD'nin ev sahipliğinde düzenlenen G20 Liderler Zirvesi'nden dışlanmasından üzüntü duyduklarını belirtti.",
+   "link": "https://www.aa.com.tr/tr/dunya/afrika-birligi-guney-afrikanin-g20-zirvesinden-dislanmasindan-uzuntu-duyuyor/4159134",
+   "zaman": "2026-12-15T00:49:07+03:00",
+   "kelimeler": [
+    "afrik",
+    "birli",
+    "disla",
+    "duyuy",
+    "g20",
+    "guney",
+    "nden",
+    "nin",
+    "uzunt",
+    "zirve"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "f05c1113887f": {
+   "id": "f05c1113887f",
+   "kaynak": "AA",
+   "baslik": "Zelenskiy, Noel ve yılbaşı tatillerinde Ukrayna'da ateşkes için hazır olduklarını bildirdi",
+   "ozet": "Ukrayna Devlet Başkanı Volodimir Zelenskiy, Noel ve yılbaşı tatilleri dolayısıyla ülkesinde geçici ateşkesin uygulanması için hazır olduklarını bildirdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/zelenskiy-noel-ve-yilbasi-tatillerinde-ukraynada-ateskes-icin-hazir-olduklarini-bildirdi-/4159135",
+   "zaman": "2026-12-15T00:49:11+03:00",
+   "kelimeler": [
+    "atesk",
+    "bildi",
+    "hazir",
+    "noel",
+    "olduk",
+    "tatil",
+    "ukray",
+    "yilba",
+    "zelen"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "15.12 01:04:21  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): TRT Haber · İzmir'de ele geçirilen uyuşturucuyu yılbaşında piyasaya süreceklermiş",
+  "15.12 01:01:24  6 yeni haber",
   "15.12 00:46:12  2 yeni haber",
   "15.12 00:33:32  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): AA · Fitch: Yüksek konut kredisi faizleri küresel konut piyasalarını baskıl",
   "15.12 00:31:30  2 yeni haber",
@@ -24266,9 +24389,7 @@
   "12.12 23:31:14  2 yeni haber",
   "12.12 23:01:28  2 yeni haber",
   "12.12 22:45:58  1 yeni haber",
-  "12.12 22:31:21  2 yeni haber",
-  "12.12 22:01:25  2 yeni haber",
-  "12.12 21:45:57  3 yeni haber"
+  "12.12 22:31:21  2 yeni haber"
  ],
  "otomatik": false
 }
