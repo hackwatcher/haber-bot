@@ -23326,7 +23326,10 @@
     "topra"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "Hürriyet"
+   ]
   },
   "0fbe6370fff0": {
    "id": "0fbe6370fff0",
@@ -25410,9 +25413,53 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "bc292a1ee727": {
+   "id": "bc292a1ee727",
+   "kaynak": "Hürriyet",
+   "baslik": "Azerbaycan ile Özbekistan, Zengezur Koridoru'na ilişkin mutabakat zaptı imzaladı",
+   "ozet": "Azerbaycan ile Özbekistan, Zengezur Koridoru'nun altyapı projelerinde işbirliğine ilişkin mutabakat zaptı imzaladı.",
+   "link": "https://www.hurriyet.com.tr/gundem/azerbaycan-ile-ozbekistan-zengezur-koridoruna-iliskin-mutabakat-zapti-imzaladi-43413343",
+   "zaman": "2026-12-14T03:13:21+03:00",
+   "kelimeler": [
+    "azerb",
+    "ilisk",
+    "imzal",
+    "korid",
+    "mutab",
+    "na",
+    "ozbek",
+    "zapti",
+    "zenge"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "163647b49988": {
+   "id": "163647b49988",
+   "kaynak": "Hürriyet",
+   "baslik": "Düzce’de toprak kayması sebebiyle 10 katlı bina tahlile edildi",
+   "ozet": "DÜZCE’de meydana gelen toprak kayması nedeniyle 56 daireli, 10 katlı apartmanda oturan çoğunluğu üniversite öğrencisi 70 kişi, 2 saatlik çalışmayla tahliye edildi.",
+   "link": "https://www.hurriyet.com.tr/gundem/duzcede-toprak-kaymasi-sebebiyle-10-katli-bina-tahlile-edildi-43413344",
+   "zaman": "2026-12-14T03:16:34+03:00",
+   "kelimeler": [
+    "10",
+    "bina",
+    "duzce",
+    "edild",
+    "katli",
+    "kayma",
+    "sebeb",
+    "tahli",
+    "topra"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "11f580da52f4"
   }
  },
  "kayit": [
+  "14.12 03:31:22  1 yeni haber",
   "14.12 03:16:02  1 yeni haber",
   "14.12 02:31:15  1 yeni haber",
   "14.12 02:16:01  1 yeni haber",
@@ -25611,8 +25658,7 @@
   "11.12 19:01:39  3 yeni haber",
   "11.12 18:45:57  5 yeni haber",
   "11.12 18:31:20  3 yeni haber",
-  "11.12 18:20:13  2 yeni haber",
-  "11.12 18:01:23  1 yeni haber"
+  "11.12 18:20:13  2 yeni haber"
  ],
  "otomatik": false
 }
