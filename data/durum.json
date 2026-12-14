@@ -1,84 +1,5 @@
 {
  "haberler": {
-  "d3984d249668": {
-   "id": "d3984d249668",
-   "kaynak": "TRT Haber",
-   "baslik": "Ankara'da kar etkili oluyor",
-   "ozet": "Ankara'da gece saatlerinde başlayan kar yüksek kesimlerde etkili oluyor. Ulaşımda buzlanma ve don olayına bağlı aksamalara karşı dikkatli ve tedbirli olunması isteniyor. Kent genelinde eğitim öğretime ara verilirken, ağır tonajlı araçların geçişine izin verilmeyecek.",
-   "link": "https://www.trthaber.com/haber/turkiye/ankarada-kar-etkili-oluyor-966174.html",
-   "zaman": "2026-12-11T07:17:00+03:00",
-   "kelimeler": [
-    "ankar",
-    "etkil",
-    "kar",
-    "oluyo"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "AA"
-   ]
-  },
-  "1b948883ce6d": {
-   "id": "1b948883ce6d",
-   "kaynak": "TRT Haber",
-   "baslik": "Kimliği belirsiz kişiler ABD Siber Komutanlığının iki ağını hackledi",
-   "ozet": "Olay hakkında bilgi sahibi iki kişiye göre ABD Siber Komutanlığı US Cyber Command, son haftalarda federal hükümet kurumlarına yönelik bir dizi siber ihlalin son halkasını oluşturan bir bilgisayar korsanı saldırısına yakın zamanda maruz kaldı.",
-   "link": "https://www.trthaber.com/haber/dunya/kimligi-belirsiz-kisiler-abd-siber-komutanliginin-iki-agini-hackledi-966175.html",
-   "zaman": "2026-12-11T07:28:00+03:00",
-   "kelimeler": [
-    "abd",
-    "agini",
-    "belir",
-    "hackl",
-    "iki",
-    "kimli",
-    "kisil",
-    "komut",
-    "siber"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "ac609e0b3e78": {
-   "id": "ac609e0b3e78",
-   "kaynak": "TRT Haber",
-   "baslik": "Deniz Yavuzyılmaz Yeni Parti'den istifa etti",
-   "ozet": "Yeni Parti Genel Başkan Yardımcısı ve Zonguldak Milletvekili Deniz Yavuzyılmaz partisinden istifa ettiğini açıkladı.",
-   "link": "https://www.trthaber.com/haber/gundem/deniz-yavuzyilmaz-yeni-partiden-istifa-etti-966176.html",
-   "zaman": "2026-12-11T07:29:00+03:00",
-   "kelimeler": [
-    "den",
-    "deniz",
-    "etti",
-    "istif",
-    "parti",
-    "yavuz",
-    "yeni"
-   ],
-   "durum": "tekrar",
-   "oncelikli": true,
-   "tekrar_of": "1e449dc61cde"
-  },
-  "0c9523c6c8fe": {
-   "id": "0c9523c6c8fe",
-   "kaynak": "AA",
-   "baslik": "Başkentte yüksek kesimlerde kar etkili oluyor",
-   "ozet": "Ankara'da gece saatlerinde başlayan kar yüksek kesimlerde etkili oluyor.",
-   "link": "https://www.aa.com.tr/tr/gundem/baskentte-yuksek-kesimlerde-kar-etkili-oluyor/4155259",
-   "zaman": "2026-12-11T07:30:27+03:00",
-   "kelimeler": [
-    "baske",
-    "etkil",
-    "kar",
-    "kesim",
-    "oluyo",
-    "yukse"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "d3984d249668"
-  },
   "402ceb92ef8a": {
    "id": "402ceb92ef8a",
    "kaynak": "Hürriyet",
@@ -22822,7 +22743,10 @@
     "yikic"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "1f3c8388cf7d": {
    "id": "1f3c8388cf7d",
@@ -25080,8 +25004,9 @@
     "kanli",
     "misil"
    ],
-   "durum": "yeni",
-   "oncelikli": true
+   "durum": "hata",
+   "oncelikli": true,
+   "hata": "An unexpected error has occurred. Please retry your request later.  (kod 2/-)"
   },
   "55d46d2ba6fe": {
    "id": "55d46d2ba6fe",
@@ -25201,9 +25126,82 @@
    ],
    "durum": "yeni",
    "oncelikli": true
+  },
+  "1b038eebf61a": {
+   "id": "1b038eebf61a",
+   "kaynak": "TRT Haber",
+   "baslik": "Ürdün Dışişleri Bakanı Safedi: Netanyahu politikalarının yıkıcı sonuçları ele alınmalı",
+   "ozet": "Ürdün Dışişleri Bakanı Eymen esSafedi, yeni İsrailli mevkidaşı Yair Lapid'e, bölgede olumlu bir değişim sağlanmasının, Binyamin Netanyahu başbakanlığındaki \"önceki İsrail hükümetinin politikalarının yıkıcı sonuçlarının\" ele alınmasını gerektirdiğini söyledi.",
+   "link": "https://www.trthaber.com/haber/dunya/urdun-disisleri-bakani-safedi-netanyahu-politikalarinin-yikici-sonuclari-ele-alinmali-966455.html",
+   "zaman": "2026-12-14T07:06:00+03:00",
+   "kelimeler": [
+    "alinm",
+    "bakan",
+    "disis",
+    "ele",
+    "netan",
+    "polit",
+    "safed",
+    "sonuc",
+    "urdun",
+    "yikic"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "6eed974b9a31"
+  },
+  "8928ec3a184e": {
+   "id": "8928ec3a184e",
+   "kaynak": "TRT Haber",
+   "baslik": "Filistin asıllı milletvekili, hükümet karşıtı gösterilerdeki ölüm çağrılarından katil Netanyahu'yu sorumlu tuttu",
+   "ozet": "İsrail Meclisindeki Filistin asıllı milletvekili Ahmed Tıybi, Gadi Eisenkot liderliğindeki yeni hükümet karşıtı gösterilerde kendisine ve Ulusal Güvenlik Bakanı Yair Golan'a \"ölüm\" çağrılarından eski Başbakan Binyamin Netanyahu'yu sorumlu tuttu.",
+   "link": "https://www.trthaber.com/haber/dunya/filistin-asilli-milletvekili-hukumet-karsiti-gosterilerdeki-olum-cagrilarindan-katil-netanyahuyu-sorumlu-tuttu-966456.html",
+   "zaman": "2026-12-14T07:10:00+03:00",
+   "kelimeler": [
+    "asill",
+    "cagri",
+    "filis",
+    "goste",
+    "hukum",
+    "karsi",
+    "katil",
+    "mille",
+    "netan",
+    "olum",
+    "sorum",
+    "tuttu",
+    "yu"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "9879c90f39a6": {
+   "id": "9879c90f39a6",
+   "kaynak": "TRT Haber",
+   "baslik": "Belçika'da onlarca genç, yılbaşı gecesi kargaşa ihtimalini önlemek için ev hapsinde tutulacak",
+   "ozet": "Belçika'nın Anvers kentinde yılbaşı gecesinde kargaşa yaşanmasını önlemek amacıyla onlarca genç ev hapsinde tutulacak.",
+   "link": "https://www.trthaber.com/haber/dunya/belcikada-onlarca-genc-yilbasi-gecesi-kargasa-ihtimalini-onlemek-icin-ev-hapsinde-tutulacak-966457.html",
+   "zaman": "2026-12-14T07:17:00+03:00",
+   "kelimeler": [
+    "belci",
+    "ev",
+    "geces",
+    "genc",
+    "hapsi",
+    "ihtim",
+    "karga",
+    "onlar",
+    "onlem",
+    "tutul",
+    "yilba"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "14.12 07:32:14  Otomatik paylaşım başarısız: An unexpected error has occurred. Please retry your request later.  (kod 2/-)",
+  "14.12 07:31:18  2 yeni haber",
   "14.12 07:16:51  Otomatik paylaşım başarısız: An unknown error has occurred.  (kod 1/-)",
   "14.12 07:16:01  11 yeni haber",
   "14.12 07:02:20  Otomatik paylaşım başarısız: An unexpected error has occurred. Please retry your request later.  (kod 2/-)",
@@ -25401,9 +25399,7 @@
   "11.12 21:46:03  3 yeni haber",
   "11.12 21:31:15  1 yeni haber",
   "11.12 21:16:02  3 yeni haber",
-  "11.12 21:01:30  3 yeni haber",
-  "11.12 20:46:13  3 yeni haber",
-  "11.12 20:31:14  3 yeni haber"
+  "11.12 21:01:30  3 yeni haber"
  ],
  "otomatik": false
 }
