@@ -1,23 +1,5 @@
 {
  "haberler": {
-  "fb0f06ca0f46": {
-   "id": "fb0f06ca0f46",
-   "kaynak": "AA",
-   "baslik": "Beşiktaş, Dubai Basketbol'a 103-82 mağlup oldu",
-   "ozet": "Basketbol Avrupa Ligi'nin (EuroLeague) 16. haftasında Beşiktaş, deplasmanda Birleşik Arap Emirlikleri temsilcisi Dubai Basketbol'a 103-82 mağlup oldu.",
-   "link": "https://www.aa.com.tr/tr/spor/besiktas-dubai-basketbola-103-82-maglup-oldu/4156201",
-   "zaman": "2026-12-11T21:24:25+03:00",
-   "kelimeler": [
-    "103",
-    "82",
-    "baske",
-    "besik",
-    "dubai",
-    "maglu"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "5517bed457b0": {
    "id": "5517bed457b0",
    "kaynak": "AA",
@@ -239,28 +221,6 @@
    "diger_kaynaklar": [
     "AA"
    ]
-  },
-  "3f16b14d7fe8": {
-   "id": "3f16b14d7fe8",
-   "kaynak": "AA",
-   "baslik": "Filistin asıllı milletvekili Tıybi, Netanyahu'yu İsrail vatandaşı Filistinlilerin devirdiğini vurguladı",
-   "ozet": "İsrail vatandaşı Filistinlileri temsil eden Ortak Liste Milletvekili Ahmed Tıybi, dört yıllık aşırı sağcı Binyamin Netanyahu hükümetinin, İsrail vatandaşı Filistinlilerin oyları sayesinde sona erdiğini söyledi.",
-   "link": "https://www.aa.com.tr/tr/dunya/filistin-asilli-milletvekili-tiybi-netanyahuyu-israil-vatandasi-filistinlilerin-devirdigini-vurguladi/4156205",
-   "zaman": "2026-12-11T21:30:48+03:00",
-   "kelimeler": [
-    "asill",
-    "devir",
-    "filis",
-    "israi",
-    "mille",
-    "netan",
-    "tiybi",
-    "vatan",
-    "vurgu",
-    "yu"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
   },
   "69cb7806f547": {
    "id": "69cb7806f547",
@@ -16898,7 +16858,10 @@
     "zeka"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "BBC Türkçe"
+   ]
   },
   "d6ebe5e512c6": {
    "id": "d6ebe5e512c6",
@@ -23779,9 +23742,72 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "428cca22bc4f": {
+   "id": "428cca22bc4f",
+   "kaynak": "AA",
+   "baslik": "Japonya ve Güney Kore, G20'de küresel ekonomik büyüme ve ekonomik güvenliğe odaklandı",
+   "ozet": "Japonya Başbakanı Sanae, küresel ekonomik büyüme için G20'nin kurallara dayalı, serbest ve adil ekonomik düzene öncülük etmesi gerektiğini belirterek kritik mineral tedarik zincirlerinin çeşitlendirilmesi ve güçlendirilmesi çağrısında bulundu.",
+   "link": "https://www.aa.com.tr/tr/dunya/japonya-ve-guney-kore-g20de-kuresel-ekonomik-buyume-ve-ekonomik-guvenlige-odaklandi/4158742",
+   "zaman": "2026-12-14T20:57:13+03:00",
+   "kelimeler": [
+    "buyum",
+    "ekono",
+    "g20",
+    "guney",
+    "guven",
+    "japon",
+    "kore",
+    "kures",
+    "odakl"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "fb6b251cd4f8": {
+   "id": "fb6b251cd4f8",
+   "kaynak": "Hürriyet",
+   "baslik": "Iğdır’da fuhuş operasyonu: 18 şüpheli gözaltında",
+   "ozet": "Iğdır Cumhuriyet Başsavcılığı koordinesinde yürütülen fuhuş soruşturması kapsamında 25 adrese düzenlenen eş zamanlı operasyonlarda 14 kadın kurtarıldı, 20 şüpheli yakalandı. Soruşturma kapsamında 300 milyon TL’lik şüpheli para hareketi tespit edildi.",
+   "link": "https://www.hurriyet.com.tr/gundem/igdirda-fuhus-operasyonu-18-supheli-gozaltinda-43414292",
+   "zaman": "2026-12-14T21:20:00+03:00",
+   "kelimeler": [
+    "18",
+    "fuhus",
+    "gozal",
+    "igdir",
+    "opera",
+    "suphe"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "5ae80679688e": {
+   "id": "5ae80679688e",
+   "kaynak": "BBC Türkçe",
+   "baslik": "Anthropic'in CEO'su: Yapay zeka modellerinin nasıl çalıştıklarını bilmiyoruz",
+   "ozet": "Yapay zeka şirketi Anthropic'in CEO'su Dario Amodei, hem kendi şirketinin hem de diğer teknoloji şirketlerinin yapay zeka modellerinin içinde neler olup bittiğini bilmediğini söyledi.",
+   "link": "https://www.bbc.com/turkce/articles/ckwy9z0r489yo",
+   "zaman": "2026-12-14T21:26:38+03:00",
+   "kelimeler": [
+    "anthr",
+    "bilmi",
+    "calis",
+    "ceo",
+    "in",
+    "model",
+    "nasil",
+    "su",
+    "yapay",
+    "zeka"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "4394b6ba43bb"
   }
  },
  "kayit": [
+  "14.12 21:31:11  2 yeni haber",
   "14.12 21:16:05  4 yeni haber",
   "14.12 21:01:22  7 yeni haber",
   "14.12 20:47:37  2 yeni haber",
@@ -23980,8 +24006,7 @@
   "12.12 18:31:09  1 yeni haber",
   "12.12 18:16:05  2 yeni haber",
   "12.12 18:01:25  4 yeni haber",
-  "12.12 17:31:12  2 yeni haber",
-  "12.12 17:18:01  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): Hürriyet · Bursa'da midibüs, araçlara ve dükkana çarptı: Yaralılar var"
+  "12.12 17:31:12  2 yeni haber"
  ],
  "otomatik": false
 }
