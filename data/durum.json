@@ -24151,7 +24151,10 @@
     "yili"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "a2ba8a959eb3": {
    "id": "a2ba8a959eb3",
@@ -25379,6 +25382,34 @@
    ],
    "durum": "yeni",
    "oncelikli": true
+  },
+  "712649f85251": {
+   "id": "712649f85251",
+   "kaynak": "TRT Haber",
+   "baslik": "Aile ve Sosyal Hizmetler ile Milli Eğitim bakanlıklarının 2027 yılı bütçeleri TBMM Genel Kurulu'nda kabul edildi",
+   "ozet": "",
+   "link": "https://www.trthaber.com/haber/gundem/aile-ve-sosyal-hizmetler-ile-milli-egitim-bakanliklarinin-2027-yili-butceleri-tbmm-genel-kurulunda-kabul-edildi-966442.html",
+   "zaman": "2026-12-14T02:48:00+03:00",
+   "kelimeler": [
+    "2027",
+    "aile",
+    "bakan",
+    "butce",
+    "edild",
+    "egiti",
+    "genel",
+    "hizme",
+    "kabul",
+    "kurul",
+    "milli",
+    "nda",
+    "sosya",
+    "tbmm",
+    "yili"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "c4423d726c98"
   }
  },
  "kayit": [
