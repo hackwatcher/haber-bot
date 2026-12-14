@@ -23674,8 +23674,9 @@
     "yerde",
     "yere"
    ],
-   "durum": "yeni",
-   "oncelikli": false
+   "durum": "hata",
+   "oncelikli": false,
+   "hata": "An unknown error has occurred.  (kod 1/-)"
   },
   "657dfdf280f7": {
    "id": "657dfdf280f7",
@@ -24320,7 +24321,10 @@
     "yerle"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "7ac15a712864": {
    "id": "7ac15a712864",
@@ -25018,7 +25022,10 @@
     "kisi"
    ],
    "durum": "yeni",
-   "oncelikli": true
+   "oncelikli": true,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "1b038eebf61a": {
    "id": "1b038eebf61a",
@@ -25111,9 +25118,57 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "d85020ceb451"
+  },
+  "961b8e919ba5": {
+   "id": "961b8e919ba5",
+   "kaynak": "TRT Haber",
+   "baslik": "Çin'in Gansu eyaletindeki 5,8 büyüklüğünde depremde 39 kişi öldü",
+   "ozet": "Çin'in kuzeybatısındaki Gansu eyaletinde meydana gelen 5,8 büyüklüğündeki depremde ilk belirlemelere göre 39 kişi hayatını kaybetti.",
+   "link": "https://www.trthaber.com/haber/dunya/cinin-gansu-eyaletindeki-58-buyuklugunde-depremde-39-kisi-oldu-966458.html",
+   "zaman": "2026-12-14T07:41:00+03:00",
+   "kelimeler": [
+    "39",
+    "buyuk",
+    "cin",
+    "depre",
+    "eyale",
+    "gansu",
+    "in",
+    "kisi"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "904b9b29a8a6"
+  },
+  "8ca494f227b0": {
+   "id": "8ca494f227b0",
+   "kaynak": "TRT Haber",
+   "baslik": "İşgalci İsrail, Doğu Kudüs'te 122 birimlik yasa dışı yerleşim planını ilerletiyor",
+   "ozet": "İşgalci İsrail'de Binyamin Netanyahu hükümetinin değişmesine rağmen Gadi Eisenkot hükümetinin işgal altındaki Doğu Kudüs'ün Şeyh Cerrah Mahallesi'nde 122 birimlik yasa dışı yerleşim planını ilerlettiği bildirildi.",
+   "link": "https://www.trthaber.com/haber/dunya/isgalci-israil-dogu-kuduste-122-birimlik-yasa-disi-yerlesim-planini-ilerletiyor-966459.html",
+   "zaman": "2026-12-14T07:45:00+03:00",
+   "kelimeler": [
+    "122",
+    "birim",
+    "disi",
+    "dogu",
+    "ilerl",
+    "isgal",
+    "israi",
+    "kudus",
+    "plani",
+    "te",
+    "yasa",
+    "yerle"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "f6a02dc88648"
   }
  },
  "kayit": [
+  "14.12 08:02:39  Otomatik paylaşım başarısız: An unknown error has occurred.  (kod 1/-)",
+  "14.12 08:02:02  Akış okunamadı: AA: HTTPSConnectionPool(host='www.aa.com.tr', port=443): Read timed out. (read timeout=20)",
   "14.12 07:46:58  Otomatik paylaşım başarısız: An unexpected error has occurred. Please retry your request later.  (kod 2/-)",
   "14.12 07:32:14  Otomatik paylaşım başarısız: An unexpected error has occurred. Please retry your request later.  (kod 2/-)",
   "14.12 07:31:18  2 yeni haber",
@@ -25311,9 +25366,7 @@
   "11.12 22:55:24  6 yeni haber",
   "11.12 22:31:20  3 yeni haber",
   "11.12 22:01:26  2 yeni haber",
-  "11.12 21:46:03  3 yeni haber",
-  "11.12 21:31:15  1 yeni haber",
-  "11.12 21:16:02  3 yeni haber"
+  "11.12 21:46:03  3 yeni haber"
  ],
  "otomatik": false
 }
