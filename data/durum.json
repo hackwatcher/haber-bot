@@ -1,26 +1,5 @@
 {
  "haberler": {
-  "77288eaf63ea": {
-   "id": "77288eaf63ea",
-   "kaynak": "TRT Haber",
-   "baslik": "İletişim Başkanlığı 'Ayın Tarihi'nin kasım sayısını yayımladı",
-   "ozet": "Cumhurbaşkanlığı İletişim Başkanlığınca hazırlanan \"Ayın Tarihi\" dergisinin kasım sayısı okuyucuyla buluştu.",
-   "link": "https://www.trthaber.com/haber/gundem/iletisim-baskanligi-ayin-tarihinin-kasim-sayisini-yayimladi-966173.html",
-   "zaman": "2026-12-11T07:12:00+03:00",
-   "kelimeler": [
-    "ayin",
-    "baska",
-    "ileti",
-    "kasim",
-    "nin",
-    "sayis",
-    "tarih",
-    "yayim"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "715c19852625"
-  },
   "d3984d249668": {
    "id": "d3984d249668",
    "kaynak": "TRT Haber",
@@ -21492,7 +21471,8 @@
     "zehir"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "a4259648d6f3": {
    "id": "a4259648d6f3",
@@ -23136,7 +23116,8 @@
    "durum": "yeni",
    "oncelikli": false,
    "diger_kaynaklar": [
-    "TRT Haber"
+    "TRT Haber",
+    "Hürriyet"
    ]
   },
   "47f8700cb32d": {
@@ -23540,7 +23521,10 @@
     "yaral"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "b99833a98d16": {
    "id": "b99833a98d16",
@@ -24941,9 +24925,287 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "c89967dec7c8": {
+   "id": "c89967dec7c8",
+   "kaynak": "TRT Haber",
+   "baslik": "Terörist İsrail, Kudüs'teki tarihi Müslüman mezarlığında kazı yaparak mezarları tahrip ediyor",
+   "ozet": "Filistin yönetimine bağlı Kudüs Valiliği, katil İsrail'in Batı Kudüs'teki tarihi Memenullah Mamilla Müslüman Mezarlığı'nda kazı ve hafriyat çalışmaları yürüttüğünü, bunun sonucunda insan kemiklerinin etrafa saçıldığını ve açık bir mezar oyuğunun ortaya çıktığını bildirdi.",
+   "link": "https://www.trthaber.com/haber/dunya/terorist-israil-kudusteki-tarihi-musluman-mezarliginda-kazi-yaparak-mezarlari-tahrip-ediyor-966452.html",
+   "zaman": "2026-12-14T06:55:00+03:00",
+   "kelimeler": [
+    "ediyo",
+    "israi",
+    "kazi",
+    "kudus",
+    "mezar",
+    "muslu",
+    "tahri",
+    "tarih",
+    "teki",
+    "teror",
+    "yapar"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "b055c03b1ef8": {
+   "id": "b055c03b1ef8",
+   "kaynak": "Hürriyet",
+   "baslik": "Bu hafta da soğuk ve yağış",
+   "ozet": "Türkiye genelinde yeni haftada da soğuk ve yağışlı hava etkisini sürdürecek, hava sıcaklıkları mevsim normallerinin altında seyredecek.",
+   "link": "https://www.hurriyet.com.tr/gundem/bu-hafta-da-soguk-ve-yagis-43413246",
+   "zaman": "2026-12-14T07:00:00+03:00",
+   "kelimeler": [
+    "hafta",
+    "soguk",
+    "yagis"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "63f9dfc5866e": {
+   "id": "63f9dfc5866e",
+   "kaynak": "Hürriyet",
+   "baslik": "Kayak sezonuna renkli açılış",
+   "ozet": "TÜRKİYE’nin önemli kış turizm merkezleri yoğun kar yağışıyla birlikte birer birer sezonu açıyor.",
+   "link": "https://www.hurriyet.com.tr/gundem/kayak-sezonuna-renkli-acilis-43413287",
+   "zaman": "2026-12-14T07:00:00+03:00",
+   "kelimeler": [
+    "acili",
+    "kayak",
+    "renkl",
+    "sezon"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "7fc0bd74b023": {
+   "id": "7fc0bd74b023",
+   "kaynak": "Hürriyet",
+   "baslik": "Meşrubat kamyonunda 131 kilo uyuşturucu",
+   "ozet": "İSTANBUL Emniyet Müdürlüğü Narkotik Suçlarla Mücadele Şube Müdürlüğü ve İstihbarat Şube Müdürlüğü ekiplerinin ortak yürüttüğü çalışmada, meşrubat dağıtımında kullanılan bir nakliye kamyonuyla uyuşturucu sevkıyatı yapıldığı ihbarı üzerine araç takibe alındı.",
+   "link": "https://www.hurriyet.com.tr/gundem/mesrubat-kamyonunda-131-kilo-uyusturucu-43413288",
+   "zaman": "2026-12-14T07:00:00+03:00",
+   "kelimeler": [
+    "131",
+    "kamyo",
+    "kilo",
+    "mesru",
+    "uyust"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "969a95be2c30"
+  },
+  "f60512e54f3f": {
+   "id": "f60512e54f3f",
+   "kaynak": "Hürriyet",
+   "baslik": "Ay görevi ve Türk uzay limanı",
+   "ozet": "SANAYİ ve Teknoloji Bakanı Mehmet Fatih Kacır, Türkiye Uzay Ajansının (TUA) kuruluşunun 8. yıl dönümünü kutlayarak yeni dönem projelerine ilişkin bilgi verdi.",
+   "link": "https://www.hurriyet.com.tr/gundem/ay-gorevi-ve-turk-uzay-limani-43413290",
+   "zaman": "2026-12-14T07:00:00+03:00",
+   "kelimeler": [
+    "ay",
+    "gorev",
+    "liman",
+    "turk",
+    "uzay"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "ce7a4a5171b2": {
+   "id": "ce7a4a5171b2",
+   "kaynak": "Hürriyet",
+   "baslik": "Hastanede hatalar zinciri... Barkod düştü isimler karıştı Ayşe teyze öldü",
+   "ozet": "Ameliyatta yanlış kan nakli sonucu hayatını kaybeden Ayşe Soylu’nun ölümünde ‘hatalar zinciri’ çıktı. Kan merkezine giden transfer görevlisi, yolda Soylu’ya ait barkodu düşürdü; yenisi için ameliyathaneye geri dönmek yerine telefonla teyit istedi.",
+   "link": "https://www.hurriyet.com.tr/gundem/hastanede-hatalar-zinciri-barkod-dustu-isimler-karisti-ayse-teyze-oldu-43413293",
+   "zaman": "2026-12-14T07:00:00+03:00",
+   "kelimeler": [
+    "ayse",
+    "barko",
+    "dustu",
+    "hasta",
+    "hatal",
+    "isiml",
+    "karis",
+    "teyze",
+    "zinci"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "cd90bbd66b6a": {
+   "id": "cd90bbd66b6a",
+   "kaynak": "Hürriyet",
+   "baslik": "Erdoğan’dan G20 maratonu",
+   "ozet": "G20 Liderler Zirvesi’ne katılmak için Miami’ye giden Cumhurbaşkanı Tayyip Erdoğan bugün ABD Devlet Başkanı Donald Trump ve Almanya Şansölyesi Friedrich Merz’le ikili görüşme gerçekleştirecek. Erdoğan zirvede üç oturumda konuşma yapacak.",
+   "link": "https://www.hurriyet.com.tr/gundem/erdogandan-g20-maratonu-43413301",
+   "zaman": "2026-12-14T07:00:00+03:00",
+   "kelimeler": [
+    "dan",
+    "erdog",
+    "g20",
+    "marat"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "a6d17f939940": {
+   "id": "a6d17f939940",
+   "kaynak": "Hürriyet",
+   "baslik": "Yurtdışında burs zamanı",
+   "ozet": "Yurtdışında eğitim almak isteyen öğrenciler için burs şansı devam ediyor.Danimarka’dan İngiltere’ye, Fransa’dan Almanya’ya uzanan programlar lisans, yüksek lisans, doktora ve araştırma düzeyinde farklı fırsatlar sunuyor.",
+   "link": "https://www.hurriyet.com.tr/gundem/yurtdisinda-burs-zamani-43413302",
+   "zaman": "2026-12-14T07:00:00+03:00",
+   "kelimeler": [
+    "burs",
+    "yurtd",
+    "zaman"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "7b5e1284effc": {
+   "id": "7b5e1284effc",
+   "kaynak": "Hürriyet",
+   "baslik": "Çeteler arası kanlı misilleme",
+   "ozet": "Evinin önünde öldürülen Gürkan Doğan cinayetinin iki suç örgütü arasındaki husumetten kaynaklandığı belirlendi. Polis, olayın ardından bir oto galeriye yönelik ‘intikam’ saldırısını da engelledi. İki olayla ilgili yakalanan 10 şüpheliden 8’i tutuklandı.",
+   "link": "https://www.hurriyet.com.tr/gundem/ceteler-arasi-kanli-misilleme-43413303",
+   "zaman": "2026-12-14T07:00:00+03:00",
+   "kelimeler": [
+    "arasi",
+    "cetel",
+    "kanli",
+    "misil"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
+  },
+  "55d46d2ba6fe": {
+   "id": "55d46d2ba6fe",
+   "kaynak": "Hürriyet",
+   "baslik": "Ortaokullu Ege matematikte dünya birincisi",
+   "ozet": "İZMİR’in Gaziemir ilçesindeki Bilim ve Sanat Merkezi’nde (BİLSEM) okuyan Ege Özbay (13), Akdeniz Üniversitesi Matematik Olimpiyatları’nda Türkiye birincisi, Amerikan Matematik Olimpiyatları’nda ise dünya birincisi oldu.",
+   "link": "https://www.hurriyet.com.tr/gundem/ortaokullu-ege-matematikte-dunya-birincisi-43413305",
+   "zaman": "2026-12-14T07:00:00+03:00",
+   "kelimeler": [
+    "birin",
+    "dunya",
+    "ege",
+    "matem",
+    "ortao"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "c2cd138dc27d"
+  },
+  "0f5eb1b51a58": {
+   "id": "0f5eb1b51a58",
+   "kaynak": "Hürriyet",
+   "baslik": "Bakan Göktaş: 2027’de 7 bin atama",
+   "ozet": "AİLE ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş, \"2027 yılında 4 bini ilk aşamada olmak üzere toplamda 7 bin personelin atamasını gerçekleştireceğiz\" dedi.",
+   "link": "https://www.hurriyet.com.tr/gundem/bakan-goktas-2027de-7-bin-atama-43413325",
+   "zaman": "2026-12-14T07:00:00+03:00",
+   "kelimeler": [
+    "2027",
+    "atama",
+    "bakan",
+    "bin",
+    "gokta"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "83ebcc760d3b"
+  },
+  "a8ab3da25229": {
+   "id": "a8ab3da25229",
+   "kaynak": "Hürriyet",
+   "baslik": "Özel’den Manisa’da Dutlulu açıklaması: Emaneti taşıyacak",
+   "ozet": "Manisa’da da geçen yıl hayatını kaybeden eski Şehzadeler Belediye Başkanı Gülşah Durbay için anma törenine katılan YENİ Parti Genel Başkanı Özgür Özel, ‘ayrılık’ tartışmalarıyla gündeme gelen Manisa Büyükşehir Belediye Başkanı Besim Dutlulu ile de görüştü.",
+   "link": "https://www.hurriyet.com.tr/gundem/ozelden-manisada-dutlulu-aciklamasi-emaneti-tasiyacak-43413333",
+   "zaman": "2026-12-14T07:00:00+03:00",
+   "kelimeler": [
+    "acikl",
+    "den",
+    "dutlu",
+    "emane",
+    "manis",
+    "ozel",
+    "tasiy"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "b25236fac6b7": {
+   "id": "b25236fac6b7",
+   "kaynak": "TRT Haber",
+   "baslik": "Gazze'de saldırılarda yaralanan 43 bin Filistinli rehabilitasyon ve protez desteği bekliyor",
+   "ozet": "İsrail'in Ekim 2023'ten bu yana Gazze Şeridi'ne düzenlediği saldırılarda yaklaşık 43 bin Filistinlinin uzun süreli rehabilitasyona ihtiyaç duyacak şekilde yaralandığı belirtildi.",
+   "link": "https://www.trthaber.com/haber/dunya/gazzede-saldirilarda-yaralanan-43-bin-filistinli-rehabilitasyon-ve-protez-destegi-bekliyor-966454.html",
+   "zaman": "2026-12-14T07:03:00+03:00",
+   "kelimeler": [
+    "43",
+    "bekli",
+    "bin",
+    "deste",
+    "filis",
+    "gazze",
+    "prote",
+    "rehab",
+    "saldi",
+    "yaral"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "e640644e904f"
+  },
+  "81c582db65c1": {
+   "id": "81c582db65c1",
+   "kaynak": "TRT Haber",
+   "baslik": "Park halindeki tıra çarpan otomobilde 4 kişi yaşamını yitirdi",
+   "ozet": "Tekirdağ'da otomobil park halindeki tırın dorsesine çarptı. Meydana gelen kazada 4 kişi yaşamını yitirdi, 1 kişi ağır yaralandı.",
+   "link": "https://www.trthaber.com/haber/turkiye/park-halindeki-tira-carpan-otomobilde-4-kisi-yasamini-yitirdi-966453.html",
+   "zaman": "2026-12-14T07:03:00+03:00",
+   "kelimeler": [
+    "carpa",
+    "halin",
+    "kisi",
+    "otomo",
+    "park",
+    "tira",
+    "yasam",
+    "yitir"
+   ],
+   "durum": "hata",
+   "oncelikli": true,
+   "hata": "An unknown error has occurred.  (kod 1/-)"
+  },
+  "904b9b29a8a6": {
+   "id": "904b9b29a8a6",
+   "kaynak": "AA",
+   "baslik": "Çin'in Gansu eyaletindeki 5,8 büyüklüğünde depremde 39 kişi öldü",
+   "ozet": "Çin'in kuzeybatısındaki Gansu eyaletinde meydana gelen 5,8 büyüklüğündeki depremde ilk belirlemelere göre 39 kişi hayatını kaybetti.",
+   "link": "https://www.aa.com.tr/tr/dunya/cinin-gansu-eyaletindeki-5-8-buyuklugunde-depremde-39-kisi-oldu/4157766",
+   "zaman": "2026-12-14T07:09:40+03:00",
+   "kelimeler": [
+    "39",
+    "buyuk",
+    "cin",
+    "depre",
+    "eyale",
+    "gansu",
+    "in",
+    "kisi"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
   }
  },
  "kayit": [
+  "14.12 07:16:51  Otomatik paylaşım başarısız: An unknown error has occurred.  (kod 1/-)",
+  "14.12 07:16:01  11 yeni haber",
   "14.12 07:02:20  Otomatik paylaşım başarısız: An unexpected error has occurred. Please retry your request later.  (kod 2/-)",
   "14.12 07:01:23  3 yeni haber",
   "14.12 06:16:02  1 yeni haber",
@@ -25141,9 +25403,7 @@
   "11.12 21:16:02  3 yeni haber",
   "11.12 21:01:30  3 yeni haber",
   "11.12 20:46:13  3 yeni haber",
-  "11.12 20:31:14  3 yeni haber",
-  "11.12 20:15:59  3 yeni haber",
-  "11.12 19:48:22  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): AA · Bu hafta yatırım araçlarının performansı"
+  "11.12 20:31:14  3 yeni haber"
  ],
  "otomatik": false
 }
