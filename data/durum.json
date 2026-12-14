@@ -1,77 +1,5 @@
 {
  "haberler": {
-  "c185fedac8d6": {
-   "id": "c185fedac8d6",
-   "kaynak": "AA",
-   "baslik": "Cezayir Cumhurbaşkanı: Fransa, Cezayir’deki sömürgecilik döneminde soykırım boyutunda suçlar işledi",
-   "ozet": "Cezayir Cumhurbaşkanı Abdülmecid Tebbun, Fransa'nın ülkesindeki sömürge yönetimi sırasında işlediği suçların soykırım boyutuna ulaştığını belirterek, Fransız sömürgeciliğini \"tarihe utanç veren kanlı bir sömürgecilik\" olarak nitelendirdi.",
-   "link": "https://www.aa.com.tr/tr/dunya/cezayir-cumhurbaskani-fransa-cezayir-deki-somurgecilik-doneminde-soykirim-boyutunda-suclar-isledi/4156408",
-   "zaman": "2026-12-12T01:23:28+03:00",
-   "kelimeler": [
-    "boyut",
-    "cezay",
-    "cumhu",
-    "deki",
-    "donem",
-    "frans",
-    "isled",
-    "somur",
-    "soyki",
-    "sucla"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "e44bb357ae35": {
-   "id": "e44bb357ae35",
-   "kaynak": "AA",
-   "baslik": "ABD Başkanı Trump'ın, 2027 öncesi Küba'ya askeri müdahalede bulunabileceği iddiası",
-   "ozet": "ABD basınında, Başkan Donald Trump'ın \"Venezuela örneğini temel alarak\" 2027 yılı öncesinde Küba'ya askeri müdahalede bulunabileceği iddia edildi.",
-   "link": "https://www.aa.com.tr/tr/dunya/abd-baskani-trumpin-2027-oncesi-kubaya-askeri-mudahalede-bulunabilecegi-iddiasi/4156411",
-   "zaman": "2026-12-12T01:28:19+03:00",
-   "kelimeler": [
-    "2027",
-    "abd",
-    "asker",
-    "baska",
-    "bulun",
-    "iddia",
-    "in",
-    "kuba",
-    "mudah",
-    "onces",
-    "trump",
-    "ya"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "TRT Haber",
-    "Sözcü"
-   ]
-  },
-  "da1a2202111d": {
-   "id": "da1a2202111d",
-   "kaynak": "Hürriyet",
-   "baslik": "\"İmamoğlu çıkar amaçlı suç örgütü\" soruşturmasında 11 zanlı tutuklandı",
-   "ozet": "\"İmamoğlu çıkar amaçlı suç örgütü\"ne yönelik soruşturma kapsamında, suçtan elde edilen gelirlerin kripto para platformları aracılığıyla yurt dışına aktarıldığı iddiasına ilişkin gözaltına alınan 11 şüpheli tutuklandı.",
-   "link": "https://www.hurriyet.com.tr/gundem/imamoglu-cikar-amacli-suc-orgutu-sorusturmasinda-11-zanli-tutuklandi-43411116",
-   "zaman": "2026-12-12T01:36:18+03:00",
-   "kelimeler": [
-    "11",
-    "amacl",
-    "cikar",
-    "imamo",
-    "orgut",
-    "sorus",
-    "suc",
-    "tutuk",
-    "zanli"
-   ],
-   "durum": "tekrar",
-   "oncelikli": true,
-   "tekrar_of": "7e04f0043b03"
-  },
   "9c08946836c1": {
    "id": "9c08946836c1",
    "kaynak": "AA",
@@ -23839,7 +23767,10 @@
     "zirve"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "30e14d02323c": {
    "id": "30e14d02323c",
@@ -24187,9 +24118,122 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "b463c263d844": {
+   "id": "b463c263d844",
+   "kaynak": "TRT Haber",
+   "baslik": "G20 Zirvesi'nde diplomasiye renk katan anlar yaşandı",
+   "ozet": "ABD'de düzenlenen G20 Liderler Zirvesi'nin ilk gününde liderlerin ikili temaslarının yanı sıra aile fotoğrafı, karşılama töreni ve açılış oturumunda yaşanan renkli anlar da dikkati çekti.",
+   "link": "https://www.trthaber.com/haber/gundem/g20-zirvesinde-diplomasiye-renk-katan-anlar-yasandi-966547.html",
+   "zaman": "2026-12-15T00:53:00+03:00",
+   "kelimeler": [
+    "anlar",
+    "diplo",
+    "g20",
+    "katan",
+    "nde",
+    "renk",
+    "yasan",
+    "zirve"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "fd59183a92f7"
+  },
+  "67b9d38fa1c6": {
+   "id": "67b9d38fa1c6",
+   "kaynak": "AA",
+   "baslik": "ABD'nin Ankara Büyükelçisi Barrack, İsrail ile Suriye'nin güvenlik hedeflerinin bağdaşabileceğini savundu",
+   "ozet": "ABD'nin Ankara Büyükelçisi ve Suriye-Irak Özel Temsilcisi Tom Barrack, İsrail ile Suriye'nin güvenlik anlaşması müzakerelerini yeniden başlatması için fırsat bulunduğunu belirterek, güvenlik ve barış hedeflerinin bağdaşabileceğini savundu.",
+   "link": "https://www.aa.com.tr/tr/dunya/abdnin-ankara-buyukelcisi-barrack-israil-ile-suriyenin-guvenlik-hedeflerinin-bagdasabilecegini-savundu/4159164",
+   "zaman": "2026-12-15T01:14:43+03:00",
+   "kelimeler": [
+    "abd",
+    "ankar",
+    "bagda",
+    "barra",
+    "buyuk",
+    "guven",
+    "hedef",
+    "israi",
+    "nin",
+    "savun",
+    "suriy"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "596ced6463e5": {
+   "id": "596ced6463e5",
+   "kaynak": "TRT Haber",
+   "baslik": "Cumhurbaşkanı Erdoğan, Ford yöneticilerini kabul etti",
+   "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, ABD'nin ev sahipliğinde düzenlenen G20 Liderler Zirvesine katılmak üzere bulunduğu Miami kentinde, Ford Motor Company Başkanı ve Üst Yöneticisi Jim Farley ve beraberindeki heyeti kabul etti.",
+   "link": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-ford-yoneticilerini-kabul-etti-966548.html",
+   "zaman": "2026-12-15T01:28:00+03:00",
+   "kelimeler": [
+    "cumhu",
+    "erdog",
+    "etti",
+    "ford",
+    "kabul",
+    "yonet"
+   ],
+   "durum": "yeni",
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "AA"
+   ]
+  },
+  "d4890c241572": {
+   "id": "d4890c241572",
+   "kaynak": "AA",
+   "baslik": "İletişim Başkanlığı, Cumhurbaşkanı Erdoğan ile ABD Başkanı Trump'ın görüşmesine ilişkin detayları açıkladı",
+   "ozet": "Cumhurbaşkanı Erdoğan, ABD Başkanı Trump ile görüşmesinde, Türkiye-ABD ikili ilişkileri ile bölgesel ve küresel konular ele alındı",
+   "link": "https://www.aa.com.tr/tr/gundem/iletisim-baskanligi-cumhurbaskani-erdogan-ile-abd-baskani-trumpin-gorusmesine-iliskin-detaylari-acikladi/4159191",
+   "zaman": "2026-12-15T01:51:51+03:00",
+   "kelimeler": [
+    "abd",
+    "baska",
+    "cumhu",
+    "detay",
+    "erdog",
+    "gorus",
+    "ileti",
+    "ilisk",
+    "in",
+    "trump"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "d8dbcc5295a2"
+  },
+  "4350aa8d5a39": {
+   "id": "4350aa8d5a39",
+   "kaynak": "AA",
+   "baslik": "Cumhurbaşkanı Erdoğan, Ford Motor Company Başkanı ve Üst Yöneticisi Farley'i kabul etti",
+   "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, ABD'nin ev sahipliğinde düzenlenen G20 Liderler Zirvesi'ne katılmak üzere bulunduğu Miami kentinde Ford Motor Company Başkanı ve Üst Yöneticisi (CEO) Jim Farley ve beraberindeki heyeti kabul etti.",
+   "link": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-ford-motor-company-baskani-ve-ust-yoneticisi-farleyi-kabul-etti/4159192",
+   "zaman": "2026-12-15T01:51:58+03:00",
+   "kelimeler": [
+    "baska",
+    "compa",
+    "cumhu",
+    "erdog",
+    "etti",
+    "farle",
+    "ford",
+    "kabul",
+    "motor",
+    "ust",
+    "yonet"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "596ced6463e5"
   }
  },
  "kayit": [
+  "15.12 02:01:37  2 yeni haber",
   "15.12 01:16:05  4 yeni haber",
   "15.12 01:04:21  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): TRT Haber · İzmir'de ele geçirilen uyuşturucuyu yılbaşında piyasaya süreceklermiş",
   "15.12 01:01:24  6 yeni haber",
@@ -24388,8 +24432,7 @@
   "13.12 00:16:01  3 yeni haber",
   "13.12 00:03:54  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): AA · İsrail Başbakanı Eisenkot, ABD'ye yeni büyükelçi atadı",
   "12.12 23:31:14  2 yeni haber",
-  "12.12 23:01:28  2 yeni haber",
-  "12.12 22:45:58  1 yeni haber"
+  "12.12 23:01:28  2 yeni haber"
  ],
  "otomatik": false
 }
