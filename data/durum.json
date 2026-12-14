@@ -1,81 +1,5 @@
 {
  "haberler": {
-  "402ceb92ef8a": {
-   "id": "402ceb92ef8a",
-   "kaynak": "Hürriyet",
-   "baslik": "Yeni Parti Genel Başkan Yardımcısı Yardımcısı Deniz Yavuzyılmaz istifa etti",
-   "ozet": "Yeni Parti Genel Başkan Yardımcısı Yardımcısı Deniz Yavuzyılmaz, ailesi üzerinden tarafına yöneltilen siyasi saldırıları gerekçe göstererek görevinden ve parti üyeliğinden istifa etti.",
-   "link": "https://www.hurriyet.com.tr/gundem/son-dakika-yeni-parti-genel-baskan-yardimcisi-yardimcisi-deniz-yavuzyilmaz-istifa-etti-43409931",
-   "zaman": "2026-12-11T07:33:00+03:00",
-   "kelimeler": [
-    "baska",
-    "deniz",
-    "etti",
-    "genel",
-    "istif",
-    "parti",
-    "yardi",
-    "yavuz",
-    "yeni"
-   ],
-   "durum": "tekrar",
-   "oncelikli": true,
-   "tekrar_of": "1e449dc61cde"
-  },
-  "bc46b5c086ab": {
-   "id": "bc46b5c086ab",
-   "kaynak": "TRT Haber",
-   "baslik": "Hamas: İsrailde hükümetin değişmesi işgalin niteliğini değiştirmez",
-   "ozet": "Hamas, İsrailde hükümet değişikliğinin işgalin niteliğini değiştirmeyeceğini belirterek garantör ülkeler ile Barış Kurulu'na, yeni koalisyon hükümetinin Gazzedeki ateşkes anlaşmasını uygulamasını sağlama çağrısında bulundu",
-   "link": "https://www.trthaber.com/haber/dunya/hamas-israilde-hukumetin-degismesi-isgalin-niteligini-degistirmez-966177.html",
-   "zaman": "2026-12-11T07:35:00+03:00",
-   "kelimeler": [
-    "degis",
-    "hamas",
-    "hukum",
-    "isgal",
-    "israi",
-    "nitel"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": []
-  },
-  "5510341dd7e0": {
-   "id": "5510341dd7e0",
-   "kaynak": "Hürriyet",
-   "baslik": "Meteoroloji'den 22 il için sarı kodlu alarm| Ankara beyaza büründü: 03.00-15.00 saatleri arasında yasak geldi | Sağanak, kar yağışı ve fırtına uyarısı",
-   "ozet": "Meteoroloji Genel Müdürlüğü Ankara'nın da aralarında bulunduğu 22 il için sarı kodlu uyarı yayımladı; birçok bölgede kuvvetli yağış ve fırtına bekleniyor.",
-   "link": "https://www.hurriyet.com.tr/gundem/meteorolojiden-22-il-icin-sari-kodlu-alarm-ankara-beyaza-burundu-03-00-15-00-saatleri-arasinda-yasak-geldi-saganak-kar-yagisi-ve-43409929",
-   "zaman": "2026-12-11T07:41:00+03:00",
-   "kelimeler": [
-    "00",
-    "03",
-    "15",
-    "22",
-    "alarm",
-    "ankar",
-    "arasi",
-    "beyaz",
-    "burun",
-    "den",
-    "firti",
-    "geldi",
-    "il",
-    "kar",
-    "kodlu",
-    "meteo",
-    "saatl",
-    "sagan",
-    "sari",
-    "uyari",
-    "yagis",
-    "yasak"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "9d42a2e27a95"
-  },
   "534d0381077e": {
    "id": "534d0381077e",
    "kaynak": "NTV",
@@ -140,39 +64,6 @@
    "durum": "tekrar",
    "oncelikli": true,
    "tekrar_of": "b1cdcbaf8ff4"
-  },
-  "cd8f44f9ffd0": {
-   "id": "cd8f44f9ffd0",
-   "kaynak": "Hürriyet",
-   "baslik": "Meteoroloji'den 22 il için sarı kodlu alarm | Ankara beyaza büründü: Saat 15.00'a kadar yasak geldi | Sağanak, kar yağışı ve fırtına uyarısı",
-   "ozet": "Meteoroloji Genel Müdürlüğü Ankara'nın da aralarında bulunduğu 22 il için sarı kodlu uyarı yayımladı; birçok bölgede kuvvetli yağış ve fırtına bekleniyor.",
-   "link": "https://www.hurriyet.com.tr/gundem/meteorolojiden-22-il-icin-sari-kodlu-alarm-ankara-beyaza-burundu-saat-15-00a-kadar-yasak-geldi-saganak-kar-yagisi-ve-firtina-uyarisi-43409929",
-   "zaman": "2026-12-11T07:41:00+03:00",
-   "kelimeler": [
-    "00",
-    "15",
-    "22",
-    "alarm",
-    "ankar",
-    "beyaz",
-    "burun",
-    "den",
-    "firti",
-    "geldi",
-    "il",
-    "kar",
-    "kodlu",
-    "meteo",
-    "saat",
-    "sagan",
-    "sari",
-    "uyari",
-    "yagis",
-    "yasak"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "9d42a2e27a95"
   },
   "ae192097d3b3": {
    "id": "ae192097d3b3",
@@ -24061,8 +23952,9 @@
     "verdi",
     "york"
    ],
-   "durum": "yeni",
-   "oncelikli": false
+   "durum": "hata",
+   "oncelikli": false,
+   "hata": "An unexpected error has occurred. Please retry your request later.  (kod 2/-)"
   },
   "ce52bfbfd14c": {
    "id": "ce52bfbfd14c",
@@ -24404,7 +24296,8 @@
     "zirve"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "f6a02dc88648": {
    "id": "f6a02dc88648",
@@ -25197,9 +25090,31 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "f5ad5ccc659a": {
+   "id": "f5ad5ccc659a",
+   "kaynak": "AA",
+   "baslik": "Cumhurbaşkanı Erdoğan, G20 Liderler Zirvesi'ne katılmak üzere ABD'de",
+   "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, Amerika Birleşik Devletleri'nin (ABD) ev sahipliğinde bu yıl 21'incisi gerçekleştirilecek G20 Liderler Zirvesi'ne katılmak üzere Miami'ye ulaştı.",
+   "link": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-g20-liderler-zirvesine-katilmak-uzere-abdde/4157724",
+   "zaman": "2026-12-14T01:31:55+03:00",
+   "kelimeler": [
+    "abd",
+    "cumhu",
+    "erdog",
+    "g20",
+    "katil",
+    "lider",
+    "uzere",
+    "zirve"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "d85020ceb451"
   }
  },
  "kayit": [
+  "14.12 07:46:58  Otomatik paylaşım başarısız: An unexpected error has occurred. Please retry your request later.  (kod 2/-)",
   "14.12 07:32:14  Otomatik paylaşım başarısız: An unexpected error has occurred. Please retry your request later.  (kod 2/-)",
   "14.12 07:31:18  2 yeni haber",
   "14.12 07:16:51  Otomatik paylaşım başarısız: An unknown error has occurred.  (kod 1/-)",
@@ -25398,8 +25313,7 @@
   "11.12 22:01:26  2 yeni haber",
   "11.12 21:46:03  3 yeni haber",
   "11.12 21:31:15  1 yeni haber",
-  "11.12 21:16:02  3 yeni haber",
-  "11.12 21:01:30  3 yeni haber"
+  "11.12 21:16:02  3 yeni haber"
  ],
  "otomatik": false
 }
