@@ -1,95 +1,5 @@
 {
  "haberler": {
-  "f3fc31c37fc1": {
-   "id": "f3fc31c37fc1",
-   "kaynak": "AA",
-   "baslik": "ABD Dışişleri Bakanlığı çalışanı vize ve pasaport bilgileri dahil hükümet verilerini çalmakla suçlandı",
-   "ozet": "ABD Dışişleri Bakanlığında Konsolosluk İşleri Bürosunda Özel Danışman olarak görev yapan Joseph Rittenhouse hakkında, vize ve pasaport bilgilerinin de yer aldığı hükümet verilerini çalmak suçlamasıyla iddianame hazırlandı.",
-   "link": "https://www.aa.com.tr/tr/dunya/abd-disisleri-bakanligi-calisani-vize-ve-pasaport-bilgileri-dahil-hukumet-verilerini-calmakla-suclandi/4156823",
-   "zaman": "2026-12-12T16:34:12+03:00",
-   "kelimeler": [
-    "abd",
-    "bakan",
-    "bilgi",
-    "calis",
-    "calma",
-    "dahil",
-    "disis",
-    "hukum",
-    "pasap",
-    "sucla",
-    "veril",
-    "vize"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "67ebdb905cf9": {
-   "id": "67ebdb905cf9",
-   "kaynak": "TRT Haber",
-   "baslik": "NASA'nın Voyager 1 uzay aracından yaklaşık bir ay sonra yeniden veri sinyali",
-   "ozet": "Yıldızlararası uzayda yaklaşık bir aydır veri göndermeyen NASA'nın Voyager 1 uzay aracı, uçuş veri alt sisteminin sıfırlanmasının ardından Dünya'ya yeniden mühendislik verisi iletmeye başladı.",
-   "link": "https://www.trthaber.com/haber/dunya/nasanin-voyager-1-uzay-aracindan-yaklasik-bir-ay-sonra-yeniden-veri-sinyali-966352.html",
-   "zaman": "2026-12-12T16:36:00+03:00",
-   "kelimeler": [
-    "araci",
-    "ay",
-    "nasa",
-    "nin",
-    "sinya",
-    "uzay",
-    "veri",
-    "voyag",
-    "yakla",
-    "yenid"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "31ca7a4b7c4e": {
-   "id": "31ca7a4b7c4e",
-   "kaynak": "TRT Haber",
-   "baslik": "Yapay zeka destekli siber saldırılar hızlandı: ABD kurumlarından acil savunma uyarısı",
-   "ozet": "ABD federal kurumları, yapay zeka destekli siber saldırı araçlarının yaygınlaşması üzerine eyalet ve yerel yönetimlere, hastanelere ve sektör liderlerine siber savunmalarını güçlendirme çağrısı yaptı.",
-   "link": "https://www.trthaber.com/haber/dunya/yapay-zeka-destekli-siber-saldirilar-hizlandi-abd-kurumlarindan-acil-savunma-uyarisi-966354.html",
-   "zaman": "2026-12-12T16:45:00+03:00",
-   "kelimeler": [
-    "abd",
-    "deste",
-    "hizla",
-    "kurum",
-    "saldi",
-    "savun",
-    "siber",
-    "uyari",
-    "yapay",
-    "zeka"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "0d4da84b5245": {
-   "id": "0d4da84b5245",
-   "kaynak": "AA",
-   "baslik": "Cumhurbaşkanı Erdoğan, İstanbul Bölgesel Güvenlik Forumu katılımcılarını kabul etti",
-   "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, Cumhurbaşkanlığı İletişim Başkanlığı ile Siyaset, Ekonomi ve Toplum Araştırmaları Vakfı (SETA) tarafından düzenlenen İstanbul Bölgesel Güvenlik Forumu'nun katılımcılarını kabul etti.",
-   "link": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-istanbul-bolgesel-guvenlik-forumu-katilimcilarini-kabul-etti/4156826",
-   "zaman": "2026-12-12T16:45:25+03:00",
-   "kelimeler": [
-    "bolge",
-    "cumhu",
-    "erdog",
-    "etti",
-    "forum",
-    "guven",
-    "istan",
-    "kabul",
-    "katil"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "c7ea720185e7"
-  },
   "86cb9c21110e": {
    "id": "86cb9c21110e",
    "kaynak": "Hürriyet",
@@ -26716,7 +26626,11 @@
     "turki"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "AA",
+    "Hürriyet"
+   ]
   },
   "71d89b1aa482": {
    "id": "71d89b1aa482",
@@ -26781,9 +26695,162 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "b33bd68bc876": {
+   "id": "b33bd68bc876",
+   "kaynak": "AA",
+   "baslik": "Türkiye ile Mısır arasında \"Savunma İş Birliği Yol Haritası\" imzalandı",
+   "ozet": "Milli Savunma Bakanı Yaşar Güler ile Mısır Savunma ve Askeri Üretim Bakanı Korgeneral Ashraf Salem Zaher, \"Savunma İş Birliği Yol Haritası\"nı imzaladı.",
+   "link": "https://www.aa.com.tr/tr/gundem/turkiye-ile-misir-arasinda-savunma-is-birligi-yol-haritasi-imzalandi/4159906",
+   "zaman": "2026-12-15T16:14:03+03:00",
+   "kelimeler": [
+    "arasi",
+    "birli",
+    "harit",
+    "imzal",
+    "is",
+    "misir",
+    "savun",
+    "turki",
+    "yol"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "b1327c4c40b7"
+  },
+  "2b0f317f2ad0": {
+   "id": "2b0f317f2ad0",
+   "kaynak": "TRT Haber",
+   "baslik": "Yasa dışı ameliyat soruşturması: Gece operasyonları ve apartta bakım",
+   "ozet": "13 ilde yasal şartlar sağlanmadan cinsiyet değişikliği amacıyla eylemler yaptığı belirlenen örgüte düzenlenen operasyonun detaylarına ulaşıldı.",
+   "link": "https://www.trthaber.com/haber/gundem/yasa-disi-ameliyat-sorusturmasi-gece-operasyonlari-ve-apartta-bakim-966661.html",
+   "zaman": "2026-12-15T16:17:00+03:00",
+   "kelimeler": [
+    "ameli",
+    "apart",
+    "bakim",
+    "disi",
+    "gece",
+    "opera",
+    "sorus",
+    "yasa"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "16ff78cec4b5": {
+   "id": "16ff78cec4b5",
+   "kaynak": "Hürriyet",
+   "baslik": "Takla atan otomobil alt geçitte dik kaldı! Sürücü hayatını kaybetti",
+   "ozet": "Batman'da kontrolden çıkarak takla atan otomobil, alt geçidin duvarına yaslanıp dik konumda kaldı. Araçta sıkışan sürücü Muhammed Epekinci, itfaiye ekiplerinin müdahalesiyle çıkarılarak hastaneye kaldırıldı ancak kurtarılamadı. Kazayla ilgili soruşturma başlatıldı.",
+   "link": "https://www.hurriyet.com.tr/gundem/takla-atan-otomobil-alt-gecitte-dik-kaldi-surucu-hayatini-kaybetti-43415246",
+   "zaman": "2026-12-15T16:19:00+03:00",
+   "kelimeler": [
+    "alt",
+    "atan",
+    "dik",
+    "gecit",
+    "hayat",
+    "kaldi",
+    "kaybe",
+    "otomo",
+    "suruc",
+    "takla"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
+  },
+  "d8327cbd43a0": {
+   "id": "d8327cbd43a0",
+   "kaynak": "Hürriyet",
+   "baslik": "MSB'den açıklama: Türkiye ile Mısır arasında 'Savunma İş Birliği Yol Haritası' imzalandı",
+   "ozet": "Milli Savunma Bakanı Yaşar Güler ile Mısır Savunma ve Askeri Üretim Bakanı Korgeneral Ashraf Salem Zaher, \"Savunma İş Birliği Yol Haritası\"nı imzaladı.",
+   "link": "https://www.hurriyet.com.tr/gundem/msbden-aciklama-turkiye-ile-misir-arasinda-savunma-is-birligi-yol-haritasi-imzalandi-43415249",
+   "zaman": "2026-12-15T16:20:00+03:00",
+   "kelimeler": [
+    "acikl",
+    "arasi",
+    "birli",
+    "den",
+    "harit",
+    "imzal",
+    "is",
+    "misir",
+    "msb",
+    "savun",
+    "turki",
+    "yol"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "b1327c4c40b7"
+  },
+  "d1ee4aa2b726": {
+   "id": "d1ee4aa2b726",
+   "kaynak": "Hürriyet",
+   "baslik": "Polisin kovaladığı kişi tavuk kümesinde yakalandı",
+   "ozet": "Tekirdağ'da polis ekiplerinin takibindeki 3 şüpheli, çalıntı araçla kaçarken yaşanan kovalamacanın ardından Çerkezköy ilçesinde yakalandı. Kaçan şüphelilerden A.C.'nin saklandığı tavuk kümesinde gözaltına alınması polisleri de şaşkına çevirdi.",
+   "link": "https://www.hurriyet.com.tr/gundem/polisin-kovaladigi-kisi-tavuk-kumesinde-yakalandi-43415263",
+   "zaman": "2026-12-15T16:31:33+03:00",
+   "kelimeler": [
+    "kisi",
+    "koval",
+    "kumes",
+    "polis",
+    "tavuk",
+    "yakal"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "831461573dd7": {
+   "id": "831461573dd7",
+   "kaynak": "AA",
+   "baslik": "ABD'de üretici fiyatları kasımda aylık bazda yüzde 0,1 azalırken yıllık bazda beklentilerin altında arttı",
+   "ozet": "ABD'de Üretici Fiyat Endeksi (ÜFE), kasımda aylık bazda yüzde 0,1 azalırken, yıllık bazda yüzde 5,7 ile beklentilerin altında arttı.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/abdde-uretici-fiyatlari-kasimda-aylik-bazda-yuzde-0-1-azalirken-yillik-bazda-beklentilerin-altinda-artti/4159935",
+   "zaman": "2026-12-15T16:37:16+03:00",
+   "kelimeler": [
+    "abd",
+    "altin",
+    "artti",
+    "aylik",
+    "azali",
+    "bazda",
+    "bekle",
+    "fiyat",
+    "kasim",
+    "ureti",
+    "yilli",
+    "yuzde"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "862925a8ac0e": {
+   "id": "862925a8ac0e",
+   "kaynak": "AA",
+   "baslik": "Avro Bölgesi'nde sanayi üretimi ekimde beklentinin aksine arttı",
+   "ozet": "Avro Bölgesi'nde sanayi üretimi, ekimde bir önceki aya göre yüzde 0,2 ile beklentinin aksine artış gösterdi.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/avro-bolgesinde-sanayi-uretimi-ekimde-beklentinin-aksine-artti/4159936",
+   "zaman": "2026-12-15T16:38:15+03:00",
+   "kelimeler": [
+    "aksin",
+    "artti",
+    "avro",
+    "bekle",
+    "bolge",
+    "ekimd",
+    "nde",
+    "sanay",
+    "ureti"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "15.12 16:46:05  5 yeni haber",
   "15.12 16:31:15  5 yeni haber",
   "15.12 16:16:06  3 yeni haber",
   "15.12 16:01:26  2 yeni haber",
@@ -26982,8 +27049,7 @@
   "13.12 17:31:13  1 yeni haber",
   "13.12 17:16:03  5 yeni haber",
   "13.12 17:01:21  3 yeni haber",
-  "13.12 16:45:56  4 yeni haber",
-  "13.12 16:31:13  4 yeni haber"
+  "13.12 16:45:56  4 yeni haber"
  ],
  "otomatik": false
 }
