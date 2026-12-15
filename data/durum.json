@@ -1,48 +1,5 @@
 {
  "haberler": {
-  "b28a2853aa76": {
-   "id": "b28a2853aa76",
-   "kaynak": "NTV",
-   "baslik": "Deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 13 Aralık 2026",
-   "ozet": "Son depremler...Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler.. 13 Aralık 2026 deprem son dakika haberleri haberin detayında...Artçı deprem mi oldu? Son deprem büyüklüğü ne kadar? Yakınımdaki depremler nelerdir?",
-   "link": "https://www.ntv.com.tr/turkiye/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-izmir-ve-il-il-afad-son-depremler-13-aralik-2026-1755235",
-   "zaman": "2026-12-13T00:00:00+03:00",
-   "kelimeler": [
-    "13",
-    "2026",
-    "afad",
-    "ankar",
-    "arali",
-    "az",
-    "depre",
-    "il",
-    "istan",
-    "izmir",
-    "nered"
-   ],
-   "durum": "tekrar",
-   "oncelikli": true,
-   "tekrar_of": "bcef75a15901"
-  },
-  "4839047377ec": {
-   "id": "4839047377ec",
-   "kaynak": "TRT Haber",
-   "baslik": "Bilge'nin daha büyük modeli için geliştirici ağı genişletilecek",
-   "ozet": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, TÜBİTAK tarafından geliştirilen Milli Yapay Zeka Modeli Bilge'nin daha büyük sürümünün 13 Haziran 2027'de kullanıma sunulmasının planlandığını belirterek, modelin geliştirilmesine katkı sunmak isteyenler için uluslararası afiliasyon…",
-   "link": "https://www.trthaber.com/haber/bilim-teknoloji/bilgenin-daha-buyuk-modeli-icin-gelistirici-agi-genisletilecek-966381.html",
-   "zaman": "2026-12-12T23:55:00+03:00",
-   "kelimeler": [
-    "agi",
-    "bilge",
-    "buyuk",
-    "gelis",
-    "genis",
-    "model",
-    "nin"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "460f4e0a4db8": {
    "id": "460f4e0a4db8",
    "kaynak": "TRT Haber",
@@ -25985,7 +25942,8 @@
     "nered"
    ],
    "durum": "engelli",
-   "oncelikli": true
+   "oncelikli": true,
+   "diger_kaynaklar": []
   },
   "5e4d0619280e": {
    "id": "5e4d0619280e",
@@ -27113,8 +27071,17 @@
     "spor",
     "sporc"
    ],
-   "durum": "yeni",
-   "oncelikli": true
+   "durum": "paylasildi",
+   "oncelikli": true,
+   "paylasildi": "2026-12-16T00:04:03.790392+03:00",
+   "ig_id": "18086108441373136",
+   "reels_id": "18204179539382722",
+   "story_id": null,
+   "yorum_id": null,
+   "fb_id": null,
+   "fb_reels_id": "2384517708979133",
+   "slayt": 6,
+   "kanca": "6 BİN 629 MADALYA"
   },
   "d7b839e43b6f": {
    "id": "d7b839e43b6f",
@@ -27579,7 +27546,10 @@
     "nin"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "Sözcü"
+   ]
   },
   "b2af04298ed5": {
    "id": "b2af04298ed5",
@@ -27874,9 +27844,120 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "aca28b58312f"
+  },
+  "d57fdad4d846": {
+   "id": "d57fdad4d846",
+   "kaynak": "TRT Haber",
+   "baslik": "Bakan Bayraktar: Küresel enerji arz güvenliğine katkı sunmaya devam edeceğiz",
+   "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, \"Türkiye olarak stratejik konumumuz, güçlü enerji altyapımız ve çok boyutlu uluslararası iş birliklerimizle küresel enerji arz güvenliğine ve daha adil, sürdürülebilir bir enerji sisteminin tesisine katkı sunmaya devam…",
+   "link": "https://www.trthaber.com/haber/gundem/bakan-bayraktar-kuresel-enerji-arz-guvenligine-katki-sunmaya-devam-edecegiz-966685.html",
+   "zaman": "2026-12-15T23:15:00+03:00",
+   "kelimeler": [
+    "arz",
+    "bakan",
+    "bayra",
+    "devam",
+    "edece",
+    "enerj",
+    "guven",
+    "katki",
+    "kures",
+    "sunma"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "b633f2149c14": {
+   "id": "b633f2149c14",
+   "kaynak": "Sözcü",
+   "baslik": "Konya'nın 4 ilçesinde eğitime kar engeli",
+   "ozet": "",
+   "link": "https://www.sozcu.com.tr/konya-nin-4-ilcesinde-egitime-kar-engeli-p389942",
+   "zaman": "2026-12-15T23:53:24+03:00",
+   "kelimeler": [
+    "egiti",
+    "engel",
+    "ilces",
+    "kar",
+    "konya",
+    "nin"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "b293f1944ecd"
+  },
+  "c5615fa0c43c": {
+   "id": "c5615fa0c43c",
+   "kaynak": "Hürriyet",
+   "baslik": "G20 Zirvesi’nde dikkat çeken detay: Cumhurbaşkanı Erdoğan ‘Türkiye’ tabelasını yanına aldı",
+   "ozet": "G20 Zirvesi’nin kapanış oturumunun ardından salondan ayrılan Cumhurbaşkanı Recep Tayyip Erdoğan, oturumun sonlarında önünde duran \"Türkiye\" yazılı isimliği yerinden alarak korumasına verdi.",
+   "link": "https://www.hurriyet.com.tr/gundem/g20-zirvesinde-dikkat-ceken-detay-cumhurbaskani-erdogan-turkiye-tabelasini-yanina-aldi-43415591",
+   "zaman": "2026-12-15T23:56:00+03:00",
+   "kelimeler": [
+    "aldi",
+    "ceken",
+    "cumhu",
+    "detay",
+    "dikka",
+    "erdog",
+    "g20",
+    "nde",
+    "tabel",
+    "turki",
+    "yanin",
+    "zirve"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "15f14a13349d": {
+   "id": "15f14a13349d",
+   "kaynak": "Sözcü",
+   "baslik": "Zelenskiy: Putin savaşı bitirirse gelecek seçimde aday olmam",
+   "ozet": "",
+   "link": "https://www.sozcu.com.tr/son-dakika-zelenskiy-putin-savasi-bitirirse-gelecek-secimde-aday-olmam-p389943",
+   "zaman": "2026-12-15T23:58:02+03:00",
+   "kelimeler": [
+    "aday",
+    "bitir",
+    "gelec",
+    "olmam",
+    "putin",
+    "savas",
+    "secim",
+    "zelen"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "069147980864": {
+   "id": "069147980864",
+   "kaynak": "NTV",
+   "baslik": "Deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 16 Aralık 2026",
+   "ozet": "Son depremler...Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler.. 16 Aralık 2026 deprem son dakika haberleri haberin detayında...Artçı deprem mi oldu? Son deprem büyüklüğü ne kadar? Yakınımdaki depremler nelerdir?",
+   "link": "https://www.ntv.com.tr/turkiye/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-izmir-ve-il-il-afad-son-depremler-16-aralik-2026-1755708",
+   "zaman": "2026-12-16T00:00:00+03:00",
+   "kelimeler": [
+    "16",
+    "2026",
+    "afad",
+    "ankar",
+    "arali",
+    "az",
+    "depre",
+    "il",
+    "istan",
+    "izmir",
+    "nered"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "7496663ee5f9"
   }
  },
  "kayit": [
+  "16.12 00:04:03  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): Hürriyet · Gençlik ve Spor Bakanı Bak: Sporcularımız 6 bin 629 madalya kazandı",
+  "16.12 00:01:26  3 yeni haber",
   "15.12 23:46:04  1 yeni haber",
   "15.12 23:31:12  2 yeni haber",
   "15.12 23:16:00  1 yeni haber",
@@ -28074,9 +28155,7 @@
   "14.12 01:46:19  1 yeni haber",
   "14.12 01:32:52  Paylaşıldı (otomatik, 4 slaytlık karusel + Story + Facebook): XHABER · Erman Toroğlu: \"Kerem Aktürkoğlu maç sonu sevinmeye gitmemiş.",
   "14.12 01:31:16  1 yeni haber",
-  "14.12 01:01:22  1 yeni haber",
-  "14.12 00:45:54  2 yeni haber",
-  "14.12 00:34:28  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): Hürriyet · Evinin önüne çağırıp öldürdüler…. 2 şüpheli tutuklandı"
+  "14.12 01:01:22  1 yeni haber"
  ],
  "otomatik": false
 }
