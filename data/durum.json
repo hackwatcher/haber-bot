@@ -1,71 +1,5 @@
 {
  "haberler": {
-  "16d79a00a5d2": {
-   "id": "16d79a00a5d2",
-   "kaynak": "TRT Haber",
-   "baslik": "Meteoroloji'den 30 il için sarı kodlu uyarı verildi",
-   "ozet": "İçişleri Bakanı Mustafa Çiftçi, \"Vatandaşlarımızın meteorolojik bilgilendirmeleri takip etmelerini, yetkili merciler tarafından yapılan uyarıları dikkate almalarını, alınan tedbirlere uymalarını önemle hatırlatıyoruz.\" ifadesini kullandı.",
-   "link": "https://www.trthaber.com/haber/gundem/meteorolojiden-30-il-icin-sari-kodlu-uyari-verildi-966370.html",
-   "zaman": "2026-12-12T20:18:00+03:00",
-   "kelimeler": [
-    "30",
-    "den",
-    "il",
-    "kodlu",
-    "meteo",
-    "sari",
-    "uyari",
-    "veril"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "3bc347c3694e"
-  },
-  "c5b63ea18a72": {
-   "id": "c5b63ea18a72",
-   "kaynak": "AA",
-   "baslik": "Çağla Tuğaltay cinayeti soruşturmasında gözaltına alınan 2 şüpheli tutuklandı",
-   "ozet": "Şişli'deki evinde 26 yıl önce öldürülen lise öğrencisi Çağla Tuğaltay'la ilgili soruşturma kapsamında gözaltına alınan 7 şüpheliden 2'si tutuklandı, 5'i hakkında adli kontrol hükümleri uygulandı.",
-   "link": "https://www.aa.com.tr/tr/gundem/cagla-tugaltay-cinayeti-sorusturmasinda-gozaltina-alinan-2-supheli-tutuklandi/4157013",
-   "zaman": "2026-12-12T20:20:15+03:00",
-   "kelimeler": [
-    "alina",
-    "cagla",
-    "cinay",
-    "gozal",
-    "sorus",
-    "suphe",
-    "tugal",
-    "tutuk"
-   ],
-   "durum": "tekrar",
-   "oncelikli": true,
-   "tekrar_of": "84fc293e2c48"
-  },
-  "590e0104ee20": {
-   "id": "590e0104ee20",
-   "kaynak": "Hürriyet",
-   "baslik": "Gazetecilere yeşil pasaport verilmesi Meclis gündeminde: Medya diplomasisine ve milli güvenliğe katkı sağlar",
-   "ozet": "MHP Kayseri Milletvekili İsmail Özdemir, gazetecilere yeşil pasaport verilmesi önerisini Meclis gündemine taşıdı.",
-   "link": "https://www.hurriyet.com.tr/gundem/gazetecilere-yesil-pasaport-verilmesi-meclis-gundeminde-medya-diplomasisine-ve-milli-guvenlige-katki-saglar-43411984",
-   "zaman": "2026-12-12T20:27:12+03:00",
-   "kelimeler": [
-    "diplo",
-    "gazet",
-    "gunde",
-    "guven",
-    "katki",
-    "mecli",
-    "medya",
-    "milli",
-    "pasap",
-    "sagla",
-    "veril",
-    "yesil"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "19018129eda3": {
    "id": "19018129eda3",
    "kaynak": "NTV",
@@ -1822,27 +1756,6 @@
    ],
    "durum": "yeni",
    "oncelikli": true
-  },
-  "77366c2385ea": {
-   "id": "77366c2385ea",
-   "kaynak": "TRT Haber",
-   "baslik": "Meteoroloji'den 24 il için sarı kodlu uyarı verildi",
-   "ozet": "İçişleri Bakanı Mustafa Çiftçi, \"Vatandaşlarımızın meteorolojik bilgilendirmeleri takip etmelerini, yetkili merciler tarafından yapılan uyarıları dikkate almalarını, alınan tedbirlere uymalarını önemle hatırlatıyoruz.\" ifadesini kullandı.",
-   "link": "https://www.trthaber.com/haber/gundem/meteorolojiden-24-il-icin-sari-kodlu-uyari-verildi-966370.html",
-   "zaman": "2026-12-12T20:18:00+03:00",
-   "kelimeler": [
-    "24",
-    "den",
-    "il",
-    "kodlu",
-    "meteo",
-    "sari",
-    "uyari",
-    "veril"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "3bc347c3694e"
   },
   "4c2bcb0bb211": {
    "id": "4c2bcb0bb211",
@@ -27026,7 +26939,10 @@
     "yurt"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "bf469c227d01": {
    "id": "bf469c227d01",
@@ -27253,7 +27169,10 @@
     "yakit"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "31d81d943364": {
    "id": "31d81d943364",
@@ -27338,9 +27257,151 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "7d4f15f2eb06": {
+   "id": "7d4f15f2eb06",
+   "kaynak": "AA",
+   "baslik": "Cumhurbaşkanı Erdoğan: Tüm ülkeleri barışın tesisine yönelik çalışmalara destek sağlamaya davet ediyorum",
+   "ozet": "Cumhurbaşkanı Erdoğan, \"Tüm ülkeleri bölgede barışın tesisine yönelik katkı sunacak çalışmalara destek sağlamaya davet ediyorum.\" ifadelerini kullandı.",
+   "link": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-tum-ulkeleri-barisin-tesisine-yonelik-calismalara-destek-saglamaya-davet-ediyorum/4160190",
+   "zaman": "2026-12-15T18:55:17+03:00",
+   "kelimeler": [
+    "baris",
+    "calis",
+    "cumhu",
+    "davet",
+    "deste",
+    "ediyo",
+    "erdog",
+    "sagla",
+    "tesis",
+    "tum",
+    "ulkel",
+    "yonel"
+   ],
+   "durum": "yeni",
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
+  },
+  "392da6385b5a": {
+   "id": "392da6385b5a",
+   "kaynak": "TRT Haber",
+   "baslik": "Rojin Kabaiş soruşturmasında 9 yurt ve güvenlik görevlisi hakkında iddianame hazırlandı",
+   "ozet": "Van'da iki yıl önce göl kıyısında cansız bedeni bulunan 21 yaşındaki üniversite öğrencisi Rojin Kabaiş'in ölümüne ilişkin soruşturmada 9 yurt ve güvenlik görevlisi hakkında iddianame hazırlandı.",
+   "link": "https://www.trthaber.com/haber/turkiye/rojin-kabais-sorusturmasinda-9-yurt-ve-guvenlik-gorevlisi-hakkinda-iddianame-hazirlandi-966676.html",
+   "zaman": "2026-12-15T20:05:00+03:00",
+   "kelimeler": [
+    "gorev",
+    "guven",
+    "hakki",
+    "hazir",
+    "iddia",
+    "kabai",
+    "rojin",
+    "sorus",
+    "yurt"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "f9c4eeefb205"
+  },
+  "036706b64575": {
+   "id": "036706b64575",
+   "kaynak": "TRT Haber",
+   "baslik": "Gazze'deki Sağlık Bakanlığı: Yakıt krizi kritik bir aşamaya ulaştı, hastaların hayatı tehdit altında",
+   "ozet": "Gazze Şeridi'ndeki Filistin Sağlık Bakanlığı, yakıt krizinin hayati tehlike boyutuna ulaşması ve hastanelerdeki yakıt stoklarının iki günden kısa sürede tamamen tükenecek olması nedeniyle uluslararası topluma acil müdahale çağrısında bulundu.",
+   "link": "https://www.trthaber.com/haber/dunya/gazzedeki-saglik-bakanligi-yakit-krizi-kritik-bir-asamaya-ulasti-hastalarin-hayati-tehdit-altinda-966677.html",
+   "zaman": "2026-12-15T20:09:00+03:00",
+   "kelimeler": [
+    "altin",
+    "asama",
+    "bakan",
+    "deki",
+    "gazze",
+    "hasta",
+    "hayat",
+    "kriti",
+    "krizi",
+    "sagli",
+    "tehdi",
+    "ulast",
+    "yakit"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "f2a02b982698"
+  },
+  "8bd9724d3796": {
+   "id": "8bd9724d3796",
+   "kaynak": "TRT Haber",
+   "baslik": "Cumhurbaşkanı Erdoğan: Tüm ülkeleri barışın tesisine yönelik çalışmalara destek sağlamaya davet ediyorum",
+   "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, \"Tüm ülkeleri bölgede barışın tesisine yönelik katkı sunacak çalışmalara destek sağlamaya davet ediyorum\" dedi.",
+   "link": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-tum-ulkeleri-barisin-tesisine-yonelik-calismalara-destek-saglamaya-davet-ediyorum-966671.html",
+   "zaman": "2026-12-15T20:11:00+03:00",
+   "kelimeler": [
+    "baris",
+    "calis",
+    "cumhu",
+    "davet",
+    "deste",
+    "ediyo",
+    "erdog",
+    "sagla",
+    "tesis",
+    "tum",
+    "ulkel",
+    "yonel"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "7d4f15f2eb06"
+  },
+  "636af4cdd27e": {
+   "id": "636af4cdd27e",
+   "kaynak": "Hürriyet",
+   "baslik": "G-20’de ‘Enerji’ oturumu | Cumhurbaşkanı Erdoğan'dan Orta Doğu'da istikrar vurgusu",
+   "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, G20 Zirvesi ikinci oturumunda açıklamalarda bulundu. Cumhurbaşkanı Erdoğan, \"Orta Doğu'da istikrarın desteklenmesi suretiyle küresel enerji arz güvenliğine çok daha fazla katkı sağlanabileceğini düşünüyoruz.",
+   "link": "https://www.hurriyet.com.tr/gundem/son-dakika-cumhurbaskani-erdogandan-g20-zirvesinde-onemli-aciklamalar-43415450",
+   "zaman": "2026-12-15T20:14:00+03:00",
+   "kelimeler": [
+    "20",
+    "cumhu",
+    "dan",
+    "dogu",
+    "enerj",
+    "erdog",
+    "istik",
+    "orta",
+    "oturu",
+    "vurgu"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "e64bcc31f739": {
+   "id": "e64bcc31f739",
+   "kaynak": "Hürriyet",
+   "baslik": "Antalya'da kahreden olay! 2 kardeş yangında can verdi",
+   "ozet": "Antalya’nın Serik ilçesinde bir evde çıkan yangında odada mahsur kalan Bera (6) ve Aye Steyf (2) kardeşler hayatını kaybetti.",
+   "link": "https://www.hurriyet.com.tr/gundem/antalyada-kahreden-olay-2-kardes-yanginda-can-verdi-43415445",
+   "zaman": "2026-12-15T20:20:03+03:00",
+   "kelimeler": [
+    "antal",
+    "can",
+    "kahre",
+    "karde",
+    "olay",
+    "verdi",
+    "yangi"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "15.12 20:31:46  3 yeni haber",
   "15.12 20:16:09  6 yeni haber",
   "15.12 20:01:42  2 yeni haber",
   "15.12 19:48:43  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): AA · Beşiktaş Kulübü Başkanı Serdal Adalı: İnşallah mayıs ayını göreceğiz",
@@ -27539,8 +27600,7 @@
   "13.12 22:01:24  3 yeni haber",
   "13.12 21:46:10  5 yeni haber",
   "13.12 21:31:09  5 yeni haber",
-  "13.12 21:16:01  5 yeni haber",
-  "13.12 21:01:21  2 yeni haber"
+  "13.12 21:16:01  5 yeni haber"
  ],
  "otomatik": false
 }
