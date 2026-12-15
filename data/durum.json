@@ -1,29 +1,5 @@
 {
  "haberler": {
-  "6e351a5e7634": {
-   "id": "6e351a5e7634",
-   "kaynak": "AA",
-   "baslik": "Araştırma: Gazze'deki gazetecilerin yüzde 89'u İsrail soykırımında arşivlerini veya ekipmanlarını kaybetti",
-   "ozet": "İsrail'in Gazze'deki soykırımının medya sektöründe yol açtığı zarar ve kayıplara ilişkin yapılan araştırma, bölgedeki gazetecilerin yüzde 89'unun arşivlerini veya ekipmanlarını kaybettiğini ortaya koydu.",
-   "link": "https://www.aa.com.tr/tr/dunya/arastirma-gazzedeki-gazetecilerin-yuzde-89u-israil-soykiriminda-arsivlerini-veya-ekipmanlarini-kaybetti/4157146",
-   "zaman": "2026-12-13T02:08:29+03:00",
-   "kelimeler": [
-    "89",
-    "arast",
-    "arsiv",
-    "deki",
-    "ekipm",
-    "gazet",
-    "gazze",
-    "israi",
-    "kaybe",
-    "soyki",
-    "veya",
-    "yuzde"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "d6887f0d8d20": {
    "id": "d6887f0d8d20",
    "kaynak": "NTV",
@@ -26484,7 +26460,10 @@
     "ten"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "NTV"
+   ]
   },
   "2312b7540554": {
    "id": "2312b7540554",
@@ -27799,7 +27778,8 @@
    "oncelikli": false,
    "diger_kaynaklar": [
     "NTV",
-    "TRT Haber"
+    "TRT Haber",
+    "Hürriyet"
    ]
   },
   "81ae0cb8e5f2": {
@@ -28303,9 +28283,133 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "e1b19efc0344"
+  },
+  "503609140924": {
+   "id": "503609140924",
+   "kaynak": "AA",
+   "baslik": "Konya'nın 8 ilçesinde eğitime ara verildi",
+   "ozet": "Konya'da kar ve buzlanma nedeniyle 8 ilçede eğitime bir gün ara verildi.",
+   "link": "https://www.aa.com.tr/tr/gundem/konyanin-8-ilcesinde-egitime-ara-verildi/4160450",
+   "zaman": "2026-12-15T22:58:14+03:00",
+   "kelimeler": [
+    "ara",
+    "egiti",
+    "ilces",
+    "konya",
+    "nin",
+    "veril"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "b293f1944ecd"
+  },
+  "d0ca0da896e2": {
+   "id": "d0ca0da896e2",
+   "kaynak": "Hürriyet",
+   "baslik": "Akaryakıtta ÖTV tutarları yeniden belirlendi",
+   "ozet": "Cumhurbaşkanı Kararı ile benzin ve motorinin litre başına alınan Özel Tüketim Vergisi (ÖTV) tutarları yeniden belirlendi.",
+   "link": "https://www.hurriyet.com.tr/gundem/akaryakitta-otv-tutarlari-yeniden-belirlendi-43415647",
+   "zaman": "2026-12-16T01:48:24+03:00",
+   "kelimeler": [
+    "akary",
+    "belir",
+    "otv",
+    "tutar",
+    "yenid"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "0ab52c53fb26"
+  },
+  "05f2a8b08d04": {
+   "id": "05f2a8b08d04",
+   "kaynak": "NTV",
+   "baslik": "Tartıştığı kocasını bıçaklayarak öldürdü, polise teslim oldu",
+   "ozet": "Muğla’nın Fethiye ilçesinde bir kadın, henüz bilinmeyen bir nedenle tartıştığı eşini bıçaklayarak öldürdükten sonra, polise teslim oldu.",
+   "link": "https://www.ntv.com.tr/turkiye/tartistigi-kocasini-bicaklayarak-oldurdu-polise-teslim-oldu-1755712",
+   "zaman": "2026-12-16T02:01:53+03:00",
+   "kelimeler": [
+    "bicak",
+    "kocas",
+    "oldur",
+    "polis",
+    "tarti",
+    "tesli"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "25433a53683f": {
+   "id": "25433a53683f",
+   "kaynak": "AA",
+   "baslik": "Lavrov, Merz'e Ukrayna'daki duruma ilişkin dosyalar göndereceğini söyledi",
+   "ozet": "Rusya Dışişleri Bakanı Sergey Lavrov, Almanya Başbakanı Friedrich Merz'in \"Ukrayna, Almanya ve Avrupa'da Nazilerin bulunmadığı\" yönündeki açıklamasına tepki göstererek, Ukrayna'daki duruma ilişkin dosyaları kendisine göndereceğini belirtti.",
+   "link": "https://www.aa.com.tr/tr/dunya/lavrov-merze-ukraynadaki-duruma-iliskin-dosyalar-gonderecegini-soyledi/4160693",
+   "zaman": "2026-12-16T02:11:10+03:00",
+   "kelimeler": [
+    "daki",
+    "dosya",
+    "durum",
+    "gonde",
+    "ilisk",
+    "lavro",
+    "merz",
+    "soyle",
+    "ukray"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "a34d620b6d6c": {
+   "id": "a34d620b6d6c",
+   "kaynak": "NTV",
+   "baslik": "Bakan Gürlek'ten fon soruşturması açıklaması: Kimse liste aramasın, iddianamede göreceksiniz",
+   "ozet": "Adalet Bakanı Akın Gürlek, fon soruşturmasında liste tartışmalarına değinerek, \"Soruşturmada 679 şüpheli var. Hiç kimse liste aramasın 679 kişinin içerisinde bunlar var.\" dedi.",
+   "link": "https://www.ntv.com.tr/turkiye/bakan-gurlekten-fon-sorusturmasi-aciklamasi-kimse-liste-aramasin-iddianamede-goreceksiniz-1755713",
+   "zaman": "2026-12-16T02:17:42+03:00",
+   "kelimeler": [
+    "acikl",
+    "arama",
+    "bakan",
+    "fon",
+    "gorec",
+    "gurle",
+    "iddia",
+    "kimse",
+    "liste",
+    "sorus",
+    "ten"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "e70b4a6f69b8"
+  },
+  "39e89114d4a5": {
+   "id": "39e89114d4a5",
+   "kaynak": "BBC Türkçe",
+   "baslik": "Almanya'da aşırı sağcı eyalet başbakanı tersine göç ofisi kurmak istediğini söyledi",
+   "ozet": "Ulrich Siegmund, Saksonya-Anhalt eyaletinin lideri olarak yaptığı ilk konuşmada, göçmenlere yönelik oldukça tartışmalı planın da aralarında bulunduğu bir dizi politikayı açıkladı.",
+   "link": "https://www.bbc.com/turkce/articles/c65y1npk8vl0o",
+   "zaman": "2026-12-16T02:28:52+03:00",
+   "kelimeler": [
+    "alman",
+    "asiri",
+    "basba",
+    "eyale",
+    "goc",
+    "isted",
+    "kurma",
+    "ofisi",
+    "sagci",
+    "soyle",
+    "tersi"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "16.12 02:31:13  3 yeni haber",
   "16.12 02:01:27  2 yeni haber",
   "16.12 01:46:30  2 yeni haber",
   "16.12 01:33:46  Paylaşıldı (otomatik, 4 slaytlık karusel + Reels + Story + Facebook_reels): XHABER · Testo Taylan:",
@@ -28504,8 +28608,7 @@
   "14.12 07:01:23  3 yeni haber",
   "14.12 06:16:02  1 yeni haber",
   "14.12 06:01:41  2 yeni haber",
-  "14.12 05:16:26  Akış okunamadı: AA: HTTPSConnectionPool(host='www.aa.com.tr', port=443): Read timed out. (read timeout=20)",
-  "14.12 05:01:31  1 yeni haber"
+  "14.12 05:16:26  Akış okunamadı: AA: HTTPSConnectionPool(host='www.aa.com.tr', port=443): Read timed out. (read timeout=20)"
  ],
  "otomatik": false
 }
