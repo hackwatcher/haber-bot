@@ -1,23 +1,5 @@
 {
  "haberler": {
-  "6ea98dac7aa8": {
-   "id": "6ea98dac7aa8",
-   "kaynak": "AA",
-   "baslik": "\"43. Uluslararası İstanbul Kitap Fuarı\" başladı",
-   "ozet": "\"43. Uluslararası İstanbul Kitap Fuarı\", Tüyap Tüm Fuarcılık Yapım A.Ş. organizasyonunda ve Türkiye Yayıncılar Birliği işbirliğiyle Tüyap Fuar ve Kongre Merkezi'nde okurlarla buluştu.",
-   "link": "https://www.aa.com.tr/tr/kultur/43-uluslararasi-istanbul-kitap-fuari-basladi-/4157100",
-   "zaman": "2026-12-12T23:14:11+03:00",
-   "kelimeler": [
-    "43",
-    "basla",
-    "fuari",
-    "istan",
-    "kitap",
-    "ulusl"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "7b7e3ace7d83": {
    "id": "7b7e3ace7d83",
    "kaynak": "AA",
@@ -26584,7 +26566,10 @@
     "urun"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "f7c773b6ff5f": {
    "id": "f7c773b6ff5f",
@@ -27640,9 +27625,53 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "aca28b58312f"
+  },
+  "7c983b4c1267": {
+   "id": "7c983b4c1267",
+   "kaynak": "TRT Haber",
+   "baslik": "Ticaret Bakanlığından lisanslı depoculuk faaliyetlerinde tespit edilen ürün eksikliğine ilişkin açıklama",
+   "ozet": "Ticaret Bakanlığı, lisanslı depoculuk faaliyeti yürüten bir şirkete ait iki şubede tespit edilen ürün eksikliğine ilişkin idari işlemlerin derhal uygulandığını ve sorumlular hakkında suç duyurusunda bulunulduğunu belirterek, Toprak Mahsulleri Ofisi TMO dahil herhangi bir mudinin…",
+   "link": "https://www.trthaber.com/haber/ekonomi/ticaret-bakanligindan-lisansli-depoculuk-faaliyetlerinde-tespit-edilen-urun-eksikligine-iliskin-aciklama-966683.html",
+   "zaman": "2026-12-15T22:58:00+03:00",
+   "kelimeler": [
+    "acikl",
+    "bakan",
+    "depoc",
+    "edile",
+    "eksik",
+    "faali",
+    "ilisk",
+    "lisan",
+    "tespi",
+    "ticar",
+    "urun"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "03771ece6043"
+  },
+  "82860f9e83f7": {
+   "id": "82860f9e83f7",
+   "kaynak": "AA",
+   "baslik": "Husiler, Suudi Arabistan'a 6 saldırı düzenlediklerini ileri sürdü",
+   "ozet": "Yemen'deki İran destekli Husiler, Suudi Arabistan'daki hedeflere yönelik 6 saldırı düzenlediklerini ve saldırılarda can ve mal kaybı olduğunu iddia etti.",
+   "link": "https://www.aa.com.tr/tr/dunya/husiler-suudi-arabistana-6-saldiri-duzenlediklerini-ileri-surdu/4160460",
+   "zaman": "2026-12-15T23:06:40+03:00",
+   "kelimeler": [
+    "arabi",
+    "duzen",
+    "husil",
+    "ileri",
+    "saldi",
+    "surdu",
+    "suudi"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "15.12 23:16:00  1 yeni haber",
   "15.12 23:01:36  6 yeni haber",
   "15.12 22:46:02  1 yeni haber",
   "15.12 22:31:48  2 yeni haber",
@@ -27841,8 +27870,7 @@
   "14.12 00:45:54  2 yeni haber",
   "14.12 00:34:28  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): Hürriyet · Evinin önüne çağırıp öldürdüler…. 2 şüpheli tutuklandı",
   "14.12 00:31:23  1 yeni haber",
-  "14.12 00:16:04  2 yeni haber",
-  "14.12 00:04:12  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): AA · 2026 Türkiye Satranç Şampiyonası Gaziantep'te sona erdi"
+  "14.12 00:16:04  2 yeni haber"
  ],
  "otomatik": false
 }
