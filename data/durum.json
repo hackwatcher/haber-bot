@@ -1,81 +1,5 @@
 {
  "haberler": {
-  "f5197e2604aa": {
-   "id": "f5197e2604aa",
-   "kaynak": "Hürriyet",
-   "baslik": "Başakşehir'de 5 katlı binada yangın: Ekipler alevlere müdahale ediyor",
-   "ozet": "Başakşehir Altınşehir Mahallesi'nde 5 katlı binanın en üst katında yangın çıktı. Ekiplerin müdahalesi sürüyor.",
-   "link": "https://www.hurriyet.com.tr/gundem/basaksehirde-5-katli-binada-yangin-ekipler-alevlere-mudahale-ediyor-43411139",
-   "zaman": "2026-12-12T08:18:00+03:00",
-   "kelimeler": [
-    "alevl",
-    "basak",
-    "binad",
-    "ediyo",
-    "ekipl",
-    "katli",
-    "mudah",
-    "yangi"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "TRT Haber"
-   ]
-  },
-  "c539ef3d3f78": {
-   "id": "c539ef3d3f78",
-   "kaynak": "TRT Haber",
-   "baslik": "Küba: ABD'ye ülkemizi teslim etmeyeceğiz",
-   "ozet": "Küba Dışişleri Bakanlığı Uluslararası Kuruluşlar Genel Müdürü Alejandro Gonzalez, ABD Dışişleri Bakanı Marco Rubio'yu kastederek, \"Biz egemenliğimizi teslim etmeyeceğiz, ülkemizi teslim etmeyeceğiz.\" ifadelerini kullandı.",
-   "link": "https://www.trthaber.com/haber/dunya/kuba-abdye-ulkemizi-teslim-etmeyecegiz-966301.html",
-   "zaman": "2026-12-12T08:20:00+03:00",
-   "kelimeler": [
-    "abd",
-    "etmey",
-    "kuba",
-    "tesli",
-    "ulkem",
-    "ye"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "d2744c37a21b": {
-   "id": "d2744c37a21b",
-   "kaynak": "NTV",
-   "baslik": "Minibüs şoförüne ateş açıp kaçtı",
-   "ozet": "İstanbul Bahçelievler'de bir minibüs şoförüne durakta yolcu aldığı sırada silahlı saldırı düzenlendi. Şoför yaralanırken saldırgan yaya olarak kaçtı.",
-   "link": "https://www.ntv.com.tr/turkiye/minibus-soforune-ates-acip-kacti-1755094",
-   "zaman": "2026-12-12T08:21:34+03:00",
-   "kelimeler": [
-    "acip",
-    "ates",
-    "kacti",
-    "minib",
-    "sofor"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "cde6806efc69": {
-   "id": "cde6806efc69",
-   "kaynak": "TRT Haber",
-   "baslik": "Üsküdar'da kız öğrenci yurdunda yangın",
-   "ozet": "Üsküdar'da kız öğrenci yurdunda çıkan yangın itfaiye ekiplerince söndürüldü.",
-   "link": "https://www.trthaber.com/haber/turkiye/uskudarda-kiz-ogrenci-yurdunda-yangin-966302.html",
-   "zaman": "2026-12-12T08:27:00+03:00",
-   "kelimeler": [
-    "kiz",
-    "ogren",
-    "uskud",
-    "yangi",
-    "yurdu"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "0f8227ee5b03"
-  },
   "848f395887f3": {
    "id": "848f395887f3",
    "kaynak": "NTV",
@@ -17056,7 +16980,8 @@
     "yalan"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "5d61cd03293a": {
    "id": "5d61cd03293a",
@@ -23179,7 +23104,10 @@
     "yeni"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "6644cd7bfec6": {
    "id": "6644cd7bfec6",
@@ -24551,9 +24479,242 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "18a0916a3476": {
+   "id": "18a0916a3476",
+   "kaynak": "TRT Haber",
+   "baslik": "Avrupa Merkez Bankası yeni Euro banknotlarının tasarımını seçti",
+   "ozet": "Avrupa Merkez Bankası AMB, yeni Euro banknotlarının ana temasının \"Nehirler ve kuşlar: Çeşitlilik yoluyla dayanıklılık\" olacağını açıkladı ve yeni banknot serisi için H tasarımını seçti.",
+   "link": "https://www.trthaber.com/haber/dunya/avrupa-merkez-bankasi-yeni-euro-banknotlarinin-tasarimini-secti-966568.html",
+   "zaman": "2026-12-15T08:10:00+03:00",
+   "kelimeler": [
+    "avrup",
+    "banka",
+    "bankn",
+    "euro",
+    "merke",
+    "secti",
+    "tasar",
+    "yeni"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "30e14d02323c"
+  },
+  "64da7ce8897c": {
+   "id": "64da7ce8897c",
+   "kaynak": "TRT Haber",
+   "baslik": "Beyin cerrahları hastaların konuştuğu dilleri nasıl koruyor?",
+   "ozet": "Beyin ameliyatlarında yapılacak yanlış bir kesi, birden fazla dil bilen hastaların konuştukları dillerden birini kaybetmesine yol açabiliyor. Cerrahlar, bu riski azaltmak için hastaları ameliyat sırasında uyanık tutarak beynin dil haritasını çıkarıyor.",
+   "link": "https://www.trthaber.com/haber/dunya/beyin-cerrahlari-hastalarin-konustugu-dilleri-nasil-koruyor-966569.html",
+   "zaman": "2026-12-15T08:11:00+03:00",
+   "kelimeler": [
+    "beyin",
+    "cerra",
+    "dille",
+    "hasta",
+    "konus",
+    "koruy",
+    "nasil"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "7aaba1bbd5f0": {
+   "id": "7aaba1bbd5f0",
+   "kaynak": "TRT Haber",
+   "baslik": "İngiltere Genelkurmay Başkanı: Bazı savunma kabiliyetlerimiz yakında en düşük seviyeye inecek",
+   "ozet": "İngiltere Genelkurmay Başkanı Hava Orgeneral Sir Richard Knighton, ülkesinin bazı savunma kabiliyetlerinin \"önümüzdeki bir yıl içinde en düşük seviyeye ineceğini\" söyledi.",
+   "link": "https://www.trthaber.com/haber/dunya/ingiltere-genelkurmay-baskani-bazi-savunma-kabiliyetlerimiz-yakinda-en-dusuk-seviyeye-inecek-966570.html",
+   "zaman": "2026-12-15T08:14:00+03:00",
+   "kelimeler": [
+    "baska",
+    "bazi",
+    "dusuk",
+    "genel",
+    "inece",
+    "ingil",
+    "kabil",
+    "savun",
+    "seviy",
+    "yakin"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "d3f77ff63ba5": {
+   "id": "d3f77ff63ba5",
+   "kaynak": "TRT Haber",
+   "baslik": "MerriamWebster yılın kelimesini agency seçti: Peki bu kelime ne anlama geliyor?",
+   "ozet": "Yapay zekaya yönelik endişeler dünyanın her köşesine ulaştı. ABD'li dil bilimciler de yılın kelimesi olarak \"agency\" sözcüğünü seçerek bu kaygıları dikkate alan son kesim oldu.",
+   "link": "https://www.trthaber.com/haber/dunya/merriam-webster-yilin-kelimesini-agency-secti-peki-bu-kelime-ne-anlama-geliyor-966571.html",
+   "zaman": "2026-12-15T08:16:00+03:00",
+   "kelimeler": [
+    "agenc",
+    "anlam",
+    "geliy",
+    "kelim",
+    "merri",
+    "peki",
+    "secti",
+    "yilin"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "704dafa1fbba": {
+   "id": "704dafa1fbba",
+   "kaynak": "TRT Haber",
+   "baslik": "Ağrı'da yolcu otobüsü devrildi: 26 yaralı",
+   "ozet": "Ağrı'nın Doğubayazıt ilçesinde yolcu otobüsü devrildi. Yaşanan kazada yaralanan 26 kişi hastaneye kaldırıldı.",
+   "link": "https://www.trthaber.com/haber/turkiye/agrida-yolcu-otobusu-devrildi-26-yarali-966572.html",
+   "zaman": "2026-12-15T08:17:00+03:00",
+   "kelimeler": [
+    "26",
+    "agri",
+    "devri",
+    "otobu",
+    "yaral",
+    "yolcu"
+   ],
+   "durum": "yeni",
+   "oncelikli": true,
+   "diger_kaynaklar": [
+    "Hürriyet",
+    "AA"
+   ]
+  },
+  "a0b50ff626d6": {
+   "id": "a0b50ff626d6",
+   "kaynak": "Hürriyet",
+   "baslik": "Ağrı'da yolcu otobüsü devrildi: 26 yaralı",
+   "ozet": "Ağrı'nın Doğubayazıt ilçesinde yolcu otobüsünün devrilmesi sonucu 26 kişi yaralandı.",
+   "link": "https://www.hurriyet.com.tr/gundem/agrida-yolcu-otobusu-devrildi-26-yarali-43414454",
+   "zaman": "2026-12-15T08:17:00+03:00",
+   "kelimeler": [
+    "26",
+    "agri",
+    "devri",
+    "otobu",
+    "yaral",
+    "yolcu"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "704dafa1fbba"
+  },
+  "52688668bef1": {
+   "id": "52688668bef1",
+   "kaynak": "Hürriyet",
+   "baslik": "Polis kapıdan çıkardı, o balkondan girdi: İki kardeşin para kavgası kanlı bitti",
+   "ozet": "Kayseri'de akşam saatlerindeki tartışmanın ardından uzaklaştırıldığı eve gece yarısı balkondan sızan H.P., kız kardeşi S.Ş.'yi karnından bıçakladı; olay yerine dönen ekipler saldırgan ablayı evde suçüstü yakaladı.",
+   "link": "https://www.hurriyet.com.tr/gundem/polis-kapidan-cikardi-o-balkondan-girdi-iki-kardesin-para-kavgasi-kanli-bitti-43414455",
+   "zaman": "2026-12-15T08:19:51+03:00",
+   "kelimeler": [
+    "balko",
+    "bitti",
+    "cikar",
+    "girdi",
+    "iki",
+    "kanli",
+    "kapid",
+    "karde",
+    "kavga",
+    "para",
+    "polis"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "a96105057458": {
+   "id": "a96105057458",
+   "kaynak": "TRT Haber",
+   "baslik": "İngiltere Başbakanı Burnham: Haftalar sonra tehlikeli bir yapay zeka olayı yaşanabilir",
+   "ozet": "İngiltere Başbakanı Andy Burnham, yapay zekayı içeren tehlikeli bir olayın yaşanmasının \"haftalar meselesi\" olabileceği uyarısında bulundu.",
+   "link": "https://www.trthaber.com/haber/dunya/ingiltere-basbakani-burnham-haftalar-sonra-tehlikeli-bir-yapay-zeka-olayi-yasanabilir-966573.html",
+   "zaman": "2026-12-15T08:20:00+03:00",
+   "kelimeler": [
+    "basba",
+    "burnh",
+    "hafta",
+    "ingil",
+    "olayi",
+    "tehli",
+    "yapay",
+    "yasan",
+    "zeka"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "424410dc530e": {
+   "id": "424410dc530e",
+   "kaynak": "AA",
+   "baslik": "Ağrı'da yolcu otobüsünün devrilmesi sonucu 26 kişi yaralandı",
+   "ozet": "Ağrı'nın Doğubayazıt ilçesinde yolcu otobüsünün devrilmesi sonucu 26 kişi yaralandı.",
+   "link": "https://www.aa.com.tr/tr/gundem/agrida-yolcu-otobusunun-devrilmesi-sonucu-26-kisi-yaralandi/4159254",
+   "zaman": "2026-12-15T08:22:09+03:00",
+   "kelimeler": [
+    "26",
+    "agri",
+    "devri",
+    "kisi",
+    "otobu",
+    "sonuc",
+    "yaral",
+    "yolcu"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "704dafa1fbba"
+  },
+  "34f70abef6ec": {
+   "id": "34f70abef6ec",
+   "kaynak": "NTV",
+   "baslik": "Haftalar sonra güneş yüzünü gösterecek. Yalancı bahar geliyor, sıcaklık 8 derece artacak",
+   "ozet": "Yurt genelinde Balkanlar üzerinden gelen soğuk ve yağışlı hava etkisini sürdürürken perşembe gününden itibaren sıcaklık 8 derece birden artacak. Türkiye kısa bir süre yalancı baharı yaşayacak.",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-haftalar-sonra-gunes-yuzunu-gosterecek-yalanci-bahar-geliyor-sicaklik-8-derece-artacak-1755546",
+   "zaman": "2026-12-15T08:29:54+03:00",
+   "kelimeler": [
+    "artac",
+    "bahar",
+    "derec",
+    "geliy",
+    "goste",
+    "gunes",
+    "hafta",
+    "sicak",
+    "yalan",
+    "yuzun"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "c4add2dd243e"
+  },
+  "5664654bec7f": {
+   "id": "5664654bec7f",
+   "kaynak": "TRT Haber",
+   "baslik": "Aynı kökten, ortak geleceğe: Dünya Türk Dili Ailesi Günü",
+   "ozet": "15 Aralık Dünya Türk Dili Ailesi Günü, Türk Dünyasının ortak kültürel mirasını ve dil birliğini kutladığı anlamlı bir gün olarak tarihe geçti.",
+   "link": "https://www.trthaber.com/haber/turk-dunyasi/ayni-kokten-ortak-gelecege-dunya-turk-dili-ailesi-gunu-966555.html",
+   "zaman": "2026-12-15T09:30:00+03:00",
+   "kelimeler": [
+    "ailes",
+    "ayni",
+    "dili",
+    "dunya",
+    "gelec",
+    "gunu",
+    "kokte",
+    "ortak",
+    "turk"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "15.12 08:31:18  7 yeni haber",
   "15.12 08:18:45  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): Hürriyet · ‘Tarihi Yarımada’ya otopark",
   "15.12 08:16:13  4 yeni haber",
   "15.12 08:02:05  3 yeni haber",
@@ -24752,8 +24913,7 @@
   "13.12 08:18:06  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): Hürriyet · Gezi dönüşü feci kaza",
   "13.12 08:16:03  2 yeni haber",
   "13.12 08:01:44  1 yeni haber",
-  "13.12 07:16:01  15 yeni haber",
-  "13.12 07:04:27  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): Hürriyet · Maltepe'de gece yarısı feci kaza! 7 kişi hastanelik oldu"
+  "13.12 07:16:01  15 yeni haber"
  ],
  "otomatik": false
 }
