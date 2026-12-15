@@ -1,49 +1,5 @@
 {
  "haberler": {
-  "9bf50c21ca49": {
-   "id": "9bf50c21ca49",
-   "kaynak": "BBC Türkçe",
-   "baslik": "Ahmet Türk ve Sofya Alağaş'ın göreve iadesi: Kayyum uygulamasına son verilecek mi?",
-   "ozet": "Yerlerine kayyum atanan Mardin Büyükşehir Belediye Başkanı Ahmet Türk ile Siirt Belediye Başkanı Sofya Alağaş'ın görevlerine iade edilmesi, kayyum uygulamasına son verilmesine yönelik yasal düzenleme tartışmasını yeniden gündeme taşıdı. Ankara'dan Ayşe Sayın'ın haberi.",
-   "link": "https://www.bbc.com/turkce/articles/ckjwjxdjg0d1o",
-   "zaman": "2026-12-12T03:14:36+03:00",
-   "kelimeler": [
-    "ahmet",
-    "alaga",
-    "gorev",
-    "iades",
-    "in",
-    "kayyu",
-    "sofya",
-    "turk",
-    "uygul",
-    "veril"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "56f2ddb8b4ad"
-  },
-  "4a5236b2602d": {
-   "id": "4a5236b2602d",
-   "kaynak": "BBC Türkçe",
-   "baslik": "Original 21: Yunanistan bayrağı kaldırmayı reddeden AEK taraftar grubu",
-   "ozet": "Galatasaray'ın deplasmanda AEK ile oynadığı Şampiyonlar Ligi maçı, futboldan çok karşılaşma sonundaki kavgalarla tarihe geçti. Maçta bir dikkat çeken olay ise dağıtılan Yunanistan bayraklarını kaldırmayı reddededen AEK taraftar grubu Original 21 oldu.",
-   "link": "https://www.bbc.com/turkce/articles/c6kgr8dgpvlpo",
-   "zaman": "2026-12-12T03:15:39+03:00",
-   "kelimeler": [
-    "21",
-    "aek",
-    "bayra",
-    "grubu",
-    "kaldi",
-    "origi",
-    "redde",
-    "taraf",
-    "yunan"
-   ],
-   "durum": "yeni",
-   "oncelikli": true
-  },
   "690524e88415": {
    "id": "690524e88415",
    "kaynak": "AA",
@@ -23879,7 +23835,10 @@
     "saldi"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "3c93cb06db37": {
    "id": "3c93cb06db37",
@@ -24150,7 +24109,53 @@
     "marti"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
+  },
+  "069569baa954": {
+   "id": "069569baa954",
+   "kaynak": "TRT Haber",
+   "baslik": "Katil İsrail, ateşkese rağmen Lübnan'ın doğusuna saldırdı",
+   "ozet": "İsrail ordusu, çerçeve anlaşması ve ateşkese rağmen Lübnan'ın doğusundaki Bekaa bölgesine hava saldırıları gerçekleştirdi.",
+   "link": "https://www.trthaber.com/haber/dunya/katil-israil-ateskese-ragmen-lubnanin-dogusuna-saldirdi-966551.html",
+   "zaman": "2026-12-15T03:06:00+03:00",
+   "kelimeler": [
+    "atesk",
+    "dogus",
+    "in",
+    "israi",
+    "katil",
+    "lubna",
+    "ragme",
+    "saldi"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "ae540b835482"
+  },
+  "7dce041253a9": {
+   "id": "7dce041253a9",
+   "kaynak": "TRT Haber",
+   "baslik": "İrlanda Başbakanı Martin'den 'Gazzeli çocukların acılarını hafifletme' çağrısı",
+   "ozet": "İrlanda Başbakanı Micheal Martin, G20 Liderler Zirvesi'nde yaptığı konuşmada, \"Umarım insani açıdan, Gazze'deki çocukların yaşadığı acıları hafifletmek için hep birlikte daha fazlasını yapabiliriz.\" ifadelerini kullandı.",
+   "link": "https://www.trthaber.com/haber/dunya/irlanda-basbakani-martinden-gazzeli-cocuklarin-acilarini-hafifletme-cagrisi-966552.html",
+   "zaman": "2026-12-15T03:11:00+03:00",
+   "kelimeler": [
+    "acila",
+    "basba",
+    "cagri",
+    "cocuk",
+    "den",
+    "gazze",
+    "hafif",
+    "irlan",
+    "marti"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "91c305513669"
   }
  },
  "kayit": [
