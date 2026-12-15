@@ -1,28 +1,5 @@
 {
  "haberler": {
-  "debd5dd405bb": {
-   "id": "debd5dd405bb",
-   "kaynak": "AA",
-   "baslik": "Yemen'de Husilerin 70 gündür kuşattığı Taiz kentinde insani ve çevresel kriz uyarısı",
-   "ozet": "Yemen'in güneybatısındaki Taiz kentinde İran destekli Husilerin 70 gündür sürdürdüğü kuşatma nedeniyle insani, ekonomik, hizmet ve çevre alanlarında yakın bir çöküş yaşanabileceği uyarısında bulunuldu.",
-   "link": "https://www.aa.com.tr/tr/dunya/yemende-husilerin-70-gundur-kusattigi-taiz-kentinde-insani-ve-cevresel-kriz-uyarisi/4156802",
-   "zaman": "2026-12-12T16:04:13+03:00",
-   "kelimeler": [
-    "70",
-    "cevre",
-    "gundu",
-    "husil",
-    "insan",
-    "kenti",
-    "kriz",
-    "kusat",
-    "taiz",
-    "uyari",
-    "yemen"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "7bbe2006522c": {
    "id": "7bbe2006522c",
    "kaynak": "AA",
@@ -66,30 +43,6 @@
    ],
    "durum": "yeni",
    "oncelikli": false
-  },
-  "f1ccce43c003": {
-   "id": "f1ccce43c003",
-   "kaynak": "TRT Haber",
-   "baslik": "Selimiye Yazma Eser Kütüphanesi'nin 450 yıllık zengin mirası ziyaretçilerle buluşuyor",
-   "ozet": "Türkiye Yazma Eserler Kurumu Başkanlığına bağlı Selimiye Yazma Eser Kütüphanesi'nin koleksiyonundaki 450 yıllık 30 yazma eser ziyaretçilerin ilgisine sunuldu.",
-   "link": "https://www.trthaber.com/haber/kultur-sanat/selimiye-yazma-eser-kutuphanesinin-450-yillik-zengin-mirasi-ziyaretcilerle-bulusuyor-966350.html",
-   "zaman": "2026-12-12T16:13:00+03:00",
-   "kelimeler": [
-    "450",
-    "bulus",
-    "eser",
-    "kutup",
-    "miras",
-    "nin",
-    "selim",
-    "yazma",
-    "yilli",
-    "zengi",
-    "ziyar"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "25901770aa70"
   },
   "b8f891b3d3f2": {
    "id": "b8f891b3d3f2",
@@ -26448,7 +26401,10 @@
     "vurdu"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "6554f889bcfe": {
    "id": "6554f889bcfe",
@@ -26568,7 +26524,10 @@
     "tepki"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "4781bbaa3134": {
    "id": "4781bbaa3134",
@@ -26660,9 +26619,139 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "165607979cfd": {
+   "id": "165607979cfd",
+   "kaynak": "TRT Haber",
+   "baslik": "Rusya: Ukraynanın ulaşım ve enerji altyapı tesislerini vurduk",
+   "ozet": "Rusya Savunma Bakanlığı, Ukraynanın ulaşım ve enerji altyapı tesislerini vurduklarını duyurdu.",
+   "link": "https://www.trthaber.com/haber/dunya/rusya-ukraynanin-ulasim-ve-enerji-altyapi-tesislerini-vurduk-966658.html",
+   "zaman": "2026-12-15T15:34:00+03:00",
+   "kelimeler": [
+    "altya",
+    "enerj",
+    "rusya",
+    "tesis",
+    "ukray",
+    "ulasi",
+    "vurdu"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "34253c62f4c6"
+  },
+  "d667a4c0b701": {
+   "id": "d667a4c0b701",
+   "kaynak": "Hürriyet",
+   "baslik": "Cumhurbaşkanı Erdoğan’ın Miami’deki G20 temaslarına ilişkin açıklama",
+   "ozet": "İletişim Başkanı Burhanettin Duran, Erdoğan’ın Miami’deki temaslarına ilişkin açıklamada bulundu.",
+   "link": "https://www.hurriyet.com.tr/gundem/cumhurbaskani-erdoganin-miamideki-g20-temaslarina-iliskin-aciklama-43415200",
+   "zaman": "2026-12-15T15:51:35+03:00",
+   "kelimeler": [
+    "acikl",
+    "cumhu",
+    "deki",
+    "erdog",
+    "g20",
+    "ilisk",
+    "in",
+    "miami",
+    "temas"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "024d32316534": {
+   "id": "024d32316534",
+   "kaynak": "TRT Haber",
+   "baslik": "İran'dan ABD'ye petrol yanıtı: Petrolümüz var, satıyoruz",
+   "ozet": "İran Petrol Bakan Vekili Hamid Boverd, ABD'li yetkililerin Tahran'ın petrol satışı yapamadığı yönündeki açıklamalarına tepki göstererek, \"Petrolümüz var ve satıyoruz.\" dedi.",
+   "link": "https://www.trthaber.com/haber/dunya/irandan-abdye-petrol-yaniti-petrolumuz-var-satiyoruz-966656.html",
+   "zaman": "2026-12-15T15:54:00+03:00",
+   "kelimeler": [
+    "abd",
+    "dan",
+    "iran",
+    "petro",
+    "satiy",
+    "yanit",
+    "ye"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "a8d459e3a28c"
+  },
+  "096a02e79e73": {
+   "id": "096a02e79e73",
+   "kaynak": "AA",
+   "baslik": "IRC: 2027'de insani krizlerin derinleşme riski taşıdığı 20 ülkenin 12'si Afrika'da",
+   "ozet": "Uluslararası Kurtarma Komitesinin (IRC) 2027'de insani krizlerin derinleşme riski taşıdığı ülkelere ilişkin hazırladığı raporda yer alan 20 ülkenin 12'sini Afrika ülkeleri oluşturdu.",
+   "link": "https://www.aa.com.tr/tr/dunya/irc-2027de-insani-krizlerin-derinlesme-riski-tasidigi-20-ulkenin-12si-afrikada/4159879",
+   "zaman": "2026-12-15T15:57:09+03:00",
+   "kelimeler": [
+    "12",
+    "20",
+    "2027",
+    "afrik",
+    "derin",
+    "insan",
+    "irc",
+    "krizl",
+    "riski",
+    "si",
+    "tasid",
+    "ulken"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "277da48b559b": {
+   "id": "277da48b559b",
+   "kaynak": "Hürriyet",
+   "baslik": "Cumhurbaşkanı Erdoğan'dan G20 paylaşımı: Trump’a teşekkür ediyorum",
+   "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, G20 Liderler Zirvesi'ne ilişkin yaptığı paylaşımda, \"Zirvemizin sonuçlarının şimdiden hayırlara vesile olmasını temenni ediyor, samimi misafirperverlikleri için ABD Başkanı Sayın Trump’a teşekkür ediyorum.",
+   "link": "https://www.hurriyet.com.tr/gundem/cumhurbaskani-erdogandan-g20-paylasimi-trumpa-tesekkur-ediyorum-43415213",
+   "zaman": "2026-12-15T15:58:27+03:00",
+   "kelimeler": [
+    "cumhu",
+    "dan",
+    "ediyo",
+    "erdog",
+    "g20",
+    "payla",
+    "tesek",
+    "trump"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "cd90bbd66b6a"
+  },
+  "f2f1749aba62": {
+   "id": "f2f1749aba62",
+   "kaynak": "AA",
+   "baslik": "Rusya'nın OPEC+ anlaşmasıyla sağladığı ek gelir 40 trilyon rubleyi aştı",
+   "ozet": "Rusya Başbakan Yardımcısı Aleksandr Novak, ülkesinin OPEC ve OPEC dışı bazı üretici ülkelerden oluşan OPEC+ grubunun anlaşması sayesinde son 10 yılda 40 trilyon rubleden (yaklaşık 482 milyar dolar) fazla ek gelir elde ettiğini söyledi.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/rusyanin-opec-anlasmasiyla-sagladigi-ek-gelir-40-trilyon-rubleyi-asti/4159899",
+   "zaman": "2026-12-15T16:06:12+03:00",
+   "kelimeler": [
+    "40",
+    "anlas",
+    "asti",
+    "ek",
+    "gelir",
+    "nin",
+    "opec",
+    "ruble",
+    "rusya",
+    "sagla",
+    "trily"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "15.12 16:16:06  3 yeni haber",
   "15.12 16:01:26  2 yeni haber",
   "15.12 16:00:15  5 yeni haber",
   "15.12 15:46:25  6 yeni haber",
@@ -26861,8 +26950,7 @@
   "13.12 17:01:21  3 yeni haber",
   "13.12 16:45:56  4 yeni haber",
   "13.12 16:31:13  4 yeni haber",
-  "13.12 16:19:01  Paylaşıldı (otomatik, 4 slaytlık karusel + Reels + Story + Facebook_reels): XHABER · Polislikten istifa ederek dünyayı gezmeye karar veren bir vatandaşın p",
-  "13.12 16:15:55  5 yeni haber"
+  "13.12 16:19:01  Paylaşıldı (otomatik, 4 slaytlık karusel + Reels + Story + Facebook_reels): XHABER · Polislikten istifa ederek dünyayı gezmeye karar veren bir vatandaşın p"
  ],
  "otomatik": false
 }
