@@ -1,50 +1,5 @@
 {
  "haberler": {
-  "1a2c3271c4dd": {
-   "id": "1a2c3271c4dd",
-   "kaynak": "NTV",
-   "baslik": "Haydarpaşa Garı'nda 13 yıl sonra ilk tren sesi",
-   "ozet": "Haydarpaşa Garı'nda 13 yıl sonra ilk test sürüşü gerçekleştirildi. Gardaki restorasyon ve iyileştirme çalışmaları tamamlanınca yeniden şehirlerarası ve uluslararası tren seferlerine açılacak.",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-haydarpasa-garinda-13-yil-sonra-ilk-tren-sesi-1755179",
-   "zaman": "2026-12-12T14:31:22+03:00",
-   "kelimeler": [
-    "13",
-    "gari",
-    "hayda",
-    "ilk",
-    "nda",
-    "sesi",
-    "tren",
-    "yil"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "047b77c69da8"
-  },
-  "f4db7fc529f6": {
-   "id": "f4db7fc529f6",
-   "kaynak": "TRT Haber",
-   "baslik": "İletişim Başkanı Duran'dan İsrail'in Suriye'nin güneyindeki ihlallerine tepki",
-   "ozet": "İletişim Başkanı Burhanettin Duran, İsrail'in Suriye'nin güneyine yönelik saldırılarına sert tepki gösterdi.",
-   "link": "https://www.trthaber.com/haber/gundem/iletisim-baskani-durandan-israilin-suriyenin-guneyindeki-ihlallerine-tepki-966340.html",
-   "zaman": "2026-12-12T14:38:00+03:00",
-   "kelimeler": [
-    "baska",
-    "dan",
-    "duran",
-    "guney",
-    "ihlal",
-    "ileti",
-    "in",
-    "israi",
-    "nin",
-    "suriy",
-    "tepki"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "219e827ac3ee"
-  },
   "7adfdb8143a5": {
    "id": "7adfdb8143a5",
    "kaynak": "AA",
@@ -209,26 +164,6 @@
     "genel",
     "kaldi",
     "parti"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "e4c0e64640a9": {
-   "id": "e4c0e64640a9",
-   "kaynak": "AA",
-   "baslik": "Bakan Bak, uluslararası müsabakalarda başarılı olan sporcularla kahvaltıda buluştu",
-   "ozet": "Gençlik ve Spor Bakanı Osman Aşkın Bak, 2026 yılında uluslararası müsabakalarda başarılı sonuçlar alan sporcularla kahvaltı organizasyonunda bir araya geldi.",
-   "link": "https://www.aa.com.tr/tr/spor/bakan-bak-uluslararasi-musabakalarda-basarili-olan-sporcularla-kahvaltida-bulustu/4156731",
-   "zaman": "2026-12-12T14:32:33+03:00",
-   "kelimeler": [
-    "bak",
-    "bakan",
-    "basar",
-    "bulus",
-    "kahva",
-    "musab",
-    "sporc",
-    "ulusl"
    ],
    "durum": "yeni",
    "oncelikli": false
@@ -18205,7 +18140,10 @@
     "ziyar"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "AA"
+   ]
   },
   "042264dfb1f5": {
    "id": "042264dfb1f5",
@@ -21212,7 +21150,10 @@
     "turk"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "NTV"
+   ]
   },
   "24e21e25d4e6": {
    "id": "24e21e25d4e6",
@@ -24691,7 +24632,8 @@
     "zorlu"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "f1d7f4fb2c77": {
    "id": "f1d7f4fb2c77",
@@ -26277,7 +26219,10 @@
     "saatl"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "b96384fa2f3e": {
    "id": "b96384fa2f3e",
@@ -26298,9 +26243,163 @@
    "durum": "tekrar",
    "oncelikli": true,
    "tekrar_of": "cadbed5ab2a5"
+  },
+  "af43e327298d": {
+   "id": "af43e327298d",
+   "kaynak": "AA",
+   "baslik": "Bakan Tekin, \"Tutum, Yatırım ve Türk Malları Haftası Sergisi\"ni ziyaret etti",
+   "ozet": "Milli Eğitim Bakanı Yusuf Tekin, Ankara Yüksek Hızlı Tren (YHT) Garı'nda \"Tutum, Yatırım ve Türk Malları Haftası\" dolayısıyla düzenlenen yerli ve milli teknoloji ürünlerin yer aldığı sergiye katıldı.",
+   "link": "https://www.aa.com.tr/tr/gundem/bakan-tekin-tutum-yatirim-ve-turk-mallari-haftasi-sergisini-ziyaret-etti/4159711",
+   "zaman": "2026-12-15T13:40:49+03:00",
+   "kelimeler": [
+    "bakan",
+    "etti",
+    "hafta",
+    "malla",
+    "ni",
+    "sergi",
+    "tekin",
+    "turk",
+    "tutum",
+    "yatir",
+    "ziyar"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "0eccd8d53f87"
+  },
+  "420010f3f5cd": {
+   "id": "420010f3f5cd",
+   "kaynak": "TRT Haber",
+   "baslik": "Apple, akıllı saatlerindeki dinleme özelliklerini gizlilik endişeleri nedeniyle erteledi",
+   "ozet": "ABD merkezli teknoloji şirketi Apple, kullanıcı gizliliğine ilişkin endişeler nedeniyle akıllı saatleri için geliştirdiği yapay zeka destekli dinleme özelliklerini erteledi.",
+   "link": "https://www.trthaber.com/haber/dunya/apple-akilli-saatlerindeki-dinleme-ozelliklerini-gizlilik-endiseleri-nedeniyle-erteledi-966644.html",
+   "zaman": "2026-12-15T14:20:00+03:00",
+   "kelimeler": [
+    "akill",
+    "apple",
+    "dinle",
+    "endis",
+    "ertel",
+    "gizli",
+    "neden",
+    "ozell",
+    "saatl"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "a340a2162307"
+  },
+  "417d0ee68ea0": {
+   "id": "417d0ee68ea0",
+   "kaynak": "Hürriyet",
+   "baslik": "Bahçeli'den Türk dünyasına birlik mesajı: Dilimizi yaşatmak ortak görevimiz",
+   "ozet": "MHP Genel Başkanı Devlet Bahçeli, UNESCO'nun 15 Aralık'ı 'Dünya Türk Dili Ailesi Günü' ilan etmesinin Türk dilinin korunması ve gelecek nesillere aktarılması açısından önemli bir kazanım olduğunu belirtti.",
+   "link": "https://www.hurriyet.com.tr/gundem/bahceliden-turk-dunyasina-birlik-mesaji-dilimizi-yasatmak-ortak-gorevimiz-43415053",
+   "zaman": "2026-12-15T14:22:00+03:00",
+   "kelimeler": [
+    "bahce",
+    "birli",
+    "den",
+    "dilim",
+    "dunya",
+    "gorev",
+    "mesaj",
+    "ortak",
+    "turk",
+    "yasat"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
+  },
+  "8883fd95da28": {
+   "id": "8883fd95da28",
+   "kaynak": "Hürriyet",
+   "baslik": "Şarkıcı İlyas Yalçıntaş, uyuşturucu davası için adliyeye geldi",
+   "ozet": "Şarkıcı İlyas Yalçıntaş \"uyuşturucu veya uyarıcı madde ticareti yapma veya sağlama\" suçundan yargılandığı davanın duruşması için Çağlayan'da bulunan Adalet Sarayına geldi.",
+   "link": "https://www.hurriyet.com.tr/gundem/sarkici-ilyas-yalcintas-uyusturucu-davasi-icin-adliyeye-geldi-43415069",
+   "zaman": "2026-12-15T14:30:47+03:00",
+   "kelimeler": [
+    "adliy",
+    "davas",
+    "geldi",
+    "ilyas",
+    "sarki",
+    "uyust",
+    "yalci"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "189850ede268": {
+   "id": "189850ede268",
+   "kaynak": "NTV",
+   "baslik": "Bahçeli'den \"Dünya Türk Dili Ailesi Günü\" mesajı",
+   "ozet": "Milliyetçi Hareket Partisi (MHP) Genel Başkanı Devlet Bahçeli, UNESCO'nun 15 Aralık'ı \"Dünya Türk Dili Ailesi Günü\" ilan etmesinin Türk dilinin korunması açısından önemli bir kazanım olduğunu söyledi.",
+   "link": "https://www.ntv.com.tr/turkiye/bahceliden-dunya-turk-dili-ailesi-gunu-mesaji-1755674",
+   "zaman": "2026-12-15T14:37:10+03:00",
+   "kelimeler": [
+    "ailes",
+    "bahce",
+    "den",
+    "dili",
+    "dunya",
+    "gunu",
+    "mesaj",
+    "turk"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "5664654bec7f"
+  },
+  "519763e8eded": {
+   "id": "519763e8eded",
+   "kaynak": "AA",
+   "baslik": "Rusya: Avrupa'nın tutumu Ukrayna krizinin çözüm ilkeleriyle örtüşmüyor",
+   "ozet": "Kremlin Sözcüsü Dmitriy Peskov, Avrupa'nın tutumunun Ukrayna krizinin çözüm ilkeleriyle örtüşmediğini belirterek, \"Avrupalıların Ukrayna krizinin çözümüne yönelik müzakerelere katkıda bulunup bulunamayacaklarını anlamak istiyoruz.\" dedi.",
+   "link": "https://www.aa.com.tr/tr/dunya/rusya-avrupanin-tutumu-ukrayna-krizinin-cozum-ilkeleriyle-ortusmuyor/4159769",
+   "zaman": "2026-12-15T14:38:24+03:00",
+   "kelimeler": [
+    "avrup",
+    "cozum",
+    "ilkel",
+    "krizi",
+    "nin",
+    "ortus",
+    "rusya",
+    "tutum",
+    "ukray"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "a89b5c41a739": {
+   "id": "a89b5c41a739",
+   "kaynak": "AA",
+   "baslik": "MHP Genel Başkanı Bahçeli'den Dünya Türk Dili Ailesi Günü mesajı",
+   "ozet": "MHP Genel Başkanı Devlet Bahçeli, Türk dilinin zenginliğini korumanın, ortak dil ülküsünü güçlendirmenin ve bu mirası gelecek kuşaklara aktarmanın herkesin müşterek vazifesi olduğunu vurguladı.",
+   "link": "https://www.aa.com.tr/tr/gundem/mhp-genel-baskani-bahceliden-dunya-turk-dili-ailesi-gunu-mesaji/4159775",
+   "zaman": "2026-12-15T14:42:27+03:00",
+   "kelimeler": [
+    "ailes",
+    "bahce",
+    "baska",
+    "den",
+    "dili",
+    "dunya",
+    "genel",
+    "gunu",
+    "mesaj",
+    "mhp",
+    "turk"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "1a06d8ce0e6a"
   }
  },
  "kayit": [
+  "15.12 14:46:14  3 yeni haber",
   "15.12 14:31:12  6 yeni haber",
   "15.12 14:15:59  3 yeni haber",
   "15.12 14:01:35  13 yeni haber",
@@ -26499,8 +26598,7 @@
   "13.12 15:01:49  2 yeni haber",
   "13.12 14:46:15  1 yeni haber",
   "13.12 14:31:09  2 yeni haber",
-  "13.12 14:18:50  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): TRT Haber · Yat turizminin kapasitesi 4 yeni marinayla artacak",
-  "13.12 14:15:59  2 yeni haber"
+  "13.12 14:18:50  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): TRT Haber · Yat turizminin kapasitesi 4 yeni marinayla artacak"
  ],
  "otomatik": false
 }
