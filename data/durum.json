@@ -1,25 +1,5 @@
 {
  "haberler": {
-  "d779e0f52f57": {
-   "id": "d779e0f52f57",
-   "kaynak": "Hürriyet",
-   "baslik": "Kayseri'de kayalıklardan düşerek donma tehlikesi geçiren kişi kurtarıldı",
-   "ozet": "Kayseri'nin Kocasinan ilçesinde 12 metre yükseklikte kayalıklardan düşerek yaralanan ve donma tehlikesi geçiren kişiyi ekipler kurtardı.",
-   "link": "https://www.hurriyet.com.tr/gundem/kayseride-kayaliklardan-duserek-donma-tehlikesi-geciren-kisi-kurtarildi-43411187",
-   "zaman": "2026-12-12T09:44:04+03:00",
-   "kelimeler": [
-    "donma",
-    "duser",
-    "gecir",
-    "kayal",
-    "kayse",
-    "kisi",
-    "kurta",
-    "tehli"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "0e235dce47b0": {
    "id": "0e235dce47b0",
    "kaynak": "NTV",
@@ -15189,7 +15169,10 @@
     "yogun"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "89374b07b292": {
    "id": "89374b07b292",
@@ -15538,7 +15521,10 @@
     "yukse"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "6fcc61a18976": {
    "id": "6fcc61a18976",
@@ -24139,7 +24125,10 @@
     "warre"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "AA"
+   ]
   },
   "c27a9153293e": {
    "id": "c27a9153293e",
@@ -24512,7 +24501,8 @@
    "durum": "yeni",
    "oncelikli": false,
    "diger_kaynaklar": [
-    "Hürriyet"
+    "Hürriyet",
+    "AA"
    ]
   },
   "a811824a167e": {
@@ -25081,7 +25071,10 @@
     "yatir"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "9d432be0cdfa": {
    "id": "9d432be0cdfa",
@@ -25102,9 +25095,299 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "a3153c52d207": {
+   "id": "a3153c52d207",
+   "kaynak": "TRT Haber",
+   "baslik": "Banka hesaplarını başkalarına kullandıranlara operasyon: 138 gözaltı",
+   "ozet": "İstanbul Cumhuriyet Başsavcılığı koordinesinde, banka hesaplarını başkalarına kullandırarak \"Futbol ve Diğer Spor Müsabakalarında Bahis ve Şans Oyunları Düzenlenmesi Hakkında Kanun'a muhalefet\" suçunu işledikleri tespit edilen 200 şüpheliye yönelik düzenlenen operasyonda 138…",
+   "link": "https://www.trthaber.com/haber/gundem/banka-hesaplarini-baskalarina-kullandiranlara-operasyon-138-gozalti-966583.html",
+   "zaman": "2026-12-15T09:17:00+03:00",
+   "kelimeler": [
+    "138",
+    "banka",
+    "baska",
+    "gozal",
+    "hesap",
+    "kulla",
+    "opera"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "462cbe1ea3d5": {
+   "id": "462cbe1ea3d5",
+   "kaynak": "TRT Haber",
+   "baslik": "Altın fiyatlarında son durum: Güne yükselişle başladı",
+   "ozet": "Dün yaşanan düşüşün ardından gram altın, güne yükselişle başlamasının ardından 6 bin 84 liradan işlem görüyor.",
+   "link": "https://www.trthaber.com/haber/ekonomi/altin-fiyatlarinda-son-durum-gune-yukselisle-basladi-966586.html",
+   "zaman": "2026-12-15T09:23:00+03:00",
+   "kelimeler": [
+    "altin",
+    "basla",
+    "durum",
+    "fiyat",
+    "gune",
+    "yukse"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "9c35eb81b8d1"
+  },
+  "6a0923fd1167": {
+   "id": "6a0923fd1167",
+   "kaynak": "TRT Haber",
+   "baslik": "Evde Bakım Yardımı hesaplara yatırıldı",
+   "ozet": "Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş, bu ay toplam 7,8 milyar lira Evde Bakım Yardımı'nı hak sahiplerinin hesaplarına yatırmaya başladıklarını açıkladı.",
+   "link": "https://www.trthaber.com/haber/ekonomi/evde-bakim-yardimi-hesaplara-yatirildi-966585.html",
+   "zaman": "2026-12-15T09:25:00+03:00",
+   "kelimeler": [
+    "bakim",
+    "evde",
+    "hesap",
+    "yardi",
+    "yatir"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "30a833051a0e"
+  },
+  "ebd0aa9c0e33": {
+   "id": "ebd0aa9c0e33",
+   "kaynak": "TRT Haber",
+   "baslik": "Diyarbakırda yoğun sis: Uçak seferleri iptal oldu",
+   "ozet": "Diyarbakırda etkili olan yoğun sis nedeniyle görüş mesafesi 10 metreye kadar düştü. Diyarbakır Havalimanında bazı uçak seferleri iptal edildi.",
+   "link": "https://www.trthaber.com/haber/turkiye/diyarbakirda-yogun-sis-ucak-seferleri-iptal-oldu-966584.html",
+   "zaman": "2026-12-15T09:25:00+03:00",
+   "kelimeler": [
+    "diyar",
+    "iptal",
+    "sefer",
+    "sis",
+    "ucak",
+    "yogun"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "a86b7a371cfa"
+  },
+  "19ca019ee8f2": {
+   "id": "19ca019ee8f2",
+   "kaynak": "TRT Haber",
+   "baslik": "Trump'ın F35 açıklaması dünya basınında yankılandı: Dengeler altüst olacak",
+   "ozet": "ABD Başkanı Donald Trump'ın Cumhurbaşkanı Erdoğan ile görüşmesinin ardından yaptığı F35 açıklaması Yunan basınında geniş yankı uyandırdı.",
+   "link": "https://www.trthaber.com/haber/dunya/trumpin-f-35-aciklamasi-dunya-basininda-yankilandi-dengeler-altust-olacak-966588.html",
+   "zaman": "2026-12-15T09:30:00+03:00",
+   "kelimeler": [
+    "acikl",
+    "altus",
+    "basin",
+    "denge",
+    "dunya",
+    "f35",
+    "in",
+    "olaca",
+    "trump",
+    "yanki"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "b845a6f92235": {
+   "id": "b845a6f92235",
+   "kaynak": "TRT Haber",
+   "baslik": "Küresel piyasalarda gözler bugünkü verilerde",
+   "ozet": "Küresel piyasalarda enflasyon, büyüme ve daha fazla sıkılaşma odaklı endişeler risk iştahını törpülerken, gözler bugün ABD'de açıklanacak Üretici Fiyat Endeksi ÜFE verisine çevrildi.",
+   "link": "https://www.trthaber.com/haber/ekonomi/kuresel-piyasalarda-gozler-bugunku-verilerde-966587.html",
+   "zaman": "2026-12-15T09:30:00+03:00",
+   "kelimeler": [
+    "bugun",
+    "gozle",
+    "kures",
+    "piyas",
+    "veril"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "46f5a04bf34f": {
+   "id": "46f5a04bf34f",
+   "kaynak": "AA",
+   "baslik": "İstanbul merkezli suç örgütü soruşturmasında 39 şüpheli gözaltına alındı",
+   "ozet": "Bakan Gürlek, yasal şartlar sağlanmadan sahte sağlık raporlarıyla cinsiyet değişikliği amacıyla eylemler yaptığı belirlenen örgüte yönelik operasyonda, aralarında 4 uzman doktorun da bulunduğu 44 şüpheliden 39'unun gözaltına alındığını bildirdi.",
+   "link": "https://www.aa.com.tr/tr/gundem/istanbul-merkezli-suc-orgutu-sorusturmasinda-39-supheli-gozaltina-alindi/4159302",
+   "zaman": "2026-12-15T09:33:23+03:00",
+   "kelimeler": [
+    "39",
+    "alind",
+    "gozal",
+    "istan",
+    "merke",
+    "orgut",
+    "sorus",
+    "suc",
+    "suphe"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "a811824a167e"
+  },
+  "ffb3f4e9db38": {
+   "id": "ffb3f4e9db38",
+   "kaynak": "AA",
+   "baslik": "ABD'de hackerların, Microsoft yazılımındaki zafiyetle federal kurumları hedef aldığı bildirildi",
+   "ozet": "ABD merkezli teknoloji şirketi Microsoft'un yazılımındaki bir güvenlik açığını yakalayan hackerların, bunu kullanarak ülke genelinde federal ve yerel hükümet kurumlarının sistemlerini hedef aldığı bildirildi.",
+   "link": "https://www.aa.com.tr/tr/dunya/abdde-hackerlarin-microsoft-yazilimindaki-zafiyetle-federal-kurumlari-hedef-aldigi-bildirildi/4159303",
+   "zaman": "2026-12-15T09:33:35+03:00",
+   "kelimeler": [
+    "abd",
+    "aldig",
+    "bildi",
+    "feder",
+    "hacke",
+    "hedef",
+    "kurum",
+    "micro",
+    "yazil",
+    "zafiy"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "99d46370f4d2": {
+   "id": "99d46370f4d2",
+   "kaynak": "TRT Haber",
+   "baslik": "İstanbul merkezli suç örgütü soruşturması: 39 gözaltı",
+   "ozet": "Adalet Bakanı Akın Gürlek, yasal şartlar sağlanmadan ve sahte sağlık raporları kullanılarak cinsiyet değişikliği amacıyla eylemler yaptığı belirlenen örgüte yönelik operasyonda, aralarında 4 uzman doktorun da bulunduğu 44 şüpheliden 39'unun gözaltına alındığını bildirdi.",
+   "link": "https://www.trthaber.com/haber/turkiye/istanbul-merkezli-suc-orgutu-sorusturmasi-39-gozalti-966589.html",
+   "zaman": "2026-12-15T09:35:00+03:00",
+   "kelimeler": [
+    "39",
+    "gozal",
+    "istan",
+    "merke",
+    "orgut",
+    "sorus",
+    "suc"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "a811824a167e"
+  },
+  "15794778d1f5": {
+   "id": "15794778d1f5",
+   "kaynak": "Hürriyet",
+   "baslik": "7 yıllık belirsizlik aileyi yıprattı: 'Babam sağ mı ölü mü bilmek istiyoruz'",
+   "ozet": "Rize'nin Güneysu ilçesinde kaybolduğu günden bu yana izine ulaşılamayan babası İlyas Kar için Adalet Bakanlığı'na seslenen Nihat Kar, savcılığa verdikleri dilekçelerin dikkate alınmasını ve tozlu raflardaki kayıp dosyasının aydınlatılmasını talep etti.",
+   "link": "https://www.hurriyet.com.tr/gundem/7-yillik-belirsizlik-aileyi-yipratti-babam-sag-mi-olu-mu-bilmek-istiyoruz-43414521",
+   "zaman": "2026-12-15T09:35:07+03:00",
+   "kelimeler": [
+    "ailey",
+    "babam",
+    "belir",
+    "bilme",
+    "istiy",
+    "olu",
+    "sag",
+    "yilli",
+    "yipra"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "2a2b0de5ed1e": {
+   "id": "2a2b0de5ed1e",
+   "kaynak": "AA",
+   "baslik": "Gümrükler Muhafaza ekipleri iki ildeki 6 operasyonda 1,9 ton uyuşturucu ele geçirdi",
+   "ozet": "Gümrükler Muhafaza ekipleri, Mersin ve Edirne'de yürüttükleri 6 operasyonda 1 ton 915 kilogram uyuşturucu maddeye el koydu.",
+   "link": "https://www.aa.com.tr/tr/gundem/gumrukler-muhafaza-ekipleri-iki-ildeki-6-operasyonda-1-9-ton-uyusturucu-ele-gecirdi-/4159312",
+   "zaman": "2026-12-15T09:40:54+03:00",
+   "kelimeler": [
+    "ekipl",
+    "ele",
+    "gecir",
+    "gumru",
+    "iki",
+    "ildek",
+    "muhaf",
+    "opera",
+    "ton",
+    "uyust"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "f183dd075688"
+  },
+  "eaafa62a92ab": {
+   "id": "eaafa62a92ab",
+   "kaynak": "AA",
+   "baslik": "Katar: Hürmüz Boğazı'nda bir LNG tankerine bilinmeyen bir cisim isabet etti",
+   "ozet": "Katar Gaz Taşımacılık Şirketi (Nakilat), Hürmüz Boğazı'ndan geçişi sırasında el-Harsa adlı sıvılaştırılmış doğal gaz (LNG) tankerine \"bilinmeyen bir cismin\" isabet ettiğini duyurdu.",
+   "link": "https://www.aa.com.tr/tr/dunya/katar-hurmuz-bogazinda-bir-lng-tankerine-bilinmeyen-bir-cisim-isabet-etti/4159317",
+   "zaman": "2026-12-15T09:42:55+03:00",
+   "kelimeler": [
+    "bilin",
+    "bogaz",
+    "cisim",
+    "etti",
+    "hurmu",
+    "isabe",
+    "katar",
+    "lng",
+    "nda",
+    "tanke"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "c08f264f3488": {
+   "id": "c08f264f3488",
+   "kaynak": "NTV",
+   "baslik": "IBAN'ını kullandıranlara büyük darbe. 138 kişi gözaltına alındı",
+   "ozet": "IBAN hesaplarını kullandırdığı belirlenen bin 200 şüpheliye yönelik soruşturma kapsamında 74 ilde düzenlenen operasyonda 138 kişi gözaltına alındı.",
+   "link": "https://www.ntv.com.tr/turkiye/ibanini-kullandiranlara-buyuk-darbe-138-kisi-gozaltina-alindi-1755584",
+   "zaman": "2026-12-15T09:43:32+03:00",
+   "kelimeler": [
+    "138",
+    "alind",
+    "buyuk",
+    "darbe",
+    "gozal",
+    "iban",
+    "ini",
+    "kisi",
+    "kulla"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "2071f2e411d8": {
+   "id": "2071f2e411d8",
+   "kaynak": "AA",
+   "baslik": "Milyarder yatırımcı Buffett'ın vasiyetinde çalışanlarına milyonlarca dolar bıraktığı ortaya çıktı",
+   "ozet": "Dünyanın önde gelen yatırımcılarından ve Berkshire Hathaway'in Onursal Yönetim Kurulu Başkanı Warren Buffett'ın vasiyetinde uzun yıllar birlikte çalıştığı şirket çalışanlarına milyonlarca dolar bıraktığı ortaya çıktı.",
+   "link": "https://www.aa.com.tr/tr/dunya/milyarder-yatirimci-buffettin-vasiyetinde-calisanlarina-milyonlarca-dolar-biraktigi-ortaya-cikti/4159319",
+   "zaman": "2026-12-15T09:43:55+03:00",
+   "kelimeler": [
+    "birak",
+    "buffe",
+    "calis",
+    "cikti",
+    "dolar",
+    "in",
+    "milya",
+    "milyo",
+    "ortay",
+    "vasiy",
+    "yatir"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "b9341937ef35"
   }
  },
  "kayit": [
+  "15.12 09:46:02  7 yeni haber",
   "15.12 09:34:00  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): TRT Haber · Ağrı'da yolcu otobüsü devrildi: 26 yaralı",
   "15.12 09:31:14  5 yeni haber",
   "15.12 09:16:09  7 yeni haber",
@@ -25303,8 +25586,7 @@
   "13.12 10:01:25  2 yeni haber",
   "13.12 09:46:19  3 yeni haber",
   "13.12 09:33:45  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): Hürriyet · ‘Polisiz’ yalanıyla dev vurgun",
-  "13.12 09:31:09  2 yeni haber",
-  "13.12 09:15:56  3 yeni haber"
+  "13.12 09:31:09  2 yeni haber"
  ],
  "otomatik": false
 }
