@@ -1,51 +1,5 @@
 {
  "haberler": {
-  "12377b54af5f": {
-   "id": "12377b54af5f",
-   "kaynak": "TRT Haber",
-   "baslik": "Hatay'da açılan Sağlıklı Yaşam Merkezi yediden yetmişe hizmet veriyor",
-   "ozet": "Hatay'da 6 Şubat 2023'teki depremlerin ardından kurulan Sağlıklı Yaşam Merkezinde, her yaş grubundan ziyaretçiye ücretsiz fizik tedavi, psikososyal destek, su içi egzersiz, beslenme ve diyet danışmanlığı ile kişisel bakım gibi hizmetler sunuluyor.",
-   "link": "https://www.trthaber.com/haber/saglik/hatayda-acilan-saglikli-yasam-merkezi-yediden-yetmise-hizmet-veriyor-966346.html",
-   "zaman": "2026-12-12T15:17:00+03:00",
-   "kelimeler": [
-    "acila",
-    "hatay",
-    "hizme",
-    "merke",
-    "sagli",
-    "veriy",
-    "yasam",
-    "yedid",
-    "yetmi"
-   ],
-   "durum": "tekrar",
-   "oncelikli": true,
-   "tekrar_of": "6341b903bbd6"
-  },
-  "1963dc125a15": {
-   "id": "1963dc125a15",
-   "kaynak": "TRT Haber",
-   "baslik": "Gazze'de mucize kurtuluş: Katil İsrail saldırısında hayatını kaybeden annenin bebeği kurtarıldı",
-   "ozet": "İsrail ordusu, Han Yunus'un Mevasi bölgesindeki Uygulamalı Bilimler Fakültesi çevresini hedef aldı. Saldırıda 38 yaşındaki Tevfik Ebu Musa ile 37 yaşındaki hamile eşi Raviyye Ebu Musa yaşamını yitirdi.",
-   "link": "https://www.trthaber.com/haber/dunya/gazzede-mucize-kurtulus-katil-israil-saldirisinda-hayatini-kaybeden-annenin-bebegi-kurtarildi-966347.html",
-   "zaman": "2026-12-12T15:27:00+03:00",
-   "kelimeler": [
-    "annen",
-    "bebeg",
-    "gazze",
-    "hayat",
-    "israi",
-    "katil",
-    "kaybe",
-    "kurta",
-    "kurtu",
-    "muciz",
-    "saldi"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": []
-  },
   "e899b84ad370": {
    "id": "e899b84ad370",
    "kaynak": "AA",
@@ -24437,7 +24391,10 @@
     "zirve"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "NTV"
+   ]
   },
   "041ba9c752ac": {
    "id": "041ba9c752ac",
@@ -26281,7 +26238,10 @@
     "turkc"
    ],
    "durum": "yeni",
-   "oncelikli": true
+   "oncelikli": true,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "07539edad42c": {
    "id": "07539edad42c",
@@ -26519,9 +26479,134 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "8883fd95da28"
+  },
+  "b0ab680e03f8": {
+   "id": "b0ab680e03f8",
+   "kaynak": "AA",
+   "baslik": "Beyoğlu'nda metruk bir bina kısmen çöktü",
+   "ozet": "Beyoğlu'nda bir metruk binada meydana gelen kısmi çökme nedeniyle enkaz altında kalan bir kişi kurtarıldı.",
+   "link": "https://www.aa.com.tr/tr/gundem/beyoglunda-metruk-bir-bina-kismen-coktu/4159722",
+   "zaman": "2026-12-15T13:55:15+03:00",
+   "kelimeler": [
+    "beyog",
+    "bina",
+    "coktu",
+    "kisme",
+    "metru",
+    "nda"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "a940841e4522"
+  },
+  "a7d3377f349d": {
+   "id": "a7d3377f349d",
+   "kaynak": "TRT Haber",
+   "baslik": "İletişim Başkanı Duran: Ortak mirasımızı yaşatıyor, müşterek geleceğimizi inşa ediyoruz",
+   "ozet": "İletişim Başkanı Burhanettin Duran, \"Ortak alfabe çalışmalarından yapay zeka teknolojilerine kadar dil alanında geliştirdiğimiz işbirlikleriyle ortak mirasımızı yaşatıyor, müşterek geleceğimizi daha sağlam temeller üzerine inşa etmeye devam ediyoruz\" dedi.",
+   "link": "https://www.trthaber.com/haber/gundem/iletisim-baskani-duran-ortak-mirasimizi-yasatiyor-musterek-gelecegimizi-insa-ediyoruz-966650.html",
+   "zaman": "2026-12-15T15:06:00+03:00",
+   "kelimeler": [
+    "baska",
+    "duran",
+    "ediyo",
+    "gelec",
+    "ileti",
+    "insa",
+    "miras",
+    "muste",
+    "ortak",
+    "yasat"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "0f478901c779": {
+   "id": "0f478901c779",
+   "kaynak": "TRT Haber",
+   "baslik": "Açıklamalı KazakçaTürkçe Sözlük Ankara'da tanıtıldı",
+   "ozet": "Ahmet Yesevi Uluslararası TürkKazak Üniversitesi Mütevelli Heyet Başkanlığınca 4 yıllık çalışma sonucunda hazırlanan 7 ciltlik \"Açıklamalı KazakçaTürkçe Sözlük\" Ankara'da tanıtıldı.",
+   "link": "https://www.trthaber.com/haber/turk-dunyasi/aciklamali-kazakca-turkce-sozluk-ankarada-tanitildi-966651.html",
+   "zaman": "2026-12-15T15:10:00+03:00",
+   "kelimeler": [
+    "acikl",
+    "ankar",
+    "kazak",
+    "sozlu",
+    "tanit"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "619d65c3eb54"
+  },
+  "32801e93930b": {
+   "id": "32801e93930b",
+   "kaynak": "TRT Haber",
+   "baslik": "Japonya, acil durumlarda nükleer silahların ülkeye girişini sağlayacak revizyonu değerlendiriyor",
+   "ozet": "Japonya hükümeti, ulusal güvenlik politikalarını revize ederek \"acil durumlarda ülkeye nükleer silah getirilmesine izin verilmesini\" değerlendiriyor.",
+   "link": "https://www.trthaber.com/haber/dunya/japonya-acil-durumlarda-nukleer-silahlarin-ulkeye-girisini-saglayacak-revizyonu-degerlendiriyor-966653.html",
+   "zaman": "2026-12-15T15:11:00+03:00",
+   "kelimeler": [
+    "deger",
+    "durum",
+    "giris",
+    "japon",
+    "nukle",
+    "reviz",
+    "sagla",
+    "silah",
+    "ulkey"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "60dd5584eb20": {
+   "id": "60dd5584eb20",
+   "kaynak": "BBC Türkçe",
+   "baslik": "Yıllarca kocalarının cinsel istismarına maruz kalan Pelicot ve Young ilk kez buluştu: 'Aynı hikâyeleri yaşamışız'",
+   "ozet": "Onları buluşturan, ikisinin de yaşadığı korkunç deneyimdi: Yıllar boyunca, en çok güvendikleri erkekler tarafından haberleri olmadan ilaç verilerek etkisiz hale getirilmiş ve istismara uğramışlardı. Gisele Pelicot ve Joanne Young ilk kez buluştu.",
+   "link": "https://www.bbc.com/turkce/articles/ck987z38p2gpo",
+   "zaman": "2026-12-15T15:14:32+03:00",
+   "kelimeler": [
+    "ayni",
+    "bulus",
+    "cinse",
+    "hikay",
+    "ilk",
+    "istis",
+    "kalan",
+    "kez",
+    "kocal",
+    "maruz",
+    "pelic",
+    "yasam",
+    "yilla",
+    "young"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "a4acf07a08e2": {
+   "id": "a4acf07a08e2",
+   "kaynak": "NTV",
+   "baslik": "Cumhurbaşkanı Erdoğan'dan Trump'a teşekkür",
+   "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, 21. G20 Liderler Zirvesi'ne ilişkin ABD Başkanı Donald Trump'a teşekkür etti. Erdoğan, zirveye ilişkin değerlendirmelerde bulundu.",
+   "link": "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogandan-trumpa-tesekkur-1755682",
+   "zaman": "2026-12-15T15:27:36+03:00",
+   "kelimeler": [
+    "cumhu",
+    "dan",
+    "erdog",
+    "tesek",
+    "trump"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "d1f1ef66da9c"
   }
  },
  "kayit": [
+  "15.12 15:31:38  3 yeni haber",
   "15.12 15:19:46  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): Hürriyet · Açık kalan damper şoförün hayatına mal oldu",
   "15.12 15:16:03  7 yeni haber",
   "15.12 15:01:25  8 yeni haber",
@@ -26720,8 +26805,7 @@
   "13.12 16:01:32  1 yeni haber",
   "13.12 15:46:03  2 yeni haber",
   "13.12 15:31:16  4 yeni haber",
-  "13.12 15:16:04  3 yeni haber",
-  "13.12 15:01:49  2 yeni haber"
+  "13.12 15:16:04  3 yeni haber"
  ],
  "otomatik": false
 }
