@@ -14605,7 +14605,8 @@
     "si"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "e1587920a420": {
    "id": "e1587920a420",
@@ -25770,7 +25771,8 @@
     "stady"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "fd448a82314b": {
    "id": "fd448a82314b",
@@ -28064,7 +28066,10 @@
     "zekan"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "AA"
+   ]
   },
   "ae06f4ff8f5c": {
    "id": "ae06f4ff8f5c",
@@ -28131,7 +28136,10 @@
     "zorun"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "Hürriyet"
+   ]
   },
   "86b1babecabb": {
    "id": "86b1babecabb",
@@ -28163,9 +28171,142 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "841c633eb449": {
+   "id": "841c633eb449",
+   "kaynak": "AA",
+   "baslik": "İngiltere Başbakanı Burnham, yapay zekadaki gelişimi sanayi devrimine benzetti",
+   "ozet": "İngiltere Başbakanı Andy Burnham, yapay zekadaki gelişimleri sanayi devrimine benzeterek, \"Bu teknolojinin kontrolü insanlarda olmalı.\" dedi.",
+   "link": "https://www.aa.com.tr/tr/dunya/ingiltere-basbakani-burnham-yapay-zekadaki-gelisimi-sanayi-devrimine-benzetti/4160629",
+   "zaman": "2026-12-16T00:50:22+03:00",
+   "kelimeler": [
+    "basba",
+    "benze",
+    "burnh",
+    "devri",
+    "gelis",
+    "ingil",
+    "sanay",
+    "yapay",
+    "zekad"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "059befbe77eb": {
+   "id": "059befbe77eb",
+   "kaynak": "AA",
+   "baslik": "Almanya, dünyanın ilk nükleer füzyon santralini kurmayı hedefliyor",
+   "ozet": "Almanya Başbakanı Friedrich Merz, ülkesinin dünyanın ilk nükleer füzyon enerji santralini inşa etmeyi hedeflediğini bildirdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/almanya-dunyanin-ilk-nukleer-fuzyon-santralini-kurmayi-hedefliyor/4160639",
+   "zaman": "2026-12-16T01:03:14+03:00",
+   "kelimeler": [
+    "alman",
+    "dunya",
+    "fuzyo",
+    "hedef",
+    "ilk",
+    "kurma",
+    "nukle",
+    "santr"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "86e5a3733551": {
+   "id": "86e5a3733551",
+   "kaynak": "AA",
+   "baslik": "İtalya Başbakanı Meloni'den yapay zekanın gelişimine ilişkin uyarı",
+   "ozet": "İtalya Başbakanı Meloni, yapay zekanın insanların sınır koyma yeteneğinden çok daha hızlı geliştiğini, G20'nin hükümetler ile yapay zeka geliştiricileri arasında ortak ve doğrulanabilir taahhütler üzerinde çalışmaya başlaması gerektiğini söyledi.",
+   "link": "https://www.aa.com.tr/tr/dunya/italya-basbakani-meloniden-yapay-zekanin-gelisimine-iliskin-uyari/4160643",
+   "zaman": "2026-12-16T01:05:15+03:00",
+   "kelimeler": [
+    "basba",
+    "den",
+    "gelis",
+    "ilisk",
+    "italy",
+    "melon",
+    "uyari",
+    "yapay",
+    "zekan"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "cc7121eaa9e7"
+  },
+  "ab83e6ebe676": {
+   "id": "ab83e6ebe676",
+   "kaynak": "AA",
+   "baslik": "Çin Devlet Başkanı Şi'den enerjiye erişimde kapsayıcılık çağrısı",
+   "ozet": "Çin Devlet Başkanı Şi Cinping, gelişmekte olan ülkelerin enerjiye erişim ihtiyaçlarına yanıt verecek etkin ve kapsayıcı bir küresel tedarik sisteminin oluşturulması gerektiğini belirtti.",
+   "link": "https://www.aa.com.tr/tr/dunya/cin-devlet-baskani-siden-enerjiye-erisimde-kapsayicilik-cagrisi/4160658",
+   "zaman": "2026-12-16T01:23:32+03:00",
+   "kelimeler": [
+    "baska",
+    "cagri",
+    "cin",
+    "den",
+    "devle",
+    "enerj",
+    "erisi",
+    "kapsa",
+    "si"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "6d416752f06f"
+  },
+  "01a5e192e6fe": {
+   "id": "01a5e192e6fe",
+   "kaynak": "Hürriyet",
+   "baslik": "TCMB, kredi ve KMH limit büyümesine dayalı zorunlu karşılık uygulamalarının süresini uzattı",
+   "ozet": "Türkiye Cumhuriyet Merkez Bankası (TCMB), kredi büyümesi ve kredili mevduat hesabı (KMH) limitlerindeki artışa dayalı zorunlu karşılık uygulamalarının süresini 28 Ocak 2028'e kadar uzattı.",
+   "link": "https://www.hurriyet.com.tr/gundem/tcmb-kredi-ve-kmh-limit-buyumesine-dayali-zorunlu-karsilik-uygulamalarinin-suresini-uzatti-43415645",
+   "zaman": "2026-12-16T01:46:00+03:00",
+   "kelimeler": [
+    "buyum",
+    "dayal",
+    "karsi",
+    "kmh",
+    "kredi",
+    "limit",
+    "sures",
+    "tcmb",
+    "uygul",
+    "uzatt",
+    "zorun"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "f674769ddfe2"
+  },
+  "1a41925768a5": {
+   "id": "1a41925768a5",
+   "kaynak": "XHABER",
+   "baslik": "Fenerbahçe, stadyumda büyü bulunduğu iddialarını yalanladı.",
+   "ozet": "— Serdar Ali Çelikler tarafından stadyumumuzda büyü bulunduğuna yönelik ortaya atılan iddialar tamamen asılsız ve gerçek dışıdır. — Akıl ve mantıkla bağdaşmayan, ciddiyetten uzak bu tür iddialara taraftarlarımızın ve kamuoyunun itibar etmemesini önemle rica ederiz.",
+   "link": "https://t.me/sahinozkan000/31299",
+   "zaman": "2026-12-16T01:53:22+03:00",
+   "tg_kanal": "sahinozkan000",
+   "tg_metin": "Fenerbahçe, stadyumda büyü bulunduğu iddialarını yalanladı.\n— Serdar Ali Çelikler tarafından stadyumumuzda büyü bulunduğuna yönelik ortaya atılan iddialar tamamen asılsız ve gerçek dışıdır.\n— Akıl ve mantıkla bağdaşmayan, ciddiyetten uzak bu tür iddialara taraftarlarımızın ve kamuoyunun itibar etmemesini önemle rica ederiz.",
+   "tg_foto_url": "https://cdn4.telesco.pe/file/gdJi5H_YyspgK9Hm8CVCFaflGw5RKAfPzdSnX3IgwRFfJWDnW_UhdehgJAEIeU61d8DAx0gQ0AuhzxXTPJ2l_ClCPMD-8r2NnZgKBxJzYETR4acbVWWjhnMcJScA33QpRfV1vw62m0rSk4U4M0dRG6QIXIsVGuaKHavg3PJ7RW2EkKoep0be_fq_tzRwXAGsK5j8Bx7tA4NVP0dP0xsY2vbmqhKUyyu6pADwQ-2-Y91FXdA2h83t23vB-4KQoJyHKV78NhGJB9K-XTE7M_2vNvATykdM1BOJQelAq8IWBKFNlBYquXIPUrQj39GA-jVg7EnxhzNmZ0pR9AErxjjYxA.jpg",
+   "tg_video_url": "",
+   "kelimeler": [
+    "bulun",
+    "buyu",
+    "fener",
+    "iddia",
+    "stady",
+    "yalan"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "e1b19efc0344"
   }
  },
  "kayit": [
+  "16.12 02:01:27  2 yeni haber",
   "16.12 01:46:30  2 yeni haber",
   "16.12 01:33:46  Paylaşıldı (otomatik, 4 slaytlık karusel + Reels + Story + Facebook_reels): XHABER · Testo Taylan:",
   "16.12 01:31:36  2 yeni haber",
@@ -28364,8 +28505,7 @@
   "14.12 06:16:02  1 yeni haber",
   "14.12 06:01:41  2 yeni haber",
   "14.12 05:16:26  Akış okunamadı: AA: HTTPSConnectionPool(host='www.aa.com.tr', port=443): Read timed out. (read timeout=20)",
-  "14.12 05:01:31  1 yeni haber",
-  "14.12 03:46:17  1 yeni haber"
+  "14.12 05:01:31  1 yeni haber"
  ],
  "otomatik": false
 }
