@@ -1,29 +1,5 @@
 {
  "haberler": {
-  "82ce518ab419": {
-   "id": "82ce518ab419",
-   "kaynak": "Hürriyet",
-   "baslik": "Dışişleri Bakanı Fidan: Türkiye, suni tercihlere mahkum ve mecbur kalacak bir ülke değil",
-   "ozet": "Dışişleri Bakanı Hakan Fidan, \"Türkiye, çekişme ve kamplaşmaların şekillendirdiği bir uluslararası ortamda, suni tercihlere mahkum ve mecbur kalacak bir ülke değil.\" dedi.",
-   "link": "https://www.hurriyet.com.tr/gundem/disisleri-bakani-fidan-turkiye-suni-tercihlere-mahkum-ve-mecbur-kalacak-bir-ulke-degil-43412172",
-   "zaman": "2026-12-13T00:59:23+03:00",
-   "kelimeler": [
-    "bakan",
-    "degil",
-    "disis",
-    "fidan",
-    "kalac",
-    "mahku",
-    "mecbu",
-    "suni",
-    "terci",
-    "turki",
-    "ulke"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "3975d4ed027d"
-  },
   "1e2c0591e49f": {
    "id": "1e2c0591e49f",
    "kaynak": "Hürriyet",
@@ -15294,7 +15270,10 @@
     "zekan"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "fcbb15012457": {
    "id": "fcbb15012457",
@@ -27512,7 +27491,10 @@
     "zirve"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "AA"
+   ]
   },
   "bb2960c52f1d": {
    "id": "bb2960c52f1d",
@@ -27985,9 +27967,96 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "8a78f15677c4": {
+   "id": "8a78f15677c4",
+   "kaynak": "AA",
+   "baslik": "G20 liderlerinden küresel ekonomik büyüme, enerji güvenliği ve inovasyon için işbirliği vurgusu",
+   "ozet": "G20 liderleri, güçlü ekonomik büyümenin önündeki engelleri ele alma, enerji güvenliğini ve tedarik zincirlerinin dayanıklılığını artırma, yapay zeka gibi gelişmekte olan teknolojileri güvenle kullanma konusunda ortak kararlılıklarını vurguladı.",
+   "link": "https://www.aa.com.tr/tr/dunya/g20-liderlerinden-kuresel-ekonomik-buyume-enerji-guvenligi-ve-inovasyon-icin-isbirligi-vurgusu/4160623",
+   "zaman": "2026-12-16T00:41:00+03:00",
+   "kelimeler": [
+    "buyum",
+    "ekono",
+    "enerj",
+    "g20",
+    "guven",
+    "inova",
+    "isbir",
+    "kures",
+    "lider",
+    "vurgu"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "4117b463e37c"
+  },
+  "7a8dc031eed0": {
+   "id": "7a8dc031eed0",
+   "kaynak": "TRT Haber",
+   "baslik": "Kürşad Zorlu: Her sahada güçlenen bir Türk dünyasını hedefliyoruz",
+   "ozet": "AK Parti Genel Başkan Yardımcısı ve Türk Devletleri ile İlişkiler Başkanı Kürşad Zorlu, Türk devletleri arasında medya, sinema, spor, sanat ve ekonomi başta olmak üzere farklı alanlarda işbirliğini geliştirmeyi hedeflediklerini belirterek, \"Her sahada güçlenen bir Türk dünyasını…",
+   "link": "https://www.trthaber.com/haber/turk-dunyasi/kursad-zorlu-her-sahada-guclenen-bir-turk-dunyasini-hedefliyoruz-966690.html",
+   "zaman": "2026-12-16T00:42:00+03:00",
+   "kelimeler": [
+    "dunya",
+    "gucle",
+    "hedef",
+    "her",
+    "kursa",
+    "sahad",
+    "turk",
+    "zorlu"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "ebcb3d4a1507": {
+   "id": "ebcb3d4a1507",
+   "kaynak": "TRT Haber",
+   "baslik": "İngiltere Başbakanı Burnham: Yapay zekanın kontrolü insanlarda olmalı",
+   "ozet": "İngiltere Başbakanı Andy Burnham, yapay zekadaki gelişimleri sanayi devrimine benzeterek, \"Bu teknolojinin kontrolü insanlarda olmalı.\" dedi.",
+   "link": "https://www.trthaber.com/haber/dunya/ingiltere-basbakani-burnham-yapay-zekanin-kontrolu-insanlarda-olmali-966691.html",
+   "zaman": "2026-12-16T00:53:00+03:00",
+   "kelimeler": [
+    "basba",
+    "burnh",
+    "ingil",
+    "insan",
+    "kontr",
+    "olmal",
+    "yapay",
+    "zekan"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "5d361d231418"
+  },
+  "df6ee7059ed0": {
+   "id": "df6ee7059ed0",
+   "kaynak": "AA",
+   "baslik": "Cumhurbaşkanı Erdoğan, G20 Liderler Zirvesi'nin ardından ABD'den ayrıldı",
+   "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, Miami'de gerçekleştirilen G20 Liderler Zirvesi'ndeki temaslarının ardından TSİ 00.45'te ABD'den ayrıldı.",
+   "link": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-g20-liderler-zirvesinin-ardindan-abdden-ayrildi/4160631",
+   "zaman": "2026-12-16T00:53:16+03:00",
+   "kelimeler": [
+    "abd",
+    "ardin",
+    "ayril",
+    "cumhu",
+    "den",
+    "erdog",
+    "g20",
+    "lider",
+    "nin",
+    "zirve"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "16.12 01:02:00  2 yeni haber",
   "16.12 00:46:05  1 yeni haber",
   "16.12 00:33:45  Paylaşıldı (otomatik, 4 slaytlık karusel + Reels + Story + Facebook_reels): XHABER · Cumhurbaşkanı Erdoğan'ın G20 Zirvesi'nde Trump'ın yanında kuruyemiş ye",
   "16.12 00:31:15  1 yeni haber",
@@ -28186,8 +28255,7 @@
   "14.12 03:46:17  1 yeni haber",
   "14.12 03:31:22  1 yeni haber",
   "14.12 03:16:02  1 yeni haber",
-  "14.12 02:31:15  1 yeni haber",
-  "14.12 02:16:01  1 yeni haber"
+  "14.12 02:31:15  1 yeni haber"
  ],
  "otomatik": false
 }
