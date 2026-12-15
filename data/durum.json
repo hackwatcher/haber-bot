@@ -1,69 +1,5 @@
 {
  "haberler": {
-  "84b7e7bcdaf1": {
-   "id": "84b7e7bcdaf1",
-   "kaynak": "AA",
-   "baslik": "Cumhurbaşkanı Erdoğan, Suudi Arabistan Savunma Bakanı El Suud'u kabul etti",
-   "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, Suudi Arabistan Savunma Bakanı Prens Halid bin Selman bin Abdulaziz El Suud'u kabul etti.",
-   "link": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-suudi-arabistan-savunma-bakani-el-suudu-kabul-etti/4156875",
-   "zaman": "2026-12-12T17:21:26+03:00",
-   "kelimeler": [
-    "arabi",
-    "bakan",
-    "cumhu",
-    "el",
-    "erdog",
-    "etti",
-    "kabul",
-    "savun",
-    "suud",
-    "suudi"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "5398b91ed6e4"
-  },
-  "8f818ca841e3": {
-   "id": "8f818ca841e3",
-   "kaynak": "AA",
-   "baslik": "Eski Katalonya Özerk Hükümeti Başkanı Puigdemont, 9 yılın ardından Katalonya'ya döndü",
-   "ozet": "İspanya'nın doğusunda bulunan Katalonya'daki ayrılıkçı girişimleri nedeniyle 9 yıl boyunca İspanyol yargısından kaçan eski Katalonya Özerk Hükümeti Başkanı Carles Puigdemont, hakkındaki suçlamaların kaldırılmasının ardından İspanya'ya döndü.",
-   "link": "https://www.aa.com.tr/tr/dunya/eski-katalonya-ozerk-hukumeti-baskani-puigdemont-9-yilin-ardindan-katalonyaya-dondu/4156877",
-   "zaman": "2026-12-12T17:22:42+03:00",
-   "kelimeler": [
-    "ardin",
-    "baska",
-    "dondu",
-    "eski",
-    "hukum",
-    "katal",
-    "ozerk",
-    "puigd",
-    "ya",
-    "yilin"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "6f61340a2f2c": {
-   "id": "6f61340a2f2c",
-   "kaynak": "AA",
-   "baslik": "Belçika'da hükümet bütçe anlaşmazlığı nedeniyle düştü",
-   "ozet": "Belçika Kralı Philippe, koalisyon ortaklarının bütçe konusunda uzlaşamaması üzerine Başbakan Bart De Wever'in ikinci kez sunduğu hükümetin istifasını kabul etti.",
-   "link": "https://www.aa.com.tr/tr/dunya/belcikada-hukumet-butce-anlasmazligi-nedeniyle-dustu/4156880",
-   "zaman": "2026-12-12T17:25:54+03:00",
-   "kelimeler": [
-    "anlas",
-    "belci",
-    "butce",
-    "dustu",
-    "hukum",
-    "neden"
-   ],
-   "durum": "tekrar",
-   "oncelikli": true,
-   "tekrar_of": "73ba0f0e49fe"
-  },
   "900dd5900cc1": {
    "id": "900dd5900cc1",
    "kaynak": "Hürriyet",
@@ -23423,7 +23359,8 @@
    "durum": "yeni",
    "oncelikli": false,
    "diger_kaynaklar": [
-    "Hürriyet"
+    "Hürriyet",
+    "TRT Haber"
    ]
   },
   "f1d7f4fb2c77": {
@@ -26785,7 +26722,10 @@
     "yapti"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "556d7969bf58": {
    "id": "556d7969bf58",
@@ -27082,9 +27022,146 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "22cc70e14765": {
+   "id": "22cc70e14765",
+   "kaynak": "TRT Haber",
+   "baslik": "İran: Gıda ve ilaç yaptırımlardan muaftır ancak ABD bu muafiyete hiç dikkat etmedi",
+   "ozet": "İran Dışişleri Bakan Yardımcısı Kazım Garibabadi, uluslararası hukuk ve teamül gereği, gıda ve ilaç dahil olmak üzere insani yardımların yaptırımlardan muaf olduğunu ancak ABDnin buna dikkat etmediğini belirtti.",
+   "link": "https://www.trthaber.com/haber/dunya/iran-gida-ve-ilac-yaptirimlardan-muaftir-ancak-abd-bu-muafiyete-hic-dikkat-etmedi-966664.html",
+   "zaman": "2026-12-15T17:11:00+03:00",
+   "kelimeler": [
+    "abd",
+    "ancak",
+    "dikka",
+    "etmed",
+    "gida",
+    "hic",
+    "ilac",
+    "iran",
+    "muafi",
+    "muaft",
+    "yapti"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "3aabf6f16eaa"
+  },
+  "e094286f9c05": {
+   "id": "e094286f9c05",
+   "kaynak": "TRT Haber",
+   "baslik": "Cumhurbaşkanı Erdoğan'dan Dünya Türk Dili Ailesi Günü mesajı",
+   "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, Türk dünyasının 15 Aralık Dünya Türk Dili Ailesi Günü'nü canıgönülden tebrik ettiğini belirtti.",
+   "link": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogandan-dunya-turk-dili-ailesi-gunu-mesaji-966665.html",
+   "zaman": "2026-12-15T17:15:00+03:00",
+   "kelimeler": [
+    "ailes",
+    "cumhu",
+    "dan",
+    "dili",
+    "dunya",
+    "erdog",
+    "gunu",
+    "mesaj",
+    "turk"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "1a06d8ce0e6a"
+  },
+  "27cb9789f934": {
+   "id": "27cb9789f934",
+   "kaynak": "AA",
+   "baslik": "CBS: Çin ordusu, Nvidia çiplerini 304 proje için temin etmeye çabaladı",
+   "ozet": "ABD basınına yansıyan Çin yönetimi satın alma kayıtları, Çin ordusunun 2023'ten beri, \"Çin'e satışı yasak olan\" Nvidia çiplerini 304 proje için temin etmeye çabaladığını ortaya çıkardı.",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/cbs-cin-ordusu-nvidia-ciplerini-304-proje-icin-temin-etmeye-cabaladi/4160001",
+   "zaman": "2026-12-15T17:18:03+03:00",
+   "kelimeler": [
+    "304",
+    "cabal",
+    "cbs",
+    "cin",
+    "ciple",
+    "etmey",
+    "nvidi",
+    "ordus",
+    "proje",
+    "temin"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "76252f73c15a": {
+   "id": "76252f73c15a",
+   "kaynak": "AA",
+   "baslik": "Gazze'deki hükümet: Eisenkot'un göreve gelmesinden bu yana Gazze'deki saldırılar daha da yoğunlaştı",
+   "ozet": "Gazze Medya Ofis Müdürü İsmail es-Sevabite, Gadi Eisenkot başkanlığındaki yeni İsrail hükümetinin göreve başlamasıyla saldırıların yoğunlaştığını ve ilk 100 saatte 33 Filistinlinin hayatını kaybettiğini açıkladı.",
+   "link": "https://www.aa.com.tr/tr/dunya/gazzedeki-hukumet-eisenkotun-goreve-gelmesinden-bu-yana-gazzedeki-saldirilar-daha-da-yogunlasti/4160004",
+   "zaman": "2026-12-15T17:21:59+03:00",
+   "kelimeler": [
+    "deki",
+    "eisen",
+    "gazze",
+    "gelme",
+    "gorev",
+    "hukum",
+    "saldi",
+    "un",
+    "yana",
+    "yogun"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "1b8a19d7f03d": {
+   "id": "1b8a19d7f03d",
+   "kaynak": "Hürriyet",
+   "baslik": "Yerli yapay zeka BİLGE medya takibinde! Gazeteciler için yeni model geliyor",
+   "ozet": "Türkiye'nin yerli büyük dil modeli BİLGE, Cumhurbaşkanlığı İletişim Başkanlığının Uluslararası Medya İzleme Sistemi'ne entegre edildi.",
+   "link": "https://www.hurriyet.com.tr/gundem/yerli-yapay-zeka-bilge-medya-takibinde-gazeteciler-icin-yeni-model-geliyor-43415344",
+   "zaman": "2026-12-15T17:22:24+03:00",
+   "kelimeler": [
+    "bilge",
+    "gazet",
+    "geliy",
+    "medya",
+    "model",
+    "takib",
+    "yapay",
+    "yeni",
+    "yerli",
+    "zeka"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "cb389ffbd4c6": {
+   "id": "cb389ffbd4c6",
+   "kaynak": "AA",
+   "baslik": "AB ülkeleri, Tesla'nın yarı otonom sürüş destek sisteminin onaylanmasının önünü açtı",
+   "ozet": "Avrupa Birliği (AB), ABD'li elektrikli otomobil üreticisi Tesla'nın yarı otonom sürüş destek sisteminin tüm üye ülkelerde onaylanmasının önünü açtı.",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/ab-ulkeleri-teslanin-yari-otonom-surus-destek-sisteminin-onaylanmasinin-onunu-acti/4160012",
+   "zaman": "2026-12-15T17:27:12+03:00",
+   "kelimeler": [
+    "ab",
+    "acti",
+    "deste",
+    "nin",
+    "onayl",
+    "onunu",
+    "otono",
+    "siste",
+    "surus",
+    "tesla",
+    "ulkel",
+    "yari"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "15.12 17:31:34  4 yeni haber",
   "15.12 17:18:22  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): AA · Sergen Yalçın: Avrupa ve dünya şampiyonalarının bizim için iyi sonuçla",
   "15.12 17:16:09  4 yeni haber",
   "15.12 17:01:53  9 yeni haber",
@@ -27283,8 +27360,7 @@
   "13.12 18:31:19  2 yeni haber",
   "13.12 18:16:07  3 yeni haber",
   "13.12 18:01:26  4 yeni haber",
-  "13.12 17:46:18  2 yeni haber",
-  "13.12 17:31:13  1 yeni haber"
+  "13.12 17:46:18  2 yeni haber"
  ],
  "otomatik": false
 }
