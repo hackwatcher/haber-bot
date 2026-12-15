@@ -1,81 +1,5 @@
 {
  "haberler": {
-  "72829e5e4335": {
-   "id": "72829e5e4335",
-   "kaynak": "AA",
-   "baslik": "Irak, Türkiye ile olan 600 megavat kapasiteli elektrik bağlantı hattının devreye alındığını açıkladı",
-   "ozet": "Irak, Türkiye ile olan 400 kilovolt (kV) gerilim ve 600 megavat kapasiteli elektrik iletim hattının devreye alındığını duyurdu.",
-   "link": "https://www.aa.com.tr/tr/dunya/irak-turkiye-ile-olan-600-megavat-kapasiteli-elektrik-baglanti-hattinin-devreye-alindigini-acikladi/4157003",
-   "zaman": "2026-12-12T20:05:44+03:00",
-   "kelimeler": [
-    "600",
-    "alind",
-    "bagla",
-    "devre",
-    "elekt",
-    "hatti",
-    "irak",
-    "kapas",
-    "megav",
-    "turki"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "TRT Haber"
-   ]
-  },
-  "4a38a8feb0c1": {
-   "id": "4a38a8feb0c1",
-   "kaynak": "AA",
-   "baslik": "Mısır'da 3 bin 500 yıldan daha eski firavun dönemi mezarı keşfedildi",
-   "ozet": "Mısır'da 3 bin 500 yıldan daha eski nadir bir arkeolojik koleksiyonu barındıran firavun dönemine ait mezarın keşfedildiği bildirildi.",
-   "link": "https://www.aa.com.tr/tr/kultur/misirda-3-bin-500-yildan-daha-eski-firavun-donemi-mezari-kesfedildi/4157005",
-   "zaman": "2026-12-12T20:07:01+03:00",
-   "kelimeler": [
-    "500",
-    "bin",
-    "donem",
-    "eski",
-    "firav",
-    "kesfe",
-    "mezar",
-    "misir",
-    "yilda"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "TRT Haber"
-   ]
-  },
-  "b2f45321f8d1": {
-   "id": "b2f45321f8d1",
-   "kaynak": "Hürriyet",
-   "baslik": "İçişleri Bakanı Çiftçi'den görevine iade edilen belediye başkanlarına ilişkin açıklama: Yeni iadeler olabilir",
-   "ozet": "İçişleri Bakanı Mustafa Çiftçi, görevine iade edilen belediye başkanlarına ilişkin, \"Geriye 8 tane DEM'li belediye ve 3 tane de CHP'li belediye var. Muhtemel ki önümüzdeki günlerde sürecin ilerlemesine bağlı olarak yeni iadeler olabilir.\" dedi.",
-   "link": "https://www.hurriyet.com.tr/gundem/icisleri-bakani-ciftciden-gorevine-iade-edilen-belediye-baskanlarina-iliskin-aciklama-yeni-iadeler-olabilir-43411975",
-   "zaman": "2026-12-12T20:13:00+03:00",
-   "kelimeler": [
-    "acikl",
-    "bakan",
-    "baska",
-    "beled",
-    "ciftc",
-    "den",
-    "edile",
-    "gorev",
-    "iade",
-    "iadel",
-    "icisl",
-    "ilisk",
-    "olabi",
-    "yeni"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "21f68ccb71e3"
-  },
   "16d79a00a5d2": {
    "id": "16d79a00a5d2",
    "kaynak": "TRT Haber",
@@ -14209,7 +14133,10 @@
     "zirve"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "AA"
+   ]
   },
   "3b62c34af36b": {
    "id": "3b62c34af36b",
@@ -25359,7 +25286,8 @@
    "oncelikli": false,
    "diger_kaynaklar": [
     "AA",
-    "Hürriyet"
+    "Hürriyet",
+    "NTV"
    ]
   },
   "71d89b1aa482": {
@@ -26934,7 +26862,10 @@
     "yili"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "AA"
+   ]
   },
   "9db4f56360e5": {
    "id": "9db4f56360e5",
@@ -27212,9 +27143,205 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "943901785ddf": {
+   "id": "943901785ddf",
+   "kaynak": "AA",
+   "baslik": "CANLI - Cumhurbaşkanı Erdoğan konuşuyor",
+   "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, G20 Liderler Zirvesi kapsamında \"Enerji Bolluğu Oturumu”nda konuşuyor.",
+   "link": "https://www.aa.com.tr/tr/gundem/canli-cumhurbaskani-erdogan-konusuyor/4160190",
+   "zaman": "2026-12-15T18:55:17+03:00",
+   "kelimeler": [
+    "cumhu",
+    "erdog",
+    "konus"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "ddb10eb3a899"
+  },
+  "589a1a1c2112": {
+   "id": "589a1a1c2112",
+   "kaynak": "TRT Haber",
+   "baslik": "İsrailli ev sahibi 91 yaşındaki Yunan kadını kapı önüne koydu",
+   "ozet": "Yunanistanın başkenti Atinada yaşanan bir dairenin tahliyesi büyük tepki çekti. İsrailli bir iş insanı, satın aldığı dairede yaşayan 91 yaşındaki yaşlı kadını kapının önüne koydu. 48 yıldır yaşadığı evinden sokağa atılan kadın, yaşlı bakım merkezine yerleştirildi.",
+   "link": "https://www.trthaber.com/haber/dunya/israilli-ev-sahibi-91-yasindaki-yunan-kadini-kapi-onune-koydu-966675.html",
+   "zaman": "2026-12-15T19:54:00+03:00",
+   "kelimeler": [
+    "91",
+    "ev",
+    "israi",
+    "kadin",
+    "kapi",
+    "koydu",
+    "onune",
+    "sahib",
+    "yasin",
+    "yunan"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "8255a8d81a7c": {
+   "id": "8255a8d81a7c",
+   "kaynak": "AA",
+   "baslik": "TÜBİTAK uluslararası lider ve genç araştırmacılar programlarının 2026 yılı çağrıları açıldı",
+   "ozet": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, TÜBİTAK tarafından yürütülen Uluslararası Lider Araştırmacılar Programı ve Uluslararası Genç Araştırmacılar Programı'nın 2026 yılı çağrılarının başvuruya açıldığını duyurdu.",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/tubitak-uluslararasi-lider-ve-genc-arastirmacilar-programlarinin-2026-yili-cagrilari-acildi/4160271",
+   "zaman": "2026-12-15T20:01:51+03:00",
+   "kelimeler": [
+    "2026",
+    "acild",
+    "arast",
+    "cagri",
+    "genc",
+    "lider",
+    "progr",
+    "tubit",
+    "ulusl",
+    "yili"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "fd448a82314b"
+  },
+  "5773b5abe410": {
+   "id": "5773b5abe410",
+   "kaynak": "Hürriyet",
+   "baslik": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır: Bugüne dek 336 bilim insanına destek sunduk",
+   "ozet": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, TÜBİTAK tarafından yürütülen Uluslararası Lider Araştırmacılar Programı ve Uluslararası Genç Araştırmacılar Programı'nın 2026 yılı çağrılarının başvuruya açıldığını duyurdu.",
+   "link": "https://www.hurriyet.com.tr/gundem/sanayi-ve-teknoloji-bakani-mehmet-fatih-kacir-bugune-dek-336-bilim-insanina-destek-sunduk-43415439",
+   "zaman": "2026-12-15T20:02:00+03:00",
+   "kelimeler": [
+    "336",
+    "bakan",
+    "bilim",
+    "bugun",
+    "dek",
+    "deste",
+    "fatih",
+    "insan",
+    "kacir",
+    "mehme",
+    "sanay",
+    "sundu",
+    "tekno"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "f2a02b982698": {
+   "id": "f2a02b982698",
+   "kaynak": "AA",
+   "baslik": "Gazze'deki Sağlık Bakanlığı: Yakıt krizi kritik bir aşamaya ulaştı, hastaların hayatı tehdit altında",
+   "ozet": "Gazze Şeridi'ndeki Filistin Sağlık Bakanlığı, yakıt krizinin hayati tehlike boyutuna ulaşması ve hastanelerdeki yakıt stoklarının iki günden kısa sürede tamamen tükenecek olması nedeniyle uluslararası topluma acil müdahale çağrısında bulundu.",
+   "link": "https://www.aa.com.tr/tr/dunya/gazzedeki-saglik-bakanligi-yakit-krizi-kritik-bir-asamaya-ulasti-hastalarin-hayati-tehdit-altinda/4160277",
+   "zaman": "2026-12-15T20:03:24+03:00",
+   "kelimeler": [
+    "altin",
+    "asama",
+    "bakan",
+    "deki",
+    "gazze",
+    "hasta",
+    "hayat",
+    "kriti",
+    "krizi",
+    "sagli",
+    "tehdi",
+    "ulast",
+    "yakit"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "31d81d943364": {
+   "id": "31d81d943364",
+   "kaynak": "Hürriyet",
+   "baslik": "Adalet Bakanı Gürlek: Terörsüz Türkiye sürecinde kararlılıkla ilerliyoruz",
+   "ozet": "TBMM'de konuşan Adalet Bakanı Akın Gürlek \"Milli birliğimizi ve kardeşliğimizi pekiştirmek, milletimizin huzur ve güvenliğini kalıcı kılmak için Terörsüz Türkiye sürecinde kararlılıkla ilerliyoruz.\" dedi.",
+   "link": "https://www.hurriyet.com.tr/gundem/adalet-bakani-gurlek-terorsuz-turkiye-surecinde-kararlilikla-ilerliyoruz-43415438",
+   "zaman": "2026-12-15T20:04:04+03:00",
+   "kelimeler": [
+    "adale",
+    "bakan",
+    "gurle",
+    "ilerl",
+    "karar",
+    "surec",
+    "teror",
+    "turki"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "d90f69f0a79c": {
+   "id": "d90f69f0a79c",
+   "kaynak": "NTV",
+   "baslik": "Türkiye ile Mısır arasında \"Savunma İş Birliği Yol Haritası\" imzalandı",
+   "ozet": "Milli Savunma Bakanı Yaşar Güler ile Mısır Savunma ve Askeri Üretim Bakanı Korgeneral Ashraf Salem Zaher, \"Savunma İş Birliği Yol Haritası\"nı imzaladı.",
+   "link": "https://www.ntv.com.tr/turkiye/turkiye-ile-misir-arasinda-savunma-is-birligi-yol-haritasi-imzalandi-1755693",
+   "zaman": "2026-12-15T20:05:08+03:00",
+   "kelimeler": [
+    "arasi",
+    "birli",
+    "harit",
+    "imzal",
+    "is",
+    "misir",
+    "savun",
+    "turki",
+    "yol"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "b1327c4c40b7"
+  },
+  "03771ece6043": {
+   "id": "03771ece6043",
+   "kaynak": "AA",
+   "baslik": "Ticaret Bakanlığından lisanslı depoculuk faaliyetlerinde tespit edilen ürün eksikliğine ilişkin açıklama",
+   "ozet": "Ticaret Bakanlığı, lisanslı depoculuk faaliyeti yürüten bir şirkete ait iki şubede tespit edilen ürün eksikliğine ilişkin idari işlemlerin derhal uygulandığını ve sorumlular hakkında suç duyurusunda bulunulduğunu belirtti.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/ticaret-bakanligindan-lisansli-depoculuk-faaliyetlerinde-tespit-edilen-urun-eksikligine-iliskin-aciklama/4160280",
+   "zaman": "2026-12-15T20:06:38+03:00",
+   "kelimeler": [
+    "acikl",
+    "bakan",
+    "depoc",
+    "edile",
+    "eksik",
+    "faali",
+    "ilisk",
+    "lisan",
+    "tespi",
+    "ticar",
+    "urun"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "f7c773b6ff5f": {
+   "id": "f7c773b6ff5f",
+   "kaynak": "BBC Türkçe",
+   "baslik": "Rojin Kabaiş iddianamesi: Dokuz yurt çalışanına suçlama",
+   "ozet": "Van Cumhuriyet Başsavcılığı, Van Yüzüncü Yıl Üniversitesi öğrencisi Rojin Kabaiş'in ölümüyle ilgili iddianameyi tamamladı. Dokuz yurt görevlisi ve güvenlik görevlisinin \"görevi kötüye kullanmak\" suçundan üç aydan bir yıla kadar hapisle cezalandırılmalarını talep etti.",
+   "link": "https://www.bbc.com/turkce/articles/cvp86g5d64dyo",
+   "zaman": "2026-12-15T20:11:52+03:00",
+   "kelimeler": [
+    "calis",
+    "dokuz",
+    "iddia",
+    "kabai",
+    "rojin",
+    "sucla",
+    "yurt"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "15.12 20:16:09  6 yeni haber",
   "15.12 20:01:42  2 yeni haber",
   "15.12 19:48:43  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): AA · Beşiktaş Kulübü Başkanı Serdal Adalı: İnşallah mayıs ayını göreceğiz",
   "15.12 19:46:35  3 yeni haber",
@@ -27413,8 +27540,7 @@
   "13.12 21:46:10  5 yeni haber",
   "13.12 21:31:09  5 yeni haber",
   "13.12 21:16:01  5 yeni haber",
-  "13.12 21:01:21  2 yeni haber",
-  "13.12 20:45:56  2 yeni haber"
+  "13.12 21:01:21  2 yeni haber"
  ],
  "otomatik": false
 }
