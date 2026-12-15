@@ -1,65 +1,5 @@
 {
  "haberler": {
-  "df99d3282d31": {
-   "id": "df99d3282d31",
-   "kaynak": "TRT Haber",
-   "baslik": "İletişim Başkanı Duran: Türkiye krizler karşısında diyalog ve müzakereyi önceliyor",
-   "ozet": "İletişim Başkanı Duran, \"Cumhurbaşkanımızın liderliğinde Türkiye, krizler karşısında diyalog ve müzakereyi önceleyen, barışın tesisi için diplomatik imkanları seferber eden bir yaklaşım ortaya koymaktadır.\" dedi.",
-   "link": "https://www.trthaber.com/haber/gundem/iletisim-baskani-duran-turkiye-krizler-karsisinda-diyalog-ve-muzakereyi-onceliyor-966366.html",
-   "zaman": "2026-12-12T19:04:00+03:00",
-   "kelimeler": [
-    "baska",
-    "diyal",
-    "duran",
-    "ileti",
-    "karsi",
-    "krizl",
-    "muzak",
-    "oncel",
-    "turki"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "ee3e0e1b2cee": {
-   "id": "ee3e0e1b2cee",
-   "kaynak": "BBC Türkçe",
-   "baslik": "Katil kadın, kızının kimliğine büründü, hapisten kaçtı ve ortadan kayboldu",
-   "ozet": "Jessica Lancini, who was serving 30 years for the murder, has been on the run since Sunday.",
-   "link": "https://www.bbc.com/turkce/articles/cmdx17r4xexno",
-   "zaman": "2026-12-12T19:04:42+03:00",
-   "kelimeler": [
-    "burun",
-    "hapis",
-    "kacti",
-    "kadin",
-    "katil",
-    "kaybo",
-    "kimli",
-    "kizin",
-    "ortad"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "3241cb0fc75e": {
-   "id": "3241cb0fc75e",
-   "kaynak": "AA",
-   "baslik": "İstanbul'da sağanak hayatı olumsuz etkiledi",
-   "ozet": "İstanbul'da sağanak bazı ilçelerde hayatı olumsuz etkiledi.",
-   "link": "https://www.aa.com.tr/tr/gundem/istanbulda-saganak-hayati-olumsuz-etkiledi/4156957",
-   "zaman": "2026-12-12T19:12:15+03:00",
-   "kelimeler": [
-    "etkil",
-    "hayat",
-    "istan",
-    "olums",
-    "sagan"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": []
-  },
   "a0ab71e15952": {
    "id": "a0ab71e15952",
    "kaynak": "XHABER",
@@ -14385,7 +14325,10 @@
     "prote"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "AA"
+   ]
   },
   "730229985332": {
    "id": "730229985332",
@@ -27343,9 +27286,78 @@
    ],
    "durum": "engelli",
    "oncelikli": true
+  },
+  "5e4d0619280e": {
+   "id": "5e4d0619280e",
+   "kaynak": "AA",
+   "baslik": "Lübnan'da Hizbullah destekçileri gösterilerin 15. gününde Adalet Sarayı önünde hükümeti protesto etti",
+   "ozet": "Lübnan'da hükümetin Dahr el-Baydar'da ele geçirilen Hizbullah'a ait patlayıcı dosyasını Adalet Konseyine sevk etmesini protesto eden Hizbullah destekçileri, eylemlerin 15. gününde Beyrut'taki Adalet Sarayı önünde eylem yaptı.",
+   "link": "https://www.aa.com.tr/tr/dunya/lubnanda-hizbullah-destekcileri-gosterilerin-15-gununde-adalet-sarayi-onunde-hukumeti-protesto-etti/4160078",
+   "zaman": "2026-12-15T18:10:27+03:00",
+   "kelimeler": [
+    "15",
+    "adale",
+    "deste",
+    "etti",
+    "goste",
+    "gunun",
+    "hizbu",
+    "hukum",
+    "lubna",
+    "onund",
+    "prote",
+    "saray"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "5a96a8125c1f"
+  },
+  "30fa36b42cb2": {
+   "id": "30fa36b42cb2",
+   "kaynak": "AA",
+   "baslik": "Kosova'da eşcinsel evliliğin tanınmasına imkan sağlayacak tasarıya eleştiriler sürüyor",
+   "ozet": "Kosova'da eşcinsel evliliğin tanınmasına imkân sağlayacak Medeni Kanun Tasarısı, geleneksel Arnavut aile yapısına, toplumsal değerlere ve ülkenin geleceğine olası etkileri nedeniyle eleştiriliyor.",
+   "link": "https://www.aa.com.tr/tr/dunya/kosovada-escinsel-evliligin-taninmasina-imkan-saglayacak-tasariya-elestiriler-suruyor/4160205",
+   "zaman": "2026-12-15T19:02:45+03:00",
+   "kelimeler": [
+    "elest",
+    "escin",
+    "evlil",
+    "imkan",
+    "kosov",
+    "sagla",
+    "suruy",
+    "tanin",
+    "tasar"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "e1b19efc0344": {
+   "id": "e1b19efc0344",
+   "kaynak": "XHABER",
+   "baslik": "#SONDAKİKA | Fenerbahçe'nin stadyumunda büyü bulundu.",
+   "ozet": "",
+   "link": "https://t.me/sahinozkan000/31293",
+   "zaman": "2026-12-15T19:15:24+03:00",
+   "tg_kanal": "sahinozkan000",
+   "tg_metin": "#SONDAKİKA | Fenerbahçe'nin stadyumunda büyü bulundu.",
+   "tg_foto_url": "https://cdn4.telesco.pe/file/u8SwjShlXF31fjAno0yuRs-vT2NH8X9PcRr7K0IqJLBr3Y1HCfDYWRERTHJ35Sny4JMW5p-N9gJbtAVC6vb83BOLnXVZ3HGHEgFj7jYT8gWeyQqk_kMYFvP8RjAggg-VtYEl4IUOGFIPrbLRsvStG08oFSMucnbeN0qT_1cORkdH8cD01b7ubfygFXerBvzF71apo1oL6dKarQKgLp5z3aiR9xD_0jP7KjvDi8WXUrMOq_Q7EThH531lp8XF14mSdCcLkWV2_MwRedKKHr0_i12JjRfFsR3sHt2KsyARYY3xUcD98td_emgF6YlnxFFyU-3tEX4peHR9cxvefsC7rQ.jpg",
+   "tg_video_url": "",
+   "kelimeler": [
+    "bulun",
+    "buyu",
+    "fener",
+    "nin",
+    "sonda",
+    "stady"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "15.12 19:16:19  2 yeni haber",
   "15.12 19:01:28  4 yeni haber",
   "15.12 18:46:04  3 yeni haber",
   "15.12 18:31:36  3 yeni haber",
@@ -27544,8 +27556,7 @@
   "13.12 20:31:19  1 yeni haber",
   "13.12 20:16:10  4 yeni haber",
   "13.12 19:48:31  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): AA · Aston Martin'de İsrail bağlantılı İHA üreticisiyle sponsorluk anlaşmas",
-  "13.12 19:46:34  2 yeni haber",
-  "13.12 19:31:37  3 yeni haber"
+  "13.12 19:46:34  2 yeni haber"
  ],
  "otomatik": false
 }
