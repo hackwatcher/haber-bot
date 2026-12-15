@@ -1,50 +1,5 @@
 {
  "haberler": {
-  "bc202af16141": {
-   "id": "bc202af16141",
-   "kaynak": "AA",
-   "baslik": "İran, ABD’nin BAE üzerinden ilaç yardımı teklif ettiğine dair iddiayı yalanladı",
-   "ozet": "İran Dışişleri Bakanlığı Sözcüsü İsmail Bekayi, ABD’nin \"savaşı sona erdirecek daha geniş bir anlaşma için müzakereleri başlatabilmek amacıyla\" İran'a ilaç yardımı teklif ettiği ve Tahran yönetiminin bu teklifi reddettiği yönündeki iddiayı yalanladı.",
-   "link": "https://www.aa.com.tr/tr/dunya/iran-abd-nin-bae-uzerinden-ilac-yardimi-teklif-ettigine-dair-iddiayi-yalanladi/4156465",
-   "zaman": "2026-12-12T09:20:16+03:00",
-   "kelimeler": [
-    "abd",
-    "bae",
-    "dair",
-    "ettig",
-    "iddia",
-    "ilac",
-    "iran",
-    "nin",
-    "tekli",
-    "uzeri",
-    "yalan",
-    "yardi"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "ae9b81a70167": {
-   "id": "ae9b81a70167",
-   "kaynak": "TRT Haber",
-   "baslik": "TİGEM 1120 ton mahsul buğday satacak",
-   "ozet": "Tarım İşletmeleri Genel Müdürlüğü TİGEM Gökhöyük Tarım İşletmesi Müdürlüğü, 1120 ton mahsul buğdayın satışını gerçekleştirecek.",
-   "link": "https://www.trthaber.com/haber/ekonomi/tigem-1120-ton-mahsul-bugday-satacak-966307.html",
-   "zaman": "2026-12-12T09:30:00+03:00",
-   "kelimeler": [
-    "1120",
-    "bugda",
-    "mahsu",
-    "satac",
-    "tigem",
-    "ton"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "AA"
-   ]
-  },
   "d779e0f52f57": {
    "id": "d779e0f52f57",
    "kaynak": "Hürriyet",
@@ -24324,12 +24279,21 @@
     "yaral",
     "yolcu"
    ],
-   "durum": "yeni",
+   "durum": "paylasildi",
    "oncelikli": true,
    "diger_kaynaklar": [
     "Hürriyet",
     "AA"
-   ]
+   ],
+   "paylasildi": "2026-12-15T09:34:00.592966+03:00",
+   "ig_id": "18035935268684264",
+   "reels_id": "18080558246780008",
+   "story_id": null,
+   "yorum_id": null,
+   "fb_id": null,
+   "fb_reels_id": "1129940606547236",
+   "slayt": 5,
+   "kanca": "İRAN PLAKALI OTOBÜS"
   },
   "a0b50ff626d6": {
    "id": "a0b50ff626d6",
@@ -24570,7 +24534,10 @@
    ],
    "durum": "yeni",
    "oncelikli": false,
-   "diger_kaynaklar": []
+   "diger_kaynaklar": [
+    "TRT Haber",
+    "AA"
+   ]
   },
   "f259e9f6d107": {
    "id": "f259e9f6d107",
@@ -24709,7 +24676,10 @@
     "seria"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "745eaf52d590": {
    "id": "745eaf52d590",
@@ -24865,9 +24835,278 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "c81493f7aaf5": {
+   "id": "c81493f7aaf5",
+   "kaynak": "TRT Haber",
+   "baslik": "Ağrı'da yolcu otobüsü devrildi: 27 yaralı",
+   "ozet": "Ağrı'nın Doğubayazıt ilçesinde yolcu otobüsü devrildi. Yaşanan kazada 1'i ağır 27 kişi yaralandı.",
+   "link": "https://www.trthaber.com/haber/turkiye/agrida-yolcu-otobusu-devrildi-27-yarali-966572.html",
+   "zaman": "2026-12-15T08:17:00+03:00",
+   "kelimeler": [
+    "27",
+    "agri",
+    "devri",
+    "otobu",
+    "yaral",
+    "yolcu"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "704dafa1fbba"
+  },
+  "4961f26d4f9b": {
+   "id": "4961f26d4f9b",
+   "kaynak": "TRT Haber",
+   "baslik": "6 operasyonda 1 ton 915 kilo uyuşturucu ele geçirildi",
+   "ozet": "Ticaret Bakanlığı Gümrükler Muhafaza ekipleri tarafından; Mersin Limanı, EdirneKapıkule ve EdirneHamzabeyli Gümrük Kapılarında gerçekleştirilen 6 ayrı operasyonda toplam 1 ton 915 kilogram uyuşturucu madde ele geçirildi.",
+   "link": "https://www.trthaber.com/haber/turkiye/6-operasyonda-1-ton-915-kilo-uyusturucu-ele-gecirildi-966576.html",
+   "zaman": "2026-12-15T08:44:00+03:00",
+   "kelimeler": [
+    "915",
+    "ele",
+    "gecir",
+    "kilo",
+    "opera",
+    "ton",
+    "uyust"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "f183dd075688"
+  },
+  "bc5bb01575dd": {
+   "id": "bc5bb01575dd",
+   "kaynak": "TRT Haber",
+   "baslik": "İşgalci İsrail ordusu Batı Şeria'da evine baskın düzenlediği Al Jazeera muhabirini gözaltına aldı",
+   "ozet": "İsrail ordusu, işgal altındaki Batı Şeria'da evine baskın düzenlediği Al Jazeera televizyonu muhabiri Leys Jaar'ı gözaltına aldı.",
+   "link": "https://www.trthaber.com/haber/dunya/isgalci-israil-ordusu-bati-seriada-evine-baskin-duzenledigi-al-jazeera-muhabirini-gozaltina-aldi-966578.html",
+   "zaman": "2026-12-15T09:09:00+03:00",
+   "kelimeler": [
+    "al",
+    "aldi",
+    "baski",
+    "bati",
+    "duzen",
+    "evine",
+    "gozal",
+    "isgal",
+    "israi",
+    "jazee",
+    "muhab",
+    "ordus",
+    "seria"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "a24882c63d09"
+  },
+  "3348ccf88152": {
+   "id": "3348ccf88152",
+   "kaynak": "AA",
+   "baslik": "Hal uyuşmazlıklarında hakem heyetine başvurunun parasal sınırı yeniden belirlendi",
+   "ozet": "Üreticiler ile sebze, meyve ticareti yapanlar arasında çıkacak uyuşmazlıklarda, hal hakem heyetinin vereceği kararların asliye ticaret mahkemesinde delil olarak ileri sürülebilmesine ilişkin parasal sınır 1 milyon 422 bin 886,56 lira oldu.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/hal-uyusmazliklarinda-hakem-heyetine-basvurunun-parasal-siniri-yeniden-belirlendi/4159282",
+   "zaman": "2026-12-15T09:09:02+03:00",
+   "kelimeler": [
+    "basvu",
+    "belir",
+    "hakem",
+    "hal",
+    "heyet",
+    "paras",
+    "sinir",
+    "uyusm",
+    "yenid"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "cc731c3c36ff": {
+   "id": "cc731c3c36ff",
+   "kaynak": "TRT Haber",
+   "baslik": "Yeni nesil silahlı suç örgütlerine operasyon: 17 gözaltı",
+   "ozet": "İstanbul merkezli 7 ilde yeni nesil silahlı suç örgütlerine yönelik düzenlenen operasyonda 6'sı adli süreçteki çocuk olmak üzere toplam 17 şüpheli gözaltına alındı.",
+   "link": "https://www.trthaber.com/haber/turkiye/yeni-nesil-silahli-suc-orgutlerine-operasyon-17-gozalti-966580.html",
+   "zaman": "2026-12-15T09:15:00+03:00",
+   "kelimeler": [
+    "17",
+    "gozal",
+    "nesil",
+    "opera",
+    "orgut",
+    "silah",
+    "suc",
+    "yeni"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "a811824a167e"
+  },
+  "275f6c13ac44": {
+   "id": "275f6c13ac44",
+   "kaynak": "TRT Haber",
+   "baslik": "Ağrı'da yolcu otobüsü devrildi: 1'i ağır 27 kişi yaralandı",
+   "ozet": "Ağrı'nın Doğubayazıt ilçesinde yolcu otobüsünün devrilmesi sonucu 1'i ağır 27 kişi yaralandı.",
+   "link": "https://www.trthaber.com/haber/guncel/agrida-yolcu-otobusu-devrildi-1i-agir-27-kisi-yaralandi-966579.html",
+   "zaman": "2026-12-15T09:15:00+03:00",
+   "kelimeler": [
+    "27",
+    "agir",
+    "agri",
+    "devri",
+    "kisi",
+    "otobu",
+    "yaral",
+    "yolcu"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "704dafa1fbba"
+  },
+  "cf9a3318c366": {
+   "id": "cf9a3318c366",
+   "kaynak": "TRT Haber",
+   "baslik": "Kuzey Kore, nükleer politikalarını güncellemeleri gerektiğini açıkladı",
+   "ozet": "Kuzey Kore, ABD, Güney Kore ve Japonyadan gelen artan tehditleri gerekçe göstererek, ülkenin nükleer politikasının güncellenmesi gerektiğini bildirdi.",
+   "link": "https://www.trthaber.com/haber/dunya/kuzey-kore-nukleer-politikalarini-guncellemeleri-gerektigini-acikladi-966581.html",
+   "zaman": "2026-12-15T09:16:00+03:00",
+   "kelimeler": [
+    "gerek",
+    "gunce",
+    "kore",
+    "kuzey",
+    "nukle",
+    "polit"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "7f86903d20fa": {
+   "id": "7f86903d20fa",
+   "kaynak": "AA",
+   "baslik": "İstanbul merkezli 7 ilde silahlı suç örgütlerine yönelik operasyonda 17 zanlı yakalandı",
+   "ozet": "İstanbul merkezli 7 ilde yeni nesil silahlı suç örgütlerine yönelik düzenlenen operasyonda 6'sı adli süreçteki çocuk olmak üzere toplam 17 şüpheli gözaltına alındı.",
+   "link": "https://www.aa.com.tr/tr/gundem/istanbul-merkezli-7-ilde-silahli-suc-orgutlerine-yonelik-operasyonda-17-zanli-yakalandi/4159289",
+   "zaman": "2026-12-15T09:16:55+03:00",
+   "kelimeler": [
+    "17",
+    "ilde",
+    "istan",
+    "merke",
+    "opera",
+    "orgut",
+    "silah",
+    "suc",
+    "yakal",
+    "yonel",
+    "zanli"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "a811824a167e"
+  },
+  "df214a5cd394": {
+   "id": "df214a5cd394",
+   "kaynak": "TRT Haber",
+   "baslik": "Asgari ücret maratonunda ikinci toplantı başladı",
+   "ozet": "Asgari Ücret Tespit Komisyonu, 2027 yılında geçerli olacak yeni ücreti belirlemek üzere ikinci toplantısına Çalışma ve Sosyal Güvenlik Bakanlığı'nda başladı.",
+   "link": "https://www.trthaber.com/haber/ekonomi/asgari-ucret-maratonunda-ikinci-toplanti-basladi-966582.html",
+   "zaman": "2026-12-15T09:17:00+03:00",
+   "kelimeler": [
+    "asgar",
+    "basla",
+    "ikinc",
+    "marat",
+    "topla",
+    "ucret"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "468a1e0f8e8f"
+  },
+  "646b4a9c89ae": {
+   "id": "646b4a9c89ae",
+   "kaynak": "NTV",
+   "baslik": "Duvarda petek var, tesisat yok: Yanlış tadilata tazminat davası",
+   "ozet": "İnşaat ve tadilat işlerinde ortaya çıkan tesisat ve gider eksiklikleri tüketicileri mağdur ediyor. Uzmanlar, bu tür hatalarda sorumluluğun müteahhitlere ait olduğunu vurguluyor.",
+   "link": "https://www.ntv.com.tr/turkiye/video-duvarda-petek-var-tesisat-yok-yanlis-tadilata-tazminat-davasi-1755577",
+   "zaman": "2026-12-15T09:18:12+03:00",
+   "kelimeler": [
+    "davas",
+    "duvar",
+    "petek",
+    "tadil",
+    "tazmi",
+    "tesis",
+    "yanli"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "2251dc931586": {
+   "id": "2251dc931586",
+   "kaynak": "AA",
+   "baslik": "Asgari Ücret Tespit Komisyonunun ikinci toplantısı başladı",
+   "ozet": "Asgari Ücret Tespit Komisyonunun, 2027 yılında geçerli olacak asgari ücreti belirleme çalışmaları kapsamındaki ikinci toplantısı başladı.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/asgari-ucret-tespit-komisyonunun-ikinci-toplantisi-basladi/4159291",
+   "zaman": "2026-12-15T09:20:01+03:00",
+   "kelimeler": [
+    "asgar",
+    "basla",
+    "ikinc",
+    "komis",
+    "tespi",
+    "topla",
+    "ucret"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "468a1e0f8e8f"
+  },
+  "30a833051a0e": {
+   "id": "30a833051a0e",
+   "kaynak": "AA",
+   "baslik": "Evde Bakım Yardımı ödemeleri hesaplara yatırılmaya başlandı",
+   "ozet": "Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş, bu ay toplam 7,8 milyar lira Evde Bakım Yardımı'nı hak sahiplerinin hesaplarına yatırmaya başladıklarını bildirdi.",
+   "link": "https://www.aa.com.tr/tr/gundem/evde-bakim-yardimi-odemeleri-hesaplara-yatirilmaya-baslandi/4159293",
+   "zaman": "2026-12-15T09:23:01+03:00",
+   "kelimeler": [
+    "bakim",
+    "basla",
+    "evde",
+    "hesap",
+    "odeme",
+    "yardi",
+    "yatir"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "9d432be0cdfa": {
+   "id": "9d432be0cdfa",
+   "kaynak": "AA",
+   "baslik": "Güney Kore'de ücretsiz \"herkes için yapay zeka\" hizmeti sunulacak",
+   "ozet": "Güney Kore'de halkın ücretsiz şekilde yapay zeka sohbet robotlarını kullanabileceği, devlet destekli \"herkes için yapay zeka\" hizmetinin uygulamaya konulacağı bildirildi.",
+   "link": "https://www.aa.com.tr/tr/dunya/guney-korede-ucretsiz-herkes-icin-yapay-zeka-hizmeti-sunulacak/4159297",
+   "zaman": "2026-12-15T09:28:26+03:00",
+   "kelimeler": [
+    "guney",
+    "herke",
+    "hizme",
+    "kore",
+    "sunul",
+    "ucret",
+    "yapay",
+    "zeka"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "15.12 09:34:00  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): TRT Haber · Ağrı'da yolcu otobüsü devrildi: 26 yaralı",
+  "15.12 09:31:14  5 yeni haber",
   "15.12 09:16:09  7 yeni haber",
   "15.12 09:01:42  3 yeni haber",
   "15.12 08:46:04  3 yeni haber",
@@ -25065,9 +25304,7 @@
   "13.12 09:46:19  3 yeni haber",
   "13.12 09:33:45  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): Hürriyet · ‘Polisiz’ yalanıyla dev vurgun",
   "13.12 09:31:09  2 yeni haber",
-  "13.12 09:15:56  3 yeni haber",
-  "13.12 08:46:03  2 yeni haber",
-  "13.12 08:18:06  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): Hürriyet · Gezi dönüşü feci kaza"
+  "13.12 09:15:56  3 yeni haber"
  ],
  "otomatik": false
 }
