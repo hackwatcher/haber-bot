@@ -1,28 +1,5 @@
 {
  "haberler": {
-  "1e2c0591e49f": {
-   "id": "1e2c0591e49f",
-   "kaynak": "Hürriyet",
-   "baslik": "Hazine ve Maliye ile Dışişleri bakanlıklarının 2027 yılı bütçeleri TBMM'de kabul edildi",
-   "ozet": "TBMM Genel Kurulunda, Hazine ve Maliye Bakanlığı ile Dışişleri Bakanlığının 2027 yılı bütçeleri kabul edildi.",
-   "link": "https://www.hurriyet.com.tr/gundem/hazine-ve-maliye-ile-disisleri-bakanliklarinin-2027-yili-butceleri-tbmmde-kabul-edildi-43412185",
-   "zaman": "2026-12-13T01:21:51+03:00",
-   "kelimeler": [
-    "2027",
-    "bakan",
-    "butce",
-    "disis",
-    "edild",
-    "hazin",
-    "kabul",
-    "maliy",
-    "tbmm",
-    "yili"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "305dbcaf1db9"
-  },
   "6025056127b9": {
    "id": "6025056127b9",
    "kaynak": "AA",
@@ -27163,8 +27140,17 @@
     "tayla",
     "testo"
    ],
-   "durum": "yeni",
-   "oncelikli": false
+   "durum": "paylasildi",
+   "oncelikli": false,
+   "paylasildi": "2026-12-16T01:33:46.940518+03:00",
+   "ig_id": "18148997464590505",
+   "reels_id": "18127232134936995",
+   "story_id": "17868756750692188",
+   "yorum_id": null,
+   "fb_id": null,
+   "fb_reels_id": "2326651498060222",
+   "slayt": 4,
+   "kanca": "OKULDAN ALINMA TEPKİSİ"
   },
   "87e54e09a620": {
    "id": "87e54e09a620",
@@ -28078,9 +28064,53 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "0ab52c53fb26"
+  },
+  "cc7121eaa9e7": {
+   "id": "cc7121eaa9e7",
+   "kaynak": "TRT Haber",
+   "baslik": "İtalya Başbakanı Meloni'den yapay zekanın gelişimine ilişkin uyarı",
+   "ozet": "İtalya Başbakanı Giorgia Meloni, yapay zeka sistemlerinin insanların sınır koyma yeteneğinden çok daha hızlı geliştiğini, G20'nin hükümetler ile yapay zeka geliştiricileri arasında ortak ve doğrulanabilir taahhütler üzerinde çalışmaya başlaması gerektiğini söyledi.",
+   "link": "https://www.trthaber.com/haber/dunya/italya-basbakani-meloniden-yapay-zekanin-gelisimine-iliskin-uyari-966693.html",
+   "zaman": "2026-12-16T01:03:00+03:00",
+   "kelimeler": [
+    "basba",
+    "den",
+    "gelis",
+    "ilisk",
+    "italy",
+    "melon",
+    "uyari",
+    "yapay",
+    "zekan"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "ae06f4ff8f5c": {
+   "id": "ae06f4ff8f5c",
+   "kaynak": "Sözcü",
+   "baslik": "BUDO'nun iki seferi olumsuz hava nedeniyle iptal edildi",
+   "ozet": "",
+   "link": "https://www.sozcu.com.tr/budonun-iki-seferi-olumsuz-hava-nedeniyle-iptal-edildi-p389955",
+   "zaman": "2026-12-16T01:28:23+03:00",
+   "kelimeler": [
+    "budo",
+    "edild",
+    "hava",
+    "iki",
+    "iptal",
+    "neden",
+    "nun",
+    "olums",
+    "sefer"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "16.12 01:33:46  Paylaşıldı (otomatik, 4 slaytlık karusel + Reels + Story + Facebook_reels): XHABER · Testo Taylan:",
+  "16.12 01:31:36  2 yeni haber",
   "16.12 01:02:00  2 yeni haber",
   "16.12 00:46:05  1 yeni haber",
   "16.12 00:33:45  Paylaşıldı (otomatik, 4 slaytlık karusel + Reels + Story + Facebook_reels): XHABER · Cumhurbaşkanı Erdoğan'ın G20 Zirvesi'nde Trump'ın yanında kuruyemiş ye",
@@ -28278,9 +28308,7 @@
   "14.12 05:16:26  Akış okunamadı: AA: HTTPSConnectionPool(host='www.aa.com.tr', port=443): Read timed out. (read timeout=20)",
   "14.12 05:01:31  1 yeni haber",
   "14.12 03:46:17  1 yeni haber",
-  "14.12 03:31:22  1 yeni haber",
-  "14.12 03:16:02  1 yeni haber",
-  "14.12 02:31:15  1 yeni haber"
+  "14.12 03:31:22  1 yeni haber"
  ],
  "otomatik": false
 }
