@@ -1,92 +1,5 @@
 {
  "haberler": {
-  "d9747816b109": {
-   "id": "d9747816b109",
-   "kaynak": "TRT Haber",
-   "baslik": "Cumhurbaşkanı Erdoğan Suudi Arabistan Veliaht Prensi Selman ile görüştü",
-   "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, Suudi Arabistan Veliaht Prensi Muhammed bin Selman ile bir telefon görüşmesi gerçekleştirdi.",
-   "link": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-suudi-arabistan-veliaht-prensi-selman-ile-gorustu-966356.html",
-   "zaman": "2026-12-12T17:04:00+03:00",
-   "kelimeler": [
-    "arabi",
-    "cumhu",
-    "erdog",
-    "gorus",
-    "prens",
-    "selma",
-    "suudi",
-    "velia"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "Hürriyet",
-    "AA"
-   ]
-  },
-  "22976a7fa88f": {
-   "id": "22976a7fa88f",
-   "kaynak": "Hürriyet",
-   "baslik": "Cumhurbaşkanı Erdoğan, Veliaht Prens Muhammed bin Selman ile görüştü",
-   "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, Suudi Arabistan Veliaht Prensi Muhammed bin Selman ile bir telefon görüşmesi gerçekleştirdi.",
-   "link": "https://www.hurriyet.com.tr/gundem/cumhurbaskani-erdogan-veliaht-prens-muhammed-bin-selman-ile-gorustu-43411805",
-   "zaman": "2026-12-12T17:04:00+03:00",
-   "kelimeler": [
-    "bin",
-    "cumhu",
-    "erdog",
-    "gorus",
-    "muham",
-    "prens",
-    "selma",
-    "velia"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "d9747816b109"
-  },
-  "1520b9ffc946": {
-   "id": "1520b9ffc946",
-   "kaynak": "AA",
-   "baslik": "Cumhurbaşkanı Erdoğan, Suudi Arabistan Veliaht Prensi Muhammed bin Selman ile telefonda görüştü",
-   "ozet": "Cumhurbaşkanı Erdoğan, Suudi Arabistan Veliaht Prensi Muhammed bin Selman ile bir telefon görüşmesi gerçekleştirdi. Görüşmede, Türkiye-Suudi Arabistan ikili ilişkileri ile bölgesel ve küresel konular ele alındı.",
-   "link": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-suudi-arabistan-veliaht-prensi-muhammed-bin-selman-ile-telefonda-gorustu/4156845",
-   "zaman": "2026-12-12T17:04:41+03:00",
-   "kelimeler": [
-    "arabi",
-    "bin",
-    "cumhu",
-    "erdog",
-    "gorus",
-    "muham",
-    "prens",
-    "selma",
-    "suudi",
-    "telef",
-    "velia"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "d9747816b109"
-  },
-  "b03e78635d6c": {
-   "id": "b03e78635d6c",
-   "kaynak": "NTV",
-   "baslik": "Cumhurbaşkanı Erdoğan, Prens Selman ile görüştü",
-   "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, Suudi Arabistan Veliaht Prensi Muhammed bin Selman ile bir telefon görüşmesi gerçekleştirdi.",
-   "link": "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-prens-selman-ile-gorustu-1755211",
-   "zaman": "2026-12-12T17:13:34+03:00",
-   "kelimeler": [
-    "cumhu",
-    "erdog",
-    "gorus",
-    "prens",
-    "selma"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "f398b883b8d1"
-  },
   "84b7e7bcdaf1": {
    "id": "84b7e7bcdaf1",
    "kaynak": "AA",
@@ -232,23 +145,6 @@
    "diger_kaynaklar": [
     "Hürriyet"
    ]
-  },
-  "8bd397b4b680": {
-   "id": "8bd397b4b680",
-   "kaynak": "AA",
-   "baslik": "Samsunspor deplasmanda Corendon Alanyaspor'u 2-1 yendi",
-   "ozet": "Trendyol Süper Lig'in 15. haftasında Samsunspor deplasmanda Corendon Alanyaspor'u 2-1 mağlup etti.",
-   "link": "https://www.aa.com.tr/tr/spor/samsunspor-deplasmanda-corendon-alanyasporu-2-1-yendi/4156846",
-   "zaman": "2026-12-12T17:05:08+03:00",
-   "kelimeler": [
-    "alany",
-    "coren",
-    "depla",
-    "samsu",
-    "yendi"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
   },
   "45bd6c5f0209": {
    "id": "45bd6c5f0209",
@@ -18506,7 +18402,10 @@
     "ye"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "86acb4f4d7da": {
    "id": "86acb4f4d7da",
@@ -23523,7 +23422,9 @@
    ],
    "durum": "yeni",
    "oncelikli": false,
-   "diger_kaynaklar": []
+   "diger_kaynaklar": [
+    "Hürriyet"
+   ]
   },
   "f1d7f4fb2c77": {
    "id": "f1d7f4fb2c77",
@@ -26663,7 +26564,8 @@
     "yuzde"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "862925a8ac0e": {
    "id": "862925a8ac0e",
@@ -26757,7 +26659,8 @@
     "ye"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "1bbb86e12fc0": {
    "id": "1bbb86e12fc0",
@@ -26825,7 +26728,10 @@
     "ulusl"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "4ca7d6d89dd7": {
    "id": "4ca7d6d89dd7",
@@ -26846,8 +26752,17 @@
     "sonuc",
     "yalci"
    ],
-   "durum": "yeni",
-   "oncelikli": true
+   "durum": "paylasildi",
+   "oncelikli": true,
+   "paylasildi": "2026-12-15T17:18:22.349244+03:00",
+   "ig_id": "18432608110153614",
+   "reels_id": "18103100861674498",
+   "story_id": null,
+   "yorum_id": null,
+   "fb_id": null,
+   "fb_reels_id": "1631871461959763",
+   "slayt": 6,
+   "kanca": "KADRODA YÜZDE 15 DEĞİŞİM"
   },
   "3aabf6f16eaa": {
    "id": "3aabf6f16eaa",
@@ -26893,9 +26808,285 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "68f10dadc628": {
+   "id": "68f10dadc628",
+   "kaynak": "AA",
+   "baslik": "ABD'de üretici fiyatları kasımda yıllık bazda beklentilerin altında arttı",
+   "ozet": "ABD'de Üretici Fiyat Endeksi (ÜFE), kasımda aylık bazda yüzde 0,1 azalırken, yıllık bazda yüzde 5,7 ile beklentilerin altında arttı.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/abdde-uretici-fiyatlari-kasimda-yillik-bazda-beklentilerin-altinda-artti/4159935",
+   "zaman": "2026-12-15T16:37:16+03:00",
+   "kelimeler": [
+    "abd",
+    "altin",
+    "artti",
+    "bazda",
+    "bekle",
+    "fiyat",
+    "kasim",
+    "ureti",
+    "yilli"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "831461573dd7"
+  },
+  "5125a52e0865": {
+   "id": "5125a52e0865",
+   "kaynak": "AA",
+   "baslik": "60 saniyede ekonomide bugün (15 Aralık 2026)",
+   "ozet": "Bir bakışta ekonomide günün gelişmeleri. Halkbank'ın katkılarıyla…",
+   "link": "https://www.aa.com.tr/tr/ekonomi/60-saniyede-ekonomide-bugun-15-aralik-2026/4159938",
+   "zaman": "2026-12-15T16:40:08+03:00",
+   "kelimeler": [
+    "15",
+    "2026",
+    "60",
+    "arali",
+    "bugun",
+    "ekono",
+    "saniy"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "fbf1c5d8bafc"
+  },
+  "abec6bd4f082": {
+   "id": "abec6bd4f082",
+   "kaynak": "AA",
+   "baslik": "60 saniyede bugün (15 Aralık 2026)",
+   "ozet": "Türkiye ve dünya gündeminin 60 saniyelik özeti. AJet’in katkılarıyla...",
+   "link": "https://www.aa.com.tr/tr/gundem/60-saniyede-bugun-15-aralik-2026/4159942",
+   "zaman": "2026-12-15T16:42:15+03:00",
+   "kelimeler": [
+    "15",
+    "2026",
+    "60",
+    "arali",
+    "bugun",
+    "saniy"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "fbf1c5d8bafc"
+  },
+  "16b19c04cdba": {
+   "id": "16b19c04cdba",
+   "kaynak": "TRT Haber",
+   "baslik": "Gazzeli Emel bebek tedavi için İstanbul'da",
+   "ozet": "Kafatasında sıvı birikmesi bulunan Gazzeli Emel Ebu Arar ve babası, Dışişleri ile Sağlık bakanlıklarının koordinasyonunda Ürdün üzerinden THY uçağıyla İstanbul'a ulaştı. Minik bebek, Başakşehir Çam Sakura Şehir Hastanesi'ne sevk edildi.",
+   "link": "https://www.trthaber.com/haber/gundem/gazzeli-emel-bebek-tedavi-icin-istanbulda-966663.html",
+   "zaman": "2026-12-15T16:45:00+03:00",
+   "kelimeler": [
+    "bebek",
+    "emel",
+    "gazze",
+    "istan",
+    "tedav"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "da40a275ce28"
+  },
+  "95742f0bdb17": {
+   "id": "95742f0bdb17",
+   "kaynak": "TRT Haber",
+   "baslik": "BİLGE, Uluslararası Medya İzleme Sistemi'ne entegre edildi",
+   "ozet": "İletişim Başkanı Burhanettin Duran, TÜBİTAK BİLGEM tarafından geliştirilen yerli ve milli büyük dil modeli BİLGE'yi, İletişim Başkanlığı bünyesinde geliştirdikleri Uluslararası Medya İzleme Sistemi'ne UMİ entegre ettiklerini belirtti.",
+   "link": "https://www.trthaber.com/haber/gundem/bilge-uluslararasi-medya-izleme-sistemine-entegre-edildi-966662.html",
+   "zaman": "2026-12-15T16:45:00+03:00",
+   "kelimeler": [
+    "bilge",
+    "edild",
+    "enteg",
+    "izlem",
+    "medya",
+    "siste",
+    "ulusl"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "5bc1f84244a4"
+  },
+  "413ab36b3960": {
+   "id": "413ab36b3960",
+   "kaynak": "Hürriyet",
+   "baslik": "Emine Erdoğan'ın G20'ye katıldığı kıyafette dikkat çeken detay: Türk el sanatlarından iğne oyası",
+   "ozet": "ABD Başkanı Donald Trump, Miami'deki G20 Liderler Zirvesi kapsamında liderleri ve eşlerini akşam yemeğinde ağırlarken, yemeğe Cumhurbaşkanı Recep Tayyip Erdoğan ile eşi Emine Erdoğan da katıldı. Emine Erdoğan'ın kıyafeti dikkat çekti.",
+   "link": "https://www.hurriyet.com.tr/gundem/emine-erdoganin-g20ye-katildigi-kiyafette-dikkat-ceken-detay-turk-el-sanatlarindan-igne-oyasi-43415277",
+   "zaman": "2026-12-15T16:45:00+03:00",
+   "kelimeler": [
+    "ceken",
+    "detay",
+    "dikka",
+    "el",
+    "emine",
+    "erdog",
+    "g20",
+    "igne",
+    "in",
+    "katil",
+    "kiyaf",
+    "oyasi",
+    "sanat",
+    "turk",
+    "ye"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "a2da337f99ea"
+  },
+  "67cf445843a7": {
+   "id": "67cf445843a7",
+   "kaynak": "Hürriyet",
+   "baslik": "11 yaşındaki Ahsen Zehra'nın yürek yakan ölümü! Acılı baba gözyaşlarına boğuldu | Çevredeki esnaf isyan etti: Damperli kamyonun bu saatte bu caddede ne işi var",
+   "ozet": "Ankara’nın Keçiören ilçesinde ortaokul öğrencisi Ahsen Zehra Yeşilli (11), okula gitmek için yolun karşısına geçerken hafriyat kamyonunun çarpması sonucu hayatını kaybetti. Ahsen Zehra'nın cansız bedeni Adli Tıp Kurumu'ndan ailesi tarafından teslim alındı.",
+   "link": "https://www.hurriyet.com.tr/gundem/11-yasindaki-ahsen-zehranin-yurek-yakan-olumu-acili-baba-gozyaslarina-boguldu-43415291",
+   "zaman": "2026-12-15T17:00:43+03:00",
+   "kelimeler": [
+    "11",
+    "acili",
+    "ahsen",
+    "baba",
+    "bogul",
+    "cadde",
+    "cevre",
+    "dampe",
+    "esnaf",
+    "etti",
+    "gozya",
+    "isi",
+    "isyan",
+    "kamyo",
+    "nin",
+    "olumu",
+    "saatt",
+    "yakan",
+    "yasin",
+    "yurek",
+    "zehra"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "93e2dd003912": {
+   "id": "93e2dd003912",
+   "kaynak": "Hürriyet",
+   "baslik": "Cumhurbaşkanı Erdoğan'dan Dünya Türk Dili Ailesi Günü mesajı",
+   "ozet": "Cumhurbaşkanı Erdoğan, 15 Aralık Dünya Türk Dili Ailesi Günü'nü kutladı. Erdoğan, Almatı'dan Lefkoşa'ya Türk dünyasına selam ve sevgilerini iletti.",
+   "link": "https://www.hurriyet.com.tr/gundem/cumhurbaskani-erdogandan-dunya-turk-dili-ailesi-gunu-mesaji-43415321",
+   "zaman": "2026-12-15T17:03:00+03:00",
+   "kelimeler": [
+    "ailes",
+    "cumhu",
+    "dan",
+    "dili",
+    "dunya",
+    "erdog",
+    "gunu",
+    "mesaj",
+    "turk"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "1a06d8ce0e6a"
+  },
+  "37207dbddedc": {
+   "id": "37207dbddedc",
+   "kaynak": "AA",
+   "baslik": "Konya'da \"Hazreti Mevlana'dan Menkıbeler, Minyatür Sergisi\" sanatseverlerle buluştu",
+   "ozet": "Konya'da Hazreti Mevlana'nın 753. Vuslat Yıl Dönümü Uluslararası Anma Törenleri etkinliklerle devam ediyor.",
+   "link": "https://www.aa.com.tr/tr/kultur/konyada-hazreti-mevlanadan-menkibeler-minyatur-sergisi-sanatseverlerle-bulustu/4159979",
+   "zaman": "2026-12-15T17:06:43+03:00",
+   "kelimeler": [
+    "bulus",
+    "dan",
+    "hazre",
+    "konya",
+    "menki",
+    "mevla",
+    "minya",
+    "sanat",
+    "sergi"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "e68199b3c80e": {
+   "id": "e68199b3c80e",
+   "kaynak": "AA",
+   "baslik": "İklim değişikliği İngiltere'deki gıda fiyatlarına 2030'larda yıllık 3 milyar sterlin ek maliyet getirecek",
+   "ozet": "İklim değişikliği kaynaklı gıda üretimindeki aksaklıkların, İngiltere'de gıda fiyatlarına 2030'larda yıllık yaklaşık 3,2 milyar sterlin (210,5 milyar TL) ek maliyet getireceği ve bundan en çok düşük gelirli kesimin etkileneceği belirtildi.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/iklim-degisikligi-ingilteredeki-gida-fiyatlarina-2030larda-yillik-3-milyar-sterlin-ek-maliyet-getirecek/4159982",
+   "zaman": "2026-12-15T17:08:58+03:00",
+   "kelimeler": [
+    "2030",
+    "degis",
+    "deki",
+    "ek",
+    "fiyat",
+    "getir",
+    "gida",
+    "iklim",
+    "ingil",
+    "larda",
+    "maliy",
+    "milya",
+    "sterl",
+    "yilli"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "6ee4e34cddf1": {
+   "id": "6ee4e34cddf1",
+   "kaynak": "AA",
+   "baslik": "Cumhurbaşkanı Erdoğan'dan Dünya Türk Dili Ailesi Günü mesajı",
+   "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, Türk dünyasının 15 Aralık Dünya Türk Dili Ailesi Günü'nü canıgönülden tebrik ettiğini bildirdi.",
+   "link": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogandan-dunya-turk-dili-ailesi-gunu-mesaji/4159990",
+   "zaman": "2026-12-15T17:12:05+03:00",
+   "kelimeler": [
+    "ailes",
+    "cumhu",
+    "dan",
+    "dili",
+    "dunya",
+    "erdog",
+    "gunu",
+    "mesaj",
+    "turk"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "1a06d8ce0e6a"
+  },
+  "73dd896ff3f3": {
+   "id": "73dd896ff3f3",
+   "kaynak": "AA",
+   "baslik": "ABD Başkanı Trump'ın \"Zelenskiy'nin taleplerinde radikal olduğunu söylediği\" iddiası",
+   "ozet": "ABD Başkanı Donald Trump'ın, Ukrayna Devlet Başkanı Volodimir Zelenskiy'nin barış konusundaki taleplerinin \"radikal\" olduğunu söylediği ileri sürüldü.",
+   "link": "https://www.aa.com.tr/tr/dunya/abd-baskani-trumpin-zelenskiynin-taleplerinde-radikal-oldugunu-soyledigi-iddiasi/4159993",
+   "zaman": "2026-12-15T17:14:11+03:00",
+   "kelimeler": [
+    "abd",
+    "baska",
+    "iddia",
+    "in",
+    "nin",
+    "oldug",
+    "radik",
+    "soyle",
+    "talep",
+    "trump",
+    "zelen"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "15.12 17:18:22  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): AA · Sergen Yalçın: Avrupa ve dünya şampiyonalarının bizim için iyi sonuçla",
+  "15.12 17:16:09  4 yeni haber",
   "15.12 17:01:53  9 yeni haber",
   "15.12 16:46:05  5 yeni haber",
   "15.12 16:31:15  5 yeni haber",
@@ -27093,9 +27284,7 @@
   "13.12 18:16:07  3 yeni haber",
   "13.12 18:01:26  4 yeni haber",
   "13.12 17:46:18  2 yeni haber",
-  "13.12 17:31:13  1 yeni haber",
-  "13.12 17:16:03  5 yeni haber",
-  "13.12 17:01:21  3 yeni haber"
+  "13.12 17:31:13  1 yeni haber"
  ],
  "otomatik": false
 }
