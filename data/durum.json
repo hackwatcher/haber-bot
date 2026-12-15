@@ -1,68 +1,5 @@
 {
  "haberler": {
-  "856aac0ff74b": {
-   "id": "856aac0ff74b",
-   "kaynak": "NTV",
-   "baslik": "Harita saat saat değişti, İstanbul'da fırtına etkili. Bazı noktalara kar da yağabilir",
-   "ozet": "Balkanlardan gelen soğuk hava dalgası İstanbul'a giriş yaptı. Hava sıcaklığının düşmeye başladığı şehirde sağanak ve fırtına etkili oluyor. İstanbul'un bazı yüksek kesimlerinde kar ihtimali de var.",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-harita-saat-saat-degisti-istanbulda-firtina-etkili-bazi-noktalara-kar-da-yagabilir-1755205",
-   "zaman": "2026-12-12T18:22:37+03:00",
-   "kelimeler": [
-    "bazi",
-    "degis",
-    "etkil",
-    "firti",
-    "harit",
-    "istan",
-    "kar",
-    "nokta",
-    "saat",
-    "yagab"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "83ddf9a9c74c"
-  },
-  "91f26e40fa30": {
-   "id": "91f26e40fa30",
-   "kaynak": "TRT Haber",
-   "baslik": "Yargıtay, bayramlarda yalnız tatile giden kocayı ağır kusurlu buldu",
-   "ozet": "Yargıtay 2. Hukuk Dairesi, boşanma davasında tarafların eşit kusurlu olduğuna hükmeden Bölge Adliye Mahkemesi kararını, eşiyle vakit geçirmeyen ve bayramlarda yalnız tatile giden kocanın ağır kusurlu olduğu gerekçesiyle bozdu.",
-   "link": "https://www.trthaber.com/haber/turkiye/yargitay-bayramlarda-yalniz-tatile-giden-kocayi-agir-kusurlu-buldu-966364.html",
-   "zaman": "2026-12-12T18:27:00+03:00",
-   "kelimeler": [
-    "agir",
-    "bayra",
-    "buldu",
-    "giden",
-    "kocay",
-    "kusur",
-    "tatil",
-    "yalni",
-    "yargi"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "eb073b421545": {
-   "id": "eb073b421545",
-   "kaynak": "AA",
-   "baslik": "Hamas: Eisenkot hükümeti de seleflerinin saldırgan politikalarını sürdürüyor",
-   "ozet": "Hamas, İsrail'in abluka altındaki Gazze Şeridi ile işgal altındaki Batı Şeria'da devam ettirdiği saldırıların, Gadi Eisenkot liderliğindeki yeni hükümetin önceki hükümetlerin saldırgan politikalarını sürdürdüğünü gösterdiğini belirtti.",
-   "link": "https://www.aa.com.tr/tr/dunya/hamas-eisenkot-hukumeti-de-seleflerinin-saldirgan-politikalarini-surduruyor/4156926",
-   "zaman": "2026-12-12T18:31:05+03:00",
-   "kelimeler": [
-    "eisen",
-    "hamas",
-    "hukum",
-    "polit",
-    "saldi",
-    "selef",
-    "surdu"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "676a9fb6d184": {
    "id": "676a9fb6d184",
    "kaynak": "NTV",
@@ -872,30 +809,6 @@
    ],
    "durum": "yeni",
    "oncelikli": false
-  },
-  "9694eb1f8b44": {
-   "id": "9694eb1f8b44",
-   "kaynak": "TRT Haber",
-   "baslik": "Katil İsrail'in Gazze'de yaptığı soykırımı anlatan 'NAZA' belgeseli 6,2 milyon izlendi",
-   "ozet": "Soykırımcı İsrail'in Gazze'deki sivil katliamını belgeleyen \"NAZA\" belgeseli, YouTube'a yüklendiği 7 Aralık'tan bu yana 6,2 milyondan fazla görüntülenme sayısına ulaştı.",
-   "link": "https://www.trthaber.com/haber/dunya/katil-israilin-gazzede-yaptigi-soykirimi-anlatan-naza-belgeseli-62-milyon-izlendi-966363.html",
-   "zaman": "2026-12-12T18:17:00+03:00",
-   "kelimeler": [
-    "anlat",
-    "belge",
-    "gazze",
-    "in",
-    "israi",
-    "izlen",
-    "katil",
-    "milyo",
-    "naza",
-    "soyki",
-    "yapti"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "a9546852a7b6"
   },
   "6af4f83eeda1": {
    "id": "6af4f83eeda1",
@@ -15580,7 +15493,8 @@
     "yukse"
    ],
    "durum": "yeni",
-   "oncelikli": true
+   "oncelikli": true,
+   "diger_kaynaklar": []
   },
   "b80c9ec1acad": {
    "id": "b80c9ec1acad",
@@ -27164,7 +27078,10 @@
     "yemen"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "AA"
+   ]
   },
   "3bc1b3cca669": {
    "id": "3bc1b3cca669",
@@ -27185,9 +27102,131 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "28294327222b": {
+   "id": "28294327222b",
+   "kaynak": "TRT Haber",
+   "baslik": "Cumhurbaşkanı Erdoğan: Zengezur Koridoru'na katkı sunmaya hazırız",
+   "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, Zengezur İmza Töreni'nde yaptığı konuşmada, \"Azerbaycan ile Ermenistan arasında kalıcı barışın tesisine odaklanan tüm girişimleri desteklemeye devam edeceğiz\" dedi.",
+   "link": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-zengezur-koridoruna-katki-sunmaya-haziriz-966668.html",
+   "zaman": "2026-12-15T17:57:00+03:00",
+   "kelimeler": [
+    "cumhu",
+    "erdog",
+    "hazir",
+    "katki",
+    "korid",
+    "na",
+    "sunma",
+    "zenge"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "d9eb98c94c46": {
+   "id": "d9eb98c94c46",
+   "kaynak": "AA",
+   "baslik": "Yemen hükümeti: Husilerin kuşatması nedeniyle Taiz’de 1,6 milyon kişi açlık tehlikesiyle karşı karşıya",
+   "ozet": "Yemen hükümeti, İran destekli Husilerin Taiz vilayetine uyguladığı kuşatma nedeniyle 1,6 milyon kişinin açlık tehlikesiyle karşı karşıya olduğunu açıkladı.",
+   "link": "https://www.aa.com.tr/tr/dunya/yemen-hukumeti-husilerin-kusatmasi-nedeniyle-taiz-de-1-6-milyon-kisi-aclik-tehlikesiyle-karsi-karsiya/4160085",
+   "zaman": "2026-12-15T18:13:37+03:00",
+   "kelimeler": [
+    "aclik",
+    "hukum",
+    "husil",
+    "karsi",
+    "kisi",
+    "kusat",
+    "milyo",
+    "neden",
+    "taiz",
+    "tehli",
+    "yemen"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "e4803108a295"
+  },
+  "2c11faeca68d": {
+   "id": "2c11faeca68d",
+   "kaynak": "AA",
+   "baslik": "Rusya ile Ukrayna arasında esir değişimi yapıldı",
+   "ozet": "Rusya Savunma Bakanlığı, Ukrayna ile yapılan esir takası kapsamında 500 Rus ve 500 Ukraynalı askerin serbest bırakıldığını bildirdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/rusya-ile-ukrayna-arasinda-esir-degisimi-yapildi/4160119",
+   "zaman": "2026-12-15T18:20:24+03:00",
+   "kelimeler": [
+    "arasi",
+    "degis",
+    "esir",
+    "rusya",
+    "ukray",
+    "yapil"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "9da318587a87": {
+   "id": "9da318587a87",
+   "kaynak": "AA",
+   "baslik": "Almanya Başbakanı Merz: Moskova masaya gelene kadar baskıyı artıracağız",
+   "ozet": "Almanya Başbakanı Friedrich Merz, Ukrayna savaşına ilişkin Rusya’ya müzakere masasına gelene kadar baskıyı artıracaklarını söyledi.",
+   "link": "https://www.aa.com.tr/tr/dunya/almanya-basbakani-merz-moskova-masaya-gelene-kadar-baskiyi-artiracagiz/4160138",
+   "zaman": "2026-12-15T18:26:55+03:00",
+   "kelimeler": [
+    "alman",
+    "artir",
+    "basba",
+    "baski",
+    "gelen",
+    "masay",
+    "merz",
+    "mosko"
+   ],
+   "durum": "yeni",
+   "oncelikli": false,
+   "diger_kaynaklar": []
+  },
+  "6298812c9033": {
+   "id": "6298812c9033",
+   "kaynak": "AA",
+   "baslik": "Almanya Başbakanı Merz: Moskova masaya gelene kadar baskıyı artıracağız",
+   "ozet": "Almanya Başbakanı Friedrich Merz, Ukrayna savaşına ilişkin Rusya’ya müzakere masasına gelene kadar baskıyı artıracaklarını söyledi.",
+   "link": "https://www.aa.com.tr/tr/dunya/almanya-basbakani-merz-moskova-masaya-gelene-kadar-baskiyi-artiracagiz/4160139",
+   "zaman": "2026-12-15T18:26:57+03:00",
+   "kelimeler": [
+    "alman",
+    "artir",
+    "basba",
+    "baski",
+    "gelen",
+    "masay",
+    "merz",
+    "mosko"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "9da318587a87"
+  },
+  "c21a9ac0b958": {
+   "id": "c21a9ac0b958",
+   "kaynak": "AA",
+   "baslik": "Borsa günü yükselişle tamamladı",
+   "ozet": "Borsa İstanbul'da BIST 100 endeksi, günü yüzde 0,08 değer kazanarak 10.896,56 puandan tamamladı.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-yukselisle-tamamladi/4160144",
+   "zaman": "2026-12-15T18:29:05+03:00",
+   "kelimeler": [
+    "borsa",
+    "gunu",
+    "tamam",
+    "yukse"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "5ec6037e8232"
   }
  },
  "kayit": [
+  "15.12 18:31:36  3 yeni haber",
   "15.12 18:16:10  2 yeni haber",
   "15.12 18:01:32  4 yeni haber",
   "15.12 17:46:17  2 yeni haber",
@@ -27386,8 +27425,7 @@
   "13.12 19:46:34  2 yeni haber",
   "13.12 19:31:37  3 yeni haber",
   "13.12 19:01:26  1 yeni haber",
-  "13.12 18:45:54  2 yeni haber",
-  "13.12 18:31:19  2 yeni haber"
+  "13.12 18:45:54  2 yeni haber"
  ],
  "otomatik": false
 }
