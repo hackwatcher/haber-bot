@@ -1,24 +1,5 @@
 {
  "haberler": {
-  "676a9fb6d184": {
-   "id": "676a9fb6d184",
-   "kaynak": "NTV",
-   "baslik": "Belçika'da hükümet bütçe anlaşmazlığı nedeniyle düştü",
-   "ozet": "Belçika Kralı Philippe, koalisyon ortaklarının bütçe konusunda uzlaşamaması üzerine Başbakan Bart De Wever'in ikinci kez sunduğu hükümetin istifasını kabul etti.",
-   "link": "https://www.ntv.com.tr/turkiye/belcikada-hukumet-butce-anlasmazligi-nedeniyle-dustu-1755215",
-   "zaman": "2026-12-12T18:37:11+03:00",
-   "kelimeler": [
-    "anlas",
-    "belci",
-    "butce",
-    "dustu",
-    "hukum",
-    "neden"
-   ],
-   "durum": "tekrar",
-   "oncelikli": true,
-   "tekrar_of": "73ba0f0e49fe"
-  },
   "6bf7559e17cd": {
    "id": "6bf7559e17cd",
    "kaynak": "XHABER",
@@ -61,24 +42,6 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "6bf7559e17cd"
-  },
-  "578c02f2eb98": {
-   "id": "578c02f2eb98",
-   "kaynak": "TRT Haber",
-   "baslik": "Bakanlık'tan 'imar affı' iddialarına yalanlama",
-   "ozet": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığınca, bazı sosyal medya hesaplarında ve medya organlarında servis edilen \"imar affı geleceği yönünde çalışma olduğu\" iddialarının gerçeği yansıtmadığı belirtildi.",
-   "link": "https://www.trthaber.com/haber/ekonomi/bakanliktan-imar-affi-iddialarina-yalanlama-966365.html",
-   "zaman": "2026-12-12T18:38:00+03:00",
-   "kelimeler": [
-    "affi",
-    "bakan",
-    "iddia",
-    "imar",
-    "tan",
-    "yalan"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
   },
   "62c4b6f20f96": {
    "id": "62c4b6f20f96",
@@ -15494,7 +15457,9 @@
    ],
    "durum": "yeni",
    "oncelikli": true,
-   "diger_kaynaklar": []
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "b80c9ec1acad": {
    "id": "b80c9ec1acad",
@@ -27121,7 +27086,10 @@
     "zenge"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "AA"
+   ]
   },
   "d9eb98c94c46": {
    "id": "d9eb98c94c46",
@@ -27223,9 +27191,139 @@
    "durum": "tekrar",
    "oncelikli": true,
    "tekrar_of": "5ec6037e8232"
+  },
+  "c80b339cb000": {
+   "id": "c80b339cb000",
+   "kaynak": "AA",
+   "baslik": "AK Parti Genel Başkan Yardımcısı Zorlu: Her sahada güçlenen bir Türk dünyasını hedefliyoruz",
+   "ozet": "AK Parti Genel Başkan Yardımcısı Kürşad Zorlu, Türk devletleri arasında medya, sinema, spor, sanat ve ekonomi alanlarında işbirliğini geliştirmeyi amaçladıklarını belirterek \"Her sahada güçlenen bir Türk dünyasını hedefliyoruz.\" dedi.",
+   "link": "https://www.aa.com.tr/tr/gundem/ak-parti-genel-baskan-yardimcisi-zorlu-her-sahada-guclenen-bir-turk-dunyasini-hedefliyoruz/4159949",
+   "zaman": "2026-12-15T16:44:33+03:00",
+   "kelimeler": [
+    "ak",
+    "baska",
+    "dunya",
+    "genel",
+    "gucle",
+    "hedef",
+    "her",
+    "parti",
+    "sahad",
+    "turk",
+    "yardi",
+    "zorlu"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "1a06d8ce0e6a"
+  },
+  "81f4069333bb": {
+   "id": "81f4069333bb",
+   "kaynak": "AA",
+   "baslik": "Cumhurbaşkanı Erdoğan: Trump Yolu'na dair gelişmelere bilfiil katkı sunmaya hazırız",
+   "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, \"Trump Yolu'na dair gelişmelere bilfiil katkı sunmaya hazırız. Atacağımız imzaların bölgemiz için hayırlara vesile olmasını temenni ediyorum.\" dedi.",
+   "link": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-trump-yoluna-dair-gelismelere-bilfiil-katki-sunmaya-haziriz/4160035",
+   "zaman": "2026-12-15T17:45:42+03:00",
+   "kelimeler": [
+    "bilfi",
+    "cumhu",
+    "dair",
+    "erdog",
+    "gelis",
+    "hazir",
+    "katki",
+    "na",
+    "sunma",
+    "trump",
+    "yolu"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "28294327222b"
+  },
+  "b4f4777b8c6d": {
+   "id": "b4f4777b8c6d",
+   "kaynak": "TRT Haber",
+   "baslik": "Trump: F35ler ve F16lar gönderime hazır",
+   "ozet": "ABD Başkanı Trump, G20de Zengezur Koridoru için gerçekleştirilen imza töreninde, \"Cumhurbaşkanı Erdoğan uzun zamandan beri çok iyi dostum. F35leriniz şimdi yola çıkacak. F16'larınız da hazır. Çok hızlı bir şekilde bunları alacaksınız.\" diye konuştu.",
+   "link": "https://www.trthaber.com/haber/dunya/trump-f-35ler-ve-f-16lar-gonderime-hazir-966667.html",
+   "zaman": "2026-12-15T17:54:00+03:00",
+   "kelimeler": [
+    "f16la",
+    "f35le",
+    "gonde",
+    "hazir",
+    "trump"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "0a5e58b4cc78": {
+   "id": "0a5e58b4cc78",
+   "kaynak": "AA",
+   "baslik": "Trump'tan Azerbaycan-Ermenistan anlaşmasındaki \"olağanüstü\" katkısı dolayısıyla Cumhurbaşkanı Erdoğan'a teşekkür",
+   "ozet": "ABD Başkanı Donald Trump, Azerbaycan ile Ermenistan arasındaki barış anlaşması sürecine atıf yaparak, \"Cumhurbaşkanı Erdoğan'a bu süreçteki olağanüstü desteği için teşekkür etmek istiyorum. Bize büyük destek verdi.\" dedi.",
+   "link": "https://www.aa.com.tr/tr/dunya/trumptan-azerbaycan-ermenistan-anlasmasindaki-olaganustu-katkisi-dolayisiyla-cumhurbaskani-erdogana-tesekkur/4160145",
+   "zaman": "2026-12-15T18:30:06+03:00",
+   "kelimeler": [
+    "anlas",
+    "azerb",
+    "cumhu",
+    "dolay",
+    "erdog",
+    "ermen",
+    "katki",
+    "olaga",
+    "tan",
+    "tesek",
+    "trump"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "e2f40075c3bf": {
+   "id": "e2f40075c3bf",
+   "kaynak": "BBC Türkçe",
+   "baslik": "Zengezur Koridoru imza töreninde Trump'tan 'F-35'ler teslime hazır' mesajı",
+   "ozet": "Azerbaycan'ı Nahçıvan bölgesine ve devamında Türkiye'ye bağlamayı hedefleyen Zengezur Koridoru için taraf ülkeler projenin imza töreninde buluştu.",
+   "link": "https://www.bbc.com/turkce/articles/c62e89w8xwz2o",
+   "zaman": "2026-12-15T18:31:35+03:00",
+   "kelimeler": [
+    "35",
+    "hazir",
+    "imza",
+    "korid",
+    "ler",
+    "mesaj",
+    "tan",
+    "tesli",
+    "toren",
+    "trump",
+    "zenge"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "1879c912c84b": {
+   "id": "1879c912c84b",
+   "kaynak": "TRT Haber",
+   "baslik": "Borsa günü yükselişle tamamladı",
+   "ozet": "Borsa İstanbul'da BIST 100 endeksi, günü yüzde 0,08 değer kazanarak 10.896,56 puandan tamamladı.",
+   "link": "https://www.trthaber.com/haber/ekonomi/borsa-gunu-yukselisle-tamamladi-966670.html",
+   "zaman": "2026-12-15T18:33:00+03:00",
+   "kelimeler": [
+    "borsa",
+    "gunu",
+    "tamam",
+    "yukse"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "5ec6037e8232"
   }
  },
  "kayit": [
+  "15.12 18:46:04  3 yeni haber",
   "15.12 18:31:36  3 yeni haber",
   "15.12 18:16:10  2 yeni haber",
   "15.12 18:01:32  4 yeni haber",
@@ -27424,8 +27522,7 @@
   "13.12 19:48:31  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): AA · Aston Martin'de İsrail bağlantılı İHA üreticisiyle sponsorluk anlaşmas",
   "13.12 19:46:34  2 yeni haber",
   "13.12 19:31:37  3 yeni haber",
-  "13.12 19:01:26  1 yeni haber",
-  "13.12 18:45:54  2 yeni haber"
+  "13.12 19:01:26  1 yeni haber"
  ],
  "otomatik": false
 }
