@@ -21178,7 +21178,8 @@
    "durum": "yeni",
    "oncelikli": false,
    "diger_kaynaklar": [
-    "AA"
+    "AA",
+    "Hürriyet"
    ]
   },
   "72424e22e260": {
@@ -27538,7 +27539,8 @@
    "durum": "yeni",
    "oncelikli": false,
    "diger_kaynaklar": [
-    "NTV"
+    "NTV",
+    "AA"
    ]
   },
   "d736f679cd47": {
@@ -27761,9 +27763,121 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "315df6533de7"
+  },
+  "cb3822460d57": {
+   "id": "cb3822460d57",
+   "kaynak": "AA",
+   "baslik": "Anthropic, OpenAI ve Meta, Rus ağının yapay zeka destekli yabancı asker alımını tespit etti",
+   "ozet": "Anthropic, OpenAI ve Meta, Rusya'nın Ukrayna savaşı için yabancı vatandaşları yanıltıcı yöntemlerle Rus ordusuna katılmaya ikna etmeyi amaçlayan yapay zeka destekli bir operasyonu tespit ederek engelledi.",
+   "link": "https://www.aa.com.tr/tr/rusya-ukrayna-savasi/anthropic-openai-ve-meta-rus-aginin-yapay-zeka-destekli-yabanci-asker-alimini-tespit-etti/4160463",
+   "zaman": "2026-12-15T23:09:41+03:00",
+   "kelimeler": [
+    "agini",
+    "alimi",
+    "anthr",
+    "asker",
+    "deste",
+    "etti",
+    "meta",
+    "opena",
+    "rus",
+    "tespi",
+    "yaban",
+    "yapay",
+    "zeka"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "315df6533de7"
+  },
+  "b418395dda27": {
+   "id": "b418395dda27",
+   "kaynak": "AA",
+   "baslik": "Zaporijya Nükleer Güç Santrali'ne yakıt taşıyan tankerin İHA saldırısında vurulduğu bildirildi",
+   "ozet": "Rusya'nın kontrolündeki Zaporijya Nükleer Güç Santrali (NGS) yönetimi, santralin yedek jeneratörleri için dizel yakıt taşıyan bir tankerin Ukrayna ordusunun insansız hava araçlarıyla (İHA) düzenlediği saldırıda imha edildiğini bildirdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/zaporijya-nukleer-guc-santraline-yakit-tasiyan-tankerin-iha-saldirisinda-vuruldugu-bildirildi/4160485",
+   "zaman": "2026-12-15T23:28:59+03:00",
+   "kelimeler": [
+    "bildi",
+    "guc",
+    "iha",
+    "nukle",
+    "saldi",
+    "santr",
+    "tanke",
+    "tasiy",
+    "vurul",
+    "yakit",
+    "zapor"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "9badc188fcde": {
+   "id": "9badc188fcde",
+   "kaynak": "Hürriyet",
+   "baslik": "Cumhurbaşkanı Erdoğan, Fransa Cumhurbaşkanı Macron ile görüştü",
+   "ozet": "Cumhurbaşkanı Erdoğan, 21. G20 Liderler Zirvesine katılmak üzere bulunduğu Miami'de Fransa Cumhurbaşkanı Macron ile görüştü.",
+   "link": "https://www.hurriyet.com.tr/gundem/cumhurbaskani-erdogan-fransa-cumhurbaskani-macron-ile-gorustu-43415579",
+   "zaman": "2026-12-15T23:29:00+03:00",
+   "kelimeler": [
+    "cumhu",
+    "erdog",
+    "frans",
+    "gorus",
+    "macro"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "9ff9ab8b57e2"
+  },
+  "082bb3e27d1f": {
+   "id": "082bb3e27d1f",
+   "kaynak": "AA",
+   "baslik": "Cumhurbaşkanı Erdoğan, Fransa Cumhurbaşkanı Macron ile görüştü",
+   "ozet": "",
+   "link": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-fransa-cumhurbaskani-macron-ile-gorustu/4160491",
+   "zaman": "2026-12-15T23:36:08+03:00",
+   "kelimeler": [
+    "cumhu",
+    "erdog",
+    "frans",
+    "gorus",
+    "macro"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "9ff9ab8b57e2"
+  },
+  "e245762f55d3": {
+   "id": "e245762f55d3",
+   "kaynak": "AA",
+   "baslik": "MHP Genel Başkanı Bahçeli'den AB'nin \"Made in EU\" düzenlemesine ilişkin açıklama",
+   "ozet": "MHP Genel Başkanı Bahçeli, AB'nin Türk sanayicisinin Avrupa pazarındaki rekabet imkanlarını daraltması halinde Türkiye'nin de mütekabiliyet ilkesiyle kendi pazarını, üreticisini ve istihdamını koruyacak tedbirleri değerlendirmesi gerektiğini söyledi.",
+   "link": "https://www.aa.com.tr/tr/gundem/mhp-genel-baskani-bahceliden-abnin-made-in-eu-duzenlemesine-iliskin-aciklama/4160500",
+   "zaman": "2026-12-15T23:39:35+03:00",
+   "kelimeler": [
+    "ab",
+    "acikl",
+    "bahce",
+    "baska",
+    "den",
+    "duzen",
+    "eu",
+    "genel",
+    "ilisk",
+    "in",
+    "made",
+    "mhp",
+    "nin"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "aca28b58312f"
   }
  },
  "kayit": [
+  "15.12 23:46:04  1 yeni haber",
   "15.12 23:31:12  2 yeni haber",
   "15.12 23:16:00  1 yeni haber",
   "15.12 23:01:36  6 yeni haber",
@@ -27962,8 +28076,7 @@
   "14.12 01:31:16  1 yeni haber",
   "14.12 01:01:22  1 yeni haber",
   "14.12 00:45:54  2 yeni haber",
-  "14.12 00:34:28  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): Hürriyet · Evinin önüne çağırıp öldürdüler…. 2 şüpheli tutuklandı",
-  "14.12 00:31:23  1 yeni haber"
+  "14.12 00:34:28  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): Hürriyet · Evinin önüne çağırıp öldürdüler…. 2 şüpheli tutuklandı"
  ],
  "otomatik": false
 }
