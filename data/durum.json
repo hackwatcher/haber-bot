@@ -1,34 +1,5 @@
 {
  "haberler": {
-  "7b7e3ace7d83": {
-   "id": "7b7e3ace7d83",
-   "kaynak": "AA",
-   "baslik": "İsrail Başbakanı Eisenkot, ABD'ye yeni büyükelçi atadı",
-   "ozet": "İsrail Başbakanı Gadi Eisenkot, ABD Büyükelçiliği görevinden gelecek haftalarda istifa edeceğini bildiren Yechiel Leiter yerine Ron Prosor'u atadığını duyurdu.",
-   "link": "https://www.aa.com.tr/tr/dunya/israil-basbakani-eisenkot-abdye-yeni-buyukelci-atadi/4157101",
-   "zaman": "2026-12-12T23:18:54+03:00",
-   "kelimeler": [
-    "abd",
-    "atadi",
-    "basba",
-    "buyuk",
-    "eisen",
-    "israi",
-    "ye",
-    "yeni"
-   ],
-   "durum": "paylasildi",
-   "oncelikli": true,
-   "paylasildi": "2026-12-13T00:03:54.774117+03:00",
-   "ig_id": "18088901699706546",
-   "reels_id": "18156232987503965",
-   "story_id": null,
-   "yorum_id": null,
-   "fb_id": null,
-   "fb_reels_id": "2674188843061426",
-   "slayt": 5,
-   "kanca": "KOALİSYONUN YENİ KARARI"
-  },
   "b28a2853aa76": {
    "id": "b28a2853aa76",
    "kaynak": "NTV",
@@ -27360,7 +27331,10 @@
     "yili"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "6af0f512fa0b": {
    "id": "6af0f512fa0b",
@@ -27668,9 +27642,129 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "734dd32babfc": {
+   "id": "734dd32babfc",
+   "kaynak": "TRT Haber",
+   "baslik": "Adalet ile Gençlik ve Spor bakanlıklarının 2027 yılı bütçeleri TBMM Genel Kurulunda kabul edildi",
+   "ozet": "",
+   "link": "https://www.trthaber.com/haber/gundem/adalet-ile-genclik-ve-spor-bakanliklarinin-2027-yili-butceleri-tbmm-genel-kurulunda-kabul-edildi-966684.html",
+   "zaman": "2026-12-15T23:06:00+03:00",
+   "kelimeler": [
+    "2027",
+    "adale",
+    "bakan",
+    "butce",
+    "edild",
+    "gencl",
+    "genel",
+    "kabul",
+    "kurul",
+    "spor",
+    "tbmm",
+    "yili"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "e09dc209db5b"
+  },
+  "315df6533de7": {
+   "id": "315df6533de7",
+   "kaynak": "AA",
+   "baslik": "Anthropic, OpenAI ve Meta, Rus ağının yapay zeka destekli yabancı asker alımını tespit etti",
+   "ozet": "Anthropic, OpenAI ve Meta, Rusya'nın Ukrayna savaşı için yabancı vatandaşları yanıltıcı yöntemlerle Rus ordusuna katılmaya ikna etmeyi amaçlayan yapay zeka destekli bir operasyonu tespit ederek engelledi.",
+   "link": "https://www.aa.com.tr/tr/dunya/anthropic-openai-ve-meta-rus-aginin-yapay-zeka-destekli-yabanci-asker-alimini-tespit-etti/4160463",
+   "zaman": "2026-12-15T23:09:41+03:00",
+   "kelimeler": [
+    "agini",
+    "alimi",
+    "anthr",
+    "asker",
+    "deste",
+    "etti",
+    "meta",
+    "opena",
+    "rus",
+    "tespi",
+    "yaban",
+    "yapay",
+    "zeka"
+   ],
+   "durum": "yeni",
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
+  },
+  "4117b463e37c": {
+   "id": "4117b463e37c",
+   "kaynak": "TRT Haber",
+   "baslik": "G20 Liderler Zirvesi deklarasyonu yayımlandı: Küresel büyüme ve enerji güvenliği vurgusu",
+   "ozet": "Beyaz Saray, ABD Başkanı Donald Trumpın ev sahipliğinde Miamide düzenlenen G20 Liderler Zirvesinin ortak deklarasyonunu yayımladı.",
+   "link": "https://www.trthaber.com/haber/dunya/g20-liderler-zirvesi-deklarasyonu-yayimlandi-kuresel-buyume-ve-enerji-guvenligi-vurgusu-966686.html",
+   "zaman": "2026-12-15T23:15:00+03:00",
+   "kelimeler": [
+    "buyum",
+    "dekla",
+    "enerj",
+    "g20",
+    "guven",
+    "kures",
+    "lider",
+    "vurgu",
+    "yayim",
+    "zirve"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "bb2960c52f1d": {
+   "id": "bb2960c52f1d",
+   "kaynak": "TRT Haber",
+   "baslik": "Cumhurbaşkanı Erdoğan, Fransa Cumhurbaşkanı Macron ile görüştü",
+   "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, Miami'de Fransa Cumhurbaşkanı Emmanuel Macron ile bir araya geldi.",
+   "link": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-fransa-cumhurbaskani-macron-ile-gorustu-966687.html",
+   "zaman": "2026-12-15T23:18:00+03:00",
+   "kelimeler": [
+    "cumhu",
+    "erdog",
+    "frans",
+    "gorus",
+    "macro"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "9ff9ab8b57e2"
+  },
+  "cbe056a9130d": {
+   "id": "cbe056a9130d",
+   "kaynak": "TRT Haber",
+   "baslik": "Anthropic, OpenAI ve Meta, Rus ağının yapay zeka destekli yabancı asker alımını tespit etti",
+   "ozet": "ABD'li teknoloji şirketleri Anthropic, OpenAI ve Meta'nın, Rusya'nın Ukrayna'ya karşı yürüttüğü savaşta yabancı ülke vatandaşlarını yanıltıcı yöntemlerle Rus ordusuna katılmaya ikna etmeyi amaçlayan yapay zeka destekli bir işe alım operasyonunu tespit ederek engellediği…",
+   "link": "https://www.trthaber.com/haber/dunya/anthropic-openai-ve-meta-rus-aginin-yapay-zeka-destekli-yabanci-asker-alimini-tespit-etti-966688.html",
+   "zaman": "2026-12-15T23:20:00+03:00",
+   "kelimeler": [
+    "agini",
+    "alimi",
+    "anthr",
+    "asker",
+    "deste",
+    "etti",
+    "meta",
+    "opena",
+    "rus",
+    "tespi",
+    "yaban",
+    "yapay",
+    "zeka"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "315df6533de7"
   }
  },
  "kayit": [
+  "15.12 23:31:12  2 yeni haber",
   "15.12 23:16:00  1 yeni haber",
   "15.12 23:01:36  6 yeni haber",
   "15.12 22:46:02  1 yeni haber",
@@ -27869,8 +27963,7 @@
   "14.12 01:01:22  1 yeni haber",
   "14.12 00:45:54  2 yeni haber",
   "14.12 00:34:28  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): Hürriyet · Evinin önüne çağırıp öldürdüler…. 2 şüpheli tutuklandı",
-  "14.12 00:31:23  1 yeni haber",
-  "14.12 00:16:04  2 yeni haber"
+  "14.12 00:31:23  1 yeni haber"
  ],
  "otomatik": false
 }
