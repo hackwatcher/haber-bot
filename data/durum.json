@@ -1,110 +1,5 @@
 {
  "haberler": {
-  "c7574c4a3e4e": {
-   "id": "c7574c4a3e4e",
-   "kaynak": "NTV",
-   "baslik": "Tarlada 7 liraya satılıyor, fiyatı markette 5 katına çıkıyor",
-   "ozet": "Hatay'da soğuk havaya rağmen maydanoz hasadı devam ediyor. Tarladan demeti 7 liraya satılan maydanozun fiyatı marketlerde 34 lirayı geçebiliyor.",
-   "link": "https://www.ntv.com.tr/turkiye/tarlada-7-liraya-satiliyor-fiyati-markette-5-katina-cikiyor-1755204",
-   "zaman": "2026-12-12T15:54:21+03:00",
-   "kelimeler": [
-    "cikiy",
-    "fiyat",
-    "katin",
-    "liray",
-    "marke",
-    "satil",
-    "tarla"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "717eaf037f24": {
-   "id": "717eaf037f24",
-   "kaynak": "AA",
-   "baslik": "Sultangazi'de kamyonun yayalara çarptığı kazada 3 kişi öldü",
-   "ozet": "Sultangazi'de kamyonun yayalara çarpması sonucu 3 kişi öldü.",
-   "link": "https://www.aa.com.tr/tr/gundem/sultangazide-kamyonun-yayalara-carptigi-kazada-3-kisi-oldu/4156792",
-   "zaman": "2026-12-12T15:55:58+03:00",
-   "kelimeler": [
-    "carpt",
-    "kamyo",
-    "kazad",
-    "kisi",
-    "sulta",
-    "yayal"
-   ],
-   "durum": "tekrar",
-   "oncelikli": true,
-   "tekrar_of": "39a48b7cd541"
-  },
-  "ea511b4dab7a": {
-   "id": "ea511b4dab7a",
-   "kaynak": "AA",
-   "baslik": "Fethiye'de Ölüdeniz'in rengi turkuaz ve kahverengi tonlarına büründü",
-   "ozet": "Muğla'nın Fethiye ilçesindeki dünyaca ünlü Ölüdeniz'in bir kısmı turkuaz, bir kısmı da kahverengiye büründü.",
-   "link": "https://www.aa.com.tr/tr/gundem/fethiyede-oludenizin-rengi-turkuaz-ve-kahverengi-tonlarina-burundu/4156793",
-   "zaman": "2026-12-12T15:56:05+03:00",
-   "kelimeler": [
-    "burun",
-    "fethi",
-    "in",
-    "kahve",
-    "olude",
-    "rengi",
-    "tonla",
-    "turku"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "83ddf9a9c74c": {
-   "id": "83ddf9a9c74c",
-   "kaynak": "NTV",
-   "baslik": "Harita saat saat değişti, İstanbul'da bu geceye dikkat: Bazı noktalara kar da yağabilir",
-   "ozet": "Balkanlardan gelen soğuk hava dalgası İstanbul'a giriş yaptı. Hava sıcaklığının düşmeye başladığı şehirde sağanak etkili oluyor. İstanbul'un bazı yüksek kesimlerinde kar ihtimali de var.",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-harita-saat-saat-degisti-istanbulda-bu-geceye-dikkat-bazi-noktalara-kar-da-yagabilir-1755205",
-   "zaman": "2026-12-12T15:59:58+03:00",
-   "kelimeler": [
-    "bazi",
-    "degis",
-    "dikka",
-    "gecey",
-    "harit",
-    "istan",
-    "kar",
-    "nokta",
-    "saat",
-    "yagab"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": []
-  },
-  "9c6bcb36de4d": {
-   "id": "9c6bcb36de4d",
-   "kaynak": "Hürriyet",
-   "baslik": "Kocaeli’de konut projesinde 5 dairenin 10 kişiye satıldığı iddiası! Müteahhit hakkında suç duyurusu",
-   "ozet": "Kocaeli’nin İzmit ilçesinde 2021’de yapımına başlanan konut projesinin 2024’te atıl bırakıldığı ve projedeki 5 dairenin ikinci kişilere de satıldığı iddia edildi. Üç kişi müteahhit A.P. hakkında suç duyurusunda bulundu.",
-   "link": "https://www.hurriyet.com.tr/gundem/kocaelide-konut-projesinde-5-dairenin-10-kisiye-satildigi-iddiasi-muteahhit-hakkinda-suc-duyurusu-43411719",
-   "zaman": "2026-12-12T15:59:20+03:00",
-   "kelimeler": [
-    "10",
-    "daire",
-    "duyur",
-    "hakki",
-    "iddia",
-    "kisiy",
-    "kocae",
-    "konut",
-    "mutea",
-    "proje",
-    "satil",
-    "suc"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "debd5dd405bb": {
    "id": "debd5dd405bb",
    "kaynak": "AA",
@@ -127,26 +22,6 @@
    ],
    "durum": "yeni",
    "oncelikli": false
-  },
-  "3b1987d15db8": {
-   "id": "3b1987d15db8",
-   "kaynak": "TRT Haber",
-   "baslik": "Mevlana'nın sözleri ve Mesnevi hikayeleri tablolara yansıdı",
-   "ozet": "İstanbul'daki bir resim atölyesinin kursiyerlerinin, Mevlana'nın sözlerini ve Mesnevi hikayelerini toz pastel tekniğiyle resmettikleri tablolar Mevlana'nın 753. Vuslat Yıl Dönümü Uluslararası Anma Törenleri kapsamında Konya'da sergiledi.",
-   "link": "https://www.trthaber.com/haber/kultur-sanat/mevlananin-sozleri-ve-mesnevi-hikayeleri-tablolara-yansidi-966349.html",
-   "zaman": "2026-12-12T15:58:00+03:00",
-   "kelimeler": [
-    "hikay",
-    "mesne",
-    "mevla",
-    "nin",
-    "sozle",
-    "tablo",
-    "yansi"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "53193d2a6c60"
   },
   "7bbe2006522c": {
    "id": "7bbe2006522c",
@@ -26596,9 +26471,158 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "02c0e99112ba": {
+   "id": "02c0e99112ba",
+   "kaynak": "AA",
+   "baslik": "Yunanistan'da İsrail bağlantılı dinleme skandalı nedeniyle hükümete eleştiriler sürüyor",
+   "ozet": "Yunanistan'da İsrail bağlantılı dinleme skandalının merkezinde bulunan casus yazılım Predator'un ihracatına onayı veren kişinin Dışişleri Bakanlığından istifasının istendiğinin gecikmeli açıklanmasına muhalefetten tepki geldi.",
+   "link": "https://www.aa.com.tr/tr/dunya/yunanistanda-israil-baglantili-dinleme-skandali-nedeniyle-hukumete-elestiriler-suruyor/4159854",
+   "zaman": "2026-12-15T15:38:00+03:00",
+   "kelimeler": [
+    "bagla",
+    "dinle",
+    "elest",
+    "hukum",
+    "israi",
+    "neden",
+    "skand",
+    "suruy",
+    "yunan"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "92d4a131bcc0"
+  },
+  "e087e0b20dfd": {
+   "id": "e087e0b20dfd",
+   "kaynak": "AA",
+   "baslik": "15 Temmuz darbe girişiminde 649 gaziye yönelik eylemleri nedeniyle 21 sanığın yargılanmasına başlandı",
+   "ozet": "Darbe girişiminin organizasyonunda rol alan 21 darbeci askerin, 649 gaziye yönelik eylemleri nedeniyle \"terör örgütü faaliyeti çerçevesinde kasten öldürmeye teşebbüse azmettirme\" suçundan yargılanmasına başlandı.",
+   "link": "https://www.aa.com.tr/tr/gundem/15-temmuz-darbe-girisiminde-649-gaziye-yonelik-eylemleri-nedeniyle-21-sanigin-yargilanmasina-baslandi/4159866",
+   "zaman": "2026-12-15T15:46:09+03:00",
+   "kelimeler": [
+    "15",
+    "21",
+    "649",
+    "basla",
+    "darbe",
+    "eylem",
+    "gaziy",
+    "giris",
+    "neden",
+    "sanig",
+    "temmu",
+    "yargi",
+    "yonel"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "82f6d6f2e126": {
+   "id": "82f6d6f2e126",
+   "kaynak": "Hürriyet",
+   "baslik": "İstanbul'daki en pahalı mezar yeri için yüzde yüz zam talebi: Yeni fiyat 670 bin lira | İşte fiyatı en yüksek yerler",
+   "ozet": "İstanbul Büyükşehir Belediyesi (İBB) komisyonlarınca hazırlanan teklifte, kentte birinci grupta yer alan boş mezar yeri bedelinin ücretinin 334 bin 896 liradan 670 bin liraya çıkarılması istendi.",
+   "link": "https://www.hurriyet.com.tr/gundem/istanbuldaki-en-pahali-mezar-yeri-icin-yuzde-yuz-zam-talebi-yeni-fiyat-670-bin-lira-iste-fiyati-en-yuksek-yerler-43415177",
+   "zaman": "2026-12-15T15:46:56+03:00",
+   "kelimeler": [
+    "670",
+    "bin",
+    "daki",
+    "fiyat",
+    "istan",
+    "iste",
+    "lira",
+    "mezar",
+    "pahal",
+    "taleb",
+    "yeni",
+    "yeri",
+    "yerle",
+    "yukse",
+    "yuz",
+    "yuzde",
+    "zam"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "a8d459e3a28c": {
+   "id": "a8d459e3a28c",
+   "kaynak": "AA",
+   "baslik": "İran'dan ABD'nin petrol satışına ilişkin açıklamalarına tepki: Petrolümüz var ve satıyoruz",
+   "ozet": "İran Petrol Bakan Vekili Hamid Boverd, ABD'li yetkililerin Tahran'ın petrol satışı yapamadığı yönündeki açıklamalarına tepki göstererek, \"Petrolümüz var ve satıyoruz.\" dedi.",
+   "link": "https://www.aa.com.tr/tr/dunya/irandan-abdnin-petrol-satisina-iliskin-aciklamalarina-tepki-petrolumuz-var-ve-satiyoruz/4159869",
+   "zaman": "2026-12-15T15:48:17+03:00",
+   "kelimeler": [
+    "abd",
+    "acikl",
+    "dan",
+    "ilisk",
+    "iran",
+    "nin",
+    "petro",
+    "satis",
+    "satiy",
+    "tepki"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "4781bbaa3134": {
+   "id": "4781bbaa3134",
+   "kaynak": "TRT Haber",
+   "baslik": "İzmir'de 1,5 ton kaçak içki ele geçirildi",
+   "ozet": "İzmir'in Menderes ilçesinde 1500 litre kaçak alkol ele geçirildi, 2 kişi gözaltına alındı.",
+   "link": "https://www.trthaber.com/haber/turkiye/izmirde-15-ton-kacak-icki-ele-gecirildi-966655.html",
+   "zaman": "2026-12-15T15:51:00+03:00",
+   "kelimeler": [
+    "ele",
+    "gecir",
+    "icki",
+    "izmir",
+    "kacak",
+    "ton"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "0e2fa024b5f6": {
+   "id": "0e2fa024b5f6",
+   "kaynak": "XHABER",
+   "baslik": "İngiltere’de yaşayan 98 yaşındaki Bill Kober, aralıksız 25 şınav çekerek Guinness Rekorlar Kitabı’na adını yazdırdı.",
+   "ozet": "",
+   "link": "https://t.me/sahinozkan000/31292",
+   "zaman": "2026-12-15T15:55:10+03:00",
+   "tg_kanal": "sahinozkan000",
+   "tg_metin": "İngiltere’de yaşayan 98 yaşındaki Bill Kober, aralıksız 25 şınav çekerek Guinness Rekorlar Kitabı’na adını yazdırdı.",
+   "tg_foto_url": "https://cdn4.telesco.pe/file/L4BYG58Scrl9X_K3u98ywYwblPl7aJTW2fThFja1v5dPg262Qkk7xWX3iWV1qCMTFs4LAYwkZQEDLClFcCo-m6aVGMXl2GgcjptohB3C3BHBHbi8dRHSiyLpWddFoNvwaMLH5r5TQrXxKCs0l3jpj1OrjsE4e61ESdpES8fm_72Ppa3Aw6kAhAgvMWqpuWXtkL-V4CHIwf4l4mCYlaxSWk9T13Osen-GavWZl5WUrhxsqlaLuuzCASKizVeql6T3psoKCdSUq4wV5t1imr-U8ZjiZhVG20s1wPc3RiwcLqutarAShWdKxHt5TQOtFC4ETJkptuQ2jMZz68LeaHKdXA",
+   "tg_video_url": "https://cdn4.telesco.pe/file/ac3135cdbe.mp4?token=a2mkM7kydhwS0puZfWrtjv7otfN23kWwA8nAhNhV8vXz8K-2PJvHOw0b22XHj9vGI8JwQ0MckhWlilZZoMhsci-L-dQbAS_Xs3YYi2OppxwpGaobOxnE4NPV-jdcCgdjhvZqXw6L9t39F5WZSNmdGIQTpujYXHz4H64etWvv6PC-X6rUtSI56uQVYPSQgHl9QuMk6-GuXqmi4tYUL8zi55fQ26lcSRBlWcCwmvn3BK18fxo58Iun64wpvFtPkTr2moS-oIhrqZQSoDjYtTcRvmMlwuMLd9kMT7madrXzLarhuPClxaAVwmehQV5WNN0HWmlJoY1otHJcsw3RuaxVFg",
+   "kelimeler": [
+    "25",
+    "98",
+    "adini",
+    "arali",
+    "bill",
+    "ceker",
+    "guinn",
+    "ingil",
+    "kitab",
+    "kober",
+    "na",
+    "rekor",
+    "sinav",
+    "yasay",
+    "yasin",
+    "yazdi"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "15.12 16:00:15  5 yeni haber",
   "15.12 15:46:25  6 yeni haber",
   "15.12 15:46:25  Akış okunamadı: NTV: 403 Client Error: Forbidden for url: https://www.ntv.com.tr/gundem.rss",
   "15.12 15:31:38  3 yeni haber",
@@ -26797,8 +26821,7 @@
   "13.12 16:31:13  4 yeni haber",
   "13.12 16:19:01  Paylaşıldı (otomatik, 4 slaytlık karusel + Reels + Story + Facebook_reels): XHABER · Polislikten istifa ederek dünyayı gezmeye karar veren bir vatandaşın p",
   "13.12 16:15:55  5 yeni haber",
-  "13.12 16:01:32  1 yeni haber",
-  "13.12 15:46:03  2 yeni haber"
+  "13.12 16:01:32  1 yeni haber"
  ],
  "otomatik": false
 }
