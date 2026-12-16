@@ -1,34 +1,5 @@
 {
  "haberler": {
-  "a1824f689089": {
-   "id": "a1824f689089",
-   "kaynak": "AA",
-   "baslik": "2026 Türkiye Satranç Şampiyonası Gaziantep'te sona erdi",
-   "ozet": "26 sporcunun mücadele ettiği organizasyonda büyükusta Adar Tarhan, finalde Vahap Şanal'ı mağlup ederek şampiyon oldu.",
-   "link": "https://www.aa.com.tr/tr/spor/2026-turkiye-satranc-sampiyonasi-gaziantepte-sona-erdi/4157682",
-   "zaman": "2026-12-13T22:45:35+03:00",
-   "kelimeler": [
-    "2026",
-    "erdi",
-    "gazia",
-    "sampi",
-    "satra",
-    "sona",
-    "te",
-    "turki"
-   ],
-   "durum": "paylasildi",
-   "oncelikli": true,
-   "paylasildi": "2026-12-14T00:04:12.767166+03:00",
-   "ig_id": "18085252415742603",
-   "reels_id": "18113352962459047",
-   "story_id": null,
-   "yorum_id": null,
-   "fb_id": null,
-   "fb_reels_id": "1473004321023019",
-   "slayt": 5,
-   "kanca": "ADAR TARHAN ŞAMPİYON OLDU"
-  },
   "4d1d871fb277": {
    "id": "4d1d871fb277",
    "kaynak": "NTV",
@@ -33214,7 +33185,10 @@
     "turki"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "AA"
+   ]
   },
   "9170824eaf79": {
    "id": "9170824eaf79",
@@ -33239,6 +33213,30 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "bf3fc727f326"
+  },
+  "2b1723d8ddd3": {
+   "id": "2b1723d8ddd3",
+   "kaynak": "AA",
+   "baslik": "TBMM Başkanı Kurtulmuş: İnşallah 'Terörsüz Türkiye' meselesini başarıyla gerçekleştireceğiz ve sonuç alacağız",
+   "ozet": "TBMM Başkanı Kurtulmuş, \"İnşallah 'Terörsüz Türkiye' meselesini başarıyla gerçekleştireceğiz, sonuç alacağız ve bu memlekette bir daha asla terör yer bulamayacaktır.\" dedi.",
+   "link": "https://www.aa.com.tr/tr/gundem/tbmm-baskani-kurtulmus-insallah-terorsuz-turkiye-meselesini-basariyla-gerceklestirecegiz-ve-sonuc-alacagiz/4161927",
+   "zaman": "2026-12-16T22:30:46+03:00",
+   "kelimeler": [
+    "alaca",
+    "basar",
+    "baska",
+    "gerce",
+    "insal",
+    "kurtu",
+    "mesel",
+    "sonuc",
+    "tbmm",
+    "teror",
+    "turki"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "a32a41a114bc"
   }
  },
  "kayit": [
