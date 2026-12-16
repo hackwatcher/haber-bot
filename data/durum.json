@@ -27942,7 +27942,10 @@
     "zirve"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "Hürriyet"
+   ]
   },
   "ad4b3bf15155": {
    "id": "ad4b3bf15155",
@@ -28581,7 +28584,55 @@
     "yinel"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
+  },
+  "dc57a391b5ba": {
+   "id": "dc57a391b5ba",
+   "kaynak": "Hürriyet",
+   "baslik": "Cumhurbaşkanı Erdoğan, G20 Liderler Zirvesi'nin ardından ABD'den ayrıldı",
+   "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, Miami'de gerçekleştirilen G20 Liderler Zirvesi'ndeki temaslarının ardından ABD'den ayrıldı.",
+   "link": "https://www.hurriyet.com.tr/gundem/cumhurbaskani-erdogan-g20-liderler-zirvesinin-ardindan-abdden-ayrildi-43415655",
+   "zaman": "2026-12-16T04:57:39+03:00",
+   "kelimeler": [
+    "abd",
+    "ardin",
+    "ayril",
+    "cumhu",
+    "den",
+    "erdog",
+    "g20",
+    "lider",
+    "nin",
+    "zirve"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "df6ee7059ed0"
+  },
+  "391069489cc0": {
+   "id": "391069489cc0",
+   "kaynak": "TRT Haber",
+   "baslik": "Gazze Barış Kurulu, Trump'ın Barış Planı'na bağlılığını yineledi",
+   "ozet": "Gazze Barış Kurulu, ABD Başkanı Donald Trump'ın Kapsamlı Barış Planı'nın tam olarak uygulanmasına ve Hamas'ın kalıcı olarak silahsızlandırılmasına yönelik kararlılığının sürdüğünü bildirdi.",
+   "link": "https://www.trthaber.com/haber/dunya/gazze-baris-kurulu-trumpin-baris-planina-bagliligini-yineledi-966694.html",
+   "zaman": "2026-12-16T05:11:00+03:00",
+   "kelimeler": [
+    "bagli",
+    "baris",
+    "gazze",
+    "in",
+    "kurul",
+    "na",
+    "plani",
+    "trump",
+    "yinel"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "e25364049e24"
   }
  },
  "kayit": [
