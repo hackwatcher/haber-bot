@@ -289,23 +289,6 @@
    "durum": "yeni",
    "oncelikli": false
   },
-  "7d57150b1024": {
-   "id": "7d57150b1024",
-   "kaynak": "AA",
-   "baslik": "Kocaelispor, sahasında Gençlerbirliği'ni yendi",
-   "ozet": "Trendyol Süper Lig'in 15. haftasında Kocaelispor, sahasında Gençlerbirliği'ni 2-1 yendi.",
-   "link": "https://www.aa.com.tr/tr/spor/kocaelispor-sahasinda-genclerbirligini-yendi/4157386",
-   "zaman": "2026-12-13T14:31:00+03:00",
-   "kelimeler": [
-    "gencl",
-    "kocae",
-    "ni",
-    "sahas",
-    "yendi"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "7c34a53b5ba0": {
    "id": "7c34a53b5ba0",
    "kaynak": "TRT Haber",
@@ -30744,7 +30727,8 @@
    "durum": "yeni",
    "oncelikli": false,
    "diger_kaynaklar": [
-    "AA"
+    "AA",
+    "NTV"
    ]
   },
   "4533c945cd33": {
@@ -31478,7 +31462,10 @@
     "yikar"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "9466b08e2f3c": {
    "id": "9466b08e2f3c",
@@ -31547,9 +31534,289 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "0fdf6ad77cd7"
+  },
+  "a60667766ee1": {
+   "id": "a60667766ee1",
+   "kaynak": "TRT Haber",
+   "baslik": "Ülke genelinde zehir tacirlerine operasyon: 2 tondan fazla uyuşturucu ele geçirildi",
+   "ozet": "İçişleri Bakanlığı, son iki haftada ülke genelinde düzenlenen operasyonlarda 2 ton 22 kilo 685 gram uyuşturucu madde ile 2 milyon 814 bin 877 uyuşturucu hapın ele geçirildiğini, yakalanan 2 bin 144 şüpheliden 1194'ünün tutuklandığını bildirdi.",
+   "link": "https://www.trthaber.com/haber/gundem/ulke-genelinde-zehir-tacirlerine-operasyon-2-tondan-fazla-uyusturucu-ele-gecirildi-966783.html",
+   "zaman": "2026-12-16T14:00:00+03:00",
+   "kelimeler": [
+    "ele",
+    "fazla",
+    "gecir",
+    "genel",
+    "opera",
+    "tacir",
+    "tonda",
+    "ulke",
+    "uyust",
+    "zehir"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
+  },
+  "e4dd3cee5aeb": {
+   "id": "e4dd3cee5aeb",
+   "kaynak": "AA",
+   "baslik": "Gidenler, kalanlar ve Türkiye’nin göç politikası",
+   "ozet": "Suriyeli göçmenler meselesi, ahlaki olan ile faydalı olanın çelişmek zorunda olmadığını bizlere yaşatarak öğretti. Geriye tarihi tecrübe ve güncel gelişmeler ışığında geniş bir perspektifle göçü yönetmek kalıyor.",
+   "link": "https://www.aa.com.tr/tr/analiz/gidenler-kalanlar-ve-turkiye-nin-goc-politikasi/4161163",
+   "zaman": "2026-12-16T14:02:19+03:00",
+   "kelimeler": [
+    "giden",
+    "goc",
+    "kalan",
+    "nin",
+    "polit",
+    "turki"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "7fc11b81048d": {
+   "id": "7fc11b81048d",
+   "kaynak": "TRT Haber",
+   "baslik": "İklim değişikliği ve teknolojik dönüşüm gıda güvenliğinde yeni riskler doğuruyor",
+   "ozet": "Birleşmiş Milletler Gıda ve Tarım Örgütünün FAO raporunda, dijitalleşme, iklim değişikliği, teknolojik gelişmeler ve sürdürülebilirlik dönüşümlerinin gelecekte gıda güvenliğini şekillendirecek yeni riskleri beraberinde getireceği belirtildi.",
+   "link": "https://www.trthaber.com/haber/saglik/iklim-degisikligi-ve-teknolojik-donusum-gida-guvenliginde-yeni-riskler-doguruyor-966785.html",
+   "zaman": "2026-12-16T14:04:00+03:00",
+   "kelimeler": [
+    "degis",
+    "dogur",
+    "donus",
+    "gida",
+    "guven",
+    "iklim",
+    "riskl",
+    "tekno",
+    "yeni"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "529d4dc41a14": {
+   "id": "529d4dc41a14",
+   "kaynak": "TRT Haber",
+   "baslik": "İşgalci İsrail ordusu Batı Şeria'da bir evi yıkarak 8 Filistinliyi evsiz bıraktı",
+   "ozet": "İşgalci İsrail ordusu, Batı Şeria'nın güneyindeki El Halil kentinde yaşadıkları evi yıkarak 8 Filistinliyi evsiz bıraktı.",
+   "link": "https://www.trthaber.com/haber/dunya/isgalci-israil-ordusu-bati-seriada-bir-evi-yikarak-8-filistinliyi-evsiz-birakti-966784.html",
+   "zaman": "2026-12-16T14:12:00+03:00",
+   "kelimeler": [
+    "bati",
+    "birak",
+    "evi",
+    "evsiz",
+    "filis",
+    "isgal",
+    "israi",
+    "ordus",
+    "seria",
+    "yikar"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "cb62e2dd24c4"
+  },
+  "aa64bd9b50c3": {
+   "id": "aa64bd9b50c3",
+   "kaynak": "TRT Haber",
+   "baslik": "AnkaraNiğde Otoyolu ile 6 yılda 48 milyar lira tasarruf",
+   "ozet": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, 16 Aralık 2020 tarihinde hizmete açılan AnkaraNiğde Otoyolu'nun 6. yılını geride bıraktığını belirtti. Uraloğlu, \"AnkaraNiğde Otoyolumuzla 6 yılda zamandan ve akaryakıttan toplam 48 milyar lira tasarruf sağladık\" dedi.",
+   "link": "https://www.trthaber.com/haber/gundem/ankara-nigde-otoyolu-ile-6-yilda-48-milyar-lira-tasarruf-966786.html",
+   "zaman": "2026-12-16T14:13:00+03:00",
+   "kelimeler": [
+    "48",
+    "ankar",
+    "lira",
+    "milya",
+    "otoyo",
+    "tasar",
+    "yilda"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "3aa0a9ef7124": {
+   "id": "3aa0a9ef7124",
+   "kaynak": "AA",
+   "baslik": "Uluslararası Af Örgütünden AB'ye \"İsrail ile ilişkilerini normalleştirmeme\" uyarısı",
+   "ozet": "Uluslararası Af Örgütü (Amnesty International), Avrupa Birliği (AB) ile İsrail arasındaki ilişkilerin yeniden şekillendirilmesinin, İsrail'in Filistinlilere yönelik ihlallerini sona erdirmesi koşuluna bağlanması çağrısında bulundu.",
+   "link": "https://www.aa.com.tr/tr/dunya/uluslararasi-af-orgutunden-abye-israil-ile-iliskilerini-normallestirmeme-uyarisi/4161180",
+   "zaman": "2026-12-16T14:15:56+03:00",
+   "kelimeler": [
+    "ab",
+    "af",
+    "ilisk",
+    "israi",
+    "norma",
+    "orgut",
+    "ulusl",
+    "uyari",
+    "ye"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "e82be85c7f88": {
+   "id": "e82be85c7f88",
+   "kaynak": "AA",
+   "baslik": "Bakan Bolat'ın Arnavutluk ziyaretiyle 2 milyar dolarlık ticaret hedefi için kapı aralanacak",
+   "ozet": "Ticaret Bakanı Ömer Bolat'ın yarın Arnavutluk'a gerçekleştireceği ziyaret kapsamında yapılacak işbirliği anlaşmalarının iki ülke arasındaki 2 milyar dolarlık ticaret hedefine katkı sağlaması bekleniyor.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/bakan-bolatin-arnavutluk-ziyaretiyle-2-milyar-dolarlik-ticaret-hedefi-icin-kapi-aralanacak/4161182",
+   "zaman": "2026-12-16T14:16:31+03:00",
+   "kelimeler": [
+    "arala",
+    "arnav",
+    "bakan",
+    "bolat",
+    "dolar",
+    "hedef",
+    "in",
+    "kapi",
+    "milya",
+    "ticar",
+    "ziyar"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "baaaaccf323b": {
+   "id": "baaaaccf323b",
+   "kaynak": "NTV",
+   "baslik": "Hrant Dink suikastıyla ilgili yeni raporlar. “Ogün Samast cinayeti tek başına işlemedi\" iddiası",
+   "ozet": "Hrant Dink'in ölümüyle ilgili yeni raporlarda \"silah atışlarının tamamının Ogün Samast tarafından yapılmasının imkansız olduğu\" ileri sürüldü. Aile diğer tetikçi ya da tetikçilerin tespitini istedi.",
+   "link": "https://www.ntv.com.tr/turkiye/hrant-dink-suikastiyla-ilgili-yeni-raporlar-ogun-samast-cinayeti-tek-basina-islemedi-iddiasi-1755812",
+   "zaman": "2026-12-16T14:19:56+03:00",
+   "kelimeler": [
+    "basin",
+    "cinay",
+    "dink",
+    "hrant",
+    "iddia",
+    "ilgil",
+    "islem",
+    "ogun",
+    "rapor",
+    "samas",
+    "suika",
+    "tek",
+    "yeni"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "0fdf6ad77cd7"
+  },
+  "8c9c216ee52d": {
+   "id": "8c9c216ee52d",
+   "kaynak": "NTV",
+   "baslik": "38 bin sağlık personeli alınacak. Kadro dağılımı belli oldu",
+   "ozet": "Sağlık Bakanlığı 38 bin personel alımına ilişkin çalışmaların tamamlandığını duyurarak kadro dağılımı ve sürece dair ayrıntıları da paylaştı.",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-38-bin-saglik-personeli-alinacak-kadro-dagilimi-belli-oldu-1755824",
+   "zaman": "2026-12-16T14:22:03+03:00",
+   "kelimeler": [
+    "38",
+    "alina",
+    "belli",
+    "bin",
+    "dagil",
+    "kadro",
+    "perso",
+    "sagli"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "f52d64e6245e"
+  },
+  "0d034fa1da57": {
+   "id": "0d034fa1da57",
+   "kaynak": "AA",
+   "baslik": "Yurt genelinde son iki haftadaki uyuşturucu operasyonlarında 1194 zanlı tutuklandı",
+   "ozet": "İçişleri Bakanlığı, ülke genelinde uyuşturucu satıcılarına yönelik son iki haftada düzenlenen operasyonlarda yakalanan 2 bin 144 şüpheliden 1194'ünün tutuklandığını bildirdi.",
+   "link": "https://www.aa.com.tr/tr/gundem/yurt-genelinde-son-iki-haftadaki-uyusturucu-operasyonlarinda-1194-zanli-tutuklandi/4161194",
+   "zaman": "2026-12-16T14:23:53+03:00",
+   "kelimeler": [
+    "1194",
+    "genel",
+    "hafta",
+    "iki",
+    "opera",
+    "tutuk",
+    "uyust",
+    "yurt",
+    "zanli"
+   ],
+   "durum": "yeni",
+   "oncelikli": true,
+   "diger_kaynaklar": []
+  },
+  "159dedca7f86": {
+   "id": "159dedca7f86",
+   "kaynak": "AA",
+   "baslik": "Yurt genelinde son iki haftadaki uyuşturucu operasyonlarında 1194 zanlı tutuklandı",
+   "ozet": "İçişleri Bakanlığı, ülke genelinde uyuşturucu satıcılarına yönelik son iki haftada düzenlenen operasyonlarda yakalanan 2 bin 144 şüpheliden 1194'ünün tutuklandığını bildirdi.",
+   "link": "https://www.aa.com.tr/tr/gundem/yurt-genelinde-son-iki-haftadaki-uyusturucu-operasyonlarinda-1194-zanli-tutuklandi/4161195",
+   "zaman": "2026-12-16T14:23:57+03:00",
+   "kelimeler": [
+    "1194",
+    "genel",
+    "hafta",
+    "iki",
+    "opera",
+    "tutuk",
+    "uyust",
+    "yurt",
+    "zanli"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "0d034fa1da57"
+  },
+  "518c6df7b677": {
+   "id": "518c6df7b677",
+   "kaynak": "NTV",
+   "baslik": "Antalya'da ikinci Rus uçağına bomba ihbarı",
+   "ozet": "Rusya'dan Antalya'ya gelen yolcu uçağına yönelik bomba ihbarı asılsız çıktı. Moskova-Alanya seferini yapan bir Rus uçağına daha bomba ihbarı yapıldı.",
+   "link": "https://www.ntv.com.tr/turkiye/antalyada-ikinci-rus-ucagina-bomba-ihbari-1755820",
+   "zaman": "2026-12-16T14:28:35+03:00",
+   "kelimeler": [
+    "antal",
+    "bomba",
+    "ihbar",
+    "ikinc",
+    "rus",
+    "ucagi"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "91efecff6b67"
+  },
+  "57b558b874f7": {
+   "id": "57b558b874f7",
+   "kaynak": "AA",
+   "baslik": "Antalya Valiliği yolcu uçağına yönelik patlayıcı ihbarının asılsız olduğunu bildirdi",
+   "ozet": "Antalya Valiliği, S7 Airlines'a ait yolcu uçağına yönelik \"patlayıcı madde\" ihbarının asılsız olduğunu bildirdi.",
+   "link": "https://www.aa.com.tr/tr/gundem/antalya-valiligi-yolcu-ucagina-yonelik-patlayici-ihbarinin-asilsiz-oldugunu-bildirdi/4161202",
+   "zaman": "2026-12-16T14:30:19+03:00",
+   "kelimeler": [
+    "antal",
+    "asils",
+    "bildi",
+    "ihbar",
+    "oldug",
+    "patla",
+    "ucagi",
+    "valil",
+    "yolcu",
+    "yonel"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "16.12 14:31:45  8 yeni haber",
   "16.12 14:15:58  4 yeni haber",
   "16.12 14:01:26  5 yeni haber",
   "16.12 13:45:55  6 yeni haber",
@@ -31748,8 +32015,7 @@
   "14.12 15:31:17  2 yeni haber",
   "14.12 15:18:16  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): TRT Haber · Bursa'da zincirleme trafik kazası: 1 ölü, 18 yaralı",
   "14.12 15:16:04  6 yeni haber",
-  "14.12 15:01:23  4 yeni haber",
-  "14.12 14:46:23  4 yeni haber"
+  "14.12 15:01:23  4 yeni haber"
  ],
  "otomatik": false
 }
