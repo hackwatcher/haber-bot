@@ -1,52 +1,5 @@
 {
  "haberler": {
-  "ca1ec2f257b7": {
-   "id": "ca1ec2f257b7",
-   "kaynak": "TRT Haber",
-   "baslik": "Bakan Gürlek: Dört faili meçhul cinayet daha aydınlatıldı",
-   "ozet": "Adalet Bakanı Akın Gürlek, Muş, Aydın, Ordu ve İstanbulda geçmiş yıllarda işlenen 4 cinayetin daha aydınlatıldığını açıkladı.",
-   "link": "https://www.trthaber.com/haber/gundem/bakan-gurlek-dort-faili-mechul-cinayet-daha-aydinlatildi-966428.html",
-   "zaman": "2026-12-13T18:05:00+03:00",
-   "kelimeler": [
-    "aydin",
-    "bakan",
-    "cinay",
-    "dort",
-    "faili",
-    "gurle",
-    "mechu"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "Hürriyet",
-    "Sözcü",
-    "NTV",
-    "AA"
-   ]
-  },
-  "ef5506c07d77": {
-   "id": "ef5506c07d77",
-   "kaynak": "Hürriyet",
-   "baslik": "Bakan Gürlek: 4 faili meçhul cinayet dosyasını yeniden ele aldık",
-   "ozet": "Adalet Bakanı Akın Gürlek, “Muş, Aydın, Ordu ve İstanbul’da 5 ila 14 yıldır aydınlatılmayı bekleyen dört ayrı soruşturma dosyasını yeniden ele aldık.” açıklamasında bulundu.",
-   "link": "https://www.hurriyet.com.tr/gundem/bakan-gurlek-4-faili-mechul-dosyayi-yeniden-ele-aldik-43413054",
-   "zaman": "2026-12-13T18:09:00+03:00",
-   "kelimeler": [
-    "aldik",
-    "bakan",
-    "cinay",
-    "dosya",
-    "ele",
-    "faili",
-    "gurle",
-    "mechu",
-    "yenid"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "ca1ec2f257b7"
-  },
   "b18c9818dbed": {
    "id": "b18c9818dbed",
    "kaynak": "Sözcü",
@@ -15188,7 +15141,8 @@
     "zirve"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "9f92df788b7b": {
    "id": "9f92df788b7b",
@@ -32047,7 +32001,8 @@
    "durum": "yeni",
    "oncelikli": false,
    "diger_kaynaklar": [
-    "NTV"
+    "NTV",
+    "BBC Türkçe"
    ]
   },
   "298fe111d3ee": {
@@ -32219,7 +32174,8 @@
     "uclem"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "e3eda3403809": {
    "id": "e3eda3403809",
@@ -32515,9 +32471,200 @@
    "durum": "tekrar",
    "oncelikli": true,
    "tekrar_of": "7496663ee5f9"
+  },
+  "0c975738fb7c": {
+   "id": "0c975738fb7c",
+   "kaynak": "AA",
+   "baslik": "AK Parti Balıkesir Milletvekili Canbey, AA \"Gazze üçlemesi\"nin önemini vurguladı",
+   "ozet": "AK Parti Balıkesir Milletvekili Mustafa Canbey, Anadolu Ajansının İsrail'in Gazze'deki soykırımını belgeleyen üçlemesi \"Kanıt\", \"Tanık\" ve \"Sanık\" kitaplarının önemini vurgulayarak, Uluslararası Ceza Mahkemesine delil olarak sunulduğunu belirtti.",
+   "link": "https://www.aa.com.tr/tr/gundem/ak-parti-balikesir-milletvekili-canbey-aa-gazze-uclemesinin-onemini-vurguladi/4161580",
+   "zaman": "2026-12-16T17:22:08+03:00",
+   "kelimeler": [
+    "aa",
+    "ak",
+    "balik",
+    "canbe",
+    "gazze",
+    "mille",
+    "nin",
+    "onemi",
+    "parti",
+    "uclem",
+    "vurgu"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "efd21026918a": {
+   "id": "efd21026918a",
+   "kaynak": "Hürriyet",
+   "baslik": "Emine Erdoğan'dan G20 Zirvesi açıklaması",
+   "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan'ın eşi Emine Erdoğan, 'G20 Miami Zirvesi’nin dünya barışına, ülkelerin refahına ve gelecek nesillerin huzuruna hizmet etmesini temenni ediyorum.' açıklamasında bulundu.",
+   "link": "https://www.hurriyet.com.tr/gundem/emine-erdogandan-g20-zirvesi-aciklamasi-43416596",
+   "zaman": "2026-12-16T17:55:00+03:00",
+   "kelimeler": [
+    "acikl",
+    "dan",
+    "emine",
+    "erdog",
+    "g20",
+    "zirve"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "b1af5d4871b2"
+  },
+  "2e184301e4eb": {
+   "id": "2e184301e4eb",
+   "kaynak": "Hürriyet",
+   "baslik": "Yasa dışı bahis paralarının izini sürdüler! 2 ilde 4 tutuklama",
+   "ozet": "Düzce ve Eskişehir'de yasa dışı bahis gelirlerinin transferine yönelik operasyonda 8 şüpheli yakalandı. Şüphelilerden 4'ü tutuklandı, 4'ü adli kontrolle bırakıldı.",
+   "link": "https://www.hurriyet.com.tr/gundem/yasa-disi-bahis-paralarinin-izini-surduler-2-ilde-4-tutuklama-43416597",
+   "zaman": "2026-12-16T17:55:00+03:00",
+   "kelimeler": [
+    "bahis",
+    "disi",
+    "ilde",
+    "izini",
+    "paral",
+    "surdu",
+    "tutuk",
+    "yasa"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
+  },
+  "d887b0df8417": {
+   "id": "d887b0df8417",
+   "kaynak": "BBC Türkçe",
+   "baslik": "Erdoğan S-400'ler konusunda Endonezya temasını doğruladı",
+   "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, G20 Liderler Zirvesi'nden dönüşünde uçakta S-400'ler ve bağlantılı olarak F-35'lerle ilgili açıklamalar yaptı. Erdoğan, Rus yapımı füzeler konusunda Endonezya ile \"temasları olduğunu\" doğruladı.",
+   "link": "https://www.bbc.com/turkce/articles/cmj6lj468plpo",
+   "zaman": "2026-12-16T17:59:45+03:00",
+   "kelimeler": [
+    "400",
+    "dogru",
+    "endon",
+    "erdog",
+    "konus",
+    "ler",
+    "temas"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "ddfe9ac86569"
+  },
+  "e5fca0b23bf6": {
+   "id": "e5fca0b23bf6",
+   "kaynak": "AA",
+   "baslik": "Milli güreşçi Rıza Kayaalp, öğrencilere \"başarı hikayesini\" anlattı",
+   "ozet": "Dünya ve Avrupa şampiyonu milli güreşçi Rıza Kayaalp, Ankara'da üniversite öğrencileriyle bir araya gelerek tecrübelerini paylaştı.",
+   "link": "https://www.aa.com.tr/tr/spor/milli-guresci-riza-kayaalp-ogrencilere-basari-hikayesini-anlatti/4161661",
+   "zaman": "2026-12-16T18:01:39+03:00",
+   "kelimeler": [
+    "anlat",
+    "basar",
+    "gures",
+    "hikay",
+    "kayaa",
+    "milli",
+    "ogren",
+    "riza"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
+  },
+  "466b255a1125": {
+   "id": "466b255a1125",
+   "kaynak": "Sözcü",
+   "baslik": "Terkos Gölü’nde kaybolan Enes Selim'in cansız bedeni bulundu",
+   "ozet": "",
+   "link": "https://www.sozcu.com.tr/terkos-golu-nde-kaybolan-enes-selim-in-cansiz-bedeni-bulundu-p390207",
+   "zaman": "2026-12-16T18:01:52+03:00",
+   "kelimeler": [
+    "beden",
+    "bulun",
+    "cansi",
+    "enes",
+    "golu",
+    "in",
+    "kaybo",
+    "nde",
+    "selim",
+    "terko"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "277426f0d72e": {
+   "id": "277426f0d72e",
+   "kaynak": "AA",
+   "baslik": "Anadolu Ajansının \"Gazze üçlemesi\" TBMM Genel Kurulunda",
+   "ozet": "AK Parti Balıkesir Milletvekili Canbey ve MHP İzmir Milletvekili Osmanağaoğlu, Anadolu Ajansının \"Kanıt\", \"Tanık\" ve \"Sanık\" kitaplarını, Cumhurbaşkanlığı İletişim Başkanlığı bütçesi üzerinde söz aldıklarında TBMM Genel Kurulu'nda gösterdi.",
+   "link": "https://www.aa.com.tr/tr/gundem/anadolu-ajansinin-gazze-uclemesi-tbmm-genel-kurulunda/4161663",
+   "zaman": "2026-12-16T18:02:52+03:00",
+   "kelimeler": [
+    "ajans",
+    "anado",
+    "gazze",
+    "genel",
+    "kurul",
+    "tbmm",
+    "uclem"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "3c0c2f30b0b4"
+  },
+  "78a4abe53193": {
+   "id": "78a4abe53193",
+   "kaynak": "AA",
+   "baslik": "İsrail ordusu, Suriye'nin Hermon Dağı'ndaki BM tesisini \"yanlışlıkla\" vurduğunu duyurdu",
+   "ozet": "İsrail ordusu, Suriye'nin Hermon Dağı'ndaki BM tesisinin top mermisiyle \"yanlışlıkla\" vurulduğunu duyururken yerel basın BM askerlerinden ölen ve yaralananlar olduğunu bildirdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/israil-ordusu-suriyenin-hermon-dagindaki-bm-tesisini-yanlislikla-vurdugunu-duyurdu/4161667",
+   "zaman": "2026-12-16T18:04:16+03:00",
+   "kelimeler": [
+    "bm",
+    "dagi",
+    "duyur",
+    "hermo",
+    "israi",
+    "ndaki",
+    "nin",
+    "ordus",
+    "suriy",
+    "tesis",
+    "vurdu",
+    "yanli"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "5653bc68bbf7": {
+   "id": "5653bc68bbf7",
+   "kaynak": "AA",
+   "baslik": "Hamas, Gazze Barış Kurulunu İsrail'in ihlallerini görmezden gelmekle suçladı",
+   "ozet": "Hamas, Gazze Barış Kurulunu, ateşkes anlaşmasının uygulanması için İsrail'e baskı yapmak yerine silahsızlanma konusuna odaklanarak İsrail'in ihlallerini görmezden gelmekle itham etti.",
+   "link": "https://www.aa.com.tr/tr/dunya/hamas-gazze-baris-kurulunu-israilin-ihlallerini-gormezden-gelmekle-sucladi/4161673",
+   "zaman": "2026-12-16T18:09:54+03:00",
+   "kelimeler": [
+    "baris",
+    "gazze",
+    "gelme",
+    "gorme",
+    "hamas",
+    "ihlal",
+    "in",
+    "israi",
+    "kurul",
+    "sucla"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "16.12 18:16:01  6 yeni haber",
   "16.12 18:01:34  1 yeni haber",
   "16.12 17:46:05  4 yeni haber",
   "16.12 17:31:29  6 yeni haber",
@@ -32716,8 +32863,7 @@
   "14.12 19:16:19  4 yeni haber",
   "14.12 19:01:32  3 yeni haber",
   "14.12 18:46:28  3 yeni haber",
-  "14.12 18:31:34  3 yeni haber",
-  "14.12 18:17:49  Paylaşıldı (otomatik, tek kart + Reels + Story + Facebook_reels): XHABER · İstanbul'da yaşayan Ukraynalı bir kadının, bir vatandaşla yaptığı soka"
+  "14.12 18:31:34  3 yeni haber"
  ],
  "otomatik": false
 }
