@@ -28424,7 +28424,10 @@
     "veril"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "Sözcü"
+   ]
   },
   "88fd6b6a708b": {
    "id": "88fd6b6a708b",
@@ -28488,9 +28491,94 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "22441ee144c2": {
+   "id": "22441ee144c2",
+   "kaynak": "AA",
+   "baslik": "Rusya: Ukrayna ve Avrupa dahil herkesin güvenlik çıkarlarını dikkate almaya hazırız",
+   "ozet": "Rusya Dışişleri Bakanı Sergey Lavrov, Ukrayna ve Avrupa dahil herkesin güvenlik çıkarlarını dikkate almaya hazır olduklarını belirterek, \"Ancak Avrupa'nın hangi pozisyonla bizimle müzakere etmek istediğini anlamak istiyoruz.\" ifadelerini kullandı.",
+   "link": "https://www.aa.com.tr/tr/dunya/rusya-ukrayna-ve-avrupa-dahil-herkesin-guvenlik-cikarlarini-dikkate-almaya-haziriz/4160700",
+   "zaman": "2026-12-16T02:15:45+03:00",
+   "kelimeler": [
+    "almay",
+    "avrup",
+    "cikar",
+    "dahil",
+    "dikka",
+    "guven",
+    "hazir",
+    "herke",
+    "rusya",
+    "ukray"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "9ba4eb4e9d75": {
+   "id": "9ba4eb4e9d75",
+   "kaynak": "AA",
+   "baslik": "Macron'dan öncü yapay zeka modellerinin üçüncü taraflar tarafından denetlenmesi çağrısı",
+   "ozet": "Fransa Cumhurbaşkanı Emmanuel Macron, öncü yapay zeka modellerinin bağımsız üçüncü taraflarca denetlenmesini istedi. Macron, bu modellerin tamamen yasa dışı davranışlara yol açabileceğini ve başka sistemlerin güvenliğini zayıflatabileceğini söyledi.",
+   "link": "https://www.aa.com.tr/tr/dunya/macrondan-oncu-yapay-zeka-modellerinin-ucuncu-taraflar-tarafindan-denetlenmesi-cagrisi/4160710",
+   "zaman": "2026-12-16T02:35:13+03:00",
+   "kelimeler": [
+    "cagri",
+    "dan",
+    "denet",
+    "macro",
+    "model",
+    "oncu",
+    "taraf",
+    "ucunc",
+    "yapay",
+    "zeka"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "10e4643052db": {
+   "id": "10e4643052db",
+   "kaynak": "AA",
+   "baslik": "Brezilya lideri Lula da Silva: Fosil yakıtlara bağımlılık dünya ekonomisi için bir zehir",
+   "ozet": "Brezilya Devlet Başkanı Luiz Inacio Lula da Silva, G20 Zirvesi'nde 18 yıl aradan sonra ilk kez iklim değişikliğinin \"görmezden gelindiğini\" belirterek, fosil yakıtlara bağımlılığın \"dünya ekonomisi için bir zehir\" olduğunu söyledi.",
+   "link": "https://www.aa.com.tr/tr/dunya/brezilya-lideri-lula-da-silva-fosil-yakitlara-bagimlilik-dunya-ekonomisi-icin-bir-zehir/4160729",
+   "zaman": "2026-12-16T03:08:51+03:00",
+   "kelimeler": [
+    "bagim",
+    "brezi",
+    "dunya",
+    "ekono",
+    "fosil",
+    "lider",
+    "lula",
+    "silva",
+    "yakit",
+    "zehir"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "aa00eda8854b": {
+   "id": "aa00eda8854b",
+   "kaynak": "Sözcü",
+   "baslik": "İki ilde eğitime kar tatili",
+   "ozet": "",
+   "link": "https://www.sozcu.com.tr/son-dakika-iki-ilde-egitime-kar-tatili-p389968",
+   "zaman": "2026-12-16T03:15:00+03:00",
+   "kelimeler": [
+    "egiti",
+    "iki",
+    "ilde",
+    "kar",
+    "tatil"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "9b6e46b5c14f"
   }
  },
  "kayit": [
+  "16.12 03:31:24  3 yeni haber",
   "16.12 03:16:01  1 yeni haber",
   "16.12 02:46:01  3 yeni haber",
   "16.12 02:31:13  3 yeni haber",
@@ -28689,8 +28777,7 @@
   "14.12 07:16:51  Otomatik paylaşım başarısız: An unknown error has occurred.  (kod 1/-)",
   "14.12 07:16:01  11 yeni haber",
   "14.12 07:02:20  Otomatik paylaşım başarısız: An unexpected error has occurred. Please retry your request later.  (kod 2/-)",
-  "14.12 07:01:23  3 yeni haber",
-  "14.12 06:16:02  1 yeni haber"
+  "14.12 07:01:23  3 yeni haber"
  ],
  "otomatik": false
 }
