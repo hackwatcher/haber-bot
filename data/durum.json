@@ -1,25 +1,5 @@
 {
  "haberler": {
-  "36a0a57f86e4": {
-   "id": "36a0a57f86e4",
-   "kaynak": "Hürriyet",
-   "baslik": "Eskişehir'de otomobilde egzoz gazından zehirlenen 2 genç yoğun bakımda",
-   "ozet": "Eskişehir'de bir binanın kapalı garajında otomobilin içinde otururken egzoz gazından zehirlendikleri belirtilen Melek P. (16) ile Samet Okan T. (18), hastaneye kaldırıldı. Yoğun bakımda tedavi altına alınan iki gencin hayati tehlikesinin bulunduğu öğrenildi.",
-   "link": "https://www.hurriyet.com.tr/gundem/eskisehirde-otomobilde-egzoz-gazindan-zehirlenen-2-genc-yogun-bakimda-43412314",
-   "zaman": "2026-12-13T06:37:34+03:00",
-   "kelimeler": [
-    "bakim",
-    "egzoz",
-    "eskis",
-    "gazin",
-    "genc",
-    "otomo",
-    "yogun",
-    "zehir"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "298a25dda5f3": {
    "id": "298a25dda5f3",
    "kaynak": "Hürriyet",
@@ -28891,7 +28871,10 @@
     "zekan"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "AA"
+   ]
   },
   "33af5925226b": {
    "id": "33af5925226b",
@@ -28914,9 +28897,142 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "eaf3a46ca7d6": {
+   "id": "eaf3a46ca7d6",
+   "kaynak": "AA",
+   "baslik": "Çin Devlet Başkanı Şi'den yapay zekanın insan odaklı ve kontrol edilebilir olması çağrısı:",
+   "ozet": "Çin Devlet Başkanı Şi Cinping, hızla gelişen yapay zeka ve akıllı teknolojilerin insan odaklı, güvenilir ve kontrol edilebilir olması, toplumların ilerlemesine ve halkların yaşam standartlarının yükseltilmesine hizmet etmesi gerektiğini söyledi.",
+   "link": "https://www.aa.com.tr/tr/dunya/cin-devlet-baskani-siden-yapay-zekanin-insan-odakli-ve-kontrol-edilebilir-olmasi-cagrisi/4160745",
+   "zaman": "2026-12-16T06:17:34+03:00",
+   "kelimeler": [
+    "baska",
+    "cagri",
+    "cin",
+    "den",
+    "devle",
+    "edile",
+    "insan",
+    "kontr",
+    "odakl",
+    "olmas",
+    "si",
+    "yapay",
+    "zekan"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "b22bae39756c"
+  },
+  "f66006fcc7a8": {
+   "id": "f66006fcc7a8",
+   "kaynak": "TRT Haber",
+   "baslik": "ABD Başkanı Donald Trump, BBC'ye açtığı hakaret davasında yeminli ifade vermeyi kabul etti",
+   "ozet": "ABD Başkanı Donald Trump'ın avukatı, Trump'ın BBC'ye karşı açtığı 10 milyar dolarlık hakaret davasında 19 Ocak'ta yemin altında soruları yanıtlamayı kabul ettiğini açıkladı.",
+   "link": "https://www.trthaber.com/haber/dunya/abd-baskani-donald-trump-bbcye-actigi-hakaret-davasinda-yeminli-ifade-vermeyi-kabul-etti-966706.html",
+   "zaman": "2026-12-16T06:23:00+03:00",
+   "kelimeler": [
+    "abd",
+    "actig",
+    "baska",
+    "bbc",
+    "davas",
+    "donal",
+    "etti",
+    "hakar",
+    "ifade",
+    "kabul",
+    "trump",
+    "verme",
+    "ye",
+    "yemin"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "79263df6ab63": {
+   "id": "79263df6ab63",
+   "kaynak": "TRT Haber",
+   "baslik": "Anthropic: İnsanların yapay zekaya ayak uyduramadığı dönem başladı",
+   "ozet": "Yapay zeka devi Anthropic'in İngiliz kurucu ortağı Jack Clark, teknolojinin insanlardan daha zeki hale geldiği varsayımsal an olan \"tekillik\" döneminin başladığını söyledi.",
+   "link": "https://www.trthaber.com/haber/dunya/anthropic-insanlarin-yapay-zekaya-ayak-uyduramadigi-donem-basladi-966707.html",
+   "zaman": "2026-12-16T06:25:00+03:00",
+   "kelimeler": [
+    "anthr",
+    "ayak",
+    "basla",
+    "donem",
+    "insan",
+    "uydur",
+    "yapay",
+    "zekay"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "fd299445b2b1": {
+   "id": "fd299445b2b1",
+   "kaynak": "TRT Haber",
+   "baslik": "İngiltere alt meclisinde kot pantolon krizi",
+   "ozet": "İngiltere'de İşçi Partili bir milletvekilinden, kot pantolon giydiği gerekçesiyle Avam Kamarası genel kurul salonundan ayrılması istendi.",
+   "link": "https://www.trthaber.com/haber/dunya/ingiltere-alt-meclisinde-kot-pantolon-krizi-966708.html",
+   "zaman": "2026-12-16T06:29:00+03:00",
+   "kelimeler": [
+    "alt",
+    "ingil",
+    "kot",
+    "krizi",
+    "mecli",
+    "panto"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "c3b240cb14a0": {
+   "id": "c3b240cb14a0",
+   "kaynak": "TRT Haber",
+   "baslik": "Siber güvenlik uzmanından siber saldırılar karşısında akıllı ev cihazları uyarısı",
+   "ozet": "Bir siber güvenlik uzmanının yapay zekadaki hızlı gelişmelerin siber saldırılara karşı savunmasızlığı artırabileceği uyarısında bulunmasının ardından, ev sahiplerine akıllı teknoloji kurulumunun tehlikelerini dikkatle değerlendirmeleri çağrısı yapıldı.",
+   "link": "https://www.trthaber.com/haber/dunya/siber-guvenlik-uzmanindan-siber-saldirilar-karsisinda-akilli-ev-cihazlari-uyarisi-966709.html",
+   "zaman": "2026-12-16T06:34:00+03:00",
+   "kelimeler": [
+    "akill",
+    "cihaz",
+    "ev",
+    "guven",
+    "karsi",
+    "saldi",
+    "siber",
+    "uyari",
+    "uzman"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "736f95854192": {
+   "id": "736f95854192",
+   "kaynak": "TRT Haber",
+   "baslik": "OpenAI'dan yapay zekanın yeni bir tehdidine ilişkin önemli uyarı",
+   "ozet": "OpenAI, yapay zekanın tehlikelerine ilişkin yeni ve önemli bir uyarıda bulundu.Son dönemdeki incelemelerin büyük bölümü OpenAI gibi yapay zeka şirketlerinin yol açabileceği güvenlik risklerine ve diğer tehlikelere odaklanırken şirket, bu araçların önemli insani yetileri…",
+   "link": "https://www.trthaber.com/haber/dunya/openaidan-yapay-zekanin-yeni-bir-tehdidine-iliskin-onemli-uyari-966710.html",
+   "zaman": "2026-12-16T06:37:00+03:00",
+   "kelimeler": [
+    "dan",
+    "ilisk",
+    "oneml",
+    "opena",
+    "tehdi",
+    "uyari",
+    "yapay",
+    "yeni",
+    "zekan"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "16.12 06:45:58  5 yeni haber",
   "16.12 06:31:36  2 yeni haber",
   "16.12 06:16:44  1 yeni haber",
   "16.12 06:16:44  Akış okunamadı: AA: HTTPSConnectionPool(host='www.aa.com.tr', port=443): Read timed out. (read timeout=20)",
@@ -29115,8 +29231,7 @@
   "14.12 08:31:51  Otomatik paylaşım başarısız: An unknown error has occurred.  (kod 1/-)",
   "14.12 08:31:23  3 yeni haber",
   "14.12 08:16:56  Otomatik paylaşım başarısız: An unknown error has occurred.  (kod 1/-)",
-  "14.12 08:16:01  5 yeni haber",
-  "14.12 08:02:39  Otomatik paylaşım başarısız: An unknown error has occurred.  (kod 1/-)"
+  "14.12 08:16:01  5 yeni haber"
  ],
  "otomatik": false
 }
