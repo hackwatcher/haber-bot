@@ -1,44 +1,5 @@
 {
  "haberler": {
-  "fb6e8e485c4b": {
-   "id": "fb6e8e485c4b",
-   "kaynak": "AA",
-   "baslik": "Antalya'da dereye düşen iki kardeş için arama çalışması başlatıldı",
-   "ozet": "Antalya'nın Serik ilçesindeki Tekke Deresi'ne düşen iki kardeş için arama çalışması başlatıldı.",
-   "link": "https://www.aa.com.tr/tr/gundem/antalyada-dereye-dusen-iki-kardes-icin-arama-calismasi-baslatildi-/4157479",
-   "zaman": "2026-12-13T17:21:19+03:00",
-   "kelimeler": [
-    "antal",
-    "arama",
-    "basla",
-    "calis",
-    "derey",
-    "dusen",
-    "iki",
-    "karde"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "TRT Haber"
-   ]
-  },
-  "3b495b5e01d3": {
-   "id": "3b495b5e01d3",
-   "kaynak": "TRT Haber",
-   "baslik": "Konya'da Şebiarus yoğunluğu",
-   "ozet": "Konya'da, \"İnsan Vakti\" temasıyla gerçekleştirilen Hazreti Mevlana'nın 753. Vuslat Yıl Dönümü Uluslararası Anma Törenleri'nin 7. gününde yerli ve yabancı turistler yoğunluk oluşturdu.",
-   "link": "https://www.trthaber.com/haber/turkiye/konyada-sebiarus-yogunlugu-966425.html",
-   "zaman": "2026-12-13T17:26:00+03:00",
-   "kelimeler": [
-    "konya",
-    "sebia",
-    "yogun"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "020955666508"
-  },
   "d6837163aa72": {
    "id": "d6837163aa72",
    "kaynak": "Hürriyet",
@@ -197,27 +158,6 @@
     "AA"
    ]
   },
-  "35200638a0db": {
-   "id": "35200638a0db",
-   "kaynak": "AA",
-   "baslik": "Antalya'da dereye düşen iki kardeş için arama çalışmaları sürüyor",
-   "ozet": "Antalya'nın Serik ilçesindeki Tekke Deresi'ne düşen iki kardeşi bulmak için başlatılan arama çalışmaları devam ediyor.",
-   "link": "https://www.aa.com.tr/tr/gundem/antalyada-dereye-dusen-iki-kardes-icin-arama-calismalari-suruyor/4157479",
-   "zaman": "2026-12-13T17:21:19+03:00",
-   "kelimeler": [
-    "antal",
-    "arama",
-    "calis",
-    "derey",
-    "dusen",
-    "iki",
-    "karde",
-    "suruy"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "fb6e8e485c4b"
-  },
   "ef5506c07d77": {
    "id": "ef5506c07d77",
    "kaynak": "Hürriyet",
@@ -357,29 +297,6 @@
    ],
    "durum": "yeni",
    "oncelikli": false
-  },
-  "38d7cc39b3e8": {
-   "id": "38d7cc39b3e8",
-   "kaynak": "AA",
-   "baslik": "Antalya'da dereye düşen iki kardeş için arama çalışmaları yarın devam edecek",
-   "ozet": "Antalya'nın Serik ilçesinde dereye düşen iki kardeşi arama çalışmalarına, havanın kararması nedeniyle yarın sabah devam edilecek.",
-   "link": "https://www.aa.com.tr/tr/gundem/antalyada-dereye-dusen-iki-kardes-icin-arama-calismalari-yarin-devam-edecek/4157479",
-   "zaman": "2026-12-13T17:21:19+03:00",
-   "kelimeler": [
-    "antal",
-    "arama",
-    "calis",
-    "derey",
-    "devam",
-    "dusen",
-    "edece",
-    "iki",
-    "karde",
-    "yarin"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "fb6e8e485c4b"
   },
   "debfaba567f3": {
    "id": "debfaba567f3",
@@ -21220,7 +21137,9 @@
    ],
    "durum": "yeni",
    "oncelikli": false,
-   "diger_kaynaklar": []
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "9da318587a87": {
    "id": "9da318587a87",
@@ -32107,7 +32026,10 @@
     "yaral"
    ],
    "durum": "yeni",
-   "oncelikli": true
+   "oncelikli": true,
+   "diger_kaynaklar": [
+    "Hürriyet"
+   ]
   },
   "1caf0d835b41": {
    "id": "1caf0d835b41",
@@ -32256,7 +32178,10 @@
     "yla"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "NTV"
+   ]
   },
   "298fe111d3ee": {
    "id": "298fe111d3ee",
@@ -32302,9 +32227,201 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "026cfecac30a": {
+   "id": "026cfecac30a",
+   "kaynak": "TRT Haber",
+   "baslik": "Rusya ile Ukrayna arasında yeni esir takası yapıldı",
+   "ozet": "Rusya Savunma Bakanlığı, Ukrayna ile yeniden yapılan esir takası kapsamında 502 Rus ve 502 Ukraynalı askerin serbest bırakıldığını bildirdi.",
+   "link": "https://www.trthaber.com/haber/dunya/rusya-ile-ukrayna-arasinda-yeni-esir-takasi-yapildi-966806.html",
+   "zaman": "2026-12-16T16:34:00+03:00",
+   "kelimeler": [
+    "arasi",
+    "esir",
+    "rusya",
+    "takas",
+    "ukray",
+    "yapil",
+    "yeni"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "2c11faeca68d"
+  },
+  "62328735ef26": {
+   "id": "62328735ef26",
+   "kaynak": "BBC Türkçe",
+   "baslik": "Memnu hakları iade edilen Abdullah Zeydan: 'Kayyumun gerekçesi ortadan kalktı'",
+   "ozet": "Yerine kayyum atanan Van Büyükşehir Belediye Başkanı Abdullah Zeydan'ın, mahkeme kararıyla yasaklanan hakları, yani memnu hakları iade edildi. BBC Türkçe'ye konuşan Zeydan, mahkeme kararı ile kayyum uygulamasının gerekçesini ortadan kaldırdığını söyledi.",
+   "link": "https://www.bbc.com/turkce/articles/c81dvwl5lp6no",
+   "zaman": "2026-12-16T16:58:29+03:00",
+   "kelimeler": [
+    "abdul",
+    "edile",
+    "gerek",
+    "hakla",
+    "iade",
+    "kalkt",
+    "kayyu",
+    "memnu",
+    "ortad",
+    "zeyda"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "f7ae0eda0646": {
+   "id": "f7ae0eda0646",
+   "kaynak": "AA",
+   "baslik": "Türkiye'nin F-35'leri \"hızlı bir şekilde\" alacak olması İsrail'in gündeminde",
+   "ozet": "ABD Başkanı Donald Trump'ın Türkiye'nin F-35 savaş uçaklarını \"hızlı bir şekilde\" alacağını açıklaması, İsrail basınında gündem oldu.",
+   "link": "https://www.aa.com.tr/tr/dunya/turkiyenin-f-35leri-hizli-bir-sekilde-alacak-olmasi-israilin-gundeminde-/4161543",
+   "zaman": "2026-12-16T17:16:24+03:00",
+   "kelimeler": [
+    "35",
+    "alaca",
+    "gunde",
+    "hizli",
+    "in",
+    "israi",
+    "leri",
+    "nin",
+    "olmas",
+    "sekil",
+    "turki"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "0469a46b8c86": {
+   "id": "0469a46b8c86",
+   "kaynak": "BBC Türkçe",
+   "baslik": "Türkiye-Mısır savunma işbirliği anlaşması neden önemli?",
+   "ozet": "Türkiye ve Mısır, son dönemde gelişen askeri ilişkiler kapsamında yeni bir anlaşmaya daha imza attı. İki ülke savunma bakanının imzaladığı \"Savunma İşbirliği Yol Haritası\", özellikle savunma sanayi alanında yeni projeler ve ortaklıklar başlatılması açısından önemli görülüyor.",
+   "link": "https://www.bbc.com/turkce/articles/c3ewveq0denro",
+   "zaman": "2026-12-16T17:17:15+03:00",
+   "kelimeler": [
+    "anlas",
+    "isbir",
+    "misir",
+    "neden",
+    "oneml",
+    "savun",
+    "turki"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "9256514ccdb3": {
+   "id": "9256514ccdb3",
+   "kaynak": "TRT Haber",
+   "baslik": "10,5 milyon kez indirilen KADES'te ihbarlara ortalama 67 dakikada ulaşıldı",
+   "ozet": "İçişleri Bakan Yardımcısı Kübra Güran Yiğitbaşı, Kadın Destek Uygulamasının KADES 10 milyon 457 bin 512 kez indirildiğini belirterek, \"Uygulama üzerinden 2 milyon 363 bin 323 ihbar alındı. İhbara ortalama ulaşma süresi ise 67 dakika oldu.\" dedi.",
+   "link": "https://www.trthaber.com/haber/gundem/105-milyon-kez-indirilen-kadeste-ihbarlara-ortalama-6-7-dakikada-ulasildi-966813.html",
+   "zaman": "2026-12-16T17:21:00+03:00",
+   "kelimeler": [
+    "10",
+    "67",
+    "dakik",
+    "ihbar",
+    "indir",
+    "kades",
+    "kez",
+    "milyo",
+    "ortal",
+    "te",
+    "ulasi"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "3c0c2f30b0b4": {
+   "id": "3c0c2f30b0b4",
+   "kaynak": "AA",
+   "baslik": "Anadolu Ajansının \"Gazze üçlemesi\" TBMM Genel Kurulunda",
+   "ozet": "AK Parti Balıkesir Milletvekili Mustafa Canbey, Anadolu Ajansının İsrail'in Gazze'deki soykırımını belgeleyen üçlemesi \"Kanıt\", \"Tanık\" ve \"Sanık\" kitaplarının önemini vurgulayarak, Uluslararası Ceza Mahkemesine delil olarak sunulduğunu belirtti.",
+   "link": "https://www.aa.com.tr/tr/gundem/anadolu-ajansinin-gazze-uclemesi-tbmm-genel-kurulunda/4161580",
+   "zaman": "2026-12-16T17:22:08+03:00",
+   "kelimeler": [
+    "ajans",
+    "anado",
+    "gazze",
+    "genel",
+    "kurul",
+    "tbmm",
+    "uclem"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "e3eda3403809": {
+   "id": "e3eda3403809",
+   "kaynak": "AA",
+   "baslik": "Gazze'de diyaliz hastaları İsrail ablukası nedeniyle hayati tehlikeyle karşı karşıya",
+   "ozet": "Ateşkese rağmen tıbbi malzeme kısıtlamasının sürdüğü Gazze'de diyaliz cihazlarının çalıştırılması ve sterilizasyonunda kullanılan sitrik asit tükenmek üzere; bu durum 683 böbrek yetmezliği hastasının hayatını tehdit ediyor.",
+   "link": "https://www.aa.com.tr/tr/dunya/gazzede-diyaliz-hastalari-israil-ablukasi-nedeniyle-hayati-tehlikeyle-karsi-karsiya/4161581",
+   "zaman": "2026-12-16T17:22:26+03:00",
+   "kelimeler": [
+    "abluk",
+    "diyal",
+    "gazze",
+    "hasta",
+    "hayat",
+    "israi",
+    "karsi",
+    "neden",
+    "tehli"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "62c69927b502": {
+   "id": "62c69927b502",
+   "kaynak": "Hürriyet",
+   "baslik": "Sivas'ta öğretmenleri taşıyan servis şarampole devrildi: 9 yaralı",
+   "ozet": "Sivas'ta köylerde görev yapan öğretmenleri taşıyan servis minibüsü, kar yağışı ve buzlanma nedeniyle kontrolden çıkarak şarampole devrildi. Kazada çoğu öğretmen 9 kişi yaralanırken, yaralılar kent merkezindeki hastanelere kaldırılarak tedavi altına alındı.",
+   "link": "https://www.hurriyet.com.tr/gundem/sivasta-ogretmenleri-tasiyan-servis-sarampole-devrildi-9-yarali-43416558",
+   "zaman": "2026-12-16T17:23:00+03:00",
+   "kelimeler": [
+    "devri",
+    "ogret",
+    "saram",
+    "servi",
+    "sivas",
+    "ta",
+    "tasiy",
+    "yaral"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "a28e39907433"
+  },
+  "8aee3f8243b9": {
+   "id": "8aee3f8243b9",
+   "kaynak": "NTV",
+   "baslik": "Cumhurbaşkanı Erdoğan: F-35 ayrı, KAAN ayrı; S-400'ler için Endonezya'yla da temasımız oldu",
+   "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, Türkiye'nin F-35 programına yeniden dahil edilmesi yönündeki siyasi iradenin güçlendiğini söyledi. Erdoğan, S-400'ler için Endonezya ile görüşüldüğünü de belirtti.",
+   "link": "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-f-35-ayri-kaan-ayri-s-400ler-icin-endonezyayla-da-temasimiz-oldu-1755845",
+   "zaman": "2026-12-16T17:29:21+03:00",
+   "kelimeler": [
+    "35",
+    "400",
+    "ayri",
+    "cumhu",
+    "endon",
+    "erdog",
+    "kaan",
+    "ler",
+    "temas",
+    "yla"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "ddfe9ac86569"
   }
  },
  "kayit": [
+  "16.12 17:31:29  6 yeni haber",
   "16.12 17:17:48  Paylaşıldı (otomatik, 4 slaytlık karusel + Reels + Facebook_reels): AA · TFF, 2027 yılının FIFA hakemleri listesini açıkladı",
   "16.12 17:15:56  4 yeni haber",
   "16.12 17:01:30  10 yeni haber",
@@ -32503,8 +32620,7 @@
   "14.12 18:31:34  3 yeni haber",
   "14.12 18:17:49  Paylaşıldı (otomatik, tek kart + Reels + Story + Facebook_reels): XHABER · İstanbul'da yaşayan Ukraynalı bir kadının, bir vatandaşla yaptığı soka",
   "14.12 18:16:12  2 yeni haber",
-  "14.12 18:01:39  1 yeni haber",
-  "14.12 17:46:10  2 yeni haber"
+  "14.12 18:01:39  1 yeni haber"
  ],
  "otomatik": false
 }
