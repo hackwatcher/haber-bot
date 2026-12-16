@@ -1,28 +1,5 @@
 {
  "haberler": {
-  "3576c958a531": {
-   "id": "3576c958a531",
-   "kaynak": "NTV",
-   "baslik": "Tarım ve Orman Bakanlığı 128 personel alımı başvuruları 2026. Başvurular ne zaman, şartlar neler?",
-   "ozet": "Kamu kurumlarında görev almak isteyen lisans, ön lisans ve lise mezunu adaylar, Tarım ve Orman Bakanlığı 128 personel alımı başvurularının başlamasını bekliyor. Bakanlığın taşra teşkilatı hizmet birimlerinde çalıştırılmak üzere 128 sözleşmeli personel alımı gerçekleştirecek.",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-tarim-ve-orman-bakanligi-128-personel-alimi-basvurulari-2026-basvurular-ne-zaman-sartlar-neler-1755257",
-   "zaman": "2026-12-13T08:39:36+03:00",
-   "kelimeler": [
-    "128",
-    "2026",
-    "alimi",
-    "bakan",
-    "basvu",
-    "neler",
-    "orman",
-    "perso",
-    "sartl",
-    "tarim",
-    "zaman"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "eb77141311e6": {
    "id": "eb77141311e6",
    "kaynak": "AA",
@@ -29366,7 +29343,10 @@
     "yeni"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "0fc5c9b2bd46": {
    "id": "0fc5c9b2bd46",
@@ -29388,9 +29368,55 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "cc0f9321288a": {
+   "id": "cc0f9321288a",
+   "kaynak": "TRT Haber",
+   "baslik": "ABD ve Çin liderleri, G20 Zirvesi sonrası Miami'de bir araya geldi",
+   "ozet": "ABD Başkanı Donald Trump, Florida eyaletinin Miami kentinde düzenlenen G20 Zirvesi'nin ardından Çin Devlet Başkanı Şi Cinping ile ikili görüşme gerçekleştirdi.",
+   "link": "https://www.trthaber.com/haber/dunya/abd-ve-cin-liderleri-g20-zirvesi-sonrasi-miamide-bir-araya-geldi-966725.html",
+   "zaman": "2026-12-16T08:25:00+03:00",
+   "kelimeler": [
+    "abd",
+    "araya",
+    "cin",
+    "g20",
+    "geldi",
+    "lider",
+    "miami",
+    "sonra",
+    "zirve"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "475b8559fbcd": {
+   "id": "475b8559fbcd",
+   "kaynak": "TRT Haber",
+   "baslik": "Reel sektörde ihracat ve istihdam artışı için 2 milyar avroluk yeni finansman imkanı",
+   "ozet": "Hazine ve Maliye Bakanlığı, ihracat yapan ya da yüksek ihracat potansiyeline sahip firmaların uzun vadeli yatırım ve finansman ihtiyaçlarının uygun koşullarla giderilmesi için 2 milyar euroluk destek imkanı oluşturdu.",
+   "link": "https://www.trthaber.com/haber/ekonomi/reel-sektorde-ihracat-ve-istihdam-artisi-icin-2-milyar-avroluk-yeni-finansman-imkani-966724.html",
+   "zaman": "2026-12-16T08:26:00+03:00",
+   "kelimeler": [
+    "artis",
+    "avrol",
+    "finan",
+    "ihrac",
+    "imkan",
+    "istih",
+    "milya",
+    "reel",
+    "sekto",
+    "yeni"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "2d75839266ca"
   }
  },
  "kayit": [
+  "16.12 08:46:31  1 yeni haber",
+  "16.12 08:46:31  Akış okunamadı: AA: HTTPSConnectionPool(host='www.aa.com.tr', port=443): Read timed out. (read timeout=20)",
   "16.12 08:31:28  2 yeni haber",
   "16.12 08:18:50  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): Sözcü · Hatay güne depremle uyandı",
   "16.12 08:01:27  5 yeni haber",
@@ -29588,9 +29614,7 @@
   "14.12 10:01:26  5 yeni haber",
   "14.12 09:46:18  6 yeni haber",
   "14.12 09:33:36  Paylaşıldı (otomatik, 4 slaytlık karusel + Reels + Facebook_reels): TRT Haber · Bursada iki işçi servisi kaza yaptı: Yaralılar var",
-  "14.12 09:31:24  4 yeni haber",
-  "14.12 09:18:44  Otomatik paylaşım başarısız: An unexpected error has occurred. Please retry your request later.  (kod 2/-)",
-  "14.12 09:15:58  3 yeni haber"
+  "14.12 09:31:24  4 yeni haber"
  ],
  "otomatik": false
 }
