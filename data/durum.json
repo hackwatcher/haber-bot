@@ -1,44 +1,5 @@
 {
  "haberler": {
-  "84d7bbb59a3f": {
-   "id": "84d7bbb59a3f",
-   "kaynak": "AA",
-   "baslik": "Türkiye'nin petrol ithalatı ekimde yüzde 3,70 azaldı",
-   "ozet": "Türkiye'nin toplam petrol ve petrol ürünleri ithalatı, ekimde geçen yılın aynı ayına göre yüzde 3,70 azalarak 4 milyon 284 bin 275 ton oldu.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/turkiyenin-petrol-ithalati-ekimde-yuzde-3-70-azaldi/4157293",
-   "zaman": "2026-12-13T11:58:57+03:00",
-   "kelimeler": [
-    "70",
-    "azald",
-    "ekimd",
-    "ithal",
-    "nin",
-    "petro",
-    "turki",
-    "yuzde"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": []
-  },
-  "eca94def27f2": {
-   "id": "eca94def27f2",
-   "kaynak": "TRT Haber",
-   "baslik": "Niğde'de bir apartmanın istinat duvarı çöktü",
-   "ozet": "Niğde'de bir apartmanın istinat duvarı çöktü. Çökmeyle hasar oluşan bölgede ekiplerce güvenlik önlemi alındı.",
-   "link": "https://www.trthaber.com/haber/turkiye/nigdede-bir-apartmanin-istinat-duvari-coktu-966399.html",
-   "zaman": "2026-12-13T11:51:00+03:00",
-   "kelimeler": [
-    "apart",
-    "coktu",
-    "duvar",
-    "istin",
-    "nigde"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "8a0ab4cf153c"
-  },
   "aef492a5e59b": {
    "id": "aef492a5e59b",
    "kaynak": "AA",
@@ -29388,11 +29349,20 @@
     "ucunc",
     "yapil"
    ],
-   "durum": "yeni",
+   "durum": "paylasildi",
    "oncelikli": true,
    "diger_kaynaklar": [
     "AA"
-   ]
+   ],
+   "paylasildi": "2026-12-16T12:03:39.727694+03:00",
+   "ig_id": "17906999472377346",
+   "reels_id": "18141458677635605",
+   "story_id": null,
+   "yorum_id": null,
+   "fb_id": null,
+   "fb_reels_id": "1519896559997937",
+   "slayt": 6,
+   "kanca": "3. TOPLANTI HAFTAYA"
   },
   "df30f41bb9b6": {
    "id": "df30f41bb9b6",
@@ -29902,7 +29872,10 @@
     "yuzde"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "6800bbe0f0fa": {
    "id": "6800bbe0f0fa",
@@ -30413,9 +30386,365 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "2e32c1461602": {
+   "id": "2e32c1461602",
+   "kaynak": "AA",
+   "baslik": "Milli atlet İsmail Nezir'e göre Avrupa Oyunları'nda başarı için destek önemli",
+   "ozet": "Milli atlet İsmail Nezir, İstanbul 2027 Avrupa Oyunları'nda Türk halkının desteğiyle başarılı olacaklarına inandığını söyledi.",
+   "link": "https://www.aa.com.tr/tr/spor/milli-atlet-ismail-nezire-gore-avrupa-oyunlarinda-basari-icin-destek-onemli/4160899",
+   "zaman": "2026-12-16T11:04:44+03:00",
+   "kelimeler": [
+    "atlet",
+    "avrup",
+    "basar",
+    "deste",
+    "gore",
+    "ismai",
+    "milli",
+    "nda",
+    "nezir",
+    "oneml",
+    "oyunl"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "d8a4801390a5": {
+   "id": "d8a4801390a5",
+   "kaynak": "AA",
+   "baslik": "Türk bilim insanlarının da katkısıyla yılı 36 saat ve 9 gün süren iki ötegezegen keşfedildi",
+   "ozet": "AÜ Fen Fakültesi Astronomi ve Uzay Bilimleri Bölümü Astrofizik Ana Bilim Dalı araştırma görevlisi Dr. Yalçınkaya ve çalışma arkadaşları, aynı yıldızın çevresinde dolanan, birinin yılı 36 saat, diğerinin yılı ise 9 gün süren iki ötegezegen keşfetti.",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/turk-bilim-insanlarinin-da-katkisiyla-yili-36-saat-ve-9-gun-suren-iki-otegezegen-kesfedildi/4160914",
+   "zaman": "2026-12-16T11:09:26+03:00",
+   "kelimeler": [
+    "36",
+    "bilim",
+    "gun",
+    "iki",
+    "insan",
+    "katki",
+    "kesfe",
+    "otege",
+    "saat",
+    "suren",
+    "turk",
+    "yili"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "2b846730699c": {
+   "id": "2b846730699c",
+   "kaynak": "TRT Haber",
+   "baslik": "Türkiye'den Pakistan'da gerçekleştirilen terör saldırısına tepki",
+   "ozet": "Dışişleri Bakanlığı, Pakistan'ın Belucistan eyaletinde gerçekleştirilen terör saldırısını şiddetle kınadı.",
+   "link": "https://www.trthaber.com/haber/gundem/turkiyeden-pakistanda-gerceklestirilen-teror-saldirisina-tepki-966756.html",
+   "zaman": "2026-12-16T11:16:00+03:00",
+   "kelimeler": [
+    "den",
+    "gerce",
+    "pakis",
+    "saldi",
+    "tepki",
+    "teror",
+    "turki"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "b87235aea795"
+  },
+  "63d469fb1ce8": {
+   "id": "63d469fb1ce8",
+   "kaynak": "TRT Haber",
+   "baslik": "Katil İsrail Gazze Şeridi'nde Filistinlilere ait konutları yıkmaya devam ediyor",
+   "ozet": "Gazze Şeridi'ndeki ateşkese rağmen saldırılarını sürdüren İsrail ordusu, Deyr elBelah'ta Filistinlilere ait 2 evi patlayıcılarla yıktı, Gazze kentinde 3 binayı havaya uçurdu.",
+   "link": "https://www.trthaber.com/haber/dunya/katil-israil-gazze-seridinde-filistinlilere-ait-konutlari-yikmaya-devam-ediyor-966763.html",
+   "zaman": "2026-12-16T11:26:00+03:00",
+   "kelimeler": [
+    "ait",
+    "devam",
+    "ediyo",
+    "filis",
+    "gazze",
+    "israi",
+    "katil",
+    "konut",
+    "nde",
+    "serid",
+    "yikma"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "4991ba983160": {
+   "id": "4991ba983160",
+   "kaynak": "TRT Haber",
+   "baslik": "54 ilde nitelikli dolandırıcılık operasyonu: 185 şüpheli yakalandı",
+   "ozet": "54 ilde nitelikli dolandırıcılık suçlarına yönelik polis tarafından düzenlenen operasyonlarda vatandaşları 2 milyar 25 milyon lira dolandırdığı tespit edilen 185 şüpheli yakalandı.",
+   "link": "https://www.trthaber.com/haber/turkiye/54-ilde-nitelikli-dolandiricilik-operasyonu-185-supheli-yakalandi-966760.html",
+   "zaman": "2026-12-16T11:37:00+03:00",
+   "kelimeler": [
+    "185",
+    "54",
+    "dolan",
+    "ilde",
+    "nitel",
+    "opera",
+    "suphe",
+    "yakal"
+   ],
+   "durum": "yeni",
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "Hürriyet"
+   ]
+  },
+  "74f87dc8d863": {
+   "id": "74f87dc8d863",
+   "kaynak": "AA",
+   "baslik": "ABD'nin süpersonik uçuşlarda uygulanan 53 yıllık yasağı kaldırmaya yönelik adımı gündemde",
+   "ozet": "ABD'de ses hızını aşan ticari uçakların kullanımının önündeki 53 yıllık yasağın kaldırılmasına yönelik adımın, ticari hava ulaşımında köklü değişimlere yol açabileceği tartışılıyor.",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/abdnin-supersonik-ucuslarda-uygulanan-53-yillik-yasagi-kaldirmaya-yonelik-adimi-gundemde/4160960",
+   "zaman": "2026-12-16T11:37:46+03:00",
+   "kelimeler": [
+    "53",
+    "abd",
+    "adimi",
+    "gunde",
+    "kaldi",
+    "nin",
+    "super",
+    "ucusl",
+    "uygul",
+    "yasag",
+    "yilli",
+    "yonel"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "59ee4d31f89e"
+  },
+  "6931fdb8774b": {
+   "id": "6931fdb8774b",
+   "kaynak": "TRT Haber",
+   "baslik": "İstanbul'da hava kirliliği azaldı: İşte en temiz ve en kirli ilçeler",
+   "ozet": "İstanbul Teknik Üniversitesi İTÜ bünyesinde yapılan çalışma, kentteki hava kirliliğinin kasım ayında geçen yılın aynı dönemine göre yüzde 38 azaldığını ortaya koydu.",
+   "link": "https://www.trthaber.com/haber/cevre/istanbulda-hava-kirliligi-azaldi-iste-en-temiz-ve-en-kirli-ilceler-966762.html",
+   "zaman": "2026-12-16T11:41:00+03:00",
+   "kelimeler": [
+    "azald",
+    "hava",
+    "ilcel",
+    "istan",
+    "iste",
+    "kirli",
+    "temiz"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "95058ee64e52"
+  },
+  "19d667e574f1": {
+   "id": "19d667e574f1",
+   "kaynak": "Hürriyet",
+   "baslik": "54 ilde 2 milyar liralık dolandırıcılık operasyonu: 185 gözaltı",
+   "ozet": "54 ilde düzenlenen nitelikli dolandırıcılık operasyonlarında 185 şüpheli yakalandı. Vatandaşların 2 milyar 25 milyon lira dolandırıldığı tespit edildi.",
+   "link": "https://www.hurriyet.com.tr/gundem/54-ilde-2-milyar-liralik-dolandiricilik-operasyonu-185-gozalti-43416006",
+   "zaman": "2026-12-16T11:44:21+03:00",
+   "kelimeler": [
+    "185",
+    "54",
+    "dolan",
+    "gozal",
+    "ilde",
+    "liral",
+    "milya",
+    "opera"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "4991ba983160"
+  },
+  "915b319b368d": {
+   "id": "915b319b368d",
+   "kaynak": "AA",
+   "baslik": "Çanakkale Savaşları'nın batıkları sanal gerçeklikle keşfediliyor",
+   "ozet": "Çanakkale Savaşları'nın su altında kalan tarihi mirası, Çanakkale Onsekiz Mart Üniversitesi bünyesinde kurulan 1915 Su Altı Sanal Müzesi'nde sanal gerçeklik teknolojisiyle ziyaretçilere tanıtılıyor.",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/canakkale-savaslarinin-batiklari-sanal-gerceklikle-kesfediliyor/4160969",
+   "zaman": "2026-12-16T11:45:23+03:00",
+   "kelimeler": [
+    "batik",
+    "canak",
+    "gerce",
+    "kesfe",
+    "nin",
+    "sanal",
+    "savas"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "96a88be05d43": {
+   "id": "96a88be05d43",
+   "kaynak": "Hürriyet",
+   "baslik": "Vatandaşı 2 milyarlık TL dolandırdılar! 54 ilde operasyon: 185 gözaltı",
+   "ozet": "İçişleri Bakanlığı'ndan yapılan açıklamaya göre 54 ilde düzenlenen operasyonlarda, vatandaşları 2 milyar 25 milyon TL dolandırdıkları tespit edilen 185 şüpheli yakalandı.",
+   "link": "https://www.hurriyet.com.tr/gundem/2-milyarlik-tllik-dolandiricilik-54-ilde-operasyon-285-gozalti-43416000",
+   "zaman": "2026-12-16T11:46:00+03:00",
+   "kelimeler": [
+    "185",
+    "54",
+    "dolan",
+    "gozal",
+    "ilde",
+    "milya",
+    "opera",
+    "tl",
+    "vatan"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "4991ba983160"
+  },
+  "3bceadb2a455": {
+   "id": "3bceadb2a455",
+   "kaynak": "Hürriyet",
+   "baslik": "Samsun'da dükkana gelen şaşırıyor: Avronun turşusunu kurdu! 'İnşallah Avro arttıkça bunun fiyatı da artmaz'",
+   "ozet": "Samsun'da yaşayan turşucu İlkay Tozlu'nun (43) tezgahında satışa sunduğu 130 çeşit turşunun arasındaki avro, yumurta ve yeşil kabuklu fındık turşuları ilgi çekiyor.",
+   "link": "https://www.hurriyet.com.tr/gundem/samsunda-dukkana-gelen-sasiriyor-avronun-tursusunu-kurdu-insallah-avro-arttikca-bunun-fiyati-da-artmaz-43416013",
+   "zaman": "2026-12-16T11:48:30+03:00",
+   "kelimeler": [
+    "artma",
+    "artti",
+    "avro",
+    "avron",
+    "bunun",
+    "dukka",
+    "fiyat",
+    "gelen",
+    "insal",
+    "kurdu",
+    "samsu",
+    "sasir",
+    "tursu"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "3509762d748b": {
+   "id": "3509762d748b",
+   "kaynak": "AA",
+   "baslik": "Fenerbahçe Medicana, CEV Şampiyonlar Ligi'nde yarın Numia Vero Volley'e konuk olacak",
+   "ozet": "Fenerbahçe Medicana Kadın Voleybol Takımı, CEV Şampiyonlar Ligi C Grubu'nun üçüncü haftasında yarın İtalya'nın Numia Vero Volley ekibiyle deplasmanda karşı karşıya gelecek.",
+   "link": "https://www.aa.com.tr/tr/spor/fenerbahce-medicana-cev-sampiyonlar-liginde-yarin-numia-vero-volleye-konuk-olacak/4160971",
+   "zaman": "2026-12-16T11:49:00+03:00",
+   "kelimeler": [
+    "cev",
+    "fener",
+    "konuk",
+    "ligi",
+    "medic",
+    "nde",
+    "numia",
+    "olaca",
+    "sampi",
+    "vero",
+    "volle",
+    "yarin"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
+  },
+  "67743c0b83a1": {
+   "id": "67743c0b83a1",
+   "kaynak": "Hürriyet",
+   "baslik": "Yüksekova'da dondurucu soğukta su mücadelesi: Çığ tehlikesine rağmen 10 kilometre yürüdüler",
+   "ozet": "Hakkari'nin Yüksekova ilçesine bağlı Kadıköy'de içme suyu şebekesi donunca, 3 bin kişinin yaşadığı köye su ulaştırmak isteyen 30 köylü, çığ tehlikesi ve 1 metreyi aşan kara rağmen 10 kilometre yürüyerek depoya ulaştı.",
+   "link": "https://www.hurriyet.com.tr/gundem/yuksekovada-dondurucu-sogukta-su-mucadelesi-cig-tehlikesine-ragmen-10-kilometre-yuruduler-43416027",
+   "zaman": "2026-12-16T11:52:03+03:00",
+   "kelimeler": [
+    "10",
+    "cig",
+    "dondu",
+    "kilom",
+    "mucad",
+    "ragme",
+    "soguk",
+    "su",
+    "tehli",
+    "yukse",
+    "yurud"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "560cc4a86b4e": {
+   "id": "560cc4a86b4e",
+   "kaynak": "AA",
+   "baslik": "Netanyahu gitti, ancak işgal devam ediyor",
+   "ozet": "Netanyahu görevden ayrılmış olabilir, ancak işgal sona erene ve Filistin özgürlüğüne kavuşana dek Filistinlilerin adalet ve ulusal bağımsızlık mücadelesi yarım kalacak.",
+   "link": "https://www.aa.com.tr/tr/analiz/netanyahu-gitti-ancak-isgal-devam-ediyor/4160978",
+   "zaman": "2026-12-16T11:54:11+03:00",
+   "kelimeler": [
+    "ancak",
+    "devam",
+    "ediyo",
+    "gitti",
+    "isgal",
+    "netan"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "38838931b6de": {
+   "id": "38838931b6de",
+   "kaynak": "AA",
+   "baslik": "ABD'de seçmenlerin yüzde 62'si, İran'a saldırıların soruşturulmasını istiyor",
+   "ozet": "ABD'de yapılan bir anket, seçmenlerin yüzde 62'sinin, Başkan Donald Trump yönetiminin 28 Şubat'ta İran'a saldırı başlatma kararının Kongre tarafından soruşturulmasını istediğini ortaya koydu.",
+   "link": "https://www.aa.com.tr/tr/dunya/abdde-secmenlerin-yuzde-62si-irana-saldirilarin-sorusturulmasini-istiyor/4160980",
+   "zaman": "2026-12-16T11:55:31+03:00",
+   "kelimeler": [
+    "62",
+    "abd",
+    "iran",
+    "istiy",
+    "saldi",
+    "secme",
+    "si",
+    "sorus",
+    "yuzde"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "180ebd5f9efd": {
+   "id": "180ebd5f9efd",
+   "kaynak": "AA",
+   "baslik": "İsrail basını: Netanyahu askeri yetkilileri siyasi nedenlerle İran'a saldırıları reddetmekle suçladı",
+   "ozet": "Eski İsrail Başbakanı Binyamin Netanyahu'nun görevini bırakmadan önce üst düzey askeri yetkilileri siyasi nedenlerden dolayı İran'a saldırıları reddetmekle suçladığı belirtildi.",
+   "link": "https://www.aa.com.tr/tr/dunya/israil-basini-netanyahu-askeri-yetkilileri-siyasi-nedenlerle-irana-saldirilari-reddetmekle-sucladi/4160981",
+   "zaman": "2026-12-16T11:57:05+03:00",
+   "kelimeler": [
+    "asker",
+    "basin",
+    "iran",
+    "israi",
+    "neden",
+    "netan",
+    "redde",
+    "saldi",
+    "siyas",
+    "sucla",
+    "yetki"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "16.12 12:03:39  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): TRT Haber · Asgari ücret üçüncü toplantısı haftaya yapılacak",
+  "16.12 12:01:22  11 yeni haber",
   "16.12 11:46:00  8 yeni haber",
   "16.12 11:31:15  16 yeni haber",
   "16.12 11:15:58  16 yeni haber",
@@ -30613,9 +30942,7 @@
   "14.12 13:16:26  2 yeni haber",
   "14.12 13:01:43  4 yeni haber",
   "14.12 12:48:05  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): AA · Havacılığın acil müdahale gücü ARFF ekipleri, olası uçak kazalarına ka",
-  "14.12 12:46:09  5 yeni haber",
-  "14.12 12:31:21  5 yeni haber",
-  "14.12 12:16:13  7 yeni haber"
+  "14.12 12:46:09  5 yeni haber"
  ],
  "otomatik": false
 }
