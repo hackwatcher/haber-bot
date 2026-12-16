@@ -1,29 +1,5 @@
 {
  "haberler": {
-  "1c91def33c0b": {
-   "id": "1c91def33c0b",
-   "kaynak": "NTV",
-   "baslik": "Deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 14 Aralık 2026",
-   "ozet": "Son depremler...Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler.. 14 Aralık 2026 deprem son dakika haberleri haberin detayında...Artçı deprem mi oldu? Son deprem büyüklüğü ne kadar? Yakınımdaki depremler nelerdir?",
-   "link": "https://www.ntv.com.tr/turkiye/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-izmir-ve-il-il-afad-son-depremler-14-aralik-2026-1755377",
-   "zaman": "2026-12-14T00:00:00+03:00",
-   "kelimeler": [
-    "14",
-    "2026",
-    "afad",
-    "ankar",
-    "arali",
-    "az",
-    "depre",
-    "il",
-    "istan",
-    "izmir",
-    "nered"
-   ],
-   "durum": "engelli",
-   "oncelikli": true,
-   "diger_kaynaklar": []
-  },
   "cfa69012a838": {
    "id": "cfa69012a838",
    "kaynak": "Hürriyet",
@@ -32398,7 +32374,10 @@
     "taleb"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "02cdc276b8a2": {
    "id": "02cdc276b8a2",
@@ -32753,8 +32732,17 @@
     "saint",
     "sampi"
    ],
-   "durum": "yeni",
-   "oncelikli": true
+   "durum": "paylasildi",
+   "oncelikli": true,
+   "paylasildi": "2026-12-17T00:03:46.429831+03:00",
+   "ig_id": "18085188746550706",
+   "reels_id": "17960268702100891",
+   "story_id": null,
+   "yorum_id": null,
+   "fb_id": null,
+   "fb_reels_id": "2270070373859272",
+   "slayt": 5,
+   "kanca": "PSG KUPAYI TEKRAR KAZANDI"
   },
   "da02228ec2c5": {
    "id": "da02228ec2c5",
@@ -33500,9 +33488,142 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "7f488f5bc136"
+  },
+  "bf7fd8480299": {
+   "id": "bf7fd8480299",
+   "kaynak": "TRT Haber",
+   "baslik": "Cumhurbaşkanlığının 2027 bütçesi kabul edildi",
+   "ozet": "Cumhurbaşkanlığı ile bağlı ve ilgili kurumların 2027 yılı bütçe teklifleri ve 2025 yılı kesin hesapları TBMM Genel Kurulunda oylanarak kabul edildi.",
+   "link": "https://www.trthaber.com/haber/gundem/cumhurbaskanliginin-2027-butcesi-kabul-edildi-966844.html",
+   "zaman": "2026-12-16T23:34:00+03:00",
+   "kelimeler": [
+    "2027",
+    "butce",
+    "cumhu",
+    "edild",
+    "kabul"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "e09dc209db5b"
+  },
+  "121c8bd1ad3f": {
+   "id": "121c8bd1ad3f",
+   "kaynak": "TRT Haber",
+   "baslik": "Dışişleri'nden İsrail'e tepki",
+   "ozet": "Dışişleri Bakanlığı, Suriyede BM yerleşkesine ait gözlem noktasını hedef alan saldırının İsrailin uluslararası hukuku hiçe sayan eylemlerinin yeni bir örneği olduğunu açıkladı.",
+   "link": "https://www.trthaber.com/haber/gundem/disislerinden-israile-tepki-966845.html",
+   "zaman": "2026-12-16T23:44:00+03:00",
+   "kelimeler": [
+    "disis",
+    "israi",
+    "nden",
+    "tepki"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "269669e806b2": {
+   "id": "269669e806b2",
+   "kaynak": "AA",
+   "baslik": "Türkiye, İsrail'in Suriye'deki BM saldırısının uluslararası hukuku hiçe sayan bir örnek olduğunu bildirdi",
+   "ozet": "Dışişleri Bakanlığı, İsrail'in Suriye'deki Birleşmiş Milletler Ateşkes Gözlem Gücü'ne (UNDOF) ait yerleşkeyi hedef alan saldırısının, İsrail’in uluslararası hukuku hiçe sayan eylemlerinin yeni bir örneği olduğunu belirtti.",
+   "link": "https://www.aa.com.tr/tr/gundem/turkiye-israilin-suriyedeki-bm-saldirisinin-uluslararasi-hukuku-hice-sayan-bir-ornek-oldugunu-bildirdi/4162007",
+   "zaman": "2026-12-16T23:46:23+03:00",
+   "kelimeler": [
+    "bildi",
+    "bm",
+    "deki",
+    "hice",
+    "hukuk",
+    "in",
+    "israi",
+    "oldug",
+    "ornek",
+    "saldi",
+    "sayan",
+    "suriy",
+    "turki",
+    "ulusl"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "aaea9e13303a": {
+   "id": "aaea9e13303a",
+   "kaynak": "AA",
+   "baslik": "Irak Başbakanı Zeydi'den orduya Ketaib Hizbullah'ın bulunduğu bölgeye ilerleme talimatı",
+   "ozet": "Irak Başbakanı Ali ez-Zeydi, orduya Ketaib Hizbullah'ın faaliyet gösterdiği ve petrol sahalarına sahip tartışmalı Curf en-Nasr bölgesine ilerleme talimatı verdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/irak-basbakani-zeydiden-orduya-ketaib-hizbullahin-bulundugu-bolgeye-ilerleme-talimati/4162012",
+   "zaman": "2026-12-16T23:49:16+03:00",
+   "kelimeler": [
+    "basba",
+    "bolge",
+    "bulun",
+    "den",
+    "hizbu",
+    "ilerl",
+    "in",
+    "irak",
+    "ketai",
+    "orduy",
+    "talim",
+    "zeydi"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "a968bd2af88b": {
+   "id": "a968bd2af88b",
+   "kaynak": "TRT Haber",
+   "baslik": "Prens Harry'nin ailesiyle birlikte sarayda bir gece kalma talebi reddedildi",
+   "ozet": "Londra'yı ziyaret eden İngiltere Kralı 3. Charles'ın küçük oğlu Prens Harry, eşi Meghan Markle ve çocuklarının Kraliyet ailesine ait saraylardan birinde bir gece kalma talebinin reddedildiği belirtild",
+   "link": "https://www.trthaber.com/haber/dunya/prens-harrynin-ailesiyle-birlikte-sarayda-bir-gece-kalma-talebi-reddedildi-966846.html",
+   "zaman": "2026-12-16T23:53:00+03:00",
+   "kelimeler": [
+    "ailes",
+    "birli",
+    "gece",
+    "harry",
+    "kalma",
+    "nin",
+    "prens",
+    "redde",
+    "saray",
+    "taleb"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "efb5ba0de64e"
+  },
+  "5809c29a7d0f": {
+   "id": "5809c29a7d0f",
+   "kaynak": "NTV",
+   "baslik": "Deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 17 Aralık 2026",
+   "ozet": "Son depremler...Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler.. 17 Aralık 2026 deprem son dakika haberleri haberin detayında...Artçı deprem mi oldu? Son deprem büyüklüğü ne kadar? Yakınımdaki depremler nelerdir?",
+   "link": "https://www.ntv.com.tr/turkiye/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-izmir-ve-il-il-afad-son-depremler-17-aralik-2026-1755874",
+   "zaman": "2026-12-17T00:00:00+03:00",
+   "kelimeler": [
+    "17",
+    "2026",
+    "afad",
+    "ankar",
+    "arali",
+    "az",
+    "depre",
+    "il",
+    "istan",
+    "izmir",
+    "nered"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "7496663ee5f9"
   }
  },
  "kayit": [
+  "17.12 00:03:46  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): AA · FIFA Kıtalararası Kupası'nda şampiyon Paris Saint-Germain",
+  "17.12 00:01:31  3 yeni haber",
   "16.12 23:46:03  1 yeni haber",
   "16.12 23:31:13  2 yeni haber",
   "16.12 23:16:02  2 yeni haber",
@@ -33700,9 +33821,7 @@
   "15.12 00:31:30  2 yeni haber",
   "15.12 00:16:10  3 yeni haber",
   "15.12 00:04:05  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): AA · Kazakistan Cumhurbaşkanı Tokayev: Ticaretin barış anlamına geldiğine k",
-  "15.12 00:01:29  1 yeni haber",
-  "14.12 23:46:03  2 yeni haber",
-  "14.12 23:31:21  2 yeni haber"
+  "15.12 00:01:29  1 yeni haber"
  ],
  "otomatik": false
 }
