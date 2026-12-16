@@ -1,28 +1,5 @@
 {
  "haberler": {
-  "160bb6a21bfc": {
-   "id": "160bb6a21bfc",
-   "kaynak": "AA",
-   "baslik": "Prof. Dr. İlber Ortaylı, TÜYAP Kitap Fuarı'nda hatıraları ve fotoğraflarıyla anıldı",
-   "ozet": "Tarihçi, akademisyen ve yazar Prof. Dr. İlber Ortaylı, İstanbul TÜYAP Kitap Fuarı'nda düzenlenen söyleşi ve fotoğraf sergisiyle anıldı.",
-   "link": "https://www.aa.com.tr/tr/kultur/prof-dr-ilber-ortayli-tuyap-kitap-fuarinda-hatiralari-ve-fotograflariyla-anildi/4157553",
-   "zaman": "2026-12-13T19:09:17+03:00",
-   "kelimeler": [
-    "anild",
-    "dr",
-    "fotog",
-    "fuari",
-    "hatir",
-    "ilber",
-    "kitap",
-    "nda",
-    "ortay",
-    "prof",
-    "tuyap"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "04e323aab4da": {
    "id": "04e323aab4da",
    "kaynak": "AA",
@@ -32743,7 +32720,10 @@
     "kurta"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "224408bd5ce7": {
    "id": "224408bd5ce7",
@@ -32815,9 +32795,75 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "1389bfffb249": {
+   "id": "1389bfffb249",
+   "kaynak": "TRT Haber",
+   "baslik": "Jandarma arama kurtarma ekipleri 121 kişiyi kurtardı",
+   "ozet": "Jandarma Genel Komutanlığına bağlı arama kurtarma ekiplerince bir ayda müdahale edilen 23 olayda 121 kişi kurtarıldı.",
+   "link": "https://www.trthaber.com/haber/turkiye/jandarma-arama-kurtarma-ekipleri-121-kisiyi-kurtardi-966818.html",
+   "zaman": "2026-12-16T18:58:00+03:00",
+   "kelimeler": [
+    "121",
+    "arama",
+    "ekipl",
+    "janda",
+    "kisiy",
+    "kurta"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "9a07ba1c5eaa"
+  },
+  "1585c631255f": {
+   "id": "1585c631255f",
+   "kaynak": "AA",
+   "baslik": "İsrail savunma şirketi, GKRY'de insansız hava aracı üreten firmanın yüzde 51 hissesini satın aldı",
+   "ozet": "İsrail savunma şirketi, Güney Kıbrıs Rum Yönetimi'nde insansız hava aracı (İHA) üreten bir firmanın yüzde 51 hissesini satın aldı.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/israil-savunma-sirketi-gkryde-insansiz-hava-araci-ureten-firmanin-yuzde-51-hissesini-satin-aldi/4161736",
+   "zaman": "2026-12-16T19:06:06+03:00",
+   "kelimeler": [
+    "51",
+    "aldi",
+    "araci",
+    "firma",
+    "gkry",
+    "hava",
+    "hisse",
+    "insan",
+    "israi",
+    "satin",
+    "savun",
+    "sirke",
+    "urete",
+    "yuzde"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "7ba9b290a85c": {
+   "id": "7ba9b290a85c",
+   "kaynak": "BBC Türkçe",
+   "baslik": "Meta'dan Instagram ve Facebook'ta çocuklara yönelik önlemler",
+   "ozet": "Meta davaların ardından ABD'deki sosyal medya platformlarına gençler için kısıtlamalar getirdi. Gençlere ekran molaları vermeleri söylenecek ve ebeveynler de çocuklarının izlediği içerikleri kısmen kontrol edebilecekler.",
+   "link": "https://www.bbc.com/turkce/articles/c6lym33x1pvzo",
+   "zaman": "2026-12-16T19:08:00+03:00",
+   "kelimeler": [
+    "cocuk",
+    "dan",
+    "faceb",
+    "insta",
+    "meta",
+    "onlem",
+    "ta",
+    "yonel"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "16.12 19:15:58  2 yeni haber",
   "16.12 19:01:36  5 yeni haber",
   "16.12 18:46:02  4 yeni haber",
   "16.12 18:32:03  Akış okunamadı: AA: HTTPSConnectionPool(host='www.aa.com.tr', port=443): Read timed out. (read timeout=20)",
@@ -33016,8 +33062,7 @@
   "14.12 20:16:39  5 yeni haber",
   "14.12 20:01:31  2 yeni haber",
   "14.12 19:46:05  1 yeni haber",
-  "14.12 19:30:56  2 yeni haber",
-  "14.12 19:16:19  4 yeni haber"
+  "14.12 19:30:56  2 yeni haber"
  ],
  "otomatik": false
 }
