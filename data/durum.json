@@ -1,27 +1,5 @@
 {
  "haberler": {
-  "cf0f89975a53": {
-   "id": "cf0f89975a53",
-   "kaynak": "Hürriyet",
-   "baslik": "Meteoroloji'den kuvvetli yağış ve kar uyarısı: 24 ilde sarı alarm",
-   "ozet": "Meteoroloji Genel Müdürlüğü, yurt genelinde etkili olması beklenen yağışlara karşı uyardı. Sakarya, Antalya, Mersin ve Isparta'da kuvvetli sağanak, Batı ve Orta Karadeniz'in iç ve yüksek kesimlerinde ise yoğun kar yağışı bekleniyor.",
-   "link": "https://www.hurriyet.com.tr/gundem/meteorolojiden-kuvvetli-yagis-ve-kar-uyarisi-24-ilde-sari-alarm-43412367",
-   "zaman": "2026-12-13T08:25:00+03:00",
-   "kelimeler": [
-    "24",
-    "alarm",
-    "den",
-    "ilde",
-    "kar",
-    "kuvve",
-    "meteo",
-    "sari",
-    "uyari",
-    "yagis"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "3576c958a531": {
    "id": "3576c958a531",
    "kaynak": "NTV",
@@ -29207,7 +29185,10 @@
     "yil"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "74b90657a622": {
    "id": "74b90657a622",
@@ -29347,9 +29328,70 @@
    "durum": "tekrar",
    "oncelikli": true,
    "tekrar_of": "2ab959fe8150"
+  },
+  "43119814dbac": {
+   "id": "43119814dbac",
+   "kaynak": "TRT Haber",
+   "baslik": "Ankara'da sahte içki operasyonu",
+   "ozet": "Ankara'da düzenlenen sahte içki operasyonunda 5 kişi gözaltına alındı.",
+   "link": "https://www.trthaber.com/haber/turkiye/ankarada-sahte-icki-operasyonu-966715.html",
+   "zaman": "2026-12-16T07:04:00+03:00",
+   "kelimeler": [
+    "ankar",
+    "icki",
+    "opera",
+    "sahte"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "63f0c1e889a7"
+  },
+  "2d75839266ca": {
+   "id": "2d75839266ca",
+   "kaynak": "AA",
+   "baslik": "Reel sektörde ihracat ve istihdam artışı için 2 milyar avroluk yeni finansman imkanı",
+   "ozet": "Hazine ve Maliye Bakanlığı, ihracat yapan ya da yüksek ihracat potansiyeline sahip firmaların uzun vadeli yatırım ve finansman ihtiyaçlarının uygun koşullarla giderilmesi için 2 milyar avroluk destek imkanı oluşturdu.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/reel-sektorde-ihracat-ve-istihdam-artisi-icin-2-milyar-avroluk-yeni-finansman-imkani/4160757",
+   "zaman": "2026-12-16T08:20:25+03:00",
+   "kelimeler": [
+    "artis",
+    "avrol",
+    "finan",
+    "ihrac",
+    "imkan",
+    "istih",
+    "milya",
+    "reel",
+    "sekto",
+    "yeni"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "0fc5c9b2bd46": {
+   "id": "0fc5c9b2bd46",
+   "kaynak": "NTV",
+   "baslik": "Sıcaklık 8 derece birden yükseliyor. İstanbul hafta sonu baharı yaşayacak",
+   "ozet": "Haftalardır etkili olan soğuk ve yağışlı hava bugün yurdu terk ediyor. Sıcaklık kademeli olarak yükselişe geçiyor. İstanbul'da bugün sıcaklık 7 derece iken pazar günü 15 dereceye yükselecek.",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-sicaklik-8-derece-birden-yukseliyor-istanbul-hafta-sonu-bahari-yasayacak-1755733",
+   "zaman": "2026-12-16T08:27:01+03:00",
+   "kelimeler": [
+    "bahar",
+    "birde",
+    "derec",
+    "hafta",
+    "istan",
+    "sicak",
+    "sonu",
+    "yasay",
+    "yukse"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "16.12 08:31:28  2 yeni haber",
   "16.12 08:18:50  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): Sözcü · Hatay güne depremle uyandı",
   "16.12 08:01:27  5 yeni haber",
   "16.12 07:45:55  2 yeni haber",
@@ -29548,8 +29590,7 @@
   "14.12 09:33:36  Paylaşıldı (otomatik, 4 slaytlık karusel + Reels + Facebook_reels): TRT Haber · Bursada iki işçi servisi kaza yaptı: Yaralılar var",
   "14.12 09:31:24  4 yeni haber",
   "14.12 09:18:44  Otomatik paylaşım başarısız: An unexpected error has occurred. Please retry your request later.  (kod 2/-)",
-  "14.12 09:15:58  3 yeni haber",
-  "14.12 09:02:31  Otomatik paylaşım başarısız: An unknown error has occurred.  (kod 1/-)"
+  "14.12 09:15:58  3 yeni haber"
  ],
  "otomatik": false
 }
