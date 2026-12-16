@@ -1,44 +1,5 @@
 {
  "haberler": {
-  "b2e19f21c2c0": {
-   "id": "b2e19f21c2c0",
-   "kaynak": "AA",
-   "baslik": "Dünya satrancının yıldızları İstanbul'da buluşacak",
-   "ozet": "FIDE Dünya Hızlı ve Yıldırım Satranç Şampiyonası, dünyanın önde gelen satranççılarının katılımıyla 26-30 Aralık tarihlerinde İstanbul'da gerçekleştirilecek.",
-   "link": "https://www.aa.com.tr/tr/spor/dunya-satrancinin-yildizlari-istanbulda-bulusacak/4157169",
-   "zaman": "2026-12-13T09:39:01+03:00",
-   "kelimeler": [
-    "bulus",
-    "dunya",
-    "istan",
-    "satra",
-    "yildi"
-   ],
-   "durum": "yeni",
-   "oncelikli": true
-  },
-  "4c2bcb0bb211": {
-   "id": "4c2bcb0bb211",
-   "kaynak": "Hürriyet",
-   "baslik": "İstanbul’da demir kapının altında kalan işçi öldü: İş yeri sahibi tutuklandı",
-   "ozet": "İstanbul Başakşehir'de oto sanayi sitesindeki bir iş yerinde kamyonetten malzeme indirdiği sırada rayından çıkan demir kapının üzerine devrilmesi sonucu 51 yaşındaki Recep Deniz hayatını kaybetti. Olayla ilgili gözaltına alınan iş yeri sahibi Şaban Y.",
-   "link": "https://www.hurriyet.com.tr/gundem/istanbulda-demir-kapinin-altinda-kalan-isci-oldu-is-yeri-sahibi-tutuklandi-43412438",
-   "zaman": "2026-12-13T09:42:28+03:00",
-   "kelimeler": [
-    "altin",
-    "demir",
-    "is",
-    "isci",
-    "istan",
-    "kalan",
-    "kapin",
-    "sahib",
-    "tutuk",
-    "yeri"
-   ],
-   "durum": "yeni",
-   "oncelikli": true
-  },
   "864f02bb779f": {
    "id": "864f02bb779f",
    "kaynak": "AA",
@@ -29455,7 +29416,10 @@
     "yarin"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "a65ede01e7e2": {
    "id": "a65ede01e7e2",
@@ -29501,10 +29465,190 @@
     "sorus"
    ],
    "durum": "yeni",
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
+  },
+  "ca90d1b74953": {
+   "id": "ca90d1b74953",
+   "kaynak": "TRT Haber",
+   "baslik": "ABD merkezli The New York Times gazetesi, Google ile yapay zeka anlaşması yaptı",
+   "ozet": "ABD'nin yüksek tirajlı gazetelerinden The New York Times NYT, teknoloji şirketi Google'ın yapay zeka AI ürünlerinde gazetenin haber içeriklerini kullanmasına izin veren bir anlaşma yaptı.",
+   "link": "https://www.trthaber.com/haber/dunya/abd-merkezli-the-new-york-times-gazetesi-google-ile-yapay-zeka-anlasmasi-yapti-966728.html",
+   "zaman": "2026-12-16T09:29:00+03:00",
+   "kelimeler": [
+    "abd",
+    "anlas",
+    "gazet",
+    "googl",
+    "merke",
+    "new",
+    "the",
+    "times",
+    "yapay",
+    "yapti",
+    "york",
+    "zeka"
+   ],
+   "durum": "yeni",
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "AA"
+   ]
+  },
+  "429726ef81d7": {
+   "id": "429726ef81d7",
+   "kaynak": "Hürriyet",
+   "baslik": "Kaşif Kozinoğlu soruşturması: Kurtlar Vadisi Pusu dizisinde oynayan 2 kişi gözaltına alındı",
+   "ozet": "Kaşif Kozinoğlu soruşturması kapsamında, Kurtlar Vadisi Pusu dizisinde rol alan Erdem Ergüney ve Adnan Erdoğan gözaltına alındı.",
+   "link": "https://www.hurriyet.com.tr/gundem/kasif-kozinoglu-sorusturmasi-kurtlar-vadisi-pusu-dizisinde-oynayan-2-kisi-gozaltina-alindi-43415719",
+   "zaman": "2026-12-16T09:29:00+03:00",
+   "kelimeler": [
+    "alind",
+    "dizis",
+    "gozal",
+    "kasif",
+    "kisi",
+    "kozin",
+    "kurtl",
+    "oynay",
+    "pusu",
+    "sorus",
+    "vadis"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "d34b6f66f0f4": {
+   "id": "d34b6f66f0f4",
+   "kaynak": "TRT Haber",
+   "baslik": "Kaşif Kozinoğlu'nun ölümü soruşturmasında 2 oyuncu gözaltında",
+   "ozet": "Kaşif Kozinoğlunun şüpheli ölümüne ilişkin yürütülen soruşturmada; Kurtlar Vadisi Pusu dizisinde oynayan oyuncu Erdem Ergüney ile Adnan Erdoğan gözaltına alındı.",
+   "link": "https://www.trthaber.com/haber/gundem/kasif-kozinoglunun-olumu-sorusturmasinda-2-oyuncu-gozaltinda-966729.html",
+   "zaman": "2026-12-16T09:30:00+03:00",
+   "kelimeler": [
+    "gozal",
+    "kasif",
+    "kozin",
+    "nun",
+    "olumu",
+    "oyunc",
+    "sorus"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "946f6da6b7bd"
+  },
+  "6ceb60e6319c": {
+   "id": "6ceb60e6319c",
+   "kaynak": "TRT Haber",
+   "baslik": "Trabzonspor, Konferans Ligi'nde Kızılyıldız deplasmanında",
+   "ozet": "Trabzonspor, UEFA Konferans Ligi'nin 6. ve son haftasında deplasmanda Sırbistan'ın Kızılyıldız takımı ile karşılaşacak.",
+   "link": "https://www.trthaber.com/haber/spor/trabzonspor-konferans-liginde-kizilyildiz-deplasmaninda-966730.html",
+   "zaman": "2026-12-16T09:31:00+03:00",
+   "kelimeler": [
+    "depla",
+    "kizil",
+    "konfe",
+    "ligi",
+    "nde",
+    "trabz"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "cf32fb9ff8f6"
+  },
+  "4429deb0da60": {
+   "id": "4429deb0da60",
+   "kaynak": "AA",
+   "baslik": "ABD merkezli The New York Times gazetesi, Google ile yapay zeka anlaşması yaptı",
+   "ozet": "ABD'nin yüksek tirajlı gazetelerinden The New York Times (NYT), teknoloji şirketi Google'ın yapay zeka (AI) ürünlerinde gazetenin haber içeriklerini kullanmasına izin veren bir anlaşma yaptı.",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/abd-merkezli-the-new-york-times-gazetesi-google-ile-yapay-zeka-anlasmasi-yapti/4160785",
+   "zaman": "2026-12-16T09:31:49+03:00",
+   "kelimeler": [
+    "abd",
+    "anlas",
+    "gazet",
+    "googl",
+    "merke",
+    "new",
+    "the",
+    "times",
+    "yapay",
+    "yapti",
+    "york",
+    "zeka"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "ca90d1b74953"
+  },
+  "a18723e06ce6": {
+   "id": "a18723e06ce6",
+   "kaynak": "TRT Haber",
+   "baslik": "Altın güne düşüşle başladı, işte fiyatlar...",
+   "ozet": "Gram altın, güne düşüşle başlamasının ardından 6 bin 66 liradan işlem görüyor. Çeyrek altın 10 bin 45 liradan, cumhuriyet altını 40 bin 176 liradan satılıyor.",
+   "link": "https://www.trthaber.com/haber/ekonomi/altin-gune-dususle-basladi-iste-fiyatlar-966731.html",
+   "zaman": "2026-12-16T09:35:00+03:00",
+   "kelimeler": [
+    "altin",
+    "basla",
+    "dusus",
+    "fiyat",
+    "gune",
+    "iste"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "634ade24a32a": {
+   "id": "634ade24a32a",
+   "kaynak": "AA",
+   "baslik": "Dış finansman temini kapsamında imzalanan bazı ticari sözleşmelere para birimi istisnası",
+   "ozet": "Dış finansman temini kapsamında imzalanacak ticari sözleşmelerin para birimine ilişkin esaslar yeniden belirlendi.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/dis-finansman-temini-kapsaminda-imzalanan-bazi-ticari-sozlesmelere-para-birimi-istisnasi/4160790",
+   "zaman": "2026-12-16T09:38:43+03:00",
+   "kelimeler": [
+    "bazi",
+    "birim",
+    "dis",
+    "finan",
+    "imzal",
+    "istis",
+    "kapsa",
+    "para",
+    "sozle",
+    "temin",
+    "ticar"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "6e65fa1dd3f1": {
+   "id": "6e65fa1dd3f1",
+   "kaynak": "NTV",
+   "baslik": "Özel okuldaki skandal velileri tedirgin etti, duyan e-Devlet'e baktı",
+   "ozet": "İstanbul'da birçok velinin bilgisi dışında haklarında sahte senet düzenleyen özel okul skandalının ardından ebeveynler tedirginlik yaşamaya başladı.",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-ozel-okuldaki-skandal-velileri-tedirgin-etti-duyan-e-devlete-bakti-ama-yeterli-degil-1755759",
+   "zaman": "2026-12-16T09:42:19+03:00",
+   "kelimeler": [
+    "bakti",
+    "devle",
+    "duyan",
+    "etti",
+    "okuld",
+    "ozel",
+    "skand",
+    "tedir",
+    "velil"
+   ],
+   "durum": "yeni",
    "oncelikli": false
   }
  },
  "kayit": [
+  "16.12 09:46:09  5 yeni haber",
   "16.12 09:31:19  3 yeni haber",
   "16.12 09:24:24  Paylaşıldı (otomatik, 4 slaytlık karusel + Reels + Facebook_reels): TRT Haber · İhraç edilecek av ve spor silahlarında TSE zorunluluğu kaldırıldı",
   "16.12 09:21:36  2 yeni haber",
@@ -29703,8 +29847,7 @@
   "14.12 11:01:22  12 yeni haber",
   "14.12 10:46:01  9 yeni haber",
   "14.12 10:39:37  Ek paylaşılamadı: reels: Instagram görseli işleyemedi (ERROR)",
-  "14.12 10:39:37  Paylaşıldı (otomatik, 5 slaytlık karusel + Facebook_reels): TRT Haber · Asgari ücrette ikinci toplantı yarın",
-  "14.12 10:31:14  9 yeni haber"
+  "14.12 10:39:37  Paylaşıldı (otomatik, 5 slaytlık karusel + Facebook_reels): TRT Haber · Asgari ücrette ikinci toplantı yarın"
  ],
  "otomatik": false
 }
