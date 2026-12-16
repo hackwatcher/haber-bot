@@ -1,50 +1,5 @@
 {
  "haberler": {
-  "6ad026a6968a": {
-   "id": "6ad026a6968a",
-   "kaynak": "TRT Haber",
-   "baslik": "Lisanslı depodaki 13 bin 100 tonluk buğday eksikliğine soruşturma",
-   "ozet": "Ticaret Bakanlığı, Muş'un Bulanık ilçesindeki lisanslı depoda tespit edilen 13 bin 100 tonluk buğday eksikliğine ilişkin, \"Şirket yetkilileri tutuklanmış olup, halihazırda savcılık ve Ticaret Bakanlığımız müfettişleri tarafından koordineli olarak yürütülen soruşturma çalışmaları…",
-   "link": "https://www.trthaber.com/haber/ekonomi/lisansli-depodaki-13-bin-100-tonluk-bugday-eksikligine-sorusturma-966427.html",
-   "zaman": "2026-12-13T17:47:00+03:00",
-   "kelimeler": [
-    "100",
-    "13",
-    "bin",
-    "bugda",
-    "depod",
-    "eksik",
-    "lisan",
-    "sorus",
-    "tonlu"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "08ade2fd19b1": {
-   "id": "08ade2fd19b1",
-   "kaynak": "BBC Türkçe",
-   "baslik": "Özgür Özel: Manisa Büyükşehir Belediye Başkanı Besim Dutlulu görevinin başında ve Yeni Parti'de",
-   "ozet": "YENİ Parti Genel Başkanı Özgür Özel, Manisa Büyükşehir Belediye Başkanı Besim Dutlulu'nun partisinden ayrılmayacağını ve görevine devam edeceğini açıkladı",
-   "link": "https://www.bbc.com/turkce/articles/cqn70p1x7jymo",
-   "zaman": "2026-12-13T17:47:42+03:00",
-   "kelimeler": [
-    "basin",
-    "baska",
-    "beled",
-    "besim",
-    "buyuk",
-    "dutlu",
-    "gorev",
-    "manis",
-    "ozel",
-    "ozgur",
-    "parti",
-    "yeni"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "ca1ec2f257b7": {
    "id": "ca1ec2f257b7",
    "kaynak": "TRT Haber",
@@ -32285,7 +32240,10 @@
     "tehli"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "62c69927b502": {
    "id": "62c69927b502",
@@ -32395,7 +32353,10 @@
     "ulkel"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "78fd2b4d7be0": {
    "id": "78fd2b4d7be0",
@@ -32410,10 +32371,154 @@
     "depre"
    ],
    "durum": "yeni",
-   "oncelikli": true
+   "oncelikli": true,
+   "diger_kaynaklar": [
+    "Hürriyet",
+    "TRT Haber",
+    "NTV"
+   ]
+  },
+  "a40d550a182d": {
+   "id": "a40d550a182d",
+   "kaynak": "TRT Haber",
+   "baslik": "Gazze'de diyaliz hastaları Katil İsrail'in ablukası nedeniyle hayati tehlikeyle karşı karşıya",
+   "ozet": "Katil İsrail'in ateşkese rağmen tıbbi malzeme girişini kısıtlamayı sürdürdüğü Gazze Şeridi'nde, diyaliz cihazlarının çalıştırılması ve sterilizasyonunda kullanılan sitrik asit solüsyonunun tükenme noktasına gelmesi, böbrek yetmezliği bulunan 683 Filistinlinin hayatını tehdit…",
+   "link": "https://www.trthaber.com/haber/dunya/gazzede-diyaliz-hastalari-katil-israilin-ablukasi-nedeniyle-hayati-tehlikeyle-karsi-karsiya-966814.html",
+   "zaman": "2026-12-16T17:31:00+03:00",
+   "kelimeler": [
+    "abluk",
+    "diyal",
+    "gazze",
+    "hasta",
+    "hayat",
+    "in",
+    "israi",
+    "karsi",
+    "katil",
+    "neden",
+    "tehli"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "e3eda3403809"
+  },
+  "3ceda1ae2a41": {
+   "id": "3ceda1ae2a41",
+   "kaynak": "TRT Haber",
+   "baslik": "Avrupa ülkeleri Ukrayna için ortak Patriot füze rezervi oluşturmayı planlıyor",
+   "ozet": "Bazı Avrupa ülkeleri, RusyaUkrayna savaşında Kiev'in hava savunmasındaki açıklarını kapatmak amacıyla Avrupa'daki müttefikler arasında ortak bir Patriot hava savunma füzesi havuzu oluşturmayı planlıyor.",
+   "link": "https://www.trthaber.com/haber/dunya/avrupa-ulkeleri-ukrayna-icin-ortak-patriot-fuze-rezervi-olusturmayi-planliyor-966815.html",
+   "zaman": "2026-12-16T17:35:00+03:00",
+   "kelimeler": [
+    "avrup",
+    "fuze",
+    "olust",
+    "ortak",
+    "patri",
+    "planl",
+    "rezer",
+    "ukray",
+    "ulkel"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "0340b0e0ae11"
+  },
+  "8955ef35cdaf": {
+   "id": "8955ef35cdaf",
+   "kaynak": "Hürriyet",
+   "baslik": "Balıkesir'de 4.0 büyüklüğünde deprem",
+   "ozet": "Afet ve Acil Durum Yönetimi Başkanlığı (AFAD), Balıkesir'in Sındırgı ilçesinde 4.0 büyüklüğünde deprem meydana geldiğini duyurdu.",
+   "link": "https://www.hurriyet.com.tr/gundem/son-dakika-balikesirde-4-0-buyuklugunde-deprem-43416579",
+   "zaman": "2026-12-16T17:42:00+03:00",
+   "kelimeler": [
+    "balik",
+    "buyuk",
+    "depre"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "78fd2b4d7be0"
+  },
+  "b694966b3702": {
+   "id": "b694966b3702",
+   "kaynak": "TRT Haber",
+   "baslik": "Balıkesir'de 4 büyüklüğünde deprem",
+   "ozet": "Balıkesir'in Sındırgı ilçesi merkezli 4 büyüklüğünde deprem meydana geldi.",
+   "link": "https://www.trthaber.com/haber/turkiye/balikesirde-4-buyuklugunde-deprem-966816.html",
+   "zaman": "2026-12-16T17:45:00+03:00",
+   "kelimeler": [
+    "balik",
+    "buyuk",
+    "depre"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "78fd2b4d7be0"
+  },
+  "a30db5dadb6e": {
+   "id": "a30db5dadb6e",
+   "kaynak": "NTV",
+   "baslik": "Balıkesir'de 4 büyüklüğünde deprem",
+   "ozet": "Balıkesir'in Sındırgı ilçesinde 4 büyüklüğünde deprem meydana geldi.",
+   "link": "https://www.ntv.com.tr/turkiye/balikesirde-4-buyuklugunde-deprem-1755849",
+   "zaman": "2026-12-16T17:48:59+03:00",
+   "kelimeler": [
+    "balik",
+    "buyuk",
+    "depre"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "78fd2b4d7be0"
+  },
+  "feb3875e884d": {
+   "id": "feb3875e884d",
+   "kaynak": "AA",
+   "baslik": "MHP İzmir Milletvekili Osmanağaoğlu: AA Gazze'nin sesini duyurdu",
+   "ozet": "MHP İzmir Milletvekili Tamer Osmanağaoğlu, Anadolu Ajansının (AA) Gazze'nin sesini duyurduğunu belirtti.",
+   "link": "https://www.aa.com.tr/tr/gundem/mhp-izmir-milletvekili-osmanagaoglu-aa-gazzenin-sesini-duyurdu/4161650",
+   "zaman": "2026-12-16T17:55:45+03:00",
+   "kelimeler": [
+    "aa",
+    "duyur",
+    "gazze",
+    "izmir",
+    "mhp",
+    "mille",
+    "nin",
+    "osman",
+    "sesin"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "3a56285c2c71": {
+   "id": "3a56285c2c71",
+   "kaynak": "NTV",
+   "baslik": "Balıkesir'de deprem mi oldu? Az önce deprem Balıkesir'de nerede oldu? Balıkesir deprem Kandilli ve AFAD son depremler listesi 16 Aralık 2026",
+   "ozet": "Son dakika Balıkesir deprem haberleri.. Balıkesir'de deprem mi oldu? Az önce deprem Balıkesir'de nerede oldu? Balıkesir Kandilli ve AFAD son depremler.. 16 Aralık 2026 Balıkesir deprem son dakika haberleri haberin detayında... Artçı deprem mi oldu Balıkesir'de?",
+   "link": "https://www.ntv.com.tr/turkiye/son-dakika-balikesirde-deprem-mi-oldu-az-once-deprem-balikesirde-nerede-oldu-balikesir-deprem-kandilli-ve-afad-son-depremler-listesi-16-aralik-2026-1755851",
+   "zaman": "2026-12-16T18:00:00+03:00",
+   "kelimeler": [
+    "16",
+    "2026",
+    "afad",
+    "arali",
+    "az",
+    "balik",
+    "depre",
+    "kandi",
+    "liste",
+    "nered"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "7496663ee5f9"
   }
  },
  "kayit": [
+  "16.12 18:01:34  1 yeni haber",
   "16.12 17:46:05  4 yeni haber",
   "16.12 17:31:29  6 yeni haber",
   "16.12 17:17:48  Paylaşıldı (otomatik, 4 slaytlık karusel + Reels + Facebook_reels): AA · TFF, 2027 yılının FIFA hakemleri listesini açıkladı",
@@ -32612,8 +32717,7 @@
   "14.12 19:01:32  3 yeni haber",
   "14.12 18:46:28  3 yeni haber",
   "14.12 18:31:34  3 yeni haber",
-  "14.12 18:17:49  Paylaşıldı (otomatik, tek kart + Reels + Story + Facebook_reels): XHABER · İstanbul'da yaşayan Ukraynalı bir kadının, bir vatandaşla yaptığı soka",
-  "14.12 18:16:12  2 yeni haber"
+  "14.12 18:17:49  Paylaşıldı (otomatik, tek kart + Reels + Story + Facebook_reels): XHABER · İstanbul'da yaşayan Ukraynalı bir kadının, bir vatandaşla yaptığı soka"
  ],
  "otomatik": false
 }
