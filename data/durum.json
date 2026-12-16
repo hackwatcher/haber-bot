@@ -1,23 +1,5 @@
 {
  "haberler": {
-  "09c8362deda6": {
-   "id": "09c8362deda6",
-   "kaynak": "Sözcü",
-   "baslik": "Türkiye ve 7 ülkeden İsrail'e sert kınama",
-   "ozet": "",
-   "link": "https://www.sozcu.com.tr/turkiye-ve-7-ulkeden-israil-e-sert-kinama-p389312",
-   "zaman": "2026-12-13T20:25:55+03:00",
-   "kelimeler": [
-    "israi",
-    "kinam",
-    "sert",
-    "turki",
-    "ulked"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "37cd9d01488e"
-  },
   "1f09ce2e5a0d": {
    "id": "1f09ce2e5a0d",
    "kaynak": "Hürriyet",
@@ -33036,9 +33018,60 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "f377cb129717": {
+   "id": "f377cb129717",
+   "kaynak": "Hürriyet",
+   "baslik": "Bakan Güler: Terörsüz Türkiye sürecinde atılan tüm adımlar şehitlerimizin aziz hatırasına asla leke düşürmeyecek",
+   "ozet": "Milli Savunma Bakanı Yaşar Güler, \"Terörsüz Türkiye\" sürecine ilişkin, \"Atılan tüm adımlar şehitlerimizin aziz hatırasına asla leke düşürmeyecek, gazilerimizin onuruna, asaletine ve emeklerine zarar vermeyecek niteliktedir.\" ifadesini kullandı.",
+   "link": "https://www.hurriyet.com.tr/gundem/bakan-guler-terorsuz-turkiye-surecinde-atilan-tum-adimlar-sehitlerimizin-aziz-hatirasina-asla-leke-dusurmeyecek-43416682",
+   "zaman": "2026-12-16T20:08:40+03:00",
+   "kelimeler": [
+    "adiml",
+    "asla",
+    "atila",
+    "aziz",
+    "bakan",
+    "dusur",
+    "guler",
+    "hatir",
+    "leke",
+    "sehit",
+    "surec",
+    "teror",
+    "tum",
+    "turki"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "75545ff679c5": {
+   "id": "75545ff679c5",
+   "kaynak": "TRT Haber",
+   "baslik": "İletişim Başkanı Duran: Güney Kafkasya'da barışın tesisi yönünde atılan adımı memnuniyetle karşılıyoruz",
+   "ozet": "İletişim Başkanı Burhanettin Duran, \"Uluslararası Barış ve Refah İçin Trump Yolu\" girişimine ilişkin, \"Güney Kafkasya'da kalıcı barışın tesisi yönünde atılan bu adımı, Azerbaycan ve Ermenistan'ın ortaya koyduğu çözüm iradesini ve yapıcı yaklaşımı memnuniyetle karşılıyoruz.\"…",
+   "link": "https://www.trthaber.com/haber/gundem/iletisim-baskani-duran-guney-kafkasyada-barisin-tesisi-yonunde-atilan-adimi-memnuniyetle-karsiliyoruz-966825.html",
+   "zaman": "2026-12-16T20:14:00+03:00",
+   "kelimeler": [
+    "adimi",
+    "atila",
+    "baris",
+    "baska",
+    "duran",
+    "guney",
+    "ileti",
+    "kafka",
+    "karsi",
+    "memnu",
+    "tesis",
+    "yonun"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "16.12 20:26:48  2 yeni haber",
   "16.12 20:16:10  3 yeni haber",
   "16.12 20:01:59  2 yeni haber",
   "16.12 19:48:30  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): Sözcü · Balıkesir'de 4 büyüklüğünde deprem",
@@ -33237,8 +33270,7 @@
   "14.12 21:01:22  7 yeni haber",
   "14.12 20:47:37  2 yeni haber",
   "14.12 20:47:37  Akış okunamadı: Hürriyet: HTTPSConnectionPool(host='www.hurriyet.com.tr', port=443): Max retries exceeded with url: /rss/gundem (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hurriyet.com.tr', port=443) at 0x7c15476cdd30>, 'Connection to www.hurriyet.com.tr timed out. (connect timeout=20)'))",
-  "14.12 20:32:39  1 yeni haber",
-  "14.12 20:32:39  Akış okunamadı: Hürriyet: HTTPSConnectionPool(host='www.hurriyet.com.tr', port=443): Max retries exceeded with url: /rss/gundem (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hurriyet.com.tr', port=443) at 0x70c57cbcbe00>, 'Connection to www.hurriyet.com.tr timed out. (connect timeout=20)'))"
+  "14.12 20:32:39  1 yeni haber"
  ],
  "otomatik": false
 }
