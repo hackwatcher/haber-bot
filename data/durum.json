@@ -1,69 +1,5 @@
 {
  "haberler": {
-  "0bd750e9a149": {
-   "id": "0bd750e9a149",
-   "kaynak": "NTV",
-   "baslik": "Ramazan ayı başlangıç tarihi 2027. Ramazan ayı ne zaman, hangi ayda başlıyor? Bayram tatili kaç gün?",
-   "ozet": "Üç ayların başlaması ve Regaip Kandili'nin idrak edilmesinin ardından milyonlarca Müslüman'ın gözü on bir ayın sultanı Ramazan ayına çevrildi.",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-ramazan-ayi-baslangic-tarihi-2027-ramazan-ayi-ne-zaman-hangi-ayda-basliyor-bayram-tatili-kac-gun-1755287",
-   "zaman": "2026-12-13T10:39:49+03:00",
-   "kelimeler": [
-    "2027",
-    "ayda",
-    "ayi",
-    "basla",
-    "basli",
-    "bayra",
-    "gun",
-    "hangi",
-    "kac",
-    "ramaz",
-    "tarih",
-    "tatil",
-    "zaman"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "0d3624cb9523": {
-   "id": "0d3624cb9523",
-   "kaynak": "TRT Haber",
-   "baslik": "4 ilde yoğun kar: 325 yol ulaşıma kapandı",
-   "ozet": "Soğuk ve yağışlı hava yurt genelinde etkili oluyor. Bazı illerde yoğun kar yağışı ulaşımı aksatıyor. 4 ilde 325 yerleşim biriminin yolu kapandı.",
-   "link": "https://www.trthaber.com/haber/turkiye/4-ilde-yogun-kar-325-yol-ulasima-kapandi-966388.html",
-   "zaman": "2026-12-13T10:38:00+03:00",
-   "kelimeler": [
-    "325",
-    "ilde",
-    "kapan",
-    "kar",
-    "ulasi",
-    "yogun",
-    "yol"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "2f559e31f87d": {
-   "id": "2f559e31f87d",
-   "kaynak": "Hürriyet",
-   "baslik": "Mısır'da 3 bin 500 yıllık keşif! Mezarın içindekiler şaşırttı",
-   "ozet": "Mısır'ın Luxor kentinde arkeologlar, 3 bin 500 yıldan daha eski bir devlet görevlisinin mezarını gün yüzüne çıkardı. 17'nci Hanedanlık dönemine ait mezarda cenaze eşyalarının eksiksiz korunmuş olması dikkat çekti.",
-   "link": "https://www.hurriyet.com.tr/gundem/misirda-3-bin-500-yillik-kesif-mezarin-icindekiler-sasirtti-43412529",
-   "zaman": "2026-12-13T10:44:45+03:00",
-   "kelimeler": [
-    "500",
-    "bin",
-    "icind",
-    "kesif",
-    "mezar",
-    "misir",
-    "sasir",
-    "yilli"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "e0a30aca89cc": {
    "id": "e0a30aca89cc",
    "kaynak": "AA",
@@ -29927,7 +29863,10 @@
     "seyir"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "e8b68f10b016": {
    "id": "e8b68f10b016",
@@ -29968,8 +29907,17 @@
     "turk",
     "ulken"
    ],
-   "durum": "yeni",
-   "oncelikli": true
+   "durum": "paylasildi",
+   "oncelikli": true,
+   "paylasildi": "2026-12-16T10:48:11.244303+03:00",
+   "ig_id": "18146017543719027",
+   "reels_id": "18035423663879131",
+   "story_id": null,
+   "yorum_id": null,
+   "fb_id": null,
+   "fb_reels_id": "4290821511211323",
+   "slayt": 6,
+   "kanca": "131 ÜLKEYE SALÇA"
   },
   "4035e2d98172": {
    "id": "4035e2d98172",
@@ -30078,9 +30026,116 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "a981c819703b": {
+   "id": "a981c819703b",
+   "kaynak": "TRT Haber",
+   "baslik": "Arap Koalisyonu: Husilerin Riyad bölgesine fırlattığı seyir füzesi engellendi",
+   "ozet": "Yemen'de meşru hükümeti destekleyen Suudi Arabistan öncülüğündeki Arap Koalisyonu, İran destekli Husilerin Riyad bölgesine fırlattığı seyir füzesinin engellendiğini duyurdu.",
+   "link": "https://www.trthaber.com/haber/dunya/arap-koalisyonu-husilerin-riyad-bolgesine-firlattigi-seyir-fuzesi-engellendi-966742.html",
+   "zaman": "2026-12-16T10:22:00+03:00",
+   "kelimeler": [
+    "arap",
+    "bolge",
+    "engel",
+    "firla",
+    "fuzes",
+    "husil",
+    "koali",
+    "riyad",
+    "seyir"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "9e3527ef857b"
+  },
+  "2564a84e2122": {
+   "id": "2564a84e2122",
+   "kaynak": "AA",
+   "baslik": "Koruyucu ailelere yönelik ödemeler hesaplara yatırıldı",
+   "ozet": "Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş, koruyucu aile hizmeti kapsamında bu ay toplam 229 milyon 105 bin lira ödeme yapıldığını bildirdi.",
+   "link": "https://www.aa.com.tr/tr/gundem/koruyucu-ailelere-yonelik-odemeler-hesaplara-yatirildi/4160842",
+   "zaman": "2026-12-16T10:29:42+03:00",
+   "kelimeler": [
+    "ailel",
+    "hesap",
+    "koruy",
+    "odeme",
+    "yatir",
+    "yonel"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "77414f32fce6": {
+   "id": "77414f32fce6",
+   "kaynak": "Hürriyet",
+   "baslik": "Otomobilini sattı, altınlarını bozdurdu! 7 milyonluk kafe hayali icrayla bitti",
+   "ozet": "Adana'da 5 çocuk annesi Arife Sultan Çatal, yeniden iş kurmak için tüm birikimini yatırdığı kafeyi 6 ay sonra icra yoluyla kaybetti.",
+   "link": "https://www.hurriyet.com.tr/gundem/otomobilini-satti-altinlarini-bozdurdu-7-milyonluk-kafe-hayali-icrayla-bitti-43415856",
+   "zaman": "2026-12-16T10:33:19+03:00",
+   "kelimeler": [
+    "altin",
+    "bitti",
+    "bozdu",
+    "hayal",
+    "icray",
+    "kafe",
+    "milyo",
+    "otomo",
+    "satti"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "389e4f16e77d": {
+   "id": "389e4f16e77d",
+   "kaynak": "AA",
+   "baslik": "E-ticarete ilişkin ihlallerde uygulanacak idari para cezaları yeniden belirlendi",
+   "ozet": "Ticaret Bakanlığı, elektronik ticaret (e-ticaret) sektörüne ilişkin ihlallerde uygulanacak idari para cezalarını yeniden değerleme oranında artırdı.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/e-ticarete-iliskin-ihlallerde-uygulanacak-idari-para-cezalari-yeniden-belirlendi/4160846",
+   "zaman": "2026-12-16T10:34:12+03:00",
+   "kelimeler": [
+    "belir",
+    "cezal",
+    "idari",
+    "ihlal",
+    "ilisk",
+    "para",
+    "ticar",
+    "uygul",
+    "yenid"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "d25d3dd19496": {
+   "id": "d25d3dd19496",
+   "kaynak": "AA",
+   "baslik": "Filistin topraklarını gasbeden İsrailliler, Batı Kudüs'te yolu kapatarak geçen Filistinlilere saldırdı",
+   "ozet": "Filistin topraklarını gasbeden İsrailliler, Batı Kudüs'te hükümet karşıtı protesto düzenleyerek kentin önemli caddelerinden birini trafiğe kapattı ve İsrail polisinin önünde yoldan araçlarıyla geçen Filistinlilere saldırdı.",
+   "link": "https://www.aa.com.tr/tr/dunya/filistin-topraklarini-gasbeden-israilliler-bati-kuduste-yolu-kapatarak-gecen-filistinlilere-saldirdi/4160858",
+   "zaman": "2026-12-16T10:40:57+03:00",
+   "kelimeler": [
+    "bati",
+    "filis",
+    "gasbe",
+    "gecen",
+    "israi",
+    "kapat",
+    "kudus",
+    "saldi",
+    "te",
+    "topra",
+    "yolu"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "16.12 10:48:11  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): TRT Haber · Türk salçası 131 ülkenin mutfağında: 199 milyon dolarlık gelir",
+  "16.12 10:46:04  4 yeni haber",
   "16.12 10:31:32  10 yeni haber",
   "16.12 10:16:35  7 yeni haber",
   "16.12 10:01:24  6 yeni haber",
@@ -30278,9 +30333,7 @@
   "14.12 12:01:21  4 yeni haber",
   "14.12 11:48:00  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): TRT Haber · 18 ilde siber suçlarla mücadele operasyonu",
   "14.12 11:46:04  8 yeni haber",
-  "14.12 11:31:12  14 yeni haber",
-  "14.12 11:16:07  11 yeni haber",
-  "14.12 11:01:22  12 yeni haber"
+  "14.12 11:31:12  14 yeni haber"
  ],
  "otomatik": false
 }
