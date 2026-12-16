@@ -1,96 +1,5 @@
 {
  "haberler": {
-  "52292b0fdb25": {
-   "id": "52292b0fdb25",
-   "kaynak": "Hürriyet",
-   "baslik": "15 dakika polisten kaçtı, alkolsüz çıktı! 222 bin lira ceza kesildi",
-   "ozet": "Kayseri'de polisin 'dur' ihtarına uymayan sürücü, 15 dakika süren kovalamacanın ardından yakalandı. Alkol testinde 0,00 promil çıkan sürücüye 222 bin 719 lira ceza kesildi.",
-   "link": "https://www.hurriyet.com.tr/gundem/15-dakika-polisten-kacti-alkolsuz-cikti-222-bin-lira-ceza-kesildi-43412346",
-   "zaman": "2026-12-13T07:46:48+03:00",
-   "kelimeler": [
-    "15",
-    "222",
-    "alkol",
-    "bin",
-    "ceza",
-    "cikti",
-    "kacti",
-    "kesil",
-    "lira",
-    "polis"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "d47fd93b5b52": {
-   "id": "d47fd93b5b52",
-   "kaynak": "NTV",
-   "baslik": "Mersin'de deprem mi oldu? Az önce deprem Mersin'de nerede oldu? Mersin deprem Kandilli ve AFAD son depremler listesi 13 Aralık 2026",
-   "ozet": "Son dakika Mersin deprem haberleri.. Mersin'de deprem mi oldu? Az önce deprem Mersin'de nerede oldu? Mersin Kandilli ve AFAD son depremler.. 13 Aralık 2026 Mersin deprem son dakika haberleri haberin detayında... Artçı deprem mi oldu Mersin'de?",
-   "link": "https://www.ntv.com.tr/turkiye/son-dakika-mersinde-deprem-mi-oldu-az-once-deprem-mersinde-nerede-oldu-mersin-deprem-kandilli-ve-afad-son-depremler-listesi-13-aralik-2026-1755248",
-   "zaman": "2026-12-13T08:00:00+03:00",
-   "kelimeler": [
-    "13",
-    "2026",
-    "afad",
-    "arali",
-    "az",
-    "depre",
-    "kandi",
-    "liste",
-    "mersi",
-    "nered"
-   ],
-   "durum": "tekrar",
-   "oncelikli": true,
-   "tekrar_of": "bcef75a15901"
-  },
-  "28cfba336775": {
-   "id": "28cfba336775",
-   "kaynak": "Hürriyet",
-   "baslik": "Rize'de gece yarısı şiddetli patlama! Kereste fabrikasında can kaybı",
-   "ozet": "Rize'nin Ardeşen ilçesinde bir kereste fabrikasında meydana gelen şiddetli patlama çevrede paniğe neden oldu. Gürcistan uyruklu 1 kişinin hayatını kaybettiği patlamanın etkisiyle çevredeki vatandaşlar uykularından uyandı.",
-   "link": "https://www.hurriyet.com.tr/gundem/rizede-gece-yarisi-siddetli-patlama-kereste-fabrikasinda-can-kaybi-43412349",
-   "zaman": "2026-12-13T07:51:00+03:00",
-   "kelimeler": [
-    "can",
-    "fabri",
-    "gece",
-    "kaybi",
-    "keres",
-    "patla",
-    "rize",
-    "sidde",
-    "yaris"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "TRT Haber"
-   ]
-  },
-  "f33a3580f65e": {
-   "id": "f33a3580f65e",
-   "kaynak": "Hürriyet",
-   "baslik": "Sopalı pusu caddede kaosa dönüştü: Saldırıdan kaçarken önüne gelene çarptı",
-   "ozet": "Esenyurt'ta kızını bırakmaya giden şahıs, eşinin akrabalarının sopalı saldırısına uğrayınca can havliyle gaza bastı; kaçış güzergahında 3 kişiyi yaralayıp 6 park halindeki araca çarpan sürücü polis ekiplerince yakalandı.",
-   "link": "https://www.hurriyet.com.tr/gundem/sopali-pusu-caddede-kaosa-donustu-saldiridan-kacarken-onune-gelene-carpti-43412351",
-   "zaman": "2026-12-13T07:58:00+03:00",
-   "kelimeler": [
-    "cadde",
-    "carpt",
-    "donus",
-    "gelen",
-    "kacar",
-    "kaosa",
-    "onune",
-    "pusu",
-    "saldi",
-    "sopal"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "cf0f89975a53": {
    "id": "cf0f89975a53",
    "kaynak": "Hürriyet",
@@ -29204,7 +29113,11 @@
     "uyand"
    ],
    "durum": "yeni",
-   "oncelikli": true
+   "oncelikli": true,
+   "diger_kaynaklar": [
+    "Hürriyet",
+    "NTV"
+   ]
   },
   "15636a809be9": {
    "id": "15636a809be9",
@@ -29286,9 +29199,149 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "74b90657a622": {
+   "id": "74b90657a622",
+   "kaynak": "TRT Haber",
+   "baslik": "Rusya ve Ukrayna, en büyük esir takasının ilk aşamasında 500'er esiri serbest bıraktı",
+   "ozet": "Rusya ve Ukrayna'dan yapılan açıklamalarda, iki ülkenin salı günü karşılıklı olarak 500'er savaş esirini takas ettiği bildirildi. Bu adım, neredeyse beş yıldır devam eden savaşın \"en büyük\" esir takası olarak nitelendirilen kapsamlı değişimin ilk aşamasını oluşturdu.",
+   "link": "https://www.trthaber.com/haber/dunya/rusya-ve-ukrayna-en-buyuk-esir-takasinin-ilk-asamasinda-500er-esiri-serbest-birakti-966721.html",
+   "zaman": "2026-12-16T07:39:00+03:00",
+   "kelimeler": [
+    "500",
+    "asama",
+    "birak",
+    "buyuk",
+    "er",
+    "esir",
+    "esiri",
+    "ilk",
+    "rusya",
+    "serbe",
+    "takas",
+    "ukray"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "49d03ee7e477": {
+   "id": "49d03ee7e477",
+   "kaynak": "Hürriyet",
+   "baslik": "Hatay'da 3.9 büyüklüğünde deprem",
+   "ozet": "Hatay'ın Kırıkhan ilçesinde Richter ölçeğine göre 3.9 büyüklüğünde deprem meydana geldi.",
+   "link": "https://www.hurriyet.com.tr/gundem/hatayda-3-9-buyuklugunde-deprem-43415667",
+   "zaman": "2026-12-16T07:42:00+03:00",
+   "kelimeler": [
+    "buyuk",
+    "depre",
+    "hatay"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "2ab959fe8150"
+  },
+  "58dad5eb15d1": {
+   "id": "58dad5eb15d1",
+   "kaynak": "TRT Haber",
+   "baslik": "Küba, Vatikan ile varılan anlaşma kapsamında 700'den fazla mahkumu affetti",
+   "ozet": "Küba yönetimi, Vatikan ile varılan anlaşma kapsamında 709 mahkumun affedileceğini salı günü duyurdu.",
+   "link": "https://www.trthaber.com/haber/dunya/kuba-vatikan-ile-varilan-anlasma-kapsaminda-700den-fazla-mahkumu-affetti-966722.html",
+   "zaman": "2026-12-16T07:43:00+03:00",
+   "kelimeler": [
+    "700",
+    "affet",
+    "anlas",
+    "den",
+    "fazla",
+    "kapsa",
+    "kuba",
+    "mahku",
+    "varil",
+    "vatik"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "dc8c20b977ec": {
+   "id": "dc8c20b977ec",
+   "kaynak": "TRT Haber",
+   "baslik": "Christopher Nolan'ın The Odyssey filmi Oscar kısa listelerine damga vurdu",
+   "ozet": "Christopher Nolan'ın Homeros destanından uyarlanan epik filmi \"The Odyssey\", salı günü yedi kategoride Oscar kısa listelerine adını yazdırarak ödül sezonundaki zafer yolunda bir adım daha attı.",
+   "link": "https://www.trthaber.com/haber/dunya/christopher-nolanin-the-odyssey-filmi-oscar-kisa-listelerine-damga-vurdu-966723.html",
+   "zaman": "2026-12-16T07:45:00+03:00",
+   "kelimeler": [
+    "chris",
+    "damga",
+    "filmi",
+    "in",
+    "kisa",
+    "liste",
+    "nolan",
+    "odyss",
+    "oscar",
+    "the",
+    "vurdu"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "566844b5b069": {
+   "id": "566844b5b069",
+   "kaynak": "Hürriyet",
+   "baslik": "Ankara’da sahte içki operasyonu: 5 kişi gözaltına alındı",
+   "ozet": "Ankara’da düzenlenen sahte içki operasyonunda 5 şüpheli gözaltına alındı, 3 bin 316 litre etil alkol ele geçirildi.",
+   "link": "https://www.hurriyet.com.tr/gundem/ankarada-sahte-icki-operasyonu-5-kisi-gozaltina-alindi-43415669",
+   "zaman": "2026-12-16T07:46:13+03:00",
+   "kelimeler": [
+    "alind",
+    "ankar",
+    "gozal",
+    "icki",
+    "kisi",
+    "opera",
+    "sahte"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "32a7f6ffc8db": {
+   "id": "32a7f6ffc8db",
+   "kaynak": "Hürriyet",
+   "baslik": "Gaziosmanpaşa'da patlama: 2 iş yeri ile 3 araç zarar gördü",
+   "ozet": "Gaziosmanpaşa'da gece saatlerinde meydana gelen patlamada, 2 iş yeri ile 3 araç zarar gördü. Patlamanın nedenini araştıran polis ekipleri, olayda kullanılan çalıntı motosikleti ele geçirirken, 2 şüpheliyi yakalamak için çalışma başlattı.",
+   "link": "https://www.hurriyet.com.tr/gundem/gaziosmanpasada-patlama-2-is-yeri-ile-3-arac-zarar-gordu-43415670",
+   "zaman": "2026-12-16T07:51:37+03:00",
+   "kelimeler": [
+    "arac",
+    "gazio",
+    "gordu",
+    "is",
+    "patla",
+    "yeri",
+    "zarar"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "27c19a043457": {
+   "id": "27c19a043457",
+   "kaynak": "NTV",
+   "baslik": "Hatay'da 3.9 büyüklüğünde deprem",
+   "ozet": "Hatay'ın Kırıkhan ilçesinde 3.9 büyüklüğünde deprem meydana geldi.",
+   "link": "https://www.ntv.com.tr/turkiye/hatayda-39-buyuklugunde-deprem-1755731",
+   "zaman": "2026-12-16T07:52:38+03:00",
+   "kelimeler": [
+    "buyuk",
+    "depre",
+    "hatay"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "2ab959fe8150"
   }
  },
  "kayit": [
+  "16.12 08:01:27  5 yeni haber",
   "16.12 07:45:55  2 yeni haber",
   "16.12 07:31:12  4 yeni haber",
   "16.12 07:16:04  11 yeni haber",
@@ -29487,8 +29540,7 @@
   "14.12 09:18:44  Otomatik paylaşım başarısız: An unexpected error has occurred. Please retry your request later.  (kod 2/-)",
   "14.12 09:15:58  3 yeni haber",
   "14.12 09:02:31  Otomatik paylaşım başarısız: An unknown error has occurred.  (kod 1/-)",
-  "14.12 09:01:33  4 yeni haber",
-  "14.12 08:46:34  Otomatik paylaşım başarısız: An unknown error has occurred.  (kod 1/-)"
+  "14.12 09:01:33  4 yeni haber"
  ],
  "otomatik": false
 }
