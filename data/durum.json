@@ -1,23 +1,5 @@
 {
  "haberler": {
-  "714861157ff2": {
-   "id": "714861157ff2",
-   "kaynak": "Hürriyet",
-   "baslik": "Belediye personeli, trafik kazasında hayatını kaybetti",
-   "ozet": "Edirne'de boş araziye devrilen otomobildeki Kırklareli Belediyesi Yazı İşleri Müdürlüğü personeli Didem Arda Cebeci yaşamını yitirdi, 2 kişi yaralandı.",
-   "link": "https://www.hurriyet.com.tr/gundem/belediye-personeli-trafik-kazasinda-hayatini-kaybetti-43412907",
-   "zaman": "2026-12-13T16:01:00+03:00",
-   "kelimeler": [
-    "beled",
-    "hayat",
-    "kaybe",
-    "kazas",
-    "perso",
-    "trafi"
-   ],
-   "durum": "yeni",
-   "oncelikli": true
-  },
   "08e2e5050b04": {
    "id": "08e2e5050b04",
    "kaynak": "TRT Haber",
@@ -351,25 +333,6 @@
    ],
    "durum": "yeni",
    "oncelikli": false
-  },
-  "3ca706970cd9": {
-   "id": "3ca706970cd9",
-   "kaynak": "AA",
-   "baslik": "60 saniyede bugün (13 Aralık 2026)",
-   "ozet": "Türkiye ve dünya gündeminin 60 saniyelik özeti. AJet’in katkılarıyla...",
-   "link": "https://www.aa.com.tr/tr/gundem/60-saniyede-bugun-13-aralik-2026/4157435",
-   "zaman": "2026-12-13T15:58:08+03:00",
-   "kelimeler": [
-    "13",
-    "2026",
-    "60",
-    "arali",
-    "bugun",
-    "saniy"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "d22f8e2a28cb"
   },
   "0d5b3362f573": {
    "id": "0d5b3362f573",
@@ -20423,7 +20386,10 @@
     "temas"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "024d32316534": {
    "id": "024d32316534",
@@ -30298,7 +30264,10 @@
     "santi"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "4a9324041d57": {
    "id": "4a9324041d57",
@@ -31939,9 +31908,328 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "91efecff6b67"
+  },
+  "fd998b37306e": {
+   "id": "fd998b37306e",
+   "kaynak": "TRT Haber",
+   "baslik": "İçişleri Bakanlığı'nın yeni performans sistemi 1 Ocak'ta devreye alınacak",
+   "ozet": "İçişleri Bakanı Mustafa Çiftçi, yeniden yapılandırılan Performans Değerlendirme ve İzleme Sistemi'nin PERDİS, 1 Ocak 2027 itibarıyla Bakanlığın merkez ve taşra birimlerinde devreye alınacağını açıkladı.",
+   "link": "https://www.trthaber.com/haber/gundem/icisleri-bakanliginin-yeni-performans-sistemi-1-ocakta-devreye-alinacak-966787.html",
+   "zaman": "2026-12-16T14:22:00+03:00",
+   "kelimeler": [
+    "alina",
+    "bakan",
+    "devre",
+    "icisl",
+    "nin",
+    "ocak",
+    "perfo",
+    "siste",
+    "ta",
+    "yeni"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "4b68a3c32f09": {
+   "id": "4b68a3c32f09",
+   "kaynak": "TRT Haber",
+   "baslik": "Bakan Uraloğlu: Gençlerin projelerine 2 milyon liraya kadar destek sağlayacağız",
+   "ozet": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, gençlerin fikirlerinin uygulamaya geçebilmesi için yeni bir adım attıklarını belirterek, \"Bugün 'Ulaşımda İnovatif Genç Fikirler Proje Destek Çağrı Programı'mızı' başlatıyoruz.",
+   "link": "https://www.trthaber.com/haber/bilim-teknoloji/bakan-uraloglu-genclerin-projelerine-2-milyon-liraya-kadar-destek-saglayacagiz-966796.html",
+   "zaman": "2026-12-16T15:13:00+03:00",
+   "kelimeler": [
+    "bakan",
+    "deste",
+    "gencl",
+    "liray",
+    "milyo",
+    "proje",
+    "sagla",
+    "uralo"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "ba305b553155": {
+   "id": "ba305b553155",
+   "kaynak": "TRT Haber",
+   "baslik": "İşgalci İsrail askerleri Batı Şeria'da bir liseye baskın düzenledi",
+   "ozet": "İşgalci İsrail askerleri, işgal altındaki Batı Şeria'nın Ramallah kentinin kuzeydoğusunda bir liseye düzenledikleri baskında bazı öğretmen ve öğrencileri gözaltına aldı.",
+   "link": "https://www.trthaber.com/haber/dunya/isgalci-israil-askerleri-bati-seriada-bir-liseye-baskin-duzenledi-966798.html",
+   "zaman": "2026-12-16T15:40:00+03:00",
+   "kelimeler": [
+    "asker",
+    "baski",
+    "bati",
+    "duzen",
+    "isgal",
+    "israi",
+    "lisey",
+    "seria"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "a24882c63d09"
+  },
+  "aa69efd0f150": {
+   "id": "aa69efd0f150",
+   "kaynak": "TRT Haber",
+   "baslik": "Türkiye'nin iki arkeolojik keşfi dünya listesinde",
+   "ozet": "ABD merkezli Archaeology Magazine, 2026 yılının en dikkat çekici 10 arkeolojik keşfi arasında Antalya'nın Kekova açıklarında bulunan yaklaşık 4 bin 500 yıllık gemi batığı ile Şanlıurfa Sefertepe'de ortaya çıkarılan 10 bin yılı aşkın geçmişe sahip taş merdivene yer verdi.",
+   "link": "https://www.trthaber.com/haber/kultur-sanat/turkiyenin-iki-arkeolojik-kesfi-dunya-listesinde-966797.html",
+   "zaman": "2026-12-16T15:40:00+03:00",
+   "kelimeler": [
+    "arkeo",
+    "dunya",
+    "iki",
+    "kesfi",
+    "liste",
+    "nin",
+    "turki"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "f7f58f1d7441": {
+   "id": "f7f58f1d7441",
+   "kaynak": "TRT Haber",
+   "baslik": "Kayak merkezlerinde en fazla kar kalınlığı Palandöken'de",
+   "ozet": "Kayak merkezleri arasında en fazla kar kalınlığı 157 santimetreyle Palandöken'de kaydedildi.",
+   "link": "https://www.trthaber.com/haber/turkiye/kayak-merkezlerinde-en-fazla-kar-kalinligi-palandokende-966799.html",
+   "zaman": "2026-12-16T15:42:00+03:00",
+   "kelimeler": [
+    "fazla",
+    "kalin",
+    "kar",
+    "kayak",
+    "merke",
+    "palan"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "4533c945cd33"
+  },
+  "7b2c532484f5": {
+   "id": "7b2c532484f5",
+   "kaynak": "TRT Haber",
+   "baslik": "İletişim Başkanı Duran'dan Cumhurbaşkanı Erdoğan'ın Miami'deki temaslarına ilişkin açıklama",
+   "ozet": "İletişim Başkanı Burhanettin Duran, Cumhurbaşkanı Recep Tayyip Erdoğan'ın 21'inci G20 Liderler Zirvesi kapsamında Miami'deki programının son gününde gerçekleştirdiği diplomatik temaslara ilişkin açıklamalarda bulundu.",
+   "link": "https://www.trthaber.com/haber/gundem/iletisim-baskani-durandan-cumhurbaskani-erdoganin-miamideki-temaslarina-iliskin-aciklama-966800.html",
+   "zaman": "2026-12-16T15:44:00+03:00",
+   "kelimeler": [
+    "acikl",
+    "baska",
+    "cumhu",
+    "dan",
+    "deki",
+    "duran",
+    "erdog",
+    "ileti",
+    "ilisk",
+    "in",
+    "miami",
+    "temas"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "d667a4c0b701"
+  },
+  "a1d68ffc29e3": {
+   "id": "a1d68ffc29e3",
+   "kaynak": "AA",
+   "baslik": "İspanya 2026'da tarihinin en sıcak yılını geçirdi",
+   "ozet": "İspanya Meteoroloji Enstitüsü (AEMET), ülke tarihinde resmi sıcaklık kayıtların tutulmaya başladığı andan bu yana en sıcak yılın 2026 olduğunu açıkladı.",
+   "link": "https://www.aa.com.tr/tr/dunya/ispanya-2026da-tarihinin-en-sicak-yilini-gecirdi-/4161291",
+   "zaman": "2026-12-16T15:47:40+03:00",
+   "kelimeler": [
+    "2026",
+    "gecir",
+    "ispan",
+    "sicak",
+    "tarih",
+    "yilin"
+   ],
+   "durum": "yeni",
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
+  },
+  "7845191f7877": {
+   "id": "7845191f7877",
+   "kaynak": "Hürriyet",
+   "baslik": "İHA destekli operasyonla yakalandılar: Hesaplarında 2,6 milyar TL tespit edildi",
+   "ozet": "İçişleri Bakanlığı, Şanlıurfa’da “Göçmen Kaçakçılığı ve İnsan Ticareti’’ suçlarına yönelik düzenlenen operasyonlarda hesaplarında 2 Milyar 640 Milyon TL para hareketliliği bulunan 37 şüphelinin yakalandığını duyurdu.",
+   "link": "https://www.hurriyet.com.tr/gundem/iha-destekli-operasyonla-yakalandilar-hesaplarinda-2-6-milyar-tl-tespit-edildi-43416422",
+   "zaman": "2026-12-16T15:47:47+03:00",
+   "kelimeler": [
+    "deste",
+    "edild",
+    "hesap",
+    "iha",
+    "milya",
+    "opera",
+    "tespi",
+    "tl",
+    "yakal"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "8fd0c2323284": {
+   "id": "8fd0c2323284",
+   "kaynak": "TRT Haber",
+   "baslik": "İspanya 2026'da tarihinin en sıcak yılını geçirdi",
+   "ozet": "İspanya Meteoroloji Enstitüsü AEMET, ülke tarihinde resmi sıcaklık kayıtların tutulmaya başladığı andan bu yana en sıcak yılın 2026 olduğunu açıkladı.",
+   "link": "https://www.trthaber.com/haber/dunya/ispanya-2026da-tarihinin-en-sicak-yilini-gecirdi-966801.html",
+   "zaman": "2026-12-16T15:49:00+03:00",
+   "kelimeler": [
+    "2026",
+    "gecir",
+    "ispan",
+    "sicak",
+    "tarih",
+    "yilin"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "a1d68ffc29e3"
+  },
+  "c1dbd243f0b6": {
+   "id": "c1dbd243f0b6",
+   "kaynak": "AA",
+   "baslik": "İsrail'in yakıt girişini kısıtlaması nedeniyle Gazze'deki hastanelerde sağlık hizmetleri durma noktasına geldi",
+   "ozet": "İsrail'in soykırıma varan saldırılarıyla büyük yıkıma uğratıp tıbbi malzeme ve yakıt girişini engellediği Gazze'deki hastaneler, jeneratörleri çalıştıran yakıt eksikliği nedeniyle hizmet dışı kalma noktasına geldi.",
+   "link": "https://www.aa.com.tr/tr/dunya/israilin-yakit-girisini-kisitlamasi-nedeniyle-gazzedeki-hastanelerde-saglik-hizmetleri-durma-noktasina-geldi/4161295",
+   "zaman": "2026-12-16T15:49:48+03:00",
+   "kelimeler": [
+    "deki",
+    "durma",
+    "gazze",
+    "geldi",
+    "giris",
+    "hasta",
+    "hizme",
+    "in",
+    "israi",
+    "kisit",
+    "neden",
+    "nokta",
+    "sagli",
+    "yakit"
+   ],
+   "durum": "yeni",
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
+  },
+  "bcd76bda2def": {
+   "id": "bcd76bda2def",
+   "kaynak": "BBC Türkçe",
+   "baslik": "'TRIPP Projesi' için Türkiye dahil altı ülkenin imzaladığı yeni bildirge ne anlama geliyor?",
+   "ozet": "ABD, Türkiye, Azerbaycan, Ermenistan, Kazakistan ve Özbekistan \"Trump Yolu\" olarak adlandırılan transit koridorunu destekleyen bir bildiri imzaladı. Bu bildirge ne anlama geliyor? Ülkeleri nasıl etkileyecek?",
+   "link": "https://www.bbc.com/turkce/articles/cxzd96e9qm04o",
+   "zaman": "2026-12-16T15:49:50+03:00",
+   "kelimeler": [
+    "alti",
+    "anlam",
+    "bildi",
+    "dahil",
+    "geliy",
+    "imzal",
+    "proje",
+    "tripp",
+    "turki",
+    "ulken",
+    "yeni"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
+  },
+  "3b0b531605df": {
+   "id": "3b0b531605df",
+   "kaynak": "AA",
+   "baslik": "Anthropic'in kurucu ortağından yapay zeka denetlenmezse \"kaos ve kontrol kaybı\" yaşanabileceği uyarısı",
+   "ozet": "ABD'li yapay zeka şirketi Anthropic'in kurucu ortaklarından Jack Clark, yapay zeka şirketlerine yönelik bağlayıcı yasal düzenlemelerin hayata geçirilmemesi durumunda kaos ve kontrol kaybı ihtimalinin artacağı uyarısında bulundu.",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/anthropicin-kurucu-ortagindan-yapay-zeka-denetlenmezse-kaos-ve-kontrol-kaybi-yasanabilecegi-uyarisi/4161297",
+   "zaman": "2026-12-16T15:50:55+03:00",
+   "kelimeler": [
+    "anthr",
+    "denet",
+    "in",
+    "kaos",
+    "kaybi",
+    "kontr",
+    "kuruc",
+    "ortag",
+    "uyari",
+    "yapay",
+    "yasan",
+    "zeka"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "786708c398b4": {
+   "id": "786708c398b4",
+   "kaynak": "XHABER",
+   "baslik": "Erzurum'da ekskavatörü dağ başında bırakan işçiler, ertesi gün geldiklerinde hiç beklemedikleri bir manzarayla karşılaştı.",
+   "ozet": "",
+   "link": "https://t.me/sahinozkan000/31304",
+   "zaman": "2026-12-16T15:51:46+03:00",
+   "tg_kanal": "sahinozkan000",
+   "tg_metin": "Erzurum'da ekskavatörü dağ başında bırakan işçiler, ertesi gün geldiklerinde hiç beklemedikleri bir manzarayla karşılaştı.",
+   "tg_foto_url": "https://cdn4.telesco.pe/file/hHHSB9-fLKy4OX0DZnmSZrkH7fKbeGrY1jruougXgdyc5t8f1gGJz-nbqoS0AqzAo9GEjS2_F_4rSsfkTvQWPVNu7jlyY65vIFTZQgAHZMfKy6bLYCewHGMj3pXYrzwn1pyPVMc-XIPSFRdYnZhOgJJyR8hgX8vT6aybYt0eWYVW99ROt1HE_kfn3-x5UWm07gDbmGcYk_4P9Ux-twYQfvMs7fok_9EcAg6oZ98W8zss47ugdeu-Vsg1vDCBx5Q3OM83CG2WgmQJ-l_s_NRjwqfkMOec5n9kVsEAxI5vhiSHq0WphUivJII8JoTyDQmXrYfLl8HaMUnyCHBVEvoSLA",
+   "tg_video_url": "https://cdn4.telesco.pe/file/f41f8d0ca0.mp4?token=TFCqN3qmNmYiNfRRnnE53kPlNIldZf5i-7SPafIVBtVBc5kC2W6atbdW1WEb38LPDz8o9f5MEbqP7hmGixA7blVjjQYsnSVfJrsR8lmPbcVqVoTV9Cu0EVv0SMXodoQahIWTIYy4HdbfO9ryUEbj9NvBEeAAhx9jVOHNJim5WfYDyzZ66XdQ4MMhInYfCgSpHGrhsmgNP5yYcouQXcuWVWeAaGnjUhujUTpzn_INlFQHvKgMKsFWP776cylri3CDUGru__gO6UAEK5LFq0RQz4xEkLXwjRRC6Z8da1A6KICg2e7NXDq92L1VhLS6tWHN00Ngn7rSHvlzcS_Z2wX7Kw",
+   "kelimeler": [
+    "basin",
+    "bekle",
+    "birak",
+    "dag",
+    "ekska",
+    "ertes",
+    "erzur",
+    "geldi",
+    "gun",
+    "hic",
+    "iscil",
+    "karsi",
+    "manza"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "d9896860e63e": {
+   "id": "d9896860e63e",
+   "kaynak": "TRT Haber",
+   "baslik": "Katil İsrail'in kısıtlamaları nedeniyle Gazze'deki hastanelerde sağlık hizmetleri durma noktasına geldi",
+   "ozet": "Soykırımcı İsrail'in soykırıma varan saldırılarıyla büyük yıkıma uğratıp tıbbi malzeme ve yakıt girişini engellediği Gazze Şeridi'nde kısıtlı imkanlarla yalnızca acil durumlar için çalışan hastaneler, jeneratörleri çalıştıran yakıt eksikliği nedeniyle hizmet dışı kalma noktasına…",
+   "link": "https://www.trthaber.com/haber/dunya/katil-israilin-kisitlamalari-nedeniyle-gazzedeki-hastanelerde-saglik-hizmetleri-durma-noktasina-geldi-966802.html",
+   "zaman": "2026-12-16T15:52:00+03:00",
+   "kelimeler": [
+    "deki",
+    "durma",
+    "gazze",
+    "geldi",
+    "hasta",
+    "hizme",
+    "in",
+    "israi",
+    "katil",
+    "kisit",
+    "neden",
+    "nokta",
+    "sagli"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "c1dbd243f0b6"
   }
  },
  "kayit": [
+  "16.12 16:01:37  9 yeni haber",
   "16.12 15:46:02  1 yeni haber",
   "16.12 15:31:17  3 yeni haber",
   "16.12 15:19:01  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): Sözcü · Malatya'da korkutan deprem!",
@@ -32140,8 +32428,7 @@
   "14.12 17:01:31  6 yeni haber",
   "14.12 16:49:19  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): Hürriyet · Büyükçekmece Belediyesi davasında yeni karar! 1 tahliye, 3 sanığa tutu",
   "14.12 16:46:05  7 yeni haber",
-  "14.12 16:31:15  5 yeni haber",
-  "14.12 16:16:13  3 yeni haber"
+  "14.12 16:31:15  5 yeni haber"
  ],
  "otomatik": false
 }
