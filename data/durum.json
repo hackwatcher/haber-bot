@@ -31035,7 +31035,8 @@
     "yeni"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "9cdd568ff72f": {
    "id": "9cdd568ff72f",
@@ -33456,9 +33457,53 @@
    "durum": "tekrar",
    "oncelikli": true,
    "tekrar_of": "7496663ee5f9"
+  },
+  "c5ec9dffe77a": {
+   "id": "c5ec9dffe77a",
+   "kaynak": "NTV",
+   "baslik": "Hakkari'de eğitime kar arası",
+   "ozet": "Hakkari kent merkezinde kar yağışı nedeniyle okullar 17 Aralık'ta tatil edildi.",
+   "link": "https://www.ntv.com.tr/turkiye/hakkaride-egitime-kar-arasi-1755872",
+   "zaman": "2026-12-16T23:33:02+03:00",
+   "kelimeler": [
+    "arasi",
+    "egiti",
+    "hakka",
+    "kar"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "5a230b62a1cb": {
+   "id": "5a230b62a1cb",
+   "kaynak": "AA",
+   "baslik": "İsrail'de yeni hükümetten işgal altındaki Batı Şeria'da 3 bin 104 yasa dışı konut inşasına onay",
+   "ozet": "İsrail'de Gadi Eisenkot liderliğindeki yeni hükümet, işgal altındaki Batı Şeria'da 3 bin 104 konuttan oluşan ilk büyük kapsamlı yasa dışı yerleşim planını onayladı.",
+   "link": "https://www.aa.com.tr/tr/dunya/israilde-yeni-hukumetten-isgal-altindaki-bati-seriada-3-bin-104-yasa-disi-konut-insasina-onay/4161997",
+   "zaman": "2026-12-16T23:39:04+03:00",
+   "kelimeler": [
+    "104",
+    "altin",
+    "bati",
+    "bin",
+    "disi",
+    "hukum",
+    "insas",
+    "isgal",
+    "israi",
+    "konut",
+    "onay",
+    "seria",
+    "yasa",
+    "yeni"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "7f488f5bc136"
   }
  },
  "kayit": [
+  "16.12 23:46:03  1 yeni haber",
   "16.12 23:31:13  2 yeni haber",
   "16.12 23:16:02  2 yeni haber",
   "16.12 23:01:32  2 yeni haber",
@@ -33657,8 +33702,7 @@
   "15.12 00:04:05  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): AA · Kazakistan Cumhurbaşkanı Tokayev: Ticaretin barış anlamına geldiğine k",
   "15.12 00:01:29  1 yeni haber",
   "14.12 23:46:03  2 yeni haber",
-  "14.12 23:31:21  2 yeni haber",
-  "14.12 23:16:08  5 yeni haber"
+  "14.12 23:31:21  2 yeni haber"
  ],
  "otomatik": false
 }
