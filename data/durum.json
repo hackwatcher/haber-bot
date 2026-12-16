@@ -15636,7 +15636,10 @@
     "zeka"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "38fe34b3dcb7": {
    "id": "38fe34b3dcb7",
@@ -28851,9 +28854,52 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "9ba4eb4e9d75"
+  },
+  "b776276b6b52": {
+   "id": "b776276b6b52",
+   "kaynak": "TRT Haber",
+   "baslik": "Macron'dan öncü yapay zeka modellerine denetlenmesi çağrısı",
+   "ozet": "Fransa Cumhurbaşkanı Emmanuel Macron, yapay zekanın öncü modellerinin bağımsız üçüncü taraflar tarafından denetlenmesi çağrısında bulunarak, \"Bu modeller Kendileri tamamen yasa dışı davranışlara yol açabilirler ve başka sistemlerin güvenliğini zayıflatabilirler.\" dedi.",
+   "link": "https://www.trthaber.com/haber/dunya/macrondan-oncu-yapay-zeka-modellerine-denetlenmesi-cagrisi-966702.html",
+   "zaman": "2026-12-16T05:50:00+03:00",
+   "kelimeler": [
+    "cagri",
+    "dan",
+    "denet",
+    "macro",
+    "model",
+    "oncu",
+    "yapay",
+    "zeka"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "242d7c5dbbe4"
+  },
+  "b6ce9cc65bc6": {
+   "id": "b6ce9cc65bc6",
+   "kaynak": "TRT Haber",
+   "baslik": "Kiev'de Rus balistik füze saldırısı: 7 kişi hayatını kaybetti",
+   "ozet": "Ukrayna Devlet Başkanı Volodimir Zelenskiy, Rus ordusunun başkent Kiev ve Dnipro kentine yönelik hava saldırılarında 6 kişinin hayatını kaybettiğini açıkladı.",
+   "link": "https://www.trthaber.com/haber/dunya/kievde-rus-balistik-fuze-saldirisi-7-kisi-hayatini-kaybetti-966703.html",
+   "zaman": "2026-12-16T05:58:00+03:00",
+   "kelimeler": [
+    "balis",
+    "fuze",
+    "hayat",
+    "kaybe",
+    "kiev",
+    "kisi",
+    "rus",
+    "saldi"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "16.12 06:16:44  1 yeni haber",
+  "16.12 06:16:44  Akış okunamadı: AA: HTTPSConnectionPool(host='www.aa.com.tr', port=443): Read timed out. (read timeout=20)",
   "16.12 06:01:28  1 yeni haber",
   "16.12 05:46:09  1 yeni haber",
   "16.12 05:01:47  1 yeni haber",
@@ -29051,9 +29097,7 @@
   "14.12 08:16:56  Otomatik paylaşım başarısız: An unknown error has occurred.  (kod 1/-)",
   "14.12 08:16:01  5 yeni haber",
   "14.12 08:02:39  Otomatik paylaşım başarısız: An unknown error has occurred.  (kod 1/-)",
-  "14.12 08:02:02  Akış okunamadı: AA: HTTPSConnectionPool(host='www.aa.com.tr', port=443): Read timed out. (read timeout=20)",
-  "14.12 07:46:58  Otomatik paylaşım başarısız: An unexpected error has occurred. Please retry your request later.  (kod 2/-)",
-  "14.12 07:32:14  Otomatik paylaşım başarısız: An unexpected error has occurred. Please retry your request later.  (kod 2/-)"
+  "14.12 08:02:02  Akış okunamadı: AA: HTTPSConnectionPool(host='www.aa.com.tr', port=443): Read timed out. (read timeout=20)"
  ],
  "otomatik": false
 }
