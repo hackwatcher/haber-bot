@@ -1,24 +1,5 @@
 {
  "haberler": {
-  "8008b9d231f2": {
-   "id": "8008b9d231f2",
-   "kaynak": "TRT Haber",
-   "baslik": "Edirne ve Kırklareli'nde 26 düzensiz göçmen yakalandı",
-   "ozet": "Edirne ve Kırklareli'nde 26 düzensiz göçmen yakalandı. Yakalanan düzensiz göçmenler, işlemlerinin ardından İl Göç İdaresi Müdürlüğüne gönderildi.",
-   "link": "https://www.trthaber.com/haber/turkiye/edirne-ve-kirklarelinde-26-duzensiz-gocmen-yakalandi-966385.html",
-   "zaman": "2026-12-13T09:21:00+03:00",
-   "kelimeler": [
-    "26",
-    "duzen",
-    "edirn",
-    "gocme",
-    "kirkl",
-    "nde",
-    "yakal"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "b319784cd814": {
    "id": "b319784cd814",
    "kaynak": "Hürriyet",
@@ -29022,8 +29003,17 @@
     "tse",
     "zorun"
    ],
-   "durum": "yeni",
-   "oncelikli": true
+   "durum": "paylasildi",
+   "oncelikli": true,
+   "paylasildi": "2026-12-16T09:24:24.339379+03:00",
+   "ig_id": "18444687568196368",
+   "reels_id": "18036617171951171",
+   "story_id": null,
+   "yorum_id": null,
+   "fb_id": null,
+   "fb_reels_id": "1499746195417017",
+   "slayt": 4,
+   "kanca": "İHRAÇ SİLAHLARINDA MUAFİYET"
   },
   "ac88152eb3ef": {
    "id": "ac88152eb3ef",
@@ -29428,9 +29418,59 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "b845a6f92235"
+  },
+  "c30e2ba2cf08": {
+   "id": "c30e2ba2cf08",
+   "kaynak": "AA",
+   "baslik": "ABD Dışişleri Bakanı, Ukrayna'daki savaşı sona erdirmek için Rusya ile görüşmeleri gerektiğini belirtti",
+   "ozet": "ABD Dışişleri Bakanı Marco Rubio, Rusya-Ukrayna Savaşı'nı sona erdirmek için Moskova ile diyalog kurmaları gerektiğini ifade ederek, barışın sağlanması için her iki tarafla da görüşmenin önemli olduğunu söyledi.",
+   "link": "https://www.aa.com.tr/tr/dunya/abd-disisleri-bakani-ukraynadaki-savasi-sona-erdirmek-icin-rusya-ile-gorusmeleri-gerektigini-belirtti/4160776",
+   "zaman": "2026-12-16T09:18:27+03:00",
+   "kelimeler": [
+    "abd",
+    "bakan",
+    "belir",
+    "daki",
+    "disis",
+    "erdir",
+    "gerek",
+    "gorus",
+    "rusya",
+    "savas",
+    "sona",
+    "ukray"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "9568f6f6b8fa": {
+   "id": "9568f6f6b8fa",
+   "kaynak": "NTV",
+   "baslik": "Kandil tarihleri 2027. Miraç Kandili ne zaman idrak edilecek? Diyanet dini günler takvimi belli oldu",
+   "ozet": "Miraç Kandili'nin ne zaman idrak edileceği, tüm İslam camiası tarafından araştırılmaya başladı. Üç ayların başlaması ve Regaip Kandili'nin idrak edilmesiyle birlikte gözler Miraç Kandili tarihine çevrildi.",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-kandil-tarihleri-2027-mirac-kandili-ne-zaman-idrak-edilecek-diyanet-dini-gunler-takvimi-belli-oldu-1755758",
+   "zaman": "2026-12-16T09:19:13+03:00",
+   "kelimeler": [
+    "2027",
+    "belli",
+    "dini",
+    "diyan",
+    "edile",
+    "gunle",
+    "idrak",
+    "kandi",
+    "mirac",
+    "takvi",
+    "tarih",
+    "zaman"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "16.12 09:24:24  Paylaşıldı (otomatik, 4 slaytlık karusel + Reels + Facebook_reels): TRT Haber · İhraç edilecek av ve spor silahlarında TSE zorunluluğu kaldırıldı",
+  "16.12 09:21:36  2 yeni haber",
   "16.12 09:16:11  2 yeni haber",
   "16.12 09:01:21  1 yeni haber",
   "16.12 08:46:31  1 yeni haber",
@@ -29628,9 +29668,7 @@
   "14.12 10:39:37  Ek paylaşılamadı: reels: Instagram görseli işleyemedi (ERROR)",
   "14.12 10:39:37  Paylaşıldı (otomatik, 5 slaytlık karusel + Facebook_reels): TRT Haber · Asgari ücrette ikinci toplantı yarın",
   "14.12 10:31:14  9 yeni haber",
-  "14.12 10:15:53  7 yeni haber",
-  "14.12 10:01:26  5 yeni haber",
-  "14.12 09:46:18  6 yeni haber"
+  "14.12 10:15:53  7 yeni haber"
  ],
  "otomatik": false
 }
