@@ -28434,7 +28434,10 @@
     "zelen"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "22441ee144c2": {
    "id": "22441ee144c2",
@@ -28686,9 +28689,54 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "22441ee144c2"
+  },
+  "b7c21eec5e97": {
+   "id": "b7c21eec5e97",
+   "kaynak": "TRT Haber",
+   "baslik": "Trump, Zelenskiy'nin değil, Putin'in anlaşma yapmak istediğini savundu",
+   "ozet": "ABD Başkanı Trump, Ukrayna Devlet Başkanı Zelenskiy'nin seçime gitmesi gerektiğini savundu. Trump, Rusya Devlet Başkanı Putin'in anlaşma yapmak istediğine inandığını, Zelenskiy'nin ise bunu istediğine inanmadığını ancak yanılabileceğini söyledi.",
+   "link": "https://www.trthaber.com/haber/dunya/trump-zelenskiynin-degil-putinin-anlasma-yapmak-istedigini-savundu-966697.html",
+   "zaman": "2026-12-16T05:26:00+03:00",
+   "kelimeler": [
+    "anlas",
+    "degil",
+    "in",
+    "isted",
+    "nin",
+    "putin",
+    "savun",
+    "trump",
+    "yapma",
+    "zelen"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "1d1f950023da"
+  },
+  "1c71edb38ce6": {
+   "id": "1c71edb38ce6",
+   "kaynak": "TRT Haber",
+   "baslik": "BM'de 15 Aralık Dünya Türk Dili Ailesi Günü kutlandı",
+   "ozet": "Birleşmiş Milletler Eğitim, Bilim ve Kültür Örgütü UNESCO tarafından ilan edilen \"15 Aralık Dünya Türk Dili Ailesi Günü\", New York'taki BM Genel Merkezi'nde düzenlenen etkinlikle kutlandı.",
+   "link": "https://www.trthaber.com/haber/dunya/bmde-15-aralik-dunya-turk-dili-ailesi-gunu-kutlandi-966698.html",
+   "zaman": "2026-12-16T05:32:00+03:00",
+   "kelimeler": [
+    "15",
+    "ailes",
+    "arali",
+    "bm",
+    "dili",
+    "dunya",
+    "gunu",
+    "kutla",
+    "turk"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "16.12 05:46:09  1 yeni haber",
   "16.12 05:01:47  1 yeni haber",
   "16.12 04:01:38  1 yeni haber",
   "16.12 03:46:01  1 yeni haber",
@@ -28887,8 +28935,7 @@
   "14.12 08:02:02  Akış okunamadı: AA: HTTPSConnectionPool(host='www.aa.com.tr', port=443): Read timed out. (read timeout=20)",
   "14.12 07:46:58  Otomatik paylaşım başarısız: An unexpected error has occurred. Please retry your request later.  (kod 2/-)",
   "14.12 07:32:14  Otomatik paylaşım başarısız: An unexpected error has occurred. Please retry your request later.  (kod 2/-)",
-  "14.12 07:31:18  2 yeni haber",
-  "14.12 07:16:51  Otomatik paylaşım başarısız: An unknown error has occurred.  (kod 1/-)"
+  "14.12 07:31:18  2 yeni haber"
  ],
  "otomatik": false
 }
