@@ -1,22 +1,5 @@
 {
  "haberler": {
-  "1f09ce2e5a0d": {
-   "id": "1f09ce2e5a0d",
-   "kaynak": "Hürriyet",
-   "baslik": "Türkiye ve 7 ülkeden İsrail'e kınama",
-   "ozet": "Türkiye ve 7 ülke, İsrail'in Gazze'de sivillerin hayatını kaybetmesine ve yaralanmasına neden olan son hava saldırısını en güçlü şekilde kınadı",
-   "link": "https://www.hurriyet.com.tr/gundem/turkiye-ve-7-ulkeden-israile-kinama-43413152",
-   "zaman": "2026-12-13T20:28:00+03:00",
-   "kelimeler": [
-    "israi",
-    "kinam",
-    "turki",
-    "ulked"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "37cd9d01488e"
-  },
   "aa7d9596932c": {
    "id": "aa7d9596932c",
    "kaynak": "XHABER",
@@ -33017,7 +33000,10 @@
     "yolu"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "Hürriyet"
+   ]
   },
   "f377cb129717": {
    "id": "f377cb129717",
@@ -33068,9 +33054,107 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "3fb59cf10cc6": {
+   "id": "3fb59cf10cc6",
+   "kaynak": "AA",
+   "baslik": "İletişim Başkanı Duran'dan \"Uluslararası Barış ve Refah İçin Trump Yolu\" ve G20 Liderler Zirvesi'ne ilişkin paylaşım",
+   "ozet": "Cumhurbaşkanlığı İletişim Başkanı Duran, \"Uluslararası Barış ve Refah İçin Trump Yolu\" girişimi ve ABD'nin Miami kentinde düzenlenen 21'inci G20 Liderler Zirvesi'ne ilişkin sosyal medya hesabından paylaşımda bulundu.",
+   "link": "https://www.aa.com.tr/tr/gundem/iletisim-baskani-durandan-uluslararasi-baris-ve-refah-icin-trump-yolu-ve-g20-liderler-zirvesine-iliskin-paylasim/4161802",
+   "zaman": "2026-12-16T20:12:05+03:00",
+   "kelimeler": [
+    "baris",
+    "baska",
+    "dan",
+    "duran",
+    "g20",
+    "ileti",
+    "ilisk",
+    "lider",
+    "payla",
+    "refah",
+    "trump",
+    "ulusl",
+    "yolu",
+    "zirve"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "b6fd42004873"
+  },
+  "daa721467af9": {
+   "id": "daa721467af9",
+   "kaynak": "Hürriyet",
+   "baslik": "İletişim Başkanı Duran'dan \"Uluslararası Barış ve Refah İçin Trump Yolu\" girişimine ilişkin paylaşım",
+   "ozet": "Cumhurbaşkanlığı İletişim Başkanı Burhanettin Duran, \"Uluslararası Barış ve Refah İçin Trump Yolu\" girişimine ilişkin, \"Güney Kafkasya'da kalıcı barışın tesisi yönünde atılan bu adımı, Azerbaycan ve Ermenistan'ın ortaya koyduğu çözüm iradesini ve yapıcı yaklaşımı memnuniyetle…",
+   "link": "https://www.hurriyet.com.tr/gundem/iletisim-baskani-durandan-uluslararasi-baris-ve-refah-icin-trump-yolu-girisimine-iliskin-paylasim-43416687",
+   "zaman": "2026-12-16T20:15:10+03:00",
+   "kelimeler": [
+    "baris",
+    "baska",
+    "dan",
+    "duran",
+    "giris",
+    "ileti",
+    "ilisk",
+    "payla",
+    "refah",
+    "trump",
+    "ulusl",
+    "yolu"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "b6fd42004873"
+  },
+  "70db3130b9d0": {
+   "id": "70db3130b9d0",
+   "kaynak": "Hürriyet",
+   "baslik": "Bakan Çiftçi: Şehitlerimizin emaneti, attığımız her adımda vicdanımızın pusulası olacaktır",
+   "ozet": "İçişleri Bakanı Mustafa Çiftçi, \"Şehitlerimizin hatırasını incitecek, gazilerimizin fedakarlığını unutturacak hiçbir anlayışa müsaade etmeyeceğiz. Onların emaneti, attığımız her adımda vicdanımızın pusulası olacaktır.\" dedi.",
+   "link": "https://www.hurriyet.com.tr/gundem/bakan-ciftci-sehitlerimizin-emaneti-attigimiz-her-adimda-vicdanimizin-pusulasi-olacaktir-43416696",
+   "zaman": "2026-12-16T20:25:52+03:00",
+   "kelimeler": [
+    "adimd",
+    "attig",
+    "bakan",
+    "ciftc",
+    "emane",
+    "her",
+    "olaca",
+    "pusul",
+    "sehit",
+    "vicda"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "61184c6a03bb": {
+   "id": "61184c6a03bb",
+   "kaynak": "AA",
+   "baslik": "Fransa'daki Grenoble kenti, İsrail'deki Rehovot kenti ile \"kardeş şehir\" protokolüne son verdi",
+   "ozet": "Fransa'da Grenoble kenti, İsrail'in Gazze Şeridi'nde işlediği suçlara karşı sessiz kaldığı gerekçesiyle bu ülkenin Rehovot kentiyle \"kardeş şehir\" protokolünü sonlandırdı.",
+   "link": "https://www.aa.com.tr/tr/dunya/fransadaki-grenoble-kenti-israildeki-rehovot-kenti-ile-kardes-sehir-protokolune-son-verdi/4161816",
+   "zaman": "2026-12-16T20:26:30+03:00",
+   "kelimeler": [
+    "daki",
+    "deki",
+    "frans",
+    "greno",
+    "israi",
+    "karde",
+    "kenti",
+    "proto",
+    "rehov",
+    "sehir",
+    "verdi"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "16.12 20:31:14  2 yeni haber",
   "16.12 20:26:48  2 yeni haber",
   "16.12 20:16:10  3 yeni haber",
   "16.12 20:01:59  2 yeni haber",
@@ -33269,8 +33353,7 @@
   "14.12 21:16:05  4 yeni haber",
   "14.12 21:01:22  7 yeni haber",
   "14.12 20:47:37  2 yeni haber",
-  "14.12 20:47:37  Akış okunamadı: Hürriyet: HTTPSConnectionPool(host='www.hurriyet.com.tr', port=443): Max retries exceeded with url: /rss/gundem (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hurriyet.com.tr', port=443) at 0x7c15476cdd30>, 'Connection to www.hurriyet.com.tr timed out. (connect timeout=20)'))",
-  "14.12 20:32:39  1 yeni haber"
+  "14.12 20:47:37  Akış okunamadı: Hürriyet: HTTPSConnectionPool(host='www.hurriyet.com.tr', port=443): Max retries exceeded with url: /rss/gundem (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hurriyet.com.tr', port=443) at 0x7c15476cdd30>, 'Connection to www.hurriyet.com.tr timed out. (connect timeout=20)'))"
  ],
  "otomatik": false
 }
