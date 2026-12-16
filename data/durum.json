@@ -22227,7 +22227,8 @@
    "durum": "yeni",
    "oncelikli": false,
    "diger_kaynaklar": [
-    "Sözcü"
+    "Sözcü",
+    "TRT Haber"
    ]
   },
   "88fd6b6a708b": {
@@ -33301,10 +33302,164 @@
     "un"
    ],
    "durum": "yeni",
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "Hürriyet"
+   ]
+  },
+  "5665e6f6845b": {
+   "id": "5665e6f6845b",
+   "kaynak": "AA",
+   "baslik": "Arap Koalisyonu: Husiler, Suudi Arabistan'ın Cazan kentindeki elektrik santralini hedef aldı",
+   "ozet": "Yemen'de meşru hükümeti destekleyen Suudi Arabistan öncülüğündeki Arap Koalisyonu, Yemen'deki İran destekli Husilerin Suudi Arabistan'ın güneybatısındaki Cazan kentinde bulunan elektrik üretim santraline saldırı düzenlediğini bildirdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/-arap-koalisyonu-husiler-suudi-arabistanin-cazan-kentindeki-elektrik-santralini-hedef-aldi/4161877",
+   "zaman": "2026-12-16T21:34:30+03:00",
+   "kelimeler": [
+    "aldi",
+    "arabi",
+    "arap",
+    "cazan",
+    "elekt",
+    "hedef",
+    "husil",
+    "in",
+    "kenti",
+    "koali",
+    "santr",
+    "suudi"
+   ],
+   "durum": "yeni",
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
+  },
+  "8a99d5197738": {
+   "id": "8a99d5197738",
+   "kaynak": "AA",
+   "baslik": "Bazı il ve ilçelerde eğitime kar engeli",
+   "ozet": "Kar yağışı nedeniyle bazı il ve ilçelerde eğitime bir gün ara verildi.",
+   "link": "https://www.aa.com.tr/tr/gundem/bazi-il-ve-ilcelerde-egitime-kar-engeli/4161968",
+   "zaman": "2026-12-16T23:08:32+03:00",
+   "kelimeler": [
+    "bazi",
+    "egiti",
+    "engel",
+    "il",
+    "ilcel",
+    "kar"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "9ba6f4ef508f"
+  },
+  "bafb49b40452": {
+   "id": "bafb49b40452",
+   "kaynak": "TRT Haber",
+   "baslik": "Arap Koalisyonu: Suudi Arabistan'daki elektrik üretim santraline Husiler saldırdı",
+   "ozet": "Arap Koalisyonu: Suudi Arabistan'ın Cazan kentindeki bir elektrik üretim santrali Husilerin saldırısında hedef alındı",
+   "link": "https://www.trthaber.com/haber/dunya/arap-koalisyonu-suudi-arabistandaki-elektrik-uretim-santraline-husiler-saldirdi-966842.html",
+   "zaman": "2026-12-16T23:09:00+03:00",
+   "kelimeler": [
+    "arabi",
+    "arap",
+    "daki",
+    "elekt",
+    "husil",
+    "koali",
+    "saldi",
+    "santr",
+    "suudi",
+    "ureti"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "5665e6f6845b"
+  },
+  "75b4cd8aa3c4": {
+   "id": "75b4cd8aa3c4",
+   "kaynak": "Hürriyet",
+   "baslik": "Otomobilinden inip dilencilik yaptı! O anlar kamerada",
+   "ozet": "Sarıyer'de otomobilden indikten sonra eski kıyafetler giyerek görünümünü değiştiren ve sırtına bebek izlenimi verecek şekilde yorgan bağlayan kadın, dilencilik yaparken zabıta ekipleri tarafından suçüstü yakalandı.",
+   "link": "https://www.hurriyet.com.tr/gundem/otomobilinden-inip-dilencilik-yapti-o-anlar-kamerada-43416796",
+   "zaman": "2026-12-16T23:10:00+03:00",
+   "kelimeler": [
+    "anlar",
+    "dilen",
+    "inip",
+    "kamer",
+    "otomo",
+    "yapti"
+   ],
+   "durum": "yeni",
    "oncelikli": false
+  },
+  "a88735219a25": {
+   "id": "a88735219a25",
+   "kaynak": "TRT Haber",
+   "baslik": "Birçok ilde eğitime kar molası",
+   "ozet": "Yoğun kar yağışı ve soğuk hava nedeniyle birçok ilde eğitim öğretime yarın ara verildi.",
+   "link": "https://www.trthaber.com/haber/turkiye/bircok-ilde-egitime-kar-molasi-966843.html",
+   "zaman": "2026-12-16T23:11:00+03:00",
+   "kelimeler": [
+    "birco",
+    "egiti",
+    "ilde",
+    "kar",
+    "molas"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "9b6e46b5c14f"
+  },
+  "8b366440b1cd": {
+   "id": "8b366440b1cd",
+   "kaynak": "Hürriyet",
+   "baslik": "Eğitime kar engeli… Bazı il ve ilçelerde okullar tatil edildi",
+   "ozet": "Ordu ve Giresun'un bazı ilçelerinde kar yağışı nedeniyle eğitime bir gün ara verildi.",
+   "link": "https://www.hurriyet.com.tr/gundem/egitime-kar-engeli-bazi-il-ve-ilcelerde-okullar-tatil-edildi-43416804",
+   "zaman": "2026-12-16T23:26:25+03:00",
+   "kelimeler": [
+    "bazi",
+    "edild",
+    "egiti",
+    "engel",
+    "il",
+    "ilcel",
+    "kar",
+    "okull",
+    "tatil"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "9ba6f4ef508f"
+  },
+  "c98a22a00eeb": {
+   "id": "c98a22a00eeb",
+   "kaynak": "NTV",
+   "baslik": "Muğla'da deprem mi oldu? Az önce deprem Muğla'da nerede oldu? Muğla deprem Kandilli ve AFAD son depremler listesi 16 Aralık 2026",
+   "ozet": "Son dakika Muğla deprem haberleri.. Muğla'da deprem mi oldu? Az önce deprem Muğla'da nerede oldu? Muğla Kandilli ve AFAD son depremler.. 16 Aralık 2026 Muğla deprem son dakika haberleri haberin detayında... Artçı deprem mi oldu Muğla'da? Muğla son deprem büyüklüğü ne kadar?",
+   "link": "https://www.ntv.com.tr/turkiye/son-dakika-muglada-deprem-mi-oldu-az-once-deprem-muglada-nerede-oldu-mugla-deprem-kandilli-ve-afad-son-depremler-listesi-16-aralik-2026-1755873",
+   "zaman": "2026-12-16T23:30:02+03:00",
+   "kelimeler": [
+    "16",
+    "2026",
+    "afad",
+    "arali",
+    "az",
+    "depre",
+    "kandi",
+    "liste",
+    "mugla",
+    "nered"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "7496663ee5f9"
   }
  },
  "kayit": [
+  "16.12 23:31:13  2 yeni haber",
   "16.12 23:16:02  2 yeni haber",
   "16.12 23:01:32  2 yeni haber",
   "16.12 22:40:47  6 yeni haber",
@@ -33503,8 +33658,7 @@
   "15.12 00:01:29  1 yeni haber",
   "14.12 23:46:03  2 yeni haber",
   "14.12 23:31:21  2 yeni haber",
-  "14.12 23:16:08  5 yeni haber",
-  "14.12 23:01:28  3 yeni haber"
+  "14.12 23:16:08  5 yeni haber"
  ],
  "otomatik": false
 }
