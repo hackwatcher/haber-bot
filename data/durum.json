@@ -1,45 +1,5 @@
 {
  "haberler": {
-  "3b41e6726c6e": {
-   "id": "3b41e6726c6e",
-   "kaynak": "NTV",
-   "baslik": "Tezgahta kış bereketi var, ilgi çok yoğun. Fiyatlar düştü",
-   "ozet": "Gaziantep'te havaların soğumasıyla birlikte balığa ilgi arttı. Balıkçılar uygun fiyatların da etkisiyle vatandaşların balığa yöneldiğini söyledi.",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-tezgahta-kis-bereketi-var-ilgi-cok-yogun-fiyatlar-dustu-1755285",
-   "zaman": "2026-12-13T10:24:04+03:00",
-   "kelimeler": [
-    "berek",
-    "dustu",
-    "fiyat",
-    "ilgi",
-    "kis",
-    "tezga",
-    "yogun"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "a979420523cf": {
-   "id": "a979420523cf",
-   "kaynak": "Hürriyet",
-   "baslik": "Talihsiz olay kabusu olmuştu: Ayağından yapılan nakille hayatı değişti",
-   "ozet": "Gaziantep'te yaşayan 15 yaşındaki Cuma Gündüz, et makinesine elini kaptırınca 5 parmağını kaybetti. Ayak baş parmağı eline nakledilen genç, 4 aylık eğitimle bağlama çalmayı öğrendi. Gündüz, ayrıca su içi rehabilitasyonuyla da yüzme de öğreniyor.",
-   "link": "https://www.hurriyet.com.tr/gundem/talihsiz-olaydan-sonrasi-elindeki-parmaklari-kaybetmisti-cumaya-ayak-parmagi-nakledildi-43412490",
-   "zaman": "2026-12-13T10:24:00+03:00",
-   "kelimeler": [
-    "ayagi",
-    "degis",
-    "hayat",
-    "kabus",
-    "nakil",
-    "olay",
-    "olmus",
-    "talih",
-    "yapil"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "0bd750e9a149": {
    "id": "0bd750e9a149",
    "kaynak": "NTV",
@@ -147,28 +107,6 @@
     "AA",
     "NTV"
    ]
-  },
-  "7a805249ec0c": {
-   "id": "7a805249ec0c",
-   "kaynak": "TRT Haber",
-   "baslik": "Trump, Putin'in G20 Zirvesi'ne çevrim içi katılacağını söyledi",
-   "ozet": "ABD Başkanı Donald Trump, Rusya Devlet Başkanı Vladimir Putin'in, Florida eyaletinin Miami kentinde gelecek hafta düzenlenecek G20 Zirvesi'ne Zoom üzerinden çevrim içi katılacağını bildirdi.",
-   "link": "https://www.trthaber.com/haber/dunya/trump-putinin-g20-zirvesine-cevrim-ici-katilacagini-soyledi-966391.html",
-   "zaman": "2026-12-13T10:17:00+03:00",
-   "kelimeler": [
-    "cevri",
-    "g20",
-    "ici",
-    "in",
-    "katil",
-    "putin",
-    "soyle",
-    "trump",
-    "zirve"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "87eab1ec0f37"
   },
   "ea498999f3f1": {
    "id": "ea498999f3f1",
@@ -18227,7 +18165,8 @@
     "uste"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "fa248ef6dc9c": {
    "id": "fa248ef6dc9c",
@@ -29616,7 +29555,10 @@
     "suruy"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "c9cd41b82cfb": {
    "id": "c9cd41b82cfb",
@@ -29831,9 +29773,315 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "acfa64177406": {
+   "id": "acfa64177406",
+   "kaynak": "TRT Haber",
+   "baslik": "Trump, Katar Başbakanı ve Dışişleri Bakanı Al Sani ile bölgesel gelişmeleri görüştü",
+   "ozet": "ABD Başkanı Donald Trump, Katar Başbakanı ve Dışişleri Bakanı Muhammed bin Abdurrahman Al Sani ile bölgesel gelişmeleri ve gerilimin azaltılmasına yönelik diplomatik çabaları görüştü.",
+   "link": "https://www.trthaber.com/haber/dunya/trump-katar-basbakani-ve-disisleri-bakani-al-sani-ile-bolgesel-gelismeleri-gorustu-966733.html",
+   "zaman": "2026-12-16T09:37:00+03:00",
+   "kelimeler": [
+    "al",
+    "bakan",
+    "basba",
+    "bolge",
+    "disis",
+    "gelis",
+    "gorus",
+    "katar",
+    "sani",
+    "trump"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "c34638543d28": {
+   "id": "c34638543d28",
+   "kaynak": "TRT Haber",
+   "baslik": "Dereye düşen kardeşlerden birini arama çalışmaları 4. gününde",
+   "ozet": "Antalya'nın Serik ilçesinde dereye düşen iki kardeşten birinin cansız bedenine ulaşılmasının ardından diğerini arama çalışmaları olayın 4. gününde devam ediyor.",
+   "link": "https://www.trthaber.com/haber/turkiye/dereye-dusen-kardeslerden-birini-arama-calismalari-4-gununde-966738.html",
+   "zaman": "2026-12-16T10:08:00+03:00",
+   "kelimeler": [
+    "arama",
+    "birin",
+    "calis",
+    "derey",
+    "dusen",
+    "gunun",
+    "karde"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "bb2097616ab3"
+  },
+  "74918b981d59": {
+   "id": "74918b981d59",
+   "kaynak": "TRT Haber",
+   "baslik": "ABD'de camiye saldırıda ölen gönüllü güvenlik görevlisini binlerce kişi uğurladı",
+   "ozet": "ABD'nin Wisconsin eyaletine bağlı Milwaukee kentinde bir camiye düzenlenen silahlı saldırıda hayatını kaybeden güvenlik görevlisi David Alston'ın cenaze törenine binlerce kişi katıldı.",
+   "link": "https://www.trthaber.com/haber/dunya/abdde-camiye-saldirida-olen-gonullu-guvenlik-gorevlisini-binlerce-kisi-ugurladi-966739.html",
+   "zaman": "2026-12-16T10:10:00+03:00",
+   "kelimeler": [
+    "abd",
+    "binle",
+    "camiy",
+    "gonul",
+    "gorev",
+    "guven",
+    "kisi",
+    "olen",
+    "saldi",
+    "ugurl"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "0759fd034e70": {
+   "id": "0759fd034e70",
+   "kaynak": "AA",
+   "baslik": "Türkiye 11 ayda 199 milyon dolarlık domates salçası ihraç etti",
+   "ozet": "Türkiye'nin domates salçası ihracatı, ocak-kasım döneminde geçen yılın aynı dönemine kıyasla yüzde 12 artarak 199 milyon dolara çıktı.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/turkiye-11-ayda-199-milyon-dolarlik-domates-salcasi-ihrac-etti/4160824",
+   "zaman": "2026-12-16T10:13:45+03:00",
+   "kelimeler": [
+    "11",
+    "199",
+    "ayda",
+    "dolar",
+    "domat",
+    "etti",
+    "ihrac",
+    "milyo",
+    "salca",
+    "turki"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "72bd56f62bdf": {
+   "id": "72bd56f62bdf",
+   "kaynak": "Hürriyet",
+   "baslik": "Prof. Dr. Şener Üşümezsoy yine yaptı yapacağını | Ödül töreninde soyundu, Halil Ergün şaşkınlıkla izledi",
+   "ozet": "Dikkat çeken deprem tahminleri ile tanınan Prof. Dr. Şener Üşümezsoy, son zamanlarda sergilediği 'çıplak' şovları ile adından söz ettiriyor. Üşümezsoy, son olarak katıldığı bir ödül töreninde üstünü çıkararak davetlilere kaslarını gösterdi.",
+   "link": "https://www.hurriyet.com.tr/gundem/prof-dr-sener-usumezsoy-yine-yapti-yapacagini-odul-toreninde-soyundu-halil-ergun-saskinlikla-izledi-43415814",
+   "zaman": "2026-12-16T10:16:00+03:00",
+   "kelimeler": [
+    "dr",
+    "ergun",
+    "halil",
+    "izled",
+    "odul",
+    "prof",
+    "saski",
+    "sener",
+    "soyun",
+    "toren",
+    "usume",
+    "yapac",
+    "yapti",
+    "yine"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
+  },
+  "8cb098b3ad35": {
+   "id": "8cb098b3ad35",
+   "kaynak": "AA",
+   "baslik": "ABD'de fırtına, New York ve Washington bölgelerindeki büyük havalimanlarında uçuşları aksattı",
+   "ozet": "ABD'nin Doğu Yakası'nda etkili olan şiddetli fırtınalar nedeniyle New York ve başkent Washington çevresindeki büyük havalimanlarında uçuşlarda aksamalar yaşandı.",
+   "link": "https://www.aa.com.tr/tr/dunya/abdde-firtina-new-york-ve-washington-bolgelerindeki-buyuk-havalimanlarinda-ucuslari-aksatti-/4160827",
+   "zaman": "2026-12-16T10:16:30+03:00",
+   "kelimeler": [
+    "abd",
+    "aksat",
+    "bolge",
+    "buyuk",
+    "firti",
+    "haval",
+    "new",
+    "ucusl",
+    "washi",
+    "york"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "9e3527ef857b": {
+   "id": "9e3527ef857b",
+   "kaynak": "AA",
+   "baslik": "Arap Koalisyonu: Husilerin Riyad bölgesine fırlattığı seyir füzesi engellendi",
+   "ozet": "Yemen'de meşru hükümeti destekleyen Suudi Arabistan öncülüğündeki Arap Koalisyonu, İran destekli Husilerin Riyad bölgesine fırlattığı seyir füzesinin engellendiğini duyurdu.",
+   "link": "https://www.aa.com.tr/tr/dunya/arap-koalisyonu-husilerin-riyad-bolgesine-firlattigi-seyir-fuzesi-engellendi/4160830",
+   "zaman": "2026-12-16T10:19:01+03:00",
+   "kelimeler": [
+    "arap",
+    "bolge",
+    "engel",
+    "firla",
+    "fuzes",
+    "husil",
+    "koali",
+    "riyad",
+    "seyir"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "e8b68f10b016": {
+   "id": "e8b68f10b016",
+   "kaynak": "AA",
+   "baslik": "Tarım ÜFE kasımda aylık bazda yüzde 2,46 arttı",
+   "ozet": "Tarım Ürünleri Üretici Fiyat Endeksi (Tarım ÜFE), kasımda bir önceki aya göre yüzde 2,46, geçen yılın aynı ayına kıyasla yüzde 14,16 artış gösterdi.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/tarim-ufe-kasimda-aylik-bazda-yuzde-2-46-artti/4160831",
+   "zaman": "2026-12-16T10:20:14+03:00",
+   "kelimeler": [
+    "46",
+    "artti",
+    "aylik",
+    "bazda",
+    "kasim",
+    "tarim",
+    "ufe",
+    "yuzde"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "831461573dd7"
+  },
+  "9a251ec52da9": {
+   "id": "9a251ec52da9",
+   "kaynak": "TRT Haber",
+   "baslik": "Türk salçası 131 ülkenin mutfağında: 199 milyon dolarlık gelir",
+   "ozet": "Türkiye'nin domates salçası ihracatı, ocakkasım döneminde geçen yılın aynı dönemine kıyasla yüzde 12 artarak 199 milyon dolara çıktı. Domates salçası meyve sebze mamulleri dış satımında gazlı içeceklerin ardından Türkiye'ye en çok döviz kazandıran ikinci ürün grubu oldu.",
+   "link": "https://www.trthaber.com/haber/ekonomi/turk-salcasi-131-ulkenin-mutfaginda-199-milyon-dolarlik-gelir-966740.html",
+   "zaman": "2026-12-16T10:21:00+03:00",
+   "kelimeler": [
+    "131",
+    "199",
+    "dolar",
+    "gelir",
+    "milyo",
+    "mutfa",
+    "salca",
+    "turk",
+    "ulken"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
+  },
+  "4035e2d98172": {
+   "id": "4035e2d98172",
+   "kaynak": "NTV",
+   "baslik": "Lahananın içinde altın buldu, yol kenarında sebze satarken fark etti",
+   "ozet": "Osmaniye’nin Kadirli ilçesinde yol kenarında sebze satan Doğan Karacüllü, tezgahında satışa sunduğu lahananın içerisinde bulduğu altının 3 gündür sahibini arıyor.",
+   "link": "https://www.ntv.com.tr/turkiye/lahananin-icinde-altin-buldu-yol-kenarinda-sebze-satarken-fark-etti-1755771",
+   "zaman": "2026-12-16T10:24:08+03:00",
+   "kelimeler": [
+    "altin",
+    "buldu",
+    "etti",
+    "fark",
+    "icind",
+    "kenar",
+    "lahan",
+    "satar",
+    "sebze",
+    "yol"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "e973a9ae8ec1": {
+   "id": "e973a9ae8ec1",
+   "kaynak": "AA",
+   "baslik": "Konut Fiyat Endeksi kasımda aylık bazda yüzde 1,3 arttı",
+   "ozet": "Konut Fiyat Endeksi (KFE), kasımda aylık bazda yüzde 1,3, yıllık bazda ise yüzde 19,5 arttı.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/konut-fiyat-endeksi-kasimda-aylik-bazda-yuzde-1-3-artti/4160837",
+   "zaman": "2026-12-16T10:24:58+03:00",
+   "kelimeler": [
+    "artti",
+    "aylik",
+    "bazda",
+    "endek",
+    "fiyat",
+    "kasim",
+    "konut",
+    "yuzde"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "831461573dd7"
+  },
+  "a9f33ce621ec": {
+   "id": "a9f33ce621ec",
+   "kaynak": "AA",
+   "baslik": "NBA'de San Antonio Spurs üst üste 5. galibiyetini aldı",
+   "ozet": "Amerikan Basketbol Ligi'nde (NBA) San Antonio Spurs deplasmanda Cleveland Cavaliers'ı 117-113 yenerek üst üste 5. galibiyetini elde etti.",
+   "link": "https://www.aa.com.tr/tr/spor/nbade-san-antonio-spurs-ust-uste-5-galibiyetini-aldi/4160839",
+   "zaman": "2026-12-16T10:25:20+03:00",
+   "kelimeler": [
+    "aldi",
+    "anton",
+    "galib",
+    "nba",
+    "san",
+    "spurs",
+    "ust",
+    "uste"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "56378d6e8786"
+  },
+  "76b158e081bc": {
+   "id": "76b158e081bc",
+   "kaynak": "NTV",
+   "baslik": "14 yaşındaki Zeynep'den bir haftadır haber alınamıyor: \"Kızımın hayatından endişe ediyorum\"",
+   "ozet": "Adana'da 14 yaşındaki Zeynep İsa adlı kız çocuğu, bir hafta önce evden ayrıldıktan sonra kayıplara karıştı.",
+   "link": "https://www.ntv.com.tr/turkiye/video-14-yasindaki-zeynepden-bir-haftadir-haber-alinamiyor-kizimin-hayatindan-endise-ediyorum-1755775",
+   "zaman": "2026-12-16T10:25:54+03:00",
+   "kelimeler": [
+    "14",
+    "alina",
+    "den",
+    "ediyo",
+    "endis",
+    "hafta",
+    "hayat",
+    "kizim",
+    "yasin",
+    "zeyne"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "a1ac442e413e": {
+   "id": "a1ac442e413e",
+   "kaynak": "BBC Türkçe",
+   "baslik": "G20 Zirvesi'nde hangi konular öne çıktı, liderler neler konuştu?",
+   "ozet": "Dünyanın en büyük 20 ekonomisinin liderleri, 16 davetli ülkenin temsilcileriyle birlikte ticaret, enerji ve yapay zekâ alanındaki rekabet de dahil olmak üzere çeşitli konuları görüşmek üzere zirvede bir araya geldi.",
+   "link": "https://www.bbc.com/turkce/articles/c8g4670gevkko",
+   "zaman": "2026-12-16T10:28:16+03:00",
+   "kelimeler": [
+    "cikti",
+    "g20",
+    "hangi",
+    "konul",
+    "konus",
+    "lider",
+    "nde",
+    "neler",
+    "one",
+    "zirve"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "16.12 10:31:32  10 yeni haber",
   "16.12 10:16:35  7 yeni haber",
   "16.12 10:01:24  6 yeni haber",
   "16.12 09:46:09  5 yeni haber",
@@ -30032,8 +30280,7 @@
   "14.12 11:46:04  8 yeni haber",
   "14.12 11:31:12  14 yeni haber",
   "14.12 11:16:07  11 yeni haber",
-  "14.12 11:01:22  12 yeni haber",
-  "14.12 10:46:01  9 yeni haber"
+  "14.12 11:01:22  12 yeni haber"
  ],
  "otomatik": false
 }
