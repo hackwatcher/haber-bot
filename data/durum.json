@@ -1,51 +1,5 @@
 {
  "haberler": {
-  "3019b4bc3234": {
-   "id": "3019b4bc3234",
-   "kaynak": "Hürriyet",
-   "baslik": "Hatay'da evden kaçan 17 yaşındaki hala-yeğen, Bursa'da bulundu",
-   "ozet": "Hatay’da ailelerinden habersiz evlerinden ayrılan Elanur B. (17) ile halası olduğu belirtilen Zilan B. (17) , Bursa’da polis ekipleri tarafından şehirlerarası otobüste bulundu.",
-   "link": "https://www.hurriyet.com.tr/gundem/hatayda-evden-kacan-17-yasindaki-hala-yegen-bursada-bulundu-43413075",
-   "zaman": "2026-12-13T18:35:00+03:00",
-   "kelimeler": [
-    "17",
-    "bulun",
-    "bursa",
-    "evden",
-    "hala",
-    "hatay",
-    "kacan",
-    "yasin",
-    "yegen"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "debfaba567f3": {
-   "id": "debfaba567f3",
-   "kaynak": "AA",
-   "baslik": "MSB'den Doğu Akdeniz'deki Fiili Silah Eğitimi'ne ilişkin paylaşım",
-   "ozet": "Milli Savunma Bakanlığı (MSB), Akdeniz Bölge Komutanlığınca, Doğu Akdeniz'de Fiili Silah Eğitimi yapıldığını bildirdi.",
-   "link": "https://www.aa.com.tr/tr/gundem/msbden-dogu-akdenizdeki-fiili-silah-egitimine-iliskin-paylasim/4157541",
-   "zaman": "2026-12-13T18:43:29+03:00",
-   "kelimeler": [
-    "akden",
-    "deki",
-    "den",
-    "dogu",
-    "egiti",
-    "fiili",
-    "ilisk",
-    "msb",
-    "payla",
-    "silah"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "Hürriyet"
-   ]
-  },
   "1d2bf19aac99": {
    "id": "1d2bf19aac99",
    "kaynak": "AA",
@@ -15046,7 +15000,8 @@
    "durum": "yeni",
    "oncelikli": false,
    "diger_kaynaklar": [
-    "TRT Haber"
+    "TRT Haber",
+    "AA"
    ]
   },
   "9f92df788b7b": {
@@ -24265,7 +24220,10 @@
     "turk"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "AA"
+   ]
   },
   "1093991670ba": {
    "id": "1093991670ba",
@@ -32236,7 +32194,8 @@
    "diger_kaynaklar": [
     "Hürriyet",
     "TRT Haber",
-    "NTV"
+    "NTV",
+    "AA"
    ]
   },
   "a40d550a182d": {
@@ -32637,9 +32596,160 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "466b255a1125"
+  },
+  "886f54c8ec36": {
+   "id": "886f54c8ec36",
+   "kaynak": "AA",
+   "baslik": "Emine Erdoğan'dan G20 Liderler Zirvesi'ne ilişkin paylaşım",
+   "ozet": "Emine Erdoğan, Miami'deki G20 Liderler Zirvesi'nin dünya barışına, ülkelerin refahına ve gelecek nesillerin huzuruna hizmet etmesi temennisinde bulundu.",
+   "link": "https://www.aa.com.tr/tr/gundem/emine-erdogandan-g20-liderler-zirvesine-iliskin-paylasim/4161670",
+   "zaman": "2026-12-16T18:07:43+03:00",
+   "kelimeler": [
+    "dan",
+    "emine",
+    "erdog",
+    "g20",
+    "ilisk",
+    "lider",
+    "payla",
+    "zirve"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "b1af5d4871b2"
+  },
+  "7f488f5bc136": {
+   "id": "7f488f5bc136",
+   "kaynak": "AA",
+   "baslik": "İsrail'de yeni kurulan Eisenkot hükümeti Batı Şeria'da yasa dışı konut inşasına ilk onayını verdi",
+   "ozet": "İsrail'de göreve yeni başlayan Gadi Eisenkot hükümeti, işgal altındaki Batı Şeria'da 2 binden fazla yasa dışı yerleşim biriminin inşasına ilk onayını verdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/israilde-yeni-kurulan-eisenkot-hukumeti-bati-seriada-yasa-disi-konut-insasina-ilk-onayini-verdi/4161680",
+   "zaman": "2026-12-16T18:16:06+03:00",
+   "kelimeler": [
+    "bati",
+    "disi",
+    "eisen",
+    "hukum",
+    "ilk",
+    "insas",
+    "israi",
+    "konut",
+    "kurul",
+    "onayi",
+    "seria",
+    "verdi",
+    "yasa",
+    "yeni"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "9cdd568ff72f": {
+   "id": "9cdd568ff72f",
+   "kaynak": "AA",
+   "baslik": "Borsa günü düşüşle tamamladı",
+   "ozet": "Borsa İstanbul'da BIST 100 endeksi, günü yüzde 1,73 değer kaybederek 10.707,79 puandan tamamladı.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-dususle-tamamladi-/4161689",
+   "zaman": "2026-12-16T18:24:06+03:00",
+   "kelimeler": [
+    "borsa",
+    "dusus",
+    "gunu",
+    "tamam"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "1bc3b837ccec": {
+   "id": "1bc3b837ccec",
+   "kaynak": "AA",
+   "baslik": "İngiltere'de BBC'nin finansmanı için tüm hanelerden yıllık 150 sterlin alınacak",
+   "ozet": "İngiltere Kültür Bakanı Lisa Nandy, BBC'nin finansmanı için 2028'den itibaren tüm hanelerden yıllık 150 sterlin, ödeme güçlüğü çeken ve indirim şartlarını karşılayan hanelerden ise yıllık 100 sterlin alınacağını bildirdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/ingilterede-bbcnin-finansmani-icin-tum-hanelerden-yillik-150-sterlin-alinacak/4161694",
+   "zaman": "2026-12-16T18:29:07+03:00",
+   "kelimeler": [
+    "150",
+    "alina",
+    "bbc",
+    "finan",
+    "hanel",
+    "ingil",
+    "nin",
+    "sterl",
+    "tum",
+    "yilli"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "eeb21907fb29": {
+   "id": "eeb21907fb29",
+   "kaynak": "AA",
+   "baslik": "Balıkesir'de 4 büyüklüğünde deprem",
+   "ozet": "Balıkesir'in Sındırgı ilçesinde saat 17.36'da 4 büyüklüğünde deprem meydana geldi.",
+   "link": "https://www.aa.com.tr/tr/gundem/balikesirde-4-buyuklugunde-deprem/4161699",
+   "zaman": "2026-12-16T18:31:22+03:00",
+   "kelimeler": [
+    "balik",
+    "buyuk",
+    "depre"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "78fd2b4d7be0"
+  },
+  "4de0a0a8175f": {
+   "id": "4de0a0a8175f",
+   "kaynak": "AA",
+   "baslik": "Paris'teki UNESCO Genel Merkezi'nde \"Dünya Türk Dili Ailesi Günü\" ilk kez kutlandı",
+   "ozet": "Fransa'nın başkenti Paris'teki Birleşmiş Milletler Eğitim, Bilim ve Kültür Örgütü (UNESCO) Genel Merkezi'nde \"15 Aralık Dünya Türk Dili Ailesi Günü\" vesilesiyle ilk kez kutlama programı düzenlendi.",
+   "link": "https://www.aa.com.tr/tr/kultur/paristeki-unesco-genel-merkezinde-dunya-turk-dili-ailesi-gunu-ilk-kez-kutlandi/4161701",
+   "zaman": "2026-12-16T18:34:23+03:00",
+   "kelimeler": [
+    "ailes",
+    "dili",
+    "dunya",
+    "genel",
+    "gunu",
+    "ilk",
+    "kez",
+    "kutla",
+    "merke",
+    "nde",
+    "paris",
+    "teki",
+    "turk",
+    "unesc"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "1c71edb38ce6"
+  },
+  "0d1e0cb5e150": {
+   "id": "0d1e0cb5e150",
+   "kaynak": "AA",
+   "baslik": "Apple ile Micron, ABD üretimi bellek çipleri için 8,5 milyar dolarlık anlaşmaya vardı",
+   "ozet": "ABD'li teknoloji şirketleri Apple ile Micron Technology, ortaklıklarını genişleterek ABD'de bellek çipi üretimine yönelik yaklaşık 8,5 milyar dolarlık doğrudan finansal taahhüt içeren bir dizi stratejik anlaşmaya vardıklarını bildirdi.",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/apple-ile-micron-abd-uretimi-bellek-cipleri-icin-8-5-milyar-dolarlik-anlasmaya-vardi/4161702",
+   "zaman": "2026-12-16T18:35:21+03:00",
+   "kelimeler": [
+    "abd",
+    "anlas",
+    "apple",
+    "belle",
+    "ciple",
+    "dolar",
+    "micro",
+    "milya",
+    "ureti",
+    "vardi"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "16.12 18:46:02  4 yeni haber",
   "16.12 18:32:03  Akış okunamadı: AA: HTTPSConnectionPool(host='www.aa.com.tr', port=443): Read timed out. (read timeout=20)",
   "16.12 18:16:01  6 yeni haber",
   "16.12 18:01:34  1 yeni haber",
@@ -32838,8 +32948,7 @@
   "14.12 19:46:05  1 yeni haber",
   "14.12 19:30:56  2 yeni haber",
   "14.12 19:16:19  4 yeni haber",
-  "14.12 19:01:32  3 yeni haber",
-  "14.12 18:46:28  3 yeni haber"
+  "14.12 19:01:32  3 yeni haber"
  ],
  "otomatik": false
 }
