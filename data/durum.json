@@ -1,65 +1,5 @@
 {
  "haberler": {
-  "a9a6c27dbd19": {
-   "id": "a9a6c27dbd19",
-   "kaynak": "NTV",
-   "baslik": "Yarın 23 ilçede 8 saat elektrik kesintisi yaşanacak. 14 Aralık BEDAŞ ilçe ilçe elektrik kesintisi",
-   "ozet": "Boğaziçi Elektrik Dağıtım A.Ş. (BEDAŞ) tarafından yarın 23 ilçede elektrik kesintisi yaşanacak. Yayımlanan şebeke yenileme, bakım, onarım ve yatırım çalışmaları kapsamında kesintiler 8 saate kadar sürecek. Peki, hangi ilçelerde elektrik kesintisi yaşanacak?",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-yarin-23-ilcede-8-saat-elektrik-kesintisi-yasanacak-14-aralik-bedas-ilce-ilce-elektrik-kesintisi-1755313",
-   "zaman": "2026-12-13T13:06:59+03:00",
-   "kelimeler": [
-    "14",
-    "23",
-    "arali",
-    "bedas",
-    "elekt",
-    "ilce",
-    "ilced",
-    "kesin",
-    "saat",
-    "yarin",
-    "yasan"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "2c2535cffcac": {
-   "id": "2c2535cffcac",
-   "kaynak": "BBC Türkçe",
-   "baslik": "Hindistan'da bir haftadır aranan kaplan sağ olarak yakalandı",
-   "ozet": "Hindistan'da bir yaban hayatı kurtarma merkezinden kaçan Bengal kaplanı, yüzlerce görevlinin, eğitimli fillerin ve termal kameralı dronların kullanıldığı bir hafta süren operasyonun ardından sağ olarak yakalandı",
-   "link": "https://www.bbc.com/turkce/articles/cvrlg6rn8ndro",
-   "zaman": "2026-12-13T13:14:31+03:00",
-   "kelimeler": [
-    "arana",
-    "hafta",
-    "hindi",
-    "kapla",
-    "sag",
-    "yakal"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "47723b03ef2e": {
-   "id": "47723b03ef2e",
-   "kaynak": "Hürriyet",
-   "baslik": "Eskişehir'de alkollü üniversite öğrencisi polis aracında uyuyakaldı",
-   "ozet": "Eskişehir'de alkolün etkisiyle ayakta durmakta güçlük çeken üniversite öğrencisi Ş.C., ihbar üzerine gelen sağlık ekiplerince ambulansta tedavi edildi. Ekiplerden Türkçe ve İngilizce özür dileyen genç kadın, daha sonra polis aracında uyuyakaldı.",
-   "link": "https://www.hurriyet.com.tr/gundem/eskisehirde-alkollu-universite-ogrencisi-polis-aracinda-uyuyakaldi-43412699",
-   "zaman": "2026-12-13T13:11:00+03:00",
-   "kelimeler": [
-    "alkol",
-    "araci",
-    "eskis",
-    "ogren",
-    "polis",
-    "unive",
-    "uyuya"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "da87ceaa06b6": {
    "id": "da87ceaa06b6",
    "kaynak": "TRT Haber",
@@ -187,31 +127,6 @@
     "yari",
     "yariy",
     "yas"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "098d7a6b3b85": {
-   "id": "098d7a6b3b85",
-   "kaynak": "AA",
-   "baslik": "Ortak Liste lideri Cebbarin: Netanyahu hükümetini düşürdük, yeni hükümete dışarıdan destekle \"güvenlik ağı\" oluşturduk",
-   "ozet": "Ortak Liste lideri Yusuf Cebbarin, seçimlere yüksek katılımla başlayan süreci Mecliste Netanyahu hükümetini düşürerek tamamladıklarını, yeni hükümete koalisyon ortağı olmadan dışarıdan destek vererek bir tür \"güvenlik ağı\" oluşturduklarını söyledi.",
-   "link": "https://www.aa.com.tr/tr/dunya/ortak-liste-lideri-cebbarin-netanyahu-hukumetini-dusurduk-yeni-hukumete-disaridan-destekle-guvenlik-agi-olusturduk/4157339",
-   "zaman": "2026-12-13T13:09:21+03:00",
-   "kelimeler": [
-    "agi",
-    "cebba",
-    "deste",
-    "disar",
-    "dusur",
-    "guven",
-    "hukum",
-    "lider",
-    "liste",
-    "netan",
-    "olust",
-    "ortak",
-    "yeni"
    ],
    "durum": "yeni",
    "oncelikli": false
@@ -14549,7 +14464,10 @@
     "yeni"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "BBC Türkçe"
+   ]
   },
   "08d826429d0b": {
    "id": "08d826429d0b",
@@ -30333,7 +30251,10 @@
     "teror"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "4244aa593441": {
    "id": "4244aa593441",
@@ -30930,7 +30851,8 @@
     "ya"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "c898ecdbe224": {
    "id": "c898ecdbe224",
@@ -30956,9 +30878,245 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "884cfc3e9e2d": {
+   "id": "884cfc3e9e2d",
+   "kaynak": "AA",
+   "baslik": "Doğal kaynakları ve stratejik konumuyla öne çıkan Kazakistan bağımsızlığının 35. yılını kutluyor",
+   "ozet": "Yüzölçümü bakımından dünyanın en büyük dokuzuncu ülkesi olan, zengin doğal kaynakları ve stratejik coğrafi konumuyla öne çıkan Kazakistan, 16 Aralık 1991’de ilan ettiği bağımsızlığının 35. yıl dönümünü kutluyor.",
+   "link": "https://www.aa.com.tr/tr/dunya/dogal-kaynaklari-ve-stratejik-konumuyla-one-cikan-kazakistan-bagimsizliginin-35-yilini-kutluyor/4160894",
+   "zaman": "2026-12-16T11:03:05+03:00",
+   "kelimeler": [
+    "35",
+    "bagim",
+    "cikan",
+    "dogal",
+    "kayna",
+    "kazak",
+    "konum",
+    "kutlu",
+    "one",
+    "strat",
+    "yilin"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
+  },
+  "1da0f01e9714": {
+   "id": "1da0f01e9714",
+   "kaynak": "AA",
+   "baslik": "Sıcak hava dalgalarının erkek zebra balıklarında kısırlığa yol açabileceği belirlendi",
+   "ozet": "Bilim insanları, sıcak hava dalgalarının erkek zebra balıklarında genetik hasara ve kısırlığa yol açabildiğini belirterek iklim değişikliğinin erkeklerin üreme sağlığı açısından risk oluşturabileceğini vurguladı.",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/sicak-hava-dalgalarinin-erkek-zebra-baliklarinda-kisirliga-yol-acabilecegi-belirlendi/4161045",
+   "zaman": "2026-12-16T12:40:46+03:00",
+   "kelimeler": [
+    "acabi",
+    "balik",
+    "belir",
+    "dalga",
+    "erkek",
+    "hava",
+    "kisir",
+    "sicak",
+    "yol",
+    "zebra"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "60e14764894e": {
+   "id": "60e14764894e",
+   "kaynak": "TRT Haber",
+   "baslik": "AK Parti Sözcüsü Çelik Pakistan'daki terör saldırısını lanetledi",
+   "ozet": "Pakistan'ın Belucistan eyaletindeki terör saldırısına Türkiye'den tepki geldi. AK Parti Sözcüsü Ömer Çelik, saldırıyı lanetleyerek Pakistan halkına başsağlığı dileklerini iletti.",
+   "link": "https://www.trthaber.com/haber/gundem/ak-parti-sozcusu-celik-pakistandaki-teror-saldirisini-lanetledi-966773.html",
+   "zaman": "2026-12-16T12:56:00+03:00",
+   "kelimeler": [
+    "ak",
+    "celik",
+    "daki",
+    "lanet",
+    "pakis",
+    "parti",
+    "saldi",
+    "sozcu",
+    "teror"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "ab1ecb286d34"
+  },
+  "1f814be7ebec": {
+   "id": "1f814be7ebec",
+   "kaynak": "BBC Türkçe",
+   "baslik": "Yeni Parti'nin 'yedek parti' stratejisi ne?",
+   "ozet": "15 Mayıs 2027'den önce yapılabilecek olası bir baskın seçime veya karşılaşabileceği hukuki engellere karşı \"yedek parti\" stratejisi izleyen Yeni Parti, bu yöndeki ilk somut adımı attı.",
+   "link": "https://www.bbc.com/turkce/articles/c6d71qwxww8qo",
+   "zaman": "2026-12-16T12:56:20+03:00",
+   "kelimeler": [
+    "nin",
+    "parti",
+    "strat",
+    "yedek",
+    "yeni"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "85c3d84bd3ad"
+  },
+  "b7ef492590c6": {
+   "id": "b7ef492590c6",
+   "kaynak": "Hürriyet",
+   "baslik": "Sıfır otomobil taşıyan TIR alevlere teslim oldu! 6 araç kullanılamaz hale geldi",
+   "ozet": "Şanlıurfa'da Mardin kara yolunda seyreden otomobil yüklü TIR'da yangın çıktı. Dumanları fark ederek aracı yol kenarına çeken sürücü, çekiciyi dorseden ayırarak otomobilleri kurtarmaya çalıştı ancak alevlerin sardığı 6 sıfır araç kullanılamaz hale geldi.",
+   "link": "https://www.hurriyet.com.tr/gundem/sifir-otomobil-tasiyan-tir-alevlere-teslim-oldu-6-arac-kullanilamaz-hale-geldi-43416160",
+   "zaman": "2026-12-16T13:00:19+03:00",
+   "kelimeler": [
+    "alevl",
+    "arac",
+    "geldi",
+    "hale",
+    "kulla",
+    "otomo",
+    "sifir",
+    "tasiy",
+    "tesli",
+    "tir"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "f9e8aefca990": {
+   "id": "f9e8aefca990",
+   "kaynak": "AA",
+   "baslik": "Rusya: Ukrayna’nın çeşitli yerlerinde askeri sanayi ve enerji tesislerini vurduk",
+   "ozet": "Rusya Savunma Bakanlığı, Ukrayna’nın çeşitli yerlerinde askeri sanayi ve enerji tesislerini vurduklarını bildirdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/rusya-ukrayna-nin-cesitli-yerlerinde-askeri-sanayi-ve-enerji-tesislerini-vurduk/4161071",
+   "zaman": "2026-12-16T13:00:55+03:00",
+   "kelimeler": [
+    "asker",
+    "cesit",
+    "enerj",
+    "nin",
+    "rusya",
+    "sanay",
+    "tesis",
+    "ukray",
+    "vurdu",
+    "yerle"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "34253c62f4c6"
+  },
+  "f52d64e6245e": {
+   "id": "f52d64e6245e",
+   "kaynak": "TRT Haber",
+   "baslik": "Sağlık Bakanlığına 38 bin personel alınacak",
+   "ozet": "Sağlık Bakanlığına 38 bin personel alımına ilişkin planlama çalışmaları tamamlandı.",
+   "link": "https://www.trthaber.com/haber/saglik/saglik-bakanligina-38-bin-personel-alinacak-966774.html",
+   "zaman": "2026-12-16T13:01:00+03:00",
+   "kelimeler": [
+    "38",
+    "alina",
+    "bakan",
+    "bin",
+    "perso",
+    "sagli"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "4533c945cd33": {
+   "id": "4533c945cd33",
+   "kaynak": "AA",
+   "baslik": "Kayak merkezlerinde en fazla kar kalınlığı 157 santimetreyle Palandöken'de ölçüldü",
+   "ozet": "Kayak merkezleri arasında en fazla kar kalınlığı 157 santimetreyle Palandöken'de kaydedildi.",
+   "link": "https://www.aa.com.tr/tr/gundem/kayak-merkezlerinde-en-fazla-kar-kalinligi-157-santimetreyle-palandokende-olculdu/4161075",
+   "zaman": "2026-12-16T13:04:43+03:00",
+   "kelimeler": [
+    "157",
+    "fazla",
+    "kalin",
+    "kar",
+    "kayak",
+    "merke",
+    "olcul",
+    "palan",
+    "santi"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "4a9324041d57": {
+   "id": "4a9324041d57",
+   "kaynak": "AA",
+   "baslik": "Kıbrıs'ta 52 yıl önce Rumlar tarafından şehit edilen 12 Türk'ün kimlikleri belirlendi",
+   "ozet": "Rumlar tarafından 52 yıl önce Atlılar köyünde öldürülerek toplu mezara konulan 37 Kıbrıslı Türk şehitten 12'sinin daha kimliklerinin tespit edildiği bildirildi.",
+   "link": "https://www.aa.com.tr/tr/dunya/kibrista-52-yil-once-rumlar-tarafindan-sehit-edilen-12-turkun-kimlikleri-belirlendi/4161080",
+   "zaman": "2026-12-16T13:06:26+03:00",
+   "kelimeler": [
+    "12",
+    "52",
+    "belir",
+    "edile",
+    "kibri",
+    "kimli",
+    "rumla",
+    "sehit",
+    "ta",
+    "taraf",
+    "turk",
+    "un",
+    "yil"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "cd26431b2894": {
+   "id": "cd26431b2894",
+   "kaynak": "AA",
+   "baslik": "Avro Bölgesi'nde özel sektör büyümesi aralıkta hız kesti",
+   "ozet": "Avro Bölgesi'nde özel sektör faaliyetleri, Fransa ve Almanya'daki zayıf seyrin etkisiyle yılın son ayında hazirandan bu yana en yavaş genişlemesini kaydetti.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/avro-bolgesinde-ozel-sektor-buyumesi-aralikta-hiz-kesti/4161087",
+   "zaman": "2026-12-16T13:09:50+03:00",
+   "kelimeler": [
+    "arali",
+    "avro",
+    "bolge",
+    "buyum",
+    "hiz",
+    "kesti",
+    "nde",
+    "ozel",
+    "sekto"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "71fa67786392": {
+   "id": "71fa67786392",
+   "kaynak": "NTV",
+   "baslik": "Antalya'ya gelen Rus uçağında bomba ihbarı",
+   "ozet": "Rusya'dan Antalya'ya gelen bir yolcu uçağında bomba ihbarı yapıldı. Havalimanına iniş yapan uçaktaki yolcular tahliye edildi. Uçakta arama yapılıyor.",
+   "link": "https://www.ntv.com.tr/turkiye/antalyaya-gelen-rus-ucaginda-bomba-ihbari-1755820",
+   "zaman": "2026-12-16T13:11:28+03:00",
+   "kelimeler": [
+    "antal",
+    "bomba",
+    "gelen",
+    "ihbar",
+    "rus",
+    "ucagi",
+    "ya"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "91efecff6b67"
   }
  },
  "kayit": [
+  "16.12 13:16:12  7 yeni haber",
   "16.12 13:01:35  7 yeni haber",
   "16.12 12:46:26  7 yeni haber",
   "16.12 12:31:19  6 yeni haber",
@@ -31157,8 +31315,7 @@
   "14.12 14:16:14  8 yeni haber",
   "14.12 14:05:14  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): AA · Formula 1'de Ferrari takım patronu Frederic Vasseur istifa etti",
   "14.12 14:01:32  4 yeni haber",
-  "14.12 13:45:58  4 yeni haber",
-  "14.12 13:31:20  4 yeni haber"
+  "14.12 13:45:58  4 yeni haber"
  ],
  "otomatik": false
 }
