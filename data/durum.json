@@ -1,24 +1,5 @@
 {
  "haberler": {
-  "9ed241cb6381": {
-   "id": "9ed241cb6381",
-   "kaynak": "TRT Haber",
-   "baslik": "Siber Güvenlik Başkanlığı 255 personel alacak",
-   "ozet": "Cumhurbaşkanlığı Siber Güvenlik Başkanlığınca çeşitli pozisyonlarda 255 personel istihdam edilecek. Bugün başlayan başvuru süreci 25 Aralık'a kadar devam edecek.",
-   "link": "https://www.trthaber.com/haber/ekonomi/siber-guvenlik-baskanligi-255-personel-alacak-966445.html",
-   "zaman": "2026-12-14T06:21:00+03:00",
-   "kelimeler": [
-    "255",
-    "alaca",
-    "baska",
-    "guven",
-    "perso",
-    "siber"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "c0097ee0994a"
-  },
   "7f8ca94b3772": {
    "id": "7f8ca94b3772",
    "kaynak": "TRT Haber",
@@ -22730,7 +22711,8 @@
     "vatik"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "dc8c20b977ec": {
    "id": "dc8c20b977ec",
@@ -33268,7 +33250,10 @@
     "zelen"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "4bed3b9222f9": {
    "id": "4bed3b9222f9",
@@ -33293,7 +33278,10 @@
     "yuzle"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "3116024b6b51": {
    "id": "3116024b6b51",
@@ -33645,7 +33633,103 @@
     "yilda"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
+  },
+  "4da2428da4bb": {
+   "id": "4da2428da4bb",
+   "kaynak": "TRT Haber",
+   "baslik": "Yeni yılda market poşetleri 1 lira 30 kuruş olacak",
+   "ozet": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı tarafından 2019'da hayata geçirilen ücretli poşet uygulaması kapsamında plastik poşetlerin satış fiyatı, 1 Ocak 2027'den itibaren 1 lira 30 kuruş olacak. Yeni tutarlar 1 Ocak 2027'den itibaren geçerli olacak.",
+   "link": "https://www.trthaber.com/haber/turkiye/yeni-yilda-market-posetleri-1-lira-30-kurus-olacak-966852.html",
+   "zaman": "2026-12-17T06:14:00+03:00",
+   "kelimeler": [
+    "30",
+    "kurus",
+    "lira",
+    "marke",
+    "olaca",
+    "poset",
+    "yeni",
+    "yilda"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "37731a313a3b"
+  },
+  "668f89f65ace": {
+   "id": "668f89f65ace",
+   "kaynak": "TRT Haber",
+   "baslik": "Küba'da 700'den fazla mahkum için af ilan edildi",
+   "ozet": "Küba hükümeti 700'den fazla mahkum için af ilan ederken, sivil toplum kuruluşları STK serbest bırakılmaların başladığını doğruladı.",
+   "link": "https://www.trthaber.com/haber/dunya/kubada-700den-fazla-mahkum-icin-af-ilan-edildi-966853.html",
+   "zaman": "2026-12-17T06:18:00+03:00",
+   "kelimeler": [
+    "700",
+    "af",
+    "den",
+    "edild",
+    "fazla",
+    "ilan",
+    "kuba",
+    "mahku"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "58dad5eb15d1"
+  },
+  "fa7f50983a44": {
+   "id": "fa7f50983a44",
+   "kaynak": "TRT Haber",
+   "baslik": "Gazze'de sağanak ve sel nedeniyle yerinden edilmiş Filistinlilere ait yüzlerce çadır su altında kaldı",
+   "ozet": "İşgalci İsrail'in ablukası altındaki Gazze Şeridi'nde etkili olan şiddetli yağış ve sel nedeniyle yerinden edilmiş Filistinlilerin kaldığı yüzlerce çadırın su altında kaldığı, onlarca çadırın ise sel sularına kapıldığı bildirildi.",
+   "link": "https://www.trthaber.com/haber/dunya/gazzede-saganak-ve-sel-nedeniyle-yerinden-edilmis-filistinlilere-ait-yuzlerce-cadir-su-altinda-kaldi-966854.html",
+   "zaman": "2026-12-17T06:19:00+03:00",
+   "kelimeler": [
+    "ait",
+    "altin",
+    "cadir",
+    "edilm",
+    "filis",
+    "gazze",
+    "kaldi",
+    "neden",
+    "sagan",
+    "sel",
+    "su",
+    "yerin",
+    "yuzle"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "4bed3b9222f9"
+  },
+  "895646d47c74": {
+   "id": "895646d47c74",
+   "kaynak": "TRT Haber",
+   "baslik": "AB yönetimi, Trump'ın Zelenski'nin barış istemediği yönündeki iddiasına karşı çıktı",
+   "ozet": "Avrupa Birliği AB yönetimi, Ukrayna'ya desteğini yineledi. Yönetim, ABD Başkanı Donald Trump'ın Ukrayna Devlet Başkanı Volodimir Zelenski'nin savaşı sona erdirmek için anlaşma yapmak istemediği yönündeki iddiasına karşı çıktı.",
+   "link": "https://www.trthaber.com/haber/dunya/ab-yonetimi-trumpin-zelenskinin-baris-istemedigi-yonundeki-iddiasina-karsi-cikti-966855.html",
+   "zaman": "2026-12-17T06:20:00+03:00",
+   "kelimeler": [
+    "ab",
+    "baris",
+    "cikti",
+    "iddia",
+    "in",
+    "istem",
+    "karsi",
+    "nin",
+    "trump",
+    "yonet",
+    "yonun",
+    "zelen"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "e00659ef9791"
   }
  },
  "kayit": [
