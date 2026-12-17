@@ -1,23 +1,5 @@
 {
  "haberler": {
-  "22950b01efeb": {
-   "id": "22950b01efeb",
-   "kaynak": "AA",
-   "baslik": "Cumhurbaşkanı Erdoğan, Endonezya Cumhurbaşkanı Subianto ile görüştü",
-   "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, Endonezya Cumhurbaşkanı Prabowo Subianto ile bir araya geldi.",
-   "link": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-endonezya-cumhurbaskani-subianto-ile-gorustu/4157742",
-   "zaman": "2026-12-14T04:15:31+03:00",
-   "kelimeler": [
-    "cumhu",
-    "endon",
-    "erdog",
-    "gorus",
-    "subia"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "d9747816b109"
-  },
   "037fc37ac6ad": {
    "id": "037fc37ac6ad",
    "kaynak": "AA",
@@ -32003,7 +31985,8 @@
     "uyari"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "389a913ef81a": {
    "id": "389a913ef81a",
@@ -33547,9 +33530,53 @@
    ],
    "durum": "yeni",
    "oncelikli": true
+  },
+  "7c38c570eeca": {
+   "id": "7c38c570eeca",
+   "kaynak": "AA",
+   "baslik": "ABD'de sağlık harcamaları 2025'te 5,7 trilyon dolara yükseldi",
+   "ozet": "ABD Medicare ve Medicaid Hizmetleri Merkezleri (CMS), ülkedeki ulusal sağlık harcamalarının 2025'te yüzde 7,6 artarak 5,7 trilyon dolara ulaştığını bildirdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/abdde-saglik-harcamalari-2025te-5-7-trilyon-dolara-yukseldi/4162056",
+   "zaman": "2026-12-17T01:25:27+03:00",
+   "kelimeler": [
+    "2025",
+    "abd",
+    "dolar",
+    "harca",
+    "sagli",
+    "te",
+    "trily",
+    "yukse"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "6ec60983bfe4": {
+   "id": "6ec60983bfe4",
+   "kaynak": "AA",
+   "baslik": "Suudi Arabistan'ın doğu bölgesinde erken uyarı sistemi devreye alındı",
+   "ozet": "Suudi Arabistan Sivil Savunma Müdürlüğü, ülkenin doğu bölgesi için erken uyarı sisteminin devreye alındığını duyurdu.",
+   "link": "https://www.aa.com.tr/tr/dunya/suudi-arabistanin-dogu-bolgesinde-erken-uyari-sistemi-devreye-alindi/4162087",
+   "zaman": "2026-12-17T04:07:56+03:00",
+   "kelimeler": [
+    "alind",
+    "arabi",
+    "bolge",
+    "devre",
+    "dogu",
+    "erken",
+    "in",
+    "siste",
+    "suudi",
+    "uyari"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "f4f27f7af196"
   }
  },
  "kayit": [
+  "17.12 04:16:02  1 yeni haber",
   "17.12 03:31:15  2 yeni haber",
   "17.12 03:16:01  4 yeni haber",
   "17.12 03:01:33  2 yeni haber",
@@ -33748,8 +33775,7 @@
   "15.12 06:16:07  1 yeni haber",
   "15.12 05:31:19  1 yeni haber",
   "15.12 05:16:02  2 yeni haber",
-  "15.12 04:46:01  1 yeni haber",
-  "15.12 04:01:25  1 yeni haber"
+  "15.12 04:46:01  1 yeni haber"
  ],
  "otomatik": false
 }
