@@ -1,84 +1,5 @@
 {
  "haberler": {
-  "8d396c37e9c5": {
-   "id": "8d396c37e9c5",
-   "kaynak": "AA",
-   "baslik": "New York'ta 150 koristin sahne aldığı konserde tasavvuf musikisi seslendirildi",
-   "ozet": "ABD'nin kuruluşunun 250. yıl dönümü dolayısıyla New York City Community Chorus tarafından New York'ta \"Life, Liberty and the Pursuit of Happiness\" başlıklı konser düzenlendi.",
-   "link": "https://www.aa.com.tr/tr/kultur/new-yorkta-150-koristin-sahne-aldigi-konserde-tasavvuf-musikisi-seslendirildi/4158549",
-   "zaman": "2026-12-14T18:07:37+03:00",
-   "kelimeler": [
-    "150",
-    "aldig",
-    "konse",
-    "koris",
-    "musik",
-    "new",
-    "sahne",
-    "sesle",
-    "ta",
-    "tasav",
-    "york"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "b1a3130772eb": {
-   "id": "b1a3130772eb",
-   "kaynak": "AA",
-   "baslik": "Beyaz örtüyle kaplanan Çam Dağı havadan görüntülendi",
-   "ozet": "Sakarya'nın yüksek kesimlerinde bir haftadır etkili olan kar yağışı, zengin bitki örtüsüne sahip Çam Dağı'nı beyaza bürüdü.",
-   "link": "https://www.aa.com.tr/tr/gundem/beyaz-ortuyle-kaplanan-cam-dagi-havadan-goruntulendi/4158557",
-   "zaman": "2026-12-14T18:13:36+03:00",
-   "kelimeler": [
-    "beyaz",
-    "cam",
-    "dagi",
-    "gorun",
-    "havad",
-    "kapla",
-    "ortuy"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "b4479d82c29e": {
-   "id": "b4479d82c29e",
-   "kaynak": "Hürriyet",
-   "baslik": "Küçükçekmece'de 5 katlı binada yangın",
-   "ozet": "Küçükçekmece'de 5 katlı binada yangın çıktı. Ekiplerin alevlere müdahalesi sürüyor.",
-   "link": "https://www.hurriyet.com.tr/gundem/kucukcekmecede-5-katli-binada-yangin-43414207",
-   "zaman": "2026-12-14T18:13:00+03:00",
-   "kelimeler": [
-    "binad",
-    "katli",
-    "kucuk",
-    "yangi"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "58030d3f260d"
-  },
-  "ad6d6ea08c3a": {
-   "id": "ad6d6ea08c3a",
-   "kaynak": "Hürriyet",
-   "baslik": "Antalya'da 6,8 milyon TL'lik kablo hırsızlığı operasyonunda 6 tutuklama",
-   "ozet": "Antalya'da yol yapım ve inşaat çalışmalarında kullanılan 6,8 milyon TL değerindeki 1,5 ton bakır kabloyu çalarak satan 10 şüpheli, jandarma ekiplerinin 16 noktaya düzenlediği eş zamanlı operasyonla yakalandı.",
-   "link": "https://www.hurriyet.com.tr/gundem/antalyada-6-8-milyon-tllik-kablo-hirsizligi-operasyonunda-6-tutuklama-43414210",
-   "zaman": "2026-12-14T18:15:33+03:00",
-   "kelimeler": [
-    "antal",
-    "hirsi",
-    "kablo",
-    "lik",
-    "milyo",
-    "opera",
-    "tl",
-    "tutuk"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "5ec6037e8232": {
    "id": "5ec6037e8232",
    "kaynak": "AA",
@@ -34231,7 +34152,10 @@
     "yangi"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "NTV"
+   ]
   },
   "bee7d397a48f": {
    "id": "bee7d397a48f",
@@ -35524,7 +35448,10 @@
     "yikti"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "51587c614c83": {
    "id": "51587c614c83",
@@ -35574,9 +35501,142 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "fded6735e238"
+  },
+  "7a77bde7b03a": {
+   "id": "7a77bde7b03a",
+   "kaynak": "TRT Haber",
+   "baslik": "İşgalci İsrail ordusu Lübnan'ın güneyinde bir okulu patlayıcılarla yıktı",
+   "ozet": "İşgalci İsrail ordusu, ateşkese ve çerçeve anlaşmasına rağmen Lübnan'ın güneyindeki Nebatiye vilayetine bağlı Rab esSelasin beldesinde bir devlet okulunu patlayıcılarla havaya uçurdu.",
+   "link": "https://www.trthaber.com/haber/dunya/isgalci-israil-ordusu-lubnanin-guneyinde-bir-okulu-patlayicilarla-yikti-966978.html",
+   "zaman": "2026-12-17T17:54:00+03:00",
+   "kelimeler": [
+    "guney",
+    "in",
+    "isgal",
+    "israi",
+    "lubna",
+    "okulu",
+    "ordus",
+    "patla",
+    "yikti"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "ba31fb94abfb"
+  },
+  "a4b5100ba13d": {
+   "id": "a4b5100ba13d",
+   "kaynak": "Hürriyet",
+   "baslik": "70 yıllık arşiv okurlarla buluştu | Demirören Yayınları’ndan ‘İznik Çini Sanatı: Çininin Altın Çağı’",
+   "ozet": "Türk fotoğrafçılığının usta ismi İzzet Keribar, 70 yıllık sanat hayatı boyunca objektifini çinilere çevirdi. Yüzyılların izini taşıyan çinileri fotoğrafladı. Demirören Yayınları da sanatseverlere koleksiyon niteliğinde bir eser armağan etti.",
+   "link": "https://www.hurriyet.com.tr/gundem/70-yillik-arsiv-okurlarla-bulustu-demiroren-yayinlarindan-iznik-cini-sanati-cininin-altin-cagi-43417869",
+   "zaman": "2026-12-17T18:02:00+03:00",
+   "kelimeler": [
+    "70",
+    "altin",
+    "arsiv",
+    "bulus",
+    "cagi",
+    "cini",
+    "cinin",
+    "demir",
+    "iznik",
+    "ndan",
+    "okurl",
+    "sanat",
+    "yayin",
+    "yilli"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "e320693ccc0a": {
+   "id": "e320693ccc0a",
+   "kaynak": "XHABER",
+   "baslik": "Zelensky’nin hayatı film oluyor.",
+   "ozet": "",
+   "link": "https://t.me/sahinozkan000/31323",
+   "zaman": "2026-12-17T18:02:11+03:00",
+   "tg_kanal": "sahinozkan000",
+   "tg_metin": "Zelensky’nin hayatı film oluyor.",
+   "tg_foto_url": "https://cdn4.telesco.pe/file/vq3NtsWCGblo6c3EiVFMqUqt_yTWkdEznJHGu0lcxrkmwhUm3wZq1gAu-gy-lpDjToe8F_rrdYM47BrwuEi5l-y0y55Xc46jxFv9CQJsTWJoISZ0AtWOFuMtI7fNFZ4ceYtOk8ROFYjocHv8QbmbOAK7vxlKtl3-Yq5azyBDaaSyPE6Nq3Zo9eEnmB9xRyYYCvmwLT5xPTHujJrmIEV4_5VL0hXWORjI49heIBUhdnJb3sT6D6YTDFSQMs5P5ApUbo5tFvwsCsXwELEbyxOTrFaXK4fS_nBvwLntLClCCZlRsZrfLqOmZ7HTkmZ9Ke2T5XIZGGJ3w3WJ70Ztm1Q6xQ.jpg",
+   "tg_video_url": "",
+   "kelimeler": [
+    "film",
+    "hayat",
+    "nin",
+    "oluyo",
+    "zelen"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "fba941578ab7": {
+   "id": "fba941578ab7",
+   "kaynak": "NTV",
+   "baslik": "Ataşehir'de işçilerin kaldığı konteynerde yangın",
+   "ozet": "Ataşehir'de inşaatta çalışan işçilerin kaldığı konteynerlerde yangın çıktı. Ekiplerin müdahalesi sürüyor.",
+   "link": "https://www.ntv.com.tr/turkiye/atasehirde-iscilerin-kaldigi-konteynerde-yangin-1756024",
+   "zaman": "2026-12-17T18:03:20+03:00",
+   "kelimeler": [
+    "atase",
+    "iscil",
+    "kaldi",
+    "konte",
+    "yangi"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "c3105c9be6bd"
+  },
+  "25a9dc2889c3": {
+   "id": "25a9dc2889c3",
+   "kaynak": "AA",
+   "baslik": "Katar'dan Gazze Şeridi'ne 2,7 milyon litre yakıt desteği",
+   "ozet": "Katar, Gazze Şeridi'ndeki insani ihtiyaçların karşılanması ve sağlık hizmetlerinin sürdürülmesi amacıyla 2,7 milyon litre yakıt hibe ettiğini duyurdu.",
+   "link": "https://www.aa.com.tr/tr/dunya/katardan-gazze-seridine-2-7-milyon-litre-yakit-destegi/4162946",
+   "zaman": "2026-12-17T18:04:26+03:00",
+   "kelimeler": [
+    "dan",
+    "deste",
+    "gazze",
+    "katar",
+    "litre",
+    "milyo",
+    "serid",
+    "yakit"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "e2639e5f81e8": {
+   "id": "e2639e5f81e8",
+   "kaynak": "AA",
+   "baslik": "BM'ye üye 75 ülkeden İsrail'e 1974 Kuvvetlerin Ayrıştırılması Anlaşması'na uyma çağrısı",
+   "ozet": "BM'ye üye 75 ülke, Suriye’nin güneyinde İsrail’in işgaline son verilmesini isteyen 1974 tarihli Kuvvetlerin Ayrıştırılması Anlaşması’na bütünüyle riayet edilmesi çağrısı yaptı.",
+   "link": "https://www.aa.com.tr/tr/dunya/bmye-uye-75-ulkeden-israile-1974-kuvvetlerin-ayristirilmasi-anlasmasina-uyma-cagrisi/4162952",
+   "zaman": "2026-12-17T18:11:44+03:00",
+   "kelimeler": [
+    "1974",
+    "75",
+    "anlas",
+    "ayris",
+    "bm",
+    "cagri",
+    "israi",
+    "kuvve",
+    "na",
+    "ulked",
+    "uye",
+    "uyma",
+    "ye"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "17.12 18:16:07  4 yeni haber",
   "17.12 18:01:25  5 yeni haber",
   "17.12 17:46:51  2 yeni haber",
   "17.12 17:46:51  Akış okunamadı: AA: HTTPSConnectionPool(host='www.aa.com.tr', port=443): Read timed out. (read timeout=20)",
@@ -35775,8 +35835,7 @@
   "15.12 20:01:42  2 yeni haber",
   "15.12 19:48:43  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): AA · Beşiktaş Kulübü Başkanı Serdal Adalı: İnşallah mayıs ayını göreceğiz",
   "15.12 19:46:35  3 yeni haber",
-  "15.12 19:31:13  3 yeni haber",
-  "15.12 19:16:19  2 yeni haber"
+  "15.12 19:31:13  3 yeni haber"
  ],
  "otomatik": false
 }
