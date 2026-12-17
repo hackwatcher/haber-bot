@@ -1,103 +1,5 @@
 {
  "haberler": {
-  "5d4d77e584b5": {
-   "id": "5d4d77e584b5",
-   "kaynak": "AA",
-   "baslik": "Milli Eğitim Akademisine alınacak 15 bin öğretmen adayı için başvurular yarın sona erecek",
-   "ozet": "Öğretmen adayları, yarın saat 16.00'ya kadar \"akademibasvuru.meb.gov.tr\" adresinden e-Devlet kullanıcı bilgileriyle sisteme giriş yaparak başvurularını tamamlayabilecek.",
-   "link": "https://www.aa.com.tr/tr/gundem/milli-egitim-akademisine-alinacak-15-bin-ogretmen-adayi-icin-basvurular-yarin-sona-erecek/4158137",
-   "zaman": "2026-12-14T12:47:01+03:00",
-   "kelimeler": [
-    "15",
-    "adayi",
-    "akade",
-    "alina",
-    "basvu",
-    "bin",
-    "egiti",
-    "erece",
-    "milli",
-    "ogret",
-    "sona",
-    "yarin"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "TRT Haber"
-   ]
-  },
-  "ffeb55eccdc8": {
-   "id": "ffeb55eccdc8",
-   "kaynak": "TRT Haber",
-   "baslik": "Küresel Sumud Filosu'ndaki Hollandalılar, işgalci İsrail askerleri hakkında suç duyurusunda bulundu",
-   "ozet": "Gazze'ye mayısta deniz yoluyla ulaşmaya çalışan Küresel Sumud Filosu'ndaki 7 Hollandalı aktivist, işgalci İsrail güçlerinin müdahalesi sırasında işkenceye, kötü muameleye ve cinsel saldırıya maruz kaldıklarını belirterek, İsrail askerleri ve yetkilileri hakkında suç duyurusunda…",
-   "link": "https://www.trthaber.com/haber/dunya/kuresel-sumud-filosundaki-hollandalilar-isgalci-israil-askerleri-hakkinda-suc-duyurusunda-bulundu-966500.html",
-   "zaman": "2026-12-14T12:53:00+03:00",
-   "kelimeler": [
-    "asker",
-    "bulun",
-    "duyur",
-    "filos",
-    "hakki",
-    "holla",
-    "isgal",
-    "israi",
-    "kures",
-    "ndaki",
-    "suc",
-    "sumud"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "AA"
-   ]
-  },
-  "c2b9cc7bbdb8": {
-   "id": "c2b9cc7bbdb8",
-   "kaynak": "Hürriyet",
-   "baslik": "Antalya'dan acı haber! İki kardeş aranıyordu: Berat'ın cansız bedeni bulundu",
-   "ozet": "Antalya'nın Serik ilçesinde yağış nedeniyle debisi yükselen dereye düşen 8 ve 10 yaşındaki 2 kardeş için arama çalışmaları devam ediyordu. Arama çalışmalarının, 2'nci günde acı haber geldi. Kardeşlerden Berat Çakar'ın cansız bedenine ulaşıldı.",
-   "link": "https://www.hurriyet.com.tr/gundem/antalyadan-aci-haber-beratin-cansiz-bedeni-bulundu-43413788",
-   "zaman": "2026-12-14T13:01:16+03:00",
-   "kelimeler": [
-    "aci",
-    "antal",
-    "arani",
-    "beden",
-    "berat",
-    "bulun",
-    "cansi",
-    "dan",
-    "iki",
-    "in",
-    "karde"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "dd18619afd6b": {
-   "id": "dd18619afd6b",
-   "kaynak": "NTV",
-   "baslik": "İstanbul'da 16 katlı binada yangın. Can pazarı yaşandı",
-   "ozet": "İstanbul Küçükçekmece'de, bir sitedeki 16 katlı binada çıkan yangında can pazarı yaşandı. Üst katlarda mahsur kalan 32 kişi kurtarıldı.",
-   "link": "https://www.ntv.com.tr/turkiye/istanbulda-16-katli-binada-yangin-can-pazari-yasandi-1755402",
-   "zaman": "2026-12-14T13:01:40+03:00",
-   "kelimeler": [
-    "16",
-    "binad",
-    "can",
-    "istan",
-    "katli",
-    "pazar",
-    "yangi",
-    "yasan"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "c27c506983b2"
-  },
   "7a63e08b75c7": {
    "id": "7a63e08b75c7",
    "kaynak": "XHABER",
@@ -33333,7 +33235,10 @@
     "yeni"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "AA"
+   ]
   },
   "e8a4fd4a781c": {
    "id": "e8a4fd4a781c",
@@ -33969,7 +33874,10 @@
     "vurdu"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "AA"
+   ]
   },
   "3566e50cfb55": {
    "id": "3566e50cfb55",
@@ -34097,9 +34005,165 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "1e1e44c80091": {
+   "id": "1e1e44c80091",
+   "kaynak": "AA",
+   "baslik": "Evde sağlık hizmetlerinde aile hekimleri de sisteme dahil oluyor",
+   "ozet": "Sağlık Bakanlığı, evde sağlık hizmetlerinin daha etkin yürütülmesi, hastaların taburculuk sonrasında da yakından izlenmesi ve sağlık hizmetlerine erişimin kolaylaştırılması amacıyla Türkiye genelinde aile hekimlerini de sisteme dahil ediyor.",
+   "link": "https://www.aa.com.tr/tr/gundem/evde-saglik-hizmetlerinde-aile-hekimleri-de-sisteme-dahil-oluyor/4162323",
+   "zaman": "2026-12-17T11:39:18+03:00",
+   "kelimeler": [
+    "aile",
+    "dahil",
+    "evde",
+    "hekim",
+    "hizme",
+    "oluyo",
+    "sagli",
+    "siste"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "86ebfb7ff102"
+  },
+  "1c4ffaa8a60c": {
+   "id": "1c4ffaa8a60c",
+   "kaynak": "AA",
+   "baslik": "Milli para atlet Fatma Damla Aydın'ın hayali Los Angeles'ta altın madalya kazanmak",
+   "ozet": "2024 Paris Paralimpik Oyunları'nda uzun atlamada bronz madalya kazanan milli para atlet Fatma Damla Aydın, 2028 Los Angeles Paralimpik Oyunları'nda altın madalya kazanarak hayalini gerçekleştirmek için çalışmalarını sürdürüyor.",
+   "link": "https://www.aa.com.tr/tr/spor/-milli-para-atlet-fatma-damla-aydinin-hayali-los-angelesta-altin-madalya-kazanmak/4162347",
+   "zaman": "2026-12-17T11:51:19+03:00",
+   "kelimeler": [
+    "altin",
+    "angel",
+    "atlet",
+    "aydin",
+    "damla",
+    "fatma",
+    "hayal",
+    "in",
+    "kazan",
+    "los",
+    "madal",
+    "milli",
+    "para",
+    "ta"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
+  },
+  "934752ff0f44": {
+   "id": "934752ff0f44",
+   "kaynak": "AA",
+   "baslik": "Uluslararası Af Örgütü: ABD, İran savaşında askerlerini korumak için Arap ülkelerindeki sivilleri tehlikeye attı",
+   "ozet": "Uluslararası Af Örgütü, ABD ordusunun İran'la savaş sırasında askerlerini Körfez ülkelerindeki otellere ve sivil yerleşim alanlarına naklederek sivillerin hayatını tehlikeye attığını bildirdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/uluslararasi-af-orgutu-abd-iran-savasinda-askerlerini-korumak-icin-arap-ulkelerindeki-sivilleri-tehlikeye-atti/4162458",
+   "zaman": "2026-12-17T12:35:43+03:00",
+   "kelimeler": [
+    "abd",
+    "af",
+    "arap",
+    "asker",
+    "atti",
+    "iran",
+    "korum",
+    "orgut",
+    "savas",
+    "sivil",
+    "tehli",
+    "ulkel",
+    "ulusl"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "5ca27ada6e10": {
+   "id": "5ca27ada6e10",
+   "kaynak": "AA",
+   "baslik": "Rusya: Ukrayna’da askeri amaçla kullanılan köprüleri ve bir gemiyi vurduk",
+   "ozet": "Rusya Savunma Bakanlığı, Ukrayna’da askeri amaçlarla kullanılan köprüleri ve gemiyi vurduklarını bildirdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/rusya-ukrayna-da-askeri-amacla-kullanilan-kopruleri-ve-bir-gemiyi-vurduk/4162459",
+   "zaman": "2026-12-17T12:35:48+03:00",
+   "kelimeler": [
+    "amacl",
+    "asker",
+    "gemiy",
+    "kopru",
+    "kulla",
+    "rusya",
+    "ukray",
+    "vurdu"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "28325da55fd8"
+  },
+  "543d60007dcc": {
+   "id": "543d60007dcc",
+   "kaynak": "TRT Haber",
+   "baslik": "Firari hükümlü sosyal medyadan canlı yayın yaparken yakalandı",
+   "ozet": "Konya'da hakkında 3 yıl 3 ay 22 gün kesinleşmiş hapis cezası bulunan firari hükümlü, eğlence mekanında sosyal medya hesabından canlı yayın yaptığı sırada polis ekiplerince yakalandı.",
+   "link": "https://www.trthaber.com/haber/turkiye/firari-hukumlu-sosyal-medyadan-canli-yayin-yaparken-yakalandi-966931.html",
+   "zaman": "2026-12-17T12:43:00+03:00",
+   "kelimeler": [
+    "firar",
+    "hukum",
+    "medya",
+    "sosya",
+    "yakal",
+    "yapar",
+    "yayin"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "1deb45807333": {
+   "id": "1deb45807333",
+   "kaynak": "AA",
+   "baslik": "Güney Kore'de belediyenin sosyalleştirme girişimi, dünyadaki yalnızlık sorununu gündeme getirdi",
+   "ozet": "Güney Kore'nin başkenti Seul'de belediyenin, kent sakinlerinin sosyalleşmesini kolaylaştırmak için attığı adımlar, dünya genelinde giderek büyüyen yalnızlık sorununa dikkati çekti.",
+   "link": "https://www.aa.com.tr/tr/dunya/guney-korede-belediyenin-sosyallestirme-girisimi-dunyadaki-yalnizlik-sorununu-gundeme-getirdi/4162468",
+   "zaman": "2026-12-17T12:44:45+03:00",
+   "kelimeler": [
+    "beled",
+    "dunya",
+    "getir",
+    "giris",
+    "gunde",
+    "guney",
+    "kore",
+    "sorun",
+    "sosya",
+    "yalni"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "7a4a1ac83dc0": {
+   "id": "7a4a1ac83dc0",
+   "kaynak": "AA",
+   "baslik": "Milli Savunma Bakanı Güler, Bosna Hersekli mevkidaşı Helez ile görüştü",
+   "ozet": "Milli Savunma Bakanı Yaşar Güler, Bosna Hersek Başbakan Yardımcısı ve Savunma Bakanı Zukan Helez ile görüştü.",
+   "link": "https://www.aa.com.tr/tr/gundem/milli-savunma-bakani-guler-bosna-hersekli-mevkidasi-helez-ile-gorustu/4162488",
+   "zaman": "2026-12-17T12:56:17+03:00",
+   "kelimeler": [
+    "bakan",
+    "bosna",
+    "gorus",
+    "guler",
+    "helez",
+    "herse",
+    "mevki",
+    "milli",
+    "savun"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "17.12 13:01:46  5 yeni haber",
   "17.12 12:46:07  9 yeni haber",
   "17.12 12:31:20  9 yeni haber",
   "17.12 12:16:02  14 yeni haber",
@@ -34298,8 +34362,7 @@
   "15.12 14:31:12  6 yeni haber",
   "15.12 14:15:59  3 yeni haber",
   "15.12 14:01:35  13 yeni haber",
-  "15.12 13:46:04  6 yeni haber",
-  "15.12 13:33:24  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): AA · Milli kick boksçu Furkan Arda'nın hedefi Dünya Şampiyonası'nda altın m"
+  "15.12 13:46:04  6 yeni haber"
  ],
  "otomatik": false
 }
