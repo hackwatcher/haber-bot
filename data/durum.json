@@ -1,23 +1,5 @@
 {
  "haberler": {
-  "2b02cce005c2": {
-   "id": "2b02cce005c2",
-   "kaynak": "BBC Türkçe",
-   "baslik": "Endonezya: 'Türkiye'den S-400 alma planımız yok'",
-   "ozet": "Endonezya Savunma Bakanlığı, Türkiye'nin Rusya'dan aldığı S-400 hava savunma sistemlerini Endonezya'ya satmak üzere anlaşmaya vardığı yönündeki haberlerin ardından BBC Türkçe'ye yaptığı açıklamada, bu yönde herhangi bir kararı veya planı bulunmadığını söyledi.",
-   "link": "https://www.bbc.com/turkce/articles/c60qjx9kvnj1o",
-   "zaman": "2026-12-14T17:38:29+03:00",
-   "kelimeler": [
-    "400",
-    "alma",
-    "den",
-    "endon",
-    "plani",
-    "turki"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "b6e0bb6be662": {
    "id": "b6e0bb6be662",
    "kaynak": "AA",
@@ -20446,7 +20428,9 @@
    ],
    "durum": "yeni",
    "oncelikli": false,
-   "diger_kaynaklar": []
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "cd26431b2894": {
    "id": "cd26431b2894",
@@ -35330,7 +35314,10 @@
     "ye"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "NTV"
+   ]
   },
   "4fa9cb6c72f1": {
    "id": "4fa9cb6c72f1",
@@ -35411,9 +35398,100 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "e8c64d1782f1": {
+   "id": "e8c64d1782f1",
+   "kaynak": "TRT Haber",
+   "baslik": "52 yıl önce Rumlar tarafından şehit edilen 12 Türk törenle defnedildi",
+   "ozet": "Kıbrıs'ta 52 yıl önce Rum güvenlik güçleri ile terör örgütü EOKA tarafından Gazimağusa'nın Atlılar köyünde öldürülerek toplu mezara konulan 12 Kıbrıslı Türk'ün kimlikleri tespit edilerek devlet töreniyle şehitliğe defnedildi.",
+   "link": "https://www.trthaber.com/haber/dunya/52-yil-once-rumlar-tarafindan-sehit-edilen-12-turk-torenle-defnedildi-966965.html",
+   "zaman": "2026-12-17T15:39:00+03:00",
+   "kelimeler": [
+    "12",
+    "52",
+    "defne",
+    "edile",
+    "rumla",
+    "sehit",
+    "taraf",
+    "toren",
+    "turk",
+    "yil"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "4a9324041d57"
+  },
+  "2cdbd667b3ce": {
+   "id": "2cdbd667b3ce",
+   "kaynak": "Hürriyet",
+   "baslik": "Kırmızı bültenle aranan Kerem Akarsu İtalya'dan Türkiye'ye getiriliyor",
+   "ozet": "Kırmızı bültenle aranan Kerem Akarsu, İtalya'dan Türkiye'ye getiriliyor. Organize suç örgütü üyesi Akarsu hakkında 6 ayrı yakalama emri bulunuyor. Kerem Akarsu'nun suç örgütü elebaşı Barış Boyun'un yakın koruması olduğu öğrenildi.",
+   "link": "https://www.hurriyet.com.tr/gundem/kirmizi-bultenle-aranan-kerem-akarsu-italyadan-turkiyeye-getiriliyor-43417824",
+   "zaman": "2026-12-17T17:21:00+03:00",
+   "kelimeler": [
+    "akars",
+    "arana",
+    "bulte",
+    "dan",
+    "getir",
+    "italy",
+    "kerem",
+    "kirmi",
+    "turki",
+    "ye"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "45ff49727473": {
+   "id": "45ff49727473",
+   "kaynak": "Sözcü",
+   "baslik": "İstanbul’da mezar yerlerine zam: İBB meclisinde kabul edildi",
+   "ozet": "",
+   "link": "https://www.sozcu.com.tr/son-dakika-istanbul-da-mezar-yerlerine-zam-ibb-meclisinde-kabul-edildi-p390505",
+   "zaman": "2026-12-17T17:33:59+03:00",
+   "kelimeler": [
+    "edild",
+    "ibb",
+    "istan",
+    "kabul",
+    "mecli",
+    "mezar",
+    "yerle",
+    "zam"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "2276cf2db7b4": {
+   "id": "2276cf2db7b4",
+   "kaynak": "NTV",
+   "baslik": "Kırmızı bültenle aranan suç örgütü üyesi İtalya'dan Türkiye'ye getiriliyor",
+   "ozet": "Kırmızı bültenle aranan yeni nesil organize suç örgütü üyesi Kerem Akarsu, İtalya'dan Türkiye'ye iade ediliyor.",
+   "link": "https://www.ntv.com.tr/turkiye/kirmizi-bultenle-aranan-suc-orgutu-uyesi-italyadan-turkiyeye-getiriliyor-1756022",
+   "zaman": "2026-12-17T17:36:06+03:00",
+   "kelimeler": [
+    "arana",
+    "bulte",
+    "dan",
+    "getir",
+    "italy",
+    "kirmi",
+    "orgut",
+    "suc",
+    "turki",
+    "uyesi",
+    "ye"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "fded6735e238"
   }
  },
  "kayit": [
+  "17.12 17:46:51  2 yeni haber",
+  "17.12 17:46:51  Akış okunamadı: AA: HTTPSConnectionPool(host='www.aa.com.tr', port=443): Read timed out. (read timeout=20)",
   "17.12 17:31:23  9 yeni haber",
   "17.12 17:19:29  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): Hürriyet · Elif Mavi'nin ölümünde karar çıktı! Sürücüye iyi hal indirimi",
   "17.12 17:16:07  4 yeni haber",
@@ -35611,9 +35689,7 @@
   "15.12 19:46:35  3 yeni haber",
   "15.12 19:31:13  3 yeni haber",
   "15.12 19:16:19  2 yeni haber",
-  "15.12 19:01:28  4 yeni haber",
-  "15.12 18:46:04  3 yeni haber",
-  "15.12 18:31:36  3 yeni haber"
+  "15.12 19:01:28  4 yeni haber"
  ],
  "otomatik": false
 }
