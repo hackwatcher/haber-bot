@@ -1,80 +1,5 @@
 {
  "haberler": {
-  "fb6b251cd4f8": {
-   "id": "fb6b251cd4f8",
-   "kaynak": "Hürriyet",
-   "baslik": "Iğdır’da fuhuş operasyonu: 18 şüpheli gözaltında",
-   "ozet": "Iğdır Cumhuriyet Başsavcılığı koordinesinde yürütülen fuhuş soruşturması kapsamında 25 adrese düzenlenen eş zamanlı operasyonlarda 14 kadın kurtarıldı, 20 şüpheli yakalandı. Soruşturma kapsamında 300 milyon TL’lik şüpheli para hareketi tespit edildi.",
-   "link": "https://www.hurriyet.com.tr/gundem/igdirda-fuhus-operasyonu-18-supheli-gozaltinda-43414292",
-   "zaman": "2026-12-14T21:20:00+03:00",
-   "kelimeler": [
-    "18",
-    "fuhus",
-    "gozal",
-    "igdir",
-    "opera",
-    "suphe"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "5ae80679688e": {
-   "id": "5ae80679688e",
-   "kaynak": "BBC Türkçe",
-   "baslik": "Anthropic'in CEO'su: Yapay zeka modellerinin nasıl çalıştıklarını bilmiyoruz",
-   "ozet": "Yapay zeka şirketi Anthropic'in CEO'su Dario Amodei, hem kendi şirketinin hem de diğer teknoloji şirketlerinin yapay zeka modellerinin içinde neler olup bittiğini bilmediğini söyledi.",
-   "link": "https://www.bbc.com/turkce/articles/ckwy9z0r489yo",
-   "zaman": "2026-12-14T21:26:38+03:00",
-   "kelimeler": [
-    "anthr",
-    "bilmi",
-    "calis",
-    "ceo",
-    "in",
-    "model",
-    "nasil",
-    "su",
-    "yapay",
-    "zeka"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "4394b6ba43bb"
-  },
-  "3deeff3838e2": {
-   "id": "3deeff3838e2",
-   "kaynak": "Hürriyet",
-   "baslik": "Bakan Güler, Mısır’da",
-   "ozet": "Milli Savunma Bakanı Yaşar Güler, Mısır Savunma ve Askeri Üretim Bakanı Korgeneral Ashraf Salem Zaher’in resmi davetlisi olarak Kahire’ye ziyarette bulundu.",
-   "link": "https://www.hurriyet.com.tr/gundem/bakan-guler-misirda-43414294",
-   "zaman": "2026-12-14T21:23:00+03:00",
-   "kelimeler": [
-    "bakan",
-    "guler",
-    "misir"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "65811d9daa0a"
-  },
-  "0c69669637fb": {
-   "id": "0c69669637fb",
-   "kaynak": "Hürriyet",
-   "baslik": "İzmir açıklarında 43 düzensiz göçmen kurtarıldı",
-   "ozet": "İzmir'in Çeşme ilçesi açıklarında olumsuz hava şartları nedeniyle sürüklenen lastik bottaki 43 düzensiz göçmen kurtarıldı, karada 16 göçmen yakalandı.",
-   "link": "https://www.hurriyet.com.tr/gundem/izmir-aciklarinda-43-duzensiz-gocmen-kurtarildi-43414298",
-   "zaman": "2026-12-14T21:26:00+03:00",
-   "kelimeler": [
-    "43",
-    "acikl",
-    "duzen",
-    "gocme",
-    "izmir",
-    "kurta"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "c4847bf5f1e5": {
    "id": "c4847bf5f1e5",
    "kaynak": "AA",
@@ -101,31 +26,6 @@
    ],
    "durum": "yeni",
    "oncelikli": false
-  },
-  "0965a8ab99c3": {
-   "id": "0965a8ab99c3",
-   "kaynak": "TRT Haber",
-   "baslik": "İran ordusu: Hürmüz Boğazı'nda mayına çarpan 6'ncı petrol tankeri alev aldı",
-   "ozet": "İran ordusu, Hürmüz Boğazı'nın doğusunda yasaklı bölgede seyreden bir petrol tankerinin deniz mayınına çarpması sonucu alev aldığını bildirdi.",
-   "link": "https://www.trthaber.com/haber/dunya/iran-ordusu-hurmuz-bogazinda-mayina-carpan-6nci-petrol-tankeri-alev-aldi-966538.html",
-   "zaman": "2026-12-14T21:23:00+03:00",
-   "kelimeler": [
-    "aldi",
-    "alev",
-    "bogaz",
-    "carpa",
-    "hurmu",
-    "iran",
-    "mayin",
-    "nci",
-    "nda",
-    "ordus",
-    "petro",
-    "tanke"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "45515af6b9b5"
   },
   "4423c2824199": {
    "id": "4423c2824199",
@@ -34162,7 +34062,8 @@
     "ye"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "45ff49727473": {
    "id": "45ff49727473",
@@ -35792,9 +35693,124 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "4de2e6ea5d2d"
+  },
+  "45e48128c372": {
+   "id": "45e48128c372",
+   "kaynak": "Hürriyet",
+   "baslik": "Kırmızı bültenle aranan Kerem Akarsu İtalya'dan Türkiye'ye getirildi",
+   "ozet": "Kırmızı bültenle aranan Kerem Akarsu, İtalya'dan Türkiye'ye getirildi. Organize suç örgütü üyesi Akarsu hakkında 6 ayrı yakalama emri bulunuyordu. Kerem Akarsu'nun suç örgütü elebaşı Barış Boyun'un yakın koruması olduğu öğrenildi.",
+   "link": "https://www.hurriyet.com.tr/gundem/kirmizi-bultenle-aranan-kerem-akarsu-italyadan-turkiyeye-getirildi-43417824",
+   "zaman": "2026-12-17T17:21:00+03:00",
+   "kelimeler": [
+    "akars",
+    "arana",
+    "bulte",
+    "dan",
+    "getir",
+    "italy",
+    "kerem",
+    "kirmi",
+    "turki",
+    "ye"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "2cdbd667b3ce"
+  },
+  "9b8cfb0b15cc": {
+   "id": "9b8cfb0b15cc",
+   "kaynak": "AA",
+   "baslik": "İran ordusu: Hürmüz Boğazı’nda mayına çarpan bir gemi alev aldı",
+   "ozet": "İran ordusu, Hürmüz Boğazı’nda mayına çarpan bir geminin alev aldığını bildirdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/iran-ordusu-hurmuz-bogazi-nda-mayina-carpan-bir-gemi-alev-aldi/4163125",
+   "zaman": "2026-12-17T21:11:32+03:00",
+   "kelimeler": [
+    "aldi",
+    "alev",
+    "bogaz",
+    "carpa",
+    "gemi",
+    "hurmu",
+    "iran",
+    "mayin",
+    "nda",
+    "ordus"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "7efe86ef8d60"
+  },
+  "b8ddf87899b6": {
+   "id": "b8ddf87899b6",
+   "kaynak": "Hürriyet",
+   "baslik": "BM, Suriye'nin güneyindeki yerleşkesine yönelik saldırı için soruşturma başlattı",
+   "ozet": "Birleşmiş Milletler (BM), Suriye'nin güneyinde Nepalli 4 barış gücü askerinin hayatını kaybettiği BM yerleşkesine yönelik İsrail saldırısı için sahadaki ekibiyle soruşturma başlattığını açıkladı.",
+   "link": "https://www.hurriyet.com.tr/gundem/bm-suriyenin-guneyindeki-yerleskesine-yonelik-saldiri-icin-sorusturma-baslatti-43417997",
+   "zaman": "2026-12-17T21:13:35+03:00",
+   "kelimeler": [
+    "basla",
+    "bm",
+    "guney",
+    "nin",
+    "saldi",
+    "sorus",
+    "suriy",
+    "yerle",
+    "yonel"
+   ],
+   "durum": "yeni",
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
+  },
+  "dafa3b91f3d1": {
+   "id": "dafa3b91f3d1",
+   "kaynak": "TRT Haber",
+   "baslik": "Bakan Ersoy: Mevlananın merhamet ve adalet çağrısına her zamankinden daha fazla ihtiyacımız var",
+   "ozet": "Kültür ve Turizm Bakanı Mehmet Nuri Ersoy, \"İşte tam da böyle bir dönemde Hazreti Mevlananın insanı merkeze alan anlayışına, merhamet ve adalet çağrısına her zamankinden daha fazla ihtiyacımız vardır.\" dedi. dedi.",
+   "link": "https://www.trthaber.com/haber/gundem/bakan-ersoy-mevlananin-merhamet-ve-adalet-cagrisina-her-zamankinden-daha-fazla-ihtiyacimiz-var-966988.html",
+   "zaman": "2026-12-17T21:15:00+03:00",
+   "kelimeler": [
+    "adale",
+    "bakan",
+    "cagri",
+    "ersoy",
+    "fazla",
+    "her",
+    "ihtiy",
+    "merha",
+    "mevla",
+    "zaman"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "d483353a6a91": {
+   "id": "d483353a6a91",
+   "kaynak": "TRT Haber",
+   "baslik": "BM, Suriye'nin güneyindeki yerleşkesine yönelik saldırı için soruşturma başlattı",
+   "ozet": "Birleşmiş Milletler BM, Suriye'nin güneyinde Nepalli 4 barış gücü askerinin hayatını kaybettiği BM yerleşkesine yönelik İsrail saldırısı için sahadaki ekibiyle soruşturma başlattığını açıkladı.",
+   "link": "https://www.trthaber.com/haber/dunya/bm-suriyenin-guneyindeki-yerleskesine-yonelik-saldiri-icin-sorusturma-baslatti-966987.html",
+   "zaman": "2026-12-17T21:15:00+03:00",
+   "kelimeler": [
+    "basla",
+    "bm",
+    "guney",
+    "nin",
+    "saldi",
+    "sorus",
+    "suriy",
+    "yerle",
+    "yonel"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "b8ddf87899b6"
   }
  },
  "kayit": [
+  "17.12 21:31:16  2 yeni haber",
   "17.12 21:01:45  2 yeni haber",
   "17.12 20:49:40  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Story + Facebook_reels): XHABER · Tanju Çolak:",
   "17.12 20:46:26  1 yeni haber",
@@ -35993,8 +36009,7 @@
   "15.12 23:16:00  1 yeni haber",
   "15.12 23:01:36  6 yeni haber",
   "15.12 22:46:02  1 yeni haber",
-  "15.12 22:31:48  2 yeni haber",
-  "15.12 22:16:02  4 yeni haber"
+  "15.12 22:31:48  2 yeni haber"
  ],
  "otomatik": false
 }
