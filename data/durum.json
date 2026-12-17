@@ -1,111 +1,5 @@
 {
  "haberler": {
-  "ee16a73e5b45": {
-   "id": "ee16a73e5b45",
-   "kaynak": "AA",
-   "baslik": "Kaçak ve sahte içki operasyonlarında 76 şüpheli hakkında adli işlem yapıldı",
-   "ozet": "İçişleri Bakanlığı, alkollü içki kaçakçılığı ve sahteciliğine yönelik 29 ilde düzenlenen operasyonlarda 76 şüpheli hakkında adli işlem yapıldığını bildirdi.",
-   "link": "https://www.aa.com.tr/tr/gundem/kacak-ve-sahte-icki-operasyonlarinda-76-supheli-hakkinda-adli-islem-yapildi/4158285",
-   "zaman": "2026-12-14T14:32:34+03:00",
-   "kelimeler": [
-    "76",
-    "adli",
-    "hakki",
-    "icki",
-    "islem",
-    "kacak",
-    "opera",
-    "sahte",
-    "suphe",
-    "yapil"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "7b02078d6b14"
-  },
-  "03dccf47ef92": {
-   "id": "03dccf47ef92",
-   "kaynak": "Hürriyet",
-   "baslik": "Arkadaşıyla evden çıktı, bir daha dönmedi! 14 yaşındaki Emine aranıyor",
-   "ozet": "Mersin'de pazar günü saat 16.00 sıralarında arkadaşıyla evden ayrılan 9'uncu sınıf öğrencisi Emine Çağlar'dan 2 gündür haber alınamıyor.",
-   "link": "https://www.hurriyet.com.tr/gundem/arkadasiyla-evden-cikti-bir-daha-donmedi-14-yasindaki-emine-araniyor-43413938",
-   "zaman": "2026-12-14T14:37:00+03:00",
-   "kelimeler": [
-    "14",
-    "arani",
-    "arkad",
-    "cikti",
-    "donme",
-    "emine",
-    "evden",
-    "yasin"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "f22f7c4eae73": {
-   "id": "f22f7c4eae73",
-   "kaynak": "NTV",
-   "baslik": "Milli Savunma Bakanı Güler Mısır'a gitti",
-   "ozet": "Milli Savunma Bakanı Yaşar Güler, resmi ziyarette bulunmak üzere Mısır'a gitti.",
-   "link": "https://www.ntv.com.tr/turkiye/milli-savunma-bakani-guler-misira-gitti-1755484",
-   "zaman": "2026-12-14T14:37:25+03:00",
-   "kelimeler": [
-    "bakan",
-    "gitti",
-    "guler",
-    "milli",
-    "misir",
-    "savun"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "65811d9daa0a"
-  },
-  "81f9e09be1b3": {
-   "id": "81f9e09be1b3",
-   "kaynak": "NTV",
-   "baslik": "Kuyumcunun üzerine benzin döküp soymaya çalıştı. Esnaf kovaladı, sivil polis yakaladı",
-   "ozet": "Antalya'nın Kumluca ilçesinde silahlı ve kar maskeli şekilde kuyumcuya gelerek soygun girişiminde bulunan şüpheli, sivil polis tarafından yakalandı.",
-   "link": "https://www.ntv.com.tr/turkiye/video-kuyumcunun-uzerine-benzin-dokup-soymaya-calisti-esnaf-kovaladi-sivil-polis-yakaladi-1755493",
-   "zaman": "2026-12-14T14:46:00+03:00",
-   "kelimeler": [
-    "benzi",
-    "calis",
-    "dokup",
-    "esnaf",
-    "koval",
-    "kuyum",
-    "polis",
-    "sivil",
-    "soyma",
-    "uzeri",
-    "yakal"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "14e0558ed964": {
-   "id": "14e0558ed964",
-   "kaynak": "TRT Haber",
-   "baslik": "Trabzon'da istinat duvarı çöken sitede alternatif yol çalışması sürüyor",
-   "ozet": "Trabzon'un Ortahisar ilçesinde istinat duvarı çöktükten sonra tahliye edilen 10 katlı binanın ve sitenin yolunu açma çalışmaları devam ediyor.",
-   "link": "https://www.trthaber.com/haber/turkiye/trabzonda-istinat-duvari-coken-sitede-alternatif-yol-calismasi-suruyor-966509.html",
-   "zaman": "2026-12-14T14:37:00+03:00",
-   "kelimeler": [
-    "alter",
-    "calis",
-    "coken",
-    "duvar",
-    "istin",
-    "sited",
-    "suruy",
-    "trabz",
-    "yol"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "7ce4daf0fefa": {
    "id": "7ce4daf0fefa",
    "kaynak": "NTV",
@@ -34544,7 +34438,10 @@
     "yeni"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "Sözcü"
+   ]
   },
   "aceec0bf8ce4": {
    "id": "aceec0bf8ce4",
@@ -34563,9 +34460,225 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "852d4d1dce58": {
+   "id": "852d4d1dce58",
+   "kaynak": "TRT Haber",
+   "baslik": "Bakan Fidan, Kuzey Makedonya Başbakan Yardımcısı Sali ile görüştü",
+   "ozet": "Dışişleri Bakanı Hakan Fidan, Kuzey Makedonya Başbakan Yardımcısı ve Avrupa İşleri Bakanı Bekim Sali ile Ankara'da bir araya geldi.",
+   "link": "https://www.trthaber.com/haber/gundem/bakan-fidan-kuzey-makedonya-basbakan-yardimcisi-sali-ile-gorustu-966947.html",
+   "zaman": "2026-12-17T14:12:00+03:00",
+   "kelimeler": [
+    "bakan",
+    "basba",
+    "fidan",
+    "gorus",
+    "kuzey",
+    "maked",
+    "sali",
+    "yardi"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "767e95641651": {
+   "id": "767e95641651",
+   "kaynak": "Hürriyet",
+   "baslik": "Siber takip sonuç verdi: 13 milyonluk yasa dışı bahis vurgununa tutuklama",
+   "ozet": "Kars’ta yasa dışı bahse aracılık eden şüphelinin peşine düşen jandarma, 13 milyon liralık işlem hacmini deşifre etti; adresinde silah ve dijital materyallerle yakalanan zanlı tutuklandı.",
+   "link": "https://www.hurriyet.com.tr/gundem/siber-takip-sonuc-verdi-13-milyonluk-yasa-disi-bahis-vurgununa-tutuklama-43417500",
+   "zaman": "2026-12-17T14:21:00+03:00",
+   "kelimeler": [
+    "13",
+    "bahis",
+    "disi",
+    "milyo",
+    "siber",
+    "sonuc",
+    "takip",
+    "tutuk",
+    "verdi",
+    "vurgu",
+    "yasa"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
+  },
+  "cd3942e104d2": {
+   "id": "cd3942e104d2",
+   "kaynak": "Hürriyet",
+   "baslik": "Kocası ve oğluyla birlikte sevgilisini öldüren kadından şok sözler: Görüntüleri oğluma göstermek istedi | Korkunç cinayette cezalar belli oldu",
+   "ozet": "Samsun'da Ferit Mahan isimli vatandaş park halinde çalışır vaziyette aracında öldürülmüş halde bulunmuştu.",
+   "link": "https://www.hurriyet.com.tr/gundem/kocasi-ve-ogluyla-birlikte-sevgilisini-olduren-kadindan-sok-sozler-43417487",
+   "zaman": "2026-12-17T14:26:00+03:00",
+   "kelimeler": [
+    "belli",
+    "birli",
+    "cezal",
+    "cinay",
+    "gorun",
+    "goste",
+    "isted",
+    "kadin",
+    "kocas",
+    "korku",
+    "oglum",
+    "ogluy",
+    "oldur",
+    "sevgi",
+    "sok",
+    "sozle"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "396fb003596e": {
+   "id": "396fb003596e",
+   "kaynak": "TRT Haber",
+   "baslik": "Antalya Havalimanı kasımda 1,5 milyondan fazla yolcu ağırladı",
+   "ozet": "Antalya Havalimanı'nda kasım ayında 1 milyon 592 bin 871 yolcuya hizmet verildi.",
+   "link": "https://www.trthaber.com/haber/ekonomi/antalya-havalimani-kasimda-15-milyondan-fazla-yolcu-agirladi-966950.html",
+   "zaman": "2026-12-17T14:27:00+03:00",
+   "kelimeler": [
+    "agirl",
+    "antal",
+    "fazla",
+    "haval",
+    "kasim",
+    "milyo",
+    "yolcu"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "9f875c5c08fa": {
+   "id": "9f875c5c08fa",
+   "kaynak": "Hürriyet",
+   "baslik": "Hakkında kesinleşmiş ceza vardı: Rapçi 'Ati242' Türkiye'ye girer girmez cezaevine gönderildi",
+   "ozet": "Frankfurt'tan Antalya Havalimanı'na inen rapçi Atilla Serin, iki ayrı yaralama dosyasından kesinleşen 30 aylık hapis cezası nedeniyle polis tarafından yakalanarak tutuklandı.",
+   "link": "https://www.hurriyet.com.tr/gundem/hakkinda-kesinlesmis-ceza-vardi-rapci-ati242-turkiyeye-girer-girmez-cezaevine-gonderildi-43417518",
+   "zaman": "2026-12-17T14:29:48+03:00",
+   "kelimeler": [
+    "ati24",
+    "ceza",
+    "cezae",
+    "girer",
+    "girme",
+    "gonde",
+    "hakki",
+    "kesin",
+    "rapci",
+    "turki",
+    "vardi",
+    "ye"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
+  },
+  "8310fbc4dc8d": {
+   "id": "8310fbc4dc8d",
+   "kaynak": "TRT Haber",
+   "baslik": "Milli Eğitim Akademisi'nde hazırlık eğitimine alınacak adaylar belirlendi",
+   "ozet": "Milli Eğitim Bakanlığı tarafından, Milli Eğitim Akademisi'nde uygulanacak öğretmenlik mesleğine hazırlık eğitimine alınacak asıl ve yedek adaylar duyuruldu.",
+   "link": "https://www.trthaber.com/haber/egitim/milli-egitim-akademisinde-hazirlik-egitimine-alinacak-adaylar-belirlendi-966952.html",
+   "zaman": "2026-12-17T14:34:00+03:00",
+   "kelimeler": [
+    "adayl",
+    "akade",
+    "alina",
+    "belir",
+    "egiti",
+    "hazir",
+    "milli",
+    "nde"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "b4e068a8d9cb": {
+   "id": "b4e068a8d9cb",
+   "kaynak": "Hürriyet",
+   "baslik": "Milli Eğitim Akademisi'ne alınacak 15 bin öğretmen adayı için sonuçlar açıklandı",
+   "ozet": "Milli Eğitim Bakanlığı (MEB), Milli Eğitim Akademisi'nde öğretmenlik mesleğine hazırlık eğitimine alınacak 15 bin aday için asıl ve yedek listeleri yayımladı.",
+   "link": "https://www.hurriyet.com.tr/gundem/milli-egitim-akademisine-alinacak-15-bin-ogretmen-adayi-icin-sonuclar-aciklandi-43417531",
+   "zaman": "2026-12-17T14:36:16+03:00",
+   "kelimeler": [
+    "15",
+    "acikl",
+    "adayi",
+    "akade",
+    "alina",
+    "bin",
+    "egiti",
+    "milli",
+    "ogret",
+    "sonuc"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "3852f9cb0367": {
+   "id": "3852f9cb0367",
+   "kaynak": "AA",
+   "baslik": "Merkez Bankası Para Politikası Kurulu Toplantı Özeti yayımlandı",
+   "ozet": "TCMB Para Politikası Kurulunun 10 Aralık'taki toplantısına ilişkin özet yayımlandı.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/merkez-bankasi-para-politikasi-kurulu-toplanti-ozeti-yayimlandi/4162659",
+   "zaman": "2026-12-17T14:36:31+03:00",
+   "kelimeler": [
+    "banka",
+    "kurul",
+    "merke",
+    "ozeti",
+    "para",
+    "polit",
+    "topla",
+    "yayim"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "aa1e23c10bfe": {
+   "id": "aa1e23c10bfe",
+   "kaynak": "TRT Haber",
+   "baslik": "Bankacılık sektörünün kredi hacmi 29 trilyon 803 milyar lira oldu",
+   "ozet": "Bankacılık sektörünün toplam kredi hacmi, 11 Aralık itibarıyla 29 trilyon 802 milyar 578 milyon liraya yükseldi.",
+   "link": "https://www.trthaber.com/haber/ekonomi/bankacilik-sektorunun-kredi-hacmi-29-trilyon-803-milyar-lira-oldu-966953.html",
+   "zaman": "2026-12-17T14:38:00+03:00",
+   "kelimeler": [
+    "29",
+    "803",
+    "banka",
+    "hacmi",
+    "kredi",
+    "lira",
+    "milya",
+    "sekto",
+    "trily"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "64efc400d108": {
+   "id": "64efc400d108",
+   "kaynak": "Sözcü",
+   "baslik": "İmamoğlu diploma soruşturmasında yeni gelişme",
+   "ozet": "",
+   "link": "https://www.sozcu.com.tr/son-dakika-imamoglu-diploma-sorusturmasinda-yeni-gelisme-p390457",
+   "zaman": "2026-12-17T14:38:58+03:00",
+   "kelimeler": [
+    "diplo",
+    "gelis",
+    "imamo",
+    "sorus",
+    "yeni"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "15777faa75b5"
   }
  },
  "kayit": [
+  "17.12 14:46:45  9 yeni haber",
   "17.12 14:31:19  4 yeni haber",
   "17.12 14:16:01  5 yeni haber",
   "17.12 14:01:26  10 yeni haber",
@@ -34764,8 +34877,7 @@
   "15.12 16:16:06  3 yeni haber",
   "15.12 16:01:26  2 yeni haber",
   "15.12 16:00:15  5 yeni haber",
-  "15.12 15:46:25  6 yeni haber",
-  "15.12 15:46:25  Akış okunamadı: NTV: 403 Client Error: Forbidden for url: https://www.ntv.com.tr/gundem.rss"
+  "15.12 15:46:25  6 yeni haber"
  ],
  "otomatik": false
 }
