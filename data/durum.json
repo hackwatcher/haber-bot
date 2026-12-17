@@ -1,72 +1,5 @@
 {
  "haberler": {
-  "5a7ef592638d": {
-   "id": "5a7ef592638d",
-   "kaynak": "TRT Haber",
-   "baslik": "Rusya'da Telegram ve YouTube'da reklam verenlere para cezası uygulanacak",
-   "ozet": "Rusya Federal AntiTekel Servisi FAS, 1 Ocak 2027'den itibaren Telegram ve YouTube'da reklam yayımlayanlara ve reklam verenlere para cezası uygulanacağını bildirdi.",
-   "link": "https://www.trthaber.com/haber/dunya/rusyada-telegram-ve-youtubeda-reklam-verenlere-para-cezasi-uygulanacak-966499.html",
-   "zaman": "2026-12-14T12:33:00+03:00",
-   "kelimeler": [
-    "cezas",
-    "para",
-    "rekla",
-    "rusya",
-    "teleg",
-    "uygul",
-    "veren",
-    "youtu"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "3120cbbf1cc5"
-  },
-  "b212cd050fad": {
-   "id": "b212cd050fad",
-   "kaynak": "Hürriyet",
-   "baslik": "Soğukta ağacın altına terk ettiler! Yeni doğan bebeği yürüyüş yapan çift buldu",
-   "ozet": "Şanlıurfa'da yeni doğmuş kız bebek, mesire alanında bir ağacın altında terk edilmiş halde bulundu. Göbek bağı iple bağlanan ve soğuktan üşüdüğü belirlenen bebek, yürüyüş yapan çiftin ihbarıyla hastaneye kaldırıldı. Polis, bebeği terk eden kişi ya da kişileri arıyor.",
-   "link": "https://www.hurriyet.com.tr/gundem/sogukta-agacin-altina-terk-ettiler-yeni-dogan-bebegi-yuruyus-yapan-cift-buldu-43413758",
-   "zaman": "2026-12-14T12:36:00+03:00",
-   "kelimeler": [
-    "agaci",
-    "altin",
-    "bebeg",
-    "buldu",
-    "cift",
-    "dogan",
-    "ettil",
-    "soguk",
-    "terk",
-    "yapan",
-    "yeni",
-    "yuruy"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "32ab617d9c58": {
-   "id": "32ab617d9c58",
-   "kaynak": "Hürriyet",
-   "baslik": "Bir elinde fırça diğer elinde direksiyon: Sosyal medyanın konuştuğu sürücüye ceza kesildi",
-   "ozet": "Bursa’nın İnegöl ilçesinde karayolunda kaydedilen görüntü izleyenleri şaşkına çevirmişti. Elindeki fırçayla hareket halindeki otomobilin ön camını silerken görüntülenen sürücüye 3 bin 719 TL idari para cezası uyguladı.",
-   "link": "https://www.hurriyet.com.tr/gundem/bir-elinde-firca-diger-elinde-direksiyon-sosyal-medyanin-konustugu-surucuye-ceza-kesildi-43413743",
-   "zaman": "2026-12-14T12:36:00+03:00",
-   "kelimeler": [
-    "ceza",
-    "diger",
-    "direk",
-    "elind",
-    "firca",
-    "kesil",
-    "konus",
-    "medya",
-    "sosya",
-    "suruc"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "5d4d77e584b5": {
    "id": "5d4d77e584b5",
    "kaynak": "AA",
@@ -32088,7 +32021,10 @@
     "yolla"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "d8ea31fc084a": {
    "id": "d8ea31fc084a",
@@ -33442,7 +33378,10 @@
     "nvidi"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "AA"
+   ]
   },
   "26aa68ff9c71": {
    "id": "26aa68ff9c71",
@@ -33919,9 +33858,249 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "6ccb2053670c": {
+   "id": "6ccb2053670c",
+   "kaynak": "AA",
+   "baslik": "İran'da enerji arzındaki sorunlar elektrik kesintileriyle günlük yaşamı ve işletmeleri olumsuz etkiliyor",
+   "ozet": "İran'da enerji arz-talep dengesizliği, kış aylarında elektrik kesintileri ve sanayiye yönelik enerji kısıtlamalarıyla günlük yaşamı ve ticari faaliyetleri olumsuz etkiliyor.",
+   "link": "https://www.aa.com.tr/tr/dunya/iranda-enerji-arzindaki-sorunlar-elektrik-kesintileriyle-gunluk-yasami-ve-isletmeleri-olumsuz-etkiliyor/4162278",
+   "zaman": "2026-12-17T11:08:50+03:00",
+   "kelimeler": [
+    "arzin",
+    "elekt",
+    "enerj",
+    "etkil",
+    "gunlu",
+    "iran",
+    "islet",
+    "kesin",
+    "olums",
+    "sorun",
+    "yasam"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "da803acbdc72": {
+   "id": "da803acbdc72",
+   "kaynak": "TRT Haber",
+   "baslik": "Trafiğe kayıtlı elektrikli otomobil sayısı 515 bini aştı",
+   "ozet": "Türkiye'de trafiğe kayıtlı elektrikli otomobil sayısı, kasım itibarıyla yıllık bazda yüzde 47,7 artarak 515 bin 359'a yükseldi.",
+   "link": "https://www.trthaber.com/haber/ekonomi/trafige-kayitli-elektrikli-otomobil-sayisi-515-bini-asti-966928.html",
+   "zaman": "2026-12-17T12:24:00+03:00",
+   "kelimeler": [
+    "515",
+    "asti",
+    "bini",
+    "elekt",
+    "kayit",
+    "otomo",
+    "sayis",
+    "trafi"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "3c30560299c2"
+  },
+  "7d95ef4eadce": {
+   "id": "7d95ef4eadce",
+   "kaynak": "AA",
+   "baslik": "ABD'nin California eyaletinde tahmini piyasa değeri 200 milyon doları aşan çalıntı Nvidia çipleri ele geçirildi",
+   "ozet": "ABD'nin California eyaletinde polis, piyasa değeri tahmini 200 milyon doları aşan çalıntı Nvidia çiplerinin ele geçirildiğini duyurdu.",
+   "link": "https://www.aa.com.tr/tr/dunya/abdnin-california-eyaletinde-tahmini-piyasa-degeri-200-milyon-dolari-asan-calinti-nvidia-cipleri-ele-gecirildi/4162441",
+   "zaman": "2026-12-17T12:25:42+03:00",
+   "kelimeler": [
+    "200",
+    "abd",
+    "asan",
+    "calif",
+    "calin",
+    "ciple",
+    "deger",
+    "dolar",
+    "ele",
+    "eyale",
+    "gecir",
+    "milyo",
+    "nin",
+    "nvidi",
+    "piyas",
+    "tahmi"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "1dd84510c215"
+  },
+  "f72bc3389c51": {
+   "id": "f72bc3389c51",
+   "kaynak": "TRT Haber",
+   "baslik": "Taksilerde yeni dönem: Mali cihaz ve yeni vergi sistemi",
+   "ozet": "Taksilerde 25 Aralık'tan itibaren zorunlu olacak mali cihaz uygulamasıyla yolculuk ücretleri taksimetreden cihaza otomatik aktarılacak. Yeni sistem, nakit ve kartla yapılan ödemelerin belgelendirilmesini sağlayacak.",
+   "link": "https://www.trthaber.com/haber/turkiye/taksilerde-yeni-donem-mali-cihaz-ve-yeni-vergi-sistemi-966930.html",
+   "zaman": "2026-12-17T12:27:00+03:00",
+   "kelimeler": [
+    "cihaz",
+    "donem",
+    "mali",
+    "siste",
+    "taksi",
+    "vergi",
+    "yeni"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "28325da55fd8": {
+   "id": "28325da55fd8",
+   "kaynak": "TRT Haber",
+   "baslik": "Rusya: Ukraynada askeri amaçla kullanılan köprüleri ve gemiyi vurduk",
+   "ozet": "Rusya Savunma Bakanlığı, Ukraynada askeri amaçlarla kullanılan köprüleri ve gemiyi vurduklarını bildirdi.",
+   "link": "https://www.trthaber.com/haber/dunya/rusya-ukraynada-askeri-amacla-kullanilan-kopruleri-ve-gemiyi-vurduk-966929.html",
+   "zaman": "2026-12-17T12:29:00+03:00",
+   "kelimeler": [
+    "amacl",
+    "asker",
+    "gemiy",
+    "kopru",
+    "kulla",
+    "rusya",
+    "ukray",
+    "vurdu"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "3566e50cfb55": {
+   "id": "3566e50cfb55",
+   "kaynak": "AA",
+   "baslik": "Hakan Çalhanoğlu'ndan Arda Güler ve Kenan Yıldız için Ballon d'Or beklentisi",
+   "ozet": "İtalya'nın Inter takımında forma giyen milli futbolcu Hakan Çalhanoğlu, yılın futbolcusuna verilen Altın Top (Ballon d'Or) ödülünü gelecek yıllarda Arda Güler ve Kenan Yıldız'ın kazanabileceğini söyledi.",
+   "link": "https://www.aa.com.tr/tr/spor/hakan-calhanoglundan-arda-guler-ve-kenan-yildiz-icin-ballon-dor-beklentisi/4162452",
+   "zaman": "2026-12-17T12:32:53+03:00",
+   "kelimeler": [
+    "arda",
+    "ballo",
+    "bekle",
+    "calha",
+    "guler",
+    "hakan",
+    "kenan",
+    "ndan",
+    "or",
+    "yildi"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
+  },
+  "053e231b54d0": {
+   "id": "053e231b54d0",
+   "kaynak": "AA",
+   "baslik": "Ergene Nehri'ndeki kirlilik yapay zeka destekli kameralarla izleniyor",
+   "ozet": "Ergene Nehri'ndeki kirlilik ve kaçak deşarjlar Avrupa Birliği desteğiyle yürütülen RiverGuard-AI Projesi kapsamında 5 noktaya yerleştirilen yapay zeka destekli kameralarla takip ediliyor.",
+   "link": "https://www.aa.com.tr/tr/gundem/ergene-nehrindeki-kirlilik-yapay-zeka-destekli-kameralarla-izleniyor/4162453",
+   "zaman": "2026-12-17T12:34:12+03:00",
+   "kelimeler": [
+    "deste",
+    "ergen",
+    "izlen",
+    "kamer",
+    "kirli",
+    "ndeki",
+    "nehri",
+    "yapay",
+    "zeka"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "2c7861df8931": {
+   "id": "2c7861df8931",
+   "kaynak": "Hürriyet",
+   "baslik": "Türk F-16'ları Romanya semalarında! MSB'den NATO görevi paylaşımı",
+   "ozet": "MSB, Romanya'daki NATO hava polisliği görevinden görüntüler paylaştı. Türk Hava Kuvvetleri, 5 F-16 ve 109 personelle NATO hava sahasında görev yapıyor.",
+   "link": "https://www.hurriyet.com.tr/gundem/turk-f-16lari-romanya-semalarinda-msbden-nato-gorevi-paylasimi-43417334",
+   "zaman": "2026-12-17T12:35:38+03:00",
+   "kelimeler": [
+    "16",
+    "den",
+    "gorev",
+    "lari",
+    "msb",
+    "nato",
+    "payla",
+    "roman",
+    "semal",
+    "turk"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "6c188b664c77": {
+   "id": "6c188b664c77",
+   "kaynak": "AA",
+   "baslik": "Çin ve ABD, geçici tarife uzlaşmasının süresini uzatmak için çalışacak",
+   "ozet": "Çin ve ABD, geçen yıl karşılıklı tarife artışlarıyla tırmanan ticaret geriliminin ardından vardıkları geçici uzlaşmanın süresini daha fazla uzatmak üzere birlikte çalışacaklarını bildirdi.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/cin-ve-abd-gecici-tarife-uzlasmasinin-suresini-uzatmak-icin-calisacak/4162460",
+   "zaman": "2026-12-17T12:36:15+03:00",
+   "kelimeler": [
+    "abd",
+    "calis",
+    "cin",
+    "gecic",
+    "sures",
+    "tarif",
+    "uzatm",
+    "uzlas"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "fd07b4c5fdfe": {
+   "id": "fd07b4c5fdfe",
+   "kaynak": "AA",
+   "baslik": "İçişleri Bakan Yardımcısı Turan'dan, parlamenter sisteme dönüş çağrılarına ilişkin açıklama",
+   "ozet": "İçişleri Bakan Yardımcısı Turan, parlamenter sisteme dönüş yönündeki çağrıları eleştirerek \"Niye parlamenter sisteme dönelim de tekrar 72 yılda 52 hükümet kuralım? Milli irade istiyorsak, bu sistemin eksiği varsa revize ederek devam etmeliyiz\" dedi.",
+   "link": "https://www.aa.com.tr/tr/gundem/icisleri-bakan-yardimcisi-turandan-parlamenter-sisteme-donus-cagrilarina-iliskin-aciklama/4162462",
+   "zaman": "2026-12-17T12:41:17+03:00",
+   "kelimeler": [
+    "acikl",
+    "bakan",
+    "cagri",
+    "dan",
+    "donus",
+    "icisl",
+    "ilisk",
+    "parla",
+    "siste",
+    "turan",
+    "yardi"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "bd8192612184": {
+   "id": "bd8192612184",
+   "kaynak": "AA",
+   "baslik": "AJet'ten KKTC uçuşlarında indirimli bilet kampanyası",
+   "ozet": "AJet, KKTC uçuşlarında vergiler hariç yüzde 25 indirimli biletleri satışa sundu.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/ajetten-kktc-ucuslarinda-indirimli-bilet-kampanyasi-/4162466",
+   "zaman": "2026-12-17T12:42:46+03:00",
+   "kelimeler": [
+    "ajet",
+    "bilet",
+    "indir",
+    "kampa",
+    "kktc",
+    "ten",
+    "ucusl"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "17.12 12:46:07  9 yeni haber",
   "17.12 12:31:20  9 yeni haber",
   "17.12 12:16:02  14 yeni haber",
   "17.12 12:03:42  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): NTV · Alkollü sürücü taksiye çarptı: Otomobil takla attı, taksinin motoru ye",
@@ -34120,8 +34299,7 @@
   "15.12 14:15:59  3 yeni haber",
   "15.12 14:01:35  13 yeni haber",
   "15.12 13:46:04  6 yeni haber",
-  "15.12 13:33:24  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): AA · Milli kick boksçu Furkan Arda'nın hedefi Dünya Şampiyonası'nda altın m",
-  "15.12 13:31:15  6 yeni haber"
+  "15.12 13:33:24  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): AA · Milli kick boksçu Furkan Arda'nın hedefi Dünya Şampiyonası'nda altın m"
  ],
  "otomatik": false
 }
