@@ -1,25 +1,5 @@
 {
  "haberler": {
-  "b58050eeba5e": {
-   "id": "b58050eeba5e",
-   "kaynak": "AA",
-   "baslik": "Kuveyt: Hava savunma sistemleri İHA saldırılarını önlemeye çalışıyor",
-   "ozet": "Kuveyt Savunma Bakanlığı, hava savunma sistemlerinin ülkeye yönelik insansız hava aracı (İHA) saldırılarını önlemeye çalıştığını bildirdi.",
-   "link": "https://www.aa.com.tr/tr/dunya/kuveyt-hava-savunma-sistemleri-iha-saldirilarini-onlemeye-calisiyor/4157759",
-   "zaman": "2026-12-14T06:01:17+03:00",
-   "kelimeler": [
-    "calis",
-    "hava",
-    "iha",
-    "kuvey",
-    "onlem",
-    "saldi",
-    "savun",
-    "siste"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "38bed3a8f2a4": {
    "id": "38bed3a8f2a4",
    "kaynak": "TRT Haber",
@@ -33550,7 +33530,10 @@
     "zeka"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "c088b35dbafb": {
    "id": "c088b35dbafb",
@@ -33614,9 +33597,59 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "f8436841923e": {
+   "id": "f8436841923e",
+   "kaynak": "AA",
+   "baslik": "Arap Koalisyonu: Husilerin Suudi Arabistan'ın doğusuna fırlattığı 2 balistik füze imha edildi",
+   "ozet": "Yemen'de meşru hükümeti destekleyen Suudi Arabistan öncülüğündeki Arap Koalisyonu, İran destekli Husiler tarafından Suudi Arabistan'ın doğu bölgesine fırlatılan 2 balistik füzenin imha edildiğini duyurdu.",
+   "link": "https://www.aa.com.tr/tr/dunya/arap-koalisyonu-husilerin-suudi-arabistanin-dogusuna-firlattigi-2-balistik-fuze-imha-edildi/4162087",
+   "zaman": "2026-12-17T04:07:56+03:00",
+   "kelimeler": [
+    "arabi",
+    "arap",
+    "balis",
+    "dogus",
+    "edild",
+    "firla",
+    "fuze",
+    "husil",
+    "imha",
+    "in",
+    "koali",
+    "suudi"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "223597a948bd": {
+   "id": "223597a948bd",
+   "kaynak": "TRT Haber",
+   "baslik": "Trump, Amazon ve Microsoft'un Beyaz Saray Süper Zeka Mutabakatını imzalamasına izin verdi",
+   "ozet": "ABD Başkanı Donald Trump, Amazon ve Microsoft'un \"Beyaz Saray Süper Zeka Mutabakatı\"nı imzalamalarına izin verdiğini duyurdu.",
+   "link": "https://www.trthaber.com/haber/dunya/trump-amazon-ve-microsoftun-beyaz-saray-super-zeka-mutabakatini-imzalamasina-izin-verdi-966851.html",
+   "zaman": "2026-12-17T05:45:00+03:00",
+   "kelimeler": [
+    "amazo",
+    "beyaz",
+    "imzal",
+    "izin",
+    "micro",
+    "mutab",
+    "saray",
+    "super",
+    "trump",
+    "un",
+    "verdi",
+    "zeka"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "16b544996cca"
   }
  },
  "kayit": [
+  "17.12 06:01:30  1 yeni haber",
   "17.12 05:46:01  1 yeni haber",
   "17.12 05:31:17  3 yeni haber",
   "17.12 04:46:36  1 yeni haber",
@@ -33815,8 +33848,7 @@
   "15.12 08:02:05  3 yeni haber",
   "15.12 07:16:01  15 yeni haber",
   "15.12 07:02:45  Paylaşıldı (otomatik, 4 slaytlık karusel + Story + Facebook): XHABER · #SONDAKİKA | ABD Başkanı Donald Trump, Türkiye’ye çok sayıda F-35 sava",
-  "15.12 07:01:22  1 yeni haber",
-  "15.12 06:16:07  1 yeni haber"
+  "15.12 07:01:22  1 yeni haber"
  ],
  "otomatik": false
 }
