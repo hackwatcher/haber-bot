@@ -1,85 +1,5 @@
 {
  "haberler": {
-  "5ec6037e8232": {
-   "id": "5ec6037e8232",
-   "kaynak": "AA",
-   "baslik": "Borsa günü yükselişle tamamladı",
-   "ozet": "Borsa İstanbul'da BIST 100 endeksi, günü yüzde 1,04 değer kazanarak 10.888,30 puandan tamamladı.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-yukselisle-tamamladi/4158562",
-   "zaman": "2026-12-14T18:22:34+03:00",
-   "kelimeler": [
-    "borsa",
-    "gunu",
-    "tamam",
-    "yukse"
-   ],
-   "durum": "yeni",
-   "oncelikli": true,
-   "diger_kaynaklar": [
-    "TRT Haber"
-   ]
-  },
-  "b80c9ec1acad": {
-   "id": "b80c9ec1acad",
-   "kaynak": "NTV",
-   "baslik": "Barbie kaymakamdan torpil iddialarına yanıt. ÖSYM sınav sonucunu paylaştı",
-   "ozet": "Burdur Vali Yardımcısı Tuğçe Orhan, sosyal medyadaki \"torpil\" iddialarına ÖSYM sonuç belgesini paylaşarak yanıt verdi.",
-   "link": "https://www.ntv.com.tr/turkiye/barbie-kaymakamdan-torpil-iddialarina-yanit-osym-sinav-sonucunu-paylasti-1755513",
-   "zaman": "2026-12-14T18:26:07+03:00",
-   "kelimeler": [
-    "barbi",
-    "iddia",
-    "kayma",
-    "osym",
-    "payla",
-    "sinav",
-    "sonuc",
-    "torpi",
-    "yanit"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "65ea81439d3a": {
-   "id": "65ea81439d3a",
-   "kaynak": "BBC Türkçe",
-   "baslik": "İngiltere Genelkurmay Başkanı: Rusya Avrupa'ya karşı hibrit savaşı yoğunlaştıracak",
-   "ozet": "İngiltere Genelkurmay Başkanı Richard Knighton, ellerindeki istihbarat bilgilerine göre Rusya'nın gelecek yıl Ukrayna'ya yönelik saldırılarını ve Avrupa'ya karşı yürüttüğü hibrit savaşı yoğunlaştırmasının \"yüksek ihtimal\" olduğunu söyledi.",
-   "link": "https://www.bbc.com/turkce/articles/ck24ej8drdplo",
-   "zaman": "2026-12-14T18:22:53+03:00",
-   "kelimeler": [
-    "avrup",
-    "baska",
-    "genel",
-    "hibri",
-    "ingil",
-    "karsi",
-    "rusya",
-    "savas",
-    "ya",
-    "yogun"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "be6bd26a0c24": {
-   "id": "be6bd26a0c24",
-   "kaynak": "AA",
-   "baslik": "Nijerya, dünyanın en ölümcül ikinci ülkesi olarak gösterildi",
-   "ozet": "Nijerya, silahlı grupların saldırıları, terör örgütlerinin faaliyetleri ve topluluklar arası çatışmalar nedeniyle dünyanın en ölümcül ikinci ülkesi olarak sıralandı.",
-   "link": "https://www.aa.com.tr/tr/dunya/nijerya-dunyanin-en-olumcul-ikinci-ulkesi-olarak-gosterildi/4158573",
-   "zaman": "2026-12-14T18:30:11+03:00",
-   "kelimeler": [
-    "dunya",
-    "goste",
-    "ikinc",
-    "nijer",
-    "olumc",
-    "ulkes"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "3e8662a1f443": {
    "id": "3e8662a1f443",
    "kaynak": "AA",
@@ -33113,7 +33033,10 @@
     "sular"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "AA"
+   ]
   },
   "15777faa75b5": {
    "id": "15777faa75b5",
@@ -35229,7 +35152,10 @@
     "yeri"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "NTV"
+   ]
   },
   "d769ceac1545": {
    "id": "d769ceac1545",
@@ -35632,10 +35558,139 @@
     "ye"
    ],
    "durum": "yeni",
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
+  },
+  "7e6377008e09": {
+   "id": "7e6377008e09",
+   "kaynak": "AA",
+   "baslik": "Gazze'de İsrail'in evsiz bıraktığı Filistinli aileler, çocuklarını korumak için su basan çadırlarda sabahlıyor",
+   "ozet": "İsrail'in ateşkese rağmen insani yardım girişini kısıtlamayı sürdürdüğü Gazze Şeridi'nde, saldırılarda evlerini kaybeden Filistinli aileler, yağışların yol açtığı su baskınları sonucu sular altında kalan çadırlarda geceleri uykusuz geçiriyor.",
+   "link": "https://www.aa.com.tr/tr/dunya/gazzede-israilin-evsiz-biraktigi-filistinli-aileler-cocuklarini-korumak-icin-su-basan-cadirlarda-sabahliyor/4162868",
+   "zaman": "2026-12-17T17:04:15+03:00",
+   "kelimeler": [
+    "ailel",
+    "basan",
+    "birak",
+    "cadir",
+    "cocuk",
+    "evsiz",
+    "filis",
+    "gazze",
+    "in",
+    "israi",
+    "korum",
+    "sabah",
+    "su"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "d9957d3b9dc9"
+  },
+  "9b32045d7299": {
+   "id": "9b32045d7299",
+   "kaynak": "AA",
+   "baslik": "BM'ye üye 75 ülkeden İsrail'e \"Suriye'nin güneyinde 1974 anlaşmasına tam olarak uyma\" çağrısı",
+   "ozet": "Birleşmiş Milletler’e (BM) üye 75 ülke ve uluslararası kuruluş, Suriye’nin güneyinde İsrail işgaline son verilmesini isteyen 1974 tarihli Kuvvetlerin Ayrıştırılması Anlaşması’na bütünüyle riayet edilmesi çağrısında bulundu.",
+   "link": "https://www.aa.com.tr/tr/dunya/bmye-uye-75-ulkeden-israile-suriyenin-guneyinde-1974-anlasmasina-tam-olarak-uyma-cagrisi/4162952",
+   "zaman": "2026-12-17T18:11:44+03:00",
+   "kelimeler": [
+    "1974",
+    "75",
+    "anlas",
+    "bm",
+    "cagri",
+    "guney",
+    "israi",
+    "nin",
+    "suriy",
+    "tam",
+    "ulked",
+    "uye",
+    "uyma",
+    "ye"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "e2639e5f81e8"
+  },
+  "1bac4e2fde6d": {
+   "id": "1bac4e2fde6d",
+   "kaynak": "NTV",
+   "baslik": "İstanbul'da en pahalı mezar yeri 428 bin 97 lira olarak belirlendi",
+   "ozet": "İstanbul Büyükşehir Belediyesi (İBB) Meclisinde, kentteki boş mezar yeri ücretlerinin bulunduğu gruba göre 13 bin 713 lira ile 428 bin 97 lira arasında olması kararlaştırıldı.",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-istanbulda-en-pahali-mezar-yeri-428-bin-97-lira-olarak-belirlendi-1756025",
+   "zaman": "2026-12-17T18:16:43+03:00",
+   "kelimeler": [
+    "428",
+    "97",
+    "belir",
+    "bin",
+    "istan",
+    "lira",
+    "mezar",
+    "pahal",
+    "yeri"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "c4ad3b8aed58"
+  },
+  "db4ea88df716": {
+   "id": "db4ea88df716",
+   "kaynak": "TRT Haber",
+   "baslik": "BM'ye üye 75 ülkeden İsrail'e Suriye'nin güneyinde 1974 anlaşmasına tam olarak uyma çağrısı",
+   "ozet": "Birleşmiş Milletlere BM üye 75 ülke ve uluslararası kuruluş, Suriyenin güneyinde İsrail işgaline son verilmesini isteyen 1974 tarihli Kuvvetlerin Ayrıştırılması Anlaşmasına bütünüyle riayet edilmesi çağrısında bulundu.",
+   "link": "https://www.trthaber.com/haber/dunya/bmye-uye-75-ulkeden-israile-suriyenin-guneyinde-1974-anlasmasina-tam-olarak-uyma-cagrisi-966979.html",
+   "zaman": "2026-12-17T18:18:00+03:00",
+   "kelimeler": [
+    "1974",
+    "75",
+    "anlas",
+    "bm",
+    "cagri",
+    "guney",
+    "israi",
+    "nin",
+    "suriy",
+    "tam",
+    "ulked",
+    "uye",
+    "uyma",
+    "ye"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "e2639e5f81e8"
+  },
+  "78bf13b31832": {
+   "id": "78bf13b31832",
+   "kaynak": "AA",
+   "baslik": "İsrail, Almanya'ya 5 milyar dolarlık hassas güdümlü füze satışı anlaşmasını imzaladı",
+   "ozet": "İsrail, Almanya ile bugüne kadarki en büyük savunma ihracatı anlaşmalarından biri olan yaklaşık 5 milyar dolarlık hassas güdümlü füze satışı anlaşmasını imzaladığını duyurdu.",
+   "link": "https://www.aa.com.tr/tr/dunya/israil-almanyaya-5-milyar-dolarlik-hassas-gudumlu-fuze-satisi-anlasmasini-imzaladi/4162963",
+   "zaman": "2026-12-17T18:22:56+03:00",
+   "kelimeler": [
+    "alman",
+    "anlas",
+    "dolar",
+    "fuze",
+    "gudum",
+    "hassa",
+    "imzal",
+    "israi",
+    "milya",
+    "satis",
+    "ya"
+   ],
+   "durum": "yeni",
    "oncelikli": false
   }
  },
  "kayit": [
+  "17.12 18:31:21  1 yeni haber",
   "17.12 18:16:07  4 yeni haber",
   "17.12 18:01:25  5 yeni haber",
   "17.12 17:46:51  2 yeni haber",
@@ -35834,8 +35889,7 @@
   "15.12 20:16:09  6 yeni haber",
   "15.12 20:01:42  2 yeni haber",
   "15.12 19:48:43  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): AA · Beşiktaş Kulübü Başkanı Serdal Adalı: İnşallah mayıs ayını göreceğiz",
-  "15.12 19:46:35  3 yeni haber",
-  "15.12 19:31:13  3 yeni haber"
+  "15.12 19:46:35  3 yeni haber"
  ],
  "otomatik": false
 }
