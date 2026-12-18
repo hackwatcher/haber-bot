@@ -1,45 +1,5 @@
 {
  "haberler": {
-  "794b082211a3": {
-   "id": "794b082211a3",
-   "kaynak": "TRT Haber",
-   "baslik": "15 bin öğretmen adayı için başvurular bugün sona eriyor",
-   "ozet": "Milli Eğitim Akademisinde hazırlık eğitimine alınacak 15 bin öğretmen adayı için başvurular bugün sona eriyor.",
-   "link": "https://www.trthaber.com/haber/guncel/15-bin-ogretmen-adayi-icin-basvurular-bugun-sona-eriyor-966616.html",
-   "zaman": "2026-12-15T11:33:00+03:00",
-   "kelimeler": [
-    "15",
-    "adayi",
-    "basvu",
-    "bin",
-    "bugun",
-    "eriyo",
-    "ogret",
-    "sona"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "5d4d77e584b5"
-  },
-  "993f40d16870": {
-   "id": "993f40d16870",
-   "kaynak": "TRT Haber",
-   "baslik": "15 bin öğretmen adayı için başvurularda son gün",
-   "ozet": "Milli Eğitim Akademisinde hazırlık eğitimine alınacak 15 bin öğretmen adayı için başvurular bugün sona eriyor. Kayıt işlemlerinin ardından hazırlık eğitimi 22 Şubat 2027'de başlayacak.",
-   "link": "https://www.trthaber.com/haber/gundem/15-bin-ogretmen-adayi-icin-basvurularda-son-gun-966615.html",
-   "zaman": "2026-12-15T11:36:00+03:00",
-   "kelimeler": [
-    "15",
-    "adayi",
-    "basvu",
-    "bin",
-    "gun",
-    "ogret"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "5d4d77e584b5"
-  },
   "1cc0e88049f8": {
    "id": "1cc0e88049f8",
    "kaynak": "AA",
@@ -32497,7 +32457,10 @@
     "zeka"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "AA"
+   ]
   },
   "6d6ae673500d": {
    "id": "6d6ae673500d",
@@ -34195,7 +34158,8 @@
     "spora"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "eae88dae1967": {
    "id": "eae88dae1967",
@@ -34694,9 +34658,277 @@
    "durum": "tekrar",
    "oncelikli": true,
    "tekrar_of": "fc454fba4dbc"
+  },
+  "5b6ca9ab5eca": {
+   "id": "5b6ca9ab5eca",
+   "kaynak": "TRT Haber",
+   "baslik": "Keşmir'de PakTürk Maarif Uluslararası Okullarının kampüsü açıldı",
+   "ozet": "Pakistan idaresindeki Azad Cammu Keşmir'in başkenti Muzafferabad'da, PakTürk Maarif Uluslararası Okulları ve Kolejlerinin kampüsü Pakistan Başbakanı Şahbaz Şerif'in katıldığı resmi törenle açıldı.",
+   "link": "https://www.trthaber.com/haber/egitim/kesmirde-pak-turk-maarif-uluslararasi-okullarinin-kampusu-acildi-967056.html",
+   "zaman": "2026-12-18T10:58:00+03:00",
+   "kelimeler": [
+    "acild",
+    "kampu",
+    "kesmi",
+    "maari",
+    "okull",
+    "paktu",
+    "ulusl"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "5cf6f1a578a1": {
+   "id": "5cf6f1a578a1",
+   "kaynak": "AA",
+   "baslik": "Ev işleri, çalışma hayatı ve emeklilik düzenli spora engel değil",
+   "ozet": "Türkiye'de geçen yıl 15 ve daha yukarı yaştaki fertlerden ev işleriyle meşgul olanların yüzde 18,7'sinin, eğitim ve öğretimine devam edenlerden yüzde 35,7'sinin, emekli veya işten ayrılanların yüzde 23,5'inin düzenli spor yaptığı belirlendi.",
+   "link": "https://www.aa.com.tr/tr/gundem/ev-isleri-calisma-hayati-ve-emeklilik-duzenli-spora-engel-degil/4163451",
+   "zaman": "2026-12-18T11:03:56+03:00",
+   "kelimeler": [
+    "calis",
+    "degil",
+    "duzen",
+    "emekl",
+    "engel",
+    "ev",
+    "hayat",
+    "isler",
+    "spora"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "1dbb71c8ec8a"
+  },
+  "0c959592f664": {
+   "id": "0c959592f664",
+   "kaynak": "AA",
+   "baslik": "Almanya'da sanayi ürünleri üretici enflasyonu kasımda 45 ayın zirvesine çıktı",
+   "ozet": "Almanya'da Sanayi Ürünleri Üretici Fiyat Endeksi (ÜFE), Orta Doğu'daki çatışmaların yol açtığı enerji maliyetlerindeki sert yükselişin etkisiyle kasımda yıllık bazda yüzde 8,5 artarak Şubat 2023'ten bu yana en hızlı yükselişini kaydetti.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/almanyada-sanayi-urunleri-uretici-enflasyonu-kasimda-45-ayin-zirvesine-cikti/4163472",
+   "zaman": "2026-12-18T11:12:17+03:00",
+   "kelimeler": [
+    "45",
+    "alman",
+    "ayin",
+    "cikti",
+    "enfla",
+    "kasim",
+    "sanay",
+    "ureti",
+    "urunl",
+    "zirve"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "1051b1105f28": {
+   "id": "1051b1105f28",
+   "kaynak": "TRT Haber",
+   "baslik": "Soykırımcı İsrailli Bakan: Aşırı sağın gösterilerinde kan dökülürse sorumluluk Netanyahu'da",
+   "ozet": "Soykırımcı İsrail'in Kamu Güvenliği Bakanı Yair Golan, aşırı sağcıların İsrail vatandaşı Filistinlileri hedef aldığı hükümet karşıtı gösterilerde kan dökülürse sorumluluğun muhalefet lideri Binyamin Netanyahu'da olacağını belirtti.",
+   "link": "https://www.trthaber.com/haber/dunya/soykirimci-israilli-bakan-asiri-sagin-gosterilerinde-kan-dokulurse-sorumluluk-netanyahuda-967058.html",
+   "zaman": "2026-12-18T11:29:00+03:00",
+   "kelimeler": [
+    "asiri",
+    "bakan",
+    "dokul",
+    "goste",
+    "israi",
+    "kan",
+    "netan",
+    "sagin",
+    "sorum",
+    "soyki"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "045abfeae076": {
+   "id": "045abfeae076",
+   "kaynak": "AA",
+   "baslik": "70 milyon kitaplık dijital arşivin kapanışı telif tartışmalarını yeniden gündeme taşıdı",
+   "ozet": "Dünya genelinde milyonlarca kitap ve akademik yayını tek bir arama kataloğunda buluşturan Anna's Archive, sunucularına ve verilerine erişimini kaybettiğini açıklayarak faaliyetlerini durdurma noktasına geldi.",
+   "link": "https://www.aa.com.tr/tr/kultur/70-milyon-kitaplik-dijital-arsivin-kapanisi-telif-tartismalarini-yeniden-gundeme-tasidi/4163504",
+   "zaman": "2026-12-18T11:30:55+03:00",
+   "kelimeler": [
+    "70",
+    "arsiv",
+    "dijit",
+    "gunde",
+    "kapan",
+    "kitap",
+    "milyo",
+    "tarti",
+    "tasid",
+    "telif",
+    "yenid"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "12bd014d14d6": {
+   "id": "12bd014d14d6",
+   "kaynak": "AA",
+   "baslik": "Lübnan'da Hizbullah'ın hükümet karşıtı gösterileri geçmişteki siyasi krizleri hatırlattı",
+   "ozet": "Lübnan'da Hizbullah destekçilerinin 1 Aralık'tan bu yana sürdürdüğü hükümet karşıtı gösteriler, ülkenin yakın tarihinde yaşanan benzer siyasi ve güvenlik krizlerini yeniden gündeme getirdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/lubnanda-hizbullahin-hukumet-karsiti-gosterileri-gecmisteki-siyasi-krizleri-hatirlatti/4163505",
+   "zaman": "2026-12-18T11:31:30+03:00",
+   "kelimeler": [
+    "gecmi",
+    "goste",
+    "hatir",
+    "hizbu",
+    "hukum",
+    "in",
+    "karsi",
+    "krizl",
+    "lubna",
+    "siyas"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "56cd215c370e": {
+   "id": "56cd215c370e",
+   "kaynak": "TRT Haber",
+   "baslik": "Su yönetiminde yerli HİDROTÜRK dönemi başlıyor",
+   "ozet": "Tarım ve Orman Bakanı İbrahim Yumaklı, su kaynaklarının yönetimine ilişkin hidroloji, su kalitesi ve su tahsisi modellerini tek çatı altında toplayacak yerli HİDROTÜRK modelinin tamamlandığını belirterek, yazılımın kurumlar ve üniversitelerin kullanımına sunulacağını söyledi.",
+   "link": "https://www.trthaber.com/haber/ekonomi/su-yonetiminde-yerli-hidroturk-donemi-basliyor-967059.html",
+   "zaman": "2026-12-18T11:32:00+03:00",
+   "kelimeler": [
+    "basli",
+    "donem",
+    "hidro",
+    "su",
+    "yerli",
+    "yonet"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "ead8487cc637": {
+   "id": "ead8487cc637",
+   "kaynak": "AA",
+   "baslik": "Anthropic, yapay zeka kullanarak yüzlerce olası biyolojik keşif yaptığını duyurdu",
+   "ozet": "ABD'li yapay zeka şirketi Anthropic, yapay zeka modeli Claude'un yüzlerce yeni olası biyolojik keşif yaptığını duyurdu.",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/anthropic-yapay-zeka-kullanarak-yuzlerce-olasi-biyolojik-kesif-yaptigini-duyurdu/4163508",
+   "zaman": "2026-12-18T11:32:59+03:00",
+   "kelimeler": [
+    "anthr",
+    "biyol",
+    "duyur",
+    "kesif",
+    "kulla",
+    "olasi",
+    "yapay",
+    "yapti",
+    "yuzle",
+    "zeka"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "392c4c71973f"
+  },
+  "fb1908fe464f": {
+   "id": "fb1908fe464f",
+   "kaynak": "AA",
+   "baslik": "Ankara'da suç örgütleriyle irtibatlı gruplara yönelik operasyonda 13 şüpheli gözaltına alındı",
+   "ozet": "Ankara'da yeni nesil suç örgütleri ile irtibatı olduğu değerlendirilen gruplara yönelik operasyonda 13 şüpheli yakalandı.",
+   "link": "https://www.aa.com.tr/tr/gundem/ankarada-suc-orgutleriyle-irtibatli-gruplara-yonelik-operasyonda-13-supheli-gozaltina-alindi/4163510",
+   "zaman": "2026-12-18T11:33:23+03:00",
+   "kelimeler": [
+    "13",
+    "alind",
+    "ankar",
+    "gozal",
+    "grupl",
+    "irtib",
+    "opera",
+    "orgut",
+    "suc",
+    "suphe",
+    "yonel"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "baa0b1b8ac9c": {
+   "id": "baa0b1b8ac9c",
+   "kaynak": "TRT Haber",
+   "baslik": "Anket: Yunanistan'da halkın yarısı İsrail bağlantılı dinleme skandalı nedeniyle hükümetin istifasını istiyor",
+   "ozet": "Yunanistan'da yapılan bir anket, halkın yarısından fazlasının İsrail bağlantılı dinleme skandalının ciddi bir mesele olduğunu ve hükümetin istifa etmesi gerektiğini düşündüğünü ortaya koydu.",
+   "link": "https://www.trthaber.com/haber/dunya/anket-yunanistanda-halkin-yarisi-israil-baglantili-dinleme-skandali-nedeniyle-hukumetin-istifasini-istiyor-967060.html",
+   "zaman": "2026-12-18T11:37:00+03:00",
+   "kelimeler": [
+    "anket",
+    "bagla",
+    "dinle",
+    "halki",
+    "hukum",
+    "israi",
+    "istif",
+    "istiy",
+    "neden",
+    "skand",
+    "yaris",
+    "yunan"
+   ],
+   "durum": "yeni",
+   "oncelikli": true,
+   "diger_kaynaklar": [
+    "AA"
+   ]
+  },
+  "aa7ae715d222": {
+   "id": "aa7ae715d222",
+   "kaynak": "AA",
+   "baslik": "Anket: Yunanistan'da halkın yarısı İsrail bağlantılı dinleme skandalı nedeniyle hükümetin istifasını istiyor",
+   "ozet": "Yunanistan'da yapılan bir anket, halkın yarısından fazlasının İsrail bağlantılı dinleme skandalının ciddi bir mesele olduğunu ve hükümetin istifa etmesi gerektiğini düşündüğünü ortaya koydu.",
+   "link": "https://www.aa.com.tr/tr/dunya/anket-yunanistanda-halkin-yarisi-israil-baglantili-dinleme-skandali-nedeniyle-hukumetin-istifasini-istiyor/4163516",
+   "zaman": "2026-12-18T11:37:25+03:00",
+   "kelimeler": [
+    "anket",
+    "bagla",
+    "dinle",
+    "halki",
+    "hukum",
+    "israi",
+    "istif",
+    "istiy",
+    "neden",
+    "skand",
+    "yaris",
+    "yunan"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "baa0b1b8ac9c"
+  },
+  "1706b022d233": {
+   "id": "1706b022d233",
+   "kaynak": "AA",
+   "baslik": "Yemeksepeti'nin 25 yıldaki toplam sipariş sayısı 1,7 milyara ulaştı",
+   "ozet": "Yemeksepeti Üst Yöneticisi (CEO) Esra Ünlüaslan, şirketin kuruluşundan bu yana aldığı toplam sipariş sayısının 1,7 milyara ulaştığını belirtti.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/yemeksepetinin-25-yildaki-toplam-siparis-sayisi-1-7-milyara-ulasti/4163521",
+   "zaman": "2026-12-18T11:44:08+03:00",
+   "kelimeler": [
+    "25",
+    "milya",
+    "nin",
+    "sayis",
+    "sipar",
+    "topla",
+    "ulast",
+    "yemek",
+    "yilda"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "18.12 11:46:05  9 yeni haber",
   "18.12 11:31:33  9 yeni haber",
   "18.12 11:16:08  19 yeni haber",
   "18.12 11:01:26  2 yeni haber",
@@ -34895,8 +35127,7 @@
   "16.12 11:46:00  8 yeni haber",
   "16.12 11:31:15  16 yeni haber",
   "16.12 11:15:58  16 yeni haber",
-  "16.12 11:01:26  6 yeni haber",
-  "16.12 10:48:11  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): TRT Haber · Türk salçası 131 ülkenin mutfağında: 199 milyon dolarlık gelir"
+  "16.12 11:01:26  6 yeni haber"
  ],
  "otomatik": false
 }
