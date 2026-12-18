@@ -1,29 +1,5 @@
 {
  "haberler": {
-  "d9eb98c94c46": {
-   "id": "d9eb98c94c46",
-   "kaynak": "AA",
-   "baslik": "Yemen hükümeti: Husilerin kuşatması nedeniyle Taiz’de 1,6 milyon kişi açlık tehlikesiyle karşı karşıya",
-   "ozet": "Yemen hükümeti, İran destekli Husilerin Taiz vilayetine uyguladığı kuşatma nedeniyle 1,6 milyon kişinin açlık tehlikesiyle karşı karşıya olduğunu açıkladı.",
-   "link": "https://www.aa.com.tr/tr/dunya/yemen-hukumeti-husilerin-kusatmasi-nedeniyle-taiz-de-1-6-milyon-kisi-aclik-tehlikesiyle-karsi-karsiya/4160085",
-   "zaman": "2026-12-15T18:13:37+03:00",
-   "kelimeler": [
-    "aclik",
-    "hukum",
-    "husil",
-    "karsi",
-    "kisi",
-    "kusat",
-    "milyo",
-    "neden",
-    "taiz",
-    "tehli",
-    "yemen"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "e4803108a295"
-  },
   "2c11faeca68d": {
    "id": "2c11faeca68d",
    "kaynak": "AA",
@@ -258,31 +234,6 @@
    "durum": "engelli",
    "oncelikli": true,
    "diger_kaynaklar": []
-  },
-  "5e4d0619280e": {
-   "id": "5e4d0619280e",
-   "kaynak": "AA",
-   "baslik": "Lübnan'da Hizbullah destekçileri gösterilerin 15. gününde Adalet Sarayı önünde hükümeti protesto etti",
-   "ozet": "Lübnan'da hükümetin Dahr el-Baydar'da ele geçirilen Hizbullah'a ait patlayıcı dosyasını Adalet Konseyine sevk etmesini protesto eden Hizbullah destekçileri, eylemlerin 15. gününde Beyrut'taki Adalet Sarayı önünde eylem yaptı.",
-   "link": "https://www.aa.com.tr/tr/dunya/lubnanda-hizbullah-destekcileri-gosterilerin-15-gununde-adalet-sarayi-onunde-hukumeti-protesto-etti/4160078",
-   "zaman": "2026-12-15T18:10:27+03:00",
-   "kelimeler": [
-    "15",
-    "adale",
-    "deste",
-    "etti",
-    "goste",
-    "gunun",
-    "hizbu",
-    "hukum",
-    "lubna",
-    "onund",
-    "prote",
-    "saray"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "5a96a8125c1f"
   },
   "30fa36b42cb2": {
    "id": "30fa36b42cb2",
@@ -21909,7 +21860,8 @@
    "durum": "yeni",
    "oncelikli": false,
    "diger_kaynaklar": [
-    "AA"
+    "AA",
+    "XHABER"
    ]
   },
   "1d659a6bf7d8": {
@@ -34102,7 +34054,8 @@
    "durum": "yeni",
    "oncelikli": false,
    "diger_kaynaklar": [
-    "TRT Haber"
+    "TRT Haber",
+    "AA"
    ]
   },
   "600b8a1db1fd": {
@@ -34205,9 +34158,160 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "0985283f35e3"
+  },
+  "a38f4c5ebab0": {
+   "id": "a38f4c5ebab0",
+   "kaynak": "AA",
+   "baslik": "Galatasaray, Muşspor'u Esenler'de konuk edecek",
+   "ozet": "Galatasaray, 23 Aralık Çarşamba günü Ziraat Türkiye Kupası 5. Eleme Turu'nda konuk edeceği Muşspor'u RAMS Esenler Erokspor Stadyumu'nda ağırlayacağını açıkladı.",
+   "link": "https://www.aa.com.tr/tr/spor/galatasaray-mussporu-esenlerde-konuk-edecek/4163983",
+   "zaman": "2026-12-18T17:47:15+03:00",
+   "kelimeler": [
+    "edece",
+    "esenl",
+    "galat",
+    "konuk",
+    "mussp"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "614f49d5aca4": {
+   "id": "614f49d5aca4",
+   "kaynak": "AA",
+   "baslik": "Cumhurbaşkanı Erdoğan, Afyonkarahisar Belediye Başkanı Köksal'ı kabul etti",
+   "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, Afyonkarahisar Belediye Başkanı Burcu Köksal'ı kabul etti.",
+   "link": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-afyonkarahisar-belediye-baskani-koksali-kabul-etti/4163990",
+   "zaman": "2026-12-18T17:53:13+03:00",
+   "kelimeler": [
+    "afyon",
+    "baska",
+    "beled",
+    "cumhu",
+    "erdog",
+    "etti",
+    "kabul",
+    "koksa"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "a01784cd5f5e"
+  },
+  "1208f8f863c2": {
+   "id": "1208f8f863c2",
+   "kaynak": "Hürriyet",
+   "baslik": "Türk havacılık tarihinde yeni rekor! İlklerin SİHA’sı Bayraktar TB2 1.5 milyon uçuş saatini aştı",
+   "ozet": "Türk havacılık tarihinde ilklere imza atan Bayraktar TB2 SİHA, toplam 1.5 milyon uçuş saatini aşarak önemli bir kilometre taşına ulaştı.",
+   "link": "https://www.hurriyet.com.tr/gundem/turk-havacilik-tarihinde-yeni-rekor-ilklerin-sihasi-bayraktar-tb21-5-milyon-ucus-saatini-asti-43419105",
+   "zaman": "2026-12-18T17:55:00+03:00",
+   "kelimeler": [
+    "asti",
+    "bayra",
+    "havac",
+    "ilkle",
+    "milyo",
+    "rekor",
+    "saati",
+    "si",
+    "siha",
+    "tarih",
+    "tb2",
+    "turk",
+    "ucus",
+    "yeni"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "44779e26bdd6": {
+   "id": "44779e26bdd6",
+   "kaynak": "TRT Haber",
+   "baslik": "Bakan Kurum: İzmir'e müjdelerimizi Cumhurbaşkanı'mız önümüzdeki günlerde paylaşacak",
+   "ozet": "Bakan Kurum, Cumhurbaşkanı Erdoğan'ın başkanlığındaki İzmir Koordinasyon Toplantısı'nda kentsel dönüşüm başta olmak üzere, Körfez'in temizliğinden çevre ve şehircilik yatırımlarına kadar İzmir'in öncelikli ihtiyaçlarını ve şehrin geleceğini güçlendirecek projeleri ele…",
+   "link": "https://www.trthaber.com/haber/gundem/bakan-kurum-izmire-mujdelerimizi-cumhurbaskanimiz-onumuzdeki-gunlerde-paylasacak-967108.html",
+   "zaman": "2026-12-18T18:02:00+03:00",
+   "kelimeler": [
+    "bakan",
+    "cumhu",
+    "gunle",
+    "izmir",
+    "kurum",
+    "miz",
+    "mujde",
+    "onumu",
+    "payla"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "886c92fb91c3": {
+   "id": "886c92fb91c3",
+   "kaynak": "XHABER",
+   "baslik": "AB, TikTok'a 1,91 milyar euro ceza kesti.",
+   "ozet": "",
+   "link": "https://t.me/sahinozkan000/31334",
+   "zaman": "2026-12-18T18:04:35+03:00",
+   "tg_kanal": "sahinozkan000",
+   "tg_metin": "AB, TikTok'a 1,91 milyar euro ceza kesti.",
+   "tg_foto_url": "https://cdn4.telesco.pe/file/vUqvzJSVsAIRMsoCWh3-txGV-m_5xzoBAue03MNuiB5AGNO0UUDvTnrU9m2AeDtPDEkhjb2A432BkwZNnV9UEazQGa00lfzNpZDZIPS0dsoKjkE9sKfaWT9xU1tC9EWcone1b8syaBwEQZW2rPwTO5gdCVtBSDSX9HsoECBDpj4aJdSzJ_6MmmuwaNyUnm_De8hQb-gGm2AIu9yBkL55PX0oPtPRAlQO524l-fbZZnr9arf5f87EbKzYfif1HMr554GNY4dlE4MC0OvoWpMIW2fdAX4EfZdye0k_8UmvXYl6TsS6GvQQLIi3f4f286Xx9Za7Nf8VmLrbIj-f17Ra6Q.jpg",
+   "tg_video_url": "",
+   "kelimeler": [
+    "91",
+    "ab",
+    "ceza",
+    "euro",
+    "kesti",
+    "milya",
+    "tikto"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "853f91401b74"
+  },
+  "bc7029f115a6": {
+   "id": "bc7029f115a6",
+   "kaynak": "BBC Türkçe",
+   "baslik": "BBC'nin viral 'eşitlik' videosundaki kız öğrenciler bugün ne yapıyorlar?",
+   "ozet": "Polly Weitzman'ın yer aldığı 1971 tarihli bir video, kendisi ve Vivienne Cole'un cinsiyet eşitliği hakkındaki yanıtlarının ardından viral oldu.",
+   "link": "https://www.bbc.com/turkce/articles/c3zxvxlp0vrgo",
+   "zaman": "2026-12-18T18:09:23+03:00",
+   "kelimeler": [
+    "bbc",
+    "bugun",
+    "esitl",
+    "kiz",
+    "nin",
+    "ogren",
+    "video",
+    "viral",
+    "yapiy"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "3f5da22f8150": {
+   "id": "3f5da22f8150",
+   "kaynak": "AA",
+   "baslik": "Savunma Sanayii Başkanı Görgün: Sanayimiz, yeni teknolojiler için büyük bir pazar",
+   "ozet": "Savunma Sanayii Başkanı Görgün, \"Sanayimiz, yeni teknolojiler için başlı başına büyük bir pazar. Tüm büyük sanayi kuruluşlarımızdan ve yatırımcılarımızdan AR-GE harcamalarını artırmalarını ve teknoloji talebi üretmelerini beklemekteyiz.\" dedi.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/savunma-sanayii-baskani-gorgun-sanayimiz-yeni-teknolojiler-icin-buyuk-bir-pazar/4164020",
+   "zaman": "2026-12-18T18:10:04+03:00",
+   "kelimeler": [
+    "baska",
+    "buyuk",
+    "gorgu",
+    "pazar",
+    "sanay",
+    "savun",
+    "tekno",
+    "yeni"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "18.12 18:16:46  5 yeni haber",
   "18.12 17:46:16  4 yeni haber",
   "18.12 17:31:37  5 yeni haber",
   "18.12 17:18:00  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): AA · Yasa dışı bahis operasyonlarının İstanbul ayağında 145 şüpheli tutukla",
@@ -34406,8 +34510,7 @@
   "16.12 18:16:01  6 yeni haber",
   "16.12 18:01:34  1 yeni haber",
   "16.12 17:46:05  4 yeni haber",
-  "16.12 17:31:29  6 yeni haber",
-  "16.12 17:17:48  Paylaşıldı (otomatik, 4 slaytlık karusel + Reels + Facebook_reels): AA · TFF, 2027 yılının FIFA hakemleri listesini açıkladı"
+  "16.12 17:31:29  6 yeni haber"
  ],
  "otomatik": false
 }
