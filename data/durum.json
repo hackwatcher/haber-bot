@@ -1,49 +1,5 @@
 {
  "haberler": {
-  "9b0aa3ed118e": {
-   "id": "9b0aa3ed118e",
-   "kaynak": "AA",
-   "baslik": "Arjantin Devlet Başkanı Milei'den dünyada daha fazla \"kuralsızlaştırma\" çağrısı",
-   "ozet": "Arjantin Devlet Başkanı Javier Milei, \"girişimciyi devlet baskısından kurtarmak\" için dünyada daha fazla kuralsızlaştırma çağrısında bulundu.",
-   "link": "https://www.aa.com.tr/tr/dunya/arjantin-devlet-baskani-mileiden-dunyada-daha-fazla-kuralsizlastirma-cagrisi/4159228",
-   "zaman": "2026-12-15T05:11:56+03:00",
-   "kelimeler": [
-    "arjan",
-    "baska",
-    "cagri",
-    "den",
-    "devle",
-    "dunya",
-    "fazla",
-    "kural",
-    "milei"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "4b69ce965d2d": {
-   "id": "4b69ce965d2d",
-   "kaynak": "TRT Haber",
-   "baslik": "Erdoğan, G20 liderleri için düzenlenen resmi akşam yemeğine katıldı",
-   "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, ABD'nin Florida eyaletinde G20 liderleri için düzenlenen resmi akşam yemeğine katıldı.",
-   "link": "https://www.trthaber.com/haber/gundem/erdogan-g20-liderleri-icin-duzenlenen-resmi-aksam-yemegine-katildi-966558.html",
-   "zaman": "2026-12-15T05:12:00+03:00",
-   "kelimeler": [
-    "aksam",
-    "duzen",
-    "erdog",
-    "g20",
-    "katil",
-    "lider",
-    "resmi",
-    "yemeg"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "AA"
-   ]
-  },
   "619a9b037aa9": {
    "id": "619a9b037aa9",
    "kaynak": "AA",
@@ -35195,9 +35151,29 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "20500fec20a4": {
+   "id": "20500fec20a4",
+   "kaynak": "TRT Haber",
+   "baslik": "Eskişehirde alkollü sürücü park halindeki 4 araca çarptı",
+   "ozet": "Eskişehir'in Odunpazarı ilçesinde alkollü sürücünün kullandığı otomobil, park halindeki 4 araca çarptı.",
+   "link": "https://www.trthaber.com/haber/turkiye/eskisehirde-alkollu-surucu-park-halindeki-4-araca-carpti-967003.html",
+   "zaman": "2026-12-18T04:54:00+03:00",
+   "kelimeler": [
+    "alkol",
+    "araca",
+    "carpt",
+    "eskis",
+    "halin",
+    "park",
+    "suruc"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "18.12 05:16:06  1 yeni haber",
   "18.12 04:31:23  2 yeni haber",
   "18.12 04:01:27  2 yeni haber",
   "18.12 03:46:01  2 yeni haber",
@@ -35396,8 +35372,7 @@
   "16.12 06:45:58  5 yeni haber",
   "16.12 06:31:36  2 yeni haber",
   "16.12 06:16:44  1 yeni haber",
-  "16.12 06:16:44  Akış okunamadı: AA: HTTPSConnectionPool(host='www.aa.com.tr', port=443): Read timed out. (read timeout=20)",
-  "16.12 06:01:28  1 yeni haber"
+  "16.12 06:16:44  Akış okunamadı: AA: HTTPSConnectionPool(host='www.aa.com.tr', port=443): Read timed out. (read timeout=20)"
  ],
  "otomatik": false
 }
