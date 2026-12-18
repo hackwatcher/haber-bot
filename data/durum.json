@@ -1,42 +1,5 @@
 {
  "haberler": {
-  "a4acf07a08e2": {
-   "id": "a4acf07a08e2",
-   "kaynak": "NTV",
-   "baslik": "Cumhurbaşkanı Erdoğan'dan Trump'a teşekkür",
-   "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, 21. G20 Liderler Zirvesi'ne ilişkin ABD Başkanı Donald Trump'a teşekkür etti. Erdoğan, zirveye ilişkin değerlendirmelerde bulundu.",
-   "link": "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogandan-trumpa-tesekkur-1755682",
-   "zaman": "2026-12-15T15:27:36+03:00",
-   "kelimeler": [
-    "cumhu",
-    "dan",
-    "erdog",
-    "tesek",
-    "trump"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "d1f1ef66da9c"
-  },
-  "023fa9af9ea1": {
-   "id": "023fa9af9ea1",
-   "kaynak": "AA",
-   "baslik": "Dünya şampiyonu VakıfBank Voleybol Takımı yurda döndü",
-   "ozet": "Brezilya'nın Sao Paulo kentinde düzenlenen 2026 FIVB Kulüpler Dünya Şampiyonası finalinde Eczacıbaşı Peron İstanbul'u 3-0 yenerek şampiyon olan VakıfBank Kadın Voleybol Takımı yurda döndü.",
-   "link": "https://www.aa.com.tr/tr/spor/dunya-sampiyonu-vakifbank-voleybol-takimi-yurda-dondu/4159845",
-   "zaman": "2026-12-15T15:30:55+03:00",
-   "kelimeler": [
-    "dondu",
-    "dunya",
-    "sampi",
-    "takim",
-    "vakif",
-    "voley",
-    "yurda"
-   ],
-   "durum": "yeni",
-   "oncelikli": true
-  },
   "e4c879c37993": {
    "id": "e4c879c37993",
    "kaynak": "XHABER",
@@ -34244,7 +34207,10 @@
     "zekay"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "58fdaba61ae6": {
    "id": "58fdaba61ae6",
@@ -34309,9 +34275,179 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "364c5d359e98": {
+   "id": "364c5d359e98",
+   "kaynak": "Hürriyet",
+   "baslik": "Denizli'deki ölümlü kaza kamerada",
+   "ozet": "Denizli'nin Pamukkale ilçesinde, kullandığı motosikletin kontrolünü kaybedip yola düşen 35 yaşındaki Zümrüt Çelik, arkadan gelen otomobilin altında kalarak hayatını kaybetti. Kaza anının güvenlik kamerası görüntüleri ortaya çıktı.",
+   "link": "https://www.hurriyet.com.tr/gundem/denizlideki-olumlu-kaza-kamerada-43418886",
+   "zaman": "2026-12-18T15:08:53+03:00",
+   "kelimeler": [
+    "deki",
+    "deniz",
+    "kamer",
+    "kaza",
+    "oluml"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
+  },
+  "cf701dbab7f9": {
+   "id": "cf701dbab7f9",
+   "kaynak": "TRT Haber",
+   "baslik": "Anthropic CEO'su, yapay zekaya ilişkin kararların özel şirketlere bırakılmaması gerektiğini belirtti",
+   "ozet": "ABD'li yapay zeka şirketi Anthropic'in üst yöneticisi CEO Dario Amodei, yapay zekaya ilişkin kritik kararların yalnızca özel şirketlere bırakılmaması gerektiğini söyledi.",
+   "link": "https://www.trthaber.com/haber/dunya/anthropic-ceosu-yapay-zekaya-iliskin-kararlarin-ozel-sirketlere-birakilmamasi-gerektigini-belirtti-967084.html",
+   "zaman": "2026-12-18T15:15:00+03:00",
+   "kelimeler": [
+    "anthr",
+    "belir",
+    "birak",
+    "ceo",
+    "gerek",
+    "ilisk",
+    "karar",
+    "ozel",
+    "sirke",
+    "su",
+    "yapay",
+    "zekay"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "e568cdabbe92"
+  },
+  "f58d62dba78d": {
+   "id": "f58d62dba78d",
+   "kaynak": "AA",
+   "baslik": "AB, Ukrayna ve Moldova ile üyelik müzakerelerinde tüm fasıl kümelerini açtı",
+   "ozet": "Avrupa Birliği (AB), Ukrayna ve Moldova ile üyelik sürecinde kalan son iki fasıl kümesini de açarak 33 müzakere faslını kapsayan 6 tematik kümenin tamamında müzakereleri başlattı.",
+   "link": "https://www.aa.com.tr/tr/dunya/ab-ukrayna-ve-moldova-ile-uyelik-muzakerelerinde-tum-fasil-kumelerini-acti/4163771",
+   "zaman": "2026-12-18T15:17:09+03:00",
+   "kelimeler": [
+    "ab",
+    "acti",
+    "fasil",
+    "kumel",
+    "moldo",
+    "muzak",
+    "tum",
+    "ukray",
+    "uyeli"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "d4ca31d6703f": {
+   "id": "d4ca31d6703f",
+   "kaynak": "TRT Haber",
+   "baslik": "İletişim Başkanı Duran: Hakikati gözetmek, dijital dünyada da ahlaki ve toplumsal sorumluluğumuzdur",
+   "ozet": "İletişim Başkanı Burhanettin Duran, \"Hakikati gözetmek, dijital dünyada da ahlaki ve toplumsal sorumluluğumuzdur. Doğruluğu teyit edilmemiş bilgilerin paylaşılmaması ve toplumsal huzurumuzu hedef alan dezenformasyona karşı dikkatli olunması son derece önemlidir\" dedi.",
+   "link": "https://www.trthaber.com/haber/gundem/iletisim-baskani-duran-hakikati-gozetmek-dijital-dunyada-da-ahlaki-ve-toplumsal-sorumlulugumuzdur-967085.html",
+   "zaman": "2026-12-18T15:18:00+03:00",
+   "kelimeler": [
+    "ahlak",
+    "baska",
+    "dijit",
+    "dunya",
+    "duran",
+    "gozet",
+    "hakik",
+    "ileti",
+    "sorum",
+    "toplu"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "cdfc5304148b": {
+   "id": "cdfc5304148b",
+   "kaynak": "AA",
+   "baslik": "FETÖ iltisaklı 3 bin 247 sosyal medya hesabına erişim engeli getirildi",
+   "ozet": "Cumhurbaşkanlığı İletişim Başkanlığı koordinesinde, Ankara Cumhuriyet Başsavcılığı ve Siber Güvenlik Başkanlığı işbirliğindeki çalışmalar kapsamında son iki ayda FETÖ iltisaklı 3 bin 247 sosyal medya hesabına erişim engeli getirildi.",
+   "link": "https://www.aa.com.tr/tr/gundem/feto-iltisakli-3-bin-247-sosyal-medya-hesabina-erisim-engeli-getirildi/4163775",
+   "zaman": "2026-12-18T15:18:31+03:00",
+   "kelimeler": [
+    "247",
+    "bin",
+    "engel",
+    "erisi",
+    "feto",
+    "getir",
+    "hesab",
+    "iltis",
+    "medya",
+    "sosya"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "ec7280b2ca3e": {
+   "id": "ec7280b2ca3e",
+   "kaynak": "Hürriyet",
+   "baslik": "İstanbul Valiliği uyardı: Kuvvetli rüzgar etkili olacak",
+   "ozet": "İstanbul Valiliği, kentte bugün ve hafta sonu beklenen kuvvetli rüzgara karşı dikkatli olmaları konusunda vatandaşlara uyarıda bulundu.",
+   "link": "https://www.hurriyet.com.tr/gundem/istanbul-valiligi-uyardi-kuvvetli-ruzgar-etkili-olacak-43418898",
+   "zaman": "2026-12-18T15:19:00+03:00",
+   "kelimeler": [
+    "etkil",
+    "istan",
+    "kuvve",
+    "olaca",
+    "ruzga",
+    "uyard",
+    "valil"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "f230e3858242": {
+   "id": "f230e3858242",
+   "kaynak": "BBC Türkçe",
+   "baslik": "Birleşmiş Milletler 2027'ye genel sekreter olmadan mı girecek?",
+   "ozet": "Birleşmiş Milletler (BM), görev süresi 31 Aralık 2026'da sona erecek Antonio Guterres'in yerine geçecek adaylar konusunda yaşanan anlaşmazlıklar nedeniyle yeni yıla genel sekretersiz girme ihtimaliyle karşı karşıya.",
+   "link": "https://www.bbc.com/turkce/articles/cw62pp2rge67o",
+   "zaman": "2026-12-18T15:21:15+03:00",
+   "kelimeler": [
+    "2027",
+    "birle",
+    "genel",
+    "girec",
+    "mille",
+    "olmad",
+    "sekre",
+    "ye"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "6572c8623ef4": {
+   "id": "6572c8623ef4",
+   "kaynak": "AA",
+   "baslik": "Antalya'daki Uncalı, Duraliler ve Kocayatak kavşakları 22 Aralık'ta trafiğe açılacak",
+   "ozet": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, Antalya'da yaptıkları Uncalı, Duraliler ve Kocayatak farklı seviyeli kavşaklarını 22 Aralık Salı günü trafiğe açacaklarını bildirdi.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/antalyadaki-uncali-duraliler-ve-kocayatak-kavsaklari-22-aralikta-trafige-acilacak/4163786",
+   "zaman": "2026-12-18T15:29:44+03:00",
+   "kelimeler": [
+    "22",
+    "acila",
+    "antal",
+    "arali",
+    "daki",
+    "dural",
+    "kavsa",
+    "kocay",
+    "ta",
+    "trafi",
+    "uncal"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "18.12 15:31:22  7 yeni haber",
   "18.12 15:18:27  Paylaşıldı (otomatik, tek kart + Reels + Story + Facebook_reels): XHABER · Edip Akbayram'ın vefatından önceki son röportajı:",
   "18.12 15:16:26  9 yeni haber",
   "18.12 15:01:28  8 yeni haber",
@@ -34510,8 +34646,7 @@
   "16.12 15:46:02  1 yeni haber",
   "16.12 15:31:17  3 yeni haber",
   "16.12 15:19:01  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): Sözcü · Malatya'da korkutan deprem!",
-  "16.12 15:16:01  3 yeni haber",
-  "16.12 15:01:20  6 yeni haber"
+  "16.12 15:16:01  3 yeni haber"
  ],
  "otomatik": false
 }
