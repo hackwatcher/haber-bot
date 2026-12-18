@@ -1,114 +1,5 @@
 {
  "haberler": {
-  "35eb8630da17": {
-   "id": "35eb8630da17",
-   "kaynak": "AA",
-   "baslik": "İstanbul merkezli suç örgütü soruşturmasının detaylarına ulaşıldı",
-   "ozet": "İstanbul merkezli 13 ilde yasal şartlar sağlanmadan ve sahte sağlık raporları kullanılarak cinsiyet değişikliği amacıyla eylemler yaptığı belirlenen örgüte yönelik düzenlenen ve 40 zanlının gözaltına alındığı operasyonun detaylarına ulaşıldı.",
-   "link": "https://www.aa.com.tr/tr/gundem/istanbul-merkezli-suc-orgutu-sorusturmasinin-detaylarina-ulasildi-/4159911",
-   "zaman": "2026-12-15T16:18:30+03:00",
-   "kelimeler": [
-    "detay",
-    "istan",
-    "merke",
-    "orgut",
-    "sorus",
-    "suc",
-    "ulasi"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "96e911cea90d": {
-   "id": "96e911cea90d",
-   "kaynak": "AA",
-   "baslik": "Suriye, SpaceX şirketine Starlink uydu interneti için lisans verdi",
-   "ozet": "Suriye Haberleşme ve Posta Düzenleme Kurumu, Amerikan şirketi SpaceX'e ülkede uydudan Starlink internet hizmeti sunması için lisansını onayladı.",
-   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/suriye-spacex-sirketine-starlink-uydu-interneti-icin-lisans-verdi/4159921",
-   "zaman": "2026-12-15T16:26:10+03:00",
-   "kelimeler": [
-    "inter",
-    "lisan",
-    "sirke",
-    "space",
-    "starl",
-    "suriy",
-    "uydu",
-    "verdi"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "2b0f317f2ad0": {
-   "id": "2b0f317f2ad0",
-   "kaynak": "TRT Haber",
-   "baslik": "Yasa dışı ameliyat soruşturması: Gece operasyonları ve apartta bakım",
-   "ozet": "13 ilde yasal şartlar sağlanmadan cinsiyet değişikliği amacıyla eylemler yaptığı belirlenen örgüte düzenlenen operasyonun detaylarına ulaşıldı.",
-   "link": "https://www.trthaber.com/haber/gundem/yasa-disi-ameliyat-sorusturmasi-gece-operasyonlari-ve-apartta-bakim-966661.html",
-   "zaman": "2026-12-15T16:17:00+03:00",
-   "kelimeler": [
-    "ameli",
-    "apart",
-    "bakim",
-    "disi",
-    "gece",
-    "opera",
-    "sorus",
-    "yasa"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "Hürriyet"
-   ]
-  },
-  "16ff78cec4b5": {
-   "id": "16ff78cec4b5",
-   "kaynak": "Hürriyet",
-   "baslik": "Takla atan otomobil alt geçitte dik kaldı! Sürücü hayatını kaybetti",
-   "ozet": "Batman'da kontrolden çıkarak takla atan otomobil, alt geçidin duvarına yaslanıp dik konumda kaldı. Araçta sıkışan sürücü Muhammed Epekinci, itfaiye ekiplerinin müdahalesiyle çıkarılarak hastaneye kaldırıldı ancak kurtarılamadı. Kazayla ilgili soruşturma başlatıldı.",
-   "link": "https://www.hurriyet.com.tr/gundem/takla-atan-otomobil-alt-gecitte-dik-kaldi-surucu-hayatini-kaybetti-43415246",
-   "zaman": "2026-12-15T16:19:00+03:00",
-   "kelimeler": [
-    "alt",
-    "atan",
-    "dik",
-    "gecit",
-    "hayat",
-    "kaldi",
-    "kaybe",
-    "otomo",
-    "suruc",
-    "takla"
-   ],
-   "durum": "yeni",
-   "oncelikli": true
-  },
-  "d8327cbd43a0": {
-   "id": "d8327cbd43a0",
-   "kaynak": "Hürriyet",
-   "baslik": "MSB'den açıklama: Türkiye ile Mısır arasında 'Savunma İş Birliği Yol Haritası' imzalandı",
-   "ozet": "Milli Savunma Bakanı Yaşar Güler ile Mısır Savunma ve Askeri Üretim Bakanı Korgeneral Ashraf Salem Zaher, \"Savunma İş Birliği Yol Haritası\"nı imzaladı.",
-   "link": "https://www.hurriyet.com.tr/gundem/msbden-aciklama-turkiye-ile-misir-arasinda-savunma-is-birligi-yol-haritasi-imzalandi-43415249",
-   "zaman": "2026-12-15T16:20:00+03:00",
-   "kelimeler": [
-    "acikl",
-    "arasi",
-    "birli",
-    "den",
-    "harit",
-    "imzal",
-    "is",
-    "misir",
-    "msb",
-    "savun",
-    "turki",
-    "yol"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "b1327c4c40b7"
-  },
   "d1ee4aa2b726": {
    "id": "d1ee4aa2b726",
    "kaynak": "Hürriyet",
@@ -25511,7 +25402,8 @@
     "peru"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "8f15aa506822": {
    "id": "8f15aa506822",
@@ -34122,7 +34014,10 @@
     "yurt"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "AA"
+   ]
   },
   "367cebab5cde": {
    "id": "367cebab5cde",
@@ -34396,10 +34291,184 @@
     "sikot"
    ],
    "durum": "yeni",
-   "oncelikli": true
+   "oncelikli": true,
+   "diger_kaynaklar": [
+    "AA"
+   ]
+  },
+  "5dbeb5068401": {
+   "id": "5dbeb5068401",
+   "kaynak": "AA",
+   "baslik": "İçişleri Bakanı Çiftçi: Yurt dışından getirilen suçlu sayısı son 1 haftada 895'e ulaştı",
+   "ozet": "İçişleri Bakanı Mustafa Çiftçi, yurt dışında aranan 895 kişinin bu yıl Türkiye'ye iadesinin veya sınır dışı edilmesinin sağlandığını belirterek, yıl sonuna kadar bu sayıyı 1000'e çıkarmayı hedeflediklerini söyledi.",
+   "link": "https://www.aa.com.tr/tr/gundem/icisleri-bakani-ciftci-yurt-disindan-getirilen-suclu-sayisi-son-1-haftada-895e-ulasti/4163762",
+   "zaman": "2026-12-18T15:09:50+03:00",
+   "kelimeler": [
+    "895",
+    "bakan",
+    "ciftc",
+    "disin",
+    "getir",
+    "hafta",
+    "icisl",
+    "sayis",
+    "suclu",
+    "ulast",
+    "yurt"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "edcb006af29f"
+  },
+  "060119f52b03": {
+   "id": "060119f52b03",
+   "kaynak": "TRT Haber",
+   "baslik": "AB üyesi ülkeler Made in EU kriterlerini içeren düzenlemede anlaşamadı",
+   "ozet": "Avrupa Birliği AB üyesi ülkelerin, yerli üretimi teşvik etmek amacıyla hazırlanan \"Made in EU AB'de üretilmiştir\" kriterlerini içeren Sanayi Hızlandırma Yasası'na ilişkin Brüksel'de gerçekleştirdikleri son toplantıda anlaşamadığı bildirildi.",
+   "link": "https://www.trthaber.com/haber/gundem/ab-uyesi-ulkeler-made-in-eu-kriterlerini-iceren-duzenlemede-anlasamadi-967090.html",
+   "zaman": "2026-12-18T15:41:00+03:00",
+   "kelimeler": [
+    "ab",
+    "anlas",
+    "duzen",
+    "eu",
+    "icere",
+    "in",
+    "krite",
+    "made",
+    "ulkel",
+    "uyesi"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "a1d6bede3466": {
+   "id": "a1d6bede3466",
+   "kaynak": "AA",
+   "baslik": "Rusya'nın Şikotan Adası açıklarında 7,1 büyüklüğünde deprem",
+   "ozet": "Rusya'nın Şikotan Adası'nın doğusunda 7,1 büyüklüğünde deprem meydana geldi.",
+   "link": "https://www.aa.com.tr/tr/dunya/rusyanin-sikotan-adasi-aciklarinda-7-1-buyuklugunde-deprem/4163842",
+   "zaman": "2026-12-18T16:14:30+03:00",
+   "kelimeler": [
+    "acikl",
+    "adasi",
+    "buyuk",
+    "depre",
+    "nin",
+    "rusya",
+    "sikot"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "03a92835012a"
+  },
+  "5d5e1310b795": {
+   "id": "5d5e1310b795",
+   "kaynak": "TRT Haber",
+   "baslik": "Cumhurbaşkanı Erdoğan İzmir Koordinasyon Toplantısı'na katıldı",
+   "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, İstanbul'da düzenlenen İzmir Koordinasyon Toplantısı'na katıldı. Toplantıda bazı bakanların yanı sıra İzmir Büyükşehir Belediye Başkanı Cemil Tugay da yer aldı.",
+   "link": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-izmir-koordinasyon-toplantisina-katildi-967098.html",
+   "zaman": "2026-12-18T16:15:00+03:00",
+   "kelimeler": [
+    "cumhu",
+    "erdog",
+    "izmir",
+    "katil",
+    "koord",
+    "na",
+    "topla"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "9b6a60919dbf": {
+   "id": "9b6a60919dbf",
+   "kaynak": "AA",
+   "baslik": "2026-YÖK-YKDS sonuçları açıklandı",
+   "ozet": "Ölçme, Seçme ve Yerleştirme Merkezi (ÖSYM) Başkanlığınca 2026 Yükseköğretim Kurumlarının Öncelikli Alanlardaki Doktora Programlarına Öğrenci Seçme Sınavı (2026-YÖK-YKDS) sonuçları açıklandı.",
+   "link": "https://www.aa.com.tr/tr/gundem/2026-yok-ykds-sonuclari-aciklandi/4163853",
+   "zaman": "2026-12-18T16:19:04+03:00",
+   "kelimeler": [
+    "2026",
+    "acikl",
+    "sonuc",
+    "ykds"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "7cc01a897ada": {
+   "id": "7cc01a897ada",
+   "kaynak": "Hürriyet",
+   "baslik": "Hususi cipiyle öğrenci taşıyan taşımacılık firması sahibine 100 bin TL ceza! Valilik'ten açıklama",
+   "ozet": "Kocaeli’nin Çayırova ilçesinde, hususi cipiyle okula öğrenci taşıdığı belirlenen taşımacılık firması sahibi İ.Y.’ye 100 bin TL para cezası kesildi. İ.Y., araçtaki çocukların arkadaşının ve komşusunun çocukları olduğunu iddia etti.",
+   "link": "https://www.hurriyet.com.tr/gundem/hususi-cipiyle-ogrenci-tasiyan-tasimacilik-firmasi-sahibine-100-bin-tl-ceza-valilikten-aciklama-43418983",
+   "zaman": "2026-12-18T16:20:36+03:00",
+   "kelimeler": [
+    "100",
+    "acikl",
+    "bin",
+    "ceza",
+    "cipiy",
+    "firma",
+    "husus",
+    "ogren",
+    "sahib",
+    "tasim",
+    "tasiy",
+    "ten",
+    "tl",
+    "valil"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "e1b3b7fb9fb3": {
+   "id": "e1b3b7fb9fb3",
+   "kaynak": "BBC Türkçe",
+   "baslik": "ABD nüfus artışında tarihi düşüş: Göç edenlerin sayısı arttı",
+   "ozet": "ABD nüfusunun, kayıtların tutulmaya başlandığı tarihten bu yana en düşük büyüme hızını kaydettiği açıklandı. ABD Nüfus Sayım Bürosu'nun perşembe günü yayımladığı tahmine göre ülke nüfusu, Temmuz 2025 ile Temmuz 2026 arasında yaklaşık 507 bin kişi arttı.",
+   "link": "https://www.bbc.com/turkce/articles/c6ly555252z5o",
+   "zaman": "2026-12-18T16:21:16+03:00",
+   "kelimeler": [
+    "abd",
+    "artis",
+    "artti",
+    "dusus",
+    "edenl",
+    "goc",
+    "nufus",
+    "sayis",
+    "tarih"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "a24de4d2f10f": {
+   "id": "a24de4d2f10f",
+   "kaynak": "AA",
+   "baslik": "Peru'da meydana gelen heyelanda hayatını kaybedenlerin sayısı 19'a çıktı",
+   "ozet": "Peru'nun güneyindeki Huancavelica bölgesinde 16 Aralık'ta meydana gelen heyelanda hayatını kaybedenlerin sayısı 19'a yükseldi, 15 kişi kayboldu.",
+   "link": "https://www.aa.com.tr/tr/dunya/peruda-meydana-gelen-heyelanda-hayatini-kaybedenlerin-sayisi-19a-cikti/4163868",
+   "zaman": "2026-12-18T16:25:04+03:00",
+   "kelimeler": [
+    "19",
+    "cikti",
+    "gelen",
+    "hayat",
+    "heyel",
+    "kaybe",
+    "meyda",
+    "peru",
+    "sayis"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "8f4863fbeff9"
   }
  },
  "kayit": [
+  "18.12 16:31:23  5 yeni haber",
   "18.12 16:16:20  7 yeni haber",
   "18.12 16:01:44  2 yeni haber",
   "18.12 15:46:13  7 yeni haber",
@@ -34598,8 +34667,7 @@
   "16.12 16:46:04  3 yeni haber",
   "16.12 16:31:23  4 yeni haber",
   "16.12 16:16:07  4 yeni haber",
-  "16.12 16:01:37  9 yeni haber",
-  "16.12 15:46:02  1 yeni haber"
+  "16.12 16:01:37  9 yeni haber"
  ],
  "otomatik": false
 }
