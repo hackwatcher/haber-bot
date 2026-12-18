@@ -1,26 +1,5 @@
 {
  "haberler": {
-  "e1fd4c4105f0": {
-   "id": "e1fd4c4105f0",
-   "kaynak": "TRT Haber",
-   "baslik": "İsrail, Gazze'de pazar yerine saldırdı: 2 kişi hayatını kaybetti",
-   "ozet": "Katil İsrail ordusunun Gazze Şeridi'nin kuzeyinde bir pazar yerine düzenlediği saldırıda 2 kişinin hayatını kaybettiği bildirildi.",
-   "link": "https://www.trthaber.com/haber/dunya/israil-gazzede-pazar-yerine-saldirdi-2-kisi-hayatini-kaybetti-966554.html",
-   "zaman": "2026-12-15T03:33:00+03:00",
-   "kelimeler": [
-    "gazze",
-    "hayat",
-    "israi",
-    "kaybe",
-    "kisi",
-    "pazar",
-    "saldi",
-    "yerin"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "7572e51b4765"
-  },
   "f554102a1b6f": {
    "id": "f554102a1b6f",
    "kaynak": "AA",
@@ -35240,9 +35219,50 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "dc11d680b0ad": {
+   "id": "dc11d680b0ad",
+   "kaynak": "Hürriyet",
+   "baslik": "Eşini bıçakla rehin aldı... Müdahale sırasında bir polisin bacağı kırıldı",
+   "ozet": "Eskişehir’de eşini bıçakla rehin alan S.M. (40), polisle müzakere ettiği sırada çıkan arbedede gözaltına alındı. Olaya müdahale sırasında 1 polis memurunun bacağı kırıldı.",
+   "link": "https://www.hurriyet.com.tr/gundem/esini-bicakla-rehin-aldi-mudahale-sirasinda-bir-polisin-bacagi-kirildi-43418164",
+   "zaman": "2026-12-18T03:24:00+03:00",
+   "kelimeler": [
+    "aldi",
+    "bacag",
+    "bicak",
+    "esini",
+    "kiril",
+    "mudah",
+    "polis",
+    "rehin",
+    "siras"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "8f164baaa4dd": {
+   "id": "8f164baaa4dd",
+   "kaynak": "Hürriyet",
+   "baslik": "Apartman dairesinde korkutan yangın! 5 kişi dumandan etkilendi",
+   "ozet": "Çorum’da 5 katlı apartmanın 3’üncü katındaki dairede çıkan yangında dumandan etkilenen 5 kişi hastaneye kaldırıldı. İtfaiye ekipleri, dairede ve bir üst katta bulunan kişileri merdivenli araçla tahliye etti.",
+   "link": "https://www.hurriyet.com.tr/gundem/apartman-dairesinde-korkutan-yangin-5-kisi-dumandan-etkilendi-43418165",
+   "zaman": "2026-12-18T03:26:26+03:00",
+   "kelimeler": [
+    "apart",
+    "daire",
+    "duman",
+    "etkil",
+    "kisi",
+    "korku",
+    "yangi"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "18.12 03:46:01  2 yeni haber",
   "18.12 03:31:22  1 yeni haber",
   "18.12 03:16:11  2 yeni haber",
   "18.12 03:02:20  Akış okunamadı: AA: HTTPSConnectionPool(host='www.aa.com.tr', port=443): Read timed out. (read timeout=20)",
@@ -35441,8 +35461,7 @@
   "16.12 06:16:44  Akış okunamadı: AA: HTTPSConnectionPool(host='www.aa.com.tr', port=443): Read timed out. (read timeout=20)",
   "16.12 06:01:28  1 yeni haber",
   "16.12 05:46:09  1 yeni haber",
-  "16.12 05:01:47  1 yeni haber",
-  "16.12 04:01:38  1 yeni haber"
+  "16.12 05:01:47  1 yeni haber"
  ],
  "otomatik": false
 }
