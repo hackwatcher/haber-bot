@@ -1,48 +1,5 @@
 {
  "haberler": {
-  "e64bcc31f739": {
-   "id": "e64bcc31f739",
-   "kaynak": "Hürriyet",
-   "baslik": "Antalya'da kahreden olay! 2 kardeş yangında can verdi",
-   "ozet": "Antalya’nın Serik ilçesinde bir evde çıkan yangında odada mahsur kalan Bera (6) ve Aye Steyf (2) kardeşler hayatını kaybetti.",
-   "link": "https://www.hurriyet.com.tr/gundem/antalyada-kahreden-olay-2-kardes-yanginda-can-verdi-43415445",
-   "zaman": "2026-12-15T20:20:03+03:00",
-   "kelimeler": [
-    "antal",
-    "can",
-    "kahre",
-    "karde",
-    "olay",
-    "verdi",
-    "yangi"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "f03f5b7b1a49": {
-   "id": "f03f5b7b1a49",
-   "kaynak": "AA",
-   "baslik": "İngiltere Deniz Ticareti Operasyonları: Yemen açıklarında 4 korsanın çıktığı gemide kontrol yeniden sağlandı",
-   "ozet": "Yemen'in Niştun kenti açıklarında 4 korsanın çıktığı dökme yük gemisinde kaptan ve mürettebatın kontrolü yeniden sağladığı, geminin köprüsünün üstünde ise ciddi hasar oluştuğu belirtildi.",
-   "link": "https://www.aa.com.tr/tr/dunya/ingiltere-deniz-ticareti-operasyonlari-yemen-aciklarinda-4-korsanin-ciktigi-gemide-kontrol-yeniden-saglandi/4160336",
-   "zaman": "2026-12-15T20:29:13+03:00",
-   "kelimeler": [
-    "acikl",
-    "cikti",
-    "deniz",
-    "gemid",
-    "ingil",
-    "kontr",
-    "korsa",
-    "opera",
-    "sagla",
-    "ticar",
-    "yemen",
-    "yenid"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "cf8f1393490e": {
    "id": "cf8f1393490e",
    "kaynak": "AA",
@@ -23487,7 +23444,10 @@
     "opera"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "583f76b19624": {
    "id": "583f76b19624",
@@ -24668,7 +24628,8 @@
     "super"
    ],
    "durum": "engelli",
-   "oncelikli": true
+   "oncelikli": true,
+   "diger_kaynaklar": []
   },
   "d17084332e7a": {
    "id": "d17084332e7a",
@@ -34160,9 +34121,96 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "3063a40beba5": {
+   "id": "3063a40beba5",
+   "kaynak": "TRT Haber",
+   "baslik": "Muğla merkezli 11 ilde uyuşturucu operasyonu: 98 gözaltı",
+   "ozet": "Muğla'nın Bodrum ilçesinde yürütülen soruşturma kapsamında 11 ilde düzenlenen uyuşturucu operasyonunda 98 şüpheli yakalandı, 900 milyon lira değerindeki mal varlığına el konuldu.",
+   "link": "https://www.trthaber.com/haber/turkiye/mugla-merkezli-11-ilde-uyusturucu-operasyonu-98-gozalti-967116.html",
+   "zaman": "2026-12-18T19:59:00+03:00",
+   "kelimeler": [
+    "11",
+    "98",
+    "gozal",
+    "ilde",
+    "merke",
+    "mugla",
+    "opera",
+    "uyust"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "652863a640e0"
+  },
+  "3833bb3bded0": {
+   "id": "3833bb3bded0",
+   "kaynak": "NTV",
+   "baslik": "On Numara sonuçları sorgulama 2026: Büyük ikramiye çıktı mı? 18 Aralık 2026 MPİ On Numara bilet sorgulama ekranı ve kazanan numaralar",
+   "ozet": "Şans oyunları tutkunlarının heyecanla beklediği On Numara çekiliş sonuçları belli oldu. Kazandıran şanslı numaralar ve ikramiye dağılımı açıklanırken, Milli Piyango İdaresi (MPİ) bilet sorgulama ekranı üzerinden hızlıca sonuçları öğrenebilirsiniz.",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-on-numara-sonuclari-sorgulama-2026-buyuk-ikramiye-cikti-mi-mpi-on-numara-bilet-sorgulama-ekrani-1756186",
+   "zaman": "2026-12-18T20:19:39+03:00",
+   "kelimeler": [
+    "18",
+    "2026",
+    "arali",
+    "bilet",
+    "buyuk",
+    "cikti",
+    "ekran",
+    "ikram",
+    "kazan",
+    "mpi",
+    "numar",
+    "on",
+    "sonuc",
+    "sorgu"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "f40f61f59466"
+  },
+  "18a316043a50": {
+   "id": "18a316043a50",
+   "kaynak": "AA",
+   "baslik": "Başak Gürkan Arslan cinayetine ilişkin davada gerekçeli karar açıklandı",
+   "ozet": "Ankara'da Başak Gürkan Arslan'ı çocuğunun gözü önünde öldüren kayınpederi Kudret Arslan'a verilen ağırlaştırılmış müebbet hapis cezası ile eşi Barış Arslan hakkındaki beraat kararının gerekçesi açıklandı.",
+   "link": "https://www.aa.com.tr/tr/gundem/basak-gurkan-arslan-cinayetine-iliskin-davada-gerekceli-karar-aciklandi/4164124",
+   "zaman": "2026-12-18T20:21:18+03:00",
+   "kelimeler": [
+    "acikl",
+    "arsla",
+    "basak",
+    "cinay",
+    "davad",
+    "gerek",
+    "gurka",
+    "ilisk",
+    "karar"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "e1842fa7da80": {
+   "id": "e1842fa7da80",
+   "kaynak": "XHABER",
+   "baslik": "Putin:",
+   "ozet": "“Rusya’da işsizlik yüzde 2,2. 15-29 yaş grubunda ise yüzde 5 civarında.”",
+   "link": "https://t.me/sahinozkan000/31336",
+   "zaman": "2026-12-18T20:22:12+03:00",
+   "tg_kanal": "sahinozkan000",
+   "tg_metin": "Putin:\n“Rusya’da işsizlik yüzde 2,2.\n15-29 yaş grubunda ise yüzde 5 civarında.”",
+   "tg_foto_url": "https://cdn4.telesco.pe/file/a7820LaTmriUPdmPp7DywNMe_DOtcuocaefjEroFs4yu6o6B2yJ0HDTmpKcNg-f0tv-PYDBXqdBqUgo2__xXl2bHRK5gkHpxk0bdDjHp02AljVultXpjsVufpSZVwY04lwuJdx7hk7_5tpbC62f5XAzSuL6r3TzcrU6cKqHsAjGAwlfilYPcMuFDrkW86a4id2Ei4p7S_9yNlgUQmQJaIpDUsUsHX_nxOChRIXupfWfW-01S13ls-o84zAVCO6XgzeYKtOfFlqdkrAO0FKQE-Xqs3nrTEPajYXExZIwIiQ1xCqARWJlVZUw0i7fKYLkvK7s2qFpunP6HNwm3tkWrYw.jpg",
+   "tg_video_url": "",
+   "kelimeler": [
+    "putin"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "18.12 20:31:19  2 yeni haber",
   "18.12 20:16:02  2 yeni haber",
   "18.12 20:02:01  5 yeni haber",
   "18.12 19:49:31  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): TRT Haber · Tunceli'de yolcu otobüsü şarampole devrildi",
@@ -34361,8 +34409,7 @@
   "16.12 20:26:48  2 yeni haber",
   "16.12 20:16:10  3 yeni haber",
   "16.12 20:01:59  2 yeni haber",
-  "16.12 19:48:30  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): Sözcü · Balıkesir'de 4 büyüklüğünde deprem",
-  "16.12 19:46:09  3 yeni haber"
+  "16.12 19:48:30  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): Sözcü · Balıkesir'de 4 büyüklüğünde deprem"
  ],
  "otomatik": false
 }
