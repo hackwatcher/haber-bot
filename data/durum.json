@@ -1,29 +1,5 @@
 {
  "haberler": {
-  "cc7121eaa9e7": {
-   "id": "cc7121eaa9e7",
-   "kaynak": "TRT Haber",
-   "baslik": "İtalya Başbakanı Meloni'den yapay zekanın gelişimine ilişkin uyarı",
-   "ozet": "İtalya Başbakanı Giorgia Meloni, yapay zeka sistemlerinin insanların sınır koyma yeteneğinden çok daha hızlı geliştiğini, G20'nin hükümetler ile yapay zeka geliştiricileri arasında ortak ve doğrulanabilir taahhütler üzerinde çalışmaya başlaması gerektiğini söyledi.",
-   "link": "https://www.trthaber.com/haber/dunya/italya-basbakani-meloniden-yapay-zekanin-gelisimine-iliskin-uyari-966693.html",
-   "zaman": "2026-12-16T01:03:00+03:00",
-   "kelimeler": [
-    "basba",
-    "den",
-    "gelis",
-    "ilisk",
-    "italy",
-    "melon",
-    "uyari",
-    "yapay",
-    "zekan"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "AA"
-   ]
-  },
   "ae06f4ff8f5c": {
    "id": "ae06f4ff8f5c",
    "kaynak": "Sözcü",
@@ -124,48 +100,6 @@
    ],
    "durum": "yeni",
    "oncelikli": false
-  },
-  "059befbe77eb": {
-   "id": "059befbe77eb",
-   "kaynak": "AA",
-   "baslik": "Almanya, dünyanın ilk nükleer füzyon santralini kurmayı hedefliyor",
-   "ozet": "Almanya Başbakanı Friedrich Merz, ülkesinin dünyanın ilk nükleer füzyon enerji santralini inşa etmeyi hedeflediğini bildirdi.",
-   "link": "https://www.aa.com.tr/tr/dunya/almanya-dunyanin-ilk-nukleer-fuzyon-santralini-kurmayi-hedefliyor/4160639",
-   "zaman": "2026-12-16T01:03:14+03:00",
-   "kelimeler": [
-    "alman",
-    "dunya",
-    "fuzyo",
-    "hedef",
-    "ilk",
-    "kurma",
-    "nukle",
-    "santr"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "86e5a3733551": {
-   "id": "86e5a3733551",
-   "kaynak": "AA",
-   "baslik": "İtalya Başbakanı Meloni'den yapay zekanın gelişimine ilişkin uyarı",
-   "ozet": "İtalya Başbakanı Meloni, yapay zekanın insanların sınır koyma yeteneğinden çok daha hızlı geliştiğini, G20'nin hükümetler ile yapay zeka geliştiricileri arasında ortak ve doğrulanabilir taahhütler üzerinde çalışmaya başlaması gerektiğini söyledi.",
-   "link": "https://www.aa.com.tr/tr/dunya/italya-basbakani-meloniden-yapay-zekanin-gelisimine-iliskin-uyari/4160643",
-   "zaman": "2026-12-16T01:05:15+03:00",
-   "kelimeler": [
-    "basba",
-    "den",
-    "gelis",
-    "ilisk",
-    "italy",
-    "melon",
-    "uyari",
-    "yapay",
-    "zekan"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "cc7121eaa9e7"
   },
   "ab83e6ebe676": {
    "id": "ab83e6ebe676",
@@ -33620,7 +33554,10 @@
     "yapti"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "78d376b1a4db": {
    "id": "78d376b1a4db",
@@ -34025,6 +33962,25 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "a8dcbb91f64b": {
+   "id": "a8dcbb91f64b",
+   "kaynak": "TRT Haber",
+   "baslik": "Bakan Fidan: Bölgesel krizler birbirini tetikliyor",
+   "ozet": "Bakan Fidan, R4 ve E4 dışişleri bakanları toplantılarında bölgesel krizlerin birbirini tetiklediğine dikkati çekti.",
+   "link": "https://www.trthaber.com/haber/gundem/bakan-fidan-bolgesel-krizler-birbirini-tetikliyor-967130.html",
+   "zaman": "2026-12-19T00:48:00+03:00",
+   "kelimeler": [
+    "bakan",
+    "birbi",
+    "bolge",
+    "fidan",
+    "krizl",
+    "tetik"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "90ae6f0f6101"
   }
  },
  "kayit": [
