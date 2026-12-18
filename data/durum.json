@@ -34946,7 +34946,10 @@
     "yavas"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "67f86ec6f395": {
    "id": "67f86ec6f395",
@@ -34968,7 +34971,10 @@
     "verec"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "ecf3cf90e580": {
    "id": "ecf3cf90e580",
@@ -35148,9 +35154,93 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "bba9395e6394": {
+   "id": "bba9395e6394",
+   "kaynak": "TRT Haber",
+   "baslik": "Hafta sonu hava nasıl olacak?",
+   "ozet": "Meteoroloji Genel Müdürlüğünün MGM tahminlerine göre, hafta sonu yurdun büyük bölümünde yağış beklenmiyor. Kıyı Ege ile Marmara'nın batısında ise sağanak etkili olacak.",
+   "link": "https://www.trthaber.com/haber/turkiye/hafta-sonu-hava-nasil-olacak-967006.html",
+   "zaman": "2026-12-18T06:05:00+03:00",
+   "kelimeler": [
+    "hafta",
+    "hava",
+    "nasil",
+    "olaca",
+    "sonu"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "678c87014406": {
+   "id": "678c87014406",
+   "kaynak": "TRT Haber",
+   "baslik": "Küba, ABD'nin olası askeri operasyonuna tüm gücüyle karşılık verecek",
+   "ozet": "Küba, ABD'nin adaya yönelik saldırı tehditlerini reddederek olası bir askeri operasyona \"tüm gücüyle karşılık vereceğini\" yineledi.",
+   "link": "https://www.trthaber.com/haber/dunya/kuba-abdnin-olasi-askeri-operasyonuna-tum-gucuyle-karsilik-verecek-967004.html",
+   "zaman": "2026-12-18T06:13:00+03:00",
+   "kelimeler": [
+    "abd",
+    "asker",
+    "gucuy",
+    "karsi",
+    "kuba",
+    "nin",
+    "olasi",
+    "opera",
+    "tum",
+    "verec"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "67f86ec6f395"
+  },
+  "9c6835bfa4bc": {
+   "id": "9c6835bfa4bc",
+   "kaynak": "TRT Haber",
+   "baslik": "ABD'de ülkeye gelenlerden daha fazla kişi ayrıldı, nüfus artışı yavaşladı",
+   "ozet": "ABD'den ayrılanların sayısı ülkeye gelenleri aşarken, ülke nüfusundaki artış hızı son bir yılda yavaşladı.",
+   "link": "https://www.trthaber.com/haber/dunya/abdde-ulkeye-gelenlerden-daha-fazla-kisi-ayrildi-nufus-artisi-yavasladi-967005.html",
+   "zaman": "2026-12-18T06:14:00+03:00",
+   "kelimeler": [
+    "abd",
+    "artis",
+    "ayril",
+    "fazla",
+    "gelen",
+    "kisi",
+    "nufus",
+    "ulkey",
+    "yavas"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "a8cdcb1440d9"
+  },
+  "4dc5b03df5c5": {
+   "id": "4dc5b03df5c5",
+   "kaynak": "TRT Haber",
+   "baslik": "Netflix, 2030 ve 2034 Dünya Kupası'nın yayın haklarını kazandı",
+   "ozet": "Netflix, 2030 ve 2034 Erkekler Dünya Kupası'nı ABD'de yayınlama hakkını kazandı.",
+   "link": "https://www.trthaber.com/haber/dunya/netflix-2030-ve-2034-dunya-kupasinin-yayin-haklarini-kazandi-967007.html",
+   "zaman": "2026-12-18T06:20:00+03:00",
+   "kelimeler": [
+    "2030",
+    "2034",
+    "dunya",
+    "hakla",
+    "kazan",
+    "kupas",
+    "netfl",
+    "nin",
+    "yayin"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
   }
  },
  "kayit": [
+  "18.12 06:31:15  2 yeni haber",
   "18.12 05:16:06  1 yeni haber",
   "18.12 04:31:23  2 yeni haber",
   "18.12 04:01:27  2 yeni haber",
@@ -35349,8 +35439,7 @@
   "16.12 07:01:27  3 yeni haber",
   "16.12 06:45:58  5 yeni haber",
   "16.12 06:31:36  2 yeni haber",
-  "16.12 06:16:44  1 yeni haber",
-  "16.12 06:16:44  Akış okunamadı: AA: HTTPSConnectionPool(host='www.aa.com.tr', port=443): Read timed out. (read timeout=20)"
+  "16.12 06:16:44  1 yeni haber"
  ],
  "otomatik": false
 }
