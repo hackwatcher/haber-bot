@@ -1,53 +1,5 @@
 {
  "haberler": {
-  "f554102a1b6f": {
-   "id": "f554102a1b6f",
-   "kaynak": "AA",
-   "baslik": "Suudi Arabistan'ın başkenti Riyad'da erken uyarı sistemi devreye girdi",
-   "ozet": "Yemen'deki İran destekli Husilerin hedefindeki Suudi Arabistan'ın başkenti Riyad'da saldırı tehdidine karşı erken uyarı sisteminin devreye alındığı bildirildi.",
-   "link": "https://www.aa.com.tr/tr/dunya/suudi-arabistanin-baskenti-riyadda-erken-uyari-sistemi-devreye-girdi/4159221",
-   "zaman": "2026-12-15T03:48:56+03:00",
-   "kelimeler": [
-    "arabi",
-    "baske",
-    "devre",
-    "erken",
-    "girdi",
-    "in",
-    "riyad",
-    "siste",
-    "suudi",
-    "uyari"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "TRT Haber"
-   ]
-  },
-  "73b4a1b2b071": {
-   "id": "73b4a1b2b071",
-   "kaynak": "TRT Haber",
-   "baslik": "Suudi Arabistan'ın başkenti Riyad'da erken uyarı sistemi devreye girdi",
-   "ozet": "Yemen'deki İran destekli Husilerin hedefindeki Suudi Arabistan'ın başkenti Riyad'da saldırı tehdidine karşı erken uyarı sisteminin devreye alındığı bildirildi.",
-   "link": "https://www.trthaber.com/haber/dunya/suudi-arabistanin-baskenti-riyadda-erken-uyari-sistemi-devreye-girdi-966556.html",
-   "zaman": "2026-12-15T03:49:00+03:00",
-   "kelimeler": [
-    "arabi",
-    "baske",
-    "devre",
-    "erken",
-    "girdi",
-    "in",
-    "riyad",
-    "siste",
-    "suudi",
-    "uyari"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "f554102a1b6f"
-  },
   "c1c2aa6f5acd": {
    "id": "c1c2aa6f5acd",
    "kaynak": "TRT Haber",
@@ -35259,9 +35211,51 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "fbc5c54d94eb": {
+   "id": "fbc5c54d94eb",
+   "kaynak": "BBC Türkçe",
+   "baslik": "Tarih öncesindeki dev eklembacaklılar ne kadar büyüktü?",
+   "ozet": "İlk dinozorun ortaya çıkmasından milyonlarca yıl önce, Dünya'ya kutup ayıları kadar büyük dev eklembacaklılar hükmediyordu. Peki bu canlılar neye benziyordu?",
+   "link": "https://www.bbc.com/turkce/articles/c3pw44jnxknvo",
+   "zaman": "2026-12-18T03:51:32+03:00",
+   "kelimeler": [
+    "buyuk",
+    "dev",
+    "eklem",
+    "onces",
+    "tarih"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "bb5444c2fdcd": {
+   "id": "bb5444c2fdcd",
+   "kaynak": "BBC Türkçe",
+   "baslik": "BM'den beş ülkeye iklim değişikliğinin yıkıcı etkilerini telafi etmek için mali destek",
+   "ozet": "İklim değişikliğine bağlı kayıp ve zararların etkilerini hafifletmek amacıyla mali destek almaya hak kazanan ilk beş ülkeye onay çıktı.",
+   "link": "https://www.bbc.com/turkce/articles/cmkgkkr0gl7xo",
+   "zaman": "2026-12-18T03:55:20+03:00",
+   "kelimeler": [
+    "bes",
+    "bm",
+    "degis",
+    "den",
+    "deste",
+    "etkil",
+    "etmek",
+    "iklim",
+    "mali",
+    "telaf",
+    "ulkey",
+    "yikic"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
   }
  },
  "kayit": [
+  "18.12 04:01:27  2 yeni haber",
   "18.12 03:46:01  2 yeni haber",
   "18.12 03:31:22  1 yeni haber",
   "18.12 03:16:11  2 yeni haber",
@@ -35460,8 +35454,7 @@
   "16.12 06:16:44  1 yeni haber",
   "16.12 06:16:44  Akış okunamadı: AA: HTTPSConnectionPool(host='www.aa.com.tr', port=443): Read timed out. (read timeout=20)",
   "16.12 06:01:28  1 yeni haber",
-  "16.12 05:46:09  1 yeni haber",
-  "16.12 05:01:47  1 yeni haber"
+  "16.12 05:46:09  1 yeni haber"
  ],
  "otomatik": false
 }
