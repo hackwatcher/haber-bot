@@ -1,70 +1,5 @@
 {
  "haberler": {
-  "c6b5dccaf12e": {
-   "id": "c6b5dccaf12e",
-   "kaynak": "Hürriyet",
-   "baslik": "Meteoroloji ve AKOM uyardı: Perşembe günü başlıyor, İstanbul'da da etkili olacak | Birçok ilde kuvvetli yağış, fırtına ve çığ tehlikesi",
-   "ozet": "Meteoroloji Genel Müdürlüğü, Adana ve Mersin için sarı kodlu uyarı verirken Doğu Akdeniz'de kuvvetli sağanak ve yükseklerde yoğun kar, Marmara ile Kıyı Ege'de fırtına ve doğunun yükseklerinde çığ tehlikesine dikkat çekti.",
-   "link": "https://www.hurriyet.com.tr/gundem/meteoroloji-ve-akom-uyardi-persembe-gunu-basliyor-istanbulda-da-etkili-olacak-bircok-ilde-kuvvetli-yagis-firtina-ve-cig-tehlikesi-43414437",
-   "zaman": "2026-12-15T07:51:03+03:00",
-   "kelimeler": [
-    "akom",
-    "basli",
-    "birco",
-    "cig",
-    "etkil",
-    "firti",
-    "gunu",
-    "ilde",
-    "istan",
-    "kuvve",
-    "meteo",
-    "olaca",
-    "perse",
-    "tehli",
-    "uyard",
-    "yagis"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "00afa33c7b35": {
-   "id": "00afa33c7b35",
-   "kaynak": "TRT Haber",
-   "baslik": "Serena Williams'a köpek saldırısı davası",
-   "ozet": "ABD'li eski tenisçi Serena Williams ve eşi Alexis Ohanian'ın Florida'daki evinde köpek saldırısına uğradığını öne süren yüzme eğitmeni, çifte ihmal gerekçesiyle dava açtı. Üç kez ısırıldığını ve yaralandığını belirten eğitmen, 50 bin doların üzerinde tazminat talep ediyor.",
-   "link": "https://www.trthaber.com/haber/dunya/serena-williamsa-kopek-saldirisi-davasi-966565.html",
-   "zaman": "2026-12-15T07:53:00+03:00",
-   "kelimeler": [
-    "davas",
-    "kopek",
-    "saldi",
-    "seren",
-    "willi"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "3ec86450c3a6": {
-   "id": "3ec86450c3a6",
-   "kaynak": "TRT Haber",
-   "baslik": "Uzmanlar uyardı: Ölümcül salgın tahmin edilenden hızlı yayılıyor",
-   "ozet": "Bilim insanları, sivrisinekler aracılığıyla bulaşan ve ölümcül olabilen dang hummasının tahmin edilenden daha hızlı yayıldığını ortaya koydu. Dünya genelinde 1990'da yaklaşık 433 bin olan yıllık vaka sayısı, 2024'te 14 milyon 700 bine yükseldi.",
-   "link": "https://www.trthaber.com/haber/dunya/uzmanlar-uyardi-olumcul-salgin-tahmin-edilenden-hizli-yayiliyor-966566.html",
-   "zaman": "2026-12-15T07:54:00+03:00",
-   "kelimeler": [
-    "edile",
-    "hizli",
-    "olumc",
-    "salgi",
-    "tahmi",
-    "uyard",
-    "uzman",
-    "yayil"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "b9341937ef35": {
    "id": "b9341937ef35",
    "kaynak": "TRT Haber",
@@ -35437,7 +35372,10 @@
     "yukse"
    ],
    "durum": "yeni",
-   "oncelikli": true
+   "oncelikli": true,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "f233f3489eed": {
    "id": "f233f3489eed",
@@ -35526,9 +35464,75 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "2700574bf624": {
+   "id": "2700574bf624",
+   "kaynak": "TRT Haber",
+   "baslik": "Japonya merkez bankası politika faizini 31 yılın en yüksek seviyesine çıkardı",
+   "ozet": "Japonya Merkez Bankası BoJ, enflasyonu kontrol altında tutmak amacıyla politika faizini 25 baz puan artırarak son 31 yılın en yüksek seviyesi olan yüzde 1,5'e çıkardı.",
+   "link": "https://www.trthaber.com/haber/dunya/japonya-merkez-bankasi-politika-faizini-31-yilin-en-yuksek-seviyesine-cikardi-967021.html",
+   "zaman": "2026-12-18T07:38:00+03:00",
+   "kelimeler": [
+    "31",
+    "banka",
+    "cikar",
+    "faizi",
+    "japon",
+    "merke",
+    "polit",
+    "seviy",
+    "yilin",
+    "yukse"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "749d0fc497d8"
+  },
+  "e0c8e06a1965": {
+   "id": "e0c8e06a1965",
+   "kaynak": "TRT Haber",
+   "baslik": "Boston Dynamics'in robotu her 20 dakikada bir insan yardımına ihtiyaç duydu",
+   "ozet": "Boston Dynamics, 16 Aralık Çarşamba günü yaptığı açıklamada, insansı robotu Atlas'ın Hyundai Motor Group Metaplant America'nın Georgia'daki tesisinde yürütülen bir haftalık kavram kanıtlama denemesinde otomotiv parçası sıralama dizilerinin yüzde 98'ini tamamladığını duyurdu.",
+   "link": "https://www.trthaber.com/haber/dunya/boston-dynamicsin-robotu-her-20-dakikada-bir-insan-yardimina-ihtiyac-duydu-967022.html",
+   "zaman": "2026-12-18T07:43:00+03:00",
+   "kelimeler": [
+    "20",
+    "bosto",
+    "dakik",
+    "duydu",
+    "dynam",
+    "her",
+    "ihtiy",
+    "in",
+    "insan",
+    "robot",
+    "yardi"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "61846c1ff82b": {
+   "id": "61846c1ff82b",
+   "kaynak": "Sözcü",
+   "baslik": "TFF yöneticisi Tahir Ediz Kıray gözaltına alındı",
+   "ozet": "",
+   "link": "https://www.sozcu.com.tr/son-dakika-tff-yoneticisi-tahir-ediz-kiray-gozaltina-alindi-p390601",
+   "zaman": "2026-12-18T08:00:36+03:00",
+   "kelimeler": [
+    "alind",
+    "ediz",
+    "gozal",
+    "kiray",
+    "tahir",
+    "tff",
+    "yonet"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "18.12 08:01:32  2 yeni haber",
   "18.12 07:46:00  4 yeni haber",
   "18.12 07:32:08  1 yeni haber",
   "18.12 07:16:14  14 yeni haber",
@@ -35727,8 +35731,7 @@
   "16.12 08:31:28  2 yeni haber",
   "16.12 08:18:50  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): Sözcü · Hatay güne depremle uyandı",
   "16.12 08:01:27  5 yeni haber",
-  "16.12 07:45:55  2 yeni haber",
-  "16.12 07:31:12  4 yeni haber"
+  "16.12 07:45:55  2 yeni haber"
  ],
  "otomatik": false
 }
