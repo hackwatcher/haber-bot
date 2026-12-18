@@ -35218,9 +35218,32 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "f4f27f7af196"
+  },
+  "67185c3adc1b": {
+   "id": "67185c3adc1b",
+   "kaynak": "AA",
+   "baslik": "Tayvanlı şirket TSMC, ABD'deki yeni fabrikasında 2 nanometre çipler üretecek",
+   "ozet": "Dünyanın en büyük çip üreticisi Tayvanlı TSMC, ABD'nin Texas eyaletinde kuracağı fabrikada ileri teknoloji 2 nanometre çipler üretmeyi planlıyor.",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/tayvanli-sirket-tsmc-abddeki-yeni-fabrikasinda-2-nanometre-cipler-uretecek/4163296",
+   "zaman": "2026-12-18T03:19:00+03:00",
+   "kelimeler": [
+    "abd",
+    "ciple",
+    "deki",
+    "fabri",
+    "nanom",
+    "sirke",
+    "tayva",
+    "tsmc",
+    "urete",
+    "yeni"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "18.12 03:31:22  1 yeni haber",
   "18.12 03:16:11  2 yeni haber",
   "18.12 03:02:20  Akış okunamadı: AA: HTTPSConnectionPool(host='www.aa.com.tr', port=443): Read timed out. (read timeout=20)",
   "18.12 02:59:11  1 yeni haber",
@@ -35419,8 +35442,7 @@
   "16.12 06:01:28  1 yeni haber",
   "16.12 05:46:09  1 yeni haber",
   "16.12 05:01:47  1 yeni haber",
-  "16.12 04:01:38  1 yeni haber",
-  "16.12 03:46:01  1 yeni haber"
+  "16.12 04:01:38  1 yeni haber"
  ],
  "otomatik": false
 }
