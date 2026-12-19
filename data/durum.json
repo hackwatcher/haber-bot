@@ -22732,7 +22732,10 @@
     "plani"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "AA"
+   ]
   },
   "f84eac9e864e": {
    "id": "f84eac9e864e",
@@ -33768,7 +33771,10 @@
     "yakal"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "Hürriyet"
+   ]
   },
   "50c3143d1ca1": {
    "id": "50c3143d1ca1",
@@ -33806,6 +33812,51 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "e769cc0093a9": {
+   "id": "e769cc0093a9",
+   "kaynak": "AA",
+   "baslik": "İngiliz Başbakan Burnham, Buckingham Sarayı'nın çekincelerine rağmen Lordlar Kamarası'nı kaldırmakta kararlı",
+   "ozet": "İngiltere Başbakanı Andy Burnham, parlamentonun üst kanadı Lordlar Kamarası'nın kaldırılması planını savunarak, siyasete duyulan güvenin yeniden kazanılmasının geleneksel tören ve gösterişten daha önemli olduğunu bildirdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/ingiliz-basbakan-burnham-buckingham-sarayinin-cekincelerine-ragmen-lordlar-kamarasini-kaldirmakta-kararli/4164333",
+   "zaman": "2026-12-19T04:12:40+03:00",
+   "kelimeler": [
+    "basba",
+    "bucki",
+    "burnh",
+    "cekin",
+    "ingil",
+    "kaldi",
+    "kamar",
+    "karar",
+    "lordl",
+    "ni",
+    "nin",
+    "ragme",
+    "saray"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "abd41a1612b0"
+  },
+  "f5eea1250f8f": {
+   "id": "f5eea1250f8f",
+   "kaynak": "Hürriyet",
+   "baslik": "\"Huzur İstanbul\" uygulamasında 1160 kişi yakalandı",
+   "ozet": "İstanbul'da düzenlenen \"Huzur İstanbul\" uygulamasında çeşitli suçlardan aranan 733 şüphelinin de aralarında bulunduğu 1160 kişi gözaltına alındı.",
+   "link": "https://www.hurriyet.com.tr/gundem/huzur-istanbul-uygulamasinda-1160-kisi-yakalandi-43419445",
+   "zaman": "2026-12-19T04:17:47+03:00",
+   "kelimeler": [
+    "1160",
+    "huzur",
+    "istan",
+    "kisi",
+    "uygul",
+    "yakal"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "d86c78b80820"
   }
  },
  "kayit": [
