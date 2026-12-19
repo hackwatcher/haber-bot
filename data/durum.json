@@ -30138,9 +30138,80 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "54f591c04cf7": {
+   "id": "54f591c04cf7",
+   "kaynak": "AA",
+   "baslik": "El Nino'nun etkisiyle atmosferdeki karbondioksit artış hızı rekor seviyeye ulaştı",
+   "ozet": "Bilim insanları, süper El Nino hava olayı ve iklim değişikliğinin etkisiyle atmosferdeki karbondioksit birikim hızının son 10 yılın ortalamasının yaklaşık iki katına çıktığını belirledi.",
+   "link": "https://www.aa.com.tr/tr/dunya/el-ninonun-etkisiyle-atmosferdeki-karbondioksit-artis-hizi-rekor-seviyeye-ulasti/4164644",
+   "zaman": "2026-12-19T16:56:46+03:00",
+   "kelimeler": [
+    "artis",
+    "atmos",
+    "el",
+    "etkis",
+    "hizi",
+    "karbo",
+    "nino",
+    "nun",
+    "rekor",
+    "seviy",
+    "ulast"
+   ],
+   "durum": "yeni",
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
+  },
+  "2e2d52e11a52": {
+   "id": "2e2d52e11a52",
+   "kaynak": "TRT Haber",
+   "baslik": "El Nino'nun etkisiyle atmosferdeki karbondioksit artış hızı rekor seviyeye ulaştı",
+   "ozet": "Bilim insanları, süper El Nino hava olayı ve iklim değişikliğinin etkisiyle atmosferdeki karbondioksit birikimi hızının son 10 yılın ortalamasının yaklaşık iki katına çıktığını belirledi.",
+   "link": "https://www.trthaber.com/haber/dunya/el-ninonun-etkisiyle-atmosferdeki-karbondioksit-artis-hizi-rekor-seviyeye-ulasti-967177.html",
+   "zaman": "2026-12-19T16:58:00+03:00",
+   "kelimeler": [
+    "artis",
+    "atmos",
+    "el",
+    "etkis",
+    "hizi",
+    "karbo",
+    "nino",
+    "nun",
+    "rekor",
+    "seviy",
+    "ulast"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "54f591c04cf7"
+  },
+  "93ebf9a74ae8": {
+   "id": "93ebf9a74ae8",
+   "kaynak": "AA",
+   "baslik": "Enerji verimliliği desteklerinde 2027 yılı üst limitleri belli oldu",
+   "ozet": "Gelecek yıl için enerji verimliliğinde uygulanacak destek bedeli üst limiti, Verimlilik Artırıcı Proje Destek Programında 34 milyon 632 bin 551 liraya, Enerji ve Karbon Azaltım Destek Programı'nda 23 milyon 88 bin 366 liraya çıktı.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/enerji-verimliligi-desteklerinde-2027-yili-ust-limitleri-belli-oldu/4164647",
+   "zaman": "2026-12-19T17:00:21+03:00",
+   "kelimeler": [
+    "2027",
+    "belli",
+    "deste",
+    "enerj",
+    "limit",
+    "ust",
+    "verim",
+    "yili"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "19.12 17:15:57  2 yeni haber",
   "19.12 17:01:48  2 yeni haber",
   "19.12 16:31:28  2 yeni haber",
   "19.12 16:16:08  3 yeni haber",
@@ -30339,8 +30410,7 @@
   "17.12 13:33:30  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): AA · Hakan Çalhanoğlu'ndan Arda Güler ve Kenan Yıldız için Ballon d'Or bekl",
   "17.12 13:31:18  7 yeni haber",
   "17.12 13:16:52  2 yeni haber",
-  "17.12 13:16:52  Akış okunamadı: AA: HTTPSConnectionPool(host='www.aa.com.tr', port=443): Read timed out. (read timeout=20)",
-  "17.12 13:13:09  7 yeni haber"
+  "17.12 13:16:52  Akış okunamadı: AA: HTTPSConnectionPool(host='www.aa.com.tr', port=443): Read timed out. (read timeout=20)"
  ],
  "otomatik": false
 }
