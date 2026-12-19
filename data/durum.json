@@ -1,29 +1,5 @@
 {
  "haberler": {
-  "73a817d73490": {
-   "id": "73a817d73490",
-   "kaynak": "TRT Haber",
-   "baslik": "Google, 1 milyar dolarlık uzlaşma kapsamında, çocuklara yapay zekasız arama seçeneği sunacak",
-   "ozet": "Google, \"13 yaşından küçük çocuklar için Gemini sohbet robotunu ve yapay zeka destekli arama özelliklerini, ebeveynlerin onayını almadan varsayılan olarak etkinleştirdiği\" yönündeki iddiaları çözüme kavuşturmak üzere 1 milyar dolar ödemeyi kabul etti.",
-   "link": "https://www.trthaber.com/haber/turkiye/google-1-milyar-dolarlik-uzlasma-kapsaminda-cocuklara-yapay-zekasiz-arama-secenegi-sunacak-966849.html",
-   "zaman": "2026-12-17T00:52:00+03:00",
-   "kelimeler": [
-    "arama",
-    "cocuk",
-    "dolar",
-    "googl",
-    "kapsa",
-    "milya",
-    "secen",
-    "sunac",
-    "uzlas",
-    "yapay",
-    "zekas"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "9ad8ec52e471"
-  },
   "7599a842846e": {
    "id": "7599a842846e",
    "kaynak": "XHABER",
@@ -18651,7 +18627,8 @@
    "oncelikli": true,
    "diger_kaynaklar": [
     "AA",
-    "Sözcü"
+    "Sözcü",
+    "Hürriyet"
    ]
   },
   "5dbeb5068401": {
@@ -28757,11 +28734,73 @@
     "murad",
     "van"
    ],
+   "durum": "paylasildi",
+   "oncelikli": true,
+   "paylasildi": "2026-12-20T01:03:05.845089+03:00",
+   "ig_id": "17873941629661449",
+   "reels_id": "18123660184997760",
+   "story_id": null,
+   "yorum_id": null,
+   "fb_id": null,
+   "fb_reels_id": "1922453105404822",
+   "slayt": 4,
+   "kanca": "MURADİYE'DE 5,7 DEPREM"
+  },
+  "437e45cd29d1": {
+   "id": "437e45cd29d1",
+   "kaynak": "TRT Haber",
+   "baslik": "İşgalci İsrailliler bir aileyi 77 gündür evine hapsetti",
+   "ozet": "Filistinlilerin topraklarını gasbeden İsraillilerin, işgal altındaki Batı Şeria'nın güneyindeki El Halil kentinde Filistinli bir ailenin evini 77 gündür aralıksız abluka altında tuttuğu ve ev sakinlerinin içeri girip çıkmak için İsrail tarafıyla koordinasyona başvurmak zorunda…",
+   "link": "https://www.trthaber.com/haber/dunya/isgalci-israilliler-bir-aileyi-77-gundur-evine-hapsetti-967202.html",
+   "zaman": "2026-12-20T00:27:00+03:00",
+   "kelimeler": [
+    "77",
+    "ailey",
+    "evine",
+    "gundu",
+    "hapse",
+    "isgal",
+    "israi"
+   ],
    "durum": "yeni",
-   "oncelikli": true
+   "oncelikli": false
+  },
+  "e54dbc35abd8": {
+   "id": "e54dbc35abd8",
+   "kaynak": "Hürriyet",
+   "baslik": "Van'da 5.7 büyüklüğünde deprem",
+   "ozet": "Son dakika haberi... AFAD, saat 00.36'da merkez üssü Van'ın Muradiye ilçesi olan 5,7 büyüklüğünde deprem meydana geldiğini bildirdi.",
+   "link": "https://www.hurriyet.com.tr/gundem/live-son-dakika-vanda-5-7-buyuklugunde-deprem-43420351",
+   "zaman": "2026-12-20T00:46:00+03:00",
+   "kelimeler": [
+    "buyuk",
+    "depre",
+    "van"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "03a92835012a"
+  },
+  "197772fc27e2": {
+   "id": "197772fc27e2",
+   "kaynak": "TRT Haber",
+   "baslik": "Van'da 5,7 büyüklüğünde deprem",
+   "ozet": "Van'ın Muradiye ilçesi merkezli 5,7 büyüklüğünde deprem oldu.",
+   "link": "https://www.trthaber.com/haber/turkiye/vanda-57-buyuklugunde-deprem-967203.html",
+   "zaman": "2026-12-20T00:49:00+03:00",
+   "kelimeler": [
+    "buyuk",
+    "depre",
+    "van"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "03a92835012a"
   }
  },
  "kayit": [
+  "20.12 01:03:05  Paylaşıldı (otomatik, 4 slaytlık karusel + Reels + Facebook_reels): NTV · Van Muradiye'de 5,7 büyüklüğünde deprem",
+  "20.12 01:01:19  1 yeni haber",
   "20.12 00:47:06  1 yeni haber",
   "20.12 00:46:00  1 yeni haber",
   "20.12 00:33:13  Paylaşıldı (otomatik, tek kart + Reels + Facebook_reels): Hürriyet · Fethiye Körfezi'nde 4 büyüklüğünde deprem",
@@ -28959,9 +28998,7 @@
   "17.12 22:16:56  Akış okunamadı: AA: HTTPSConnectionPool(host='www.aa.com.tr', port=443): Read timed out. (read timeout=20)",
   "17.12 22:01:46  6 yeni haber",
   "17.12 21:31:16  2 yeni haber",
-  "17.12 21:01:45  2 yeni haber",
-  "17.12 20:49:40  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Story + Facebook_reels): XHABER · Tanju Çolak:",
-  "17.12 20:46:26  1 yeni haber"
+  "17.12 21:01:45  2 yeni haber"
  ],
  "otomatik": false
 }
