@@ -1,50 +1,5 @@
 {
  "haberler": {
-  "a599760bb49d": {
-   "id": "a599760bb49d",
-   "kaynak": "NTV",
-   "baslik": "Şans Topu Sonuçları Sorgulama Ekranı 16 Aralık| MPİ Şans Topu Sonuçları Tıkla Hızlı Bilet Sorgula",
-   "ozet": "Şans Topu (5+1) çekiliş sonuçları açıklandı. Kazandıran şanslı numaraları görmek ve MPİ bilet sorgulama modülü üzerinden ikramiye kontrolü yapmak için tıklayın.",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-sans-topu-sonuclari-sorgulama-ekrani-2026-51-kazandiran-numaralar-ve-mpi-bilet-sorgulama-sayfasi-1755866",
-   "zaman": "2026-12-16T21:54:20+03:00",
-   "kelimeler": [
-    "16",
-    "arali",
-    "bilet",
-    "ekran",
-    "hizli",
-    "mpi",
-    "sans",
-    "sonuc",
-    "sorgu",
-    "tikla",
-    "topu"
-   ],
-   "durum": "tekrar",
-   "oncelikli": true,
-   "tekrar_of": "3031a8b35d59"
-  },
-  "de4ae45ceaa8": {
-   "id": "de4ae45ceaa8",
-   "kaynak": "AA",
-   "baslik": "İran: ABD'nin deniz ablukasına katılan ülkeler sorumlu tutulacak",
-   "ozet": "İran Dışişleri Bakanlığı Sözcüsü İsmail Bekayi, ABD'nin İran limanlarına yönelik deniz ablukasına destek veren ülkelerin doğrudan sorumlu tutulacağını ve hesap vermeleri gerektiğini söyledi.",
-   "link": "https://www.aa.com.tr/tr/dunya/iran-abdnin-deniz-ablukasina-katilan-ulkeler-sorumlu-tutulacak/4161898",
-   "zaman": "2026-12-16T21:54:22+03:00",
-   "kelimeler": [
-    "abd",
-    "abluk",
-    "deniz",
-    "iran",
-    "katil",
-    "nin",
-    "sorum",
-    "tutul",
-    "ulkel"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "e028a1a37e93": {
    "id": "e028a1a37e93",
    "kaynak": "NTV",
@@ -26849,7 +26804,8 @@
     "yaral"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "021418399464": {
    "id": "021418399464",
@@ -28940,9 +28896,54 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "88236f435ee0": {
+   "id": "88236f435ee0",
+   "kaynak": "AA",
+   "baslik": "Moskova'da restoranda çıkan yangında 9 kişi yaralandı",
+   "ozet": "Rusya'nın başkenti Moskova'da bir restoranda çıkan yangında 9 kişi yaralandı.",
+   "link": "https://www.aa.com.tr/tr/dunya/moskovada-restoranda-cikan-yanginda-9-kisi-yaralandi/4164743",
+   "zaman": "2026-12-19T20:25:16+03:00",
+   "kelimeler": [
+    "cikan",
+    "kisi",
+    "mosko",
+    "resto",
+    "yangi",
+    "yaral"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "83c4d6367ce8"
+  },
+  "62b7ef438207": {
+   "id": "62b7ef438207",
+   "kaynak": "Hürriyet",
+   "baslik": "İçişleri Bakanlığından deprem bölgesinde tamamlanan yollara ilişkin paylaşım: Vatandaşlarımızın güvenli yuvalarına erişimini sağlıyoruz",
+   "ozet": "İçişleri Bakanlığı, deprem bölgesindeki kırsal alanlarda inşa edilen kalıcı konutların bağlantı yollarının tamamlanarak vatandaşların güvenli yuvalarına erişimlerinin sağlandığını bildirdi.",
+   "link": "https://www.hurriyet.com.tr/gundem/icisleri-bakanligindan-deprem-bolgesinde-tamamlanan-yollara-iliskin-paylasim-vatandaslarimizin-guvenli-yuvalarina-erisimini-sagliyoruz-43420269",
+   "zaman": "2026-12-19T21:48:17+03:00",
+   "kelimeler": [
+    "bakan",
+    "bolge",
+    "depre",
+    "erisi",
+    "guven",
+    "icisl",
+    "ilisk",
+    "payla",
+    "sagli",
+    "tamam",
+    "vatan",
+    "yolla",
+    "yuval"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
   }
  },
  "kayit": [
+  "19.12 22:02:06  1 yeni haber",
   "19.12 21:48:31  1 yeni haber",
   "19.12 21:46:02  4 yeni haber",
   "19.12 21:31:16  2 yeni haber",
@@ -29141,8 +29142,7 @@
   "17.12 18:16:07  4 yeni haber",
   "17.12 18:01:25  5 yeni haber",
   "17.12 17:46:51  2 yeni haber",
-  "17.12 17:46:51  Akış okunamadı: AA: HTTPSConnectionPool(host='www.aa.com.tr', port=443): Read timed out. (read timeout=20)",
-  "17.12 17:31:23  9 yeni haber"
+  "17.12 17:46:51  Akış okunamadı: AA: HTTPSConnectionPool(host='www.aa.com.tr', port=443): Read timed out. (read timeout=20)"
  ],
  "otomatik": false
 }
