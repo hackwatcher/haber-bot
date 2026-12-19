@@ -1,82 +1,5 @@
 {
  "haberler": {
-  "e028a1a37e93": {
-   "id": "e028a1a37e93",
-   "kaynak": "NTV",
-   "baslik": "Kafe önünde silahlı saldırıda 2 kişi öldü",
-   "ozet": "Bakırköy'de bir kafenin önünde meydana gelen silahlı saldırıda 2 kişi hayatını kaybetti.",
-   "link": "https://www.ntv.com.tr/turkiye/kafe-onunde-silahli-saldirida-2-kisi-oldu-1755867",
-   "zaman": "2026-12-16T22:06:52+03:00",
-   "kelimeler": [
-    "kafe",
-    "kisi",
-    "onund",
-    "saldi",
-    "silah"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "a1854e2d3105": {
-   "id": "a1854e2d3105",
-   "kaynak": "TRT Haber",
-   "baslik": "EGO otobüsü ile kamyon çarpıştı: 14 yaralı",
-   "ozet": "Başkentte EGO otobüsü ile hafriyat kamyonunun çarpışması sonucu 14 kişi yaralandı.",
-   "link": "https://www.trthaber.com/haber/turkiye/ego-otobusu-ile-kamyon-carpisti-14-yarali-966838.html",
-   "zaman": "2026-12-16T22:05:00+03:00",
-   "kelimeler": [
-    "14",
-    "carpi",
-    "ego",
-    "kamyo",
-    "otobu",
-    "yaral"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "e7d2bf711edb": {
-   "id": "e7d2bf711edb",
-   "kaynak": "Hürriyet",
-   "baslik": "Bakırköy’de kafe önünde dehşet saçtı: 2 ölü",
-   "ozet": "BAKIRKÖY'de bir kafenin önünde duran Yusuf Özyıldırım (54) ve Murat Mutlu (40) silahlı saldırıya uğradı. Hastaneye kaldırılan Özyıldırım ve Mutlu yapılan tüm müdahalelere rağmen hayatını kaybetti. Polis, yaya olarak kaçan saldırganı yakalamak için çalışma başlattı.",
-   "link": "https://www.hurriyet.com.tr/gundem/bakirkoyde-kafe-onunde-dehset-sacti-2-olu-43416758",
-   "zaman": "2026-12-16T22:12:00+03:00",
-   "kelimeler": [
-    "bakir",
-    "dehse",
-    "kafe",
-    "olu",
-    "onund",
-    "sacti"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "0bf76166d700": {
-   "id": "0bf76166d700",
-   "kaynak": "TRT Haber",
-   "baslik": "Fransa, tamamen yapay zekayla üretilen eserlere yönelik kamu desteğinin önüne geçmek istiyor",
-   "ozet": "Fransa'da tamamen yapay zekayla üretilen eserlerin, kamu desteği almasının önüne geçmek isteyen Kültür Bakanlığı, bu desteği talep edenlerin 2027'den itibaren yapay zeka kullanıp kullanmadıklarını bildirmesini istedi.",
-   "link": "https://www.trthaber.com/haber/dunya/fransa-tamamen-yapay-zekayla-uretilen-eserlere-yonelik-kamu-desteginin-onune-gecmek-istiyor-966839.html",
-   "zaman": "2026-12-16T22:15:00+03:00",
-   "kelimeler": [
-    "deste",
-    "eserl",
-    "frans",
-    "gecme",
-    "istiy",
-    "kamu",
-    "onune",
-    "tamam",
-    "ureti",
-    "yapay",
-    "yonel",
-    "zekay"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "b16715926097": {
    "id": "b16715926097",
    "kaynak": "AA",
@@ -28895,7 +28818,8 @@
     "teror"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "88236f435ee0": {
    "id": "88236f435ee0",
@@ -28940,9 +28864,139 @@
    ],
    "durum": "yeni",
    "oncelikli": true
+  },
+  "bc54437d9c9e": {
+   "id": "bc54437d9c9e",
+   "kaynak": "AA",
+   "baslik": "Galatasaray, konuk ettiği Corendon Alanyaspor karşısında son dakikada 2 puan kaybetti",
+   "ozet": "Galatasaray, Trendyol Süper Lig'in 16. haftasında son dakikalarda yediği golle sahasında Corendon Alanyaspor ile 1-1 berabere kaldı.",
+   "link": "https://www.aa.com.tr/tr/spor/galatasaray-konuk-ettigi-corendon-alanyaspor-karsisinda-son-dakikada-2-puan-kaybetti/4164728",
+   "zaman": "2026-12-19T19:56:33+03:00",
+   "kelimeler": [
+    "alany",
+    "coren",
+    "dakik",
+    "ettig",
+    "galat",
+    "karsi",
+    "kaybe",
+    "konuk",
+    "puan"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "b7181c1b5e80"
+  },
+  "96f682fb7f6a": {
+   "id": "96f682fb7f6a",
+   "kaynak": "TRT Haber",
+   "baslik": "Haydut İsrail bir haftada 230'dan fazla Filistinliyi gözaltına aldı",
+   "ozet": "Haydut İsrail ordusu, işgal altındaki Batı Şeria'da yürüttüğü geniş çaplı baskınlarda bir haftada 230'dan fazla Filistinliyi gözaltına aldığını ve 1000'den fazla kişiyi sorguladığını duyurdu.",
+   "link": "https://www.trthaber.com/haber/dunya/haydut-israil-bir-haftada-230dan-fazla-filistinliyi-gozaltina-aldi-967192.html",
+   "zaman": "2026-12-19T21:37:00+03:00",
+   "kelimeler": [
+    "230",
+    "aldi",
+    "dan",
+    "fazla",
+    "filis",
+    "gozal",
+    "hafta",
+    "haydu",
+    "israi"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "2a519fe9d093"
+  },
+  "e5789552aedb": {
+   "id": "e5789552aedb",
+   "kaynak": "AA",
+   "baslik": "ABD’de Noel öncesi etkili olması beklenen büyük fırtına ulaşımı aksatabilir",
+   "ozet": "ABD’de Noel tatili öncesinde geniş bir bölgeyi etkisi altına alması beklenen büyük fırtınanın, ülke genelinde kara ve hava ulaşımında ciddi aksamalara yol açabileceği bildirildi.",
+   "link": "https://www.aa.com.tr/tr/dunya/abd-de-noel-oncesi-etkili-olmasi-beklenen-buyuk-firtina-ulasimi-aksatabilir/4164779",
+   "zaman": "2026-12-19T21:59:03+03:00",
+   "kelimeler": [
+    "abd",
+    "aksat",
+    "bekle",
+    "buyuk",
+    "etkil",
+    "firti",
+    "noel",
+    "olmas",
+    "onces",
+    "ulasi"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "891a274983c7": {
+   "id": "891a274983c7",
+   "kaynak": "TRT Haber",
+   "baslik": "Galatasaray son dakikada 2 puan kaybetti",
+   "ozet": "Galatasaray, Süper Lig'in 16. haftasında son dakikalarda yediği golle sahasında Corendon Alanyaspor ile 11 berabere kaldı.",
+   "link": "https://www.trthaber.com/haber/spor/galatasaray-son-dakikada-2-puan-kaybetti-967193.html",
+   "zaman": "2026-12-19T22:00:00+03:00",
+   "kelimeler": [
+    "dakik",
+    "galat",
+    "kaybe",
+    "puan"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
+  },
+  "7a819f690660": {
+   "id": "7a819f690660",
+   "kaynak": "AA",
+   "baslik": "NATO yetkilisi, üye ülkelerdeki şirketlerin savaş ihtimaline hazırlıklı olması gerektiğini belirtti",
+   "ozet": "NATO'nun inovasyon, hibrit tehditler ve siber güvenlikten sorumlu üst düzey yetkilisi James Appathurai, ittifak üyesi ülkelerdeki şirketlerin olası bir savaşa karşı hazırlıklı olması gerektiğini söyledi.",
+   "link": "https://www.aa.com.tr/tr/dunya/nato-yetkilisi-uye-ulkelerdeki-sirketlerin-savas-ihtimaline-hazirlikli-olmasi-gerektigini-belirtti/4164782",
+   "zaman": "2026-12-19T22:02:50+03:00",
+   "kelimeler": [
+    "belir",
+    "gerek",
+    "hazir",
+    "ihtim",
+    "nato",
+    "olmas",
+    "savas",
+    "sirke",
+    "ulkel",
+    "uye",
+    "yetki"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "97ad887fb4f6": {
+   "id": "97ad887fb4f6",
+   "kaynak": "AA",
+   "baslik": "A Milli Kadın Basketbol Takımı'nın ilk kaptanı Feriha Çamlıbel Altınoğlu vefat etti",
+   "ozet": "Türkiye Basketbol Federasyonu (TBF), A Milli Kadın Basketbol Takımı'nın ilk kaptanı Feriha Çamlıbel Altınoğlu'nun vefat ettiğini duyurdu.",
+   "link": "https://www.aa.com.tr/tr/spor/a-milli-kadin-basketbol-takiminin-ilk-kaptani-feriha-camlibel-altinoglu-vefat-etti/4164785",
+   "zaman": "2026-12-19T22:03:04+03:00",
+   "kelimeler": [
+    "altin",
+    "baske",
+    "camli",
+    "etti",
+    "ferih",
+    "ilk",
+    "kadin",
+    "kapta",
+    "milli",
+    "nin",
+    "takim",
+    "vefat"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
   }
  },
  "kayit": [
+  "19.12 22:16:08  4 yeni haber",
   "19.12 22:02:06  1 yeni haber",
   "19.12 21:48:31  1 yeni haber",
   "19.12 21:46:02  4 yeni haber",
@@ -29141,8 +29195,7 @@
   "17.12 18:31:21  1 yeni haber",
   "17.12 18:16:07  4 yeni haber",
   "17.12 18:01:25  5 yeni haber",
-  "17.12 17:46:51  2 yeni haber",
-  "17.12 17:46:51  Akış okunamadı: AA: HTTPSConnectionPool(host='www.aa.com.tr', port=443): Read timed out. (read timeout=20)"
+  "17.12 17:46:51  2 yeni haber"
  ],
  "otomatik": false
 }
