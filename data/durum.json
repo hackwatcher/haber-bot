@@ -1,48 +1,5 @@
 {
  "haberler": {
-  "2df71f1d3883": {
-   "id": "2df71f1d3883",
-   "kaynak": "AA",
-   "baslik": "Vincenzo Italiano'dan taraftarlara çağrı: Siz bizim için çok önemlisiniz",
-   "ozet": "Beşiktaş Teknik Direktörü Vincenzo Italiano, Çaykur Rizespor karşılaşmasında taraftarların desteğini beklediğini belirtti.",
-   "link": "https://www.aa.com.tr/tr/spor/vincenzo-italianodan-taraftarlara-cagri-siz-bizim-icin-cok-onemlisiniz/4162041",
-   "zaman": "2026-12-17T00:35:03+03:00",
-   "kelimeler": [
-    "bizim",
-    "cagri",
-    "dan",
-    "itali",
-    "oneml",
-    "siz",
-    "taraf",
-    "vince"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "c26e5489db38": {
-   "id": "c26e5489db38",
-   "kaynak": "TRT Haber",
-   "baslik": "Katil İsrail ordusu Cenin Mülteci Kampı arazilerinin 93 dönümüne el koydu",
-   "ozet": "Katil İsrail ordusu, işgal altındaki Batı Şeria'nın kuzeyinde yer alan Cenin kenti ve mülteci kampı arazilerinden 93 dönümlük alana \"askeri amaçlar\" gerekçesiyle el konulduğunu bildiren bir emir yayımladı.",
-   "link": "https://www.trthaber.com/haber/dunya/katil-israil-ordusu-cenin-multeci-kampi-arazilerinin-93-donumune-el-koydu-966847.html",
-   "zaman": "2026-12-17T00:45:00+03:00",
-   "kelimeler": [
-    "93",
-    "arazi",
-    "cenin",
-    "donum",
-    "el",
-    "israi",
-    "kampi",
-    "katil",
-    "koydu",
-    "multe",
-    "ordus"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "8898a3a7382d": {
    "id": "8898a3a7382d",
    "kaynak": "TRT Haber",
@@ -28393,7 +28350,10 @@
     "sorum"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "Hürriyet"
+   ]
   },
   "3b078bc5f0c5": {
    "id": "3b078bc5f0c5",
@@ -28771,9 +28731,49 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "20c722a45c30": {
+   "id": "20c722a45c30",
+   "kaynak": "TRT Haber",
+   "baslik": "Anthropic'ten yapay zeka geliştirilmesine güvenlik freni",
+   "ozet": "ABD'li yapay zeka şirketi Anthropic'in kurucu ortaklarından Sam McCandlish, Claude yapay zeka modelinin, büyük dil modellerinin LLM ön eğitimine yönelik araştırmalarda kullanılmasını kısıtlayacaklarını bildirdi.",
+   "link": "https://www.trthaber.com/haber/dunya/anthropicten-yapay-zeka-gelistirilmesine-guvenlik-freni-967201.html",
+   "zaman": "2026-12-20T00:22:00+03:00",
+   "kelimeler": [
+    "anthr",
+    "freni",
+    "gelis",
+    "guven",
+    "ten",
+    "yapay",
+    "zeka"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "06a2486c6292": {
+   "id": "06a2486c6292",
+   "kaynak": "Hürriyet",
+   "baslik": "ABD istihbaratı: Sırbistan'daki patlamadan Rusya sorumlu",
+   "ozet": "ABD istihbarat kurumlarının, Sırbistan'ın başkenti Belgrad yakınlarındaki Baric'te faaliyet gösteren mühimmat fabrikasında meydana gelen ve 16 kişinin ölümüne yol açan patlamadan Rus istihbaratının sorumlu olduğunu değerlendirdiği öne sürüldü.",
+   "link": "https://www.hurriyet.com.tr/gundem/abd-istihbarati-sirbistandaki-patlamadan-rusya-sorumlu-43420348",
+   "zaman": "2026-12-20T00:34:00+03:00",
+   "kelimeler": [
+    "abd",
+    "daki",
+    "istih",
+    "patla",
+    "rusya",
+    "sirbi",
+    "sorum"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "1d7e97f0f42f"
   }
  },
  "kayit": [
+  "20.12 00:46:00  1 yeni haber",
   "20.12 00:33:13  Paylaşıldı (otomatik, tek kart + Reels + Facebook_reels): Hürriyet · Fethiye Körfezi'nde 4 büyüklüğünde deprem",
   "20.12 00:31:42  2 yeni haber",
   "20.12 00:16:13  1 yeni haber",
@@ -28972,8 +28972,7 @@
   "17.12 21:01:45  2 yeni haber",
   "17.12 20:49:40  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Story + Facebook_reels): XHABER · Tanju Çolak:",
   "17.12 20:46:26  1 yeni haber",
-  "17.12 20:31:31  5 yeni haber",
-  "17.12 20:16:12  6 yeni haber"
+  "17.12 20:31:31  5 yeni haber"
  ],
  "otomatik": false
 }
