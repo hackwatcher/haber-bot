@@ -1,29 +1,5 @@
 {
  "haberler": {
-  "9170824eaf79": {
-   "id": "9170824eaf79",
-   "kaynak": "BBC Türkçe",
-   "baslik": "Suriye'nin güneyindeki İsrail saldırısında üç BM barış gücü askeri öldürüldü",
-   "ozet": "Birleşmiş Milletler (BM) Genel Sekreteri Antonio Guterres, Suriye'nin güneyindeki Golan Tepeleri'nde görev yapan Nepal vatandaşı BM barış gücü askerlerinin, bulundukları mevziye İsrail topçusunun ateş açması sonucu hayatını kaybettiğini açıkladı.",
-   "link": "https://www.bbc.com/turkce/articles/ck62py2en2plo",
-   "zaman": "2026-12-16T22:33:10+03:00",
-   "kelimeler": [
-    "asker",
-    "baris",
-    "bm",
-    "gucu",
-    "guney",
-    "israi",
-    "nin",
-    "oldur",
-    "saldi",
-    "suriy",
-    "uc"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "bf3fc727f326"
-  },
   "6791a336ba8a": {
    "id": "6791a336ba8a",
    "kaynak": "AA",
@@ -18979,7 +18955,10 @@
    "fb_id": null,
    "fb_reels_id": "1203714355665060",
    "slayt": 6,
-   "kanca": "145 ŞÜPHELİ TUTUKLANDI"
+   "kanca": "145 ŞÜPHELİ TUTUKLANDI",
+   "diger_kaynaklar": [
+    "Hürriyet"
+   ]
   },
   "fbc551afc97c": {
    "id": "fbc551afc97c",
@@ -28994,9 +28973,89 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "1d7e97f0f42f": {
+   "id": "1d7e97f0f42f",
+   "kaynak": "TRT Haber",
+   "baslik": "ABD istihbaratı: Sırbistan'daki patlamadan Rusya sorumlu",
+   "ozet": "ABD istihbarat kurumlarının, Sırbistan'ın başkenti Belgrad yakınlarındaki Baric'te faaliyet gösteren mühimmat fabrikasında meydana gelen ve 16 kişinin ölümüne yol açan patlamadan Rus istihbaratının sorumlu olduğunu değerlendirdiği öne sürüldü.",
+   "link": "https://www.trthaber.com/haber/dunya/abd-istihbarati-sirbistandaki-patlamadan-rusya-sorumlu-967196.html",
+   "zaman": "2026-12-19T22:21:00+03:00",
+   "kelimeler": [
+    "abd",
+    "daki",
+    "istih",
+    "patla",
+    "rusya",
+    "sirbi",
+    "sorum"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "3b078bc5f0c5": {
+   "id": "3b078bc5f0c5",
+   "kaynak": "TRT Haber",
+   "baslik": "Tarım işçilerini taşıyan minibüs devrildi: 1 ölü",
+   "ozet": "Şanlıurfa'nın Karaköprü ilçesinde tarım işçilerini taşıyan minibüsün devrilmesi sonucu 1 kişi hayatını kaybetti, 7 kişi yaralandı.",
+   "link": "https://www.trthaber.com/haber/turkiye/tarim-iscilerini-tasiyan-minibus-devrildi-1-olu-967195.html",
+   "zaman": "2026-12-19T22:24:00+03:00",
+   "kelimeler": [
+    "devri",
+    "iscil",
+    "minib",
+    "olu",
+    "tarim",
+    "tasiy"
+   ],
+   "durum": "yeni",
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "Hürriyet"
+   ]
+  },
+  "ab32e29840b5": {
+   "id": "ab32e29840b5",
+   "kaynak": "Hürriyet",
+   "baslik": "Yasa dışı bahis operasyonunda 50 tutuklama",
+   "ozet": "BATMAN merkezli 12 ilde yasa dışı bahis suçuna yönelik düzenlenen eş zamanlı operasyonda gözaltına alınan 67 şüpheliden 50’si tutuklandı.",
+   "link": "https://www.hurriyet.com.tr/gundem/yasa-disi-bahis-operasyonunda-50-tutuklama-43420298",
+   "zaman": "2026-12-19T22:36:57+03:00",
+   "kelimeler": [
+    "50",
+    "bahis",
+    "disi",
+    "opera",
+    "tutuk",
+    "yasa"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "2f23ae163059"
+  },
+  "304ba4b45544": {
+   "id": "304ba4b45544",
+   "kaynak": "Hürriyet",
+   "baslik": "Tarım işçilerini taşıyan minibüs devrildi: 1 kişi öldü, 7 kişi yaralandı",
+   "ozet": "Şanlıurfa'nın Karaköprü ilçesinde tarım işçilerini taşıyan minibüsün devrilmesi sonucu 1 kişi hayatını kaybetti, 7 kişi yaralandı.",
+   "link": "https://www.hurriyet.com.tr/gundem/tarim-iscilerini-tasiyan-minibus-devrildi-1-kisi-oldu-7-kisi-yaralandi-43420299",
+   "zaman": "2026-12-19T22:39:14+03:00",
+   "kelimeler": [
+    "devri",
+    "iscil",
+    "kisi",
+    "minib",
+    "tarim",
+    "tasiy",
+    "yaral"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "3b078bc5f0c5"
   }
  },
  "kayit": [
+  "19.12 22:46:11  2 yeni haber",
   "19.12 22:31:49  3 yeni haber",
   "19.12 22:16:08  4 yeni haber",
   "19.12 22:02:06  1 yeni haber",
@@ -29195,8 +29254,7 @@
   "17.12 19:01:27  4 yeni haber",
   "17.12 18:46:10  4 yeni haber",
   "17.12 18:31:21  1 yeni haber",
-  "17.12 18:16:07  4 yeni haber",
-  "17.12 18:01:25  5 yeni haber"
+  "17.12 18:16:07  4 yeni haber"
  ],
  "otomatik": false
 }
