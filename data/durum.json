@@ -1,88 +1,5 @@
 {
  "haberler": {
-  "f36aed133f06": {
-   "id": "f36aed133f06",
-   "kaynak": "AA",
-   "baslik": "AB'nin \"Made in EU\" düzenlemesine ilişkin Konsey görüşmesi yarına alındı",
-   "ozet": "Avrupa Birliği'nin (AB) yerli üretimi teşvik etmek amacıyla hazırladığı \"Made in EU (AB'de üretilmiştir)\" kriterlerini içeren Sanayi Hızlandırma Yasası'na ilişkin üye ülkelerin yapacağı görüşme yarına alındı.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/abnin-made-in-eu-duzenlemesine-iliskin-konsey-gorusmesi-yarina-alindi/4161373",
-   "zaman": "2026-12-16T16:36:22+03:00",
-   "kelimeler": [
-    "ab",
-    "alind",
-    "duzen",
-    "eu",
-    "gorus",
-    "ilisk",
-    "in",
-    "konse",
-    "made",
-    "nin",
-    "yarin"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "a090cf78c52b": {
-   "id": "a090cf78c52b",
-   "kaynak": "AA",
-   "baslik": "Rusya ile Ukrayna arasında yeni esir takası yapıldı",
-   "ozet": "Rusya Savunma Bakanlığı, Ukrayna ile yeniden yapılan esir takası kapsamında 502 Rus ve 502 Ukraynalı askerin serbest bırakıldığını bildirdi.",
-   "link": "https://www.aa.com.tr/tr/dunya/rusya-ile-ukrayna-arasinda-yeni-esir-takasi-yapildi/4161385",
-   "zaman": "2026-12-16T16:43:27+03:00",
-   "kelimeler": [
-    "arasi",
-    "esir",
-    "rusya",
-    "takas",
-    "ukray",
-    "yapil",
-    "yeni"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "2c11faeca68d"
-  },
-  "bd73f4046a91": {
-   "id": "bd73f4046a91",
-   "kaynak": "TRT Haber",
-   "baslik": "Şanlıurfa'da göçmen kaçakçılığı operasyonu: 37 şüpheli yakalandı",
-   "ozet": "Şanlıurfa'da göçmen kaçakçılığı ve insan ticaretine yönelik düzenlenen operasyonda banka hesaplarında 2 milyar 640 milyon lira para hareketliliği bulunan 37 şüpheli yakalandı.",
-   "link": "https://www.trthaber.com/haber/turkiye/sanliurfada-gocmen-kacakciligi-operasyonu-37-supheli-yakalandi-966808.html",
-   "zaman": "2026-12-16T16:34:00+03:00",
-   "kelimeler": [
-    "37",
-    "gocme",
-    "kacak",
-    "opera",
-    "sanli",
-    "suphe",
-    "yakal"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "f18a45e0a449": {
-   "id": "f18a45e0a449",
-   "kaynak": "TRT Haber",
-   "baslik": "Bakan Göktaş: 15 binden fazla kadın girişimcimizi eticaretle buluşturduk",
-   "ozet": "Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş, kadınların üretimde gösterdikleri başarıyı satışa ve kazanca dönüştürmeleri için yeni ticaret kanalları oluşturduklarını belirterek, \"Özel sektörle geliştirdiğimiz iş birlikleriyle 15 binden fazla kadın girişimcimizi…",
-   "link": "https://www.trthaber.com/haber/ekonomi/bakan-goktas-15-binden-fazla-kadin-girisimcimizi-e-ticaretle-bulusturduk-966809.html",
-   "zaman": "2026-12-16T16:42:00+03:00",
-   "kelimeler": [
-    "15",
-    "bakan",
-    "binde",
-    "bulus",
-    "etica",
-    "fazla",
-    "giris",
-    "gokta",
-    "kadin"
-   ],
-   "durum": "yeni",
-   "oncelikli": true
-  },
   "00cdb96839e8": {
    "id": "00cdb96839e8",
    "kaynak": "Hürriyet",
@@ -284,26 +201,6 @@
    ],
    "durum": "yeni",
    "oncelikli": false
-  },
-  "026cfecac30a": {
-   "id": "026cfecac30a",
-   "kaynak": "TRT Haber",
-   "baslik": "Rusya ile Ukrayna arasında yeni esir takası yapıldı",
-   "ozet": "Rusya Savunma Bakanlığı, Ukrayna ile yeniden yapılan esir takası kapsamında 502 Rus ve 502 Ukraynalı askerin serbest bırakıldığını bildirdi.",
-   "link": "https://www.trthaber.com/haber/dunya/rusya-ile-ukrayna-arasinda-yeni-esir-takasi-yapildi-966806.html",
-   "zaman": "2026-12-16T16:34:00+03:00",
-   "kelimeler": [
-    "arasi",
-    "esir",
-    "rusya",
-    "takas",
-    "ukray",
-    "yapil",
-    "yeni"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "2c11faeca68d"
   },
   "62328735ef26": {
    "id": "62328735ef26",
@@ -28546,7 +28443,10 @@
     "yukse"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "93cc0ee9049d": {
    "id": "93cc0ee9049d",
@@ -29871,7 +29771,10 @@
     "yapac"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "AA"
+   ]
   },
   "17d6c4faa1c6": {
    "id": "17d6c4faa1c6",
@@ -30357,6 +30260,50 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "18965043fafe": {
+   "id": "18965043fafe",
+   "kaynak": "TRT Haber",
+   "baslik": "Türkiye'den savaşlardan etkilenen ülkelere yükseköğretim desteği",
+   "ozet": "Türkiye, savaş ve insani krizler nedeniyle eğitimleri yarım kalan öğrencilere, bilimsel çalışmaları kesintiye uğrayan akademisyenlere ve eğitim altyapıları zarar gören üniversitelere destek sağlıyor.",
+   "link": "https://www.trthaber.com/haber/egitim/turkiyeden-savaslardan-etkilenen-ulkelere-yuksekogretim-destegi-967175.html",
+   "zaman": "2026-12-19T16:15:00+03:00",
+   "kelimeler": [
+    "den",
+    "deste",
+    "etkil",
+    "savas",
+    "turki",
+    "ulkel",
+    "yukse"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "2a6bbe3e8996"
+  },
+  "75c6c142d887": {
+   "id": "75c6c142d887",
+   "kaynak": "AA",
+   "baslik": "Sağlık Bakanı Memişoğlu: Türkiye'nin teknolojisini de bilimini de dünyanın lider ülkesi yapacağız",
+   "ozet": "Sağlık Bakanı Kemal Memişoğlu, \"Bizler Türkiye'nin sağlık hizmetlerini nasıl dünyanın en iyi sağlık hizmeti yaptıysak teknolojisini de bilimini de dünyanın lider ülkesi, lider insanları olarak yapacağız. Buna inancım sonsuz.\" dedi.",
+   "link": "https://www.aa.com.tr/tr/gundem/saglik-bakani-memisoglu-turkiyenin-teknolojisini-de-bilimini-de-dunyanin-lider-ulkesi-yapacagiz/4164627",
+   "zaman": "2026-12-19T16:26:23+03:00",
+   "kelimeler": [
+    "bakan",
+    "bilim",
+    "dunya",
+    "lider",
+    "memis",
+    "nin",
+    "sagli",
+    "tekno",
+    "turki",
+    "ulkes",
+    "yapac"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "d21b27ce85d2"
   }
  },
  "kayit": [
