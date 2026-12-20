@@ -1,52 +1,5 @@
 {
  "haberler": {
-  "409b66cb8e28": {
-   "id": "409b66cb8e28",
-   "kaynak": "Hürriyet",
-   "baslik": "Bakan Fidan, Bosna Hersek İslam Birliği Başkanı Grabus’u kabul etti",
-   "ozet": "Dışişleri Bakanı Hakan Fidan, Bosna Hersek İslam Birliği Başkanı Nedžad Grabus’u Ankara’da kabul etti.",
-   "link": "https://www.hurriyet.com.tr/gundem/bakan-fidan-bosna-hersek-islam-birligi-baskani-grabusu-kabul-etti-43417902",
-   "zaman": "2026-12-17T18:28:22+03:00",
-   "kelimeler": [
-    "bakan",
-    "baska",
-    "birli",
-    "bosna",
-    "etti",
-    "fidan",
-    "grabu",
-    "herse",
-    "islam",
-    "kabul"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "AA"
-   ]
-  },
-  "854e42a7f521": {
-   "id": "854e42a7f521",
-   "kaynak": "Hürriyet",
-   "baslik": "Aydın merkezli 5 ilde yasa dışı bahis operasyonunda 14 tutuklama",
-   "ozet": "Aydın merkezli 5 ilde yasa dışı bahis suçuna yönelik düzenlenen operasyonda gözaltına alınan 17 şüpheliden 14’ü tutuklandı.",
-   "link": "https://www.hurriyet.com.tr/gundem/aydin-merkezli-5-ilde-yasa-disi-bahis-operasyonunda-14-tutuklama-43417904",
-   "zaman": "2026-12-17T18:30:27+03:00",
-   "kelimeler": [
-    "14",
-    "aydin",
-    "bahis",
-    "disi",
-    "ilde",
-    "merke",
-    "opera",
-    "tutuk",
-    "yasa"
-   ],
-   "durum": "tekrar",
-   "oncelikli": true,
-   "tekrar_of": "2e184301e4eb"
-  },
   "e944ec3dc522": {
    "id": "e944ec3dc522",
    "kaynak": "AA",
@@ -148,25 +101,6 @@
     "savci",
     "sivas",
     "ta"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "058cae809fdc": {
-   "id": "058cae809fdc",
-   "kaynak": "TRT Haber",
-   "baslik": "Dünya Türk Dili Ailesi Günü programı düzenlendi",
-   "ozet": "Türkiye Maarif Vakfı, 15 Aralık Dünya Türk Dili Ailesi Günü vesilesiyle Türkçenin tarihi, kültürel ve edebi birikiminin ele alındığı bir program düzenledi. Şair ve yazar Beşir Ayvazoğlu ile Prof. Dr.",
-   "link": "https://www.trthaber.com/haber/kultur-sanat/dunya-turk-dili-ailesi-gunu-programi-duzenlendi-966980.html",
-   "zaman": "2026-12-17T18:29:00+03:00",
-   "kelimeler": [
-    "ailes",
-    "dili",
-    "dunya",
-    "duzen",
-    "gunu",
-    "progr",
-    "turk"
    ],
    "durum": "yeni",
    "oncelikli": false
@@ -24269,9 +24203,34 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "54ca81b34d21": {
+   "id": "54ca81b34d21",
+   "kaynak": "AA",
+   "baslik": "İsrail'de psikolojik tedavi görenlerin sayısı Gazze saldırılarını da kapsayan dönemde yüzde 85,5 arttı",
+   "ozet": "Depresyon ve kaygı bozukluğu tedavisi için reçete yazılan çocuk ve ergenlerin sayısı 2025'te yüzde 68 artışla 23 bin 995'e ulaştı.",
+   "link": "https://www.aa.com.tr/tr/dunya/israilde-psikolojik-tedavi-gorenlerin-sayisi-gazze-saldirilarini-da-kapsayan-donemde-yuzde-85-5-artti/4165274",
+   "zaman": "2026-12-20T18:26:20+03:00",
+   "kelimeler": [
+    "85",
+    "artti",
+    "donem",
+    "gazze",
+    "goren",
+    "israi",
+    "kapsa",
+    "psiko",
+    "saldi",
+    "sayis",
+    "tedav",
+    "yuzde"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "20.12 18:31:16  1 yeni haber",
   "20.12 18:27:23  1 yeni haber",
   "20.12 18:01:34  2 yeni haber",
   "20.12 17:46:14  2 yeni haber",
@@ -24470,8 +24429,7 @@
   "18.12 14:32:15  Akış okunamadı: AA: HTTPSConnectionPool(host='www.aa.com.tr', port=443): Read timed out. (read timeout=20)",
   "18.12 14:16:08  4 yeni haber",
   "18.12 14:01:36  3 yeni haber",
-  "18.12 13:46:07  3 yeni haber",
-  "18.12 13:34:07  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): AA · BoJ'un Fed'in izinde temkinli adımlar atması bekleniyor"
+  "18.12 13:46:07  3 yeni haber"
  ],
  "otomatik": false
 }
