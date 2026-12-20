@@ -27985,7 +27985,10 @@
     "yolcu"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "NTV"
+   ]
   },
   "6ad7472aaf88": {
    "id": "6ad7472aaf88",
@@ -28630,6 +28633,25 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "060119f52b03"
+  },
+  "0781bbe21c64": {
+   "id": "0781bbe21c64",
+   "kaynak": "NTV",
+   "baslik": "Erzurum'da kutup soğuğu. Uçağın kapısı dondu",
+   "ozet": "Sabiha Gökçen Havalimanından Erzurum’a giden yolcu uçağının kapısı dondu. Görevliler ısıtarak kapıyı açtı, bir süre uçakta beklemek zorunda kalan yolcular indirildi.",
+   "link": "https://www.ntv.com.tr/turkiye/erzurumda-kutup-sogugu-ucagin-kapisi-dondu-1756349",
+   "zaman": "2026-12-20T03:49:36+03:00",
+   "kelimeler": [
+    "dondu",
+    "erzur",
+    "kapis",
+    "kutup",
+    "sogug",
+    "ucagi"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "1bbeba382c9f"
   }
  },
  "kayit": [
