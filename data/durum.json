@@ -1,91 +1,5 @@
 {
  "haberler": {
-  "f1762b84d522": {
-   "id": "f1762b84d522",
-   "kaynak": "TRT Haber",
-   "baslik": "Adana'da bir apartmanın istinat duvarı çöktü",
-   "ozet": "Adana'nın merkez Sarıçam ilçesinde istinat duvarının çökmesi sonucu park halindeki 2 otomobil ile 2 ev ve 1 iş yerinde hasar oluştu.",
-   "link": "https://www.trthaber.com/haber/turkiye/adanada-bir-apartmanin-istinat-duvari-coktu-966975.html",
-   "zaman": "2026-12-17T17:17:00+03:00",
-   "kelimeler": [
-    "adana",
-    "apart",
-    "coktu",
-    "duvar",
-    "istin"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "c4ad3b8aed58": {
-   "id": "c4ad3b8aed58",
-   "kaynak": "AA",
-   "baslik": "İstanbul'da en pahalı mezar yeri 428 bin 97 lira olarak belirlendi",
-   "ozet": "İstanbul Büyükşehir Belediyesi (İBB) Meclisinde, kentteki boş mezar yeri ücretlerinin bulunduğu gruba göre 13 bin 713 lira ile 428 bin 97 lira arasında olması kararlaştırıldı.",
-   "link": "https://www.aa.com.tr/tr/gundem/istanbulda-en-pahali-mezar-yeri-428-bin-97-lira-olarak-belirlendi/4162899",
-   "zaman": "2026-12-17T17:20:28+03:00",
-   "kelimeler": [
-    "428",
-    "97",
-    "belir",
-    "bin",
-    "istan",
-    "lira",
-    "mezar",
-    "pahal",
-    "yeri"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "NTV"
-   ]
-  },
-  "d769ceac1545": {
-   "id": "d769ceac1545",
-   "kaynak": "AA",
-   "baslik": "İsrail'de Filistinli annelerin öldürülmesini savunan eski bakan, Savunma Bakanlığı Genel Müdürü olarak atandı",
-   "ozet": "İsrail Savunma Bakanı Avigdor Liberman, aşırılıkçı fikirleriyle tanınan ve Filistinli annelerin öldürülmesini savunan eski bakan Ayelet Shaked'i Savunma Bakanlığı Genel Müdürü olarak atadı.",
-   "link": "https://www.aa.com.tr/tr/dunya/israilde-filistinli-annelerin-oldurulmesini-savunan-eski-bakan-savunma-bakanligi-genel-muduru-olarak-atandi/4162911",
-   "zaman": "2026-12-17T17:28:55+03:00",
-   "kelimeler": [
-    "annel",
-    "atand",
-    "bakan",
-    "eski",
-    "filis",
-    "genel",
-    "israi",
-    "mudur",
-    "oldur",
-    "savun"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "2cdbd667b3ce": {
-   "id": "2cdbd667b3ce",
-   "kaynak": "Hürriyet",
-   "baslik": "Kırmızı bültenle aranan Kerem Akarsu İtalya'dan Türkiye'ye getiriliyor",
-   "ozet": "Kırmızı bültenle aranan Kerem Akarsu, İtalya'dan Türkiye'ye getiriliyor. Organize suç örgütü üyesi Akarsu hakkında 6 ayrı yakalama emri bulunuyor. Kerem Akarsu'nun suç örgütü elebaşı Barış Boyun'un yakın koruması olduğu öğrenildi.",
-   "link": "https://www.hurriyet.com.tr/gundem/kirmizi-bultenle-aranan-kerem-akarsu-italyadan-turkiyeye-getiriliyor-43417824",
-   "zaman": "2026-12-17T17:21:00+03:00",
-   "kelimeler": [
-    "akars",
-    "arana",
-    "bulte",
-    "dan",
-    "getir",
-    "italy",
-    "kerem",
-    "kirmi",
-    "turki",
-    "ye"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": []
-  },
   "45ff49727473": {
    "id": "45ff49727473",
    "kaynak": "Sözcü",
@@ -1674,29 +1588,6 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "4de2e6ea5d2d"
-  },
-  "45e48128c372": {
-   "id": "45e48128c372",
-   "kaynak": "Hürriyet",
-   "baslik": "Kırmızı bültenle aranan Kerem Akarsu İtalya'dan Türkiye'ye getirildi",
-   "ozet": "Kırmızı bültenle aranan Kerem Akarsu, İtalya'dan Türkiye'ye getirildi. Organize suç örgütü üyesi Akarsu hakkında 6 ayrı yakalama emri bulunuyordu. Kerem Akarsu'nun suç örgütü elebaşı Barış Boyun'un yakın koruması olduğu öğrenildi.",
-   "link": "https://www.hurriyet.com.tr/gundem/kirmizi-bultenle-aranan-kerem-akarsu-italyadan-turkiyeye-getirildi-43417824",
-   "zaman": "2026-12-17T17:21:00+03:00",
-   "kelimeler": [
-    "akars",
-    "arana",
-    "bulte",
-    "dan",
-    "getir",
-    "italy",
-    "kerem",
-    "kirmi",
-    "turki",
-    "ye"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "2cdbd667b3ce"
   },
   "9b8cfb0b15cc": {
    "id": "9b8cfb0b15cc",
@@ -24528,9 +24419,52 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "a42d9fda730b": {
+   "id": "a42d9fda730b",
+   "kaynak": "TRT Haber",
+   "baslik": "Van'da 5,7'lik depremin ardından 234 artçı sarsıntı oldu",
+   "ozet": "Van'ın Muradiye ilçesinde 5,7 büyüklüğünde meydana gelen depremin ardından yaralanan 5 kişiden 2'sinin taburcu edildiği ve en büyüğü 3,6 olan 234 artçı sarsıntı meydana geldiği öğrenildi.",
+   "link": "https://www.trthaber.com/haber/turkiye/vanda-57lik-depremin-ardindan-234-artci-sarsinti-oldu-967213.html",
+   "zaman": "2026-12-20T10:38:00+03:00",
+   "kelimeler": [
+    "234",
+    "ardin",
+    "artci",
+    "depre",
+    "lik",
+    "sarsi",
+    "van"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "3744acf5c145"
+  },
+  "3607cc90f763": {
+   "id": "3607cc90f763",
+   "kaynak": "XHABER",
+   "baslik": "İsrail istihbaratı, Türkçe bilen personel arıyor.",
+   "ozet": "",
+   "link": "https://t.me/sahinozkan000/31358",
+   "zaman": "2026-12-20T17:24:43+03:00",
+   "tg_kanal": "sahinozkan000",
+   "tg_metin": "İsrail istihbaratı, Türkçe bilen personel arıyor.",
+   "tg_foto_url": "https://cdn4.telesco.pe/file/GDN2bDX2toslFIHeVo8jdU0hGUBFyhhXfhQt1Z7Xpd6RSqlTdPVGWy5dtQD8pR4MwnJF-UQfGMqqFfIBxq9cP97gJqD12rQjETu5Qn4Z-TM2sc7h-2Xfq-9AAT6rU9rVxgIh6cXzhXYAV9eFyQRSa656L5sXPjDwUv4Juh2NIAfL3azAV_0KZAewe1uzi4TbIGF9eXaO-n5qUcfPD0yVUxChBi7u94ooBNGYnLL2A6QU180XrCmMnuQ0oAFqG8DK4Puv11_cYjhK0nc1iIa9n9nS2JbVU9Ghc5cw6LxPD6xTRmUiRRUjI5ne2IWey2vc7e6vbQP6YQBcr-GXdXAx9A.jpg",
+   "tg_video_url": "",
+   "kelimeler": [
+    "ariyo",
+    "bilen",
+    "israi",
+    "istih",
+    "perso",
+    "turkc"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "20.12 17:31:25  1 yeni haber",
   "20.12 17:18:25  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): AA · Malatya İkizce'de deprem konutlarının son etabında teslimler başlıyor",
   "20.12 17:16:04  4 yeni haber",
   "20.12 17:01:37  3 yeni haber",
@@ -24729,8 +24663,7 @@
   "18.12 13:34:07  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): AA · BoJ'un Fed'in izinde temkinli adımlar atması bekleniyor",
   "18.12 13:31:24  2 yeni haber",
   "18.12 13:13:56  3 yeni haber",
-  "18.12 13:01:30  2 yeni haber",
-  "18.12 12:46:02  7 yeni haber"
+  "18.12 13:01:30  2 yeni haber"
  ],
  "otomatik": false
 }
