@@ -28705,9 +28705,52 @@
    ],
    "durum": "yeni",
    "oncelikli": true
+  },
+  "8112a47dc61a": {
+   "id": "8112a47dc61a",
+   "kaynak": "AA",
+   "baslik": "Anthropic, Claude'un büyük dil modellerinin ön eğitimi araştırmalarında kullanımını kısıtlayacak",
+   "ozet": "ABD'li yapay zeka şirketi Anthropic'in kurucu ortaklarından Sam McCandlish, Claude yapay zeka modelinin, büyük dil modellerinin (LLM) ön eğitimine yönelik araştırmalarda kullanılmasını kısıtlayacaklarını bildirdi.",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/anthropic-claudeun-buyuk-dil-modellerinin-on-egitimi-arastirmalarinda-kullanimini-kisitlayacak/4164855",
+   "zaman": "2026-12-20T02:52:34+03:00",
+   "kelimeler": [
+    "anthr",
+    "arast",
+    "buyuk",
+    "claud",
+    "dil",
+    "egiti",
+    "kisit",
+    "kulla",
+    "model",
+    "on",
+    "un"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "6a6509e662fd": {
+   "id": "6a6509e662fd",
+   "kaynak": "Sözcü",
+   "baslik": "Borç kavgası kanlı bitti: Amca, yeğenini öldürdü",
+   "ozet": "",
+   "link": "https://www.sozcu.com.tr/borc-kavgasi-kanli-bitti-amca-yegenini-oldurdu-p392074",
+   "zaman": "2026-12-20T02:57:25+03:00",
+   "kelimeler": [
+    "amca",
+    "bitti",
+    "borc",
+    "kanli",
+    "kavga",
+    "oldur",
+    "yegen"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "20.12 03:01:28  2 yeni haber",
   "20.12 02:46:00  1 yeni haber",
   "20.12 02:01:29  1 yeni haber",
   "20.12 01:31:37  2 yeni haber",
@@ -28906,8 +28949,7 @@
   "17.12 23:39:10  4 yeni haber",
   "17.12 23:16:22  3 yeni haber",
   "17.12 22:46:10  2 yeni haber",
-  "17.12 22:31:25  6 yeni haber",
-  "17.12 22:16:56  Akış okunamadı: AA: HTTPSConnectionPool(host='www.aa.com.tr', port=443): Read timed out. (read timeout=20)"
+  "17.12 22:31:25  6 yeni haber"
  ],
  "otomatik": false
 }
