@@ -1,83 +1,5 @@
 {
  "haberler": {
-  "6c547bd77927": {
-   "id": "6c547bd77927",
-   "kaynak": "AA",
-   "baslik": "Borsa günü yükselişle tamamladı",
-   "ozet": "Borsa İstanbul'da BIST 100 endeksi, günü yüzde 1,09 değer kazanarak 11.009,96 puandan tamamladı.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-yukselisle-tamamladi/4164059",
-   "zaman": "2026-12-18T18:48:39+03:00",
-   "kelimeler": [
-    "borsa",
-    "gunu",
-    "tamam",
-    "yukse"
-   ],
-   "durum": "yeni",
-   "oncelikli": true
-  },
-  "a7a1ddec62c1": {
-   "id": "a7a1ddec62c1",
-   "kaynak": "Sözcü",
-   "baslik": "Bakan Güler'den S-400 açıklaması",
-   "ozet": "",
-   "link": "https://www.sozcu.com.tr/bakan-guler-den-s-400-aciklamasi-p390836",
-   "zaman": "2026-12-18T18:57:45+03:00",
-   "kelimeler": [
-    "400",
-    "acikl",
-    "bakan",
-    "den",
-    "guler"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "dfe71f00f494"
-  },
-  "254d6a854555": {
-   "id": "254d6a854555",
-   "kaynak": "NTV",
-   "baslik": "Bakan Güler: S-400'leri başka ihtiyaçlarla değiştirmek, elimizden çıkarmak istiyoruz",
-   "ozet": "",
-   "link": "https://www.ntv.com.tr/turkiye/bakan-guler-s-400leri-baska-ihtiyaclarla-degistirmek-elimizden-cikarmak-istiyoruz-1756182",
-   "zaman": "2026-12-18T18:59:31+03:00",
-   "kelimeler": [
-    "400",
-    "bakan",
-    "baska",
-    "cikar",
-    "degis",
-    "elimi",
-    "guler",
-    "ihtiy",
-    "istiy",
-    "leri"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "TRT Haber"
-   ]
-  },
-  "24c837932cbb": {
-   "id": "24c837932cbb",
-   "kaynak": "AA",
-   "baslik": "Bu hafta yatırım araçlarının performansı",
-   "ozet": "Borsa İstanbul'da işlem gören hisse senetleri haftalık bazda yüzde 2,17 ve dolar/TL yüzde 0,40 değer kazanırken, avro/TL yüzde 0,49, altının gram fiyatı yüzde 1,32 değer kaybetti.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/bu-hafta-yatirim-araclarinin-performansi/4164065",
-   "zaman": "2026-12-18T19:00:58+03:00",
-   "kelimeler": [
-    "aracl",
-    "hafta",
-    "perfo",
-    "yatir"
-   ],
-   "durum": "yeni",
-   "oncelikli": true,
-   "diger_kaynaklar": [
-    "TRT Haber"
-   ]
-  },
   "038552ad98f7": {
    "id": "038552ad98f7",
    "kaynak": "TRT Haber",
@@ -1144,29 +1066,6 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "2b9c887b218b"
-  },
-  "55622bb05e91": {
-   "id": "55622bb05e91",
-   "kaynak": "TRT Haber",
-   "baslik": "Ankara'da kayıtsız veya tarihi geçmiş 36 bin kozmetik ürün ele geçirildi",
-   "ozet": "Ankara'da polis ekiplerince kayıtsız veya son kullanma tarihi geçmiş 36 bin 313 kişisel bakım ve kozmetik ürün ele geçirildi.",
-   "link": "https://www.trthaber.com/haber/turkiye/ankarada-kayitsiz-veya-tarihi-gecmis-36-bin-kozmetik-urun-ele-gecirildi-967111.html",
-   "zaman": "2026-12-18T18:47:00+03:00",
-   "kelimeler": [
-    "36",
-    "ankar",
-    "bin",
-    "ele",
-    "gecir",
-    "gecmi",
-    "kayit",
-    "kozme",
-    "tarih",
-    "urun",
-    "veya"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
   },
   "93866d9b9b2a": {
    "id": "93866d9b9b2a",
@@ -9494,7 +9393,8 @@
     "uyari"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "eb4a86656290": {
    "id": "eb4a86656290",
@@ -22317,7 +22217,8 @@
     "vinc"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "cb310b67db25": {
    "id": "cb310b67db25",
@@ -23778,9 +23679,217 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "4f02e630dece": {
+   "id": "4f02e630dece",
+   "kaynak": "AA",
+   "baslik": "Cumhurbaşkanlığı İletişim Başkanı Duran: Dengeli ve kesintisiz iletişim vazgeçilmez bir ilke haline gelmiştir",
+   "ozet": "Cumhurbaşkanlığı İletişim Başkanı Duran, \"Krizler karşısında bir saniyelik gecikme bile spekülasyon, belirsizlik ve kaos gibi maliyetler üretebiliyor. Bu ortamda dengeli ve kesintisiz iletişim vazgeçilmez bir ilke haline gelmiştir.\" dedi.",
+   "link": "https://www.aa.com.tr/tr/gundem/cumhurbaskanligi-iletisim-baskani-duran-dengeli-ve-kesintisiz-iletisim-vazgecilmez-bir-ilke-haline-gelmistir/4166231",
+   "zaman": "2026-12-21T18:12:46+03:00",
+   "kelimeler": [
+    "baska",
+    "cumhu",
+    "denge",
+    "duran",
+    "gelmi",
+    "halin",
+    "ileti",
+    "ilke",
+    "kesin",
+    "vazge"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "1358a9db2199": {
+   "id": "1358a9db2199",
+   "kaynak": "Hürriyet",
+   "baslik": "Silivri'de vincin üzerine devrildiği 6 katlı bina tahliye edildi",
+   "ozet": "SİLİVRİ'de inşaat çalışması sırasında devrilen vincin çarptığı 6 katlı binada hasar meydana geldi. Ekiplerin vinci kaldırma çalışmaları sürerken, 24 dairesi bulunan bina tahliye edildi.",
+   "link": "https://www.hurriyet.com.tr/gundem/silivride-vincin-uzerine-devrildigi-6-katli-bina-tahliye-edildi-43422103",
+   "zaman": "2026-12-21T18:43:15+03:00",
+   "kelimeler": [
+    "bina",
+    "devri",
+    "edild",
+    "katli",
+    "siliv",
+    "tahli",
+    "uzeri",
+    "vinci"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "31f6bacbe2cd"
+  },
+  "1ac1c52b4f1d": {
+   "id": "1ac1c52b4f1d",
+   "kaynak": "AA",
+   "baslik": "Grönland Başbakanı Nielsen, ABD ile olası gerginlikte \"kaçırılma\" ihtimaline karşı önlemler alındığını söyledi",
+   "ozet": "Grönland Başbakanı Jens Frederik Nielsen, ABD ile yaşanan gerilimden dolayı \"kendisinin kaçırılarak Ada dışına çıkartılması\" ihtimalini değerlendirdiklerini ve hükümetin buna karşı önlemler aldığını açıkladı.",
+   "link": "https://www.aa.com.tr/tr/dunya/gronland-basbakani-nielsen-abd-ile-olasi-gerginlikte-kacirilma-ihtimaline-karsi-onlemler-alindigini-soyledi/4166248",
+   "zaman": "2026-12-21T18:45:43+03:00",
+   "kelimeler": [
+    "abd",
+    "alind",
+    "basba",
+    "gergi",
+    "gronl",
+    "ihtim",
+    "kacir",
+    "karsi",
+    "niels",
+    "olasi",
+    "onlem",
+    "soyle"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "fb9f6b862319": {
+   "id": "fb9f6b862319",
+   "kaynak": "Hürriyet",
+   "baslik": "AYM Başkanı Kadir Özkaya, görevini devretti",
+   "ozet": "Anayasa Mahkemesi (AYM) Başkanı Kadir Özkaya, görevini Muhterem İnce'ye devretti.",
+   "link": "https://www.hurriyet.com.tr/gundem/aym-baskani-kadir-ozkaya-gorevini-devretti-43422105",
+   "zaman": "2026-12-21T18:46:39+03:00",
+   "kelimeler": [
+    "aym",
+    "baska",
+    "devre",
+    "gorev",
+    "kadir",
+    "ozkay"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "470cc4aa6c45": {
+   "id": "470cc4aa6c45",
+   "kaynak": "AA",
+   "baslik": "Filistin: İsrail'in vergi gelirlerini alıkoyduğu Filistin yönetiminin kamu borcu 17 milyar dolara ulaştı",
+   "ozet": "Filistin Maliye Bakanı, gelecek aydan itibaren memur maaşlarının ödenmesinin, İsrail'in son 20 aydır el koyduğu vergi fonlarının serbest bırakılmasına bağlı olduğunu söyledi.",
+   "link": "https://www.aa.com.tr/tr/dunya/filistin-israilin-vergi-gelirlerini-alikoydugu-filistin-yonetiminin-kamu-borcu-17-milyar-dolara-ulasti/4166251",
+   "zaman": "2026-12-21T18:48:07+03:00",
+   "kelimeler": [
+    "17",
+    "aliko",
+    "borcu",
+    "dolar",
+    "filis",
+    "gelir",
+    "in",
+    "israi",
+    "kamu",
+    "milya",
+    "ulast",
+    "vergi",
+    "yonet"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "fc59852ec70e": {
+   "id": "fc59852ec70e",
+   "kaynak": "Hürriyet",
+   "baslik": "Cevdet Yılmaz, EOKA saldırılarında şehit olan Kıbrıslı Türkleri andı",
+   "ozet": "Cumhurbaşkanı Yardımcısı Cevdet Yılmaz, Rum terör örgütü EOKA'nın saldırılarında şehit olan Kıbrıslı Türkleri andı.",
+   "link": "https://www.hurriyet.com.tr/gundem/cevdet-yilmaz-eoka-saldirilarinda-sehit-olan-kibrisli-turkleri-andi-43422111",
+   "zaman": "2026-12-21T18:51:00+03:00",
+   "kelimeler": [
+    "andi",
+    "cevde",
+    "eoka",
+    "kibri",
+    "saldi",
+    "sehit",
+    "turkl",
+    "yilma"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "f334286a0eab": {
+   "id": "f334286a0eab",
+   "kaynak": "Hürriyet",
+   "baslik": "Meteoroloji’den 'fırtına' uyarısı",
+   "ozet": "METEOROLOJİ Genel Müdürlüğü (MGM), Kuzey Ege için fırtına uyarısı yaparak, olası olumsuzluklara karşı dikkatli ve tedbirli olunması gerektiğini bildirdi.",
+   "link": "https://www.hurriyet.com.tr/gundem/meteorolojiden-firtina-uyarisi-43422112",
+   "zaman": "2026-12-21T18:51:22+03:00",
+   "kelimeler": [
+    "den",
+    "firti",
+    "meteo",
+    "uyari"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "cd8ef45a0468"
+  },
+  "62499b84c68f": {
+   "id": "62499b84c68f",
+   "kaynak": "NTV",
+   "baslik": "Bu köyde güneş 13.00'da doğuyor, yalnızca üç saat görebiliyorlar",
+   "ozet": "Karaman'da Daran köyünde vatandaşlar kış aylarında güneşi yaklaşık 3 saat görebiliyor. Köy sakinleri güneşin bazen 12.30, bazen de 13.00'de doğduğunu belirtiyor.",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-bu-koyde-gunes-1300da-doguyor-yalnizca-uc-saat-gorebiliyorlar-1756608",
+   "zaman": "2026-12-21T18:54:32+03:00",
+   "kelimeler": [
+    "00",
+    "13",
+    "doguy",
+    "goreb",
+    "gunes",
+    "koyde",
+    "saat",
+    "uc",
+    "yalni"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "7d7ec53c33c7": {
+   "id": "7d7ec53c33c7",
+   "kaynak": "Hürriyet",
+   "baslik": "Beyoğlu’nda bir kadına cinsel saldırı iddiasında 2 tutuklama",
+   "ozet": "BEYOĞLU’nda bir kadına cinsel saldırı iddiasına ilişkin gözaltına alınan 2 şüpheli tutuklandı.",
+   "link": "https://www.hurriyet.com.tr/gundem/beyoglunda-bir-kadina-cinsel-saldiri-iddiasinda-2-tutuklama-43422117",
+   "zaman": "2026-12-21T18:54:48+03:00",
+   "kelimeler": [
+    "beyog",
+    "cinse",
+    "iddia",
+    "kadin",
+    "nda",
+    "saldi",
+    "tutuk"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
+  },
+  "eb4d82fb3c52": {
+   "id": "eb4d82fb3c52",
+   "kaynak": "BBC Türkçe",
+   "baslik": "Diyarbakır ve Şırnak'ta aynı gecede iki kadın öldürüldü",
+   "ozet": "Diyarbakır'ın Kayapınar ve Şırnak'ın İdil ilçelerinde 18 Aralık gecesi meydana gelen iki ayrı olayda, 19 yaşındaki İrem Beyaz ve 24 yaşındaki Bahar Şimşek öldürüldü.",
+   "link": "https://www.bbc.com/turkce/articles/cqkggjxe8z3wo",
+   "zaman": "2026-12-21T18:56:46+03:00",
+   "kelimeler": [
+    "ayni",
+    "diyar",
+    "geced",
+    "iki",
+    "kadin",
+    "oldur",
+    "sirna",
+    "ta"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "21.12 19:01:30  8 yeni haber",
   "21.12 18:46:08  4 yeni haber",
   "21.12 18:31:22  6 yeni haber",
   "21.12 18:16:45  3 yeni haber",
@@ -23979,8 +24088,7 @@
   "19.12 16:31:28  2 yeni haber",
   "19.12 16:16:08  3 yeni haber",
   "19.12 16:04:53  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): AA · Jandarmanın yasa dışı bahis operasyonlarında yakalanan 781 zanlı tutuk",
-  "19.12 16:01:30  5 yeni haber",
-  "19.12 15:46:06  5 yeni haber"
+  "19.12 16:01:30  5 yeni haber"
  ],
  "otomatik": false
 }
