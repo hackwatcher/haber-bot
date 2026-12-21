@@ -1,27 +1,5 @@
 {
  "haberler": {
-  "65cfb9492f93": {
-   "id": "65cfb9492f93",
-   "kaynak": "AA",
-   "baslik": "Guterres'ten BM'yi daha verimli ve etkili kılma çabalarını sürdürme çağrısı",
-   "ozet": "BM Genel Sekreteri Guterres, BM80 girişimine ilişkin son raporunda, üye devletlere BM'yi daha verimli ve etkili kılma çabalarını sürdürme çağrısında bulundu.",
-   "link": "https://www.aa.com.tr/tr/dunya/guterresten-bmyi-daha-verimli-ve-etkili-kilma-cabalarini-surdurme-cagrisi/4164086",
-   "zaman": "2026-12-18T19:22:58+03:00",
-   "kelimeler": [
-    "bm",
-    "cabal",
-    "cagri",
-    "etkil",
-    "guter",
-    "kilma",
-    "surdu",
-    "ten",
-    "verim",
-    "yi"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "750e600a65e3": {
    "id": "750e600a65e3",
    "kaynak": "Hürriyet",
@@ -102,24 +80,6 @@
    "durum": "tekrar",
    "oncelikli": true,
    "tekrar_of": "d604f9f39398"
-  },
-  "48954adb10d3": {
-   "id": "48954adb10d3",
-   "kaynak": "TRT Haber",
-   "baslik": "Bayraktar TB2'den uçuş rekoru",
-   "ozet": "Türkiyenin ilk milli silahlı insansız hava aracı SİHA Bayraktar TB2, 2014 yılında envantere girmesinden bu yana geçen 12 yılda toplam 1,5 milyon uçuş saatini aştı.",
-   "link": "https://www.trthaber.com/haber/savunma/bayraktar-tb2den-ucus-rekoru-967115.html",
-   "zaman": "2026-12-18T19:24:00+03:00",
-   "kelimeler": [
-    "bayra",
-    "den",
-    "rekor",
-    "tb2",
-    "ucus"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "1208f8f863c2"
   },
   "02c13a7e7642": {
    "id": "02c13a7e7642",
@@ -23847,9 +23807,70 @@
    ],
    "durum": "yeni",
    "oncelikli": true
+  },
+  "00c79f2d0923": {
+   "id": "00c79f2d0923",
+   "kaynak": "TRT Haber",
+   "baslik": "Cumhurbaşkanı Erdoğan konuşuyor",
+   "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, Kabine toplantısının ardından açıklamalarda bulunuyor.",
+   "link": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-konusuyor-967360.html",
+   "zaman": "2026-12-21T19:20:00+03:00",
+   "kelimeler": [
+    "cumhu",
+    "erdog",
+    "konus"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "0022a4017065"
+  },
+  "4ed6bf5a3195": {
+   "id": "4ed6bf5a3195",
+   "kaynak": "Hürriyet",
+   "baslik": "Cumhurbaşkanı Erdoğan'dan Kabine Toplantısı sonrası önemli açıklamalar",
+   "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan başkanlığında gerçekleştirilen Kabine Toplantısı sona erdi. Cumhurbaşkanı Erdoğan ana gündem maddeleri arasında asgari ücret, memur ve emekli maaşlarına yapılacak zamlar olan toplantı sonrasında açıklamalarda bulunuyor.",
+   "link": "https://www.hurriyet.com.tr/gundem/son-dakika-cumhurbaskani-erdogandan-kabine-toplantisi-sonrasi-onemli-aciklamalar-43422121",
+   "zaman": "2026-12-21T19:21:03+03:00",
+   "kelimeler": [
+    "acikl",
+    "cumhu",
+    "dan",
+    "erdog",
+    "kabin",
+    "oneml",
+    "sonra",
+    "topla"
+   ],
+   "durum": "yeni",
+   "oncelikli": true,
+   "diger_kaynaklar": [
+    "NTV"
+   ]
+  },
+  "3b34093d3edd": {
+   "id": "3b34093d3edd",
+   "kaynak": "NTV",
+   "baslik": "Cumhurbaşkanı Erdoğan, kabine toplantısı sonrası açıklamalarda bulunuyor",
+   "ozet": "",
+   "link": "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-kabine-toplantisi-sonrasi-aciklamalarda-bulunuyor-1756603",
+   "zaman": "2026-12-21T19:31:01+03:00",
+   "kelimeler": [
+    "acikl",
+    "bulun",
+    "cumhu",
+    "erdog",
+    "kabin",
+    "sonra",
+    "topla"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "4ed6bf5a3195"
   }
  },
  "kayit": [
+  "21.12 19:32:11  1 yeni haber",
+  "21.12 19:32:11  Akış okunamadı: AA: HTTPSConnectionPool(host='www.aa.com.tr', port=443): Read timed out. (read timeout=20)",
   "21.12 19:16:10  3 yeni haber",
   "21.12 19:01:30  8 yeni haber",
   "21.12 18:46:08  4 yeni haber",
@@ -24047,9 +24068,7 @@
   "19.12 17:31:15  2 yeni haber",
   "19.12 17:15:57  2 yeni haber",
   "19.12 17:01:48  2 yeni haber",
-  "19.12 16:31:28  2 yeni haber",
-  "19.12 16:16:08  3 yeni haber",
-  "19.12 16:04:53  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): AA · Jandarmanın yasa dışı bahis operasyonlarında yakalanan 781 zanlı tutuk"
+  "19.12 16:31:28  2 yeni haber"
  ],
  "otomatik": false
 }
