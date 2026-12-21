@@ -1,39 +1,5 @@
 {
  "haberler": {
-  "749d0fc497d8": {
-   "id": "749d0fc497d8",
-   "kaynak": "AA",
-   "baslik": "Japonya merkez bankası politika faizini 31 yılın en yüksek seviyesine çıkardı",
-   "ozet": "Japonya Merkez Bankası (BoJ), enflasyonu kontrol altında tutmak amacıyla politika faizini 25 baz puan artırarak son 31 yılın en yüksek seviyesi olan yüzde 1,5'e çıkardı.",
-   "link": "https://www.aa.com.tr/tr/dunya/japonya-merkez-bankasi-politika-faizini-31-yilin-en-yuksek-seviyesine-cikardi/4163308",
-   "zaman": "2026-12-18T07:14:32+03:00",
-   "kelimeler": [
-    "31",
-    "banka",
-    "cikar",
-    "faizi",
-    "japon",
-    "merke",
-    "polit",
-    "seviy",
-    "yilin",
-    "yukse"
-   ],
-   "durum": "paylasildi",
-   "oncelikli": true,
-   "diger_kaynaklar": [
-    "TRT Haber"
-   ],
-   "paylasildi": "2026-12-18T08:18:10.698147+03:00",
-   "ig_id": "18087924173357244",
-   "reels_id": "17868696753696993",
-   "story_id": null,
-   "yorum_id": null,
-   "fb_id": null,
-   "fb_reels_id": "1033975989257327",
-   "slayt": 6,
-   "kanca": "31 YILIN EN YÜKSEĞİ"
-  },
   "f233f3489eed": {
    "id": "f233f3489eed",
    "kaynak": "TRT Haber",
@@ -16368,7 +16334,10 @@
    "fb_id": null,
    "fb_reels_id": "2497045727492247",
    "slayt": 6,
-   "kanca": "-7 DERECEDE BEKLEYİŞ"
+   "kanca": "-7 DERECEDE BEKLEYİŞ",
+   "diger_kaynaklar": [
+    "Hürriyet"
+   ]
   },
   "8112a47dc61a": {
    "id": "8112a47dc61a",
@@ -19588,7 +19557,10 @@
     "tutuk"
    ],
    "durum": "yeni",
-   "oncelikli": true
+   "oncelikli": true,
+   "diger_kaynaklar": [
+    "Hürriyet"
+   ]
   },
   "dc860ffcc020": {
    "id": "dc860ffcc020",
@@ -23253,7 +23225,10 @@
     "yilin"
    ],
    "durum": "yeni",
-   "oncelikli": true
+   "oncelikli": true,
+   "diger_kaynaklar": [
+    "Hürriyet"
+   ]
   },
   "1d0929ebd37f": {
    "id": "1d0929ebd37f",
@@ -23317,10 +23292,218 @@
     "yogun"
    ],
    "durum": "yeni",
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "Hürriyet"
+   ]
+  },
+  "bf4c895a1ee1": {
+   "id": "bf4c895a1ee1",
+   "kaynak": "Hürriyet",
+   "baslik": "ABD-İran savaşında alevlenme riski... Türkiye barış için devrede",
+   "ozet": "DIŞİŞLERİ Bakanı Hakan Fidan, ABD/İsrail-İran Savaşı'nın yeniden alevlenme riskinin hem bölgesel istikrarı hem de küresel güvenliği tehdit ettiğini belirterek, \"Savaşın durması ve İran ile Körfez ülkeleri arasında güvenin yeniden tesisi için gayretlerimizi sürdüreceğiz” dedi.",
+   "link": "https://www.hurriyet.com.tr/gundem/abd-iran-savasinda-alevlenme-riski-turkiye-baris-icin-devrede-43421203",
+   "zaman": "2026-12-21T07:00:00+03:00",
+   "kelimeler": [
+    "abd",
+    "alevl",
+    "baris",
+    "devre",
+    "iran",
+    "riski",
+    "savas",
+    "turki"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "347d90db7dfc": {
+   "id": "347d90db7dfc",
+   "kaynak": "Hürriyet",
+   "baslik": "Yılın son kabinesi",
+   "ozet": "Cumhurbaşkanı Tayyip Erdoğan, bugün yılın son Kabine Toplantısı’nı, çarşamba günü de partisinin Meclis’teki grup toplantısını gerçekleştirecek. Hem asgari ücret hem de emeklilere ek maaş artış çalışmaları bugün Kabine’nin gündeminde olacak.",
+   "link": "https://www.hurriyet.com.tr/gundem/yilin-son-kabinesi-43421204",
+   "zaman": "2026-12-21T07:00:00+03:00",
+   "kelimeler": [
+    "kabin",
+    "yilin"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "fdc854022b68"
+  },
+  "1ab7945af04e": {
+   "id": "1ab7945af04e",
+   "kaynak": "Hürriyet",
+   "baslik": "Bütçe maratonu tamamlandı",
+   "ozet": "TBMM Genel Kurulu’nda, 2027 Yılı Merkezi Yönetim Bütçe Kanunu Teklifi’nin görüşmeleri tamamlandı.",
+   "link": "https://www.hurriyet.com.tr/gundem/butce-maratonu-tamamlandi-43421211",
+   "zaman": "2026-12-21T07:00:00+03:00",
+   "kelimeler": [
+    "butce",
+    "marat",
+    "tamam"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "10af4c7177f2"
+  },
+  "15a5b8c82d01": {
+   "id": "15a5b8c82d01",
+   "kaynak": "Hürriyet",
+   "baslik": "154 saatlik görüşmeler sonrası sıcak final",
+   "ozet": "2027 Yılı Merkezi Yönetim Bütçesi, 14 günlük görüşme maratonuyla Meclis Genel Kurulu’ndan geçti. Bütçenin final oturumunda fon ve HGS soruşturmaları, Terörsüz Türkiye süreci, enflasyonla mücadele ve diploma tartışmalarıyla tansiyon yükseldi.",
+   "link": "https://www.hurriyet.com.tr/gundem/154-saatlik-gorusmeler-sonrasi-sicak-final-43421212",
+   "zaman": "2026-12-21T07:00:00+03:00",
+   "kelimeler": [
+    "154",
+    "final",
+    "gorus",
+    "saatl",
+    "sicak",
+    "sonra"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "1f0667e176c8": {
+   "id": "1f0667e176c8",
+   "kaynak": "Hürriyet",
+   "baslik": "Van geceyi sokakta geçirdi",
+   "ozet": "Van’ın Muradiye ilçesinde gece yarısı meydana gelen 5.7 büyüklüğündeki depremde 5 kişi yaralandı. 248 artçı sarsıntının kaydedildiği kentte bazı vatandaşlar, dondurucu soğuğa rağmen sokakta ateş başında ve araçlarında sabahladı.",
+   "link": "https://www.hurriyet.com.tr/gundem/van-geceyi-sokakta-gecirdi-43421218",
+   "zaman": "2026-12-21T07:00:00+03:00",
+   "kelimeler": [
+    "gecey",
+    "gecir",
+    "sokak",
+    "van"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "1920c20e81ea"
+  },
+  "46410f5a8c69": {
+   "id": "46410f5a8c69",
+   "kaynak": "Hürriyet",
+   "baslik": "Yüksek frekanslı estetik kâbusu",
+   "ozet": "İSTANBUL’da moda tasarımcısı Deniz Yılmaz (39), son birkaç yıldır cilt ve vitamin bakımı ve mezoterapi gibi işlemler için medikal estetik doktoru G.A.’ya giderek tedavi oluyordu.",
+   "link": "https://www.hurriyet.com.tr/gundem/yuksek-frekansli-estetik-kabusu-43421219",
+   "zaman": "2026-12-21T07:00:00+03:00",
+   "kelimeler": [
+    "estet",
+    "freka",
+    "kabus",
+    "yukse"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "79f80e611e99": {
+   "id": "79f80e611e99",
+   "kaynak": "Hürriyet",
+   "baslik": "Bir kare sonrası cinayet oldu",
+   "ozet": "Özgür Aktaş, kendisini darbettiği için şikâyetçi olan sevgilisi İrem Beyaz’ı saatler sonra tabancayla öldürdü. Cinayetten 20 gün önce İrem’e evlilik teklifi eden Aktaş, tutuklandı.",
+   "link": "https://www.hurriyet.com.tr/gundem/bir-kare-sonrasi-cinayet-oldu-43421220",
+   "zaman": "2026-12-21T07:00:00+03:00",
+   "kelimeler": [
+    "cinay",
+    "kare",
+    "sonra"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
+  },
+  "3f5daf45fdb8": {
+   "id": "3f5daf45fdb8",
+   "kaynak": "Hürriyet",
+   "baslik": "Eda evde ölü bulundu",
+   "ozet": "İSTANBUL Esenyurt’ta Rahime Eda Çangırılı (41) ile birlikte yaşayan Dilek S., önceki gece polisi arayıp “Ev arkadaşım intihar etti” ihbarında bulundu. İhbar üzerine daireye sağlık ve polis ekipleri sevk edildi.",
+   "link": "https://www.hurriyet.com.tr/gundem/eda-evde-olu-bulundu-43421221",
+   "zaman": "2026-12-21T07:00:00+03:00",
+   "kelimeler": [
+    "bulun",
+    "eda",
+    "evde",
+    "olu"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "9b93dd01736e"
+  },
+  "f32e2da20aa9": {
+   "id": "f32e2da20aa9",
+   "kaynak": "Hürriyet",
+   "baslik": "Sadece iş çalmayacak iş de yaratacak: Yapay zekâ meslekleri",
+   "ozet": "Dünya Ekonomik Forumu’nun ‘Geleceğin İşleri Raporu’na göre yapay zekâ kullanımıyla birlikte yeni meslekler ortaya çıkacak. Bu da 2032 yılına kadar 89 milyon kişinin istihdama katılmasını sağlayacak.",
+   "link": "https://www.hurriyet.com.tr/gundem/sadece-is-calmayacak-is-de-yaratacak-yapay-zeka-meslekleri-43421223",
+   "zaman": "2026-12-21T07:00:00+03:00",
+   "kelimeler": [
+    "calma",
+    "is",
+    "mesle",
+    "sadec",
+    "yapay",
+    "yarat",
+    "zeka"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "da3efcdc4b36": {
+   "id": "da3efcdc4b36",
+   "kaynak": "Hürriyet",
+   "baslik": "Anadolu buz tuttu: Eksi 31",
+   "ozet": "Türkiye’nin doğusu Sibirya’dan gelen soğuk hava etkisiyle buz tuttu. Ardahan -31 ile en soğuk gecesini yaşarken, şelaleler dondu. Bu hafta da batıda hava sıcaklıkları artarken, doğu buz kesmeye devam edecek.",
+   "link": "https://www.hurriyet.com.tr/gundem/anadolu-buz-tuttu-eksi-31-43421224",
+   "zaman": "2026-12-21T07:00:00+03:00",
+   "kelimeler": [
+    "31",
+    "anado",
+    "buz",
+    "eksi",
+    "tuttu"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "45b51fbbfdfb": {
+   "id": "45b51fbbfdfb",
+   "kaynak": "Hürriyet",
+   "baslik": "Sahnede ‘Che’ anısı",
+   "ozet": "Arjantinli gitar virtüözü Ricardo Moyano, flüt sanatçısı Şefika Kutluer ile gerçekleştirdiği düette babası ünlü yazar Daniel Moyano’nun aynı köyde büyüdüğü Che Guevara ile anılarını anlattı.",
+   "link": "https://www.hurriyet.com.tr/gundem/sahnede-che-anisi-43421226",
+   "zaman": "2026-12-21T07:00:00+03:00",
+   "kelimeler": [
+    "anisi",
+    "che",
+    "sahne"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "d42e092bcef4": {
+   "id": "d42e092bcef4",
+   "kaynak": "Hürriyet",
+   "baslik": "İskender Pala’nın kaleminden Leyla ile Mecnun şiir gibi",
+   "ozet": "İSKENDER Pala’nın Fuzuli’nin eserinden uyarladığı Leyla ile Mecnun oyununun prömiyeri, Torun Center Mecidiyeköy Büyük Sahne’de gerçekleştirildi.",
+   "link": "https://www.hurriyet.com.tr/gundem/iskender-palanin-kaleminden-leyla-ile-mecnun-siir-gibi-43421227",
+   "zaman": "2026-12-21T07:00:00+03:00",
+   "kelimeler": [
+    "isken",
+    "kalem",
+    "leyla",
+    "mecnu",
+    "nin",
+    "pala",
+    "siir"
+   ],
+   "durum": "yeni",
    "oncelikli": false
   }
  },
  "kayit": [
+  "21.12 07:16:04  8 yeni haber",
   "21.12 07:03:59  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): TRT Haber · Asgari ücrette kritik hafta",
   "21.12 07:01:22  2 yeni haber",
   "21.12 06:31:26  1 yeni haber",
@@ -23519,8 +23702,7 @@
   "19.12 00:03:32  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): AA · Ankara'daki yasa dışı bahis soruşturmasında 25 şüpheli tutuklandı",
   "19.12 00:01:30  3 yeni haber",
   "18.12 23:46:07  2 yeni haber",
-  "18.12 23:31:17  3 yeni haber",
-  "18.12 23:02:02  2 yeni haber"
+  "18.12 23:31:17  3 yeni haber"
  ],
  "otomatik": false
 }
