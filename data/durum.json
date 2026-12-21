@@ -1,67 +1,5 @@
 {
  "haberler": {
-  "bba9395e6394": {
-   "id": "bba9395e6394",
-   "kaynak": "TRT Haber",
-   "baslik": "Hafta sonu hava nasıl olacak?",
-   "ozet": "Meteoroloji Genel Müdürlüğünün MGM tahminlerine göre, hafta sonu yurdun büyük bölümünde yağış beklenmiyor. Kıyı Ege ile Marmara'nın batısında ise sağanak etkili olacak.",
-   "link": "https://www.trthaber.com/haber/turkiye/hafta-sonu-hava-nasil-olacak-967006.html",
-   "zaman": "2026-12-18T06:05:00+03:00",
-   "kelimeler": [
-    "hafta",
-    "hava",
-    "nasil",
-    "olaca",
-    "sonu"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "678c87014406": {
-   "id": "678c87014406",
-   "kaynak": "TRT Haber",
-   "baslik": "Küba, ABD'nin olası askeri operasyonuna tüm gücüyle karşılık verecek",
-   "ozet": "Küba, ABD'nin adaya yönelik saldırı tehditlerini reddederek olası bir askeri operasyona \"tüm gücüyle karşılık vereceğini\" yineledi.",
-   "link": "https://www.trthaber.com/haber/dunya/kuba-abdnin-olasi-askeri-operasyonuna-tum-gucuyle-karsilik-verecek-967004.html",
-   "zaman": "2026-12-18T06:13:00+03:00",
-   "kelimeler": [
-    "abd",
-    "asker",
-    "gucuy",
-    "karsi",
-    "kuba",
-    "nin",
-    "olasi",
-    "opera",
-    "tum",
-    "verec"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "67f86ec6f395"
-  },
-  "9c6835bfa4bc": {
-   "id": "9c6835bfa4bc",
-   "kaynak": "TRT Haber",
-   "baslik": "ABD'de ülkeye gelenlerden daha fazla kişi ayrıldı, nüfus artışı yavaşladı",
-   "ozet": "ABD'den ayrılanların sayısı ülkeye gelenleri aşarken, ülke nüfusundaki artış hızı son bir yılda yavaşladı.",
-   "link": "https://www.trthaber.com/haber/dunya/abdde-ulkeye-gelenlerden-daha-fazla-kisi-ayrildi-nufus-artisi-yavasladi-967005.html",
-   "zaman": "2026-12-18T06:14:00+03:00",
-   "kelimeler": [
-    "abd",
-    "artis",
-    "ayril",
-    "fazla",
-    "gelen",
-    "kisi",
-    "nufus",
-    "ulkey",
-    "yavas"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "a8cdcb1440d9"
-  },
   "4dc5b03df5c5": {
    "id": "4dc5b03df5c5",
    "kaynak": "TRT Haber",
@@ -20558,7 +20496,8 @@
    "durum": "yeni",
    "oncelikli": false,
    "diger_kaynaklar": [
-    "TRT Haber"
+    "TRT Haber",
+    "Hürriyet"
    ]
   },
   "e9622916a36a": {
@@ -23745,7 +23684,10 @@
     "yitir"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "AA"
+   ]
   },
   "6c38ac18948e": {
    "id": "6c38ac18948e",
@@ -23765,9 +23707,144 @@
    "durum": "tekrar",
    "oncelikli": true,
    "tekrar_of": "3d66da5c9459"
+  },
+  "45bfe03c9d15": {
+   "id": "45bfe03c9d15",
+   "kaynak": "AA",
+   "baslik": "Husiler: Suudi Arabistan'ın hava saldırısında aynı aileden 3 kişi yaşamını yitirdi",
+   "ozet": "Yemen'deki Husiler, Suudi Arabistan'a ait savaş uçaklarının düzenlediği hava saldırısında 1 anne ile 2 çocuğunun hayatını kaybettiğini, kadın ve çocuklardan oluşan 4 kişinin ise yaralandığını ileri sürdü.",
+   "link": "https://www.aa.com.tr/tr/dunya/husiler-suudi-arabistanin-hava-saldirisinda-ayni-aileden-3-kisi-yasamini-yitirdi-/4165467",
+   "zaman": "2026-12-21T03:48:39+03:00",
+   "kelimeler": [
+    "ailed",
+    "arabi",
+    "ayni",
+    "hava",
+    "husil",
+    "in",
+    "kisi",
+    "saldi",
+    "suudi",
+    "yasam",
+    "yitir"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "a45c498941af"
+  },
+  "82fbc24ca047": {
+   "id": "82fbc24ca047",
+   "kaynak": "TRT Haber",
+   "baslik": "İsrail Çevre Bakanı, Filistinlilerin tutulduğu cezaevlerine timsahlı hendekler kurulması kararını iptal etti",
+   "ozet": "İsrail'in yeni Çevre Koruma Bakanı Noam Tibon, aşırı sağcı eski Ulusal Güvenlik Bakanı Itamar BenGvir'in Filistinli esirlerin tutulduğu hapishanelerin etrafını timsahlı hendeklerle çevirme planının önünü açan bakanlık kararını iptal etti.",
+   "link": "https://www.trthaber.com/haber/dunya/israil-cevre-bakani-filistinlilerin-tutuldugu-cezaevlerine-timsahli-hendekler-kurulmasi-kararini-iptal-etti-967267.html",
+   "zaman": "2026-12-21T05:42:00+03:00",
+   "kelimeler": [
+    "bakan",
+    "cevre",
+    "cezae",
+    "etti",
+    "filis",
+    "hende",
+    "iptal",
+    "israi",
+    "karar",
+    "kurul",
+    "timsa",
+    "tutul"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "a377a624e929": {
+   "id": "a377a624e929",
+   "kaynak": "TRT Haber",
+   "baslik": "Suriye'de öğrenci yurdunda çıkan yangında 50 kişi yaralandı",
+   "ozet": "Suriye'nin orta kesimindeki Hama kentinde bir üniversite yurdunda çıkan yangında, dumandan etkilenme ve izdiham sonucu 50 kişi yaralandı.",
+   "link": "https://www.trthaber.com/haber/dunya/suriyede-ogrenci-yurdunda-cikan-yanginda-50-kisi-yaralandi-967268.html",
+   "zaman": "2026-12-21T05:47:00+03:00",
+   "kelimeler": [
+    "50",
+    "cikan",
+    "kisi",
+    "ogren",
+    "suriy",
+    "yangi",
+    "yaral",
+    "yurdu"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "3cf5b5ff2078": {
+   "id": "3cf5b5ff2078",
+   "kaynak": "Hürriyet",
+   "baslik": "Cumhurbaşkanı Yardımcısı Yılmaz: Gıda ve konutta hayat pahalılığına karşı yeni adımlar atacağız",
+   "ozet": "Cumhurbaşkanı Yardımcısı Cevdet Yılmaz, \"Şu anki enflasyonun savaştan etkilenen kalemleriyle, savaştan etkilenmeyen kalemlerini ayrıştırdığınız zaman genel eğilimin aşağıya doğru olduğunu göreceksiniz.",
+   "link": "https://www.hurriyet.com.tr/gundem/cumhurbaskani-yardimcisi-yilmaz-gida-ve-konutta-hayat-pahaliligina-karsi-yeni-adimlar-atacagiz-43421235",
+   "zaman": "2026-12-21T06:00:00+03:00",
+   "kelimeler": [
+    "adiml",
+    "ataca",
+    "cumhu",
+    "gida",
+    "hayat",
+    "karsi",
+    "konut",
+    "pahal",
+    "yardi",
+    "yeni",
+    "yilma"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "0781ae8b86d3": {
+   "id": "0781ae8b86d3",
+   "kaynak": "Hürriyet",
+   "baslik": "Denizli’de İki otomobil çarpıştı: 2 ölü, 5 yaralı",
+   "ozet": "Denizli’nin Merkezefendi ilçesinde, iki otomobilin çarpıştığı kazada Volkan Özgen ile Hayrican Uzaldı hayatını kaybetti, 5 kişi yaralandı.",
+   "link": "https://www.hurriyet.com.tr/gundem/denizlide-iki-otomobil-carpisti-2-olu-5-yarali-43421236",
+   "zaman": "2026-12-21T06:02:16+03:00",
+   "kelimeler": [
+    "carpi",
+    "deniz",
+    "iki",
+    "olu",
+    "otomo",
+    "yaral"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "3d66da5c9459"
+  },
+  "833ac2e84ef9": {
+   "id": "833ac2e84ef9",
+   "kaynak": "Hürriyet",
+   "baslik": "Bu yıl çok erken geldi, yoğun bakımlar şimdiden doldu! \"Aralık-ocak tablosu kasımda başladı\"",
+   "ozet": "Resmî sürveyans verilerinde öne çıkan 'domuz gribi' dalgası yoğun bakımları kış ortasından önce zorlamaya başladı.",
+   "link": "https://www.hurriyet.com.tr/gundem/bu-yil-cok-erken-geldi-yogun-bakimlar-simdiden-doldu-aralik-ocak-tablosu-kasimda-basladi-43419051",
+   "zaman": "2026-12-21T06:05:24+03:00",
+   "kelimeler": [
+    "arali",
+    "bakim",
+    "basla",
+    "doldu",
+    "erken",
+    "geldi",
+    "kasim",
+    "ocak",
+    "simdi",
+    "tablo",
+    "yil",
+    "yogun"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "21.12 06:16:09  4 yeni haber",
   "21.12 05:46:21  3 yeni haber",
   "21.12 04:01:30  1 yeni haber",
   "21.12 03:41:30  2 yeni haber",
@@ -23966,8 +24043,7 @@
   "18.12 23:02:02  2 yeni haber",
   "18.12 22:46:06  5 yeni haber",
   "18.12 22:31:20  2 yeni haber",
-  "18.12 22:16:11  3 yeni haber",
-  "18.12 22:01:28  4 yeni haber"
+  "18.12 22:16:11  3 yeni haber"
  ],
  "otomatik": false
 }
