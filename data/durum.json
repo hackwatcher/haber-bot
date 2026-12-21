@@ -1,49 +1,5 @@
 {
  "haberler": {
-  "37b8a5d27355": {
-   "id": "37b8a5d27355",
-   "kaynak": "AA",
-   "baslik": "Fitch'e göre Orta Doğu'da gerilimin azalması 2027'de ekonomik büyümeyi destekleyebilir",
-   "ozet": "Uluslararası kredi derecelendirme kuruluşu Fitch Ratings, ABD-İran Savaşı'nda 2027'de gerilimin azalacağı varsayımına dayanan temel senaryosunda, bu gelişmenin Orta Doğu'da ekonomik büyümeyi desteklemesini beklediğini bildirdi.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/fitche-gore-orta-doguda-gerilimin-azalmasi-2027de-ekonomik-buyumeyi-destekleyebilir/4164172",
-   "zaman": "2026-12-18T21:19:00+03:00",
-   "kelimeler": [
-    "2027",
-    "azalm",
-    "buyum",
-    "deste",
-    "dogu",
-    "ekono",
-    "fitch",
-    "geril",
-    "gore",
-    "orta"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "84976de8600b": {
-   "id": "84976de8600b",
-   "kaynak": "Hürriyet",
-   "baslik": "R4+E4 Dışişleri Bakanları Toplantısı sonrası ortak bildirisi yayımlandı",
-   "ozet": "Dışişleri Bakanı Hakan Fidan’ın katılımıyla Berlin’de gerçekleştirilen R4+E4 Dışişleri Bakanları Toplantısı'nın ardından yayımlanan ortak bildiride, ABD-İsrail ile İran arasındaki çatışmaya ilişkin olarak mevcut durumdan duydukları endişeyi dile getirildi ve Körfez bölgesinde…",
-   "link": "https://www.hurriyet.com.tr/gundem/r4-e4-disisleri-bakanlari-toplantisi-sonrasi-ortak-bildirisi-yayimlandi-43419265",
-   "zaman": "2026-12-18T21:32:03+03:00",
-   "kelimeler": [
-    "bakan",
-    "bildi",
-    "disis",
-    "e4",
-    "ortak",
-    "r4",
-    "sonra",
-    "topla",
-    "yayim"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "392be962759c"
-  },
   "4b7efad9a315": {
    "id": "4b7efad9a315",
    "kaynak": "AA",
@@ -23892,9 +23848,50 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "3c03e8c416ea": {
+   "id": "3c03e8c416ea",
+   "kaynak": "AA",
+   "baslik": "Haldun Dormen, vefatının birinci yılında son rejisiyle anılacak",
+   "ozet": "Türk tiyatrosunun önemli isimlerinden Haldun Dormen, vefatının birinci yılında son kez yönetmen koltuğuna oturduğu \"Hisseli Harikalar Kumpanyası\" müzikaliyle anılacak.",
+   "link": "https://www.aa.com.tr/tr/kultur/haldun-dormen-vefatinin-birinci-yilinda-son-rejisiyle-anilacak/4166449",
+   "zaman": "2026-12-21T21:15:59+03:00",
+   "kelimeler": [
+    "anila",
+    "birin",
+    "dorme",
+    "haldu",
+    "rejis",
+    "vefat",
+    "yilin"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
+  },
+  "da1d5de5815d": {
+   "id": "da1d5de5815d",
+   "kaynak": "AA",
+   "baslik": "Ketaib Hizbullah: Irak Başbakanı Zeydi ile arabuluculuk sürecine gerek kalmadı",
+   "ozet": "Irak’ta İran destekli silahlı Şii gruplardan Ketaib Hizbullah’ın Güvenlik Sorumlusu Ebu Mücahid el-Assaf, Başbakan Ali ez-Zeydi ile yürütülen arabuluculuk girişimine artık gerek kalmadığını savundu.",
+   "link": "https://www.aa.com.tr/tr/dunya/ketaib-hizbullah-irak-basbakani-zeydi-ile-arabuluculuk-surecine-gerek-kalmadi/4166450",
+   "zaman": "2026-12-21T21:18:15+03:00",
+   "kelimeler": [
+    "arabu",
+    "basba",
+    "gerek",
+    "hizbu",
+    "irak",
+    "kalma",
+    "ketai",
+    "surec",
+    "zeydi"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "21.12 21:32:10  2 yeni haber",
   "21.12 21:16:09  3 yeni haber",
   "21.12 21:02:09  4 yeni haber",
   "21.12 20:46:07  5 yeni haber",
@@ -24093,8 +24090,7 @@
   "19.12 19:31:17  5 yeni haber",
   "19.12 19:16:09  3 yeni haber",
   "19.12 19:02:06  1 yeni haber",
-  "19.12 19:02:06  Akış okunamadı: AA: HTTPSConnectionPool(host='www.aa.com.tr', port=443): Read timed out. (read timeout=20)",
-  "19.12 18:46:18  1 yeni haber"
+  "19.12 19:02:06  Akış okunamadı: AA: HTTPSConnectionPool(host='www.aa.com.tr', port=443): Read timed out. (read timeout=20)"
  ],
  "otomatik": false
 }
