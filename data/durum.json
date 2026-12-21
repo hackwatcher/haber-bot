@@ -22,31 +22,6 @@
    "durum": "yeni",
    "oncelikli": false
   },
-  "ae87f423404f": {
-   "id": "ae87f423404f",
-   "kaynak": "AA",
-   "baslik": "Rapor: İsrailli casus yazılım şirketi Candiru, Android güvenlik açığıyla WeChat kullanıcılarını hedef aldı",
-   "ozet": "İsrailli casus yazılım şirketi Candiru'nun, WeChat'in Android uygulamasında, kullanıcının bağlantı adresine veya dosyaya tıklamasına gerek kalmadan çalışan bir güvenlik açığıyla WeChat kullanıcılarını hedef aldığı ortaya çıktı.",
-   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/rapor-israilli-casus-yazilim-sirketi-candiru-android-guvenlik-acigiyla-wechat-kullanicilarini-hedef-aldi/4164325",
-   "zaman": "2026-12-19T02:33:00+03:00",
-   "kelimeler": [
-    "acigi",
-    "aldi",
-    "andro",
-    "candi",
-    "casus",
-    "guven",
-    "hedef",
-    "israi",
-    "kulla",
-    "rapor",
-    "sirke",
-    "wecha",
-    "yazil"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "e97daf60e5bc": {
    "id": "e97daf60e5bc",
    "kaynak": "AA",
@@ -23250,7 +23225,10 @@
     "trabz"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "fbe53cc69ecb": {
    "id": "fbe53cc69ecb",
@@ -24073,6 +24051,23 @@
    ],
    "durum": "yeni",
    "oncelikli": true
+  },
+  "876139bba5ce": {
+   "id": "876139bba5ce",
+   "kaynak": "TRT Haber",
+   "baslik": "Trabzonspor'da puan kayıpları sürdü",
+   "ozet": "Süper Lig'in 16. haftasında Kocaelispor'a sahasında 10 yenilen Trabzonspor, bu sezon resmi maçlarda ilk kez art arda 3 yenilgi yaşadı.",
+   "link": "https://www.trthaber.com/haber/spor/trabzonsporda-puan-kayiplari-surdu-967385.html",
+   "zaman": "2026-12-22T02:29:00+03:00",
+   "kelimeler": [
+    "kayip",
+    "puan",
+    "surdu",
+    "trabz"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "4137a354d4d7"
   }
  },
  "kayit": [
