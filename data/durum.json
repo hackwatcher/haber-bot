@@ -1,115 +1,5 @@
 {
  "haberler": {
-  "5b2076575079": {
-   "id": "5b2076575079",
-   "kaynak": "AA",
-   "baslik": "Sosyal korumaya 2025'te yaklaşık 6 trilyon 826 milyar lira harcandı",
-   "ozet": "Türkiye'de 2025'te sosyal koruma harcamaları bir önceki yıla göre yüzde 37,5 artışla 6 trilyon 825 milyar 981 milyon lira olurken, en fazla yardımı emekliler ve yaşlılar aldı.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/sosyal-korumaya-2025te-yaklasik-6-trilyon-826-milyar-lira-harcandi/4163402",
-   "zaman": "2026-12-18T10:32:16+03:00",
-   "kelimeler": [
-    "2025",
-    "826",
-    "harca",
-    "korum",
-    "lira",
-    "milya",
-    "sosya",
-    "te",
-    "trily",
-    "yakla"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "264335cf3f56"
-  },
-  "aa13715c8a2c": {
-   "id": "aa13715c8a2c",
-   "kaynak": "BBC Türkçe",
-   "baslik": "Gazze'de görev yapacak polislerin eğitimi için Barış Kurulu ve Mısır arasında anlaşma imzalandı",
-   "ozet": "Mısır, ABD Başkanı Donald Trump'ın kurduğu Barış Kurulu ve ABD destekli Filistin yönetimiyle imzalanan anlaşma kapsamında Gazze'de görev yapacak yeni sivil polis gücünü eğitecek.",
-   "link": "https://www.bbc.com/turkce/articles/cx7v224qydd7o",
-   "zaman": "2026-12-18T10:37:08+03:00",
-   "kelimeler": [
-    "anlas",
-    "arasi",
-    "baris",
-    "egiti",
-    "gazze",
-    "gorev",
-    "imzal",
-    "kurul",
-    "misir",
-    "polis",
-    "yapac"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "fc9e50ecb070": {
-   "id": "fc9e50ecb070",
-   "kaynak": "AA",
-   "baslik": "\"Hakemler dosyası\" soruşturmasında 6 şüpheli gözaltına alındı",
-   "ozet": "İstanbul'da \"Hakemler dosyası\" olarak bilinen soruşturma kapsamında 6 şüpheli gözaltına alındı.",
-   "link": "https://www.aa.com.tr/tr/gundem/hakemler-dosyasi-sorusturmasinda-6-supheli-gozaltina-alindi/4163416",
-   "zaman": "2026-12-18T10:41:06+03:00",
-   "kelimeler": [
-    "alind",
-    "dosya",
-    "gozal",
-    "hakem",
-    "sorus",
-    "suphe"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "TRT Haber",
-    "Hürriyet"
-   ]
-  },
-  "857c5cbe94d8": {
-   "id": "857c5cbe94d8",
-   "kaynak": "AA",
-   "baslik": "Katar, ABD ile İran arasındaki anlaşmazlıkları sona erdirecek kapsamlı bir anlaşma temenni ediyor",
-   "ozet": "Katar Başbakanı ve Dışişleri Bakanı Muhammed bin Abdurrahman, ülkesinin ABD ile İran arasındaki anlaşmazlıkları sona erdirecek ve kalıcı barışın temellerini atacak kapsamlı bir anlaşmaya varılmasını temenni ettiğini belirtti.",
-   "link": "https://www.aa.com.tr/tr/dunya/katar-abd-ile-iran-arasindaki-anlasmazliklari-sona-erdirecek-kapsamli-bir-anlasma-temenni-ediyor/4163420",
-   "zaman": "2026-12-18T10:44:09+03:00",
-   "kelimeler": [
-    "abd",
-    "anlas",
-    "arasi",
-    "ediyo",
-    "erdir",
-    "iran",
-    "kapsa",
-    "katar",
-    "sona",
-    "temen"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "ed912a48d874": {
-   "id": "ed912a48d874",
-   "kaynak": "TRT Haber",
-   "baslik": "Sosyal korumaya 2025'te 6,8 trilyon lira harcandı",
-   "ozet": "Türkiye'de 2025'te sosyal koruma harcamaları bir önceki yıla göre yüzde 37,5 artışla 6 trilyon 825 milyar 981 milyon lira olurken, en fazla yardımı emekliler ve yaşlılar aldı.",
-   "link": "https://www.trthaber.com/haber/ekonomi/sosyal-korumaya-2025te-68-trilyon-lira-harcandi-967050.html",
-   "zaman": "2026-12-18T10:36:00+03:00",
-   "kelimeler": [
-    "2025",
-    "harca",
-    "korum",
-    "lira",
-    "sosya",
-    "te",
-    "trily"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "264335cf3f56"
-  },
   "ffde7620d23e": {
    "id": "ffde7620d23e",
    "kaynak": "BBC Türkçe",
@@ -22816,7 +22706,10 @@
     "uyele"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "147b7f9db841": {
    "id": "147b7f9db841",
@@ -22936,8 +22829,17 @@
     "mudur",
     "tcdd"
    ],
-   "durum": "yeni",
-   "oncelikli": true
+   "durum": "paylasildi",
+   "oncelikli": true,
+   "paylasildi": "2026-12-21T10:48:16.762568+03:00",
+   "ig_id": "18135860422693276",
+   "reels_id": "17874043149663334",
+   "story_id": null,
+   "yorum_id": null,
+   "fb_id": null,
+   "fb_reels_id": "3555396064662821",
+   "slayt": 5,
+   "kanca": "77 İŞÇİ ALINACAK"
   },
   "ee29d748a58c": {
    "id": "ee29d748a58c",
@@ -22978,9 +22880,143 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "d664bcd04e94": {
+   "id": "d664bcd04e94",
+   "kaynak": "Hürriyet",
+   "baslik": "22 yıldır aynı bayrağın nöbetinde... 75 yaşındaki Fariz Batu'nun gurur veren görevi",
+   "ozet": "İzmir'de 75 yaşındaki Fariz Batu, Kadifekale'de 40 metre yükseklikte dalgalanan dev Türk bayrağını 22 yıldır koruyup gözetiyor.",
+   "link": "https://www.hurriyet.com.tr/gundem/22-yildir-ayni-bayragin-nobetinde-75-yasindaki-fariz-batunun-gurur-veren-gorevi-43421365",
+   "zaman": "2026-12-21T10:20:00+03:00",
+   "kelimeler": [
+    "22",
+    "75",
+    "ayni",
+    "batu",
+    "bayra",
+    "fariz",
+    "gorev",
+    "gurur",
+    "nobet",
+    "nun",
+    "veren",
+    "yasin",
+    "yildi"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "acac3832ce24": {
+   "id": "acac3832ce24",
+   "kaynak": "TRT Haber",
+   "baslik": "Brent petrolün varili 87,90 dolardan işlem görüyor",
+   "ozet": "Brent petrolün şubat vadeli varil fiyatı, uluslararası piyasalarda 87,90 dolar seviyesinde bulunuyor.",
+   "link": "https://www.trthaber.com/haber/dunya/brent-petrolun-varili-8790-dolardan-islem-goruyor-967295.html",
+   "zaman": "2026-12-21T10:25:00+03:00",
+   "kelimeler": [
+    "87",
+    "90",
+    "brent",
+    "dolar",
+    "goruy",
+    "islem",
+    "petro",
+    "varil"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "ee13f0e84611": {
+   "id": "ee13f0e84611",
+   "kaynak": "TRT Haber",
+   "baslik": "ABD'de Kongre üyeleri, katil İsrail'e 7 milyar dolarlık saldırı silahları satış planına karşı çıkıyor",
+   "ozet": "ABD'de Demokrat Temsilciler Meclisi üyesi Katherine Clark ve bağımsız Senatör Bernie Sanders, Donald Trump yönetiminin İsrail'e yönelik planladığı yaklaşık 7 milyar dolarlık silah satışına karşı çıktı.",
+   "link": "https://www.trthaber.com/haber/dunya/abdde-kongre-uyeleri-katil-israile-7-milyar-dolarlik-saldiri-silahlari-satis-planina-karsi-cikiyor-967296.html",
+   "zaman": "2026-12-21T10:27:00+03:00",
+   "kelimeler": [
+    "abd",
+    "cikiy",
+    "dolar",
+    "israi",
+    "karsi",
+    "katil",
+    "kongr",
+    "milya",
+    "plani",
+    "saldi",
+    "satis",
+    "silah",
+    "uyele"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "4af5372aa0fa"
+  },
+  "e6a4b35f2545": {
+   "id": "e6a4b35f2545",
+   "kaynak": "AA",
+   "baslik": "TÜBİTAK'ın araştırmacı ve öğrencilere sunduğu burs miktarları artırıldı",
+   "ozet": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, TÜBİTAK'ın gelecek yıl araştırmacı ve öğrencilere vereceği burs miktarlarını artırdıklarını bildirdi.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/tubitakin-arastirmaci-ve-ogrencilere-sundugu-burs-miktarlari-artirildi/4165585",
+   "zaman": "2026-12-21T10:29:06+03:00",
+   "kelimeler": [
+    "arast",
+    "artir",
+    "burs",
+    "in",
+    "mikta",
+    "ogren",
+    "sundu",
+    "tubit"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "a233f940ae9a": {
+   "id": "a233f940ae9a",
+   "kaynak": "AA",
+   "baslik": "ABD'de Murdoch medyasının Başkan Yardımcısı Vance'in önünü kesmeye çalıştığı iddiası",
+   "ozet": "ABD Başkan Yardımcısı JD Vance'e yakın kaynaklar, medya patronu Rupert Murdoch'a ait yayın organlarının 2028 başkanlık seçimi ön seçimleri öncesinde Vance'in önünü kesmeye çalıştığını iddia etti.",
+   "link": "https://www.aa.com.tr/tr/dunya/abdde-murdoch-medyasinin-baskan-yardimcisi-vancein-onunu-kesmeye-calistigi-iddiasi/4165587",
+   "zaman": "2026-12-21T10:31:06+03:00",
+   "kelimeler": [
+    "abd",
+    "baska",
+    "calis",
+    "iddia",
+    "in",
+    "kesme",
+    "medya",
+    "murdo",
+    "onunu",
+    "vance",
+    "yardi"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "eed3e9f99032": {
+   "id": "eed3e9f99032",
+   "kaynak": "AA",
+   "baslik": "Doğu Anadolu'da dondurucu soğuklar etkisini sürdürüyor",
+   "ozet": "Erzurum, Kars, Tunceli, Ardahan ve Ağrı'da dondurucu soğuklar etkisini sürdürüyor.",
+   "link": "https://www.aa.com.tr/tr/gundem/dogu-anadoluda-dondurucu-soguklar-etkisini-surduruyor/4165588",
+   "zaman": "2026-12-21T10:32:14+03:00",
+   "kelimeler": [
+    "anado",
+    "dogu",
+    "dondu",
+    "etkis",
+    "soguk",
+    "surdu"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "21.12 10:48:16  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): AA · TCDD İşletmesi Genel Müdürlüğü 77 işçi istihdam edecek",
+  "21.12 10:46:02  5 yeni haber",
   "21.12 10:31:15  3 yeni haber",
   "21.12 10:24:31  12 yeni haber",
   "21.12 10:01:32  12 yeni haber",
@@ -23178,9 +23214,7 @@
   "19.12 07:03:32  Paylaşıldı (otomatik, 5 slaytlık karusel + Story + Facebook): XHABER · İzmir Otogarı’nın 2027 yılı yeni ücret tarifesi belirlendi:",
   "19.12 07:01:34  1 yeni haber",
   "19.12 06:31:19  1 yeni haber",
-  "19.12 06:16:02  1 yeni haber",
-  "19.12 04:16:13  4 yeni haber",
-  "19.12 04:01:25  1 yeni haber"
+  "19.12 06:16:02  1 yeni haber"
  ],
  "otomatik": false
 }
