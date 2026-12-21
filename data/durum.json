@@ -20556,7 +20556,10 @@
     "yaral"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "e9622916a36a": {
    "id": "e9622916a36a",
@@ -23684,9 +23687,88 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "789a795222a0": {
+   "id": "789a795222a0",
+   "kaynak": "TRT Haber",
+   "baslik": "Kolombiya'da silahlı saldırı: 8 kişi öldürüldü",
+   "ozet": "Kolombiya'nın batısındaki Risaralda yönetim bölgesinde düzenlenen silahlı saldırıda 8 kişi hayatını kaybetti, 7 kişi yaralandı.",
+   "link": "https://www.trthaber.com/haber/dunya/kolombiyada-silahli-saldiri-8-kisi-olduruldu-967263.html",
+   "zaman": "2026-12-21T05:25:00+03:00",
+   "kelimeler": [
+    "kisi",
+    "kolom",
+    "oldur",
+    "saldi",
+    "silah"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "e9fe304fe460": {
+   "id": "e9fe304fe460",
+   "kaynak": "TRT Haber",
+   "baslik": "Arap Koalisyonu: Husiler, Cazan'daki liman iskelesine saldırı düzenledi",
+   "ozet": "Yemen'de meşru hükümeti destekleyen Suudi Arabistan öncülüğündeki Arap Koalisyonu, İran destekli Husilerin Suudi Arabistan'ın Cazan kentindeki bir liman iskelesine saldırı düzenlediğini duyurdu.",
+   "link": "https://www.trthaber.com/haber/dunya/arap-koalisyonu-husiler-cazandaki-liman-iskelesine-saldiri-duzenledi-967264.html",
+   "zaman": "2026-12-21T05:29:00+03:00",
+   "kelimeler": [
+    "arap",
+    "cazan",
+    "daki",
+    "duzen",
+    "husil",
+    "iskel",
+    "koali",
+    "liman",
+    "saldi"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "a45c498941af": {
+   "id": "a45c498941af",
+   "kaynak": "TRT Haber",
+   "baslik": "Husiler: Suudi Arabistan'ın hava saldırısında 3 kişi yaşamını yitirdi",
+   "ozet": "Yemen'deki Husiler, Suudi Arabistan'a ait savaş uçaklarının düzenlediği hava saldırısında 1 anne ile 2 çocuğunun hayatını kaybettiğini, kadın ve çocuklardan oluşan 4 kişinin ise yaralandığını ileri sürdü.",
+   "link": "https://www.trthaber.com/haber/dunya/husiler-suudi-arabistanin-hava-saldirisinda-3-kisi-yasamini-yitirdi-967265.html",
+   "zaman": "2026-12-21T05:33:00+03:00",
+   "kelimeler": [
+    "arabi",
+    "hava",
+    "husil",
+    "in",
+    "kisi",
+    "saldi",
+    "suudi",
+    "yasam",
+    "yitir"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "6c38ac18948e": {
+   "id": "6c38ac18948e",
+   "kaynak": "TRT Haber",
+   "baslik": "Denizlide iki otomobil çarpıştı: 2 ölü, 5 yaralı",
+   "ozet": "Denizlinin Merkezefendi ilçesinde, iki otomobilin çarpıştığı kazada V.Ö. ile H.U. hayatını kaybetti, 5 kişi yaralandı.",
+   "link": "https://www.trthaber.com/haber/turkiye/denizlide-iki-otomobil-carpisti-2-olu-5-yarali-967266.html",
+   "zaman": "2026-12-21T05:35:00+03:00",
+   "kelimeler": [
+    "carpi",
+    "deniz",
+    "iki",
+    "olu",
+    "otomo",
+    "yaral"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "3d66da5c9459"
   }
  },
  "kayit": [
+  "21.12 05:46:21  3 yeni haber",
   "21.12 04:01:30  1 yeni haber",
   "21.12 03:41:30  2 yeni haber",
   "21.12 03:11:15  1 yeni haber",
@@ -23885,8 +23967,7 @@
   "18.12 22:46:06  5 yeni haber",
   "18.12 22:31:20  2 yeni haber",
   "18.12 22:16:11  3 yeni haber",
-  "18.12 22:01:28  4 yeni haber",
-  "18.12 21:46:39  3 yeni haber"
+  "18.12 22:01:28  4 yeni haber"
  ],
  "otomatik": false
 }
