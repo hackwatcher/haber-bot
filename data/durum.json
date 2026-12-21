@@ -1,32 +1,5 @@
 {
  "haberler": {
-  "42e69feb81a0": {
-   "id": "42e69feb81a0",
-   "kaynak": "AA",
-   "baslik": "Dışişleri Bakanı Fidan, Türkiye'nin sınamalar karşısında yapıcı ve öncü rolünü sürdüreceğini bildirdi",
-   "ozet": "Dışişleri Bakanı Hakan Fidan, Ankara'nın ortak sınamalar karşısında somut işbirliğinin geliştirilmesi için yapıcı ve öncü rolünü kararlılıkla sürdüreceğini bildirdi.",
-   "link": "https://www.aa.com.tr/tr/gundem/disisleri-bakani-fidan-turkiyenin-sinamalar-karsisinda-yapici-ve-oncu-rolunu-surdurecegini-bildirdi/4164252",
-   "zaman": "2026-12-18T23:15:34+03:00",
-   "kelimeler": [
-    "bakan",
-    "bildi",
-    "disis",
-    "fidan",
-    "karsi",
-    "nin",
-    "oncu",
-    "rolun",
-    "sinam",
-    "surdu",
-    "turki",
-    "yapic"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "TRT Haber"
-   ]
-  },
   "043300bcb996": {
    "id": "043300bcb996",
    "kaynak": "TRT Haber",
@@ -23240,7 +23213,10 @@
     "tutuk"
    ],
    "durum": "yeni",
-   "oncelikli": true
+   "oncelikli": true,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "84da25bd90b0": {
    "id": "84da25bd90b0",
@@ -24003,9 +23979,94 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "5893b6e74968": {
+   "id": "5893b6e74968",
+   "kaynak": "TRT Haber",
+   "baslik": "Çukurova Belediyesi'ne yolsuzluk soruşturmasında 2 tutuklama",
+   "ozet": "Adana'da Çukurova Belediyesi'ne yönelik yürütülen yolsuzluk soruşturması kapsamında 2 şüpheli daha tutuklandı.",
+   "link": "https://www.trthaber.com/haber/turkiye/cukurova-belediyesine-yolsuzluk-sorusturmasinda-2-tutuklama-967377.html",
+   "zaman": "2026-12-21T22:57:00+03:00",
+   "kelimeler": [
+    "beled",
+    "cukur",
+    "sorus",
+    "tutuk",
+    "yolsu"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "94695e555d8c"
+  },
+  "abfa406eea87": {
+   "id": "abfa406eea87",
+   "kaynak": "AA",
+   "baslik": "Milli satranççı Yağız Kaan Erdoğmuş, Azerbaycan'da yıldırım kategorisinde birinci oldu",
+   "ozet": "Büyükusta (GM) ünvanlı Yağız Kaan Erdoğmuş, Azerbaycan'da düzenlenen Vugar Gashimov Anma Satranç Turnuvası'nda yıldırım kategorisinde birinci, genel sıralamada ikinci oldu.",
+   "link": "https://www.aa.com.tr/tr/spor/milli-satrancci-yagiz-kaan-erdogmus-azerbaycanda-yildirim-kategorisinde-birinci-oldu/4166513",
+   "zaman": "2026-12-21T23:03:07+03:00",
+   "kelimeler": [
+    "azerb",
+    "birin",
+    "erdog",
+    "kaan",
+    "kateg",
+    "milli",
+    "satra",
+    "yagiz",
+    "yildi"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "05d55e6f05ef": {
+   "id": "05d55e6f05ef",
+   "kaynak": "AA",
+   "baslik": "Rusya, Arktik'te 2 trilyon metreküp rezervli gaz sahasını devreye aldı",
+   "ozet": "Rusya Devlet Başkanı Vladimir Putin, Arktik bölgesinde yaklaşık 2 trilyon metreküp doğal gaz rezervine sahip Harasavey sahasını devreye aldı.",
+   "link": "https://www.aa.com.tr/tr/dunya/rusya-arktikte-2-trilyon-metrekup-rezervli-gaz-sahasini-devreye-aldi/4166516",
+   "zaman": "2026-12-21T23:04:53+03:00",
+   "kelimeler": [
+    "aldi",
+    "arkti",
+    "devre",
+    "gaz",
+    "metre",
+    "rezer",
+    "rusya",
+    "sahas",
+    "te",
+    "trily"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "d143b378d323": {
+   "id": "d143b378d323",
+   "kaynak": "AA",
+   "baslik": "AK Parti Genel Başkan Yardımcısı Terzioğlu, şehit aileleri ve gazilerle bir araya geldi",
+   "ozet": "AK Parti Genel Başkan Yardımcısı ve Sosyal Politikalar Başkanı Hülya Terzioğlu, Türkiye Harp Malulü Gaziler, Şehit Dul ve Yetimleri Derneğini ziyaret ederek, şehit aileleri ve gazilerle bir araya geldi.",
+   "link": "https://www.aa.com.tr/tr/gundem/ak-parti-genel-baskan-yardimcisi-terzioglu-sehit-aileleri-ve-gazilerle-bir-araya-geldi/4166519",
+   "zaman": "2026-12-21T23:08:12+03:00",
+   "kelimeler": [
+    "ailel",
+    "ak",
+    "araya",
+    "baska",
+    "gazil",
+    "geldi",
+    "genel",
+    "parti",
+    "sehit",
+    "terzi",
+    "yardi"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "21.12 23:16:05  3 yeni haber",
   "21.12 23:01:31  3 yeni haber",
   "21.12 22:46:01  2 yeni haber",
   "21.12 22:31:21  5 yeni haber",
@@ -24204,8 +24265,7 @@
   "19.12 21:16:05  1 yeni haber",
   "19.12 21:01:20  2 yeni haber",
   "19.12 20:46:03  1 yeni haber",
-  "19.12 20:16:13  3 yeni haber",
-  "19.12 20:04:37  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): AA · A Milli Kadın Hentbol Takımı'nın Dünya Şampiyonası Elemeleri'ndeki rak"
+  "19.12 20:16:13  3 yeni haber"
  ],
  "otomatik": false
 }
