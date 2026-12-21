@@ -1,100 +1,5 @@
 {
  "haberler": {
-  "ffde7620d23e": {
-   "id": "ffde7620d23e",
-   "kaynak": "BBC Türkçe",
-   "baslik": "'Siber güvenlikte kaos dönemi başladı': Bir yapay zeka aracı siber saldırıları nasıl hızlandırıyor?",
-   "ozet": "Hacker saldırılarındaki benzeri görülmemiş küresel artışta hiçbir sektör güvende görünmüyor. Büyük markalar, seyahat ve ulaşım şirketleri, finans ve sağlık kuruluşları, hatta siber güvenlik şirketleri de saldırıların hedefi oldu.",
-   "link": "https://www.bbc.com/turkce/articles/cw4gnnr8r5rvo",
-   "zaman": "2026-12-18T10:46:41+03:00",
-   "kelimeler": [
-    "araci",
-    "basla",
-    "donem",
-    "guven",
-    "hizla",
-    "kaos",
-    "nasil",
-    "saldi",
-    "siber",
-    "yapay",
-    "zeka"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "95f15811fd98"
-  },
-  "f4a7ebbc671f": {
-   "id": "f4a7ebbc671f",
-   "kaynak": "AA",
-   "baslik": "SGK'nin e-Devlet hizmetlerini kullanım sayısı 1,4 milyarı aştı",
-   "ozet": "Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, Sosyal Güvenlik Kurumunun (SGK) e-Devlet'ten sunduğu hizmetlerin kullanım sayısının bu yıl 1,4 milyarı aştığını bildirdi.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/sgknin-e-devlet-hizmetlerini-kullanim-sayisi-1-4-milyari-asti/4163422",
-   "zaman": "2026-12-18T10:47:13+03:00",
-   "kelimeler": [
-    "asti",
-    "devle",
-    "hizme",
-    "kulla",
-    "milya",
-    "nin",
-    "sayis",
-    "sgk"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "TRT Haber"
-   ]
-  },
-  "85d1d5278021": {
-   "id": "85d1d5278021",
-   "kaynak": "TRT Haber",
-   "baslik": "SGK'nın eDevlet hizmetlerini kullanım sayısı 1,4 milyarı aştı",
-   "ozet": "Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, Sosyal Güvenlik Kurumunun SGK eDevlet'ten sunduğu hizmetlerin kullanım sayısının bu yıl 1,4 milyarı aştığını bildirdi.",
-   "link": "https://www.trthaber.com/haber/ekonomi/sgknin-e-devlet-hizmetlerini-kullanim-sayisi-14-milyari-asti-967051.html",
-   "zaman": "2026-12-18T10:49:00+03:00",
-   "kelimeler": [
-    "asti",
-    "edevl",
-    "hizme",
-    "kulla",
-    "milya",
-    "nin",
-    "sayis",
-    "sgk"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "f4a7ebbc671f"
-  },
-  "b73418ae9437": {
-   "id": "b73418ae9437",
-   "kaynak": "AA",
-   "baslik": "İsrail'in yardım girişini kısıtladığı Gazze'de 33 günlük bir bebek soğuktan hayatını kaybetti",
-   "ozet": "İsrail ordusunun insani yardım ve malzeme girişini kısıtladığı Gazze Şeridi'nde 33 günlük bir bebeğin soğuktan yaşamını yitirdiği bildirildi.",
-   "link": "https://www.aa.com.tr/tr/dunya/israilin-yardim-girisini-kisitladigi-gazzede-33-gunluk-bir-bebek-soguktan-hayatini-kaybetti/4163429",
-   "zaman": "2026-12-18T10:52:16+03:00",
-   "kelimeler": [
-    "33",
-    "bebek",
-    "gazze",
-    "giris",
-    "gunlu",
-    "hayat",
-    "in",
-    "israi",
-    "kaybe",
-    "kisit",
-    "soguk",
-    "yardi"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "TRT Haber"
-   ]
-  },
   "26bb83b55068": {
    "id": "26bb83b55068",
    "kaynak": "Hürriyet",
@@ -22970,7 +22875,10 @@
     "tubit"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "a233f940ae9a": {
    "id": "a233f940ae9a",
@@ -23012,9 +22920,96 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "447fbe982b8e": {
+   "id": "447fbe982b8e",
+   "kaynak": "Hürriyet",
+   "baslik": "Yoldan geçen aracın titreşimini bile kaydediyor: Binaların röntgenini çeken erken uyarı sistemi",
+   "ozet": "Kampüsteki binalara yerleştirilen ivmeölçerlerle yapıların hareketini tansiyon gibi ölçen bilim insanları, sarsıntıları 40 saniye öncesinden tespit ederek can güvenliği için kritik zaman kazandırıyor.",
+   "link": "https://www.hurriyet.com.tr/gundem/yoldan-gecen-aracin-titresimini-bile-kaydediyor-binalarin-rontgenini-ceken-erken-uyari-sistemi-43421386",
+   "zaman": "2026-12-21T10:34:00+03:00",
+   "kelimeler": [
+    "araci",
+    "bile",
+    "binal",
+    "ceken",
+    "erken",
+    "gecen",
+    "kayde",
+    "rontg",
+    "siste",
+    "titre",
+    "uyari",
+    "yolda"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
+  },
+  "cce80023d823": {
+   "id": "cce80023d823",
+   "kaynak": "Hürriyet",
+   "baslik": "Aydınlı vatandaşın ismiyle imtihanı: 'Duyanlar gülüyor, tekrar soruyor... Öğretmenim değiştirmek istemişti'",
+   "ozet": "Aydın'ın İncirliova ilçesinde yaşayan 51 yaşındaki Sayın Alaca'nın ismini duyanlar şaşkınlık yaşıyor. Doğduğu gün nüfus sayımı olduğunu, memurların önerisi ile ailesinin bu ismi koyduğunu söyleyen Alaca, \"Öğretmenim de 'Sayın' diye isim olmaz, senin adın Saim olsun' derdi.",
+   "link": "https://www.hurriyet.com.tr/gundem/aydinli-vatandasin-ismiyle-imtihani-duyanlar-guluyor-tekrar-soruyor-ogretmenim-degistirmek-istemisti-43421381",
+   "zaman": "2026-12-21T10:37:00+03:00",
+   "kelimeler": [
+    "aydin",
+    "degis",
+    "duyan",
+    "guluy",
+    "imtih",
+    "ismiy",
+    "istem",
+    "ogret",
+    "soruy",
+    "tekra",
+    "vatan"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "ff29c9644bd8": {
+   "id": "ff29c9644bd8",
+   "kaynak": "TRT Haber",
+   "baslik": "TÜBİTAK'ın burs miktarları artırıldı",
+   "ozet": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, TÜBİTAK'ın gelecek yıl araştırmacı ve öğrencilere vereceği burs miktarlarını artırdıklarını duyurdu.",
+   "link": "https://www.trthaber.com/haber/egitim/tubitakin-burs-miktarlari-artirildi-967297.html",
+   "zaman": "2026-12-21T10:45:00+03:00",
+   "kelimeler": [
+    "artir",
+    "burs",
+    "in",
+    "mikta",
+    "tubit"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "e6a4b35f2545"
+  },
+  "90e4a075c897": {
+   "id": "90e4a075c897",
+   "kaynak": "Hürriyet",
+   "baslik": "Van'da deprem sonrası hayvanlar için seferberlik! 22 dev çadır kuruldu",
+   "ozet": "Van'ın Muradiye ilçesinde 5,7 büyüklüğündeki depremin ardından yıkılan ve ağır hasar gören ahırlardaki hayvanlar için ekipler harekete geçti. Dondurucu soğukta açıkta kalan hayvanların barınması amacıyla 50 metre uzunluğunda 22 çadır kuruldu.",
+   "link": "https://www.hurriyet.com.tr/gundem/vanda-deprem-sonrasi-hayvanlar-icin-seferberlik-22-dev-cadir-kuruldu-43421408",
+   "zaman": "2026-12-21T10:46:45+03:00",
+   "kelimeler": [
+    "22",
+    "cadir",
+    "depre",
+    "dev",
+    "hayva",
+    "kurul",
+    "sefer",
+    "sonra",
+    "van"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
   }
  },
  "kayit": [
+  "21.12 10:52:20  3 yeni haber",
   "21.12 10:48:16  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): AA · TCDD İşletmesi Genel Müdürlüğü 77 işçi istihdam edecek",
   "21.12 10:46:02  5 yeni haber",
   "21.12 10:31:15  3 yeni haber",
@@ -23213,8 +23208,7 @@
   "19.12 07:16:04  17 yeni haber",
   "19.12 07:03:32  Paylaşıldı (otomatik, 5 slaytlık karusel + Story + Facebook): XHABER · İzmir Otogarı’nın 2027 yılı yeni ücret tarifesi belirlendi:",
   "19.12 07:01:34  1 yeni haber",
-  "19.12 06:31:19  1 yeni haber",
-  "19.12 06:16:02  1 yeni haber"
+  "19.12 06:31:19  1 yeni haber"
  ],
  "otomatik": false
 }
