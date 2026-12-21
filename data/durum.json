@@ -13673,7 +13673,8 @@
     "uyari"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "789a795222a0": {
    "id": "789a795222a0",
@@ -22895,8 +22896,17 @@
     "sofor",
     "tasli"
    ],
-   "durum": "yeni",
-   "oncelikli": false
+   "durum": "paylasildi",
+   "oncelikli": false,
+   "paylasildi": "2026-12-22T01:34:19.838387+03:00",
+   "ig_id": "18508833331099306",
+   "reels_id": "18123449242997960",
+   "story_id": "18138398725832911",
+   "yorum_id": null,
+   "fb_id": null,
+   "fb_reels_id": "1720084369645362",
+   "slayt": 4,
+   "kanca": "TAŞLI KARTOPU"
   },
   "40a8f974d13c": {
    "id": "40a8f974d13c",
@@ -24063,9 +24073,85 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "695b44c9cb26": {
+   "id": "695b44c9cb26",
+   "kaynak": "AA",
+   "baslik": "İran Devrim Muhafızları Ordusu: Hürmüz Boğazı'ında mayına çarpan 2 petrol tankerinde patlama meydana geldi",
+   "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'ında mayına çarpan 2 petrol tankerinde patlama meydana geldiğini bildirdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/iran-devrim-muhafizlari-ordusu-hurmuz-bogaziinda-mayina-carpan-2-petrol-tankerinde-patlama-meydana-geldi/4166485",
+   "zaman": "2026-12-21T22:19:31+03:00",
+   "kelimeler": [
+    "bogaz",
+    "carpa",
+    "devri",
+    "geldi",
+    "hurmu",
+    "inda",
+    "iran",
+    "mayin",
+    "meyda",
+    "muhaf",
+    "ordus",
+    "patla",
+    "petro",
+    "tanke"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "bae506357237"
+  },
+  "af61d029a587": {
+   "id": "af61d029a587",
+   "kaynak": "AA",
+   "baslik": "Suudi Arabistan'ın doğu bölgesinde saldırı tehdidine karşı erken uyarı sistemi devreye girdi",
+   "ozet": "Yemen'deki İran destekli Husilerin hedefindeki Suudi Arabistan'ın doğu bölgesinde saldırı tehdidine karşı erken uyarı sisteminin devreye alındığı bildirildi.",
+   "link": "https://www.aa.com.tr/tr/dunya/suudi-arabistanin-dogu-bolgesinde-saldiri-tehdidine-karsi-erken-uyari-sistemi-devreye-girdi/4166633",
+   "zaman": "2026-12-22T01:20:35+03:00",
+   "kelimeler": [
+    "arabi",
+    "bolge",
+    "devre",
+    "dogu",
+    "erken",
+    "girdi",
+    "in",
+    "karsi",
+    "saldi",
+    "siste",
+    "suudi",
+    "tehdi",
+    "uyari"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "f2b63c5aec39"
+  },
+  "73f28a6116cb": {
+   "id": "73f28a6116cb",
+   "kaynak": "NTV",
+   "baslik": "Konya'da 6 katlı bina çöktü. Bir kişi hayatını kaybetti, 6 kişi sağ kurtarıldı",
+   "ozet": "Konya'da 6 katlı bir bina çöktü. Olayda bir kişi hayatını kaybetti. Enkazdan 6 kişi sağ kurtarıldı, temas halinde olunan 2 kişi için çalışmalar devam ediyor.",
+   "link": "https://www.ntv.com.tr/turkiye/konyada-6-katli-bina-coktu-bir-kisi-hayatini-kaybetti-6-kisi-sag-kurtarildi-1756622",
+   "zaman": "2026-12-22T01:24:31+03:00",
+   "kelimeler": [
+    "bina",
+    "coktu",
+    "hayat",
+    "katli",
+    "kaybe",
+    "kisi",
+    "konya",
+    "kurta",
+    "sag"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "b0ba1e330c6d"
   }
  },
  "kayit": [
+  "22.12 01:34:19  Paylaşıldı (otomatik, 4 slaytlık karusel + Reels + Story + Facebook_reels): XHABER · İstanbul'da bir şehirlerarası otobüs şoförünün kafasına taşlı kartopu ",
   "22.12 01:16:09  1 yeni haber",
   "22.12 00:46:16  1 yeni haber",
   "22.12 00:33:22  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): Hürriyet · Kahreden olay… Okul servisine isabet eden kurşun Sümeyye'yi hayattan k",
@@ -24264,8 +24350,7 @@
   "19.12 22:46:11  2 yeni haber",
   "19.12 22:31:49  3 yeni haber",
   "19.12 22:16:08  4 yeni haber",
-  "19.12 22:02:06  1 yeni haber",
-  "19.12 21:48:31  1 yeni haber"
+  "19.12 22:02:06  1 yeni haber"
  ],
  "otomatik": false
 }
