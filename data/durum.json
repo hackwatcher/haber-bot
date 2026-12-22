@@ -1,25 +1,5 @@
 {
  "haberler": {
-  "06a2486c6292": {
-   "id": "06a2486c6292",
-   "kaynak": "Hürriyet",
-   "baslik": "ABD istihbaratı: Sırbistan'daki patlamadan Rusya sorumlu",
-   "ozet": "ABD istihbarat kurumlarının, Sırbistan'ın başkenti Belgrad yakınlarındaki Baric'te faaliyet gösteren mühimmat fabrikasında meydana gelen ve 16 kişinin ölümüne yol açan patlamadan Rus istihbaratının sorumlu olduğunu değerlendirdiği öne sürüldü.",
-   "link": "https://www.hurriyet.com.tr/gundem/abd-istihbarati-sirbistandaki-patlamadan-rusya-sorumlu-43420348",
-   "zaman": "2026-12-20T00:34:00+03:00",
-   "kelimeler": [
-    "abd",
-    "daki",
-    "istih",
-    "patla",
-    "rusya",
-    "sirbi",
-    "sorum"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "1d7e97f0f42f"
-  },
   "6a0fb6b365b8": {
    "id": "6a0fb6b365b8",
    "kaynak": "NTV",
@@ -51,22 +31,6 @@
     "BBC Türkçe",
     "AA"
    ]
-  },
-  "e54dbc35abd8": {
-   "id": "e54dbc35abd8",
-   "kaynak": "Hürriyet",
-   "baslik": "Van'da 5.7 büyüklüğünde deprem",
-   "ozet": "Son dakika haberi... AFAD, saat 00.36'da merkez üssü Van'ın Muradiye ilçesi olan 5,7 büyüklüğünde deprem meydana geldiğini bildirdi.",
-   "link": "https://www.hurriyet.com.tr/gundem/live-son-dakika-vanda-5-7-buyuklugunde-deprem-43420351",
-   "zaman": "2026-12-20T00:46:00+03:00",
-   "kelimeler": [
-    "buyuk",
-    "depre",
-    "van"
-   ],
-   "durum": "tekrar",
-   "oncelikli": true,
-   "tekrar_of": "03a92835012a"
   },
   "197772fc27e2": {
    "id": "197772fc27e2",
@@ -30614,7 +30578,10 @@
     "yeni"
    ],
    "durum": "yeni",
-   "oncelikli": true
+   "oncelikli": true,
+   "diger_kaynaklar": [
+    "NTV"
+   ]
   },
   "9e8ebd4e05b8": {
    "id": "9e8ebd4e05b8",
@@ -30677,9 +30644,90 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "e99c35039ef2"
+  },
+  "f7444f8298ab": {
+   "id": "f7444f8298ab",
+   "kaynak": "Hürriyet",
+   "baslik": "İletişim Başkanı Duran: Gazeteciler için Türkçe yapay zeka modeli paylaşmayı hedefliyoruz",
+   "ozet": "İLETİŞİM Başkanı Burhanettin Duran, gazeteciler için 2 milyar parametreli, açık kaynaklı Türkçe dil modelini 2027 yılında paylaşmayı hedeflediklerini açıkladı.",
+   "link": "https://www.hurriyet.com.tr/gundem/iletisim-baskani-duran-gazeteciler-icin-turkce-yapay-zeka-modeli-paylasmayi-hedefliyoruz-43423594",
+   "zaman": "2026-12-23T00:26:46+03:00",
+   "kelimeler": [
+    "baska",
+    "duran",
+    "gazet",
+    "hedef",
+    "ileti",
+    "model",
+    "payla",
+    "turkc",
+    "yapay",
+    "zeka"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "7fe37c40a7d2": {
+   "id": "7fe37c40a7d2",
+   "kaynak": "TRT Haber",
+   "baslik": "TFF Tahkim Kurulu, bahis nedeniyle sevk edilen 447 kişiyi cezalandırdı",
+   "ozet": "Türkiye Futbol Federasyonu TFF Tahkim Kurulu, bahis eylemi sebebiyle PFDK'ye sevk edilen 448 kişiden 447'sini cezalandırdı.",
+   "link": "https://www.trthaber.com/haber/gundem/tff-tahkim-kurulu-bahis-nedeniyle-sevk-edilen-447-kisiyi-cezalandirdi-967548.html",
+   "zaman": "2026-12-23T00:27:00+03:00",
+   "kelimeler": [
+    "447",
+    "bahis",
+    "cezal",
+    "edile",
+    "kisiy",
+    "kurul",
+    "neden",
+    "sevk",
+    "tahki",
+    "tff"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "3915f557636b": {
+   "id": "3915f557636b",
+   "kaynak": "AA",
+   "baslik": "YÖK Üyeliklerine Seçme Kararı Resmi Gazete'de",
+   "ozet": "Yükseköğretim Kurulu (YÖK) Üyeliklerine Seçme Kararı, Resmi Gazete'de yayımlandı.",
+   "link": "https://www.aa.com.tr/tr/gundem/yok-uyeliklerine-secme-karari-resmi-gazetede/4167881",
+   "zaman": "2026-12-23T00:32:35+03:00",
+   "kelimeler": [
+    "gazet",
+    "karar",
+    "resmi",
+    "secme",
+    "uyeli"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
+  },
+  "971b39c5e8b4": {
+   "id": "971b39c5e8b4",
+   "kaynak": "NTV",
+   "baslik": "Yükseköğretim Kurulu üyeliklerine 4 yeni isim seçildi",
+   "ozet": "Yükseköğretim Kurulu (YÖK) üyeliklerine 4 yeni atama gerçekleşti.",
+   "link": "https://www.ntv.com.tr/turkiye/yuksekogretim-kurulu-uyeliklerine-4-yeni-isim-secildi-1756800",
+   "zaman": "2026-12-23T00:44:12+03:00",
+   "kelimeler": [
+    "isim",
+    "kurul",
+    "secil",
+    "uyeli",
+    "yeni",
+    "yukse"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "ceb830aeddf7"
   }
  },
  "kayit": [
+  "23.12 00:46:10  3 yeni haber",
   "23.12 00:33:20  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): TRT Haber · Türkiye'den Sudan'a başsağlığı mesajı",
   "23.12 00:31:22  1 yeni haber",
   "23.12 00:16:17  2 yeni haber",
@@ -30878,8 +30926,7 @@
   "20.12 22:46:04  1 yeni haber",
   "20.12 22:41:19  1 yeni haber",
   "20.12 22:31:29  1 yeni haber",
-  "20.12 22:16:36  1 yeni haber",
-  "20.12 22:01:37  4 yeni haber"
+  "20.12 22:16:36  1 yeni haber"
  ],
  "otomatik": false
 }
