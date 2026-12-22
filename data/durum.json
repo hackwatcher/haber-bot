@@ -1,75 +1,5 @@
 {
  "haberler": {
-  "00a097f6dd2d": {
-   "id": "00a097f6dd2d",
-   "kaynak": "AA",
-   "baslik": "Dışişleri Bakanı Fidan, 17. Büyükelçiler Konferansı'nda katılımcılara hitap etti",
-   "ozet": "Dışişleri Bakanı Hakan Fidan, Antalya'da düzenlenen 17. Büyükelçiler Konferansı'nda genel değerlendirme toplantısında hitapta bulundu.",
-   "link": "https://www.aa.com.tr/tr/gundem/disisleri-bakani-fidan-17-buyukelciler-konferansinda-katilimcilara-hitap-etti/4164654",
-   "zaman": "2026-12-19T17:20:09+03:00",
-   "kelimeler": [
-    "17",
-    "bakan",
-    "buyuk",
-    "disis",
-    "etti",
-    "fidan",
-    "hitap",
-    "katil",
-    "konfe",
-    "nda"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "c97372c89fed"
-  },
-  "4c68490d5231": {
-   "id": "4c68490d5231",
-   "kaynak": "AA",
-   "baslik": "Kosova'da eşcinsel evliliğin tanınmasına imkan sağlayacak tasarıya karşı protesto düzenlendi",
-   "ozet": "Kosova hükümetinin onaylayarak görüşülmek üzere Meclise gönderdiği Medeni Kanun Tasarısı'nın eşcinsel evliliğin tanınmasına imkan sağlayacak hükmünü içeren \"evlilik\" maddesine karşı başkent Priştine'de protesto düzenlendi.",
-   "link": "https://www.aa.com.tr/tr/dunya/kosovada-escinsel-evliligin-taninmasina-imkan-saglayacak-tasariya-karsi-protesto-duzenlendi/4164657",
-   "zaman": "2026-12-19T17:25:29+03:00",
-   "kelimeler": [
-    "duzen",
-    "escin",
-    "evlil",
-    "imkan",
-    "karsi",
-    "kosov",
-    "prote",
-    "sagla",
-    "tanin",
-    "tasar"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "5bbd3061bed3": {
-   "id": "5bbd3061bed3",
-   "kaynak": "AA",
-   "baslik": "Suriye, 4 barış gücü askerinin öldürülmesine dair BM liderliğinde uluslararası bağımsız soruşturma talep etti",
-   "ozet": "Suriye Dışişleri Bakanı Esad Hasan Şeybani, İsrail’in saldırısında barış gücünden 4 askerin öldürülmesi konusunda Birleşmiş Milletler (BM) liderliğinde bağımsız bir soruşturma açılması çağrısında bulundu.",
-   "link": "https://www.aa.com.tr/tr/dunya/suriye-4-baris-gucu-askerinin-oldurulmesine-dair-bm-liderliginde-uluslararasi-bagimsiz-sorusturma-talep-etti/4164660",
-   "zaman": "2026-12-19T17:28:17+03:00",
-   "kelimeler": [
-    "asker",
-    "bagim",
-    "baris",
-    "bm",
-    "dair",
-    "etti",
-    "gucu",
-    "lider",
-    "oldur",
-    "sorus",
-    "suriy",
-    "talep",
-    "ulusl"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "44ceaf81c310": {
    "id": "44ceaf81c310",
    "kaynak": "TRT Haber",
@@ -29159,7 +29089,8 @@
     "tepki"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "0acc1f139b15": {
    "id": "0acc1f139b15",
@@ -29661,7 +29592,8 @@
    "durum": "yeni",
    "oncelikli": false,
    "diger_kaynaklar": [
-    "Sözcü"
+    "Sözcü",
+    "AA"
    ]
   },
   "bea5f745ce85": {
@@ -29731,9 +29663,140 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "4aeafcad8b3c"
+  },
+  "b2d67f2e29b1": {
+   "id": "b2d67f2e29b1",
+   "kaynak": "Hürriyet",
+   "baslik": "AK Partili Ömer Çelik ve Efkan Ala'dan Özgür Özel'e tepki",
+   "ozet": "AK Parti Genel Başkan Yardımcısı ve Parti Sözcüsü Ömer Çelik ile AK Parti Genel Başkanvekili Efkan Ala, Özgür Özel'in Cumhurbaşkanı Recep Tayyip Erdoğan'a yönelik sözlerine sert tepki gösterdi.",
+   "link": "https://www.hurriyet.com.tr/gundem/ak-partili-omer-celik-ve-efkan-aladan-ozgur-ozele-tepki-43423170",
+   "zaman": "2026-12-22T16:31:00+03:00",
+   "kelimeler": [
+    "ak",
+    "ala",
+    "celik",
+    "dan",
+    "efkan",
+    "omer",
+    "ozel",
+    "ozgur",
+    "parti",
+    "tepki"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "ba9f677a851d"
+  },
+  "fa5b539c8a79": {
+   "id": "fa5b539c8a79",
+   "kaynak": "TRT Haber",
+   "baslik": "Özgür Özel ve 3 milletvekiline ait dokunulmazlık dosyaları Meclis'te",
+   "ozet": "Yeni Parti Genel Başkanı ve Manisa Milletvekili Özgür Özel, Ankara Milletvekili Umut Akdoğan, Erzincan Milletvekili Mustafa Sarıgül ile Malatya Milletvekili Veli Ağbaba'nın dokunulmazlık dosyaları TBMM Başkanlığına sunuldu.",
+   "link": "https://www.trthaber.com/haber/gundem/ozgur-ozel-ve-3-milletvekiline-ait-dokunulmazlik-dosyalari-mecliste-967508.html",
+   "zaman": "2026-12-22T17:07:00+03:00",
+   "kelimeler": [
+    "ait",
+    "dokun",
+    "dosya",
+    "mecli",
+    "mille",
+    "ozel",
+    "ozgur",
+    "te"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "d5ba31301a23": {
+   "id": "d5ba31301a23",
+   "kaynak": "Hürriyet",
+   "baslik": "Mezdeke dansçısı Aynur Kanbur cinayeti davasında tahliye taleplerine ret: Duruşma 15 Ocak'a ertelendi",
+   "ozet": "Şişli'de 10 yıl önce evinin önünde uğradığı silahlı saldırıda hayatını kaybeden Mezdeke dans grubu üyesi Aynur Kanbur cinayetine ilişkin davada mahkeme, tüm tutuklu sanıkların cezaevinde kalmasına hükmederek duruşmayı 15 Ocak 2027'ye erteledi.",
+   "link": "https://www.hurriyet.com.tr/gundem/mezdeke-danscisi-aynur-kanbur-cinayeti-davasinda-tahliye-taleplerine-ret-durusma-15-ocaka-ertelendi-43423228",
+   "zaman": "2026-12-22T17:09:16+03:00",
+   "kelimeler": [
+    "15",
+    "aynur",
+    "cinay",
+    "dansc",
+    "davas",
+    "durus",
+    "ertel",
+    "kanbu",
+    "mezde",
+    "ocak",
+    "ret",
+    "tahli",
+    "talep"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "0362d364a31a": {
+   "id": "0362d364a31a",
+   "kaynak": "AA",
+   "baslik": "TBMM'ye yeni dokunulmazlık dosyaları sevk edildi",
+   "ozet": "TBMM Başkanlığına 4 milletvekiline ait 4 dokunulmazlık dosyası sunuldu.",
+   "link": "https://www.aa.com.tr/tr/gundem/tbmmye-yeni-dokunulmazlik-dosyalari-sevk-edildi/4167487",
+   "zaman": "2026-12-22T17:11:48+03:00",
+   "kelimeler": [
+    "dokun",
+    "dosya",
+    "edild",
+    "sevk",
+    "tbmm",
+    "ye",
+    "yeni"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "4aeafcad8b3c"
+  },
+  "b78602d8f184": {
+   "id": "b78602d8f184",
+   "kaynak": "AA",
+   "baslik": "Cumhurbaşkanı Erdoğan, eski KKTC Başbakanı Ünal Üstel'i kabul etti",
+   "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, eski KKTC Başbakanı Ünal Üstel'i kabul etti.",
+   "link": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-eski-kktc-basbakani-unal-usteli-kabul-etti/4167492",
+   "zaman": "2026-12-22T17:16:34+03:00",
+   "kelimeler": [
+    "basba",
+    "cumhu",
+    "erdog",
+    "eski",
+    "etti",
+    "kabul",
+    "kktc",
+    "unal",
+    "ustel"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "f4b11d4dabb4": {
+   "id": "f4b11d4dabb4",
+   "kaynak": "NTV",
+   "baslik": "Ömer Çelik'ten Özgür Özel'e tepki. \"Seviyesiz sözleri kınıyoruz\"",
+   "ozet": "AK Parti Sözcüsü Ömer Çelik, Yeni Parti Genel Başkanı Özgür Özel'in Cumhurbaşkanı Erdoğan'a yönelik sözlerini kınadı.",
+   "link": "https://www.ntv.com.tr/turkiye/omer-celikten-ozgur-ozele-tepki-seviyesiz-sozleri-kiniyoruz-1756780",
+   "zaman": "2026-12-22T17:20:20+03:00",
+   "kelimeler": [
+    "celik",
+    "kiniy",
+    "omer",
+    "ozel",
+    "ozgur",
+    "seviy",
+    "sozle",
+    "ten",
+    "tepki"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "22.12 17:31:20  4 yeni haber",
   "22.12 17:16:12  4 yeni haber",
   "22.12 17:10:43  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): TRT Haber · Japonya, Fukuşima santralinin devreden çıkarılması takvimini 2027'de r",
   "22.12 17:08:46  8 yeni haber",
@@ -29932,8 +29995,7 @@
   "20.12 16:01:31  4 yeni haber",
   "20.12 15:46:07  3 yeni haber",
   "20.12 15:31:21  2 yeni haber",
-  "20.12 15:18:23  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): TRT Haber · Bakan Kurum: Van'daki depremde 36 bağımsız bölüm hasar aldı",
-  "20.12 15:16:04  1 yeni haber"
+  "20.12 15:18:23  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): TRT Haber · Bakan Kurum: Van'daki depremde 36 bağımsız bölüm hasar aldı"
  ],
  "otomatik": false
 }
