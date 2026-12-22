@@ -1,26 +1,5 @@
 {
  "haberler": {
-  "dd9f93270532": {
-   "id": "dd9f93270532",
-   "kaynak": "TRT Haber",
-   "baslik": "EPDK, konutlarda doğal gaz serbest tüketici limitini değiştirmedi",
-   "ozet": "Enerji Piyasası Düzenleme Kurumu EPDK, konut tüketicileri için doğal gaz piyasasında serbest tüketici olma sınırını yıllık 75 bin standart metreküp olarak korudu.",
-   "link": "https://www.trthaber.com/haber/ekonomi/epdk-konutlarda-dogal-gaz-serbest-tuketici-limitini-degistirmedi-967158.html",
-   "zaman": "2026-12-19T12:04:00+03:00",
-   "kelimeler": [
-    "degis",
-    "dogal",
-    "epdk",
-    "gaz",
-    "konut",
-    "limit",
-    "serbe",
-    "tuket"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "2e713935e215"
-  },
   "297a0c997762": {
    "id": "297a0c997762",
    "kaynak": "NTV",
@@ -64,30 +43,6 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "cb4bb28a896e"
-  },
-  "23bc36423434": {
-   "id": "23bc36423434",
-   "kaynak": "TRT Haber",
-   "baslik": "Ardahan'ın Göle ilçesi eksi 31,2 dereceyle Türkiye'nin en soğuk yeri oldu",
-   "ozet": "Ardahan'ın Göle ilçesi, gece sıfırın altında 31,2 dereceyle Türkiye'nin en soğuk yeri olarak kayıtlara geçti.",
-   "link": "https://www.trthaber.com/haber/turkiye/ardahanin-gole-ilcesi-eksi-312-dereceyle-turkiyenin-en-soguk-yeri-oldu-967159.html",
-   "zaman": "2026-12-19T12:06:00+03:00",
-   "kelimeler": [
-    "31",
-    "ardah",
-    "derec",
-    "eksi",
-    "gole",
-    "ilces",
-    "in",
-    "nin",
-    "soguk",
-    "turki",
-    "yeri"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "1f526b015f3d"
   },
   "32f47ab745d2": {
    "id": "32f47ab745d2",
@@ -742,27 +697,6 @@
    "diger_kaynaklar": [
     "Hürriyet"
    ]
-  },
-  "c3ef44e7fffb": {
-   "id": "c3ef44e7fffb",
-   "kaynak": "AA",
-   "baslik": "555 yıllık hat sanatı mirası, dijital erişime açıldı",
-   "ozet": "Kültür ve Turizm Bakanı Mehmet Nuri Ersoy, en eskisi 1471'e tarihlenen 253 murakkanın ilk kez toplu bir katalog halinde dijital erişime açıldığını bildirdi.",
-   "link": "https://www.aa.com.tr/tr/kultur/555-yillik-hat-sanati-mirasi-dijital-erisime-acildi/4164485",
-   "zaman": "2026-12-19T12:09:01+03:00",
-   "kelimeler": [
-    "555",
-    "acild",
-    "dijit",
-    "erisi",
-    "hat",
-    "miras",
-    "sanat",
-    "yilli"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "03a6af4200e4"
   },
   "8802b11b6617": {
    "id": "8802b11b6617",
@@ -25430,8 +25364,17 @@
     "piyas",
     "yukse"
    ],
-   "durum": "yeni",
-   "oncelikli": true
+   "durum": "paylasildi",
+   "oncelikli": true,
+   "paylasildi": "2026-12-22T12:18:14.204460+03:00",
+   "ig_id": "18138770098739324",
+   "reels_id": "18291532747291612",
+   "story_id": null,
+   "yorum_id": null,
+   "fb_id": null,
+   "fb_reels_id": "1904303094250025",
+   "slayt": 5,
+   "kanca": "UCUZ PARA DÖNEMİ KAPANDI"
   },
   "7364ae552008": {
    "id": "7364ae552008",
@@ -26467,9 +26410,287 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "5f2faff33715": {
+   "id": "5f2faff33715",
+   "kaynak": "AA",
+   "baslik": "Kuveyt: İran'ın saldırıları bölgesel güvenliği tehdit ediyor",
+   "ozet": "Kuveyt, İran'ın ülkeye yönelik füze ve insansız hava aracı (İHA) saldırılarını kınayarak saldırıların bölgesel güvenlik ve istikrarı tehdit eden ciddi bir tırmanışa yol açtığını bildirdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/kuveyt-iranin-saldirilari-bolgesel-guvenligi-tehdit-ediyor/4166891",
+   "zaman": "2026-12-22T11:01:39+03:00",
+   "kelimeler": [
+    "bolge",
+    "ediyo",
+    "guven",
+    "in",
+    "iran",
+    "kuvey",
+    "saldi",
+    "tehdi"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "f26a0c581b55": {
+   "id": "f26a0c581b55",
+   "kaynak": "AA",
+   "baslik": "İngiltere'de İşçi Partisi kaldırmaya hazırlandığı Lordlar Kamarası'na ilk darbeyi 1999'da indirdi",
+   "ozet": "İngiltere'de 1999'da Lordlar Kamarasının üye sayısını neredeyse yarıya indiren, üyeliği babasından devralan lordların sayısını 700'lerden 100'ün altına düşüren İşçi Partisi, şimdi de Kamaranın yerine seçimle oluşan bir Senato kurmayı hedefliyor.",
+   "link": "https://www.aa.com.tr/tr/dunya/ingilterede-isci-partisi-kaldirmaya-hazirlandigi-lordlar-kamarasina-ilk-darbeyi-1999da-indirdi/4166892",
+   "zaman": "2026-12-22T11:02:45+03:00",
+   "kelimeler": [
+    "1999",
+    "darbe",
+    "hazir",
+    "ilk",
+    "indir",
+    "ingil",
+    "isci",
+    "kaldi",
+    "kamar",
+    "lordl",
+    "na",
+    "parti"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "f78071f0a2df": {
+   "id": "f78071f0a2df",
+   "kaynak": "AA",
+   "baslik": "Gençlerbirliği'nin en istikrarlısı İrfan Can Eğribayat",
+   "ozet": "Trendyol Süper Lig ekiplerinden Gençlerbirliği'nde 2026-27 sezonunun ilk bölümünde en fazla süre alan futbolcu İrfan Can Eğribayat oldu.",
+   "link": "https://www.aa.com.tr/tr/spor/genclerbirliginin-en-istikrarlisi-irfan-can-egribayat/4166907",
+   "zaman": "2026-12-22T11:06:57+03:00",
+   "kelimeler": [
+    "can",
+    "egrib",
+    "gencl",
+    "irfan",
+    "istik",
+    "nin"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "da8d89ed5ad3": {
+   "id": "da8d89ed5ad3",
+   "kaynak": "AA",
+   "baslik": "Husilerin kuşatması altındaki Taiz'de Yemenliler su ve gıdaya erişmekte büyük güçlük yaşıyor",
+   "ozet": "Yemen'in güneyindeki Taiz'de İran destekli Husilerin 2015'ten bu yana sürdürdüğü kuşatmanın yol açtığı insani kriz giderek derinleşirken kent sakinleri su, un ve tuz gibi temel ihtiyaç maddelerine bile ulaşmakta büyük güçlük çektiklerini belirtiyor.",
+   "link": "https://www.aa.com.tr/tr/dunya/husilerin-kusatmasi-altindaki-taizde-yemenliler-su-ve-gidaya-erismekte-buyuk-gucluk-yasiyor-/4166909",
+   "zaman": "2026-12-22T11:07:09+03:00",
+   "kelimeler": [
+    "altin",
+    "buyuk",
+    "erism",
+    "giday",
+    "guclu",
+    "husil",
+    "kusat",
+    "su",
+    "taiz",
+    "yasiy",
+    "yemen"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "c68f9f628f57": {
+   "id": "c68f9f628f57",
+   "kaynak": "AA",
+   "baslik": "Manchester City'nin mali kuralları ihlaliyle ilgili karar ocak ayında açıklanacak",
+   "ozet": "İngiltere Premier Lig ekibi Manchester City'nin, mali kuralları ihlal etmekten suçlu bulan bağımsız komisyon kararına yaptığı temyiz başvurusunun duruşmaları tamamlanırken sonucun ocak ayında açıklanacak.",
+   "link": "https://www.aa.com.tr/tr/spor/manchester-citynin-mali-kurallari-ihlaliyle-ilgili-karar-ocak-ayinda-aciklanacak/4166943",
+   "zaman": "2026-12-22T11:22:51+03:00",
+   "kelimeler": [
+    "acikl",
+    "ayind",
+    "city",
+    "ihlal",
+    "ilgil",
+    "karar",
+    "kural",
+    "mali",
+    "manch",
+    "nin",
+    "ocak"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "1cc3625ee1a2": {
+   "id": "1cc3625ee1a2",
+   "kaynak": "TRT Haber",
+   "baslik": "Sezonun ilk seferine çıkan Turistik Doğu Ekspresi Erzincan'a ulaştı",
+   "ozet": "Tarihi Ankara Garı'ndan bu sezonun ilk seferine başlayarak Kars'a doğru yola çıkan Turistik Doğu Ekspresi, Erzincan'a ulaştı.",
+   "link": "https://www.trthaber.com/haber/yasam/sezonun-ilk-seferine-cikan-turistik-dogu-ekspresi-erzincana-ulasti-967451.html",
+   "zaman": "2026-12-22T11:23:00+03:00",
+   "kelimeler": [
+    "cikan",
+    "dogu",
+    "ekspr",
+    "erzin",
+    "ilk",
+    "sefer",
+    "sezon",
+    "turis",
+    "ulast"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "0de6ac15f98d"
+  },
+  "0deb399ccb88": {
+   "id": "0deb399ccb88",
+   "kaynak": "AA",
+   "baslik": "Konya'da kısmen çöken bina enkazından kurtarılan çocuk görevlilerce teselli edildi",
+   "ozet": "Konya'da kısmen çöken 6 katlı binanın enkazından yaklaşık 7 saat sonra çıkarılan küçük Mehmet'in enkazda görevlilerce teselli edilmeye çalıştığı anlar, cep telefonu kamerasıyla kaydedildi.",
+   "link": "https://www.aa.com.tr/tr/gundem/konyada-kismen-coken-bina-enkazindan-kurtarilan-cocuk-gorevlilerce-teselli-edildi-/4167001",
+   "zaman": "2026-12-22T11:52:21+03:00",
+   "kelimeler": [
+    "bina",
+    "cocuk",
+    "coken",
+    "edild",
+    "enkaz",
+    "gorev",
+    "kisme",
+    "konya",
+    "kurta",
+    "tesel"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "9822e03c6ff7": {
+   "id": "9822e03c6ff7",
+   "kaynak": "AA",
+   "baslik": "Yapay zeka kitap sektöründe yeni bir dönemin kapısını aralıyor",
+   "ozet": "Dijital teknolojiler, yayıncılık sektörünü ve kitapların okurla buluşma biçimlerini dönüştürürken, kitaba yönelik ilginin korunması ve eser sahiplerinin haklarının güvence altına alınması sektörün öncelikli gündemleri arasında yer alıyor.",
+   "link": "https://www.aa.com.tr/tr/kultur/yapay-zeka-kitap-sektorunde-yeni-bir-donemin-kapisini-araliyor/4167008",
+   "zaman": "2026-12-22T11:54:52+03:00",
+   "kelimeler": [
+    "arali",
+    "donem",
+    "kapis",
+    "kitap",
+    "sekto",
+    "yapay",
+    "yeni",
+    "zeka"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "65f1d6ad1c02": {
+   "id": "65f1d6ad1c02",
+   "kaynak": "AA",
+   "baslik": "AJet'ten yurt dışı uçuşlarda indirimli bilet kampanyası",
+   "ozet": "AJet, yurt dışı uçuşlarda geçerli indirimli bilet kampanyası başlattığını duyurdu.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/ajetten-yurt-disi-ucuslarda-indirimli-bilet-kampanyasi/4167019",
+   "zaman": "2026-12-22T11:58:53+03:00",
+   "kelimeler": [
+    "ajet",
+    "bilet",
+    "disi",
+    "indir",
+    "kampa",
+    "ten",
+    "ucusl",
+    "yurt"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "39f2a9613a53": {
+   "id": "39f2a9613a53",
+   "kaynak": "AA",
+   "baslik": "TOBB Başkanı Hisarcıklıoğlu'ndan von der Leyen'e \"Made in EU\" tepkisi",
+   "ozet": "TOBB Başkanı Rifat Hisarcıklıoğlu, ABD Kongresi'nin kabul ettiği \"MATCH Yasası\"nı \"ortaklık ruhunu zedelediği\" gerekçesiyle eleştiren Avrupa Birliği (AB) Komisyonu Başkanı Ursula von der Leyen'e \"Made in Europe\" düzenlemesi üzerinden tepki gösterdi.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/tobb-baskani-hisarciklioglundan-von-der-leyene-made-in-eu-tepkisi/4167022",
+   "zaman": "2026-12-22T12:00:03+03:00",
+   "kelimeler": [
+    "baska",
+    "der",
+    "eu",
+    "hisar",
+    "in",
+    "leyen",
+    "made",
+    "ndan",
+    "tepki",
+    "tobb",
+    "von"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "863e5d98394e": {
+   "id": "863e5d98394e",
+   "kaynak": "NTV",
+   "baslik": "Okula kesici aletlerle girmeye çalışan öğrenci gözaltına alındı",
+   "ozet": "Bursa'da bir okula kesici aletlerle girmeye çalışan öğrenci gözaltına alındı.",
+   "link": "https://www.ntv.com.tr/turkiye/okula-kesici-aletlerle-girmeye-calisan-ogrenci-gozaltina-alindi-1756734",
+   "zaman": "2026-12-22T12:02:30+03:00",
+   "kelimeler": [
+    "aletl",
+    "alind",
+    "calis",
+    "girme",
+    "gozal",
+    "kesic",
+    "ogren",
+    "okula"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "5b0941cd44e5": {
+   "id": "5b0941cd44e5",
+   "kaynak": "Hürriyet",
+   "baslik": "Kargo acentelerini paravan yaptılar: 727 milyonluk vurgunda ölülerin kimliğini kullandılar",
+   "ozet": "Doğu illerinden batıya kaçak tütün ve elektronik eşya taşımak için ölen vatandaşların adına kargo düzenleyen organize şebekeye 4 ilde operasyon yapıldı; 2 şirkete ve tüm mal varlıklarına el konuldu.",
+   "link": "https://www.hurriyet.com.tr/gundem/kargo-acentelerini-paravan-yaptilar-727-milyonluk-vurgunda-olulerin-kimligini-kullandilar-43422729",
+   "zaman": "2026-12-22T12:03:00+03:00",
+   "kelimeler": [
+    "727",
+    "acent",
+    "kargo",
+    "kimli",
+    "kulla",
+    "milyo",
+    "olule",
+    "parav",
+    "vurgu",
+    "yapti"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "44d9c10a6ec5": {
+   "id": "44d9c10a6ec5",
+   "kaynak": "TRT Haber",
+   "baslik": "Konya'da bina çöktü: 1 kişiyi kurtarma çalışmaları sürüyor",
+   "ozet": "Konya'nın Karatay ilçesinde dün gece saatlerinde 6 katlı bir bina çöktü. 11 kişiye sağ şekilde ulaşılırken 1 kişi hayatını kaybetti. Enkaz altındaki son kişiyi kurtarma çalışmaları devam ediyor.",
+   "link": "https://www.trthaber.com/haber/turkiye/konyada-bina-coktu-1-kisiyi-kurtarma-calismalari-suruyor-967459.html",
+   "zaman": "2026-12-22T12:04:00+03:00",
+   "kelimeler": [
+    "bina",
+    "calis",
+    "coktu",
+    "kisiy",
+    "konya",
+    "kurta",
+    "suruy"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "22.12 12:18:14  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): AA · Küresel piyasalarda yüksek faiz dönemi dengeleri değiştiriyor",
+  "22.12 12:16:11  12 yeni haber",
   "22.12 12:01:35  9 yeni haber",
   "22.12 11:46:11  10 yeni haber",
   "22.12 11:31:16  15 yeni haber",
@@ -26667,9 +26888,7 @@
   "20.12 11:01:22  4 yeni haber",
   "20.12 10:48:59  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): Hürriyet · Van'daki 5.7'lik depremden sonra siyasilerden geçmiş olsun mesajı",
   "20.12 10:46:05  8 yeni haber",
-  "20.12 10:31:23  1 yeni haber",
-  "20.12 10:16:27  5 yeni haber",
-  "20.12 10:02:15  4 yeni haber"
+  "20.12 10:31:23  1 yeni haber"
  ],
  "otomatik": false
 }
