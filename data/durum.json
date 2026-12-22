@@ -1,69 +1,5 @@
 {
  "haberler": {
-  "f160c1a697e1": {
-   "id": "f160c1a697e1",
-   "kaynak": "NTV",
-   "baslik": "İstanbul'da tellere asılan ayakkabıların sırrı çözüldü, 6 eve operasyon düzenlendi",
-   "ozet": "İstanbul'da 7 ayrı oto hırsızlığına ilişkin olarak altı eve operasyon düzenlendi, 3 kişi gözaltına alındı. Bu sırada tellere asılan ayakkabıların da sırrı çözüldü.",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-istanbulda-tellere-asilan-ayakkabilarin-sirri-cozuldu-6-eve-operasyon-duzenlendi-1756272",
-   "zaman": "2026-12-19T13:21:13+03:00",
-   "kelimeler": [
-    "asila",
-    "ayakk",
-    "cozul",
-    "duzen",
-    "eve",
-    "istan",
-    "opera",
-    "sirri",
-    "telle"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "95349f453518"
-  },
-  "560b9d61cb98": {
-   "id": "560b9d61cb98",
-   "kaynak": "TRT Haber",
-   "baslik": "Yapay zeka engeline takılan hastalar randevu yerine acile koşuyor",
-   "ozet": "İngiltere'nin Teesside bölgesindeki aile hekimliklerinde kullanılmaya başlanan yapay zeka destekli sanal sekreter uygulaması hastaların tepkisini çekti.",
-   "link": "https://www.trthaber.com/haber/dunya/yapay-zeka-engeline-takilan-hastalar-randevu-yerine-acile-kosuyor-967163.html",
-   "zaman": "2026-12-19T13:24:00+03:00",
-   "kelimeler": [
-    "acile",
-    "engel",
-    "hasta",
-    "kosuy",
-    "rande",
-    "takil",
-    "yapay",
-    "yerin",
-    "zeka"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "f1ac92c962e5": {
-   "id": "f1ac92c962e5",
-   "kaynak": "TRT Haber",
-   "baslik": "Hat sanatının 555 yıllık mirası dijital erişime açıldı",
-   "ozet": "Kültür ve Turizm Bakanı Mehmet Nuri Ersoy, farklı kütüphane ve müzelerde muhafaza edilen, en eskisi 1471'e tarihlenen 253 murakkanın ilk kez toplu bir katalog halinde dijital erişime açıldığını bildirdi.",
-   "link": "https://www.trthaber.com/haber/kultur-sanat/hat-sanatinin-555-yillik-mirasi-dijital-erisime-acildi-967164.html",
-   "zaman": "2026-12-19T13:26:00+03:00",
-   "kelimeler": [
-    "555",
-    "acild",
-    "dijit",
-    "erisi",
-    "hat",
-    "miras",
-    "sanat",
-    "yilli"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "03a6af4200e4"
-  },
   "8d790ba9fa78": {
    "id": "8d790ba9fa78",
    "kaynak": "XHABER",
@@ -23637,7 +23573,10 @@
     "yonel"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "AA"
+   ]
   },
   "ef2adcd63c75": {
    "id": "ef2adcd63c75",
@@ -27159,7 +27098,10 @@
     "zeka"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "4159fa6a43df": {
    "id": "4159fa6a43df",
@@ -27618,9 +27560,353 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "150cd5ffe538": {
+   "id": "150cd5ffe538",
+   "kaynak": "AA",
+   "baslik": "Pakistan: Maden sahasına yönelik saldırıda Hindistan ve Afganistan'ın rolü var",
+   "ozet": "Pakistan, Belucistan eyaletindeki maden sahasına düzenlenen saldırıya Hindistan'ın doğrudan dahil olduğuna ve saldırının Afganistan topraklarından organize edildiğine ilişkin somut delillere ulaşıldığını savundu.",
+   "link": "https://www.aa.com.tr/tr/dunya/pakistan-maden-sahasina-yonelik-saldirida-hindistan-ve-afganistanin-rolu-var/4166758",
+   "zaman": "2026-12-22T09:49:07+03:00",
+   "kelimeler": [
+    "afgan",
+    "hindi",
+    "in",
+    "maden",
+    "pakis",
+    "rolu",
+    "sahas",
+    "saldi",
+    "yonel"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "b1275dd5fe9f"
+  },
+  "a82b40b49053": {
+   "id": "a82b40b49053",
+   "kaynak": "AA",
+   "baslik": "Tahran'da suikasta uğrayan bilim insanının, İran'ın kimyasal silah projesini yürüttüğü iddia edildi",
+   "ozet": "ABD basını, İran'ın başkenti Tahran'ın Sefadeşt bölgesinde suikasta uğrayan bilim insanının, \"İran'ın kimyasal silah projesini yürüttüğünü\" iddia etti.",
+   "link": "https://www.aa.com.tr/tr/dunya/tahranda-suikasta-ugrayan-bilim-insaninin-iranin-kimyasal-silah-projesini-yuruttugu-iddia-edildi/4166818",
+   "zaman": "2026-12-22T10:33:12+03:00",
+   "kelimeler": [
+    "bilim",
+    "edild",
+    "iddia",
+    "in",
+    "insan",
+    "iran",
+    "kimya",
+    "proje",
+    "silah",
+    "suika",
+    "tahra",
+    "ugray",
+    "yurut"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "b3ae38af7a48": {
+   "id": "b3ae38af7a48",
+   "kaynak": "AA",
+   "baslik": "WP: ABD yönetimi, Kızılhaç merkezinin Trump Başkanlık Kütüphanesi Vakfı'na satılması için anlaştı",
+   "ozet": "ABD Başkanı Donald Trump yönetiminin, Amerikan Kızılhaçı'nın Beyaz Saray yakınındaki tarihi genel merkezinin Donald J. Trump Başkanlık Kütüphanesi Vakfı'na 25 milyon dolar karşılığında satılması için anlaşma imzaladığı iddia edildi.",
+   "link": "https://www.aa.com.tr/tr/dunya/wp-abd-yonetimi-kizilhac-merkezinin-trump-baskanlik-kutuphanesi-vakfina-satilmasi-icin-anlasti/4166840",
+   "zaman": "2026-12-22T10:40:49+03:00",
+   "kelimeler": [
+    "abd",
+    "anlas",
+    "baska",
+    "kizil",
+    "kutup",
+    "merke",
+    "na",
+    "satil",
+    "trump",
+    "vakfi",
+    "wp",
+    "yonet"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "e1a7f8b2f2ae": {
+   "id": "e1a7f8b2f2ae",
+   "kaynak": "AA",
+   "baslik": "Rusya: Ukrayna'da enerji ve ulaşım altyapısı ile yük gemilerini vurduk",
+   "ozet": "Rusya Savunma Bakanlığı, Ukrayna'da enerji ve ulaşım altyapısı ile yük gemilerine yönelik saldırılar düzenlendiklerini bildirdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/rusya-ukraynada-enerji-ve-ulasim-altyapisi-ile-yuk-gemilerini-vurduk/4166849",
+   "zaman": "2026-12-22T10:43:21+03:00",
+   "kelimeler": [
+    "altya",
+    "enerj",
+    "gemil",
+    "rusya",
+    "ukray",
+    "ulasi",
+    "vurdu",
+    "yuk"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "975e9bbf37a4": {
+   "id": "975e9bbf37a4",
+   "kaynak": "AA",
+   "baslik": "Kızılırmak Deltası Kuş Cenneti'nde saz horozlarının sayısı artıyor",
+   "ozet": "UNESCO Dünya Mirası Geçici Listesi'nde yer alan Kızılırmak Deltası Kuş Cenneti'nde, mavi gövdesi ve kırmızı gagasıyla dikkati çeken saz horozlarının popülasyonu, koruma çalışmaları sayesinde 4 bine ulaştı.",
+   "link": "https://www.aa.com.tr/tr/gundem/kizilirmak-deltasi-kus-cennetinde-saz-horozlarinin-sayisi-artiyor/4166925",
+   "zaman": "2026-12-22T11:14:03+03:00",
+   "kelimeler": [
+    "artiy",
+    "cenne",
+    "delta",
+    "horoz",
+    "kizil",
+    "kus",
+    "nde",
+    "sayis",
+    "saz"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "d2a78718abaa": {
+   "id": "d2a78718abaa",
+   "kaynak": "TRT Haber",
+   "baslik": "İstanbul'da Göztepe Millet Bahçesi hizmete açıldı",
+   "ozet": "Bağcılar Belediyesi tarafından 13 bin metrekarelik alanda inşa edilen Göztepe Millet Bahçesi hizmete açıldı.",
+   "link": "https://www.trthaber.com/haber/turkiye/istanbulda-goztepe-millet-bahcesi-hizmete-acildi-967455.html",
+   "zaman": "2026-12-22T11:42:00+03:00",
+   "kelimeler": [
+    "acild",
+    "bahce",
+    "gozte",
+    "hizme",
+    "istan",
+    "mille"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "e2b176301391": {
+   "id": "e2b176301391",
+   "kaynak": "TRT Haber",
+   "baslik": "Katil İsrail, yapay zeka sistemleriyle Gazze'deki katliamlarını meşrulaştırmaya çalışıyor",
+   "ozet": "Yapay zeka alanında çalışan yazılımcı Muhammed Ali Erken, katil İsrail'in, Gazze'ye yönelik saldırılarında yapay zeka destekli sistemlerden yararlanmasının, sivil kayıplara ilişkin sorumluluğun teknolojik araçlar üzerinden örtbas edilmesi ve savaş suçlarına kılıf oluşturulması…",
+   "link": "https://www.trthaber.com/haber/dunya/katil-israil-yapay-zeka-sistemleriyle-gazzedeki-katliamlarini-mesrulastirmaya-calisiyor-967471.html",
+   "zaman": "2026-12-22T11:48:00+03:00",
+   "kelimeler": [
+    "calis",
+    "deki",
+    "gazze",
+    "israi",
+    "katil",
+    "katli",
+    "mesru",
+    "siste",
+    "yapay",
+    "zeka"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "2de0db941458"
+  },
+  "5e246c105d88": {
+   "id": "5e246c105d88",
+   "kaynak": "TRT Haber",
+   "baslik": "İletişim Başkanı Duran, Sarıkamış şehitlerini andı",
+   "ozet": "İletişim Başkanı Burhanettin Duran, Sarıkamış şehitlerini rahmet ve minnetle andı.",
+   "link": "https://www.trthaber.com/haber/gundem/iletisim-baskani-duran-sarikamis-sehitlerini-andi-967468.html",
+   "zaman": "2026-12-22T13:08:00+03:00",
+   "kelimeler": [
+    "andi",
+    "baska",
+    "duran",
+    "ileti",
+    "sarik",
+    "sehit"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "e2659f34ae22": {
+   "id": "e2659f34ae22",
+   "kaynak": "TRT Haber",
+   "baslik": "İmamoğlu davası mütalaasında Beylikdüzü'ndeki rüşvet eylemleri anlatıldı",
+   "ozet": "\"İmamoğlu çıkar amaçlı suç örgütü\"ne ilişkin 37'si tutuklu 436 sanığın yargılandığı davada, cumhuriyet savcısının esas hakkındaki mütalaasında, Ekrem İmamoğlu'nun Beylikdüzü Belediye Başkanlığı döneminde inşaat projelerinin imar, ruhsat ve iskan işlemleri üzerinden…",
+   "link": "https://www.trthaber.com/haber/gundem/imamoglu-davasi-mutalaasinda-beylikduzundeki-rusvet-eylemleri-anlatildi-967472.html",
+   "zaman": "2026-12-22T13:11:00+03:00",
+   "kelimeler": [
+    "anlat",
+    "beyli",
+    "davas",
+    "eylem",
+    "imamo",
+    "mutal",
+    "ndeki",
+    "rusve"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "fdd342f10176": {
+   "id": "fdd342f10176",
+   "kaynak": "TRT Haber",
+   "baslik": "Asgari ücrette 3. toplantı bugün yapılacak",
+   "ozet": "Çalışma ve Sosyal Güvenlik Bakanlığı ev sahipliğinde Asgari Ücret Tespit Komisyonunun 3. toplantısı bugün saat 16.30'da yapılacak.",
+   "link": "https://www.trthaber.com/haber/ekonomi/asgari-ucrette-3-toplanti-bugun-yapilacak-967470.html",
+   "zaman": "2026-12-22T13:13:00+03:00",
+   "kelimeler": [
+    "asgar",
+    "bugun",
+    "topla",
+    "ucret",
+    "yapil"
+   ],
+   "durum": "yeni",
+   "oncelikli": true,
+   "diger_kaynaklar": [
+    "AA"
+   ]
+  },
+  "36f926754b95": {
+   "id": "36f926754b95",
+   "kaynak": "AA",
+   "baslik": "Esenler Erokspor, FIBA Erkekler Avrupa Kupası'nda yarın Sporting'e konuk olacak",
+   "ozet": "Esenler Erokspor Basketbol Takımı, FIBA Erkekler Avrupa Kupası C Grubu'nun 10. haftasında yarın deplasmanda Portekiz'in Sporting takımıyla karşılaşacak.",
+   "link": "https://www.aa.com.tr/tr/spor/esenler-erokspor-fiba-erkekler-avrupa-kupasinda-yarin-sportinge-konuk-olacak/4167113",
+   "zaman": "2026-12-22T13:14:45+03:00",
+   "kelimeler": [
+    "avrup",
+    "erkek",
+    "eroks",
+    "esenl",
+    "fiba",
+    "konuk",
+    "kupas",
+    "nda",
+    "olaca",
+    "sport",
+    "yarin"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "2862f1b277c6": {
+   "id": "2862f1b277c6",
+   "kaynak": "AA",
+   "baslik": "GKRY, büyük ABD uçakları için Baf hava üssünü genişletecek",
+   "ozet": "Güney Kıbrıs Rum Yönetimi'nin (GKRY) büyük ABD uçaklarını ağırlayabilmek için Baf hava üssünü genişleteceği belirtildi.",
+   "link": "https://www.aa.com.tr/tr/dunya/gkry-buyuk-abd-ucaklari-icin-baf-hava-ussunu-genisletecek/4167114",
+   "zaman": "2026-12-22T13:14:57+03:00",
+   "kelimeler": [
+    "abd",
+    "baf",
+    "buyuk",
+    "genis",
+    "gkry",
+    "hava",
+    "ucakl",
+    "ussun"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "7ddc36858d7a": {
+   "id": "7ddc36858d7a",
+   "kaynak": "AA",
+   "baslik": "Mahkeme salonu sağlık sorunları nedeniyle duruşmaya gelemeyen tanığın evine taşındı",
+   "ozet": "Bursa'nın Gemlik ilçesinde sağlık sorunları nedeniyle mahkemeye gidemeyen tanık, hakim tarafından evinde dinlendi.",
+   "link": "https://www.aa.com.tr/tr/gundem/mahkeme-salonu-saglik-sorunlari-nedeniyle-durusmaya-gelemeyen-tanigin-evine-tasindi/4167115",
+   "zaman": "2026-12-22T13:14:58+03:00",
+   "kelimeler": [
+    "durus",
+    "evine",
+    "gelem",
+    "mahke",
+    "neden",
+    "sagli",
+    "salon",
+    "sorun",
+    "tanig",
+    "tasin"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "f89a02b01ddd": {
+   "id": "f89a02b01ddd",
+   "kaynak": "AA",
+   "baslik": "Asgari Ücret Tespit Komisyonunun üçüncü toplantısı bugün yapılacak",
+   "ozet": "",
+   "link": "https://www.aa.com.tr/tr/gundem/asgari-ucret-tespit-komisyonunun-ucuncu-toplantisi-bugun-yapilacak/4167122",
+   "zaman": "2026-12-22T13:19:16+03:00",
+   "kelimeler": [
+    "asgar",
+    "bugun",
+    "komis",
+    "tespi",
+    "topla",
+    "ucret",
+    "ucunc",
+    "yapil"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "fdd342f10176"
+  },
+  "cddcdbc833ed": {
+   "id": "cddcdbc833ed",
+   "kaynak": "Hürriyet",
+   "baslik": "'Algoritma faşizmi'ne karşı milli irade uyarısı: Sandığın meşruiyetine gölge düşürmek istiyorlar",
+   "ozet": "Cumhurbaşkanlığı Millet Kütüphanesi'nde düzenlenen ‘Dijital Çağda Demokrasinin Güvenliği’ konuşan İletişim Başkanı Burhanettin Duran, teknoloji şirketlerinin algoritmalar ve yapay zeka aracılığıyla toplumların iradesine müdahale ederek özgür düşünceyi tehdit ettiğini söyledi.",
+   "link": "https://www.hurriyet.com.tr/gundem/algoritma-fasizmine-karsi-milli-irade-uyarisi-sandigin-mesruiyetine-golge-dusurmek-istiyorlar-43422890",
+   "zaman": "2026-12-22T13:23:38+03:00",
+   "kelimeler": [
+    "algor",
+    "dusur",
+    "fasiz",
+    "golge",
+    "irade",
+    "istiy",
+    "karsi",
+    "mesru",
+    "milli",
+    "sandi",
+    "uyari"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "95ff65771479": {
+   "id": "95ff65771479",
+   "kaynak": "AA",
+   "baslik": "Malezya'da koalisyon ortağının çekildiği Enver İbrahim hükümeti, 5 yıllık görev süresini tamamlayacak",
+   "ozet": "Malezya Başbakanı Enver İbrahim, koalisyon ortağının çekilmesine rağmen, ulusal parlamentonun görev süresi dolmadan feshedilmeyeceğini ve hükümetin 5 yıllık görev süresini tamamlayacağını bildirdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/malezyada-koalisyon-ortaginin-cekildigi-enver-ibrahim-hukumeti-5-yillik-gorev-suresini-tamamlayacak/4167135",
+   "zaman": "2026-12-22T13:30:24+03:00",
+   "kelimeler": [
+    "cekil",
+    "enver",
+    "gorev",
+    "hukum",
+    "ibrah",
+    "koali",
+    "malez",
+    "ortag",
+    "sures",
+    "tamam",
+    "yilli"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "22.12 13:31:50  13 yeni haber",
   "22.12 13:16:02  6 yeni haber",
   "22.12 13:02:04  14 yeni haber",
   "22.12 12:46:13  16 yeni haber",
@@ -27819,8 +28105,7 @@
   "20.12 12:04:04  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): AA · Karadeniz türkülerinden sahneye uzanan bir ömür: Kamil Sönmez",
   "20.12 12:01:47  4 yeni haber",
   "20.12 11:46:02  7 yeni haber",
-  "20.12 11:31:15  12 yeni haber",
-  "20.12 11:16:02  10 yeni haber"
+  "20.12 11:31:15  12 yeni haber"
  ],
  "otomatik": false
 }
