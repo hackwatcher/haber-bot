@@ -13785,7 +13785,8 @@
     "yapil"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "08bb5d77bece": {
    "id": "08bb5d77bece",
@@ -25022,9 +25023,100 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "cacb53612709": {
+   "id": "cacb53612709",
+   "kaynak": "TRT Haber",
+   "baslik": "10 ilde yeni nesil suç örgütlerine operasyon: 24 gözaltı",
+   "ozet": "Ankara merkezli 10 ilde yeni nesil suç örgütlerine yönelik gerçekleştirilen operasyonlar kapsamında hakkında gözaltı kararı verilen 28 şüpheliden 24'ü yakalanarak gözaltına alındı. Firari 4 şüphelinin yakalanmasına yönelik çalışmalar devam ediyor.",
+   "link": "https://www.trthaber.com/haber/turkiye/10-ilde-yeni-nesil-suc-orgutlerine-operasyon-24-gozalti-967413.html",
+   "zaman": "2026-12-22T08:45:00+03:00",
+   "kelimeler": [
+    "10",
+    "24",
+    "gozal",
+    "ilde",
+    "nesil",
+    "opera",
+    "orgut",
+    "suc",
+    "yeni"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "1de63d4b3abd": {
+   "id": "1de63d4b3abd",
+   "kaynak": "AA",
+   "baslik": "GÖKSUR gece dikey atış testini başarıyla tamamladı",
+   "ozet": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, GÖKSUR'un gece karanlığında yapılan dik atış testinin başarıyla gerçekleştirildiğini bildirdi.",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/goksur-gece-dikey-atis-testini-basariyla-tamamladi/4166706",
+   "zaman": "2026-12-22T08:46:30+03:00",
+   "kelimeler": [
+    "atis",
+    "basar",
+    "dikey",
+    "gece",
+    "goksu",
+    "tamam",
+    "testi"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "f0100bc54fd6": {
+   "id": "f0100bc54fd6",
+   "kaynak": "NTV",
+   "baslik": "Konya'da 6 katlı bina çöktü. Bir kişi hayatını kaybetti, 11 kişi kurtarıldı, 1 kişi enkaz altında",
+   "ozet": "Konya'da 6 katlı bir bina kısmen çöktü. Bir kişinin cansız bedenine ulaşılırken, ikisi çocuk 11 kişi sağ kurtarıldı. Enkaz altındaki 1 kişi için kurtarma çalışmaları devam ediyor.",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-konyada-6-katli-bina-coktu-bir-kisi-hayatini-kaybetti-11-kisi-kurtarildi-1-kisi-enkaz-altinda-1756632",
+   "zaman": "2026-12-22T08:52:33+03:00",
+   "kelimeler": [
+    "11",
+    "altin",
+    "bina",
+    "coktu",
+    "enkaz",
+    "hayat",
+    "katli",
+    "kaybe",
+    "kisi",
+    "konya",
+    "kurta"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "b0ba1e330c6d"
+  },
+  "ea35647ae45c": {
+   "id": "ea35647ae45c",
+   "kaynak": "NTV",
+   "baslik": "Sağlık Bakanlığı 8 bin 939 işçi alımı 2026. İŞKUR işçi alımı başvurusu nasıl yapılır, şartlar neler?",
+   "ozet": "Sağlık Bakanlığı'nın taşra teşkilatında istihdam edeceği 8 bin 939 sürekli işçi alımına ilişkin resmi ilan 22 Aralık 2026 tarihli Resmi Gazete'de yayımlanarak yürürlüğe girdi.",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-saglik-bakanligi-8-bin-939-isci-alimi-2026-iskur-isci-alimi-basvurusu-nasil-yapilir-sartlar-neler-1756648",
+   "zaman": "2026-12-22T08:56:59+03:00",
+   "kelimeler": [
+    "2026",
+    "939",
+    "alimi",
+    "bakan",
+    "basvu",
+    "bin",
+    "isci",
+    "iskur",
+    "nasil",
+    "neler",
+    "sagli",
+    "sartl",
+    "yapil"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "d5f5aa682eba"
   }
  },
  "kayit": [
+  "22.12 09:01:28  2 yeni haber",
   "22.12 08:46:14  5 yeni haber",
   "22.12 08:31:31  7 yeni haber",
   "22.12 08:18:29  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): Hürriyet · YENİ Parti’den asgari ücret teklifi: 50 bin 500 TL",
@@ -25223,8 +25315,7 @@
   "20.12 07:16:09  8 yeni haber",
   "20.12 07:05:21  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Story + Facebook_reels): XHABER · Van'da depremin ardından insanlar geceyi sokakta ateş yakarak geçiriyo",
   "20.12 07:01:29  1 yeni haber",
-  "20.12 06:46:06  1 yeni haber",
-  "20.12 06:16:04  1 yeni haber"
+  "20.12 06:46:06  1 yeni haber"
  ],
  "otomatik": false
 }
