@@ -1,45 +1,5 @@
 {
  "haberler": {
-  "4282b0162428": {
-   "id": "4282b0162428",
-   "kaynak": "BBC Türkçe",
-   "baslik": "Kayıp Malezya uçağının esrarı enkaz bulunursa çözülebilecek mi?",
-   "ozet": "Malaysia Havayolları'na ait uçak 2014'te kayboldu ve hala en büyük havacılık gizemlerinden biri. Pekti, enkaz bulunsa bile ne olduğuna dair bir şey öğrenebilir miyiz?",
-   "link": "https://www.bbc.com/turkce/articles/cqp8302d5vl8o",
-   "zaman": "2026-12-19T14:39:31+03:00",
-   "kelimeler": [
-    "bulun",
-    "cozul",
-    "enkaz",
-    "esrar",
-    "kayip",
-    "malez",
-    "ucagi"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "a499755c66c8": {
-   "id": "a499755c66c8",
-   "kaynak": "TRT Haber",
-   "baslik": "İran hava durumu nedeniyle Hürmüz Boğazını gemi trafiğine kapattı",
-   "ozet": "İranın Hürmüzgan Valiliği Kriz Yönetim Genel Müdürü Mehrdad Hasan Zade, 19 Aralık akşamından 20 Aralık Pazar sabahına kadar, şiddetli fırtına ve yüksek dalga beklentisi nedeniyle Hürmüz Boğazının gemi trafiğine kapatıldığını duyurdu.",
-   "link": "https://www.trthaber.com/haber/dunya/iran-hava-durumu-nedeniyle-hurmuz-bogazini-gemi-trafigine-kapatti-967168.html",
-   "zaman": "2026-12-19T14:43:00+03:00",
-   "kelimeler": [
-    "bogaz",
-    "durum",
-    "gemi",
-    "hava",
-    "hurmu",
-    "iran",
-    "kapat",
-    "neden",
-    "trafi"
-   ],
-   "durum": "engelli",
-   "oncelikli": false
-  },
   "d7a0d7b76a1a": {
    "id": "d7a0d7b76a1a",
    "kaynak": "Hürriyet",
@@ -123,30 +83,6 @@
    "durum": "yeni",
    "oncelikli": false,
    "diger_kaynaklar": []
-  },
-  "021418399464": {
-   "id": "021418399464",
-   "kaynak": "TRT Haber",
-   "baslik": "Dışişleri Bakanlığı'ndan Sadabad Paktı kitabı: 124 arşiv belgesi ilk kez yayımlandı",
-   "ozet": "Dışişleri Bakanlığı Diplomatik Arşiv Genel Müdürlüğü, 1937'de Türkiye, İran, Irak ve Afganistan arasında imzalanan Sadabad Paktının kuruluş ve işleyiş sürecini, tamamına yakını ilk kez kamuoyuyla paylaşılan 124 arşiv belgesi ışığında ele alan \"Modern Orta Doğu'nun İlk Bölgesel…",
-   "link": "https://www.trthaber.com/haber/gundem/disisleri-bakanligindan-sadabad-pakti-kitabi-124-arsiv-belgesi-ilk-kez-yayimlandi-967169.html",
-   "zaman": "2026-12-19T14:45:00+03:00",
-   "kelimeler": [
-    "124",
-    "arsiv",
-    "bakan",
-    "belge",
-    "disis",
-    "ilk",
-    "kez",
-    "kitab",
-    "ndan",
-    "pakti",
-    "sadab",
-    "yayim"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
   },
   "0a3518bbfe12": {
    "id": "0a3518bbfe12",
@@ -27460,7 +27396,8 @@
    "durum": "paylasildi",
    "oncelikli": true,
    "diger_kaynaklar": [
-    "AA"
+    "AA",
+    "BBC Türkçe"
    ],
    "paylasildi": "2026-12-22T13:48:19.921701+03:00",
    "ig_id": "18082106255751983",
@@ -28500,7 +28437,10 @@
     "simse"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "dc931bfff2b2": {
    "id": "dc931bfff2b2",
@@ -28523,7 +28463,10 @@
     "temiz"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "a0cba071e04b": {
    "id": "a0cba071e04b",
@@ -28548,9 +28491,148 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "5896898d1e41"
+  },
+  "810cba7a8a9a": {
+   "id": "810cba7a8a9a",
+   "kaynak": "TRT Haber",
+   "baslik": "Almanya Başbakanı Merz, AfDnin geri göç planlarını etnik temizlik olarak nitelendirdi",
+   "ozet": "Almanya Başbakanı Friedrich Merz, sağ popülist Almanya için Alternatif AfD partisinin \"geri göç remigration\" planlarına işaret ederek, yabancıları kökenlerine ve ten rengine göre sınır dışı etmenin etnik temizlikten başka bir şey olmadığını söyledi.",
+   "link": "https://www.trthaber.com/haber/dunya/almanya-basbakani-merz-afdnin-geri-goc-planlarini-etnik-temizlik-olarak-nitelendirdi-967480.html",
+   "zaman": "2026-12-22T14:24:00+03:00",
+   "kelimeler": [
+    "afdni",
+    "alman",
+    "basba",
+    "etnik",
+    "geri",
+    "goc",
+    "merz",
+    "nitel",
+    "planl",
+    "temiz"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "dc931bfff2b2"
+  },
+  "9ce4099628e4": {
+   "id": "9ce4099628e4",
+   "kaynak": "TRT Haber",
+   "baslik": "BM: Yeni İsrail hükümeti Gazze'ye insani yardım girişlerinde somut bir değişim getirmedi",
+   "ozet": "Birleşmiş Milletler BM Orta Doğu Barış Süreci Özel Koordinatörü Vekili Ramiz Alakbarov, İsrail'de Gadi Eisenkot liderliğindeki yeni hükümetin Gazze'ye insani yardımların girişlerinde somut bir değişiklik yapmadığını söyledi.",
+   "link": "https://www.trthaber.com/haber/dunya/bm-yeni-israil-hukumeti-gazzeye-insani-yardim-girislerinde-somut-bir-degisim-getirmedi-967481.html",
+   "zaman": "2026-12-22T14:27:00+03:00",
+   "kelimeler": [
+    "bm",
+    "degis",
+    "gazze",
+    "getir",
+    "giris",
+    "hukum",
+    "insan",
+    "israi",
+    "somut",
+    "yardi",
+    "ye",
+    "yeni"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "9d9735763da4": {
+   "id": "9d9735763da4",
+   "kaynak": "Hürriyet",
+   "baslik": "'Depremden geldim, burada yakalandım' Enkazdan 8 saatte çıkan afetzedenin aklı eşinde kaldı",
+   "ozet": "6 Şubat felaketinden kurtulup sığındığı Konya'daki binanın çökmesiyle ikinci kez aynı kabusu yaşayan Lütfi Nur, 8 saatlik kurtarma operasyonunun ardından enkazda aranan eşi için umutlu bekleyişini sürdürüyor.",
+   "link": "https://www.hurriyet.com.tr/gundem/depremden-geldim-burada-yakalandim-enkazdan-8-saatte-cikan-afetzedenin-akli-esinde-kaldi-43422988",
+   "zaman": "2026-12-22T14:28:00+03:00",
+   "kelimeler": [
+    "afetz",
+    "akli",
+    "burad",
+    "cikan",
+    "depre",
+    "enkaz",
+    "esind",
+    "geldi",
+    "kaldi",
+    "saatt",
+    "yakal"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
+  },
+  "3f653bc6bc41": {
+   "id": "3f653bc6bc41",
+   "kaynak": "TRT Haber",
+   "baslik": "Bakan Şimşek: 2027'de dezenflasyon hızlanacak, finansal koşullar daha destekleyici hale gelecek",
+   "ozet": "Hazine ve Maliye Bakanı Mehmet Şimşek 2027 beklentilerine ilişkin, \"Türkiye için öncelikle şunu söyleyeyim, dezenflasyon hızlanacak. Bununla birlikte finansal koşullar daha destekleyici hale gelecek\" diye konuştu.",
+   "link": "https://www.trthaber.com/haber/ekonomi/bakan-simsek-2027de-dezenflasyon-hizlanacak-finansal-kosullar-daha-destekleyici-hale-gelecek-967482.html",
+   "zaman": "2026-12-22T14:32:00+03:00",
+   "kelimeler": [
+    "2027",
+    "bakan",
+    "deste",
+    "dezen",
+    "finan",
+    "gelec",
+    "hale",
+    "hizla",
+    "kosul",
+    "simse"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "d205bce4bb5b"
+  },
+  "5edd17532de4": {
+   "id": "5edd17532de4",
+   "kaynak": "BBC Türkçe",
+   "baslik": "Asgari Ücret Tespit Komisyonu'nun üçüncü toplantısı bugün yapılacak",
+   "ozet": "Asgari Ücret Tespit Komisyonu 2027 yılında geçerli olacak yeni asgari ücreti belirlemek için üçüncü toplantı bugün 16.30'da yapılacak.",
+   "link": "https://www.bbc.com/turkce/articles/cqlykj3lmlv2o",
+   "zaman": "2026-12-22T14:32:37+03:00",
+   "kelimeler": [
+    "asgar",
+    "bugun",
+    "komis",
+    "nun",
+    "tespi",
+    "topla",
+    "ucret",
+    "ucunc",
+    "yapil"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "fdd342f10176"
+  },
+  "c2ea00856740": {
+   "id": "c2ea00856740",
+   "kaynak": "XHABER",
+   "baslik": "Gençlere 7.500 TL’ye Varan Bonus Fırsatı!",
+   "ozet": "Garanti BBVA Mobil’den müşteri ol, 1.000 TL’lik kredi kartı harcamana 3.000 TL, 6 ay boyunca restoran harcamalarına 4.500 TL’ye varan bonus kazan! 👉 Detaylı Bilgi #reklam · Garanti BBVA",
+   "link": "https://t.me/sahinozkan000/31395",
+   "zaman": "2026-12-22T14:39:17+03:00",
+   "tg_kanal": "sahinozkan000",
+   "tg_metin": "Gençlere 7.500 TL’ye Varan Bonus Fırsatı!\nGaranti BBVA Mobil’den müşteri ol, 1.000 TL’lik kredi kartı harcamana 3.000 TL, 6 ay boyunca restoran harcamalarına 4.500 TL’ye varan bonus kazan!\n👉 Detaylı Bilgi\n#reklam · Garanti BBVA",
+   "tg_foto_url": "https://cdn4.telesco.pe/file/GMBoyiLiosTthC0zEzAmVOFNGdvayF_y2IRsdILLKZeZ1M5ZAdM1XYN2gbHHPfKYKmbnN7WiEI7efYnWQVODJzqzFl6upGdqkr2GmKHuvRD_jnDc1YXxulcrowewjorhImmxj7DZso72ccDVmSu_r301N_lA6kZpiCsnadygzdcwvHCfYqXhw3PfcaBcDD3HSauPPMbEHGcTDgKBP8ryaQ2M341Ir_W9JfweZ01QYf65_61buOOhv_RInATFn-s18h5mnL5DKSN3LqVvsb02Sf9sC7M3CCyyKm1i_Orcmu4WxVTWe1lpEAyWQLmh1Z8p2Nc29-4a3jK3H18JfYJN-g.jpg",
+   "tg_video_url": "",
+   "kelimeler": [
+    "500",
+    "bonus",
+    "firsa",
+    "gencl",
+    "tl",
+    "varan",
+    "ye"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
   }
  },
  "kayit": [
+  "22.12 14:46:06  3 yeni haber",
   "22.12 14:30:31  8 yeni haber",
   "22.12 14:16:36  8 yeni haber",
   "22.12 14:01:30  10 yeni haber",
@@ -28749,8 +28831,7 @@
   "20.12 13:31:21  2 yeni haber",
   "20.12 13:16:03  1 yeni haber",
   "20.12 13:01:51  3 yeni haber",
-  "20.12 12:45:58  3 yeni haber",
-  "20.12 12:31:13  4 yeni haber"
+  "20.12 12:45:58  3 yeni haber"
  ],
  "otomatik": false
 }
