@@ -1,60 +1,5 @@
 {
  "haberler": {
-  "0e7d1a777d91": {
-   "id": "0e7d1a777d91",
-   "kaynak": "TRT Haber",
-   "baslik": "İsrail Başbakanı Eisenkot, BAE Devlet Başkanı bin Zayid ile ikili ilişkileri görüştü",
-   "ozet": "İsrail Başbakanı Gadi Eisenkot ve Birleşik Arap Emirlikleri BAE Devlet Başkanı Muhammed bin Zayid Al Nahyan iki ülke arasındaki ilişkileri geliştirme yollarını ele aldı.",
-   "link": "https://www.trthaber.com/haber/dunya/israil-basbakani-eisenkot-bae-devlet-baskani-bin-zayid-ile-ikili-iliskileri-gorustu-967205.html",
-   "zaman": "2026-12-20T01:20:00+03:00",
-   "kelimeler": [
-    "bae",
-    "basba",
-    "baska",
-    "bin",
-    "devle",
-    "eisen",
-    "gorus",
-    "ikili",
-    "ilisk",
-    "israi",
-    "zayid"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "6a0f4001b0ea": {
-   "id": "6a0f4001b0ea",
-   "kaynak": "NTV",
-   "baslik": "Van'da 5,7 büyüklüğünde deprem",
-   "ozet": "20 Aralık 2026 Van Muradiye depremi. Muradiye depremi.Van depremi.Van son depremler.",
-   "link": "https://www.ntv.com.tr/turkiye/van-muradiyede-57-buyuklugunde-deprem-meydana-geldi-profesor-okan-tuysuz-artcilara-dikkat-cekti-1756344",
-   "zaman": "2026-12-20T01:23:12+03:00",
-   "kelimeler": [
-    "buyuk",
-    "depre",
-    "van"
-   ],
-   "durum": "tekrar",
-   "oncelikli": true,
-   "tekrar_of": "03a92835012a"
-  },
-  "4a17c317e200": {
-   "id": "4a17c317e200",
-   "kaynak": "AA",
-   "baslik": "Akdeniz'de 4 büyüklüğünde deprem",
-   "ozet": "Akdeniz açıklarında saat 23.43'te 4 büyüklüğünde deprem meydana geldi.",
-   "link": "https://www.aa.com.tr/tr/gundem/akdenizde-4-buyuklugunde-deprem/4164853",
-   "zaman": "2026-12-20T01:28:12+03:00",
-   "kelimeler": [
-    "akden",
-    "buyuk",
-    "depre"
-   ],
-   "durum": "tekrar",
-   "oncelikli": true,
-   "tekrar_of": "03a92835012a"
-  },
   "73348b1baf67": {
    "id": "73348b1baf67",
    "kaynak": "Hürriyet",
@@ -30074,8 +30019,17 @@
     "taziy",
     "ten"
    ],
-   "durum": "yeni",
-   "oncelikli": true
+   "durum": "paylasildi",
+   "oncelikli": true,
+   "paylasildi": "2026-12-23T01:34:04.583029+03:00",
+   "ig_id": "17914434690670326",
+   "reels_id": "18124269740054072",
+   "story_id": null,
+   "yorum_id": null,
+   "fb_id": null,
+   "fb_reels_id": "1638241228346429",
+   "slayt": 5,
+   "kanca": "SUDAN'A TAZİYE MESAJI"
   },
   "f3285b99f47b": {
    "id": "f3285b99f47b",
@@ -30688,7 +30642,10 @@
     "yolcu"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "f719acba9549": {
    "id": "f719acba9549",
@@ -30831,9 +30788,68 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "1b2a5f259c85": {
+   "id": "1b2a5f259c85",
+   "kaynak": "AA",
+   "baslik": "Doğu Akdeniz açıkları için fırtına uyarısı",
+   "ozet": "Meteoroloji Genel Müdürlüğü, Doğu Akdeniz açıkları için fırtına uyarısında bulundu.",
+   "link": "https://www.aa.com.tr/tr/gundem/dogu-akdeniz-aciklari-icin-firtina-uyarisi/4167867",
+   "zaman": "2026-12-23T00:07:50+03:00",
+   "kelimeler": [
+    "acikl",
+    "akden",
+    "dogu",
+    "firti",
+    "uyari"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "e9d6cecfde0c": {
+   "id": "e9d6cecfde0c",
+   "kaynak": "AA",
+   "baslik": "Inter'i 2-1 yenen Lazio, İtalya Süper Kupası'nın sahibi oldu",
+   "ozet": "İtalya Süper Kupası'nın (Supercoppa Italiana) sahibi Inter'i 2-1 yenen Lazio oldu.",
+   "link": "https://www.aa.com.tr/tr/spor/interi-2-1-yenen-lazio-italya-super-kupasinin-sahibi-oldu/4167913",
+   "zaman": "2026-12-23T01:12:41+03:00",
+   "kelimeler": [
+    "inter",
+    "italy",
+    "kupas",
+    "lazio",
+    "nin",
+    "sahib",
+    "super",
+    "yenen"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "868f6db7080f": {
+   "id": "868f6db7080f",
+   "kaynak": "TRT Haber",
+   "baslik": "Turistik Doğu Ekspresi Kars'ta coşkuyla karşılandı",
+   "ozet": "Tarihi Ankara Garı'ndan bu sezonun ilk seferine çıkan Turistik Doğu Ekspresi, yaklaşık 32,5 saatlik yolculuğun ardından son durak olan Kars'a ulaştı.",
+   "link": "https://www.trthaber.com/haber/yasam/turistik-dogu-ekspresi-karsta-coskuyla-karsilandi-967549.html",
+   "zaman": "2026-12-23T01:19:00+03:00",
+   "kelimeler": [
+    "cosku",
+    "dogu",
+    "ekspr",
+    "kars",
+    "karsi",
+    "ta",
+    "turis"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "6a2c07295f63"
   }
  },
  "kayit": [
+  "23.12 01:34:04  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): Hürriyet · AK Parti Sözcüsü Çelik'ten Sudan'a taziye mesajı",
+  "23.12 01:31:34  2 yeni haber",
   "23.12 01:16:37  3 yeni haber",
   "23.12 01:03:54  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): TRT Haber · YÖK üyeliklerine 4 yeni isim seçildi",
   "23.12 01:01:31  3 yeni haber",
@@ -31031,9 +31047,7 @@
   "21.12 00:03:20  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): Hürriyet · Muğla'da korkunç kaza: 2 ölü, 2 yaralı",
   "21.12 00:01:24  2 yeni haber",
   "20.12 23:46:17  2 yeni haber",
-  "20.12 23:16:35  2 yeni haber",
-  "20.12 23:01:27  1 yeni haber",
-  "20.12 22:46:04  1 yeni haber"
+  "20.12 23:16:35  2 yeni haber"
  ],
  "otomatik": false
 }
