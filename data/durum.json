@@ -1,42 +1,5 @@
 {
  "haberler": {
-  "d7a0d7b76a1a": {
-   "id": "d7a0d7b76a1a",
-   "kaynak": "Hürriyet",
-   "baslik": "Cinayet ve yağmadan 23 yıldır aranıyordu! Şanlıurfa'da yakalandı",
-   "ozet": "İçişleri Bakanlığı, Erzincan'ın Tercan ilçesinde bir kişinin öldürülüp küçükbaş hayvanlarının yağmalanması suçlarından 23 yıldır aranan zanlının Şanlıurfa'da bir çiftlikte yakalandığını bildirdi.",
-   "link": "https://www.hurriyet.com.tr/gundem/cinayet-ve-yagmadan-23-yildir-araniyordu-sanliurfada-yakalandi-43419914",
-   "zaman": "2026-12-19T14:47:57+03:00",
-   "kelimeler": [
-    "23",
-    "arani",
-    "cinay",
-    "sanli",
-    "yagma",
-    "yakal",
-    "yildi"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "db23dcc27c65"
-  },
-  "d6cee8f2433b": {
-   "id": "d6cee8f2433b",
-   "kaynak": "AA",
-   "baslik": "İstanbul Aile Vakfınca \"4. Aile Çalıştayı\" düzenlendi",
-   "ozet": "İstanbul Aile Vakfı, Büyük Aile Platformunun desteğiyle \"Sosyo-Kültürel Dayanıklılıktan Toplumsal Mukavemete\" temasıyla \"4. Aile Çalıştayı\"nı düzenledi.",
-   "link": "https://www.aa.com.tr/tr/gundem/istanbul-aile-vakfinca-4-aile-calistayi-duzenlendi/4164574",
-   "zaman": "2026-12-19T14:52:16+03:00",
-   "kelimeler": [
-    "aile",
-    "calis",
-    "duzen",
-    "istan",
-    "vakfi"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "671781056f85": {
    "id": "671781056f85",
    "kaynak": "AA",
@@ -156,39 +119,6 @@
    "oncelikli": false,
    "diger_kaynaklar": [
     "AA"
-   ]
-  },
-  "17d6c4faa1c6": {
-   "id": "17d6c4faa1c6",
-   "kaynak": "AA",
-   "baslik": "Jandarmanın yasa dışı bahis operasyonlarında yakalanan 781 zanlı tutuklandı",
-   "ozet": "Jandarmanın 15 Aralık'tan bu yana yasa dışı bahis ve kumara yönelik düzenlediği operasyonlarda gözaltına alınan 1196 şüpheliden 781'i tutuklandı.",
-   "link": "https://www.aa.com.tr/tr/gundem/jandarmanin-yasa-disi-bahis-operasyonlarinda-yakalanan-781-zanli-tutuklandi/4164573",
-   "zaman": "2026-12-19T14:49:31+03:00",
-   "kelimeler": [
-    "781",
-    "bahis",
-    "disi",
-    "janda",
-    "opera",
-    "tutuk",
-    "yakal",
-    "yasa",
-    "zanli"
-   ],
-   "durum": "paylasildi",
-   "oncelikli": true,
-   "paylasildi": "2026-12-19T16:04:53.139813+03:00",
-   "ig_id": "18002392764047132",
-   "reels_id": "18201607447393975",
-   "story_id": null,
-   "yorum_id": null,
-   "fb_id": null,
-   "fb_reels_id": "2148782139075230",
-   "slayt": 5,
-   "kanca": "781 KİŞİ TUTUKLANDI",
-   "diger_kaynaklar": [
-    "Hürriyet"
    ]
   },
   "1d48e204c330": {
@@ -22207,7 +22137,8 @@
     "konya"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "cacb53612709": {
    "id": "cacb53612709",
@@ -28629,9 +28560,165 @@
    ],
    "durum": "yeni",
    "oncelikli": true
+  },
+  "0efef5e5389a": {
+   "id": "0efef5e5389a",
+   "kaynak": "TRT Haber",
+   "baslik": "Konya'da bina çöktü: Hayatını kaybedenlerin sayısı 2'ye yükseldi",
+   "ozet": "Konya'nın Karatay ilçesinde dün gece saatlerinde 6 katlı bir bina çöktü. 11 kişiye sağ şekilde ulaşılırken 2 kişi hayatını kaybetti. Konya Cumhuriyet Başsavcılığınca yürütülen soruşturma kapsamında 6 şüpheli gözaltına alındı.",
+   "link": "https://www.trthaber.com/haber/turkiye/konyada-bina-coktu-hayatini-kaybedenlerin-sayisi-2ye-yukseldi-967459.html",
+   "zaman": "2026-12-22T12:04:00+03:00",
+   "kelimeler": [
+    "bina",
+    "coktu",
+    "hayat",
+    "kaybe",
+    "konya",
+    "sayis",
+    "ye",
+    "yukse"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "e241902393c3"
+  },
+  "b4187462f40a": {
+   "id": "b4187462f40a",
+   "kaynak": "TRT Haber",
+   "baslik": "İmamoğlu davasının mütalaasında İstanbul Senin ve İBB Hanem uygulamalarıyla seçmenin profillendiği belirtildi",
+   "ozet": "İmamoğlu davasının mütalaasında, \"İstanbul Senin\" ve \"İBB Hanem\" uygulamalarının seçmen davranışlarının profillenmesi ve siyasi tercihlerin belirlenmesi amacıyla oluşturulduğu, milyonlarca vatandaşın kişisel verilerinin hukuka aykırı şekilde ele geçirilerek işlendiği, yurt…",
+   "link": "https://www.trthaber.com/haber/gundem/imamoglu-davasinin-mutalaasinda-istanbul-senin-ve-ibb-hanem-uygulamalariyla-secmenin-profillendigi-belirtildi-967483.html",
+   "zaman": "2026-12-22T14:41:00+03:00",
+   "kelimeler": [
+    "belir",
+    "davas",
+    "hanem",
+    "ibb",
+    "imamo",
+    "istan",
+    "mutal",
+    "profi",
+    "secme",
+    "senin",
+    "uygul"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "15992b71a856": {
+   "id": "15992b71a856",
+   "kaynak": "NTV",
+   "baslik": "Konya'da çöken binada 7 yaşındaki Mehmet Nur böyle kurtarıldı",
+   "ozet": "Konya'da çöken binada sağ olarak kurtulan 7 yaşındaki Mehmet Nur'un kurtarılma anları ortaya çıktı.",
+   "link": "https://www.ntv.com.tr/turkiye/video-konyada-coken-binada-7-yasindaki-mehmet-nur-boyle-kurtarildi-1756761",
+   "zaman": "2026-12-22T14:45:58+03:00",
+   "kelimeler": [
+    "binad",
+    "boyle",
+    "coken",
+    "konya",
+    "kurta",
+    "mehme",
+    "nur",
+    "yasin"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "158c1c54dbe9"
+  },
+  "adff1a49616b": {
+   "id": "adff1a49616b",
+   "kaynak": "TRT Haber",
+   "baslik": "İsrail'in yıktığı Gazze'de enkazdaki metalleri Avrupa'ya sattığı şüphesiyle uluslararası soruşturma talebi",
+   "ozet": "Gazze'deki hükümetin Medya Ofisi Müdürü İsmail esSevabite, İsrail'in Gazze Şeridi'nde yıkılan bina ve tesislerin enkazına el koyduğu, buradan çıkardığı metalleri satılmak üzere Avrupa ülkelerine gönderdiği şüphesine ilişkin \"bağımsız ve acil uluslararası soruşturma\" açılmasını…",
+   "link": "https://www.trthaber.com/haber/dunya/israilin-yiktigi-gazzede-enkazdaki-metalleri-avrupaya-sattigi-suphesiyle-uluslararasi-sorusturma-talebi-967484.html",
+   "zaman": "2026-12-22T14:46:00+03:00",
+   "kelimeler": [
+    "avrup",
+    "enkaz",
+    "gazze",
+    "in",
+    "israi",
+    "metal",
+    "satti",
+    "sorus",
+    "suphe",
+    "taleb",
+    "ulusl",
+    "ya",
+    "yikti"
+   ],
+   "durum": "yeni",
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "AA"
+   ]
+  },
+  "f395bda12104": {
+   "id": "f395bda12104",
+   "kaynak": "NTV",
+   "baslik": "Vatman Sude gözyaşlarına boğuldu: \"Yüreğimde acı hissettim\"",
+   "ozet": "Kocaeli'de raylar üzerinde yaralı kediyi fark ederek tramvayı durduran vatman Sude Çelebi, \"O canlının orada can havliyle bir o yana bir bu yana koşması içimi yaraladı. Yüreğimde acı hissettim.\" dedi.",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-vatman-sude-gozyaslarina-boguldu-yuregimde-aci-hissettim-1756759",
+   "zaman": "2026-12-22T14:46:20+03:00",
+   "kelimeler": [
+    "aci",
+    "bogul",
+    "gozya",
+    "hisse",
+    "sude",
+    "vatma",
+    "yureg"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "cede327b5526": {
+   "id": "cede327b5526",
+   "kaynak": "AA",
+   "baslik": "İsrail'in yıktığı Gazze'de enkazdaki metalleri Avrupa'ya sattığı şüphesiyle uluslararası soruşturma talebi",
+   "ozet": "Gazze'deki hükümetin Medya Ofisi Müdürü İsmail es-Sevabite, İsrail'in yıkılan bina ve tesislerin enkazından çıkardığı metalleri Avrupa ülkelerine sattığı şüphesine ilişkin bağımsız ve acil uluslararası soruşturma açılması çağrısında bulundu.",
+   "link": "https://www.aa.com.tr/tr/dunya/israilin-yiktigi-gazzede-enkazdaki-metalleri-avrupaya-sattigi-suphesiyle-uluslararasi-sorusturma-talebi/4167254",
+   "zaman": "2026-12-22T14:46:51+03:00",
+   "kelimeler": [
+    "avrup",
+    "enkaz",
+    "gazze",
+    "in",
+    "israi",
+    "metal",
+    "satti",
+    "sorus",
+    "suphe",
+    "taleb",
+    "ulusl",
+    "ya",
+    "yikti"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "adff1a49616b"
+  },
+  "9f190f992185": {
+   "id": "9f190f992185",
+   "kaynak": "AA",
+   "baslik": "Ifo: Almanya dijitalleşmede geride kalıyor",
+   "ozet": "Almanya'nın son 5 yılda dijitalleşmede sınırlı ilerleme kaydettiği, dijital beceriler, teknoloji yatırımları ve çevrim içi kamu hizmetlerinde Avrupalı rakiplerinin gerisinde kaldığı belirtildi.",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/ifo-almanya-dijitallesmede-geride-kaliyor/4167262",
+   "zaman": "2026-12-22T14:53:12+03:00",
+   "kelimeler": [
+    "alman",
+    "dijit",
+    "gerid",
+    "ifo",
+    "kaliy"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "22.12 15:01:27  4 yeni haber",
   "22.12 14:46:06  3 yeni haber",
   "22.12 14:30:31  8 yeni haber",
   "22.12 14:16:36  8 yeni haber",
@@ -28830,8 +28917,7 @@
   "20.12 13:35:14  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): Hürriyet · Evlilik teklifinde bulundu, 22 gün sonra öldürdü",
   "20.12 13:31:21  2 yeni haber",
   "20.12 13:16:03  1 yeni haber",
-  "20.12 13:01:51  3 yeni haber",
-  "20.12 12:45:58  3 yeni haber"
+  "20.12 13:01:51  3 yeni haber"
  ],
  "otomatik": false
 }
