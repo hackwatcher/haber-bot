@@ -1,27 +1,5 @@
 {
  "haberler": {
-  "499bff077572": {
-   "id": "499bff077572",
-   "kaynak": "AA",
-   "baslik": "Tarım ve Orman Bakanı Yumaklı: (Lisanslı depolardaki ürün eksikliği) Şüpheliler tutuklanmıştır",
-   "ozet": "Bakan Yumaklı \"lisanslı depolardan buğday çalınması\" konusunda açıklama yaptıklarını belirterek \"Olay, Ticaret Bakanlığımızın ve TMO'nun birlikte yaptığı denetimlerde ortaya çıkmış ve suç duyurusunda bulunulmuştur. Şüpheliler tutuklanmıştır\" dedi.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/tarim-ve-orman-bakani-yumakli-lisansli-depolardaki-urun-eksikligi-supheliler-tutuklanmistir/4164620",
-   "zaman": "2026-12-19T16:10:08+03:00",
-   "kelimeler": [
-    "bakan",
-    "depol",
-    "eksik",
-    "lisan",
-    "orman",
-    "suphe",
-    "tarim",
-    "tutuk",
-    "urun",
-    "yumak"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "e8668ea33593": {
    "id": "e8668ea33593",
    "kaynak": "NTV",
@@ -43,26 +21,6 @@
    ],
    "durum": "yeni",
    "oncelikli": false
-  },
-  "18965043fafe": {
-   "id": "18965043fafe",
-   "kaynak": "TRT Haber",
-   "baslik": "Türkiye'den savaşlardan etkilenen ülkelere yükseköğretim desteği",
-   "ozet": "Türkiye, savaş ve insani krizler nedeniyle eğitimleri yarım kalan öğrencilere, bilimsel çalışmaları kesintiye uğrayan akademisyenlere ve eğitim altyapıları zarar gören üniversitelere destek sağlıyor.",
-   "link": "https://www.trthaber.com/haber/egitim/turkiyeden-savaslardan-etkilenen-ulkelere-yuksekogretim-destegi-967175.html",
-   "zaman": "2026-12-19T16:15:00+03:00",
-   "kelimeler": [
-    "den",
-    "deste",
-    "etkil",
-    "savas",
-    "turki",
-    "ulkel",
-    "yukse"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "2a6bbe3e8996"
   },
   "75c6c142d887": {
    "id": "75c6c142d887",
@@ -28870,7 +28828,10 @@
     "veril"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "df0085f47a44": {
    "id": "df0085f47a44",
@@ -28890,9 +28851,97 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "99a9c4b389c3": {
+   "id": "99a9c4b389c3",
+   "kaynak": "TRT Haber",
+   "baslik": "Rusya'da Google'a 7,6 milyon ruble para cezası verildi",
+   "ozet": "Rusya'da mahkeme, yasaklı içerikleri kaldırmadığı gerekçesiyle Google'a toplam 7,6 milyon ruble yaklaşık 92 bin dolar para cezası verilmesine hükmetti.",
+   "link": "https://www.trthaber.com/haber/dunya/rusyada-googlea-76-milyon-ruble-para-cezasi-verildi-967495.html",
+   "zaman": "2026-12-22T15:58:00+03:00",
+   "kelimeler": [
+    "cezas",
+    "googl",
+    "milyo",
+    "para",
+    "ruble",
+    "rusya",
+    "veril"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "12c2ab2e1f64"
+  },
+  "6a5b7f6e2d2f": {
+   "id": "6a5b7f6e2d2f",
+   "kaynak": "TRT Haber",
+   "baslik": "Yunanistan'da muhalefet, İsrail bağlantılı dinleme skandalında Başbakan Miçotakis'i sorumlu tutuyor",
+   "ozet": "Yunanistan'daki İsrail bağlantılı dinleme skandalının İsrailli sanığı Tal Dilian'ın, yasa dışı dinlemede kullanılan casus yazılımın Yunan istihbaratı tarafından kullanıldığına dair belgeleri dün mahkemeye sunmasının ardından Yunanistan'da muhalefet skandal için Başbakan Kiryakos…",
+   "link": "https://www.trthaber.com/haber/dunya/yunanistanda-muhalefet-israil-baglantili-dinleme-skandalinda-basbakan-micotakisi-sorumlu-tutuyor-967496.html",
+   "zaman": "2026-12-22T16:00:00+03:00",
+   "kelimeler": [
+    "bagla",
+    "basba",
+    "dinle",
+    "israi",
+    "micot",
+    "muhal",
+    "skand",
+    "sorum",
+    "tutuy",
+    "yunan"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "918ead2d46d7": {
+   "id": "918ead2d46d7",
+   "kaynak": "TRT Haber",
+   "baslik": "Komşularını sabahları çalar saatiyle rahatsız eden kişiye para cezası verildi",
+   "ozet": "Avusturya'da bir kişi, çalar saatinin sabahın erken saatlerinde komşuları rahatsız edecek kadar yüksek sesle çaldığı gerekçesiyle 150 euro para cezasına çarptırıldı.",
+   "link": "https://www.trthaber.com/haber/dunya/komsularini-sabahlari-calar-saatiyle-rahatsiz-eden-kisiye-para-cezasi-verildi-967497.html",
+   "zaman": "2026-12-22T16:04:00+03:00",
+   "kelimeler": [
+    "calar",
+    "cezas",
+    "eden",
+    "kisiy",
+    "komsu",
+    "para",
+    "rahat",
+    "saati",
+    "sabah",
+    "veril"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "d2339a68c7b7": {
+   "id": "d2339a68c7b7",
+   "kaynak": "AA",
+   "baslik": "Yemen’in başkenti Sana’daki saldırıda en az 17 kişi hayatını kaybetti",
+   "ozet": "Yemen'deki İran destekli Husilerin kontrolündeki Sana'da düzenlenen saldırıda, aralarında çocukların da bulunduğu en az 17 kişi hayatını kaybetti, 30 kişi yaralandı.",
+   "link": "https://www.aa.com.tr/tr/dunya/yemen-in-baskenti-sana-daki-saldirida-en-az-17-kisi-hayatini-kaybetti/4167388",
+   "zaman": "2026-12-22T16:04:19+03:00",
+   "kelimeler": [
+    "17",
+    "az",
+    "baske",
+    "daki",
+    "hayat",
+    "in",
+    "kaybe",
+    "kisi",
+    "saldi",
+    "sana",
+    "yemen"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "22.12 16:16:05  3 yeni haber",
   "22.12 16:08:44  9 yeni haber",
   "22.12 15:46:22  8 yeni haber",
   "22.12 15:31:28  5 yeni haber",
@@ -29091,8 +29140,7 @@
   "20.12 14:46:26  4 yeni haber",
   "20.12 14:31:44  5 yeni haber",
   "20.12 14:16:21  4 yeni haber",
-  "20.12 14:01:28  3 yeni haber",
-  "20.12 13:46:05  2 yeni haber"
+  "20.12 14:01:28  3 yeni haber"
  ],
  "otomatik": false
 }
