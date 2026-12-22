@@ -1,25 +1,5 @@
 {
  "haberler": {
-  "870d6bd4171f": {
-   "id": "870d6bd4171f",
-   "kaynak": "AA",
-   "baslik": "Trafiğe açılan Sivas Geminbeli Tüneli sürücüleri mutlu etti",
-   "ozet": "Sivas'ın Karadeniz'e açılan kapısı Geminbeli Tüneli'nin trafiğe açılmasının ardından sürücüler memnuniyetlerini dile getirdi.",
-   "link": "https://www.aa.com.tr/tr/gundem/trafige-acilan-sivas-geminbeli-tuneli-suruculeri-mutlu-etti/4164522",
-   "zaman": "2026-12-19T13:07:00+03:00",
-   "kelimeler": [
-    "acila",
-    "etti",
-    "gemin",
-    "mutlu",
-    "sivas",
-    "suruc",
-    "trafi",
-    "tunel"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "f160c1a697e1": {
    "id": "f160c1a697e1",
    "kaynak": "NTV",
@@ -24183,7 +24163,8 @@
     "yi"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "55604891fc0b": {
    "id": "55604891fc0b",
@@ -26219,7 +26200,10 @@
     "tesel"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "9822e03c6ff7": {
    "id": "9822e03c6ff7",
@@ -26905,7 +26889,10 @@
     "yerle"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "AA"
+   ]
   },
   "4fea40b3b3a8": {
    "id": "4fea40b3b3a8",
@@ -27422,9 +27409,219 @@
    ],
    "durum": "yeni",
    "oncelikli": true
+  },
+  "20778333bb02": {
+   "id": "20778333bb02",
+   "kaynak": "TRT Haber",
+   "baslik": "Konya'da enkazdan kurtarılan çocuk görevlilerce teselli edildi: Kurtarma anı kamerada",
+   "ozet": "Konya'da kısmen çöken 6 katlı binanın enkazından yaklaşık 7 saat sonra çıkarılan küçük Mehmet'in enkazda görevlilerce teselli edilmeye çalıştığı anlar, cep telefonu kamerasıyla kaydedildi.",
+   "link": "https://www.trthaber.com/haber/turkiye/konyada-enkazdan-kurtarilan-cocuk-gorevlilerce-teselli-edildi-kurtarma-ani-kamerada-967460.html",
+   "zaman": "2026-12-22T12:04:00+03:00",
+   "kelimeler": [
+    "ani",
+    "cocuk",
+    "edild",
+    "enkaz",
+    "gorev",
+    "kamer",
+    "konya",
+    "kurta",
+    "tesel"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "0deb399ccb88"
+  },
+  "ca285b8f899f": {
+   "id": "ca285b8f899f",
+   "kaynak": "AA",
+   "baslik": "Bakan Kacır: Made in Türkiye'yi kapsamayan Made in Europe eksik kalır",
+   "ozet": "Sanayi ve Teknoloji Bakanı Kacır, Avrupa'nın, Türkiye ile arasına mesafe koyarak küresel rakipleriyle arasındaki mesafeyi kapatamayacağını belirterek, \"Made in Türkiye'yi kapsamayan Made in Europe eksik kalır.\" dedi.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/bakan-kacir-made-in-turkiyeyi-kapsamayan-made-in-europe-eksik-kalir/4167065",
+   "zaman": "2026-12-22T12:33:15+03:00",
+   "kelimeler": [
+    "bakan",
+    "eksik",
+    "europ",
+    "in",
+    "kacir",
+    "kalir",
+    "kapsa",
+    "made",
+    "turki",
+    "yi"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "bd6880bd9666"
+  },
+  "7c488fc9006e": {
+   "id": "7c488fc9006e",
+   "kaynak": "AA",
+   "baslik": "Anadolu Efes, Avrupa Ligi'nde yarın İsrail'in Maccabi Tel Aviv takımına konuk olacak",
+   "ozet": "Anadolu Efes, Basketbol Avrupa Ligi'nin 19. haftasında yarın İsrail'in Tel Aviv takımıyla deplasman müsabakasını Sırbistan'da oynayacak.",
+   "link": "https://www.aa.com.tr/tr/dunya/anadolu-efes-avrupa-liginde-yarin-israilin-maccabi-tel-aviv-takimina-konuk-olacak/4167077",
+   "zaman": "2026-12-22T12:40:12+03:00",
+   "kelimeler": [
+    "anado",
+    "aviv",
+    "avrup",
+    "efes",
+    "in",
+    "israi",
+    "konuk",
+    "ligi",
+    "macca",
+    "nde",
+    "olaca",
+    "takim",
+    "tel",
+    "yarin"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "ff6bf1d60ec8": {
+   "id": "ff6bf1d60ec8",
+   "kaynak": "AA",
+   "baslik": "ABD basını: Sam Altman, kıyamet sığınağı içeren 30 milyon dolarlık yerleşke inşa ediyor",
+   "ozet": "ABD'li yapay zeka şirketi OpenAI'ın kurucusu Sam Altman'ın içinde kıyamet sığınağı da bulunan ve maliyeti 30 milyon dolara ulaşan yerleşke inşa ettiği öne sürüldü.",
+   "link": "https://www.aa.com.tr/tr/dunya/abd-basini-sam-altman-kiyamet-siginagi-iceren-30-milyon-dolarlik-yerleske-insa-ediyor/4167079",
+   "zaman": "2026-12-22T12:40:35+03:00",
+   "kelimeler": [
+    "30",
+    "abd",
+    "altma",
+    "basin",
+    "dolar",
+    "ediyo",
+    "icere",
+    "insa",
+    "kiyam",
+    "milyo",
+    "sam",
+    "sigin",
+    "yerle"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "cc7e711eb9ef"
+  },
+  "9e15ba2ae6b2": {
+   "id": "9e15ba2ae6b2",
+   "kaynak": "AA",
+   "baslik": "Çin, ABD Kongresinin yapay zeka ve çip kısıtlamalarını genişleten yasa tasarısına karşı çıkıyor",
+   "ozet": "Çin, ABD Kongresinin 21 Aralık'ta onayladığı İhracat Kontrolü Modernizasyon Yasası tasarısıyla Çin'e gelişmiş çip ve yapay zeka teknolojisi ihracatını daha da kısıtlamasına ve müttefiklere aynı çip kısıtlamalarını zorunlu kılmasına tepki gösterdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/cin-abd-kongresinin-yapay-zeka-ve-cip-kisitlamalarini-genisleten-yasa-tasarisina-karsi-cikiyor/4167081",
+   "zaman": "2026-12-22T12:41:09+03:00",
+   "kelimeler": [
+    "abd",
+    "cikiy",
+    "cin",
+    "cip",
+    "genis",
+    "karsi",
+    "kisit",
+    "kongr",
+    "tasar",
+    "yapay",
+    "yasa",
+    "zeka"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "f08e35d3d0fc": {
+   "id": "f08e35d3d0fc",
+   "kaynak": "AA",
+   "baslik": "Galatasaray MCT Technic, Basketbol Şampiyonlar Ligi'nde yarın Cibona Zagreb'i konuk edecek",
+   "ozet": "İSTANBUL (AA) - Galatasaray MCT Technic, Basketbol Şampiyonlar Ligi B Grubu'nun altıncı ve son haftasında yarın Hırvatistan'ın Cibona Zagreb ekibini ağırlayacak.",
+   "link": "https://www.aa.com.tr/tr/spor/galatasaray-mct-technic-basketbol-sampiyonlar-liginde-yarin-cibona-zagrebi-konuk-edecek/4167098",
+   "zaman": "2026-12-22T12:56:28+03:00",
+   "kelimeler": [
+    "baske",
+    "cibon",
+    "edece",
+    "galat",
+    "konuk",
+    "ligi",
+    "mct",
+    "nde",
+    "sampi",
+    "techn",
+    "yarin",
+    "zagre"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
+  },
+  "e92ab6acda91": {
+   "id": "e92ab6acda91",
+   "kaynak": "AA",
+   "baslik": "Dışişleri Bakanlığı, Husilerin Suudi Arabistan ve Yemen'deki saldırılarını en güçlü şekilde kınadı",
+   "ozet": "Dışişleri Bakanlığı, Husilerin Suudi Arabistan ve Yemen'de gerçekleştirdiği, aralarında çocukların da bulunduğu sivilleri ve sivil altyapıyı hedef alan saldırıları en güçlü şekilde kınadı.",
+   "link": "https://www.aa.com.tr/tr/gundem/disisleri-bakanligi-husilerin-suudi-arabistan-ve-yemendeki-saldirilarini-en-guclu-sekilde-kinadi/4167102",
+   "zaman": "2026-12-22T13:03:32+03:00",
+   "kelimeler": [
+    "arabi",
+    "bakan",
+    "deki",
+    "disis",
+    "guclu",
+    "husil",
+    "kinad",
+    "saldi",
+    "sekil",
+    "suudi",
+    "yemen"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "9651f812370d": {
+   "id": "9651f812370d",
+   "kaynak": "TRT Haber",
+   "baslik": "Türkiye'den Husilerin saldırılarına tepki",
+   "ozet": "Türkiye, Husilerin Suudi Arabistan ve Yemende son dönemde gerçekleştirdiği saldırılarla ilgili, \"Uluslararası insancıl hukuk dahil uluslararası hukukun ağır bir ihlalini teşkil eden bu provokatif saldırılara derhal son verilmelidir.",
+   "link": "https://www.trthaber.com/haber/gundem/turkiyeden-husilerin-saldirilarina-tepki-967467.html",
+   "zaman": "2026-12-22T13:07:00+03:00",
+   "kelimeler": [
+    "den",
+    "husil",
+    "saldi",
+    "tepki",
+    "turki"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "754dc34b3cab": {
+   "id": "754dc34b3cab",
+   "kaynak": "Hürriyet",
+   "baslik": "Tekirdağ'daki dehşet! Evinde eşiyle gördüğü kişiyi öldüren şüpheli adliyeye sevk edildi",
+   "ozet": "Tekirdağ’ın Çerkezköy ilçesinde eşiyle birlikte evde gördüğü 25 yaşındaki Servet Durmuş’u, kalbinden bıçaklayarak öldüren cinayet şüphelisi M.Ç., adliyeye sevk edildi.",
+   "link": "https://www.hurriyet.com.tr/gundem/tekirdagdaki-dehset-evinde-esiyle-gordugu-kisiyi-olduren-supheli-adliyeye-sevk-edildi-43422863",
+   "zaman": "2026-12-22T13:07:40+03:00",
+   "kelimeler": [
+    "adliy",
+    "daki",
+    "dehse",
+    "edild",
+    "esiyl",
+    "evind",
+    "gordu",
+    "kisiy",
+    "oldur",
+    "sevk",
+    "suphe",
+    "tekir"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "22.12 13:16:02  6 yeni haber",
   "22.12 13:02:04  14 yeni haber",
   "22.12 12:46:13  16 yeni haber",
   "22.12 12:31:28  9 yeni haber",
@@ -27623,8 +27820,7 @@
   "20.12 12:01:47  4 yeni haber",
   "20.12 11:46:02  7 yeni haber",
   "20.12 11:31:15  12 yeni haber",
-  "20.12 11:16:02  10 yeni haber",
-  "20.12 11:01:22  4 yeni haber"
+  "20.12 11:16:02  10 yeni haber"
  ],
  "otomatik": false
 }
