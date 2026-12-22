@@ -1,44 +1,5 @@
 {
  "haberler": {
-  "5a6f453c76d4": {
-   "id": "5a6f453c76d4",
-   "kaynak": "AA",
-   "baslik": "Gençlik ve Spor Bakanı Bak: Barınmada 1 milyon yatak kapasitesine ulaştık",
-   "ozet": "Gençlik ve Spor Bakanı Osman Aşkın Bak, \"Barınma konusunda Sayın Cumhurbaşkanımızın vizyonuyla gerçekten devasa adımlar attık. 1 milyon yatak kapasitesine ulaştık. Türkiye'nin dört bir yanında hizmet veriyoruz.\" ifadelerini kullandı.",
-   "link": "https://www.aa.com.tr/tr/gundem/genclik-ve-spor-bakani-bak-barinmada-1-milyon-yatak-kapasitesine-ulastik/4164631",
-   "zaman": "2026-12-19T16:32:35+03:00",
-   "kelimeler": [
-    "bak",
-    "bakan",
-    "barin",
-    "gencl",
-    "kapas",
-    "milyo",
-    "spor",
-    "ulast",
-    "yatak"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "cce0e660f0d0": {
-   "id": "cce0e660f0d0",
-   "kaynak": "TRT Haber",
-   "baslik": "Bağcılar'da 3 katlı binanın çatısında yangın çıktı",
-   "ozet": "İstanbul Bağcılar'da 3 katlı apartmanın çatısında çıkan yangın, itfaiye ekiplerinin müdahalesi ile söndürüldü.",
-   "link": "https://www.trthaber.com/haber/turkiye/bagcilarda-3-katli-binanin-catisinda-yangin-cikti-967176.html",
-   "zaman": "2026-12-19T16:33:00+03:00",
-   "kelimeler": [
-    "bagci",
-    "binan",
-    "catis",
-    "cikti",
-    "katli",
-    "yangi"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "54f591c04cf7": {
    "id": "54f591c04cf7",
    "kaynak": "AA",
@@ -111,26 +72,6 @@
    "diger_kaynaklar": [
     "TRT Haber"
    ]
-  },
-  "d6c99684b761": {
-   "id": "d6c99684b761",
-   "kaynak": "AA",
-   "baslik": "Palandöken Kayak Merkezi'nde hafta sonu yoğunluğu yaşanıyor",
-   "ozet": "Palandöken Kayak Merkezi, hafta sonunda çok sayıda ziyaretçiye ev sahipliği yapıyor.",
-   "link": "https://www.aa.com.tr/tr/gundem/palandoken-kayak-merkezinde-hafta-sonu-yogunlugu-yasaniyor/4164634",
-   "zaman": "2026-12-19T16:43:14+03:00",
-   "kelimeler": [
-    "hafta",
-    "kayak",
-    "merke",
-    "nde",
-    "palan",
-    "sonu",
-    "yasan",
-    "yogun"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
   },
   "be2941b55997": {
    "id": "be2941b55997",
@@ -232,27 +173,6 @@
    ],
    "durum": "yeni",
    "oncelikli": false
-  },
-  "a2d4bdff27fb": {
-   "id": "a2d4bdff27fb",
-   "kaynak": "TRT Haber",
-   "baslik": "G20 Zirvesi sonrası CİMER'den Cumhurbaşkanı Erdoğan'a teşekkür mesajları",
-   "ozet": "Türkiye'nin ABD'de düzenlenen 21. G20 Liderler Zirvesi'ndeki etkili diplomasisi yurdu dört bir yanında yankı uyandırdı. Zirvenin ardından vatandaşlar, Türkiye'nin zirvedeki diplomatik kazanımlarını CİMER üzerinden değerlendi.",
-   "link": "https://www.trthaber.com/haber/gundem/g20-zirvesi-sonrasi-cimerden-cumhurbaskani-erdogana-tesekkur-mesajlari-967178.html",
-   "zaman": "2026-12-19T16:44:00+03:00",
-   "kelimeler": [
-    "cimer",
-    "cumhu",
-    "den",
-    "erdog",
-    "g20",
-    "mesaj",
-    "sonra",
-    "tesek",
-    "zirve"
-   ],
-   "durum": "yeni",
-   "oncelikli": true
   },
   "44ceaf81c310": {
    "id": "44ceaf81c310",
@@ -28258,7 +28178,8 @@
     "yapil"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "ac593dbc7d7c": {
    "id": "ac593dbc7d7c",
@@ -28566,7 +28487,10 @@
     "temel"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "AA"
+   ]
   },
   "cc888b183286": {
    "id": "cc888b183286",
@@ -29092,10 +29016,302 @@
     "topla"
    ],
    "durum": "yeni",
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
+  },
+  "7ef3d81b6cd4": {
+   "id": "7ef3d81b6cd4",
+   "kaynak": "TRT Haber",
+   "baslik": "TFF'de 19 Haziran'da Genel Kurul yapılacak",
+   "ozet": "Türkiye Futbol Federasyonu TFF Başkanı İbrahim Hacıosmanoğlu, \"6 ay sonra genel kurul var, isteyen aday olur. Haziran 19da genel kurulu yapma kararı aldık\" açıklamasında bulundu.",
+   "link": "https://www.trthaber.com/haber/spor/tffde-19-haziranda-genel-kurul-yapilacak-967487.html",
+   "zaman": "2026-12-22T15:14:00+03:00",
+   "kelimeler": [
+    "19",
+    "genel",
+    "hazir",
+    "kurul",
+    "tff",
+    "yapil"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "bb1fd7879b27"
+  },
+  "c793a306fdda": {
+   "id": "c793a306fdda",
+   "kaynak": "AA",
+   "baslik": "Lübnan Cumhurbaşkanı Avn, Hizbullah'a ilişkin karardan geri adım atmayacaklarını belirtti",
+   "ozet": "Lübnan Cumhurbaşkanı Joseph Avn, Hizbullah'a ait patlayıcılara ilişkin dosyanın Adalet Konseyine sevk edilmesi kararından hiçbir koşulda geri adım atmayacağını, Hizbullah ile hükümet arasında şu anda herhangi bir iletişim olmadığını söyledi.",
+   "link": "https://www.aa.com.tr/tr/dunya/lubnan-cumhurbaskani-avn-hizbullaha-iliskin-karardan-geri-adim-atmayacaklarini-belirtti/4167319",
+   "zaman": "2026-12-22T15:24:34+03:00",
+   "kelimeler": [
+    "adim",
+    "atmay",
+    "avn",
+    "belir",
+    "cumhu",
+    "geri",
+    "hizbu",
+    "ilisk",
+    "karar",
+    "lubna"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "01194b2bda0f": {
+   "id": "01194b2bda0f",
+   "kaynak": "AA",
+   "baslik": "Fransa Cumhurbaşkanı Macron, Beyrut'ta Lübnanlı mevkidaşı Avn ile bir araya geldi",
+   "ozet": "Fransa Cumhurbaşkanı Emmanuel Macron, Lübnan'daki temaslarının ikinci gününde Cumhurbaşkanı Joseph Avn ile görüştü.",
+   "link": "https://www.aa.com.tr/tr/dunya/fransa-cumhurbaskani-macron-beyrutta-lubnanli-mevkidasi-avn-ile-bir-araya-geldi/4167337",
+   "zaman": "2026-12-22T15:29:54+03:00",
+   "kelimeler": [
+    "araya",
+    "avn",
+    "beyru",
+    "cumhu",
+    "frans",
+    "geldi",
+    "lubna",
+    "macro",
+    "mevki",
+    "ta"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "97855aa70c2e": {
+   "id": "97855aa70c2e",
+   "kaynak": "AA",
+   "baslik": "ABD'nin ihracat kısıtlamalarından rahatsız olan AB, Washington ile uzlaşma arayışında",
+   "ozet": "AB Komisyonu Sözcüsü Olof Gill, ABD'nin ileri yarı iletken teknolojilerinin ihracatına kısıtlamalar öngören \"MATCH Yasası\" karşısında Birliğin meşru çıkarlarını korumak için gerekli adımları atmaya hazır olduğunu söyledi.",
+   "link": "https://www.aa.com.tr/tr/dunya/abdnin-ihracat-kisitlamalarindan-rahatsiz-olan-ab-washington-ile-uzlasma-arayisinda/4167340",
+   "zaman": "2026-12-22T15:30:00+03:00",
+   "kelimeler": [
+    "ab",
+    "abd",
+    "arayi",
+    "ihrac",
+    "kisit",
+    "nin",
+    "rahat",
+    "uzlas",
+    "washi"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "d41d684107cc": {
+   "id": "d41d684107cc",
+   "kaynak": "AA",
+   "baslik": "Kanada'da halka 72 saatlik temel ihtiyaçlar için ellerinde nakit para bulundurmaları çağrısı",
+   "ozet": "Kanada'da federal hükümet, siber saldırılar sonrası halktan 72 saatlik temel ihtiyaçlarını karşılamaya yetecek miktarda nakit parayı ellerinde bulundurmalarını istedi.",
+   "link": "https://www.aa.com.tr/tr/dunya/kanadada-halka-72-saatlik-temel-ihtiyaclar-icin-ellerinde-nakit-para-bulundurmalari-cagrisi/4167348",
+   "zaman": "2026-12-22T15:35:56+03:00",
+   "kelimeler": [
+    "72",
+    "bulun",
+    "cagri",
+    "eller",
+    "halka",
+    "ihtiy",
+    "kanad",
+    "nakit",
+    "para",
+    "saatl",
+    "temel"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "ba7a361d7a9e"
+  },
+  "2ac59771bff6": {
+   "id": "2ac59771bff6",
+   "kaynak": "TRT Haber",
+   "baslik": "Kalbi duran hastaya koridorda hayat kurtaran müdahale",
+   "ozet": "İstanbul Büyükçekmece'de bir hastanede muayene olmak için sıra beklerken kalbi duran 54 yaşındaki Cem Sıtkı Aksoy, o sırada koridordan geçen kardiyoloji uzmanı Haci Çiftçi'nin müdahalesiyle hayata tutundu.",
+   "link": "https://www.trthaber.com/haber/saglik/kalbi-duran-hastaya-koridorda-hayat-kurtaran-mudahale-967494.html",
+   "zaman": "2026-12-22T15:53:00+03:00",
+   "kelimeler": [
+    "duran",
+    "hasta",
+    "hayat",
+    "kalbi",
+    "korid",
+    "kurta",
+    "mudah"
+   ],
+   "durum": "yeni",
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "AA"
+   ]
+  },
+  "1cece93ec045": {
+   "id": "1cece93ec045",
+   "kaynak": "TRT Haber",
+   "baslik": "İmamoğlu davası mütalaasında para kulelerine ilişkin sahte bağış makbuzlarının temin edildiği belirtildi",
+   "ozet": "İmamoğlu davasının mütalaasında, kamuoyunda \"para kuleleri\" olarak bilinen olaya ilişkin paraların kaynağının gizlenmesi amacıyla sahte bağış makbuzlarının temin edildiği, soruşturma süreçlerinin engellenmesi ve suç delillerinin karartılması amacıyla sistematik bir mekanizma…",
+   "link": "https://www.trthaber.com/haber/gundem/imamoglu-davasi-mutalaasinda-para-kulelerine-iliskin-sahte-bagis-makbuzlarinin-temin-edildigi-belirtildi-967498.html",
+   "zaman": "2026-12-22T16:25:00+03:00",
+   "kelimeler": [
+    "bagis",
+    "belir",
+    "davas",
+    "edild",
+    "ilisk",
+    "imamo",
+    "kulel",
+    "makbu",
+    "mutal",
+    "para",
+    "sahte",
+    "temin"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "6803db9a2dcd"
+  },
+  "75e91bb91948": {
+   "id": "75e91bb91948",
+   "kaynak": "TRT Haber",
+   "baslik": "Japonya, Fukuşima santralinin devreden çıkarılması takvimini 2027'de revize edecek",
+   "ozet": "Japonya'da hükümet 2011'deki deprem ve tsunamide hasar gören Fukuşima Daiiçi Nükleer Güç Santralinin NGS devreden çıkarılması çalışmalarına yönelik takvimi, 2027'de revize etmeyi planladığını bildirdi.",
+   "link": "https://www.trthaber.com/haber/dunya/japonya-fukusima-santralinin-devreden-cikarilmasi-takvimini-2027de-revize-edecek-967499.html",
+   "zaman": "2026-12-22T16:29:00+03:00",
+   "kelimeler": [
+    "2027",
+    "cikar",
+    "devre",
+    "edece",
+    "fukus",
+    "japon",
+    "reviz",
+    "santr",
+    "takvi"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
+  },
+  "e352ed8ed34e": {
+   "id": "e352ed8ed34e",
+   "kaynak": "Hürriyet",
+   "baslik": "İstanbul'da DHKP/C'ye yönelik operasyonda 2 LAV silahı ve 10 el bombası ele geçirildi",
+   "ozet": "İçişleri Bakanlığı, MİT ve emniyetin koordinasyonunda İstanbul Kağıthane'de durdurulan bir araçta 2 LAV silahı ve 10 el bombası ele geçirildiğini, terör örgütü DHKP/C mensubu 16 şüphelinin yakalandığını duyurdu.",
+   "link": "https://www.hurriyet.com.tr/gundem/istanbulda-dhkp-cye-yonelik-operasyonda-2-lav-silahi-ve-10-el-bombasi-ele-gecirildi-43423181",
+   "zaman": "2026-12-22T16:29:00+03:00",
+   "kelimeler": [
+    "10",
+    "bomba",
+    "dhkp",
+    "el",
+    "ele",
+    "gecir",
+    "istan",
+    "lav",
+    "opera",
+    "silah",
+    "ye",
+    "yonel"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "ea6e6c6edc9c": {
+   "id": "ea6e6c6edc9c",
+   "kaynak": "TRT Haber",
+   "baslik": "İstanbul'da terör örgütü DHKP/C'ye yönelik operasyonda 16 kişi yakalandı",
+   "ozet": "İçişleri Bakanlığı'ndan yapılan açıklamada, DHKP/C terör örgütünün eylem arayışına ve silah/mühimmat teminine yönelik İstanbulda düzenlenen operasyonlarda 16 şüphelinin yakalandığı duyuruldu.",
+   "link": "https://www.trthaber.com/haber/turkiye/istanbulda-teror-orgutu-dhkpcye-yonelik-operasyonda-16-kisi-yakalandi-967500.html",
+   "zaman": "2026-12-22T16:30:00+03:00",
+   "kelimeler": [
+    "16",
+    "dhkp",
+    "istan",
+    "kisi",
+    "opera",
+    "orgut",
+    "teror",
+    "yakal",
+    "ye",
+    "yonel"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "ba9f677a851d": {
+   "id": "ba9f677a851d",
+   "kaynak": "Hürriyet",
+   "baslik": "AK Parti Genel Başkanvekili Efkan Ala'dan Özgür Özel'e tepki",
+   "ozet": "AK Parti Genel Başkanvekili Efkan Ala, \"Dünyadaki gelişmelerden habersiz, yalnızca kendi parti içi sorunlarıyla uğraşan ve partisini bile bir arada tutamayan Özel'in, küresel ve bölgesel düzeyde lider diplomasisinin adı olan Sayın Recep Tayyip Erdoğan'a nezakete sığmayan sözler…",
+   "link": "https://www.hurriyet.com.tr/gundem/ak-parti-genel-baskanvekili-efkan-aladan-ozgur-ozele-tepki-43423170",
+   "zaman": "2026-12-22T16:31:00+03:00",
+   "kelimeler": [
+    "ak",
+    "ala",
+    "baska",
+    "dan",
+    "efkan",
+    "genel",
+    "ozel",
+    "ozgur",
+    "parti",
+    "tepki"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "0acc1f139b15": {
+   "id": "0acc1f139b15",
+   "kaynak": "AA",
+   "baslik": "Hastanede beklerken kalbi duran hasta koridordan geçen doktorun müdahalesiyle hayata tutundu",
+   "ozet": "Büyükçekmece'de bir hastanede muayene olmak için sıra beklerken kalbi duran 54 yaşındaki Cem Sıtkı Aksoy, o sırada koridordan geçen kardiyoloji uzmanı Haci Çiftçi'nin müdahalesiyle hayata tutundu.",
+   "link": "https://www.aa.com.tr/tr/gundem/hastanede-beklerken-kalbi-duran-hasta-koridordan-gecen-doktorun-mudahalesiyle-hayata-tutundu/4167423",
+   "zaman": "2026-12-22T16:31:08+03:00",
+   "kelimeler": [
+    "bekle",
+    "dokto",
+    "duran",
+    "gecen",
+    "hasta",
+    "hayat",
+    "kalbi",
+    "korid",
+    "mudah",
+    "tutun"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "2ac59771bff6"
+  },
+  "b3b110f6f957": {
+   "id": "b3b110f6f957",
+   "kaynak": "AA",
+   "baslik": "Ülke genelinde yapılacak 1. dönem 2. ortak yazılı sınav tarihleri açıklandı",
+   "ozet": "Milli Eğitim Bakanlığı (MEB), 2026-2027 eğitim öğretim yılı 1. dönem 2. ortak yazılı sınav tarihlerini açıkladı.",
+   "link": "https://www.aa.com.tr/tr/gundem/ulke-genelinde-yapilacak-1-donem-2-ortak-yazili-sinav-tarihleri-aciklandi/4167429",
+   "zaman": "2026-12-22T16:33:52+03:00",
+   "kelimeler": [
+    "acikl",
+    "donem",
+    "genel",
+    "ortak",
+    "sinav",
+    "tarih",
+    "ulke",
+    "yapil",
+    "yazil"
+   ],
+   "durum": "yeni",
    "oncelikli": false
   }
  },
  "kayit": [
+  "22.12 16:46:09  9 yeni haber",
   "22.12 16:31:28  6 yeni haber",
   "22.12 16:16:05  3 yeni haber",
   "22.12 16:08:44  9 yeni haber",
@@ -29294,8 +29510,7 @@
   "20.12 15:16:04  1 yeni haber",
   "20.12 15:01:50  3 yeni haber",
   "20.12 14:46:26  4 yeni haber",
-  "20.12 14:31:44  5 yeni haber",
-  "20.12 14:16:21  4 yeni haber"
+  "20.12 14:31:44  5 yeni haber"
  ],
  "otomatik": false
 }
