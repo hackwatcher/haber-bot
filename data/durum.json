@@ -1,53 +1,5 @@
 {
  "haberler": {
-  "6a0fb6b365b8": {
-   "id": "6a0fb6b365b8",
-   "kaynak": "NTV",
-   "baslik": "Van Muradiye'de 5,7 büyüklüğünde deprem",
-   "ozet": "Van'ın Muradiye ilçesinde saat 00.36'da 5,7 büyüklüğünde deprem meydana geldi.",
-   "link": "https://www.ntv.com.tr/turkiye/van-muradiyede-57-buyuklugunde-deprem-1756344",
-   "zaman": "2026-12-20T00:46:20+03:00",
-   "kelimeler": [
-    "buyuk",
-    "depre",
-    "murad",
-    "van"
-   ],
-   "durum": "paylasildi",
-   "oncelikli": true,
-   "paylasildi": "2026-12-20T01:03:05.845089+03:00",
-   "ig_id": "17873941629661449",
-   "reels_id": "18123660184997760",
-   "story_id": null,
-   "yorum_id": null,
-   "fb_id": null,
-   "fb_reels_id": "1922453105404822",
-   "slayt": 4,
-   "kanca": "MURADİYE'DE 5,7 DEPREM",
-   "diger_kaynaklar": [
-    "XHABER",
-    "Hürriyet",
-    "TRT Haber",
-    "BBC Türkçe",
-    "AA"
-   ]
-  },
-  "197772fc27e2": {
-   "id": "197772fc27e2",
-   "kaynak": "TRT Haber",
-   "baslik": "Van'da 5,7 büyüklüğünde deprem",
-   "ozet": "Van'ın Muradiye ilçesi merkezli 5,7 büyüklüğünde deprem oldu.",
-   "link": "https://www.trthaber.com/haber/turkiye/vanda-57-buyuklugunde-deprem-967203.html",
-   "zaman": "2026-12-20T00:49:00+03:00",
-   "kelimeler": [
-    "buyuk",
-    "depre",
-    "van"
-   ],
-   "durum": "tekrar",
-   "oncelikli": true,
-   "tekrar_of": "03a92835012a"
-  },
   "5f17280f9e53": {
    "id": "5f17280f9e53",
    "kaynak": "XHABER",
@@ -92,26 +44,6 @@
    "durum": "tekrar",
    "oncelikli": true,
    "tekrar_of": "19cf32d16788"
-  },
-  "2ba2872468ca": {
-   "id": "2ba2872468ca",
-   "kaynak": "TRT Haber",
-   "baslik": "Eli kanlı Netanyahu'nun siyasi enkazında protesto nöbeti",
-   "ozet": "Eski Başbakan Binyamin Netanyahunun çağrısıyla Tel Avivdeki Kaplan Meydanı ve ülkenin pek çok noktasında toplanan göstericiler, Gadi Eisenkot hükümetine karşı protestolarını sürdürdü.",
-   "link": "https://www.trthaber.com/haber/dunya/eli-kanli-netanyahunun-siyasi-enkazinda-protesto-nobeti-967204.html",
-   "zaman": "2026-12-20T00:48:00+03:00",
-   "kelimeler": [
-    "eli",
-    "enkaz",
-    "kanli",
-    "netan",
-    "nobet",
-    "nun",
-    "prote",
-    "siyas"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
   },
   "eab17df5cfda": {
    "id": "eab17df5cfda",
@@ -493,24 +425,6 @@
    ],
    "durum": "yeni",
    "oncelikli": false
-  },
-  "6b916fa5d721": {
-   "id": "6b916fa5d721",
-   "kaynak": "TRT Haber",
-   "baslik": "Van'da 5,7 büyüklüğünde deprem: 5 kişi yaralandı",
-   "ozet": "Van'ın Muradiye ilçesi merkezli 5,7 büyüklüğünde deprem oldu. İçişleri Bakanı Çiftçi, depremin ardından 27 ihbar alındığını açıkladı. Saha tarama çalışmalarına destek vermek üzere Erzurum, Bitlis, Hakkari ve Diyarbakır'dan personel ve İHA görevlendirildi.",
-   "link": "https://www.trthaber.com/haber/turkiye/vanda-57-buyuklugunde-deprem-5-kisi-yaralandi-967203.html",
-   "zaman": "2026-12-20T00:49:00+03:00",
-   "kelimeler": [
-    "buyuk",
-    "depre",
-    "kisi",
-    "van",
-    "yaral"
-   ],
-   "durum": "tekrar",
-   "oncelikli": true,
-   "tekrar_of": "6a0fb6b365b8"
   },
   "d6c40c3fdd49": {
    "id": "d6c40c3fdd49",
@@ -29829,7 +29743,10 @@
     "trump"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "AA"
+   ]
   },
   "a84b06d64c6a": {
    "id": "a84b06d64c6a",
@@ -29874,7 +29791,10 @@
     "ya"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "AA"
+   ]
   },
   "8ea84c724ed5": {
    "id": "8ea84c724ed5",
@@ -29964,7 +29884,10 @@
     "vatan"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "NTV"
+   ]
   },
   "4e92c0fc9e85": {
    "id": "4e92c0fc9e85",
@@ -30577,11 +30500,21 @@
     "uyeli",
     "yeni"
    ],
-   "durum": "yeni",
+   "durum": "paylasildi",
    "oncelikli": true,
    "diger_kaynaklar": [
-    "NTV"
-   ]
+    "NTV",
+    "Sözcü"
+   ],
+   "paylasildi": "2026-12-23T01:03:54.914336+03:00",
+   "ig_id": "17924187705516809",
+   "reels_id": "18135615886867971",
+   "story_id": null,
+   "yorum_id": null,
+   "fb_id": null,
+   "fb_reels_id": "2289591728268680",
+   "slayt": 5,
+   "kanca": "YÖK'E YENİ ÜYELER"
   },
   "9e8ebd4e05b8": {
    "id": "9e8ebd4e05b8",
@@ -30724,9 +30657,159 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "ceb830aeddf7"
+  },
+  "6d1150e314cf": {
+   "id": "6d1150e314cf",
+   "kaynak": "AA",
+   "baslik": "İsrail askerleri, işgal altındaki Batı Şeria'ya düzenlediği baskında bir çocuğu öldürdü",
+   "ozet": "İsrail askerlerinin, işgal altındaki Batı Şeria'nın Tubas kentine düzenlediği baskında 1 çocuğu öldürüp naaşını alıkoyduğu, 6 kişiyi yaraladığı belirtildi.",
+   "link": "https://www.aa.com.tr/tr/dunya/israil-askerleri-isgal-altindaki-bati-seriaya-duzenledigi-baskinda-bir-cocugu-oldurdu/4167874",
+   "zaman": "2026-12-23T00:13:05+03:00",
+   "kelimeler": [
+    "altin",
+    "asker",
+    "baski",
+    "bati",
+    "cocug",
+    "duzen",
+    "isgal",
+    "israi",
+    "oldur",
+    "seria",
+    "ya"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "618b59d14cd5"
+  },
+  "c4cd41d2a9e7": {
+   "id": "c4cd41d2a9e7",
+   "kaynak": "AA",
+   "baslik": "Trump'a göre Netanyahu, Eisenkot hükümetini sabote etmeye çalışıyor",
+   "ozet": "ABD Başkanı Donald Trump, eski İsrail Başbakanı Binyamin Netanyahu’nun Gadi Eisenkot liderliğindeki yeni hükümeti sabote etmeye çalıştığını belirtti.",
+   "link": "https://www.aa.com.tr/tr/dunya/trumpa-gore-netanyahu-eisenkot-hukumetini-sabote-etmeye-calisiyor-/4167875",
+   "zaman": "2026-12-23T00:13:18+03:00",
+   "kelimeler": [
+    "calis",
+    "eisen",
+    "etmey",
+    "gore",
+    "hukum",
+    "netan",
+    "sabot",
+    "trump"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "86825dc131b0"
+  },
+  "17a1214c52c4": {
+   "id": "17a1214c52c4",
+   "kaynak": "AA",
+   "baslik": "İsrail, Lübnan'ın güneyinde Bint Cübeyl'i bombaladı, Nebatiye'de 2 evi İHA'larla hedef aldı",
+   "ozet": "İsrail ordusu, Lübnan'ın güneyindeki ihlallerini sürdürerek Bint Cübeyl kentine bağlı Beraşit beldesinin çevresini bombaladı, Nebatiye kentinde ise 2 evi 4 insansız hava aracıyla (İHA) hedef aldı.",
+   "link": "https://www.aa.com.tr/tr/dunya/israil-lubnanin-guneyinde-bint-cubeyli-bombaladi-nebatiyede-2-evi-ihalarla-hedef-aldi/4167882",
+   "zaman": "2026-12-23T00:32:40+03:00",
+   "kelimeler": [
+    "aldi",
+    "bint",
+    "bomba",
+    "cubey",
+    "evi",
+    "guney",
+    "hedef",
+    "iha",
+    "in",
+    "israi",
+    "larla",
+    "lubna",
+    "nebat"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "6a2c07295f63": {
+   "id": "6a2c07295f63",
+   "kaynak": "Hürriyet",
+   "baslik": "Turistik Doğu Ekspresi yolcularına Kars'ta soğuk havada sıcak karşılama",
+   "ozet": "Ankara'dan hareket ederek Türkiye'nin eşsiz kış manzaraları eşliğinde yoluna devam eden Turistik Doğu Ekspresi, sezonun ilk seferinde son durak Kars'a ulaştı.",
+   "link": "https://www.hurriyet.com.tr/gundem/turistik-dogu-ekspresi-yolcularina-karsta-soguk-havada-sicak-karsilama-43423597",
+   "zaman": "2026-12-23T00:37:00+03:00",
+   "kelimeler": [
+    "dogu",
+    "ekspr",
+    "havad",
+    "kars",
+    "karsi",
+    "sicak",
+    "soguk",
+    "ta",
+    "turis",
+    "yolcu"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "f719acba9549": {
+   "id": "f719acba9549",
+   "kaynak": "NTV",
+   "baslik": "Cumhurbaşkanı Erdoğan, bir kafede vatandaşlarla sohbet etti",
+   "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, bir kafede vatandaşlarla sohbet etti, hatıra fotoğrafı çektirdi ve çocuklara harçlık verdi.",
+   "link": "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-bir-kafede-vatandaslarla-sohbet-etti-1756801",
+   "zaman": "2026-12-23T00:54:08+03:00",
+   "kelimeler": [
+    "cumhu",
+    "erdog",
+    "etti",
+    "kafed",
+    "sohbe",
+    "vatan"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "5df4935bdee3"
+  },
+  "94e241bdcf50": {
+   "id": "94e241bdcf50",
+   "kaynak": "AA",
+   "baslik": "UKMTO: Umman açıklarında deniz güvenliği olayı meydana geldi",
+   "ozet": "İngiltere Deniz Ticareti Operasyonları (UKMTO), Umman'ın Sohar kenti açıklarında dökme yük gemisi ile askeri güçlerin dahil olduğu deniz güvenliği olayı rapor edildiğini açıkladı.",
+   "link": "https://www.aa.com.tr/tr/dunya/ukmto-umman-aciklarinda-deniz-guvenligi-olayi-meydana-geldi/4167903",
+   "zaman": "2026-12-23T00:56:22+03:00",
+   "kelimeler": [
+    "acikl",
+    "deniz",
+    "geldi",
+    "guven",
+    "meyda",
+    "olayi",
+    "ukmto",
+    "umman"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "0802e9bfa330": {
+   "id": "0802e9bfa330",
+   "kaynak": "Sözcü",
+   "baslik": "YÖK üyeliklerine 4 yeni isim seçildi",
+   "ozet": "",
+   "link": "https://www.sozcu.com.tr/yok-uyeliklerine-secme-karari-resmi-gazete-de-p392827",
+   "zaman": "2026-12-23T00:58:28+03:00",
+   "kelimeler": [
+    "isim",
+    "secil",
+    "uyeli",
+    "yeni"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "ceb830aeddf7"
   }
  },
  "kayit": [
+  "23.12 01:03:54  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): TRT Haber · YÖK üyeliklerine 4 yeni isim seçildi",
+  "23.12 01:01:31  3 yeni haber",
   "23.12 00:46:10  3 yeni haber",
   "23.12 00:33:20  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): TRT Haber · Türkiye'den Sudan'a başsağlığı mesajı",
   "23.12 00:31:22  1 yeni haber",
@@ -30924,9 +31007,7 @@
   "20.12 23:16:35  2 yeni haber",
   "20.12 23:01:27  1 yeni haber",
   "20.12 22:46:04  1 yeni haber",
-  "20.12 22:41:19  1 yeni haber",
-  "20.12 22:31:29  1 yeni haber",
-  "20.12 22:16:36  1 yeni haber"
+  "20.12 22:41:19  1 yeni haber"
  ],
  "otomatik": false
 }
