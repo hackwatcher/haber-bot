@@ -24443,7 +24443,10 @@
     "suphe"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "8dfff44069c9": {
    "id": "8dfff44069c9",
@@ -24675,7 +24678,8 @@
    "oncelikli": false,
    "diger_kaynaklar": [
     "Hürriyet",
-    "NTV"
+    "NTV",
+    "AA"
    ]
   },
   "3d3880660afd": {
@@ -24870,9 +24874,158 @@
    "durum": "tekrar",
    "oncelikli": true,
    "tekrar_of": "137c095596d3"
+  },
+  "6f1bb4468792": {
+   "id": "6f1bb4468792",
+   "kaynak": "TRT Haber",
+   "baslik": "Ankara'da ilaç kaçakçılığı operasyonu: 3 şüpheli hakkında adli işlem başlatıldı",
+   "ozet": "Ankara'da polis ekiplerince düzenlenen ilaç kaçakçılığı operasyonunda yakalanan 3 şüpheli hakkında adli işlem başlatıldı.",
+   "link": "https://www.trthaber.com/haber/turkiye/ankarada-ilac-kacakciligi-operasyonu-3-supheli-hakkinda-adli-islem-baslatildi-967411.html",
+   "zaman": "2026-12-22T08:23:00+03:00",
+   "kelimeler": [
+    "adli",
+    "ankar",
+    "basla",
+    "hakki",
+    "ilac",
+    "islem",
+    "kacak",
+    "opera",
+    "suphe"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "b318a14ce130"
+  },
+  "b4d38a4b7d74": {
+   "id": "b4d38a4b7d74",
+   "kaynak": "AA",
+   "baslik": "\"Alihan Kuriş çıkar amaçlı suç örgütü\" soruşturmasında 38 şüpheli hakkında gözaltı kararı",
+   "ozet": "Ankara Cumhuriyet Başsavcılığınca yürütülen \"Alihan Kuriş çıkar amaçlı suç örgütü\" soruşturması kapsamında 38 şüpheli hakkında gözaltı kararı verildi.",
+   "link": "https://www.aa.com.tr/tr/gundem/alihan-kuris-cikar-amacli-suc-orgutu-sorusturmasinda-38-supheli-hakkinda-gozalti-karari/4166699",
+   "zaman": "2026-12-22T08:36:58+03:00",
+   "kelimeler": [
+    "38",
+    "aliha",
+    "amacl",
+    "cikar",
+    "gozal",
+    "hakki",
+    "karar",
+    "kuris",
+    "orgut",
+    "sorus",
+    "suc",
+    "suphe"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "76972f3ceb7b"
+  },
+  "a28b760c485a": {
+   "id": "a28b760c485a",
+   "kaynak": "TRT Haber",
+   "baslik": "Microsoft CEO'su yapay zekanın her yerde açık bulduğu uyarısında bulundu",
+   "ozet": "Microsoft Üst Yöneticisi CEO Satya Nadella, yapay zeka ile güçlenen siber saldırı tehdidine karşı alarm verdi. Nadella, bu teknolojinin saldırganlara siber savunma sistemleri yanıt veremeden zafiyetleri geniş ölçekte istismar etme imkanı tanıdığını söyledi.",
+   "link": "https://www.trthaber.com/haber/dunya/microsoft-ceosu-yapay-zekanin-her-yerde-acik-buldugu-uyarisinda-bulundu-967412.html",
+   "zaman": "2026-12-22T08:38:00+03:00",
+   "kelimeler": [
+    "acik",
+    "buldu",
+    "bulun",
+    "ceo",
+    "her",
+    "micro",
+    "su",
+    "uyari",
+    "yapay",
+    "yerde",
+    "zekan"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "205586ae83e4": {
+   "id": "205586ae83e4",
+   "kaynak": "NTV",
+   "baslik": "İstanbullular dikkat: En yoğun yollardan birinde sol şeritler trafiğe kapatıldı",
+   "ozet": "İstanbul trafiğinin en yoğun olduğu noktalardan O-3 Karayolu'nda 30 gün sürecek çalışma dün gece başladı.",
+   "link": "https://www.ntv.com.tr/turkiye/istanbullular-dikkat-en-yogun-yollardan-birinde-sol-seritler-trafige-kapatildi-1756656",
+   "zaman": "2026-12-22T08:38:52+03:00",
+   "kelimeler": [
+    "birin",
+    "dikka",
+    "istan",
+    "kapat",
+    "serit",
+    "sol",
+    "trafi",
+    "yogun",
+    "yolla"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "97cb64ce25f0": {
+   "id": "97cb64ce25f0",
+   "kaynak": "NTV",
+   "baslik": "Meteorolojiden 6 il için alarm. Kuvvetli sağanak ve fırtına vuracak",
+   "ozet": "Yurdun batısında etkili olan kuvvetli yağışlarla birlikte 6 il için sarı kodlu uyarı verildi. Lodosla birlikte Mısır üzerinden gelen çöl tozu nedeniyle de hava kalitesi hassas seviyeye indi.",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-meteorolojiden-6-il-icin-alarm-kuvvetli-saganak-ve-firtina-vuracak-1756649",
+   "zaman": "2026-12-22T08:39:40+03:00",
+   "kelimeler": [
+    "alarm",
+    "firti",
+    "il",
+    "kuvve",
+    "meteo",
+    "sagan",
+    "vurac"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "4605b92a88d2": {
+   "id": "4605b92a88d2",
+   "kaynak": "NTV",
+   "baslik": "İBB'ye kripto para soruşturmasında ikinci dalga operasyon",
+   "ozet": "İstanbul Büyükşehir Belediyesi'ne yönelik kripto para soruşturmasında ikinci dalga operasyon yapıldı. Başsavcılık 34 şüpheli hakkında gözaltı kararı verdi.",
+   "link": "https://www.ntv.com.tr/turkiye/ibbye-kripto-para-sorusturmasinda-ikinci-dalga-operasyon-1756658",
+   "zaman": "2026-12-22T08:42:56+03:00",
+   "kelimeler": [
+    "dalga",
+    "ibb",
+    "ikinc",
+    "kript",
+    "opera",
+    "para",
+    "sorus",
+    "ye"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "158c1c54dbe9": {
+   "id": "158c1c54dbe9",
+   "kaynak": "NTV",
+   "baslik": "Konya'daki çöken binadan böyle çıkarıldı",
+   "ozet": "Konya'da 6 katlı bir bina kısmen çöktü. Bir kişinin cansız bedenine ulaşılırken, ikisi çocuk 9 kişi sağ kurtarıldı. Enkaz altındaki 3 kişi için kurtarma çalışmaları devam ediyor.",
+   "link": "https://www.ntv.com.tr/turkiye/video-konyadaki-coken-binadan-boyle-cikarildi-1756657",
+   "zaman": "2026-12-22T08:44:11+03:00",
+   "kelimeler": [
+    "binad",
+    "boyle",
+    "cikar",
+    "coken",
+    "daki",
+    "konya"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "22.12 08:46:14  5 yeni haber",
   "22.12 08:31:31  7 yeni haber",
   "22.12 08:18:29  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): Hürriyet · YENİ Parti’den asgari ücret teklifi: 50 bin 500 TL",
   "22.12 08:16:04  1 yeni haber",
@@ -25071,8 +25224,7 @@
   "20.12 07:05:21  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Story + Facebook_reels): XHABER · Van'da depremin ardından insanlar geceyi sokakta ateş yakarak geçiriyo",
   "20.12 07:01:29  1 yeni haber",
   "20.12 06:46:06  1 yeni haber",
-  "20.12 06:16:04  1 yeni haber",
-  "20.12 05:16:12  1 yeni haber"
+  "20.12 06:16:04  1 yeni haber"
  ],
  "otomatik": false
 }
