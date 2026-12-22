@@ -1,61 +1,5 @@
 {
  "haberler": {
-  "35c37d3e1428": {
-   "id": "35c37d3e1428",
-   "kaynak": "TRT Haber",
-   "baslik": "Kaçak sigara balonları yolcu uçağına çarptı",
-   "ozet": "Litvanya'da meteoroloji balonlarına bağlı kaçak sigara yüklü kutular park halindeki yolcu uçağına çarparken, olayda uçak hasar görmedi.",
-   "link": "https://www.trthaber.com/haber/dunya/kacak-sigara-balonlari-yolcu-ucagina-carpti-967199.html",
-   "zaman": "2026-12-20T00:05:00+03:00",
-   "kelimeler": [
-    "balon",
-    "carpt",
-    "kacak",
-    "sigar",
-    "ucagi",
-    "yolcu"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "931874628e0b": {
-   "id": "931874628e0b",
-   "kaynak": "TRT Haber",
-   "baslik": "Akdeniz'de 4 büyüklüğünde deprem",
-   "ozet": "Akdeniz açıklarında saat 23.43'te 4 büyüklüğünde deprem meydana geldi.",
-   "link": "https://www.trthaber.com/haber/turkiye/akdenizde-4-buyuklugunde-deprem-967200.html",
-   "zaman": "2026-12-20T00:12:00+03:00",
-   "kelimeler": [
-    "akden",
-    "buyuk",
-    "depre"
-   ],
-   "durum": "tekrar",
-   "oncelikli": true,
-   "tekrar_of": "03a92835012a"
-  },
-  "355386f4cb9c": {
-   "id": "355386f4cb9c",
-   "kaynak": "AA",
-   "baslik": "İsrail'de Netanyahu destekçileri, Eisenkot hükümetini protesto etmek için yine sokağa indi",
-   "ozet": "İsrail'de ana muhalefet lideri Binyamin Netanyahu’nun çağrısıyla Tel Aviv’deki Kaplan Meydanı ve ülkenin pek çok noktasında toplanan göstericiler, Gadi Eisenkot hükümetine karşı protestolarını sürdürdü.",
-   "link": "https://www.aa.com.tr/tr/dunya/israilde-netanyahu-destekcileri-eisenkot-hukumetini-protesto-etmek-icin-yine-sokaga-indi/4164840",
-   "zaman": "2026-12-20T00:13:11+03:00",
-   "kelimeler": [
-    "deste",
-    "eisen",
-    "etmek",
-    "hukum",
-    "indi",
-    "israi",
-    "netan",
-    "prote",
-    "sokag",
-    "yine"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "20c722a45c30": {
    "id": "20c722a45c30",
    "kaynak": "TRT Haber",
@@ -17036,7 +16980,10 @@
     "yardi"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "XHABER"
+   ]
   },
   "389aae6176c1": {
    "id": "389aae6176c1",
@@ -30524,7 +30471,10 @@
     "ulken"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "Hürriyet"
+   ]
   },
   "24d88ec3f321": {
    "id": "24d88ec3f321",
@@ -30640,9 +30590,88 @@
    ],
    "durum": "engelli",
    "oncelikli": true
+  },
+  "fd62f4ec7357": {
+   "id": "fd62f4ec7357",
+   "kaynak": "AA",
+   "baslik": "Türkiye Bilişim Ödülleri 2026 sahiplerini buldu",
+   "ozet": "Cumhurbaşkanlığı İletişim Başkanlığı himayesinde gerçekleştirilen ve Türkiye Bilişim Derneği tarafından düzenlenen \"Türkiye Bilişim Ödülleri 2026\" sahiplerini buldu.",
+   "link": "https://www.aa.com.tr/tr/gundem/turkiye-bilisim-odulleri-2026-sahiplerini-buldu/4167858",
+   "zaman": "2026-12-23T00:00:40+03:00",
+   "kelimeler": [
+    "2026",
+    "bilis",
+    "buldu",
+    "odull",
+    "sahip",
+    "turki"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "3804ab9d208d": {
+   "id": "3804ab9d208d",
+   "kaynak": "Hürriyet",
+   "baslik": "Bazı ilaçların fiyatlandırılmasında 5 ülkenin fiyat ortalaması esas alınacak",
+   "ozet": "Sağlık Bakanlığınca yapılan düzenlemeyle bazı ilaçların fiyatlandırılmasında, Bakanlıkça yayımlanmış ülkeler arasında ürünün en düşük fabrika çıkış fiyatının bulunduğu 5 ülke verisinin aritmetik ortalama hesabı yapılacak.",
+   "link": "https://www.hurriyet.com.tr/gundem/bazi-ilaclarin-fiyatlandirilmasinda-5-ulkenin-fiyat-ortalamasi-esas-alinacak-43423574",
+   "zaman": "2026-12-23T00:03:34+03:00",
+   "kelimeler": [
+    "alina",
+    "bazi",
+    "esas",
+    "fiyat",
+    "ilacl",
+    "ortal",
+    "ulken"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "d5e49664b96f"
+  },
+  "ceb830aeddf7": {
+   "id": "ceb830aeddf7",
+   "kaynak": "TRT Haber",
+   "baslik": "YÖK üyeliklerine 4 yeni isim seçildi",
+   "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan'ın imzasıyla Resmi Gazete'de yayımlanan karara göre, Yükseköğretim Kurulu YÖK üyeliklerine 4 akademisyen seçildi.",
+   "link": "https://www.trthaber.com/haber/gundem/yok-uyeliklerine-4-yeni-isim-secildi-967545.html",
+   "zaman": "2026-12-23T00:05:00+03:00",
+   "kelimeler": [
+    "isim",
+    "secil",
+    "uyeli",
+    "yeni"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
+  },
+  "9e8ebd4e05b8": {
+   "id": "9e8ebd4e05b8",
+   "kaynak": "XHABER",
+   "baslik": "AK Parti Genel Başkan Yardımcısı Nilhan Ayan:",
+   "ozet": "\"Biz hırsıza hırsız deriz... Fon konusunda her partili var. Mustafa Sandal'ın eşi Ak Partili mi?",
+   "link": "https://t.me/sahinozkan000/31402",
+   "zaman": "2026-12-23T00:07:59+03:00",
+   "tg_kanal": "sahinozkan000",
+   "tg_metin": "AK Parti Genel Başkan Yardımcısı Nilhan Ayan:\n\"Biz hırsıza hırsız deriz... Fon konusunda her partili var.\nMustafa Sandal'ın eşi Ak Partili mi?",
+   "tg_foto_url": "https://cdn4.telesco.pe/file/Ls9aFOHovkAwDDpVlU-ukh15o7KImqcNHiUufVxG36nld69ML_7FfUkzZVx_t52liRkFA2Jo0fdoimAz6MYV9qxnWAyI7HPNNe8q0j2ln61v5z31zC5Yv1ExeLMJ-WwagmfiUkzYCMniW65805DWBWsuQd0Nat6p4uXLjarSjFD1t2owprfILDXyCwT3iNTFf9kp543sRpecg_CuPuZiTzjXdW9WTuexL1T9i_2LKLm1315sZX7ap2wKbksTL1ZDFsKv_Zt8IfwFJCu89nZ9qOInzCBp9PT4jp56j6YNs73GYtL2u8WAhB1R7NCwC5hmjokELYRSrRj4byZB9oH7hQ",
+   "tg_video_url": "",
+   "kelimeler": [
+    "ak",
+    "ayan",
+    "baska",
+    "genel",
+    "nilha",
+    "parti",
+    "yardi"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "d143b378d323"
   }
  },
  "kayit": [
+  "23.12 00:16:17  2 yeni haber",
   "23.12 00:04:40  Paylaşıldı (otomatik, 4 slaytlık karusel + Reels + Story + Facebook_reels): XHABER · Yeni asgari ücret, açlık sınırının altında kaldı.",
   "23.12 00:01:37  6 yeni haber",
   "22.12 23:46:42  3 yeni haber",
@@ -30841,8 +30870,7 @@
   "20.12 22:16:36  1 yeni haber",
   "20.12 22:01:37  4 yeni haber",
   "20.12 21:46:16  1 yeni haber",
-  "20.12 21:23:46  1 yeni haber",
-  "20.12 21:16:22  8 yeni haber"
+  "20.12 21:23:46  1 yeni haber"
  ],
  "otomatik": false
 }
