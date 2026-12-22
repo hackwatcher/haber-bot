@@ -1,44 +1,5 @@
 {
  "haberler": {
-  "8802b11b6617": {
-   "id": "8802b11b6617",
-   "kaynak": "AA",
-   "baslik": "Arda Turan'a \"2'si ertelemeli 5 maç\" ceza",
-   "ozet": "Ukrayna Futbol Federasyonu, Shakhtar Donetsk Teknik Direktörü Arda Turan'a \"2'si ertelemeli 5 maç men cezası\" verdi.",
-   "link": "https://www.aa.com.tr/tr/spor/arda-turana-2si-ertelemeli-5-mac-ceza/4164561",
-   "zaman": "2026-12-19T14:19:17+03:00",
-   "kelimeler": [
-    "arda",
-    "ceza",
-    "ertel",
-    "mac",
-    "si",
-    "turan"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "2c21be5136b9": {
-   "id": "2c21be5136b9",
-   "kaynak": "AA",
-   "baslik": "Rusya: Ukrayna'nın ulaşım ve enerji altyapı tesislerini vurduk",
-   "ozet": "Rusya Savunma Bakanlığı, Ukrayna'nın ulaşım ve enerji altyapı tesislerini vurduklarını bildirdi.",
-   "link": "https://www.aa.com.tr/tr/dunya/rusya-ukraynanin-ulasim-ve-enerji-altyapi-tesislerini-vurduk/4164563",
-   "zaman": "2026-12-19T14:26:06+03:00",
-   "kelimeler": [
-    "altya",
-    "enerj",
-    "nin",
-    "rusya",
-    "tesis",
-    "ukray",
-    "ulasi",
-    "vurdu"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "57cda4d687d5"
-  },
   "4282b0162428": {
    "id": "4282b0162428",
    "kaynak": "BBC Türkçe",
@@ -19946,7 +19907,8 @@
     "yonel"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "0e324459f64f": {
    "id": "0e324459f64f",
@@ -23818,7 +23780,9 @@
    ],
    "durum": "yeni",
    "oncelikli": false,
-   "diger_kaynaklar": []
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "55604891fc0b": {
    "id": "55604891fc0b",
@@ -28322,9 +28286,248 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "baa902a33c2a": {
+   "id": "baa902a33c2a",
+   "kaynak": "AA",
+   "baslik": "Sapanca Gölü'nde su samurları görüntülendi",
+   "ozet": "Sapanca Gölü'nün sakinlerinden su samurları doğal yaşam alanında kayda alındı.",
+   "link": "https://www.aa.com.tr/tr/gundem/sapanca-golunde-su-samurlari-goruntulendi/4166983",
+   "zaman": "2026-12-22T11:42:47+03:00",
+   "kelimeler": [
+    "golu",
+    "gorun",
+    "nde",
+    "samur",
+    "sapan",
+    "su"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "c0ca1028924a": {
+   "id": "c0ca1028924a",
+   "kaynak": "AA",
+   "baslik": "Kirli hava özellikle çocuklar ve yaşlılar için tehdit oluşturuyor",
+   "ozet": "Prof. Dr. Lokman Hakan Tecer, hava kirliliğinin yoğun olduğu saatlerde özellikle çocukların, yaşlıların ve solunum rahatsızlığı bulunan kişilerin dışarıda geçirdikleri süreyi azaltmaları gerektiğini söyledi.",
+   "link": "https://www.aa.com.tr/tr/gundem/kirli-hava-ozellikle-cocuklar-ve-yaslilar-icin-tehdit-olusturuyor/4167203",
+   "zaman": "2026-12-22T14:06:37+03:00",
+   "kelimeler": [
+    "cocuk",
+    "hava",
+    "kirli",
+    "olust",
+    "ozell",
+    "tehdi",
+    "yasli"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "57d65c6224a2": {
+   "id": "57d65c6224a2",
+   "kaynak": "TRT Haber",
+   "baslik": "Bakan Kacır: 'Made in Türkiye'yi kapsamayan 'Made in Europe' eksik kalır",
+   "ozet": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, \"'Made in Türkiye'yi kapsamayan 'Made in Europe' eksik kalır.",
+   "link": "https://www.trthaber.com/haber/gundem/bakan-kacir-made-in-turkiyeyi-kapsamayan-made-in-europe-eksik-kalir-967478.html",
+   "zaman": "2026-12-22T14:11:00+03:00",
+   "kelimeler": [
+    "bakan",
+    "eksik",
+    "europ",
+    "in",
+    "kacir",
+    "kalir",
+    "kapsa",
+    "made",
+    "turki",
+    "yi"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "bd6880bd9666"
+  },
+  "0f5043c47b7a": {
+   "id": "0f5043c47b7a",
+   "kaynak": "AA",
+   "baslik": "Ticaret Bakanı Bolat'tan Balkan ülkelerine \"ortak bir ekonomik gelecek inşa etme\" çağrısı",
+   "ozet": "Ticaret Bakanı Ömer Bolat, Türkiye'nin Kuzey Makedonya hükümetiyle yakın işbirliği içinde çalışmaya hazır olduğunu belirterek, \"ortak bir ekonomik gelecek inşa etme\" çağrısı yaptı.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/ticaret-bakani-bolattan-balkan-ulkelerine-ortak-bir-ekonomik-gelecek-insa-etme-cagrisi/4167208",
+   "zaman": "2026-12-22T14:12:17+03:00",
+   "kelimeler": [
+    "bakan",
+    "balka",
+    "bolat",
+    "cagri",
+    "ekono",
+    "etme",
+    "gelec",
+    "insa",
+    "ortak",
+    "tan",
+    "ticar",
+    "ulkel"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "0e7cef8de64d": {
+   "id": "0e7cef8de64d",
+   "kaynak": "AA",
+   "baslik": "Yemen'in Taiz kentinde Husilerin saldırılarında 20 günde 41 sivil hayatını kaybetti",
+   "ozet": "Yemen'in Taiz kentindeki Kuşatmadan Sorumlu İşler Ofisi, İran destekli Husilerin 1-20 Aralık 2026 döneminde düzenlediği bombardıman, keskin nişancı ateşi ve mayın patlamaları sonucu 41 sivilin hayatını kaybettiğini 213 kişinin yaralandığını bildirdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/yemenin-taiz-kentinde-husilerin-saldirilarinda-20-gunde-41-sivil-hayatini-kaybetti/4167212",
+   "zaman": "2026-12-22T14:14:36+03:00",
+   "kelimeler": [
+    "20",
+    "41",
+    "gunde",
+    "hayat",
+    "husil",
+    "in",
+    "kaybe",
+    "kenti",
+    "saldi",
+    "sivil",
+    "taiz",
+    "yemen"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "0627c589741d"
+  },
+  "66b8d6293129": {
+   "id": "66b8d6293129",
+   "kaynak": "AA",
+   "baslik": "Kartlı ödemelerin tutarı kasımda 3 trilyon lirayı aştı",
+   "ozet": "Kredi kartları, banka kartları ve ön ödemeli kartlarla kasım ayında yapılan ödemelerin toplam tutarı, geçen yılın aynı ayına göre yüzde 34 artarak 3 trilyon 27,7 milyar liraya ulaştı.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/kartli-odemelerin-tutari-kasimda-3-trilyon-lirayi-asti/4167214",
+   "zaman": "2026-12-22T14:14:57+03:00",
+   "kelimeler": [
+    "asti",
+    "kartl",
+    "kasim",
+    "liray",
+    "odeme",
+    "trily",
+    "tutar"
+   ],
+   "durum": "yeni",
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
+  },
+  "37579d9bf34b": {
+   "id": "37579d9bf34b",
+   "kaynak": "AA",
+   "baslik": "F-35 alımı ABD ile Belçika arasında egemenlik tartışmasına yol açtı",
+   "ozet": "Belçika'da hükümet krizi nedeniyle 11 F-35 daha alma kararı ertelenince ABD ile tartışma çıktı. Dışişleri Bakanı Prevot, ABD'nin alımı geciktirmeme uyarısına karşı Belçika'nın egemen bir devlet olarak kendi kararlarını alma hakkını vurguladı.",
+   "link": "https://www.aa.com.tr/tr/dunya/f-35-alimi-abd-ile-belcika-arasinda-egemenlik-tartismasina-yol-acti/4167216",
+   "zaman": "2026-12-22T14:15:59+03:00",
+   "kelimeler": [
+    "35",
+    "abd",
+    "acti",
+    "alimi",
+    "arasi",
+    "belci",
+    "egeme",
+    "tarti",
+    "yol"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "55d129dbbe79": {
+   "id": "55d129dbbe79",
+   "kaynak": "TRT Haber",
+   "baslik": "Kartlı ödemelerin tutarı kasımda 3 trilyon lirayı aştı",
+   "ozet": "Kredi kartları, banka kartları ve ön ödemeli kartlarla kasım ayında yapılan ödemelerin toplam tutarı, geçen yılın aynı ayına göre yüzde 34 artarak 3 trilyon 27,7 milyar liraya ulaştı.",
+   "link": "https://www.trthaber.com/haber/ekonomi/kartli-odemelerin-tutari-kasimda-3-trilyon-lirayi-asti-967479.html",
+   "zaman": "2026-12-22T14:17:00+03:00",
+   "kelimeler": [
+    "asti",
+    "kartl",
+    "kasim",
+    "liray",
+    "odeme",
+    "trily",
+    "tutar"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "66b8d6293129"
+  },
+  "3b4f17802a47": {
+   "id": "3b4f17802a47",
+   "kaynak": "AA",
+   "baslik": "Filistin topraklarını gasbeden İsrailliler Batı Şeria'da düzenledikleri saldırılarla 4 Filistinliyi yaraladı",
+   "ozet": "Filistin topraklarını gasbeden İsrailliler, işgal altındaki Batı Şeria'da Filistinlilerin koyunlarını çaldı, düzenledikleri saldırılarla 4 Filistinliyi yaraladı.",
+   "link": "https://www.aa.com.tr/tr/dunya/filistin-topraklarini-gasbeden-israilliler-bati-seriada-duzenledikleri-saldirilarla-4-filistinliyi-yaraladi/4167220",
+   "zaman": "2026-12-22T14:18:02+03:00",
+   "kelimeler": [
+    "bati",
+    "duzen",
+    "filis",
+    "gasbe",
+    "israi",
+    "saldi",
+    "seria",
+    "topra",
+    "yaral"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "d205bce4bb5b": {
+   "id": "d205bce4bb5b",
+   "kaynak": "AA",
+   "baslik": "Bakan Şimşek: 2027'de dezenflasyon hızlanacak, finansal koşullar daha destekleyici hale gelecek",
+   "ozet": "Hazine ve Maliye Bakanı Mehmet Şimşek, 2027 yılında Türkiye'de dezenflasyonun hızlanacağını belirterek, \"Bununla birlikte finansal koşullar daha destekleyici hale gelecek.\" dedi.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/bakan-simsek-2027de-dezenflasyon-hizlanacak-finansal-kosullar-daha-destekleyici-hale-gelecek/4167221",
+   "zaman": "2026-12-22T14:18:18+03:00",
+   "kelimeler": [
+    "2027",
+    "bakan",
+    "deste",
+    "dezen",
+    "finan",
+    "gelec",
+    "hale",
+    "hizla",
+    "kosul",
+    "simse"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "dc931bfff2b2": {
+   "id": "dc931bfff2b2",
+   "kaynak": "AA",
+   "baslik": "Almanya Başbakanı Merz, AfD’nin \"geri göç\" planlarını \"etnik temizlik\" olarak nitelendirdi",
+   "ozet": "Almanya Başbakanı Friedrich Merz, sağ popülist Almanya için Alternatif (AfD) partisinin \"geri göç\" planlarına işaret ederek, yabancıları kökenlerine ve ten rengine göre sınır dışı etmenin etnik temizlikten başka bir şey olmadığını söyledi.",
+   "link": "https://www.aa.com.tr/tr/dunya/almanya-basbakani-merz-afd-nin-geri-goc-planlarini-etnik-temizlik-olarak-nitelendirdi/4167227",
+   "zaman": "2026-12-22T14:21:38+03:00",
+   "kelimeler": [
+    "afd",
+    "alman",
+    "basba",
+    "etnik",
+    "geri",
+    "goc",
+    "merz",
+    "nin",
+    "nitel",
+    "planl",
+    "temiz"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "22.12 14:30:31  8 yeni haber",
   "22.12 14:16:36  8 yeni haber",
   "22.12 14:01:30  10 yeni haber",
   "22.12 13:48:19  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): TRT Haber · Asgari ücrette 3. toplantı bugün yapılacak",
@@ -28523,8 +28726,7 @@
   "20.12 13:16:03  1 yeni haber",
   "20.12 13:01:51  3 yeni haber",
   "20.12 12:45:58  3 yeni haber",
-  "20.12 12:31:13  4 yeni haber",
-  "20.12 12:16:06  5 yeni haber"
+  "20.12 12:31:13  4 yeni haber"
  ],
  "otomatik": false
 }
