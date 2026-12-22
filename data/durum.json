@@ -1,66 +1,5 @@
 {
  "haberler": {
-  "5f17280f9e53": {
-   "id": "5f17280f9e53",
-   "kaynak": "XHABER",
-   "baslik": "Van'da 5.7 büyüklüğünde deprem meydana geldi.",
-   "ozet": "(AFAD)",
-   "link": "https://t.me/sahinozkan000/31352",
-   "zaman": "2026-12-20T01:09:44+03:00",
-   "tg_kanal": "sahinozkan000",
-   "tg_metin": "Van'da 5.7 büyüklüğünde deprem meydana geldi. (AFAD)",
-   "tg_foto_url": "https://cdn4.telesco.pe/file/s0vPosRa1AxqtvALy7qMg94160FVNz2XpesMuqH368bbH5KKuG5Y9d6z61AhOcg3OjnUVW3-lywkGlyjau5jK5qrPHwwDLHreh-HjkHnnPIl6_PjpQj7pmoQwFqpJtPwC0n5470RblA5Di-W8cI3HSTL2IDNpRb4u7hIH96J0jNO7v_pgVHIyCiReQWEugYUvMXV03QgapEoKF-7AbrtWNJkCkZin0DPkBcdmBGL7bPQC4fZrtYW8EoTGpvPXc1H8RLB6TwkzOgVzv9rahbTL46wh3A-iiCVQgtcvcO2LnbbDSV9WKZ8e65r_9AmqSxqtNPMJucNvsaxP4tczRNTbQ.jpg",
-   "tg_video_url": "",
-   "kelimeler": [
-    "buyuk",
-    "depre",
-    "geldi",
-    "meyda",
-    "van"
-   ],
-   "durum": "tekrar",
-   "oncelikli": true,
-   "tekrar_of": "6a0fb6b365b8"
-  },
-  "55bbba1ad9e1": {
-   "id": "55bbba1ad9e1",
-   "kaynak": "NTV",
-   "baslik": "Van'da deprem mi oldu? Az önce deprem Van'da nerede oldu? Van deprem Kandilli ve AFAD son depremler listesi 20 Aralık 2026",
-   "ozet": "Son dakika Van deprem haberleri.. Van'da deprem mi oldu? Az önce deprem Van'da nerede oldu? Van Kandilli ve AFAD son depremler.. 20 Aralık 2026 Van deprem son dakika haberleri haberin detayında... Artçı deprem mi oldu Van'da? Van son deprem büyüklüğü ne kadar?",
-   "link": "https://www.ntv.com.tr/turkiye/son-dakika-vanda-deprem-mi-oldu-az-once-deprem-vanda-nerede-oldu-van-deprem-kandilli-ve-afad-son-depremler-listesi-20-aralik-2026-1756346",
-   "zaman": "2026-12-20T01:10:00+03:00",
-   "kelimeler": [
-    "20",
-    "2026",
-    "afad",
-    "arali",
-    "az",
-    "depre",
-    "kandi",
-    "liste",
-    "nered",
-    "van"
-   ],
-   "durum": "tekrar",
-   "oncelikli": true,
-   "tekrar_of": "19cf32d16788"
-  },
-  "eab17df5cfda": {
-   "id": "eab17df5cfda",
-   "kaynak": "AA",
-   "baslik": "Van'da 5,7 büyüklüğünde deprem",
-   "ozet": "Van'ın Muradiye ilçesinde saat 00.36'da 5,7 büyüklüğünde deprem meydana geldi.",
-   "link": "https://www.aa.com.tr/tr/gundem/vanda-5-7-buyuklugunde-deprem/4164844",
-   "zaman": "2026-12-20T01:16:20+03:00",
-   "kelimeler": [
-    "buyuk",
-    "depre",
-    "van"
-   ],
-   "durum": "tekrar",
-   "oncelikli": true,
-   "tekrar_of": "03a92835012a"
-  },
   "0e7d1a777d91": {
    "id": "0e7d1a777d91",
    "kaynak": "TRT Haber",
@@ -30331,7 +30270,8 @@
    "durum": "yeni",
    "oncelikli": false,
    "diger_kaynaklar": [
-    "Hürriyet"
+    "Hürriyet",
+    "AA"
    ]
   },
   "24d88ec3f321": {
@@ -30805,9 +30745,96 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "ceb830aeddf7"
+  },
+  "d36d4ab3da79": {
+   "id": "d36d4ab3da79",
+   "kaynak": "AA",
+   "baslik": "Bazı ilaçların fiyatlandırılmasında 5 ülkenin fiyat ortalaması esas alınacak",
+   "ozet": "Sağlık Bakanlığınca yapılan düzenlemeyle bazı ilaçların fiyatlandırılmasında, Bakanlıkça yayımlanmış ülkeler arasında ürünün en düşük fabrika çıkış fiyatının bulunduğu 5 ülke verisinin aritmetik ortalama hesabı yapılacak.",
+   "link": "https://www.aa.com.tr/tr/gundem/bazi-ilaclarin-fiyatlandirilmasinda-5-ulkenin-fiyat-ortalamasi-esas-alinacak/4167868",
+   "zaman": "2026-12-23T00:08:20+03:00",
+   "kelimeler": [
+    "alina",
+    "bazi",
+    "esas",
+    "fiyat",
+    "ilacl",
+    "ortal",
+    "ulken"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "d5e49664b96f"
+  },
+  "dee15fbf397b": {
+   "id": "dee15fbf397b",
+   "kaynak": "AA",
+   "baslik": "Lübnan'da Hükümet Sarayı çevresinde Hizbullah destekçileri ile güvenlik güçleri arasında olaylar çıktı",
+   "ozet": "Lübnan'da hükümetin Hizbullah'a ait patlayıcılara ilişkin dosyayı Adalet Konseyine sevk etme kararına karşı başlatılan gösterilerin 22. gününde, Beyrut'taki Hükümet Sarayı çevresinde bir kez daha gerginlik yaşandı.",
+   "link": "https://www.aa.com.tr/tr/dunya/lubnanda-hukumet-sarayi-cevresinde-hizbullah-destekcileri-ile-guvenlik-gucleri-arasinda-olaylar-cikti/4167870",
+   "zaman": "2026-12-23T00:09:55+03:00",
+   "kelimeler": [
+    "arasi",
+    "cevre",
+    "cikti",
+    "deste",
+    "gucle",
+    "guven",
+    "hizbu",
+    "hukum",
+    "lubna",
+    "olayl",
+    "saray"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "3174d98654b4": {
+   "id": "3174d98654b4",
+   "kaynak": "AA",
+   "baslik": "SpaceX, uzay aracı ve itici roketiyle \"çifte yakalama\" gerçekleştirdi",
+   "ozet": "ABD merkezli uzay aracı ve roket üreticisi SpaceX, 16. Starship test uçuşunda uzay aracı ile itici roketini, fırlatma kulesinin mekanik kollarıyla yakaladı.",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/spacex-uzay-araci-ve-itici-roketiyle-cifte-yakalama-gerceklestirdi/4167905",
+   "zaman": "2026-12-23T00:58:37+03:00",
+   "kelimeler": [
+    "araci",
+    "cifte",
+    "gerce",
+    "itici",
+    "roket",
+    "space",
+    "uzay",
+    "yakal"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "db7b2f3a74d5": {
+   "id": "db7b2f3a74d5",
+   "kaynak": "XHABER",
+   "baslik": "#SONDAKİKA | Türk kripto para borsası Paribu hacklendi.",
+   "ozet": "",
+   "link": "https://t.me/sahinozkan000/31403",
+   "zaman": "2026-12-23T01:04:19+03:00",
+   "tg_kanal": "sahinozkan000",
+   "tg_metin": "#SONDAKİKA | Türk kripto para borsası Paribu hacklendi.",
+   "tg_foto_url": "https://cdn4.telesco.pe/file/DCOIOj4rPNoW1_K557Nq7By8P0zKaH18amDttdJS_oZMi1QRttJngzFbwPem0DFME1teXbJ8uoaNCV7kNUW2VM_tLVGaf5vfJmM-Ik0_rPHIid124QoOkxu07ruqqPXAtfrYkG-HlyxStyjqyrembsLXQtSsDykeUOd3jiVB4L_xXwQAVs_BIfBHsq-4_aIG2C21qP09A2cXju7GtrqVBKo_r-9aD0qiccYhiqopZL5iUwRyziLaylhORQBTNfyy--gLGvTjA7PYXLnfHZBDiD40PtVofi3ERf2TMVg5CgqAbE6tOH8PY3SV2YnNHA18SdkJBlCixM-YwszCOjYLKA.jpg",
+   "tg_video_url": "",
+   "kelimeler": [
+    "borsa",
+    "hackl",
+    "kript",
+    "para",
+    "parib",
+    "sonda",
+    "turk"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "23.12 01:16:37  3 yeni haber",
   "23.12 01:03:54  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): TRT Haber · YÖK üyeliklerine 4 yeni isim seçildi",
   "23.12 01:01:31  3 yeni haber",
   "23.12 00:46:10  3 yeni haber",
@@ -31006,8 +31033,7 @@
   "20.12 23:46:17  2 yeni haber",
   "20.12 23:16:35  2 yeni haber",
   "20.12 23:01:27  1 yeni haber",
-  "20.12 22:46:04  1 yeni haber",
-  "20.12 22:41:19  1 yeni haber"
+  "20.12 22:46:04  1 yeni haber"
  ],
  "otomatik": false
 }
