@@ -1,111 +1,5 @@
 {
  "haberler": {
-  "bbde92792ada": {
-   "id": "bbde92792ada",
-   "kaynak": "AA",
-   "baslik": "İçişleri Bakanı Çiftçi: Gönüllü, güvenli ve onurlu geri dönüşleri desteklemeye devam ediyoruz",
-   "ozet": "İçişleri Bakanı Mustafa Çiftçi, göç yönetiminde insan onurunu gözetmenin temel sorumluluklarından biri olduğunu belirterek, Suriyelilerin gönüllü, güvenli ve onurlu geri dönüşlerini desteklemeyi sürdürdüklerini söyledi.",
-   "link": "https://www.aa.com.tr/tr/gundem/icisleri-bakani-ciftci-gonullu-guvenli-ve-onurlu-geri-donusleri-desteklemeye-devam-ediyoruz/4164497",
-   "zaman": "2026-12-19T12:32:43+03:00",
-   "kelimeler": [
-    "bakan",
-    "ciftc",
-    "deste",
-    "devam",
-    "donus",
-    "ediyo",
-    "geri",
-    "gonul",
-    "guven",
-    "icisl",
-    "onurl"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "724d6605c97e": {
-   "id": "724d6605c97e",
-   "kaynak": "TRT Haber",
-   "baslik": "İş yerinde kreş yok diye istifa eden işçiye Yargıtay'dan kötü haber",
-   "ozet": "Yargıtay 9. Hukuk Dairesi, kreş açma yükümlülüğü bulunan işverenine önceden kreş ihtiyacını bildirmeyen işçinin, bu gerekçeyle iş sözleşmesini feshedemeyeceğine hükmetti.",
-   "link": "https://www.trthaber.com/haber/ekonomi/is-yerinde-kres-yok-diye-istifa-eden-isciye-yargitaydan-kotu-haber-967160.html",
-   "zaman": "2026-12-19T12:34:00+03:00",
-   "kelimeler": [
-    "dan",
-    "diye",
-    "eden",
-    "is",
-    "isciy",
-    "istif",
-    "kotu",
-    "kres",
-    "yargi",
-    "yerin"
-   ],
-   "durum": "tekrar",
-   "oncelikli": true,
-   "tekrar_of": "23b7a8d5636a"
-  },
-  "ec6f9db7e898": {
-   "id": "ec6f9db7e898",
-   "kaynak": "Sözcü",
-   "baslik": "MHP'de kurultay tarihi belli oldu",
-   "ozet": "",
-   "link": "https://www.sozcu.com.tr/mhp-de-kurultay-tarihi-belli-oldu-p391970",
-   "zaman": "2026-12-19T12:39:52+03:00",
-   "kelimeler": [
-    "belli",
-    "kurul",
-    "mhp",
-    "tarih"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "TRT Haber"
-   ]
-  },
-  "1e7f1c1b7986": {
-   "id": "1e7f1c1b7986",
-   "kaynak": "NTV",
-   "baslik": "Bahçeli: MHP 15. Olağan Büyük Kongresi 7 Şubat'ta yapılacak",
-   "ozet": "MHP Genel Başkanı Devlet Bahçeli, 15. Olağan Büyük Kongresi'nin 7 Şubat 2027'de yapılacağını bildirdi.",
-   "link": "https://www.ntv.com.tr/turkiye/bahceli-15-olagan-buyuk-kongresi-7-subatta-yapilacak-1756267",
-   "zaman": "2026-12-19T12:44:36+03:00",
-   "kelimeler": [
-    "15",
-    "bahce",
-    "buyuk",
-    "kongr",
-    "mhp",
-    "olaga",
-    "subat",
-    "ta",
-    "yapil"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "Hürriyet"
-   ]
-  },
-  "8ebc87e0ec95": {
-   "id": "8ebc87e0ec95",
-   "kaynak": "TRT Haber",
-   "baslik": "MHP'de kurultay tarihi belli oldu",
-   "ozet": "MHP Genel Başkanı Devlet Bahçeli, \"15inci Olağan Büyük Kongremiz, Merkez Yönetim Kurulumuzun kararı uyarınca, Milliyetçi Hareket Partisinin kuruluşunun 58inci yıldönümünü de idrak edeceğimiz bir dönemde, 7 Şubat 2027 tarihinde Ankara Kapalı Spor Salonunda gerçekleştirilecektir\"…",
-   "link": "https://www.trthaber.com/haber/gundem/mhpde-kurultay-tarihi-belli-oldu-967162.html",
-   "zaman": "2026-12-19T12:39:00+03:00",
-   "kelimeler": [
-    "belli",
-    "kurul",
-    "mhp",
-    "tarih"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "ec6f9db7e898"
-  },
   "dfea52f2f4a5": {
    "id": "dfea52f2f4a5",
    "kaynak": "NTV",
@@ -26196,7 +26090,10 @@
     "yaban"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "AA"
+   ]
   },
   "5f1709c15c3b": {
    "id": "5f1709c15c3b",
@@ -26710,7 +26607,8 @@
    "oncelikli": false,
    "diger_kaynaklar": [
     "XHABER",
-    "NTV"
+    "NTV",
+    "BBC Türkçe"
    ]
   },
   "9ae5e5902d9e": {
@@ -26843,9 +26741,462 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "ea57030a256a": {
+   "id": "ea57030a256a",
+   "kaynak": "AA",
+   "baslik": "\"İmamoğlu çıkar amaçlı suç örgütü\" davası mütalaasında \"örgüt şeması\" çıkarıldı",
+   "ozet": "\"İmamoğlu çıkar amaçlı suç örgütü\"ne ilişkin 37'si tutuklu 436 sanığın yargılandığı davada, cumhuriyet savcısının mütalaasında \"örgüt şeması\" yer aldı.",
+   "link": "https://www.aa.com.tr/tr/gundem/imamoglu-cikar-amacli-suc-orgutu-davasi-mutalaasinda-orgut-semasi-cikarildi/4166791",
+   "zaman": "2026-12-22T10:16:26+03:00",
+   "kelimeler": [
+    "amacl",
+    "cikar",
+    "davas",
+    "imamo",
+    "mutal",
+    "orgut",
+    "semas",
+    "suc"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "5896898d1e41"
+  },
+  "4a70ec481caf": {
+   "id": "4a70ec481caf",
+   "kaynak": "AA",
+   "baslik": "İTO Başkanı Avdagiç 2026'yı değerlendirdi, 2027'ye ilişkin öngörülerini paylaştı",
+   "ozet": "İstanbul Ticaret Odası (İTO) Başkanı Şekip Avdagiç, \"Reel sektör olarak 2027 için temel beklentimiz hem kur hem de finansman cephesinde ortaya konulan fedakarlığın enflasyonda daha belirgin bir düşüş getirmesi. dedi.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/ito-baskani-avdagic-2026yi-degerlendirdi-2027ye-iliskin-ongorulerini-paylasti/4166904",
+   "zaman": "2026-12-22T11:06:27+03:00",
+   "kelimeler": [
+    "2026",
+    "2027",
+    "avdag",
+    "baska",
+    "deger",
+    "ilisk",
+    "ito",
+    "ongor",
+    "payla",
+    "ye",
+    "yi"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "ee6306ebff03": {
+   "id": "ee6306ebff03",
+   "kaynak": "AA",
+   "baslik": "ABD'de, Küba için casusluk yapan eski büyükelçi, vatandaşlıktan çıkarılmayı kabul etti",
+   "ozet": "ABD'nin Bolivya Büyükelçisi olarak da görev yapan Küba için casusluk yaptığı suçlamasıyla 15 yıl hapis cezasına çarptırılan eski diplomat Manuel Rocha, ABD vatandaşlığından çıkarılmayı kabul etti.",
+   "link": "https://www.aa.com.tr/tr/dunya/abdde-kuba-icin-casusluk-yapan-eski-buyukelci-vatandasliktan-cikarilmayi-kabul-etti/4166975",
+   "zaman": "2026-12-22T11:36:55+03:00",
+   "kelimeler": [
+    "abd",
+    "buyuk",
+    "casus",
+    "cikar",
+    "eski",
+    "etti",
+    "kabul",
+    "kuba",
+    "vatan",
+    "yapan"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "5c0b4e6a0b7b": {
+   "id": "5c0b4e6a0b7b",
+   "kaynak": "AA",
+   "baslik": "Almanya'nın kamu borcu üçüncü çeyrekte 2 trilyon 807,1 milyar avroya çıktı",
+   "ozet": "Almanya'nın kamu borcu, altyapı, iklim yatırımları ve savunma sanayisine yönelik özel fon harcamalarının etkisiyle yılın üçüncü çeyreğinde 2 trilyon 807,1 milyar avroya yükseldi.",
+   "link": "https://www.aa.com.tr/tr/dunya/almanyanin-kamu-borcu-ucuncu-ceyrekte-2-trilyon-807-1-milyar-avroya-cikti/4166979",
+   "zaman": "2026-12-22T11:42:24+03:00",
+   "kelimeler": [
+    "807",
+    "alman",
+    "avroy",
+    "borcu",
+    "ceyre",
+    "cikti",
+    "kamu",
+    "milya",
+    "nin",
+    "trily",
+    "ucunc"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "29347b9f9356": {
+   "id": "29347b9f9356",
+   "kaynak": "AA",
+   "baslik": "Avustralya, siber saldırılar konusunda yabancı devletlerden değil suç şebekelerinden şüpheleniyor",
+   "ozet": "Siber istihbarat kurumu Avustralya Sinyal Direktörlüğünün (ASD) başkanı Abigail Bradshaw, ülkede son dönemlerdeki siber saldırıların yabancı devlet bağlantılı aktörler değil suç şebekeleriyle bağlantılı olabileceğini söyledi.",
+   "link": "https://www.aa.com.tr/tr/dunya/avustralya-siber-saldirilar-konusunda-yabanci-devletlerden-degil-suc-sebekelerinden-supheleniyor/4167000",
+   "zaman": "2026-12-22T11:52:21+03:00",
+   "kelimeler": [
+    "avust",
+    "degil",
+    "devle",
+    "konus",
+    "saldi",
+    "sebek",
+    "siber",
+    "suc",
+    "suphe",
+    "yaban"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "6848176d2799"
+  },
+  "35a9d115dcaa": {
+   "id": "35a9d115dcaa",
+   "kaynak": "AA",
+   "baslik": "Güney Kore'de Yüksek Mahkeme Başkanının azledilmesine 10 binden fazla üniversite öğrencisinden tepki",
+   "ozet": "Güney Kore'de Yüksek Mahkeme Başkanı Jo Hee-de'nin görevinden azledilmesine yönelik üniversite öğrencilerinin tepkisi büyürken 10 binden fazla öğrenci, azil kararını kınayan bildiriler lehinde oy kullandı.",
+   "link": "https://www.aa.com.tr/tr/spor/guney-korede-yuksek-mahkeme-baskaninin-azledilmesine-10-binden-fazla-universite-ogrencisinden-tepki/4167004",
+   "zaman": "2026-12-22T11:52:43+03:00",
+   "kelimeler": [
+    "10",
+    "azled",
+    "baska",
+    "binde",
+    "fazla",
+    "guney",
+    "kore",
+    "mahke",
+    "ogren",
+    "tepki",
+    "unive",
+    "yukse"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "8a921ce147db": {
+   "id": "8a921ce147db",
+   "kaynak": "TRT Haber",
+   "baslik": "Avrupa'da elektrikli araç satışları patladı",
+   "ozet": "Avrupa Birliği'nde AB yükselen akaryakıt fiyatları elektrikli araçlara olan talebi daha da artırdı.",
+   "link": "https://www.trthaber.com/haber/dunya/avrupada-elektrikli-arac-satislari-patladi-967458.html",
+   "zaman": "2026-12-22T11:54:00+03:00",
+   "kelimeler": [
+    "arac",
+    "avrup",
+    "elekt",
+    "patla",
+    "satis"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "fe25193c00e9": {
+   "id": "fe25193c00e9",
+   "kaynak": "TRT Haber",
+   "baslik": "İmamoğlu çıkar amaçlı suç örgütü davası mütalaasında üç aşamalı hedef değerlendirmesi",
+   "ozet": "\"İmamoğlu çıkar amaçlı suç örgütü\" davasının mütalaasında, örgütün üç temel amaç etrafında şekillendiği ve nihai amacın tutuklanarak İBB Başkanlığı görevinden uzaklaştırılan Ekrem İmamoğlu'nun Cumhurbaşkanlığı makamına ulaşmasının sağlanarak İstanbul ölçeğinde oluşturulan suç…",
+   "link": "https://www.trthaber.com/haber/gundem/imamoglu-cikar-amacli-suc-orgutu-davasi-mutalaasinda-uc-asamali-hedef-degerlendirmesi-967464.html",
+   "zaman": "2026-12-22T12:15:00+03:00",
+   "kelimeler": [
+    "amacl",
+    "asama",
+    "cikar",
+    "davas",
+    "deger",
+    "hedef",
+    "imamo",
+    "mutal",
+    "orgut",
+    "suc",
+    "uc"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "5896898d1e41"
+  },
+  "fa77ce928bf8": {
+   "id": "fa77ce928bf8",
+   "kaynak": "Hürriyet",
+   "baslik": "Erciş ve Saray fayına dikkat: Van'daki sarsıntıların ardından uzman isimden sismik boşluk uyarısı",
+   "ozet": "Van'ı sallayan depremlerin ardından konuşan Prof. Dr. Ali Özvan, stres aktarımı nedeniyle bölgedeki kırılmamış fay parçalarının her an kırılabileceğini belirterek çok katlı binalar için tedbir çağrısında bulundu.",
+   "link": "https://www.hurriyet.com.tr/gundem/ercis-ve-saray-fayina-dikkat-vandaki-sarsintilarin-ardindan-uzman-isimden-sismik-bosluk-uyarisi-43422768",
+   "zaman": "2026-12-22T12:22:00+03:00",
+   "kelimeler": [
+    "ardin",
+    "boslu",
+    "daki",
+    "dikka",
+    "ercis",
+    "fayin",
+    "isimd",
+    "saray",
+    "sarsi",
+    "sismi",
+    "uyari",
+    "uzman",
+    "van"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
+  },
+  "8d4d9991f22e": {
+   "id": "8d4d9991f22e",
+   "kaynak": "TRT Haber",
+   "baslik": "Katil İsrail'in Gazze'ye düzenlediği saldırılarda son 24 saatte 9 kişi hayatını kaybetti",
+   "ozet": "Katil İsrail ordusunun ateşkese rağmen Gazze Şeridi'ne düzenlediği saldırılarda son 24 saatte 9 kişi yaşamını yitirdi, 32 kişi yaralandı.",
+   "link": "https://www.trthaber.com/haber/dunya/katil-israilin-gazzeye-duzenledigi-saldirilarda-son-24-saatte-9-kisi-hayatini-kaybetti-967462.html",
+   "zaman": "2026-12-22T12:23:00+03:00",
+   "kelimeler": [
+    "24",
+    "duzen",
+    "gazze",
+    "hayat",
+    "in",
+    "israi",
+    "katil",
+    "kaybe",
+    "kisi",
+    "saatt",
+    "saldi",
+    "ye"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "ad910b0c08a7": {
+   "id": "ad910b0c08a7",
+   "kaynak": "AA",
+   "baslik": "Bakan Tekin: UNESCO'yla, UNICEF'le, OECD'yle ve PISA'yla çok sayıda projede birlikte çalışıyoruz",
+   "ozet": "Milli Eğitim Bakanı Tekin, UNESCO, UNICEF, OECD, PISA ve Avrupa Birliği'nin diğer mekanizmalarıyla çok sayıda projede birlikte çalıştıklarını belirterek, bunun bakanlığın uluslararası görünürlüğü açısından çok önemli bir durum olduğunu bildirdi.",
+   "link": "https://www.aa.com.tr/tr/gundem/bakan-tekin-unescoyla-unicefle-oecdyle-ve-pisayla-cok-sayida-projede-birlikte-calisiyoruz/4167052",
+   "zaman": "2026-12-22T12:24:13+03:00",
+   "kelimeler": [
+    "bakan",
+    "birli",
+    "calis",
+    "le",
+    "oecd",
+    "pisa",
+    "proje",
+    "sayid",
+    "tekin",
+    "unesc",
+    "unice",
+    "yla",
+    "yle"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "cc7e711eb9ef": {
+   "id": "cc7e711eb9ef",
+   "kaynak": "TRT Haber",
+   "baslik": "ABD basını: Sam Altman, kıyamet sığınağı içeren 30 milyon dolarlık yerleşke inşa ediyor",
+   "ozet": "ABD'li yapay zeka şirketi OpenAI'ın kurucusu Sam Altman'ın içinde kıyamet sığınağı da bulunan ve maliyeti 30 milyon dolara ulaşan yerleşke inşa ettiği öne sürüldü.",
+   "link": "https://www.trthaber.com/haber/dunya/abd-basini-sam-altman-kiyamet-siginagi-iceren-30-milyon-dolarlik-yerleske-insa-ediyor-967463.html",
+   "zaman": "2026-12-22T12:27:00+03:00",
+   "kelimeler": [
+    "30",
+    "abd",
+    "altma",
+    "basin",
+    "dolar",
+    "ediyo",
+    "icere",
+    "insa",
+    "kiyam",
+    "milyo",
+    "sam",
+    "sigin",
+    "yerle"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "4fea40b3b3a8": {
+   "id": "4fea40b3b3a8",
+   "kaynak": "TRT Haber",
+   "baslik": "Türkiye'nin rüzgar ve güneş enerjisi gücü 45 bin megavatı aştı",
+   "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, toplam elektrik kurulu gücün 129 bin 168 megavata yükseldiğini belirterek, \"Rüzgar ve güneş enerjisinde 45 bin megavatı aşarken bu iki kaynağın toplam kurulu gücümüz içindeki payını da yüzde 35,4 düzeyine taşıdık\" dedi.",
+   "link": "https://www.trthaber.com/haber/ekonomi/turkiyenin-ruzgar-ve-gunes-enerjisi-gucu-45-bin-megavati-asti-967465.html",
+   "zaman": "2026-12-22T12:31:00+03:00",
+   "kelimeler": [
+    "45",
+    "asti",
+    "bin",
+    "enerj",
+    "gucu",
+    "gunes",
+    "megav",
+    "nin",
+    "ruzga",
+    "turki"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "8bda9d8a58c4": {
+   "id": "8bda9d8a58c4",
+   "kaynak": "Hürriyet",
+   "baslik": "Güçlendirme sırasında çökme neye işaret ediyor? Uzman isimden dikkat çeken 3 ihtimal! ‘Taşıyıcı sistemdeki bir detay zincirleme etkiye yol açabilir’",
+   "ozet": "Konya’da 6 katlı binanın kısmen çökmesiyle ilgili soruşturma sürerken, olayın perde arkasına ilişkin dikkat çeken değerlendirmeler geldi. Binanın geçmişi ve yürütülen çalışmalar mercek altına alınırken, uzman isimden yapı güvenliğine ilişkin önemli uyarılar yapıldı.",
+   "link": "https://www.hurriyet.com.tr/gundem/guclendirme-sirasinda-cokme-neye-isaret-ediyor-uzman-isimden-dikkat-ceken-3-ihtimal-tasiyici-sistemdeki-bir-detay-zincirleme-etkiye-43422693",
+   "zaman": "2026-12-22T12:31:00+03:00",
+   "kelimeler": [
+    "acabi",
+    "ceken",
+    "cokme",
+    "detay",
+    "dikka",
+    "ediyo",
+    "etkiy",
+    "gucle",
+    "ihtim",
+    "isare",
+    "isimd",
+    "neye",
+    "siras",
+    "siste",
+    "tasiy",
+    "uzman",
+    "yol",
+    "zinci"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "ad0453ed2220": {
+   "id": "ad0453ed2220",
+   "kaynak": "BBC Türkçe",
+   "baslik": "Cem Küçük ve Tahir Sarıkaya serbest bırakıldı",
+   "ozet": "İstanbul Cumhuriyet Başsavcılığı tarafından yürütülen soruşturma kapsamında tutuklanan TV yorumcusu Cem Küçük tahliye edildi.",
+   "link": "https://www.bbc.com/turkce/articles/cwyqe433j9no",
+   "zaman": "2026-12-22T12:32:45+03:00",
+   "kelimeler": [
+    "birak",
+    "cem",
+    "kucuk",
+    "sarik",
+    "serbe",
+    "tahir"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "380715c66ecb"
+  },
+  "d8f28c460c9f": {
+   "id": "d8f28c460c9f",
+   "kaynak": "AA",
+   "baslik": "Yunanistan'da ana muhalefet dinleme skandalı nedeniyle hükümet hakkında gensoru önergesi verecek",
+   "ozet": "Yunanistan'da ana muhalefet partisi Panhelenik Sosyalist Hareketin (PASOK) lideri Nikos Andrulakis, yasa dışı dinleme skandalı nedeniyle hükümet hakkında yakında gensoru önergesi vereceklerini açıkladı.",
+   "link": "https://www.aa.com.tr/tr/dunya/yunanistanda-ana-muhalefet-dinleme-skandali-nedeniyle-hukumet-hakkinda-gensoru-onergesi-verecek/4167066",
+   "zaman": "2026-12-22T12:33:45+03:00",
+   "kelimeler": [
+    "ana",
+    "dinle",
+    "genso",
+    "hakki",
+    "hukum",
+    "muhal",
+    "neden",
+    "onerg",
+    "skand",
+    "verec",
+    "yunan"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "d5cb8802c1a9": {
+   "id": "d5cb8802c1a9",
+   "kaynak": "AA",
+   "baslik": "Kayseri Şeker 2025-2026 kampanya döneminde 507 bin ton şeker üretti",
+   "ozet": "Kayseri Pancar Ekicileri Kooperatifi Yönetim Kurulu Başkanı Hüseyin Akay, kooperatife bağlı Kayseri Şeker'in, tamamlanan 2025-2026 kampanya döneminde 3 milyon 401 bin ton pancar teslim aldığını ve 507 bin ton şeker ürettiğini söyledi.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/kayseri-seker-2025-2026-kampanya-doneminde-507-bin-ton-seker-uretti/4167067",
+   "zaman": "2026-12-22T12:34:29+03:00",
+   "kelimeler": [
+    "2025",
+    "2026",
+    "507",
+    "bin",
+    "donem",
+    "kampa",
+    "kayse",
+    "seker",
+    "ton",
+    "urett"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "03e80eaf06c6": {
+   "id": "03e80eaf06c6",
+   "kaynak": "AA",
+   "baslik": "Kozmetik ihracatında hedef uzak pazarlarda da büyümek",
+   "ozet": "Kozmetik Üreticileri ve Araştırmacıları Derneği (KÜAD) Başkanı Fuat Arslan, sektörün yıllık yaklaşık 2 milyar dolar olan ihracatını artırmak için Uzak Doğu ve Güney Amerika gibi uzak pazarlara odaklandıklarını belirtti.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/kozmetik-ihracatinda-hedef-uzak-pazarlarda-da-buyumek/4167070",
+   "zaman": "2026-12-22T12:35:48+03:00",
+   "kelimeler": [
+    "buyum",
+    "hedef",
+    "ihrac",
+    "kozme",
+    "pazar",
+    "uzak"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "a0af0f5e5b78": {
+   "id": "a0af0f5e5b78",
+   "kaynak": "AA",
+   "baslik": "Devlet korumasındaki kızlar, dünyalarını fotoğraf karelerine sığdırdı",
+   "ozet": "Aynı gökyüzünün altında, aynı manzaraya bakan devlet korumasındaki 6 kız çocuğu, objektiflerini birbirinden farklı yönlere çevirerek kendi dünyalarını keşfe çıktı.",
+   "link": "https://www.aa.com.tr/tr/kultur/devlet-korumasindaki-kizlar-dunyalarini-fotograf-karelerine-sigdirdi/4167072",
+   "zaman": "2026-12-22T12:37:33+03:00",
+   "kelimeler": [
+    "devle",
+    "dunya",
+    "fotog",
+    "karel",
+    "kizla",
+    "korum",
+    "sigdi"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "a33e96ab2e78": {
+   "id": "a33e96ab2e78",
+   "kaynak": "AA",
+   "baslik": "Türkiye'nin elektrik kurulu gücünde rüzgar ve güneşin payı yüzde 35'i aştı",
+   "ozet": "Türkiye'nin rüzgar ve güneş enerjisinde toplam kurulu gücü kasım sonu itibarıyla 45 bin megavatı aşarken, bu iki kaynağın toplam elektrik kurulu gücündeki payı yüzde 35,4'e yükseldi.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/turkiyenin-elektrik-kurulu-gucunde-ruzgar-ve-gunesin-payi-yuzde-35i-asti/4167074",
+   "zaman": "2026-12-22T12:38:24+03:00",
+   "kelimeler": [
+    "35",
+    "asti",
+    "elekt",
+    "gucun",
+    "gunes",
+    "kurul",
+    "nin",
+    "payi",
+    "ruzga",
+    "turki",
+    "yuzde"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "22.12 12:46:13  16 yeni haber",
   "22.12 12:31:28  9 yeni haber",
   "22.12 12:18:14  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): AA · Küresel piyasalarda yüksek faiz dönemi dengeleri değiştiriyor",
   "22.12 12:16:11  12 yeni haber",
@@ -27044,8 +27395,7 @@
   "20.12 11:31:15  12 yeni haber",
   "20.12 11:16:02  10 yeni haber",
   "20.12 11:01:22  4 yeni haber",
-  "20.12 10:48:59  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): Hürriyet · Van'daki 5.7'lik depremden sonra siyasilerden geçmiş olsun mesajı",
-  "20.12 10:46:05  8 yeni haber"
+  "20.12 10:48:59  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): Hürriyet · Van'daki 5.7'lik depremden sonra siyasilerden geçmiş olsun mesajı"
  ],
  "otomatik": false
 }
