@@ -30468,7 +30468,10 @@
     "uyeli"
    ],
    "durum": "yeni",
-   "oncelikli": true
+   "oncelikli": true,
+   "diger_kaynaklar": [
+    "Hürriyet"
+   ]
   },
   "971b39c5e8b4": {
    "id": "971b39c5e8b4",
@@ -30830,6 +30833,24 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "745d7acb4aee": {
+   "id": "745d7acb4aee",
+   "kaynak": "Hürriyet",
+   "baslik": "YÖK Üyeliklerine Seçme Kararı Resmi Gazete'de",
+   "ozet": "Yükseköğretim Kurulu (YÖK) Üyeliklerine Seçme Kararı, Resmi Gazete'de yayımlandı.",
+   "link": "https://www.hurriyet.com.tr/gundem/yok-uyeliklerine-secme-karari-resmi-gazetede-43423635",
+   "zaman": "2026-12-23T01:48:34+03:00",
+   "kelimeler": [
+    "gazet",
+    "karar",
+    "resmi",
+    "secme",
+    "uyeli"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "3915f557636b"
   }
  },
  "kayit": [
