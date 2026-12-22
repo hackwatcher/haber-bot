@@ -1,48 +1,5 @@
 {
  "haberler": {
-  "99983e301e7c": {
-   "id": "99983e301e7c",
-   "kaynak": "AA",
-   "baslik": "Almanya'da hemzemin geçitte hızlı trenin çarptığı araçtaki 2 kişi öldü",
-   "ozet": "Almanya'nın Brandenburg eyaletinde hemzemin geçitte hızlı trenin çarptığı araçtaki 2 kişinin hayatını kaybettiği bildirildi.",
-   "link": "https://www.aa.com.tr/tr/dunya/almanyada-hemzemin-gecitte-hizli-trenin-carptigi-aractaki-2-kisi-oldu/4164735",
-   "zaman": "2026-12-19T20:07:21+03:00",
-   "kelimeler": [
-    "alman",
-    "aract",
-    "carpt",
-    "gecit",
-    "hemze",
-    "hizli",
-    "kisi",
-    "treni"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "65a467bcaa4f": {
-   "id": "65a467bcaa4f",
-   "kaynak": "TRT Haber",
-   "baslik": "Sahte evrak düzenlediği belirlenen 2 polis görevden uzaklaştırıldı",
-   "ozet": "İstanbul Valiliği, devam eden bir boşanma davasına ilişkin mahkemeye sahte evrak sunduğu tespit edilen 2 polis memurunun görevden uzaklaştırıldığını duyurdu.",
-   "link": "https://www.trthaber.com/haber/turkiye/sahte-evrak-duzenledigi-belirlenen-2-polis-gorevden-uzaklastirildi-967187.html",
-   "zaman": "2026-12-19T20:09:00+03:00",
-   "kelimeler": [
-    "belir",
-    "duzen",
-    "evrak",
-    "gorev",
-    "polis",
-    "sahte",
-    "uzakl"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "Hürriyet",
-    "NTV"
-   ]
-  },
   "55dd3a5174b4": {
    "id": "55dd3a5174b4",
    "kaynak": "Hürriyet",
@@ -15015,7 +14972,8 @@
    "oncelikli": false,
    "diger_kaynaklar": [
     "TRT Haber",
-    "AA"
+    "AA",
+    "Sözcü"
    ]
   },
   "68d1e05f21c3": {
@@ -15386,7 +15344,10 @@
     "uralo"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "c0272714e5fb": {
    "id": "c0272714e5fb",
@@ -29916,6 +29877,46 @@
    "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, Kültür-Sanat Ödülleri töreninde açıklamalarda bulunuyor.",
    "link": "https://www.hurriyet.com.tr/gundem/son-dakika-cumhurbaskani-erdogandan-onemli-aciklamalar-43423418",
    "zaman": "2026-12-22T19:57:00+03:00",
+   "kelimeler": [
+    "acikl",
+    "cumhu",
+    "dan",
+    "erdog",
+    "oneml"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "670d1f43e073"
+  },
+  "c3fddc24e954": {
+   "id": "c3fddc24e954",
+   "kaynak": "TRT Haber",
+   "baslik": "Bakan Uraloğlu: Uçuş ağımızı 133 ülkede 357 noktaya ulaştırdık",
+   "ozet": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, \"Türk Hava Yollarımızın Çinin Chengdu şehrine başlattığı seferlerle uluslararası uçuş ağımıza yeni bir halka daha ekleyerek 357 noktaya yükseldik.",
+   "link": "https://www.trthaber.com/haber/ekonomi/bakan-uraloglu-ucus-agimizi-133-ulkede-357-noktaya-ulastirdik-967521.html",
+   "zaman": "2026-12-22T19:57:00+03:00",
+   "kelimeler": [
+    "133",
+    "357",
+    "agimi",
+    "bakan",
+    "nokta",
+    "ucus",
+    "ulast",
+    "ulked",
+    "uralo"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "501cf245f1db"
+  },
+  "2382aaea7a5e": {
+   "id": "2382aaea7a5e",
+   "kaynak": "Sözcü",
+   "baslik": "Cumhurbaşkanı Erdoğan'dan önemli açıklamalar",
+   "ozet": "",
+   "link": "https://www.sozcu.com.tr/cumhurbaskani-recep-tayyip-erdogan-aciklama-22-aralik-2026-p392801",
+   "zaman": "2026-12-22T20:10:16+03:00",
    "kelimeler": [
     "acikl",
     "cumhu",
