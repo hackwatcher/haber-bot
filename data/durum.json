@@ -1,27 +1,5 @@
 {
  "haberler": {
-  "f2188d8411f6": {
-   "id": "f2188d8411f6",
-   "kaynak": "BBC Türkçe",
-   "baslik": "'İnsan hayvanat bahçeleri': Eğlence ve eğitim kisvesi altında ırkçılık nasıl meşrulaştı?",
-   "ozet": "Bir yüzyılı aşkın süre boyunca yerli halklar, Afrikalılar, Asyalılar ve sömürgeleştirilmiş diğer toplulukların üyeleri, Avrupa ve Kuzey Amerika'da ücret ödeyerek gelen kalabalıklara canlı sergi nesneleri olarak gösterildi.",
-   "link": "https://www.bbc.com/turkce/articles/c9rkgke23xxmo",
-   "zaman": "2026-12-19T03:03:25+03:00",
-   "kelimeler": [
-    "altin",
-    "bahce",
-    "egiti",
-    "eglen",
-    "hayva",
-    "insan",
-    "irkci",
-    "kisve",
-    "mesru",
-    "nasil"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "e97daf60e5bc": {
    "id": "e97daf60e5bc",
    "kaynak": "AA",
@@ -24087,7 +24065,10 @@
     "tahli"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "NTV"
+   ]
   },
   "d39574015583": {
    "id": "d39574015583",
@@ -24109,6 +24090,51 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "137c095596d3"
+  },
+  "7f18d73984c1": {
+   "id": "7f18d73984c1",
+   "kaynak": "NTV",
+   "baslik": "Çatı çöktü, molozlar sokağa savruldu. 4 katlı bina tahliye edildi",
+   "ozet": "Ümraniye’de 4 katlı binanın çatısından kopan beton parçalarının sokağa düştü. Park halindeki 3 otomobilde hasar meydana gelirken, bina tedbir amacıyla tahliye edildi.",
+   "link": "https://www.ntv.com.tr/turkiye/cati-coktu-molozlar-sokaga-savruldu-4-katli-bina-tahliye-edildi-1756628",
+   "zaman": "2026-12-22T03:02:09+03:00",
+   "kelimeler": [
+    "bina",
+    "cati",
+    "coktu",
+    "edild",
+    "katli",
+    "moloz",
+    "savru",
+    "sokag",
+    "tahli"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "84cd8dce392b"
+  },
+  "bebe7e3722fd": {
+   "id": "bebe7e3722fd",
+   "kaynak": "NTV",
+   "baslik": "Konya'da 6 katlı bina çöktü. Bir kişi hayatını kaybetti, 6 kişi kurtarıldı, 6 kişi enkaz altında",
+   "ozet": "Konya'da 6 katlı bir bina çöktü. Olayda bir kişi hayatını kaybetti. Enkazdan 6 kişi sağ kurtarıldı, 6 kişi için kurtarma çalışmaları devam ediyor.",
+   "link": "https://www.ntv.com.tr/turkiye/konyada-6-katli-bina-coktu-bir-kisi-hayatini-kaybetti-6-kisi-kurtarildi-6-kisi-enkaz-altinda-1756622",
+   "zaman": "2026-12-22T03:15:40+03:00",
+   "kelimeler": [
+    "altin",
+    "bina",
+    "coktu",
+    "enkaz",
+    "hayat",
+    "katli",
+    "kaybe",
+    "kisi",
+    "konya",
+    "kurta"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "b0ba1e330c6d"
   }
  },
  "kayit": [
