@@ -12138,7 +12138,10 @@
     "kilic"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "Hürriyet"
+   ]
   },
   "71856424af46": {
    "id": "71856424af46",
@@ -13965,7 +13968,8 @@
    "durum": "yeni",
    "oncelikli": false,
    "diger_kaynaklar": [
-    "NTV"
+    "NTV",
+    "Hürriyet"
    ]
   },
   "39b6bf11002a": {
@@ -22484,7 +22488,10 @@
     "yonel"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "Hürriyet"
+   ]
   },
   "65a5958ea027": {
    "id": "65a5958ea027",
@@ -24175,9 +24182,336 @@
    "durum": "tekrar",
    "oncelikli": true,
    "tekrar_of": "a0ebdd79ae05"
+  },
+  "19355a0e8f6a": {
+   "id": "19355a0e8f6a",
+   "kaynak": "TRT Haber",
+   "baslik": "Grönland Başbakanı, ABD tarafından kaçırılma ihtimaline karşı hazırlık yapmış",
+   "ozet": "Grönland Başbakanı JensFrederik Nielsen, ABD'nin Venezuela Devlet Başkanı Nicolas Maduro'yu alıkoymasının ardından benzer bir durumla karşılaşmaktan endişe duyduğunu açıkladı. Grönland yönetiminin olası bir müdahaleye karşı kriz planları hazırladığı ortaya çıktı.",
+   "link": "https://www.trthaber.com/haber/dunya/gronland-basbakani-abd-tarafindan-kacirilma-ihtimaline-karsi-hazirlik-yapmis-967396.html",
+   "zaman": "2026-12-22T06:54:00+03:00",
+   "kelimeler": [
+    "abd",
+    "basba",
+    "gronl",
+    "hazir",
+    "ihtim",
+    "kacir",
+    "karsi",
+    "taraf",
+    "yapmi"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "1ac1c52b4f1d"
+  },
+  "3ba547722d01": {
+   "id": "3ba547722d01",
+   "kaynak": "TRT Haber",
+   "baslik": "ABD'de ölüm ve savaş üzerine bahse yasak geliyor",
+   "ozet": "ABD Kongresi, çevrim içi tahmin piyasalarında ölüm, savaş, suikast ve askeri operasyonlar üzerine bahis oynanmasını yasaklayan tasarıyı kabul etti. Cumhuriyetçiler ve Demokratların desteğini alan düzenleme, Trump'ın imzasıyla yürürlüğe girecek.",
+   "link": "https://www.trthaber.com/haber/dunya/abdde-olum-ve-savas-uzerine-bahse-yasak-geliyor-967397.html",
+   "zaman": "2026-12-22T06:59:00+03:00",
+   "kelimeler": [
+    "abd",
+    "bahse",
+    "geliy",
+    "olum",
+    "savas",
+    "uzeri",
+    "yasak"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "8ede455be151": {
+   "id": "8ede455be151",
+   "kaynak": "Hürriyet",
+   "baslik": "Erdoğan’dan Avrupa’ya: Haklarımızı koruruz",
+   "ozet": "Cumhurbaşkanı Erdoğan AB’nin ‘Made in Europe’ taslağı için “Ekonomik değil siyasi” dedi, “Bu yanlış yoldan geri dönüleceğine dair inancımızı koruyoruz.",
+   "link": "https://www.hurriyet.com.tr/gundem/erdogandan-avrupaya-haklarimizi-koruruz-43422241",
+   "zaman": "2026-12-22T07:00:00+03:00",
+   "kelimeler": [
+    "avrup",
+    "dan",
+    "erdog",
+    "hakla",
+    "korur",
+    "ya"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "e91cce3e1e99": {
+   "id": "e91cce3e1e99",
+   "kaynak": "Hürriyet",
+   "baslik": "Erdoğan: Demokratik karakteri güçlü yeni bir anayasaya ihtiyaç var",
+   "ozet": "Cumhurbaşkanı Tayyip Erdoğan, “Türkiye’nin demokratik meşruiyeti güçlü kurumlar için demokratik karakteri güçlü yeni bir anayasaya ihtiyacı vardır. Anayasamızı darbe hukukunun izinden, tortusundan arındırmak zorundayız” dedi.",
+   "link": "https://www.hurriyet.com.tr/gundem/erdogan-demokratik-karakteri-guclu-yeni-bir-anayasaya-ihtiyac-var-43422244",
+   "zaman": "2026-12-22T07:00:00+03:00",
+   "kelimeler": [
+    "anaya",
+    "demok",
+    "erdog",
+    "guclu",
+    "ihtiy",
+    "karak",
+    "yeni"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "3e97d5fa0f59": {
+   "id": "3e97d5fa0f59",
+   "kaynak": "Hürriyet",
+   "baslik": "27 yaşındaki cani evlilik dayattığı ‘çocuğu’ öldürdü",
+   "ozet": "27 yaşındaki Hüseyin Sarıay, 16 yaşındaki Ayşe Baykan ile ‘evlenmek’ istedi. Aile karşı çıkınca tehditler savuran Sarıay hakkında uzaklaştırma kararı verildi. Yaralama suçundan tutuklanan Sarıay, tahliyesinden iki gün sonra Ayşe’yi öldürüp babasını ağır yaraladı.",
+   "link": "https://www.hurriyet.com.tr/gundem/27-yasindaki-cani-evlilik-dayattigi-cocugu-oldurdu-43422284",
+   "zaman": "2026-12-22T07:00:00+03:00",
+   "kelimeler": [
+    "27",
+    "cani",
+    "cocug",
+    "dayat",
+    "evlil",
+    "oldur",
+    "yasin"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "ce035d9e457c": {
+   "id": "ce035d9e457c",
+   "kaynak": "Hürriyet",
+   "baslik": "Vizede düğmeye basıldı",
+   "ozet": "Vizesiz Schengen için 72 kriterden geriye kalan 6 kriterle ilgili düğmeye basıldı. AK Parti kurmayları, vize sürecinin Terörsüz Türkiye ile birlikte ilerleyeceğini dile getirdi.",
+   "link": "https://www.hurriyet.com.tr/gundem/vizede-dugmeye-basildi-43422288",
+   "zaman": "2026-12-22T07:00:00+03:00",
+   "kelimeler": [
+    "basil",
+    "dugme",
+    "vized"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "5b9523ae9996": {
+   "id": "5b9523ae9996",
+   "kaynak": "Hürriyet",
+   "baslik": "İETT’de ‘kırmızı’ya dönüş",
+   "ozet": "İSTANBUL’un toplu ulaşımında bir dönem simge haline gelen kırmızı otobüsler yeniden yollara çıktı.",
+   "link": "https://www.hurriyet.com.tr/gundem/iettde-kirmiziya-donus-43422291",
+   "zaman": "2026-12-22T07:00:00+03:00",
+   "kelimeler": [
+    "donus",
+    "iett",
+    "kirmi",
+    "ya"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "8d9e90bda0e7": {
+   "id": "8d9e90bda0e7",
+   "kaynak": "Hürriyet",
+   "baslik": "AYM’de İnce dönemi",
+   "ozet": "Anayasa Mahkemesi (AYM) Başkanlığı’na seçilen Muhterem İnce, dün düzenlenen devir teslim töreniyle görevi Kadir Özkaya’dan devraldı.",
+   "link": "https://www.hurriyet.com.tr/gundem/aymde-ince-donemi-43422293",
+   "zaman": "2026-12-22T07:00:00+03:00",
+   "kelimeler": [
+    "aym",
+    "donem",
+    "ince"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "3db40d8e6fb5": {
+   "id": "3db40d8e6fb5",
+   "kaynak": "Hürriyet",
+   "baslik": "YENİ Parti’den asgari ücret teklifi: 50 bin 500 TL",
+   "ozet": "YENİ Parti MYK toplantısından sonra açıklama yapan Sözcü Salih Uzun, asgari ücret için 50 bin 500 liralık teklifi yineledi. Salih Uzun, cezaevindeki Tayfun Kahraman için yeniden yargılama kararına uyulmamasını eleştirdi.",
+   "link": "https://www.hurriyet.com.tr/gundem/yeni-partiden-asgari-ucret-teklifi-50-bin-500-tl-43422295",
+   "zaman": "2026-12-22T07:00:00+03:00",
+   "kelimeler": [
+    "50",
+    "500",
+    "asgar",
+    "bin",
+    "den",
+    "parti",
+    "tekli",
+    "tl",
+    "ucret",
+    "yeni"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
+  },
+  "60f63e230c04": {
+   "id": "60f63e230c04",
+   "kaynak": "Hürriyet",
+   "baslik": "İmamoğlu’na 377 yıl 9 ay hapis istendi",
+   "ozet": "İSTANBUL Büyükşehir Belediyesi’ne yönelik ‘yolsuzluk’ iddiasıyla aralarında İBB Başkanı Ekrem İmamoğlu’nun da bulunduğu 37’si tutuklu 7’si firari toplam 436 sanığın yargılandığı davada savcı esas hakkındaki mütalaasını hazırlayarak yargılamanın yapıldığı İstanbul 33’üncü Ağır…",
+   "link": "https://www.hurriyet.com.tr/gundem/imamogluna-377-yil-9-ay-hapis-istendi-43422296",
+   "zaman": "2026-12-22T07:00:00+03:00",
+   "kelimeler": [
+    "377",
+    "ay",
+    "hapis",
+    "imamo",
+    "isten",
+    "na",
+    "yil"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "b899ea547c02"
+  },
+  "30be31a73a6c": {
+   "id": "30be31a73a6c",
+   "kaynak": "Hürriyet",
+   "baslik": "Kemal Kılıçdaroğlu: Kayyum uygulaması bitmeli",
+   "ozet": "CHP Genel Başkanı Kemal Kılıçdaroğlu, göreve iade edilen Mardin Büyükşehir Belediyesi Başkanı Ahmet Türk’ü ziyaretinde, Türkiye’nin artık kayyum uygulamasından vazgeçmesi gerektiğini söyledi.",
+   "link": "https://www.hurriyet.com.tr/gundem/kemal-kilicdaroglu-kayyum-uygulamasi-bitmeli-43422298",
+   "zaman": "2026-12-22T07:00:00+03:00",
+   "kelimeler": [
+    "bitme",
+    "kayyu",
+    "kemal",
+    "kilic",
+    "uygul"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "29859546c6b5"
+  },
+  "b5de3bd65d9c": {
+   "id": "b5de3bd65d9c",
+   "kaynak": "Hürriyet",
+   "baslik": "İstanbul’da 4’üncü yürüyüş çağrısı… Gazze için 1 Ocak’ta Galata Köprüsü’ne",
+   "ozet": "Yeni yılın ilk sabahı Galata Köprüsü’nde düzenlenecek Gazze yürüyüşü için basın toplantısı yapıldı. 4 büyük futbol kulübünün başkanları ve teknik direktörleri ile rapçi Ceza ve Semicenk’in de katıldığı toplantıda konuşan Bilal Erdoğan, herkesi yürüyüşe çağırdı...",
+   "link": "https://www.hurriyet.com.tr/gundem/istanbulda-4uncu-yuruyus-cagrisi-gazze-icin-1-ocakta-galata-koprusune-43422299",
+   "zaman": "2026-12-22T07:00:00+03:00",
+   "kelimeler": [
+    "cagri",
+    "galat",
+    "gazze",
+    "istan",
+    "kopru",
+    "ocak",
+    "ta",
+    "uncu",
+    "yuruy"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "b7f847d240d9": {
+   "id": "b7f847d240d9",
+   "kaynak": "Hürriyet",
+   "baslik": "Dink suikastında 2’nci tetikçi soruşturması",
+   "ozet": "Hrant Dink suikastıyla ilgili alınan iki ayrı uzman raporunun ardından ortaya atılan ikinci bir tetikçi olabilir iddiası üzerine yeni bir soruşturma başlatıldı.",
+   "link": "https://www.hurriyet.com.tr/gundem/dink-suikastinda-2nci-tetikci-sorusturmasi-43422300",
+   "zaman": "2026-12-22T07:00:00+03:00",
+   "kelimeler": [
+    "dink",
+    "nci",
+    "sorus",
+    "suika",
+    "tetik"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "77f007513c98"
+  },
+  "587aeb8b8325": {
+   "id": "587aeb8b8325",
+   "kaynak": "Hürriyet",
+   "baslik": "‘Omurga’ya ‘yetkinlik’ neşteri",
+   "ozet": "Dünya Sağlık Örgütü (DSÖ) verilerine göre, dünya genelinde yaklaşık 1.7 milyar kişi kas-iskelet sistemi hastalıklarından etkileniyor.",
+   "link": "https://www.hurriyet.com.tr/gundem/omurgaya-yetkinlik-nesteri-43422302",
+   "zaman": "2026-12-22T07:00:00+03:00",
+   "kelimeler": [
+    "neste",
+    "omurg",
+    "ya",
+    "yetki"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "68de88311d5b": {
+   "id": "68de88311d5b",
+   "kaynak": "Hürriyet",
+   "baslik": "Fenomen öğretmen tartışması: Bilgi mi aktarıyor şov mu yapıyor",
+   "ozet": "Fenomen öğretmenler, yeniden sosyal medya gündeminde. Öğretmenler, paylaşımlarının bilgi aktarımı olduğunu savunsa da Prof. Dr. Tuncay Dilci, “Okul TikTok platosu, öğrenci de sosyal medya malzemesi değildir” diyor.",
+   "link": "https://www.hurriyet.com.tr/gundem/fenomen-ogretmen-tartismasi-bilgi-mi-aktariyor-sov-mu-yapiyor-43422305",
+   "zaman": "2026-12-22T07:00:00+03:00",
+   "kelimeler": [
+    "aktar",
+    "bilgi",
+    "fenom",
+    "ogret",
+    "sov",
+    "tarti",
+    "yapiy"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "41bbecd0214e": {
+   "id": "41bbecd0214e",
+   "kaynak": "Hürriyet",
+   "baslik": "7 faili meçhul daha çözüldü",
+   "ozet": "Adalet Bakanlığı Faili Meçhul Suçları Araştırma Daire Başkanlığı koordinasyonunda yürütülen çalışmalarda 7 ildeki 7 faili meçhul cinayet dosyası yeniden açıldı.",
+   "link": "https://www.hurriyet.com.tr/gundem/7-faili-mechul-daha-cozuldu-43422308",
+   "zaman": "2026-12-22T07:00:00+03:00",
+   "kelimeler": [
+    "cozul",
+    "faili",
+    "mechu"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "b69af5a231c0"
+  },
+  "9336004d54ac": {
+   "id": "9336004d54ac",
+   "kaynak": "Hürriyet",
+   "baslik": "Uçurumdaki kazaya cinayet gölgesi",
+   "ozet": "ŞIRNAK’ın Silopi ilçesinde 17 Aralık’ta öğleden sonra Görümlü karayolunun 6’ncı kilometresinde, Mustafa Torsun'un kullandığı 34 ER 7701 plakalı hafif ticari araç, uçuruma yuvarlandı.",
+   "link": "https://www.hurriyet.com.tr/gundem/ucurumdaki-kazaya-cinayet-golgesi-43422309",
+   "zaman": "2026-12-22T07:00:00+03:00",
+   "kelimeler": [
+    "cinay",
+    "golge",
+    "kazay",
+    "ucuru"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
+  },
+  "f80b31235c07": {
+   "id": "f80b31235c07",
+   "kaynak": "Hürriyet",
+   "baslik": "Konya’da 5 katlı bina çöktü",
+   "ozet": "Konya Karatay’da güçlendirme çalışması için ruhsat alınan 5 katlı binada kısmi çökme meydana geldi. Enkazdan 6 kişi sağ olarak kurtarılırken 1 kişinin cansız bedenine ulaşıldı.",
+   "link": "https://www.hurriyet.com.tr/gundem/konyada-5-katli-bina-coktu-43422310",
+   "zaman": "2026-12-22T07:00:00+03:00",
+   "kelimeler": [
+    "bina",
+    "coktu",
+    "katli",
+    "konya"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "b0ba1e330c6d"
   }
  },
  "kayit": [
+  "22.12 07:12:49  12 yeni haber",
   "22.12 07:03:48  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): NTV · Kahramanmaraş depreminden kaçtılar, çöken binanın enkazında kaldılar",
   "22.12 07:01:45  3 yeni haber",
   "22.12 06:46:00  2 yeni haber",
@@ -24376,8 +24710,7 @@
   "20.12 03:01:28  2 yeni haber",
   "20.12 02:46:00  1 yeni haber",
   "20.12 02:01:29  1 yeni haber",
-  "20.12 01:31:37  2 yeni haber",
-  "20.12 01:03:05  Paylaşıldı (otomatik, 4 slaytlık karusel + Reels + Facebook_reels): NTV · Van Muradiye'de 5,7 büyüklüğünde deprem"
+  "20.12 01:31:37  2 yeni haber"
  ],
  "otomatik": false
 }
