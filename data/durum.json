@@ -24279,8 +24279,17 @@
     "ucret",
     "yeni"
    ],
-   "durum": "yeni",
-   "oncelikli": true
+   "durum": "paylasildi",
+   "oncelikli": true,
+   "paylasildi": "2026-12-22T08:18:29.913515+03:00",
+   "ig_id": "18123558782055351",
+   "reels_id": "18026795792957814",
+   "story_id": null,
+   "yorum_id": null,
+   "fb_id": null,
+   "fb_reels_id": "40849116761400126",
+   "slayt": 6,
+   "kanca": "50 BİN 500 TL TEKLİFİ"
   },
   "60f63e230c04": {
    "id": "60f63e230c04",
@@ -24667,9 +24676,54 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "b0ba1e330c6d"
+  },
+  "43b660782505": {
+   "id": "43b660782505",
+   "kaynak": "Hürriyet",
+   "baslik": "Konya'da 6 katlı bina çöktü! Bir kişi hayatını kaybetti, 9 kişi sağ olarak kurtarıldı",
+   "ozet": "Konya'da 6 katlı binada kısmi çökme yaşandı. Olay yerine gelen arama kurtarma ekipleri çalışmalara başlarken enkaz altında kalan 9 kişi sağ olarak çıkarıldı.",
+   "link": "https://www.hurriyet.com.tr/gundem/live-son-dakika-konyada-5-katli-bina-coktu-43422258",
+   "zaman": "2026-12-21T23:57:00+03:00",
+   "kelimeler": [
+    "bina",
+    "coktu",
+    "hayat",
+    "katli",
+    "kaybe",
+    "kisi",
+    "konya",
+    "kurta",
+    "sag"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "b0ba1e330c6d"
+  },
+  "db10a665e02b": {
+   "id": "db10a665e02b",
+   "kaynak": "TRT Haber",
+   "baslik": "Çekya'da siber saldırının ardından siber güvenlik ajansının direktörü görevden alındı",
+   "ozet": "Çekya İçişleri Bakanlığına yönelik siber saldırının ardından Ulusal Siber ve Bilgi Güvenliği Ajansı NUKIB Direktörü Lukas Kintr görevden alındı.",
+   "link": "https://www.trthaber.com/haber/dunya/cekyada-siber-saldirinin-ardindan-siber-guvenlik-ajansinin-direktoru-gorevden-alindi-967404.html",
+   "zaman": "2026-12-22T07:56:00+03:00",
+   "kelimeler": [
+    "ajans",
+    "alind",
+    "ardin",
+    "cekya",
+    "direk",
+    "gorev",
+    "guven",
+    "saldi",
+    "siber"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "22.12 08:18:29  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): Hürriyet · YENİ Parti’den asgari ücret teklifi: 50 bin 500 TL",
+  "22.12 08:16:04  1 yeni haber",
   "22.12 07:46:27  5 yeni haber",
   "22.12 07:31:23  2 yeni haber",
   "22.12 07:12:49  12 yeni haber",
@@ -24867,9 +24921,7 @@
   "20.12 06:46:06  1 yeni haber",
   "20.12 06:16:04  1 yeni haber",
   "20.12 05:16:12  1 yeni haber",
-  "20.12 05:01:29  3 yeni haber",
-  "20.12 03:01:28  2 yeni haber",
-  "20.12 02:46:00  1 yeni haber"
+  "20.12 05:01:29  3 yeni haber"
  ],
  "otomatik": false
 }
