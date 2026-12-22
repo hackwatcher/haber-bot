@@ -1,29 +1,5 @@
 {
  "haberler": {
-  "df85e64be08d": {
-   "id": "df85e64be08d",
-   "kaynak": "AA",
-   "baslik": "CSO Ada Ankara'da 50 çocuk baterist şarkıcı Ümit Sayın'la sahne aldı",
-   "ozet": "Serdar Ceylan Bateri Çocuk Orkestrası, CSO Ada Ankara'da düzenlenen yeni yıl konserinde, 1990'lı yıllara damga vuran eserleri şarkıcı Ümit Sayın eşliğinde sanatseverlerle buluşturdu.",
-   "link": "https://www.aa.com.tr/tr/kultur/cso-ada-ankarada-50-cocuk-baterist-sarkici-umit-sayinla-sahne-aldi/4164814",
-   "zaman": "2026-12-19T22:57:44+03:00",
-   "kelimeler": [
-    "50",
-    "ada",
-    "aldi",
-    "ankar",
-    "bater",
-    "cocuk",
-    "cso",
-    "la",
-    "sahne",
-    "sarki",
-    "sayin",
-    "umit"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "875b76438873": {
    "id": "875b76438873",
    "kaynak": "AA",
@@ -30207,7 +30183,10 @@
     "ucusu"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "AA"
+   ]
   },
   "618b59d14cd5": {
    "id": "618b59d14cd5",
@@ -30248,7 +30227,10 @@
     "turki"
    ],
    "durum": "yeni",
-   "oncelikli": true
+   "oncelikli": true,
+   "diger_kaynaklar": [
+    "Hürriyet"
+   ]
   },
   "3f658927d3a5": {
    "id": "3f658927d3a5",
@@ -30268,9 +30250,149 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "d5bd202312f1": {
+   "id": "d5bd202312f1",
+   "kaynak": "AA",
+   "baslik": "ABD'de kar fırtınası, Noel tatili ve yeni yıl öncesinde binlerce uçuşu aksattı",
+   "ozet": "ABD'de Noel ve yılbaşı tatili öncesinde etkili olan şiddetli kar fırtınası, ülke genelinde ulaşım kanallarında ciddi aksaklıklara neden olurken; olumsuz hava koşulları nedeniyle binlerce uçuşta gecikme ve iptaller yaşandı.",
+   "link": "https://www.aa.com.tr/tr/dunya/abdde-kar-firtinasi-noel-tatili-ve-yeni-yil-oncesinde-binlerce-ucusu-aksatti/4167796",
+   "zaman": "2026-12-22T22:31:12+03:00",
+   "kelimeler": [
+    "abd",
+    "aksat",
+    "binle",
+    "firti",
+    "kar",
+    "noel",
+    "onces",
+    "tatil",
+    "ucusu",
+    "yeni",
+    "yil"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "a84b06d64c6a"
+  },
+  "5df4935bdee3": {
+   "id": "5df4935bdee3",
+   "kaynak": "TRT Haber",
+   "baslik": "Cumhurbaşkanı Erdoğan, kafede vatandaşlarla sohbet etti",
+   "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, Ankara'da bir kafede vatandaşlarla sohbet etti.",
+   "link": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-kafede-vatandaslarla-sohbet-etti-967535.html",
+   "zaman": "2026-12-22T22:40:00+03:00",
+   "kelimeler": [
+    "cumhu",
+    "erdog",
+    "etti",
+    "kafed",
+    "sohbe",
+    "vatan"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "4e92c0fc9e85": {
+   "id": "4e92c0fc9e85",
+   "kaynak": "TRT Haber",
+   "baslik": "Çekme belgeli araçla çocuğa çarpan ehliyetsiz sürücüye 246 bin lira ceza",
+   "ozet": "Bursa'nın İnegöl ilçesinde hafif ticari aracın çarpması sonucu yaralanan 2 yaşındaki çocuk tedavi altına alındı, ehliyetinin iptal edildiği ve trafikten çekme belgeli araç kullandığı belirlenen sürücüye 246 bin lira para cezası uygulandı.",
+   "link": "https://www.trthaber.com/haber/turkiye/cekme-belgeli-aracla-cocuga-carpan-ehliyetsiz-surucuye-246-bin-lira-ceza-967536.html",
+   "zaman": "2026-12-22T22:44:00+03:00",
+   "kelimeler": [
+    "246",
+    "aracl",
+    "belge",
+    "bin",
+    "carpa",
+    "cekme",
+    "ceza",
+    "cocug",
+    "ehliy",
+    "lira",
+    "suruc"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "43c9dbf3e8e4": {
+   "id": "43c9dbf3e8e4",
+   "kaynak": "TRT Haber",
+   "baslik": "26'ncı İyilik Treni, Afganistan'a hareket etti",
+   "ozet": "Afet ve Acil Durum Yönetimi Başkanlığı AFAD koordinasyonunda, sivil toplum kuruluşlarının desteğiyle hazırlanan 26. İyilik Treni, ağır kış şartlarının yaşandığı Afganistan'a insani yardım ulaştırmak üzere hareket etti.",
+   "link": "https://www.trthaber.com/haber/turkiye/26nci-iyilik-treni-afganistana-hareket-etti-967537.html",
+   "zaman": "2026-12-22T22:46:00+03:00",
+   "kelimeler": [
+    "26",
+    "afgan",
+    "etti",
+    "harek",
+    "iyili",
+    "nci",
+    "treni"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "2ba53871cea1": {
+   "id": "2ba53871cea1",
+   "kaynak": "AA",
+   "baslik": "Fenerbahçe kupada farka gitti",
+   "ozet": "Ziraat Türkiye Kupası 5. eleme turunda Nesine 2. Lig Kırmızı Grup ekiplerinden Erzincan Futbol Yatırımları'nı konuk eden Fenerbahçe, rakibini 6-1 mağlup ederek üst tura yükseldi.",
+   "link": "https://www.aa.com.tr/tr/spor/fenerbahce-kupada-farka-gitti/4167800",
+   "zaman": "2026-12-22T22:47:37+03:00",
+   "kelimeler": [
+    "farka",
+    "fener",
+    "gitti",
+    "kupad"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "7c46ffca81dc": {
+   "id": "7c46ffca81dc",
+   "kaynak": "Hürriyet",
+   "baslik": "Türkiye’den Sudan’a taziye mesajı",
+   "ozet": "DIŞİŞLERİ Bakanlığı, Sudan’ın Kassala eyaletindeki bir madenin çökmesi sonucunda hayatını kaybedenler için taziye mesajı yayınladı.",
+   "link": "https://www.hurriyet.com.tr/gundem/turkiyeden-sudana-taziye-mesaji-43423538",
+   "zaman": "2026-12-22T22:52:39+03:00",
+   "kelimeler": [
+    "den",
+    "mesaj",
+    "sudan",
+    "taziy",
+    "turki"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "8ea84c724ed5"
+  },
+  "c445e342a2c2": {
+   "id": "c445e342a2c2",
+   "kaynak": "AA",
+   "baslik": "Cumhurbaşkanlığı Savunma Sanayii Başkanı Haluk Görgün'den KIZILELMA paylaşımı",
+   "ozet": "Cumhurbaşkanlığı Savunma Sanayii Başkanı Haluk Görgün, 2 KIZILELMA insansız savaş uçağının daha teslim edilmesiyle envanterdeki KIZILELMA sayısının 5'e ulaştığını bildirdi.",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/cumhurbaskanligi-savunma-sanayii-baskani-haluk-gorgunden-kizilelma-paylasimi/4167804",
+   "zaman": "2026-12-22T22:54:37+03:00",
+   "kelimeler": [
+    "baska",
+    "cumhu",
+    "den",
+    "gorgu",
+    "haluk",
+    "kizil",
+    "payla",
+    "sanay",
+    "savun"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "22.12 23:01:45  5 yeni haber",
   "22.12 22:46:08  5 yeni haber",
   "22.12 22:31:25  4 yeni haber",
   "22.12 22:16:22  3 yeni haber",
@@ -30469,8 +30591,7 @@
   "20.12 20:16:05  2 yeni haber",
   "20.12 20:01:35  2 yeni haber",
   "20.12 19:48:26  Paylaşıldı (otomatik, tek kart + Reels + Facebook_reels): AA · Şampiyonlar Ligi'nin ilk kadın hakemi Stephanie Frappart, koşu yarışın",
-  "20.12 19:46:44  1 yeni haber",
-  "20.12 19:31:25  5 yeni haber"
+  "20.12 19:46:44  1 yeni haber"
  ],
  "otomatik": false
 }
