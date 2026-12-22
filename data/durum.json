@@ -23989,7 +23989,10 @@
     "yapac"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "c1681353ba81": {
    "id": "c1681353ba81",
@@ -24068,9 +24071,48 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "4137a354d4d7"
+  },
+  "84cd8dce392b": {
+   "id": "84cd8dce392b",
+   "kaynak": "TRT Haber",
+   "baslik": "İstanbul'da 4 katlı bina tahliye edildi",
+   "ozet": "İstanbul Ümraniye'de çatısından beton parçalar düşen 4 katlı bina tahliye edildi.",
+   "link": "https://www.trthaber.com/haber/turkiye/istanbulda-4-katli-bina-tahliye-edildi-967383.html",
+   "zaman": "2026-12-22T00:26:00+03:00",
+   "kelimeler": [
+    "bina",
+    "edild",
+    "istan",
+    "katli",
+    "tahli"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "d39574015583": {
+   "id": "d39574015583",
+   "kaynak": "TRT Haber",
+   "baslik": "Sağlık Bakanlığı 8 bin 939 sürekli işçi alımı yapacak",
+   "ozet": "Sağlık Bakanlığınca, taşra teşkilatındaki çeşitli pozisyonlar için 8 bin 939 sürekli işçi alımı yapılacak.",
+   "link": "https://www.trthaber.com/haber/ekonomi/saglik-bakanligi-8-bin-939-surekli-isci-alimi-yapacak-967386.html",
+   "zaman": "2026-12-22T02:42:00+03:00",
+   "kelimeler": [
+    "939",
+    "alimi",
+    "bakan",
+    "bin",
+    "isci",
+    "sagli",
+    "surek",
+    "yapac"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "137c095596d3"
   }
  },
  "kayit": [
+  "22.12 03:01:31  1 yeni haber",
   "22.12 02:31:22  1 yeni haber",
   "22.12 02:01:36  2 yeni haber",
   "22.12 01:46:05  2 yeni haber",
@@ -24269,8 +24311,7 @@
   "20.12 00:01:20  1 yeni haber",
   "19.12 23:46:03  4 yeni haber",
   "19.12 23:31:21  2 yeni haber",
-  "19.12 23:01:27  1 yeni haber",
-  "19.12 22:46:11  2 yeni haber"
+  "19.12 23:01:27  1 yeni haber"
  ],
  "otomatik": false
 }
