@@ -1,66 +1,5 @@
 {
  "haberler": {
-  "55dd3a5174b4": {
-   "id": "55dd3a5174b4",
-   "kaynak": "Hürriyet",
-   "baslik": "İstanbul'da sahte evrak düzenlediği belirlenen 2 polis görevden uzaklaştırıldı",
-   "ozet": "İstanbul Valiliği, devam eden bir boşanma davasına ilişkin mahkemeye sahte evrak sunduğu tespit edilen 2 polis memurunun görevden uzaklaştırıldığını bildirdi.",
-   "link": "https://www.hurriyet.com.tr/gundem/istanbulda-sahte-evrak-duzenledigi-belirlenen-2-polis-gorevden-uzaklastirildi-43420232",
-   "zaman": "2026-12-19T20:41:38+03:00",
-   "kelimeler": [
-    "belir",
-    "duzen",
-    "evrak",
-    "gorev",
-    "istan",
-    "polis",
-    "sahte",
-    "uzakl"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "65a467bcaa4f"
-  },
-  "d66c04be6e16": {
-   "id": "d66c04be6e16",
-   "kaynak": "AA",
-   "baslik": "Fransa'da polis göstericilere biber gazıyla müdahale etti",
-   "ozet": "Fransa'da sendikalar ve Sarı Yelekliler'in çağrısıyla düzenlenen gösterilerde polis, başkent Paris başta olmak üzere farklı kentlerde göstericilere biber gazıyla müdahale etti.",
-   "link": "https://www.aa.com.tr/tr/dunya/fransada-polis-gostericilere-biber-gaziyla-mudahale-etti/4164750",
-   "zaman": "2026-12-19T20:44:23+03:00",
-   "kelimeler": [
-    "biber",
-    "etti",
-    "frans",
-    "gaziy",
-    "goste",
-    "mudah",
-    "polis"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "732e6ccb3596": {
-   "id": "732e6ccb3596",
-   "kaynak": "NTV",
-   "baslik": "Polislerin boşanma davasında sahte evrak skandalı. Görevden uzaklaştırıldılar",
-   "ozet": "İstanbul'da boşanma davasında mahkemeye sahte evrak sunduğu tespit edilen iki polis memuru görevden uzaklaştırıldı.",
-   "link": "https://www.ntv.com.tr/turkiye/polislerin-bosanma-davasinda-sahte-evrak-skandali-gorevden-uzaklastirildilar-1756329",
-   "zaman": "2026-12-19T20:46:37+03:00",
-   "kelimeler": [
-    "bosan",
-    "davas",
-    "evrak",
-    "gorev",
-    "polis",
-    "sahte",
-    "skand",
-    "uzakl"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "65a467bcaa4f"
-  },
   "0c0553b2783c": {
    "id": "0c0553b2783c",
    "kaynak": "XHABER",
@@ -19467,7 +19406,11 @@
    "fb_id": null,
    "fb_reels_id": "40849116761400126",
    "slayt": 6,
-   "kanca": "50 BİN 500 TL TEKLİFİ"
+   "kanca": "50 BİN 500 TL TEKLİFİ",
+   "diger_kaynaklar": [
+    "TRT Haber",
+    "XHABER"
+   ]
   },
   "60f63e230c04": {
    "id": "60f63e230c04",
@@ -29972,7 +29915,10 @@
     "turk"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "4d31834038d4": {
    "id": "4d31834038d4",
@@ -30015,9 +29961,126 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "3c64a2890a8b": {
+   "id": "3c64a2890a8b",
+   "kaynak": "AA",
+   "baslik": "Asgari ücret 36 bin 521 lira olarak belirlendi",
+   "ozet": "Çalışma ve Sosyal Güvenlik Bakanı Işıkhan, 1 Ocak 2027 tarihinden itibaren geçerli olacak asgari ücretin net 36 bin 521 lira olarak belirlendiğini bildirdi.",
+   "link": "https://www.aa.com.tr/tr/gundem/asgari-ucret-36-bin-521-lira-olarak-belirlendi/4167454",
+   "zaman": "2026-12-22T16:51:09+03:00",
+   "kelimeler": [
+    "36",
+    "521",
+    "asgar",
+    "belir",
+    "bin",
+    "lira",
+    "ucret"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
+  },
+  "34b98bc5aa3f": {
+   "id": "34b98bc5aa3f",
+   "kaynak": "TRT Haber",
+   "baslik": "Cumhurbaşkanı Erdoğan: Türk ismi dar bir alana sıkıştırılamaz",
+   "ozet": "Cumhurbaşkanı Erdoğan, \"Bazı çevrelerin Amerikan sineması, İngiliz edebiyatı, Rus romanı, Alman sanatı, Fransız tiyatrosu gibi tabirleri rahatça kullanırken söz konusu Türk sineması, Türk edebiyatı olunca farklı bir tavır içine girmeleri kuşkusuz her yönüyle izaha muhtaçtır\"…",
+   "link": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-turk-ismi-dar-bir-alana-sikistirilamaz-967515.html",
+   "zaman": "2026-12-22T18:33:00+03:00",
+   "kelimeler": [
+    "alana",
+    "cumhu",
+    "dar",
+    "erdog",
+    "ismi",
+    "sikis",
+    "turk"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "932acd895edf"
+  },
+  "f2e68cd3f18e": {
+   "id": "f2e68cd3f18e",
+   "kaynak": "TRT Haber",
+   "baslik": "Yeni asgari ücret belli oldu",
+   "ozet": "Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, Asgari Ücret Testpit Komisyonu'nun 3'üncü toplantısının ardından milyonlarca çalışanın beklediği kararı duyurdu.",
+   "link": "https://www.trthaber.com/haber/ekonomi/yeni-asgari-ucret-belli-oldu-967522.html",
+   "zaman": "2026-12-22T20:30:00+03:00",
+   "kelimeler": [
+    "asgar",
+    "belli",
+    "ucret",
+    "yeni"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "3db40d8e6fb5"
+  },
+  "fb2074fb36cc": {
+   "id": "fb2074fb36cc",
+   "kaynak": "XHABER",
+   "baslik": "Asgari ücret 36.521 TL oldu.",
+   "ozet": "",
+   "link": "https://t.me/sahinozkan000/31400",
+   "zaman": "2026-12-22T20:45:43+03:00",
+   "tg_kanal": "sahinozkan000",
+   "tg_metin": "Asgari ücret 36.521 TL oldu.",
+   "tg_foto_url": "https://cdn4.telesco.pe/file/jSlzDsXqQoxu9RnZwPdcEXSwrsy8ICacfQ_tyyMX2pQSSXbS4_JLGoJw69QKK95PFr_xle4M6u3pN2k25C4kXCaLEQeFaksVnHzqaBtyET4QYkDt48gzd1SlKO0OSeaCUSvpiRKdT4t90Qa07RMmHKPZ_Iv0MO4baaDbhOnfKECyh_vmwl_BY3gRpNgfP8iuMSEFchci9npb2GcBTPLilu0cO9Prmt1tiElFVmR2WRO0_VOy96m_zXDKmmNqe_szFsZZPYi4G_nf_hpzRncRgvrsThhGL_9nQJwiS7Uwhn2b6kL9E3zuXjETSZEzTYL_Y48Ioegci6XyEkACCxZlIg.jpg",
+   "tg_video_url": "",
+   "kelimeler": [
+    "36",
+    "521",
+    "asgar",
+    "tl",
+    "ucret"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "3db40d8e6fb5"
+  },
+  "690b7ef36c7a": {
+   "id": "690b7ef36c7a",
+   "kaynak": "Sözcü",
+   "baslik": "2027 asgari ücret belli oldu: Yüzde 30 zam",
+   "ozet": "",
+   "link": "https://www.sozcu.com.tr/2027-asgari-ucrette-3-toplanti-basladi-milyonlarca-calisanin-gozu-cikacak-rakamda-p392765",
+   "zaman": "2026-12-22T20:47:28+03:00",
+   "kelimeler": [
+    "2027",
+    "30",
+    "asgar",
+    "belli",
+    "ucret",
+    "yuzde",
+    "zam"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
+  },
+  "bd7dcb18acd1": {
+   "id": "bd7dcb18acd1",
+   "kaynak": "Sözcü",
+   "baslik": "2027 işsizlik maaşı, GSS ve borçlanma tutarları belli oldu",
+   "ozet": "",
+   "link": "https://www.sozcu.com.tr/2027-issizlik-maasi-gss-ve-borclanma-tutarlari-belli-oldu-p392803",
+   "zaman": "2026-12-22T20:50:50+03:00",
+   "kelimeler": [
+    "2027",
+    "belli",
+    "borcl",
+    "gss",
+    "issiz",
+    "maasi",
+    "tutar"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "22.12 20:52:29  3 yeni haber",
   "22.12 20:31:25  6 yeni haber",
   "22.12 20:01:36  2 yeni haber",
   "22.12 19:46:09  3 yeni haber",
@@ -30216,8 +30279,7 @@
   "20.12 18:46:14  3 yeni haber",
   "20.12 18:31:16  1 yeni haber",
   "20.12 18:27:23  1 yeni haber",
-  "20.12 18:01:34  2 yeni haber",
-  "20.12 17:46:14  2 yeni haber"
+  "20.12 18:01:34  2 yeni haber"
  ],
  "otomatik": false
 }
