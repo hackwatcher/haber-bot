@@ -25043,7 +25043,10 @@
     "yeni"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "AA"
+   ]
   },
   "1de63d4b3abd": {
    "id": "1de63d4b3abd",
@@ -25113,9 +25116,142 @@
    "durum": "tekrar",
    "oncelikli": true,
    "tekrar_of": "d5f5aa682eba"
+  },
+  "1e2ec0571a30": {
+   "id": "1e2ec0571a30",
+   "kaynak": "Hürriyet",
+   "baslik": "6 katlı binada kısmi çökme: Depremden kaçtıkları Konya'da enkaz altında kaldılar",
+   "ozet": "Konya'nın Karatay ilçesinde 6 katlı bir bina kısmen çöktü. Enkaz altında kalan ailenin Kahramanmaraş’taki büyük depremlerden sonra Konya’da geldikleri öğrenildi. Öte yandan Konya Valisi İbrahim Akın da devam eden çalışmaları anlattı.",
+   "link": "https://www.hurriyet.com.tr/gundem/6-katli-binada-kismi-cokme-depremden-kactiklari-konyada-enkaz-altinda-kaldilar-6-katli-binada-can-pazari-43422368",
+   "zaman": "2026-12-22T08:50:00+03:00",
+   "kelimeler": [
+    "altin",
+    "binad",
+    "cokme",
+    "depre",
+    "enkaz",
+    "kacti",
+    "kaldi",
+    "katli",
+    "kismi",
+    "konya"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
+  },
+  "7eb6925a9f09": {
+   "id": "7eb6925a9f09",
+   "kaynak": "AA",
+   "baslik": "Kişisel verileri \"panel\" sistemiyle hukuka aykırı ele geçirdiği belirlenen 20 zanlı yakalandı",
+   "ozet": "İstanbul merkezli 12 ilde düzenlenen operasyonda, vatandaşların kişisel verilerini \"panel\" diye bilinen sistemle hukuka aykırı ele geçirdikleri tespit edilen 20 şüpheli gözaltına alındı.",
+   "link": "https://www.aa.com.tr/tr/gundem/kisisel-verileri-panel-sistemiyle-hukuka-aykiri-ele-gecirdigi-belirlenen-20-zanli-yakalandi/4166712",
+   "zaman": "2026-12-22T09:01:21+03:00",
+   "kelimeler": [
+    "20",
+    "aykir",
+    "belir",
+    "ele",
+    "gecir",
+    "hukuk",
+    "kisis",
+    "panel",
+    "siste",
+    "veril",
+    "yakal",
+    "zanli"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "decec0d5dc7b": {
+   "id": "decec0d5dc7b",
+   "kaynak": "AA",
+   "baslik": "Küresel piyasalarda çip kısıtlamaları risk iştahını törpülüyor",
+   "ozet": "Küresel piyasalarda, ABD Temsilciler Meclisinin Çin'e çip ihracatına yönelik kısıtlamaları sıkılaştırmayı öngören yasa tasarısını kabul etmesiyle risk iştahı zayıfladı.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/kuresel-piyasalarda-cip-kisitlamalari-risk-istahini-torpuluyor/4166717",
+   "zaman": "2026-12-22T09:06:22+03:00",
+   "kelimeler": [
+    "cip",
+    "istah",
+    "kisit",
+    "kures",
+    "piyas",
+    "risk",
+    "torpu"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "d33ebd53a01e": {
+   "id": "d33ebd53a01e",
+   "kaynak": "AA",
+   "baslik": "\"İmamoğlu çıkar amaçlı suç örgütü\" soruşturmasında 26 şüpheli gözaltına alındı",
+   "ozet": "\"İmamoğlu çıkar amaçlı suç örgütü\"ne yönelik yürütülen soruşturma kapsamında, suçtan elde edildiği öne sürülen gelirlerin bir kısmının kripto para platformları aracılığıyla yurt dışına aktarıldığı iddiasına ilişkin 26 şüpheli gözaltına alındı.",
+   "link": "https://www.aa.com.tr/tr/gundem/imamoglu-cikar-amacli-suc-orgutu-sorusturmasinda-26-supheli-gozaltina-alindi/4166721",
+   "zaman": "2026-12-22T09:09:15+03:00",
+   "kelimeler": [
+    "26",
+    "alind",
+    "amacl",
+    "cikar",
+    "gozal",
+    "imamo",
+    "orgut",
+    "sorus",
+    "suc",
+    "suphe"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "559738b40311": {
+   "id": "559738b40311",
+   "kaynak": "AA",
+   "baslik": "Ankara'da \"yeni nesil suç örgütü\" soruşturmasında 24 gözaltı",
+   "ozet": "Ankara Cumhuriyet Başsavcılığınca \"yeni nesil suç örgütlerine\" yönelik yürütülen soruşturmada haklarında gözaltı kararı verilen 28 şüpheliden 24'ü yakalandı.",
+   "link": "https://www.aa.com.tr/tr/gundem/ankarada-yeni-nesil-suc-orgutu-sorusturmasinda-24-gozalti/4166722",
+   "zaman": "2026-12-22T09:10:44+03:00",
+   "kelimeler": [
+    "24",
+    "ankar",
+    "gozal",
+    "nesil",
+    "orgut",
+    "sorus",
+    "suc",
+    "yeni"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "cacb53612709"
+  },
+  "76ecf8663dd3": {
+   "id": "76ecf8663dd3",
+   "kaynak": "NTV",
+   "baslik": "Konya'da 6 katlı bina çöktü. Bir kişi hayatını kaybetti, 12 kişi kurtarıldı, 1 kişi enkaz altında",
+   "ozet": "Konya'da 6 katlı bir bina kısmen çöktü. Bir kişinin cansız bedenine ulaşılırken, 12 kişi sağ kurtarıldı. Enkaz altındaki 1 kişi için kurtarma çalışmaları devam ediyor.",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-konyada-6-katli-bina-coktu-bir-kisi-hayatini-kaybetti-12-kisi-kurtarildi-1-kisi-enkaz-altinda-1756632",
+   "zaman": "2026-12-22T09:11:18+03:00",
+   "kelimeler": [
+    "12",
+    "altin",
+    "bina",
+    "coktu",
+    "enkaz",
+    "hayat",
+    "katli",
+    "kaybe",
+    "kisi",
+    "konya",
+    "kurta"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "b0ba1e330c6d"
   }
  },
  "kayit": [
+  "22.12 09:16:08  4 yeni haber",
   "22.12 09:01:28  2 yeni haber",
   "22.12 08:46:14  5 yeni haber",
   "22.12 08:31:31  7 yeni haber",
@@ -25314,8 +25450,7 @@
   "20.12 07:46:08  1 yeni haber",
   "20.12 07:16:09  8 yeni haber",
   "20.12 07:05:21  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Story + Facebook_reels): XHABER · Van'da depremin ardından insanlar geceyi sokakta ateş yakarak geçiriyo",
-  "20.12 07:01:29  1 yeni haber",
-  "20.12 06:46:06  1 yeni haber"
+  "20.12 07:01:29  1 yeni haber"
  ],
  "otomatik": false
 }
