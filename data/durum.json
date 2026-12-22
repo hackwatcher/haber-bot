@@ -12877,7 +12877,8 @@
     "yasa"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "175568d5ceef": {
    "id": "175568d5ceef",
@@ -24135,9 +24136,56 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "b0ba1e330c6d"
+  },
+  "dfcce7ad1ee2": {
+   "id": "dfcce7ad1ee2",
+   "kaynak": "AA",
+   "baslik": "ABD Temsilciler Meclisinden çiplerle ilgili yasa tasarılarına onay",
+   "ozet": "ABD Temsilciler Meclisi, Çin'in gelişmiş yapay zeka çiplerine erişimini kısıtlamayı amaçlayan bir dizi ihracat kontrolü düzenlemesine onay verdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/abd-temsilciler-meclisinden-ciplerle-ilgili-yasa-tasarilarina-onay/4166661",
+   "zaman": "2026-12-22T03:13:46+03:00",
+   "kelimeler": [
+    "abd",
+    "ciple",
+    "ilgil",
+    "mecli",
+    "onay",
+    "tasar",
+    "temsi",
+    "yasa"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "b0ef57edf063"
+  },
+  "71c4df2215a5": {
+   "id": "71c4df2215a5",
+   "kaynak": "AA",
+   "baslik": "SpaceX, Ay'a dönüş projesinde kullanılacak Starship Flight 16 isimli uzay aracını başarıyla fırlattı",
+   "ozet": "ABD merkezli SpaceX şirketi, Starship Flight 16 isimli yaklaşık 40 katlı bina yüksekliğindeki uzay aracını Teksas'taki uzay üssünden başarıyla fırlattı.",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/spacex-aya-donus-projesinde-kullanilacak-starship-flight-16-isimli-uzay-aracini-basariyla-firlatti/4166667",
+   "zaman": "2026-12-22T03:19:47+03:00",
+   "kelimeler": [
+    "16",
+    "araci",
+    "ay",
+    "basar",
+    "donus",
+    "firla",
+    "fligh",
+    "isiml",
+    "kulla",
+    "proje",
+    "space",
+    "stars",
+    "uzay"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "22.12 03:32:09  1 yeni haber",
   "22.12 03:01:31  1 yeni haber",
   "22.12 02:31:22  1 yeni haber",
   "22.12 02:01:36  2 yeni haber",
@@ -24336,8 +24384,7 @@
   "20.12 00:03:18  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): Hürriyet · İskenderun'da biber çuvallarına gizlenmiş 10 kilo 350 gram esrar ele g",
   "20.12 00:01:20  1 yeni haber",
   "19.12 23:46:03  4 yeni haber",
-  "19.12 23:31:21  2 yeni haber",
-  "19.12 23:01:27  1 yeni haber"
+  "19.12 23:31:21  2 yeni haber"
  ],
  "otomatik": false
 }
