@@ -1,28 +1,5 @@
 {
  "haberler": {
-  "175568d5ceef": {
-   "id": "175568d5ceef",
-   "kaynak": "AA",
-   "baslik": "Filistin destekçileri Londra'da İsrail'e destek verdiği belirtilen işletmelere karşı boykot eylemleri yaptı",
-   "ozet": "İngiltere'nin başkenti Londra'da bir araya gelen Filistin destekçileri, İsrail'e destek verdiğini öne sürdükleri işletmelerin önünde boykot çağrısıyla eylemler yaptı.",
-   "link": "https://www.aa.com.tr/tr/dunya/filistin-destekcileri-londrada-israile-destek-verdigi-belirtilen-isletmelere-karsi-boykot-eylemleri-yapti/4165414",
-   "zaman": "2026-12-20T23:35:07+03:00",
-   "kelimeler": [
-    "belir",
-    "boyko",
-    "deste",
-    "eylem",
-    "filis",
-    "islet",
-    "israi",
-    "karsi",
-    "londr",
-    "verdi",
-    "yapti"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "b205c9611df2": {
    "id": "b205c9611df2",
    "kaynak": "AA",
@@ -35397,7 +35374,10 @@
     "ziyar"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "Hürriyet"
+   ]
   },
   "ee2c189dec6a": {
    "id": "ee2c189dec6a",
@@ -35613,9 +35593,71 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "93e9df493c1f": {
+   "id": "93e9df493c1f",
+   "kaynak": "Hürriyet",
+   "baslik": "Bakan Gürlek, Yargıda Birlik Derneğini ziyaret etti",
+   "ozet": "Adalet Bakanı Akın Gürlek, Yargıda Birlik Derneğinin kendileri için çok kıymetli olduğunu belirterek, “FETÖ'nün devleti devirmek için hain darbe girişimi yaptığı süreçlerde, bu dernek görüş ayırt etmeksizin bir araya geldi. İyi ki de bir araya geldi.",
+   "link": "https://www.hurriyet.com.tr/gundem/bakan-gurlek-yargida-birlik-dernegini-ziyaret-etti-43424789",
+   "zaman": "2026-12-23T23:25:49+03:00",
+   "kelimeler": [
+    "bakan",
+    "birli",
+    "derne",
+    "etti",
+    "gurle",
+    "yargi",
+    "ziyar"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "a8c54c406330"
+  },
+  "b4a34d75ebfa": {
+   "id": "b4a34d75ebfa",
+   "kaynak": "Hürriyet",
+   "baslik": "Türkiye’den Peru’ya taziye mesajı",
+   "ozet": "Dışişleri Bakanlığı, Peru’da meydana gelen heyelanların sonucunda hayatını kaybedenler için taziye mesajı yayınladı.",
+   "link": "https://www.hurriyet.com.tr/gundem/turkiyeden-peruya-taziye-mesaji-43424798",
+   "zaman": "2026-12-23T23:31:18+03:00",
+   "kelimeler": [
+    "den",
+    "mesaj",
+    "peru",
+    "taziy",
+    "turki",
+    "ya"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "8ea84c724ed5"
+  },
+  "3c63f1131b94": {
+   "id": "3c63f1131b94",
+   "kaynak": "AA",
+   "baslik": "SpaceX, Ukrayna'da Starlink'in kötüye kullanımını önlemek için hız sınırı uyguladığını açıkladı",
+   "ozet": "ABD'li uzay ve uydu teknolojileri şirketi SpaceX, Ukrayna'da Starlink uydu internet hizmetinin insansız hava araçları (İHA) üzerinden askeri amaçlarla kötüye kullanılmasını önlemek için iletişim hızına sınır getirdiğini bildirdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/spacex-ukraynada-starlinkin-kotuye-kullanimini-onlemek-icin-hiz-siniri-uyguladigini-acikladi/4169199",
+   "zaman": "2026-12-23T23:43:02+03:00",
+   "kelimeler": [
+    "hiz",
+    "in",
+    "kotuy",
+    "kulla",
+    "onlem",
+    "sinir",
+    "space",
+    "starl",
+    "ukray",
+    "uygul"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "23.12 23:46:07  1 yeni haber",
   "23.12 23:31:38  3 yeni haber",
   "23.12 23:16:10  3 yeni haber",
   "23.12 23:01:31  7 yeni haber",
@@ -35814,8 +35856,7 @@
   "21.12 21:46:11  2 yeni haber",
   "21.12 21:32:10  2 yeni haber",
   "21.12 21:16:09  3 yeni haber",
-  "21.12 21:02:09  4 yeni haber",
-  "21.12 20:46:07  5 yeni haber"
+  "21.12 21:02:09  4 yeni haber"
  ],
  "otomatik": false
 }
