@@ -1,76 +1,5 @@
 {
  "haberler": {
-  "8a5a8b9366a3": {
-   "id": "8a5a8b9366a3",
-   "kaynak": "NTV",
-   "baslik": "3 padişah ve 12 cumhurbaşkanı gördü. Mehmet Reşit Ak 137 yaşında hayatını kaybetti",
-   "ozet": "Batman’ın Kozluk ilçesinde yaşayan 28 çocuk ve 250’den fazla torun sahibi Mehmet Reşit Ak, hayatını kaybetti. Resmiyette 1931 doğumlu olan Ak, kendi beyanına göre ise 137 yaşındaydı.",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-3-padisah-ve-12-cumhurbaskani-gordu-mehmet-resit-ak-137-yasinda-hayatini-kaybetti-1756467",
-   "zaman": "2026-12-20T20:50:49+03:00",
-   "kelimeler": [
-    "12",
-    "137",
-    "ak",
-    "cumhu",
-    "gordu",
-    "hayat",
-    "kaybe",
-    "mehme",
-    "padis",
-    "resit",
-    "yasin"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "13ef5bf86e33": {
-   "id": "13ef5bf86e33",
-   "kaynak": "AA",
-   "baslik": "DMM'den \"Türk F-16'ları Somali federal güçlerini yanlışlıkla bombaladı\" iddialarına yalanlama",
-   "ozet": "Cumhurbaşkanlığı İletişim Başkanlığı Dezenformasyonla Mücadele Merkezi (DMM), \"Türk F-16'ları Somali federal güçlerini yanlışlıkla bombaladı\" iddialarını yalanladı.",
-   "link": "https://www.aa.com.tr/tr/gundem/dmmden-turk-f-16lari-somali-federal-guclerini-yanlislikla-bombaladi-iddialarina-yalanlama/4165352",
-   "zaman": "2026-12-20T20:52:17+03:00",
-   "kelimeler": [
-    "16",
-    "bomba",
-    "den",
-    "dmm",
-    "feder",
-    "gucle",
-    "iddia",
-    "lari",
-    "somal",
-    "turk",
-    "yalan",
-    "yanli"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "78d7a3e3eb62"
-  },
-  "6ade81def700": {
-   "id": "6ade81def700",
-   "kaynak": "NTV",
-   "baslik": "Şans Topu Sonuçları Sorgulama Ekranı 20 Aralık | MPİ Şans Topu Sonuçları Tıkla Hızlı Bilet Sorgula",
-   "ozet": "Şans Topu (5+1) çekiliş sonuçları açıklandı. Kazandıran şanslı numaraları görmek ve MPİ bilet sorgulama modülü üzerinden ikramiye kontrolü yapmak için tıklayın.",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-sans-topu-sonuclari-sorgulama-ekrani-2026-51-kazandiran-numaralar-ve-mpi-bilet-sorgulama-sayfasi-1756469",
-   "zaman": "2026-12-20T20:57:22+03:00",
-   "kelimeler": [
-    "20",
-    "arali",
-    "bilet",
-    "ekran",
-    "hizli",
-    "mpi",
-    "sans",
-    "sonuc",
-    "sorgu",
-    "tikla",
-    "topu"
-   ],
-   "durum": "engelli",
-   "oncelikli": true
-  },
   "6d8d919055f3": {
    "id": "6d8d919055f3",
    "kaynak": "AA",
@@ -23699,7 +23628,8 @@
     "vatan"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "5e09747730c1": {
    "id": "5e09747730c1",
@@ -34380,7 +34310,10 @@
     "topra"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "6d8fea0c7ad8": {
    "id": "6d8fea0c7ad8",
@@ -35115,7 +35048,10 @@
     "yol"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "36f44c20cb93": {
    "id": "36f44c20cb93",
@@ -35218,9 +35154,144 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "8051dc69f91c": {
+   "id": "8051dc69f91c",
+   "kaynak": "TRT Haber",
+   "baslik": "Guterres: İşgal altındaki Filistin toprakları büyük acılara sahne olmaya devam ediyor",
+   "ozet": "BM Genel Sekreteri Antonio Guterres, işgal altındaki Filistin topraklarının \"büyük acılara\" sahne olmaya devam ettiğini belirterek Gazze'de insanların dondurucu soğuklarla, Batı Şeria ve Doğu Kudüs'te de yasa dışı yerleşimler ve Filistinlilerin topraklarını gasbetmeye çalışan…",
+   "link": "https://www.trthaber.com/haber/turkiye/guterres-isgal-altindaki-filistin-topraklari-buyuk-acilara-sahne-olmaya-devam-ediyor-967676.html",
+   "zaman": "2026-12-23T20:39:00+03:00",
+   "kelimeler": [
+    "acila",
+    "altin",
+    "buyuk",
+    "devam",
+    "ediyo",
+    "filis",
+    "guter",
+    "isgal",
+    "olmay",
+    "sahne",
+    "topra"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "c7db26f76d5a"
+  },
+  "23c84ead1e31": {
+   "id": "23c84ead1e31",
+   "kaynak": "Hürriyet",
+   "baslik": "Sanayi ve Teknoloji Bakanı Kacır'dan CNN Türk'te önemli açıklamalar",
+   "ozet": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, CNN Türk'te Tarafsız Bölge programında Hürriyet Gazetesi Genel Yayın Yönetmeni Ahmet Hakan'ın gündeme ilişkin sorularını yanıtlıyor.",
+   "link": "https://www.hurriyet.com.tr/gundem/sanayi-ve-teknoloji-bakani-kacirdan-cnn-turkte-onemli-aciklamalar-43424691",
+   "zaman": "2026-12-23T20:41:00+03:00",
+   "kelimeler": [
+    "acikl",
+    "bakan",
+    "cnn",
+    "dan",
+    "kacir",
+    "oneml",
+    "sanay",
+    "te",
+    "tekno",
+    "turk"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "60d5fe9ff3ab": {
+   "id": "60d5fe9ff3ab",
+   "kaynak": "TRT Haber",
+   "baslik": "ABD'de kar ve sel baskınlarına yol açabilecek fırtına, yaklaşık 300 milyon kişiyi etkileyebilir",
+   "ozet": "ABD'de Noel ve yeni yıl tatili öncesinde etkisini artıracak olan şiddetli fırtınanın, yoğun kar yağışı ve sel baskınlarına neden olması beklenirken, yaklaşık 300 milyon kişinin bu olumsuz şartlardan bir şekilde etkilenebileceği tahmin ediliyor.",
+   "link": "https://www.trthaber.com/haber/dunya/abdde-kar-ve-sel-baskinlarina-yol-acabilecek-firtina-yaklasik-300-milyon-kisiyi-etkileyebilir-967677.html",
+   "zaman": "2026-12-23T20:42:00+03:00",
+   "kelimeler": [
+    "300",
+    "abd",
+    "acabi",
+    "baski",
+    "etkil",
+    "firti",
+    "kar",
+    "kisiy",
+    "milyo",
+    "sel",
+    "yakla",
+    "yol"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "be8e31f738d8"
+  },
+  "4ff7b0dfc6c0": {
+   "id": "4ff7b0dfc6c0",
+   "kaynak": "TRT Haber",
+   "baslik": "Myanmar hükümetinden Noel için 36 saatlik tek taraflı ateşkes ilanı",
+   "ozet": "Myanmar Devlet Başkanı Min Aung Hlaing, Noel sebebiyle ülkede 36 saatlik tek taraflı ateşkes ilan etti.",
+   "link": "https://www.trthaber.com/haber/dunya/myanmar-hukumetinden-noel-icin-36-saatlik-tek-tarafli-ateskes-ilani-967678.html",
+   "zaman": "2026-12-23T20:43:00+03:00",
+   "kelimeler": [
+    "36",
+    "atesk",
+    "hukum",
+    "ilani",
+    "myanm",
+    "noel",
+    "saatl",
+    "taraf",
+    "tek"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "30c3bf9780bf": {
+   "id": "30c3bf9780bf",
+   "kaynak": "AA",
+   "baslik": "ABD'nin BAE Büyükelçiliğinden Orta Doğu'daki vatandaşlarına güvenlik uyarısı",
+   "ozet": "ABD'nin Birleşik Arap Emirlikleri (BAE) Büyükelçiliği, bölgede artan silahlı saldırı tehdidi nedeniyle Orta Doğu'daki ABD vatandaşlarına son derece dikkatli olmaları çağrısında bulundu.",
+   "link": "https://www.aa.com.tr/tr/dunya/abdnin-bae-buyukelciliginden-orta-dogudaki-vatandaslarina-guvenlik-uyarisi/4169052",
+   "zaman": "2026-12-23T20:47:50+03:00",
+   "kelimeler": [
+    "abd",
+    "bae",
+    "buyuk",
+    "daki",
+    "dogu",
+    "guven",
+    "nin",
+    "orta",
+    "uyari",
+    "vatan"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "49880d23e44a"
+  },
+  "616cf641090b": {
+   "id": "616cf641090b",
+   "kaynak": "Hürriyet",
+   "baslik": "Bakan Ersoy’dan bir haftada ikinci Moskova çıkarması",
+   "ozet": "Kültür ve Turizm Bakanı Mehmet Nuri Ersoy, 2027 turizm sezonuna yönelik hazırlıklar kapsamında bir hafta içinde ikinci kez Rusya’nın başkenti Moskova’ya gitti.",
+   "link": "https://www.hurriyet.com.tr/gundem/bakan-ersoydan-bir-haftada-ikinci-moskova-cikarmasi-43424694",
+   "zaman": "2026-12-23T20:49:49+03:00",
+   "kelimeler": [
+    "bakan",
+    "cikar",
+    "dan",
+    "ersoy",
+    "hafta",
+    "ikinc",
+    "mosko"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "23.12 21:01:32  3 yeni haber",
   "23.12 20:46:06  2 yeni haber",
   "23.12 20:31:28  5 yeni haber",
   "23.12 20:16:17  4 yeni haber",
@@ -35419,8 +35490,7 @@
   "21.12 19:46:18  2 yeni haber",
   "21.12 19:32:11  1 yeni haber",
   "21.12 19:32:11  Akış okunamadı: AA: HTTPSConnectionPool(host='www.aa.com.tr', port=443): Read timed out. (read timeout=20)",
-  "21.12 19:16:10  3 yeni haber",
-  "21.12 19:01:30  8 yeni haber"
+  "21.12 19:16:10  3 yeni haber"
  ],
  "otomatik": false
 }
