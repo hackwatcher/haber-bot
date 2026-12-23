@@ -1,72 +1,5 @@
 {
  "haberler": {
-  "b2d157f63559": {
-   "id": "b2d157f63559",
-   "kaynak": "AA",
-   "baslik": "İsrail'deki hükümet karşıtı protestolarda 45 gösterici gözaltına alındı, 43 polis yaralandı",
-   "ozet": "İsrail'de eski Başbakan Binyamin Netanyahu'nun çağrısıyla dün gece düzenlenen hükümet karşıtı protestolarda 45 aşırı sağcı gösterici gözaltına alındı, 43 polis yaralandı.",
-   "link": "https://www.aa.com.tr/tr/dunya/israildeki-hukumet-karsiti-protestolarda-45-gosterici-gozaltina-alindi-43-polis-yaralandi/4165034",
-   "zaman": "2026-12-20T12:56:56+03:00",
-   "kelimeler": [
-    "43",
-    "45",
-    "alind",
-    "deki",
-    "goste",
-    "gozal",
-    "hukum",
-    "israi",
-    "karsi",
-    "polis",
-    "prote",
-    "yaral"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "ad366424e97d": {
-   "id": "ad366424e97d",
-   "kaynak": "Hürriyet",
-   "baslik": "Adana'da yasa dışı bahis operasyonu: 38 şüpheli tutuklandı",
-   "ozet": "Adana’da yasa dışı bahis oynattığı belirlenen çeteye yönelik operasyonda gözaltına alınan 42 şüpheliden 38’i tutuklandı. Şüphelilerin banka hesaplarında 7 milyon 400 bin lira işlem hacmi belirlendi.",
-   "link": "https://www.hurriyet.com.tr/gundem/adanada-yasa-disi-bahis-operasyonu-38-supheli-tutuklandi-43420720",
-   "zaman": "2026-12-20T12:55:00+03:00",
-   "kelimeler": [
-    "38",
-    "adana",
-    "bahis",
-    "disi",
-    "opera",
-    "suphe",
-    "tutuk",
-    "yasa"
-   ],
-   "durum": "tekrar",
-   "oncelikli": true,
-   "tekrar_of": "17d6c4faa1c6"
-  },
-  "bca33b8da98f": {
-   "id": "bca33b8da98f",
-   "kaynak": "AA",
-   "baslik": "Van'daki 5,7'lik deprem, Türkiye'de bu yıl şimdiye kadar kaydedilen en büyük deprem oldu",
-   "ozet": "Gazi Üniversitesi Mühendislik Fakültesi Öğretim Üyesi ve Afet Yönetimi Uzmanı Doç. Dr. Bülent Özmen, Van'ın Muradiye ilçesinde meydana gelen 5,7 büyüklüğündeki depremin, bu yıl Türkiye'de bugüne kadar kaydedilen en büyük deprem olduğunu bildirdi.",
-   "link": "https://www.aa.com.tr/tr/gundem/vandaki-5-7lik-deprem-turkiyede-bu-yil-simdiye-kadar-kaydedilen-en-buyuk-deprem-oldu/4165035",
-   "zaman": "2026-12-20T12:58:59+03:00",
-   "kelimeler": [
-    "buyuk",
-    "daki",
-    "depre",
-    "kayde",
-    "lik",
-    "simdi",
-    "turki",
-    "van",
-    "yil"
-   ],
-   "durum": "tekrar",
-   "oncelikli": true,
-   "tekrar_of": "6a0fb6b365b8"
-  },
   "76f29c008715": {
    "id": "76f29c008715",
    "kaynak": "TRT Haber",
@@ -19782,7 +19715,8 @@
     "yemen"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "c68f9f628f57": {
    "id": "c68f9f628f57",
@@ -33572,7 +33506,8 @@
    "durum": "yeni",
    "oncelikli": false,
    "diger_kaynaklar": [
-    "NTV"
+    "NTV",
+    "TRT Haber"
    ]
   },
   "bde8968675d9": {
@@ -33677,9 +33612,136 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "978dfc822377"
+  },
+  "d84e743f6f97": {
+   "id": "d84e743f6f97",
+   "kaynak": "AA",
+   "baslik": "Yemen'de Husilerin kuşatması altındaki Taiz'de halk suya, gıdaya ve ilaca erişemiyor",
+   "ozet": "Yemen'in güneybatısındaki Taiz kentinde İran destekli Husilerin 2015'ten bu yana sürdürdüğü kuşatmanın yol açtığı insani kriz derinleşirken, kent sakinleri su, gıda, ilaç ve mutfak gazı gibi temel ihtiyaç maddelerine erişmekte büyük güçlük çekiyor.",
+   "link": "https://www.aa.com.tr/tr/dunya/yemende-husilerin-kusatmasi-altindaki-taizde-halk-suya-gidaya-ve-ilaca-erisemiyor/4168159",
+   "zaman": "2026-12-23T11:19:09+03:00",
+   "kelimeler": [
+    "altin",
+    "erise",
+    "giday",
+    "halk",
+    "husil",
+    "ilaca",
+    "kusat",
+    "suya",
+    "taiz",
+    "yemen"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "da8d89ed5ad3"
+  },
+  "0783edea8de3": {
+   "id": "0783edea8de3",
+   "kaynak": "AA",
+   "baslik": "CANLI - Cumhurbaşkanı Erdoğan: Türkiye, barışın mücadelesini veriyor",
+   "ozet": "Cumhurbaşkanı Erdoğan, \"Türkiye ekonomisi sapasağlam ayakta. Türkiye, barış ve istikrar adası olarak tüm kaos, çatışma, savaş ve soykırım çemberinde maruz kaldığı onca saldırıya karşın en güçlü, en etkin şekilde barışın mücadelesini veriyor.\" dedi.",
+   "link": "https://www.aa.com.tr/tr/gundem/canli-cumhurbaskani-erdogan-turkiye-barisin-mucadelesini-veriyor/4168172",
+   "zaman": "2026-12-23T11:24:18+03:00",
+   "kelimeler": [
+    "baris",
+    "cumhu",
+    "erdog",
+    "mucad",
+    "turki",
+    "veriy"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "4a6f7f3c4093": {
+   "id": "4a6f7f3c4093",
+   "kaynak": "Hürriyet",
+   "baslik": "Konya’da 4 can kayıplı kazanın güvenlik kamerası görüntüleri çıktı",
+   "ozet": "Konya’da dün akşam otomobilin ağaca çarptığı kazada Hamza Altuntaş, Havva Altuntaş, Adnan Altunbaş ve Rukiye Ergüven yaşamını yitirdi. Feci kazanın görüntüleri ortaya çıkarken inceleme sürüyor.",
+   "link": "https://www.hurriyet.com.tr/gundem/konyada-4-can-kayipli-kazanin-guvenlik-kamerasi-goruntuleri-cikti-43424118",
+   "zaman": "2026-12-23T12:47:13+03:00",
+   "kelimeler": [
+    "can",
+    "cikti",
+    "gorun",
+    "guven",
+    "kamer",
+    "kayip",
+    "kazan",
+    "konya"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
+  },
+  "92c7b466fc02": {
+   "id": "92c7b466fc02",
+   "kaynak": "AA",
+   "baslik": "ASKON Avrupa'dan AB'ye \"Made in EU\" uyarısı",
+   "ozet": "Anadolu Aslanları İş Adamları Derneği (ASKON) Avrupa, Avrupa Birliği'nin (AB) gündemindeki \"Made in EU\" yaklaşımının Türkiye'nin üretim gücünü göz ardı edecek şekilde uygulanmasının Avrupa'nın rekabet gücünü olumsuz etkileyeceğini bildirdi.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/askon-avrupadan-abye-made-in-eu-uyarisi/4168333",
+   "zaman": "2026-12-23T12:51:33+03:00",
+   "kelimeler": [
+    "ab",
+    "askon",
+    "avrup",
+    "dan",
+    "eu",
+    "in",
+    "made",
+    "uyari",
+    "ye"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "0c8f41f93310": {
+   "id": "0c8f41f93310",
+   "kaynak": "TRT Haber",
+   "baslik": "Bakan Gürlek'ten Tayfun Kahraman değerlendirmesi",
+   "ozet": "Adalet Bakanı Akın Gürlek, İstanbul 13. Ağır Ceza Mahkemesinin \"Tayfun Kahraman\" ile ilgili kararına ilişkin, \"Yerel mahkeme ihlal kararının gereğini yerine getirdi. Orada ihlal kararı gerekçesini tam olarak mahkemenin yerine koymamasıydı\" dedi.",
+   "link": "https://www.trthaber.com/haber/gundem/bakan-gurlekten-tayfun-kahraman-degerlendirmesi-967620.html",
+   "zaman": "2026-12-23T12:53:00+03:00",
+   "kelimeler": [
+    "bakan",
+    "deger",
+    "gurle",
+    "kahra",
+    "tayfu",
+    "ten"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "978dfc822377"
+  },
+  "79c309ad3450": {
+   "id": "79c309ad3450",
+   "kaynak": "AA",
+   "baslik": "Güney Kore'de yapay zeka kamera sistemiyle düştüğü belirlenen kişiye dakikalar içinde müdahale edildi",
+   "ozet": "Güney Kore'nin başkenti Seul'de yapay zekanın entegre edildiği kapalı devre güvenlik kamerası (CCTV) sistemi sayesinde yolda bir kişinin düştüğü tespit edilerek olay yerine dakikalar içinde sağlık ekipleri yönlendirildi.",
+   "link": "https://www.aa.com.tr/tr/dunya/guney-korede-yapay-zeka-kamera-sistemiyle-dustugu-belirlenen-kisiye-dakikalar-icinde-mudahale-edildi/4168346",
+   "zaman": "2026-12-23T12:54:41+03:00",
+   "kelimeler": [
+    "belir",
+    "dakik",
+    "dustu",
+    "edild",
+    "guney",
+    "icind",
+    "kamer",
+    "kisiy",
+    "kore",
+    "mudah",
+    "siste",
+    "yapay",
+    "zeka"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "23.12 13:01:35  4 yeni haber",
   "23.12 12:52:46  4 yeni haber",
   "23.12 12:46:21  8 yeni haber",
   "23.12 12:33:59  Paylaşıldı (otomatik, 7 slaytlık karusel + Reels + Facebook_reels): AA · Kendi kendini geliştiren yapay zeka yarışı, sektördeki \"güvenlik istif",
@@ -33878,8 +33940,7 @@
   "21.12 12:31:20  6 yeni haber",
   "21.12 12:16:09  9 yeni haber",
   "21.12 12:05:17  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): TRT Haber · Aile ve Gençlik Fonu ile bu ay 1 milyar 42 milyon lira ödeme yapıldı",
-  "21.12 12:01:35  15 yeni haber",
-  "21.12 11:46:08  8 yeni haber"
+  "21.12 12:01:35  15 yeni haber"
  ],
  "otomatik": false
 }
