@@ -1,29 +1,5 @@
 {
  "haberler": {
-  "54ca81b34d21": {
-   "id": "54ca81b34d21",
-   "kaynak": "AA",
-   "baslik": "İsrail'de psikolojik tedavi görenlerin sayısı Gazze saldırılarını da kapsayan dönemde yüzde 85,5 arttı",
-   "ozet": "Depresyon ve kaygı bozukluğu tedavisi için reçete yazılan çocuk ve ergenlerin sayısı 2025'te yüzde 68 artışla 23 bin 995'e ulaştı.",
-   "link": "https://www.aa.com.tr/tr/dunya/israilde-psikolojik-tedavi-gorenlerin-sayisi-gazze-saldirilarini-da-kapsayan-donemde-yuzde-85-5-artti/4165274",
-   "zaman": "2026-12-20T18:26:20+03:00",
-   "kelimeler": [
-    "85",
-    "artti",
-    "donem",
-    "gazze",
-    "goren",
-    "israi",
-    "kapsa",
-    "psiko",
-    "saldi",
-    "sayis",
-    "tedav",
-    "yuzde"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "788e334f80f1": {
    "id": "788e334f80f1",
    "kaynak": "AA",
@@ -34838,7 +34814,10 @@
     "yukse"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "d0b42ee837ec": {
    "id": "d0b42ee837ec",
@@ -35224,9 +35203,134 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "9bc2eedcdd52": {
+   "id": "9bc2eedcdd52",
+   "kaynak": "AA",
+   "baslik": "Galatasaray, RAMS Park'ın zeminini yeniliyor",
+   "ozet": "Galatasaray Kulübü, Ali Sami Yen Spor Kompleksi RAMS Park'ın zeminini yenileme çalışmalarını sürdürüyor.",
+   "link": "https://www.aa.com.tr/tr/spor/galatasaray-rams-parkin-zeminini-yeniliyor/4168825",
+   "zaman": "2026-12-23T17:08:46+03:00",
+   "kelimeler": [
+    "galat",
+    "in",
+    "park",
+    "rams",
+    "yenil",
+    "zemin"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "6aab269e219e": {
+   "id": "6aab269e219e",
+   "kaynak": "AA",
+   "baslik": "UNICEF: Gazze'de bu kış 5 bebek hipotermi, 7 çocuk kötü hava ve yaşam koşulları nedeniyle hayatını kaybetti",
+   "ozet": "Birleşmiş Milletler Çocuklara Yardım Fonu (UNICEF), İsrail'in saldırılarını sürdürdüğü Gazze'de bu kış şu ana kadar 5 bebeğin hipotermi, 7 çocuğun ise olumsuz hava koşulları ve güvenli olmayan yaşam şartları nedeniyle hayatını kaybettiğini bildirdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/unicef-gazzede-bu-kis-5-bebek-hipotermi-7-cocuk-kotu-hava-ve-yasam-kosullari-nedeniyle-hayatini-kaybetti/4168912",
+   "zaman": "2026-12-23T18:14:09+03:00",
+   "kelimeler": [
+    "bebek",
+    "cocuk",
+    "gazze",
+    "hava",
+    "hayat",
+    "hipot",
+    "kaybe",
+    "kis",
+    "kosul",
+    "kotu",
+    "neden",
+    "unice",
+    "yasam"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "3b611e510a32": {
+   "id": "3b611e510a32",
+   "kaynak": "BBC Türkçe",
+   "baslik": "Asgari ücret: Alım gücü, enflasyon ve gelir dağılımı açısından ne anlama geliyor?",
+   "ozet": "2027 yılı için asgari ücret %30 artışla 36 bin 521 TL olarak belirlendi. Peki bu artış çalışanların enflasyon karşısındaki alım gücü kaybını telafi edebilecek mi?",
+   "link": "https://www.bbc.com/turkce/articles/cqjdd57edp49o",
+   "zaman": "2026-12-23T18:14:33+03:00",
+   "kelimeler": [
+    "acisi",
+    "alim",
+    "anlam",
+    "asgar",
+    "dagil",
+    "enfla",
+    "gelir",
+    "geliy",
+    "gucu",
+    "ucret"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
+  },
+  "b8763b6b6b29": {
+   "id": "b8763b6b6b29",
+   "kaynak": "TRT Haber",
+   "baslik": "Din İşleri Yüksek Kuruluna 7 uzman yardımcısı alınacak",
+   "ozet": "Diyanet İşleri Başkanlığı Din İşleri Yüksek Kuruluna 7 uzman yardımcısı alınacak.",
+   "link": "https://www.trthaber.com/haber/gundem/din-isleri-yuksek-kuruluna-7-uzman-yardimcisi-alinacak-967665.html",
+   "zaman": "2026-12-23T18:15:00+03:00",
+   "kelimeler": [
+    "alina",
+    "din",
+    "isler",
+    "kurul",
+    "uzman",
+    "yardi",
+    "yukse"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "6cc4042ecc17"
+  },
+  "37a44290a3ef": {
+   "id": "37a44290a3ef",
+   "kaynak": "AA",
+   "baslik": "Borsa günü yükselişle tamamladı",
+   "ozet": "Borsa İstanbul'da BIST 100 endeksi, günü yüzde 0,18 değer kazanarak 10.949,43 puandan tamamladı.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-yukselisle-tamamladi/4168926",
+   "zaman": "2026-12-23T18:22:40+03:00",
+   "kelimeler": [
+    "borsa",
+    "gunu",
+    "tamam",
+    "yukse"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
+  },
+  "c7db26f76d5a": {
+   "id": "c7db26f76d5a",
+   "kaynak": "AA",
+   "baslik": "Guterres: İşgal altındaki Filistin toprakları büyük acılara sahne olmaya devam ediyor",
+   "ozet": "BM Genel Sekreteri Guterres, Filistin topraklarında \"büyük acıların\" sürdüğünü; Gazze'de dondurucu soğukların, Batı Şeria ve Doğu Kudüs'te ise yasa dışı yerleşimler ile İsrailli yerleşimci şiddetinin halkı zorladığını söyledi.",
+   "link": "https://www.aa.com.tr/tr/dunya/guterres-isgal-altindaki-filistin-topraklari-buyuk-acilara-sahne-olmaya-devam-ediyor/4168934",
+   "zaman": "2026-12-23T18:30:34+03:00",
+   "kelimeler": [
+    "acila",
+    "altin",
+    "buyuk",
+    "devam",
+    "ediyo",
+    "filis",
+    "guter",
+    "isgal",
+    "olmay",
+    "sahne",
+    "topra"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "23.12 18:35:32  5 yeni haber",
   "23.12 18:16:18  3 yeni haber",
   "23.12 18:01:39  3 yeni haber",
   "23.12 17:46:21  4 yeni haber",
@@ -35425,8 +35529,7 @@
   "21.12 17:46:04  4 yeni haber",
   "21.12 17:31:22  2 yeni haber",
   "21.12 17:18:47  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): Hürriyet · 5.4’lük deprem sonrası uzmandan kritik mesaj: ‘Daha büyüğü olabilir!’ ",
-  "21.12 17:16:40  7 yeni haber",
-  "21.12 17:01:28  3 yeni haber"
+  "21.12 17:16:40  7 yeni haber"
  ],
  "otomatik": false
 }
