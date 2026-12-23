@@ -1,26 +1,5 @@
 {
  "haberler": {
-  "a481def2e2e4": {
-   "id": "a481def2e2e4",
-   "kaynak": "Hürriyet",
-   "baslik": "Milyonlarca emekliyi ilgilendiriyor... Bakan Işıkhan’dan refah payı açıklaması",
-   "ozet": "Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, emekli aylıklarına refah payı verilmesine ilişkin düzenlemeyle ilgili, \"Çalışmalar devam ediyor (Cumhurbaşkanı Yardımcısı) Cevdet Bey'in koordinasyonunda. Netleştiğinde sizlerle paylaşacağız.\" dedi.",
-   "link": "https://www.hurriyet.com.tr/gundem/milyonlarca-emekliyi-ilgilendiriyor-bakan-isikhandan-refah-payi-aciklamasi-43421222",
-   "zaman": "2026-12-21T01:42:00+03:00",
-   "kelimeler": [
-    "acikl",
-    "bakan",
-    "dan",
-    "emekl",
-    "ilgil",
-    "isikh",
-    "milyo",
-    "payi",
-    "refah"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "ff8ae2e57999": {
    "id": "ff8ae2e57999",
    "kaynak": "AA",
@@ -35520,7 +35499,8 @@
    "oncelikli": false,
    "diger_kaynaklar": [
     "TRT Haber",
-    "BBC Türkçe"
+    "BBC Türkçe",
+    "XHABER"
    ]
   },
   "ca9a68fc0349": {
@@ -35624,9 +35604,50 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "f0fde881e474": {
+   "id": "f0fde881e474",
+   "kaynak": "XHABER",
+   "baslik": "Rusya ile Ukrayna arasında Noel dolayısıyla ateşkes başladı.",
+   "ozet": "",
+   "link": "https://t.me/sahinozkan000/31417",
+   "zaman": "2026-12-24T01:35:58+03:00",
+   "tg_kanal": "sahinozkan000",
+   "tg_metin": "Rusya ile Ukrayna arasında Noel dolayısıyla ateşkes başladı.",
+   "tg_foto_url": "https://cdn4.telesco.pe/file/tWqv90qIKizZpYdhsP7S2aBp4sP_5WRaANlnG-CMbGBlatOwM7KbWncSoxz6bh1oVbMTZe4VvEBamB0ZHqTaAu-07SgkGlQCglr6Xaq5KTIXTVnif8H_K_eIdPgsjoV4jxf4aEcaDrghfYcEmLpNtL3N3y2tzWE0AwXR6X8OvcnryPum1velYAFUKhlrdgzf-1UA9h2Vnx3gtL731ynbt4SmhXlMG7_9Hcz-yRGMAbyBUJDYeARUxsbzLA15i-pwsD8KkS0Su1qPv1rx4OQfkTyKUhZOpmuBWB3cz1rwT3CAs_INvdbiGGf8Bb6cIwPo8Pswb4tbBpTMf_8IJFoCnQ.jpg",
+   "tg_video_url": "",
+   "kelimeler": [
+    "arasi",
+    "atesk",
+    "basla",
+    "dolay",
+    "noel",
+    "rusya",
+    "ukray"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "c82d934addf9"
+  },
+  "beb1089a7a75": {
+   "id": "beb1089a7a75",
+   "kaynak": "Hürriyet",
+   "baslik": "Cumhurbaşkanlığı atamaları Resmi Gazete'de",
+   "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan'ın imzasıyla Resmi Gazete'de yayımlanan kararla, Hazine ve Maliye Bakanlığı'nda 5 üst düzey atama gerçekleştirildi.",
+   "link": "https://www.hurriyet.com.tr/gundem/cumhurbaskanligi-atamalari-resmi-gazetede-43424838",
+   "zaman": "2026-12-24T01:37:11+03:00",
+   "kelimeler": [
+    "atama",
+    "cumhu",
+    "gazet",
+    "resmi"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
   }
  },
  "kayit": [
+  "24.12 01:46:05  1 yeni haber",
   "24.12 01:31:26  2 yeni haber",
   "24.12 01:17:03  Paylaşıldı (otomatik, tek kart + Story + Facebook): XHABER · Turabi, Beast Games'ten çekildi.",
   "24.12 00:46:13  1 yeni haber",
@@ -35825,8 +35846,7 @@
   "21.12 23:31:26  1 yeni haber",
   "21.12 23:16:05  3 yeni haber",
   "21.12 23:01:31  3 yeni haber",
-  "21.12 22:46:01  2 yeni haber",
-  "21.12 22:31:21  5 yeni haber"
+  "21.12 22:46:01  2 yeni haber"
  ],
  "otomatik": false
 }
