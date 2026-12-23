@@ -1,76 +1,5 @@
 {
  "haberler": {
-  "9a580cd89a1d": {
-   "id": "9a580cd89a1d",
-   "kaynak": "Hürriyet",
-   "baslik": "Ateş hattından geçip 1200 metreden vuruyorlar: Bolu komandolarının nefes kesen hazırlığı",
-   "ozet": "Mermilerin altından sürünerek geçen ve hedeflerini tek atışta vuran Bolu 2'nci Komando Tugayı, gece gündüz yürüttüğü zorlu eğitim programıyla her an göreve hazır olduğunu bir kez daha kanıtladı.",
-   "link": "https://www.hurriyet.com.tr/gundem/ates-hattindan-gecip-1200-metreden-vuruyorlar-bolu-komandolarinin-nefes-kesen-hazirligi-43420481",
-   "zaman": "2026-12-20T09:37:00+03:00",
-   "kelimeler": [
-    "1200",
-    "ates",
-    "bolu",
-    "gecip",
-    "hatti",
-    "hazir",
-    "kesen",
-    "koman",
-    "metre",
-    "nefes",
-    "vuruy"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "264fbaaf9050": {
-   "id": "264fbaaf9050",
-   "kaynak": "TRT Haber",
-   "baslik": "Kanada'da siber saldırıdan yaklaşık 350 bin kişinin etkilendiği tahmin ediliyor",
-   "ozet": "Kanada'nın Alberta eyaletinin hükümet sistemlerine yönelik siber saldırıdan yaklaşık 350 bin kişinin etkilenmiş olabileceği belirtildi.",
-   "link": "https://www.trthaber.com/haber/dunya/kanadada-siber-saldiridan-yaklasik-350-bin-kisinin-etkilendigi-tahmin-ediliyor-967209.html",
-   "zaman": "2026-12-20T09:45:00+03:00",
-   "kelimeler": [
-    "350",
-    "bin",
-    "edili",
-    "etkil",
-    "kanad",
-    "kisin",
-    "saldi",
-    "siber",
-    "tahmi",
-    "yakla"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "AA"
-   ]
-  },
-  "7f51dfafd9f2": {
-   "id": "7f51dfafd9f2",
-   "kaynak": "NTV",
-   "baslik": "Ahmet Davutoğlu'nun danışmanı Ufuk Karcı yaşamını yitirdi",
-   "ozet": "İstanbul Gaziosmanpaşa'da geçirdiği trafik kazasında ağır yaralanan Ahmet Davutoğlu'nun basın danışmanı Ufuk Karcı hayatını kaybetti.",
-   "link": "https://www.ntv.com.tr/turkiye/ahmet-davutoglunun-danismani-ufuk-karci-yasamini-yitirdi-1756381",
-   "zaman": "2026-12-20T09:45:47+03:00",
-   "kelimeler": [
-    "ahmet",
-    "danis",
-    "davut",
-    "karci",
-    "nun",
-    "ufuk",
-    "yasam",
-    "yitir"
-   ],
-   "durum": "yeni",
-   "oncelikli": true,
-   "diger_kaynaklar": [
-    "Hürriyet"
-   ]
-  },
   "4dcbc179a992": {
    "id": "4dcbc179a992",
    "kaynak": "AA",
@@ -16834,7 +16763,8 @@
     "yolla"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "b38d18b2dc86": {
    "id": "b38d18b2dc86",
@@ -28550,7 +28480,10 @@
     "yili"
    ],
    "durum": "yeni",
-   "oncelikli": true
+   "oncelikli": true,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "2e2342bd5f29": {
    "id": "2e2342bd5f29",
@@ -30344,7 +30277,8 @@
    "durum": "yeni",
    "oncelikli": false,
    "diger_kaynaklar": [
-    "NTV"
+    "NTV",
+    "Hürriyet"
    ]
   },
   "3e6a6f9d918c": {
@@ -31103,7 +31037,10 @@
     "suruc"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "NTV"
+   ]
   },
   "507861f8e87a": {
    "id": "507861f8e87a",
@@ -32055,9 +31992,184 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "6cc2723f8ec0"
+  },
+  "da83fae44681": {
+   "id": "da83fae44681",
+   "kaynak": "AA",
+   "baslik": "Lübnan'da Hizbullah destekçileri gösterilerin 23. gününde ülkenin farklı bölgelerinde yolları trafiğe kapattı",
+   "ozet": "Lübnan'da Hizbullah destekçileri, hükümet karşıtı gösterilerin 23. gününde başta başkent Beyrut olmak üzere ülkenin farklı bölgelerinde çok sayıda yolu trafiğe kapattı.",
+   "link": "https://www.aa.com.tr/tr/dunya/lubnanda-hizbullah-destekcileri-gosterilerin-23-gununde-ulkenin-farkli-bolgelerinde-yollari-trafige-kapatti/4167968",
+   "zaman": "2026-12-23T08:20:39+03:00",
+   "kelimeler": [
+    "23",
+    "bolge",
+    "deste",
+    "farkl",
+    "goste",
+    "gunun",
+    "hizbu",
+    "kapat",
+    "lubna",
+    "trafi",
+    "ulken",
+    "yolla"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "64b471e3c251"
+  },
+  "dbb210ad8706": {
+   "id": "dbb210ad8706",
+   "kaynak": "Hürriyet",
+   "baslik": "İmamoğlu'nun 'Siyasal Casusluk' davasında yeni duruşma... 4 sanık hakim karşısında",
+   "ozet": "Ekrem İmamoğlu'nun da aralarında bulunduğu 4 sanığın 'Siyasal casusluk' suçlamasıyla yargılandığı davaya bugün devam edilecek.",
+   "link": "https://www.hurriyet.com.tr/gundem/imamoglunun-siyasal-casusluk-davasinda-yeni-durusma-4-sanik-hakim-karsisinda-43423732",
+   "zaman": "2026-12-23T09:31:00+03:00",
+   "kelimeler": [
+    "casus",
+    "davas",
+    "durus",
+    "hakim",
+    "imamo",
+    "karsi",
+    "nun",
+    "sanik",
+    "siyas",
+    "yeni"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "6cc2723f8ec0"
+  },
+  "2623dbf697a2": {
+   "id": "2623dbf697a2",
+   "kaynak": "AA",
+   "baslik": "Hakkari merkezli 10 ildeki \"ihalelerde usulsüzlük\" operasyonunda yakalanan 28 şüpheli tutuklandı",
+   "ozet": "Hakkari merkezli 10 ilde, \"kamu ihalelerinde usulsüzlük yapılarak kamunun zarara uğratıldığı\" iddiasıyla gözaltına alınan 48 zanlıdan 28'i tutuklandı.",
+   "link": "https://www.aa.com.tr/tr/gundem/hakkari-merkezli-10-ildeki-ihalelerde-usulsuzluk-operasyonunda-yakalanan-28-supheli-tutuklandi/4168000",
+   "zaman": "2026-12-23T09:32:44+03:00",
+   "kelimeler": [
+    "10",
+    "28",
+    "hakka",
+    "ihale",
+    "ildek",
+    "merke",
+    "opera",
+    "suphe",
+    "tutuk",
+    "usuls",
+    "yakal"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
+  },
+  "42ce02dd9364": {
+   "id": "42ce02dd9364",
+   "kaynak": "NTV",
+   "baslik": "Alkollü scooter sürücüsü alkolmetreyi üflelememek için direndi: “Astımım var, nefesim bitti”",
+   "ozet": "Eskişehir'de ters yönden giderek cipe çarpan alkollü scooter sürücüsüne 57 bin 500 lira idari para cezası uygulandı.",
+   "link": "https://www.ntv.com.tr/turkiye/video-alkollu-scooter-surucusu-alkolmetreyi-uflelememek-icin-direndi-astimim-var-nefesim-bitti-1756851",
+   "zaman": "2026-12-23T09:32:58+03:00",
+   "kelimeler": [
+    "alkol",
+    "astim",
+    "bitti",
+    "diren",
+    "nefes",
+    "scoot",
+    "suruc",
+    "uflel"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "9f8fe0a45354"
+  },
+  "cb36b7f02dbe": {
+   "id": "cb36b7f02dbe",
+   "kaynak": "AA",
+   "baslik": "Tütün mamulleri ve alkollü içki satış belgelerinin 2027 yılı bedelleri belirlendi",
+   "ozet": "Tütün mamulleri ve alkollü içkiler için toptan satış belge bedeli 2027'de 105 bin 413 lira olacak.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/tutun-mamulleri-ve-alkollu-icki-satis-belgelerinin-2027-yili-bedelleri-belirlendi/4168001",
+   "zaman": "2026-12-23T09:34:23+03:00",
+   "kelimeler": [
+    "2027",
+    "alkol",
+    "bedel",
+    "belge",
+    "belir",
+    "icki",
+    "mamul",
+    "satis",
+    "tutun",
+    "yili"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "c1fe1db5183a": {
+   "id": "c1fe1db5183a",
+   "kaynak": "TRT Haber",
+   "baslik": "2027 Yılı Tanıklık Ücret Tarifesi ne kadar oldu?",
+   "ozet": "Ceza muhakemesi sırasındaki tanıklıklar için ilgililere günlük 170 ila 260 liraya kadar ücret ödenmesine ilişkin 2027 Yılı Tanıklık Ücret Tarifesi, Resmi Gazete'de yayımlandı.",
+   "link": "https://www.trthaber.com/haber/gundem/2027-yili-taniklik-ucret-tarifesi-ne-kadar-oldu-967584.html",
+   "zaman": "2026-12-23T09:36:00+03:00",
+   "kelimeler": [
+    "2027",
+    "tanik",
+    "tarif",
+    "ucret",
+    "yili"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "19d95844b4a9"
+  },
+  "b56ed2580eed": {
+   "id": "b56ed2580eed",
+   "kaynak": "AA",
+   "baslik": "İsrail Başbakanı Eisenkot, Suriye konusunda diyalog kurmayı kabul ettiklerini açıkladı",
+   "ozet": "İsrail Başbakanı Gadi Eisenkot, ABD Başkanı Donald Trump ile görüşmesinde, İsrail'in Suriye konusunda diyalog kurmayı kabul ettiğini açıkladı.",
+   "link": "https://www.aa.com.tr/tr/dunya/israil-basbakani-eisenkot-suriye-konusunda-diyalog-kurmayi-kabul-ettiklerini-acikladi/4168004",
+   "zaman": "2026-12-23T09:39:11+03:00",
+   "kelimeler": [
+    "basba",
+    "diyal",
+    "eisen",
+    "ettik",
+    "israi",
+    "kabul",
+    "konus",
+    "kurma",
+    "suriy"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "b2b3c7ba98ff": {
+   "id": "b2b3c7ba98ff",
+   "kaynak": "AA",
+   "baslik": "Ceza muhakemesindeki tanıklara 170 ila 260 lira ücret ödenecek",
+   "ozet": "Ceza muhakemesi sırasındaki tanıklıklar için ilgililere günlük 170 ila 260 liraya kadar ücret ödenmesine ilişkin 2027 Yılı Tanıklık Ücret Tarifesi, Resmi Gazete'de yayımlandı.",
+   "link": "https://www.aa.com.tr/tr/gundem/ceza-muhakemesindeki-taniklara-170-ila-260-lira-ucret-odenecek/4168009",
+   "zaman": "2026-12-23T09:43:27+03:00",
+   "kelimeler": [
+    "170",
+    "260",
+    "ceza",
+    "ila",
+    "lira",
+    "muhak",
+    "odene",
+    "tanik",
+    "ucret"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
   }
  },
  "kayit": [
+  "23.12 09:46:22  4 yeni haber",
   "23.12 09:33:26  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): TRT Haber · Cumhurbaşkanı Erdoğan'dan taziye mesajı",
   "23.12 09:31:28  4 yeni haber",
   "23.12 09:16:17  4 yeni haber",
@@ -32256,8 +32368,7 @@
   "21.12 09:31:17  1 yeni haber",
   "21.12 09:16:18  2 yeni haber",
   "21.12 09:01:34  3 yeni haber",
-  "21.12 08:46:21  4 yeni haber",
-  "21.12 08:31:17  1 yeni haber"
+  "21.12 08:46:21  4 yeni haber"
  ],
  "otomatik": false
 }
