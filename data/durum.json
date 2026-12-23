@@ -31849,7 +31849,10 @@
     "taziy"
    ],
    "durum": "yeni",
-   "oncelikli": true
+   "oncelikli": true,
+   "diger_kaynaklar": [
+    "AA"
+   ]
   },
   "76b415bea48b": {
    "id": "76b415bea48b",
@@ -31873,9 +31876,81 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "dd186cba9772": {
+   "id": "dd186cba9772",
+   "kaynak": "Hürriyet",
+   "baslik": "'Teknik servis bile çözüm bulamadı': WhatsApp’ta yeni tuzak! İşte fark etmenizi sağlayacak 8 işaret…",
+   "ozet": "Son aylarda pek çok kişinin karşı karşıya kaldığı WhatsApp dolandırıcılığından korunmak için neler yapmalıyız?",
+   "link": "https://www.hurriyet.com.tr/gundem/teknik-servis-bile-cozum-bulamadi-whatsappta-yeni-tuzak-iste-fark-etmenizi-saglayacak-8-isaret-43419847",
+   "zaman": "2026-12-23T08:17:00+03:00",
+   "kelimeler": [
+    "bile",
+    "bulam",
+    "cozum",
+    "etmen",
+    "fark",
+    "isare",
+    "iste",
+    "sagla",
+    "servi",
+    "ta",
+    "tekni",
+    "tuzak",
+    "whats",
+    "yeni"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "9e56acdf658b": {
+   "id": "9e56acdf658b",
+   "kaynak": "TRT Haber",
+   "baslik": "İletişim Başkanı Duran: Yapay zeka destekli sahte içerikler milyonlarca kişiyi etkileyebiliyor",
+   "ozet": "İletişim Başkanı Burhanettin Duran, \"Bugün tek bir kişi, birkaç saniyede binlerce sahte görüntü, sahte ses, sahte belge üretebilecek duruma geldi. Yapay zeka ürünü tek bir sahte video resmi teyit mekanizması devreye girmeden milyonlarca zihinde kaygı dalgası üretebiliyor\" dedi.",
+   "link": "https://www.trthaber.com/haber/gundem/iletisim-baskani-duran-yapay-zeka-destekli-sahte-icerikler-milyonlarca-kisiyi-etkileyebiliyor-967580.html",
+   "zaman": "2026-12-23T08:21:00+03:00",
+   "kelimeler": [
+    "baska",
+    "deste",
+    "duran",
+    "etkil",
+    "iceri",
+    "ileti",
+    "kisiy",
+    "milyo",
+    "sahte",
+    "yapay",
+    "zeka"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "c043d659c061": {
+   "id": "c043d659c061",
+   "kaynak": "AA",
+   "baslik": "Cumhurbaşkanı Erdoğan'dan vefat eden Reşat Sözen için başsağlığı mesajı",
+   "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, AK Parti'nin Yalova teşkilatı kurucularından Reşat Sözen için başsağlığı mesajı yayımladı.",
+   "link": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogandan-vefat-eden-resat-sozen-icin-bassagligi-mesaji/4167969",
+   "zaman": "2026-12-23T08:23:04+03:00",
+   "kelimeler": [
+    "bassa",
+    "cumhu",
+    "dan",
+    "eden",
+    "erdog",
+    "mesaj",
+    "resat",
+    "sozen",
+    "vefat"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "521c515d11ad"
   }
  },
  "kayit": [
+  "23.12 08:31:21  2 yeni haber",
   "23.12 08:17:59  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): Hürriyet · Ege Denizi'nde 4 büyüklüğünde deprem",
   "23.12 08:16:25  3 yeni haber",
   "23.12 08:01:38  5 yeni haber",
@@ -32074,8 +32149,7 @@
   "21.12 08:18:03  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): TRT Haber · Beştepe'de yılın son kabine toplantısı",
   "21.12 08:16:06  3 yeni haber",
   "21.12 08:01:41  3 yeni haber",
-  "21.12 07:46:12  1 yeni haber",
-  "21.12 07:16:04  8 yeni haber"
+  "21.12 07:46:12  1 yeni haber"
  ],
  "otomatik": false
 }
