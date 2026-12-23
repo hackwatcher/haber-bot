@@ -1,26 +1,5 @@
 {
  "haberler": {
-  "e56171886189": {
-   "id": "e56171886189",
-   "kaynak": "NTV",
-   "baslik": "Van'da 5,7'lik deprem sonrası 234 artçı sarsıntı kaydedildi",
-   "ozet": "Van'da 5,7 büyüklüğündeki depremin ardından 234 artçı sarsıntı daha meydana geldi. Van, Iğdır ve Ağrı’dan toplam 310 ihbar alındığını ve ekipler tarafından müdahale edildiğini bildirdi.",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-vanda-57lik-deprem-sonrasi-234-artci-sarsinti-kaydedildi-1756401",
-   "zaman": "2026-12-20T17:40:00+03:00",
-   "kelimeler": [
-    "234",
-    "artci",
-    "depre",
-    "kayde",
-    "lik",
-    "sarsi",
-    "sonra",
-    "van"
-   ],
-   "durum": "tekrar",
-   "oncelikli": true,
-   "tekrar_of": "3744acf5c145"
-  },
   "987a4ba03e61": {
    "id": "987a4ba03e61",
    "kaynak": "Hürriyet",
@@ -1209,25 +1188,6 @@
    ],
    "durum": "yeni",
    "oncelikli": false
-  },
-  "89b71baa13c6": {
-   "id": "89b71baa13c6",
-   "kaynak": "TRT Haber",
-   "baslik": "Tırdan kopan tekerlek karşı yöndeki otomobile çarptı",
-   "ozet": "Eskişehir çevreyolu Şeker Mahallesi mevkiinde tırdan kopan tekerleğin karşı yöndeki otomobile çarpması sonucu meydana gelen kaza, başka bir aracın araç içi kamerasına yansıdı.",
-   "link": "https://www.trthaber.com/haber/turkiye/tirdan-kopan-tekerlek-karsi-yondeki-otomobile-carpti-967249.html",
-   "zaman": "2026-12-20T17:42:00+03:00",
-   "kelimeler": [
-    "carpt",
-    "karsi",
-    "kopan",
-    "otomo",
-    "teker",
-    "tirda",
-    "yonde"
-   ],
-   "durum": "yeni",
-   "oncelikli": true
   },
   "60c7df996e63": {
    "id": "60c7df996e63",
@@ -34606,7 +34566,10 @@
     "yasin"
    ],
    "durum": "yeni",
-   "oncelikli": true
+   "oncelikli": true,
+   "diger_kaynaklar": [
+    "NTV"
+   ]
   },
   "8fe15147bfa3": {
    "id": "8fe15147bfa3",
@@ -34992,10 +34955,170 @@
     "tasiy"
    ],
    "durum": "yeni",
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
+  },
+  "b478843bd7e8": {
+   "id": "b478843bd7e8",
+   "kaynak": "AA",
+   "baslik": "Belaruslu şarkıcı Max Korzh 3 Temmuz 2027'de İstanbul'da konser verecek",
+   "ozet": "Doğu Avrupa müzik sahnesinin tanınan isimlerinden Belaruslu şarkıcı Max Korzh, 3 Temmuz 2027'de İstanbul'da konser verecek.",
+   "link": "https://www.aa.com.tr/tr/kultur/belaruslu-sarkici-max-korzh-3-temmuz-2027de-istanbulda-konser-verecek/4167751",
+   "zaman": "2026-12-22T21:36:01+03:00",
+   "kelimeler": [
+    "2027",
+    "belar",
+    "istan",
+    "konse",
+    "korzh",
+    "max",
+    "sarki",
+    "temmu",
+    "verec"
+   ],
+   "durum": "yeni",
    "oncelikli": false
+  },
+  "65b1014a8e38": {
+   "id": "65b1014a8e38",
+   "kaynak": "AA",
+   "baslik": "İran ordusu: Hürmüz Boğazı'nda doğal gaz taşıyan gemi mayına çarparak alev aldı",
+   "ozet": "İran Ordusu Deniz Kuvvetleri, Hürmüz Boğazı'nın doğu ucunda, Umman Denizi girişinde doğal gaz taşıyan bir geminin deniz mayınına çarparak alev aldığını duyurdu.",
+   "link": "https://www.aa.com.tr/tr/dunya/iran-ordusu-hurmuz-bogazinda-dogal-gaz-tasiyan-gemi-mayina-carparak-alev-aldi/4168841",
+   "zaman": "2026-12-23T17:19:15+03:00",
+   "kelimeler": [
+    "aldi",
+    "alev",
+    "bogaz",
+    "carpa",
+    "dogal",
+    "gaz",
+    "gemi",
+    "hurmu",
+    "iran",
+    "mayin",
+    "nda",
+    "ordus",
+    "tasiy"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "1e40b546659e"
+  },
+  "f4eb3785228a": {
+   "id": "f4eb3785228a",
+   "kaynak": "Hürriyet",
+   "baslik": "Hatay'da orman yangını! Rüzgarın etkisiyle büyüdü",
+   "ozet": "Hatay'ın Samandağ ilçesinde yerleşim yerlerine yakın ormanda yangın çıktı. Orman yangını rüzgarın da etkisiyle kısa sürede çevreye yayıldı. Ekipler, yangının söndürülmesi için çalışma başlattı.",
+   "link": "https://www.hurriyet.com.tr/gundem/hatayda-orman-yangini-ruzgarin-etkisiyle-buyudu-43424551",
+   "zaman": "2026-12-23T17:27:39+03:00",
+   "kelimeler": [
+    "buyud",
+    "etkis",
+    "hatay",
+    "orman",
+    "ruzga",
+    "yangi"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "2e3ba4a683d6": {
+   "id": "2e3ba4a683d6",
+   "kaynak": "TRT Haber",
+   "baslik": "İran ordusu: Hürmüz Boğazı'nda doğal gaz taşıyan gemide mayına çarpma sonucu patlama meydana geldi",
+   "ozet": "İran Ordusu Deniz Kuvvetleri, Hürmüz Boğazı'nın doğu ucunda, Umman Denizi girişinde doğal gaz taşıyan bir geminin deniz mayınına çarparak alev aldığını duyurdu.",
+   "link": "https://www.trthaber.com/haber/dunya/iran-ordusu-hurmuz-bogazinda-dogal-gaz-tasiyan-gemide-mayina-carpma-sonucu-patlama-meydana-geldi-967661.html",
+   "zaman": "2026-12-23T17:32:00+03:00",
+   "kelimeler": [
+    "bogaz",
+    "carpm",
+    "dogal",
+    "gaz",
+    "geldi",
+    "gemid",
+    "hurmu",
+    "iran",
+    "mayin",
+    "meyda",
+    "nda",
+    "ordus",
+    "patla",
+    "sonuc",
+    "tasiy"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "813ebb84431c"
+  },
+  "2451bc45ca40": {
+   "id": "2451bc45ca40",
+   "kaynak": "TRT Haber",
+   "baslik": "İtalya'da Influenza ve Kovid vakalarında hızlı artış yaşanıyor",
+   "ozet": "İtalyan basınında çıkan haberlere göre, yaklaşan Noel ve yılbaşı tatili öncesinde solunum yolu enfeksiyonları yeniden artış gösteriyor.",
+   "link": "https://www.trthaber.com/haber/dunya/italyada-influenza-ve-kovid-vakalarinda-hizli-artis-yasaniyor-967660.html",
+   "zaman": "2026-12-23T17:32:00+03:00",
+   "kelimeler": [
+    "artis",
+    "hizli",
+    "influ",
+    "italy",
+    "kovid",
+    "vakal",
+    "yasan"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "badafb4064bc": {
+   "id": "badafb4064bc",
+   "kaynak": "TRT Haber",
+   "baslik": "Polonya'da COVID19 vakaları artarken tatil sonrası zirve uyarısı yapıldı",
+   "ozet": "Polonya'da COVID19 vakalarındaki artış sürerken, uzmanlar, ülkede vakaların Noel tatilinin ardından zirveye ulaşabileceği uyarısında bulundu.",
+   "link": "https://www.trthaber.com/haber/dunya/polonyada-covid-19-vakalari-artarken-tatil-sonrasi-zirve-uyarisi-yapildi-967662.html",
+   "zaman": "2026-12-23T17:35:00+03:00",
+   "kelimeler": [
+    "artar",
+    "covid",
+    "polon",
+    "sonra",
+    "tatil",
+    "uyari",
+    "vakal",
+    "yapil",
+    "zirve"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "5f661afa87b8": {
+   "id": "5f661afa87b8",
+   "kaynak": "NTV",
+   "baslik": "Sümeyye'nin son sözleri yürek yaktı. \"Baba bugün beni okula gönderme\"",
+   "ozet": "Van'da av tüfeğinden çıkan saçmaların servise isabet etmesi sonucu hayatını kaybeden 8 yaşındaki Sümeyye'nin babasına olay günü \"Baba deprem oluyor, beni bugün okula gönderme\" dediği ortaya çıktı.",
+   "link": "https://www.ntv.com.tr/turkiye/sumeyyenin-son-sozleri-yurek-yakti-baba-bugun-beni-okula-gonderme-1756926",
+   "zaman": "2026-12-23T17:40:08+03:00",
+   "kelimeler": [
+    "baba",
+    "beni",
+    "bugun",
+    "gonde",
+    "nin",
+    "okula",
+    "sozle",
+    "sumey",
+    "yakti",
+    "yurek"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "d144bada2876"
   }
  },
  "kayit": [
+  "23.12 17:46:21  4 yeni haber",
   "23.12 17:31:22  3 yeni haber",
   "23.12 17:16:47  5 yeni haber",
   "23.12 17:01:31  2 yeni haber",
@@ -35194,8 +35317,7 @@
   "21.12 17:16:40  7 yeni haber",
   "21.12 17:01:28  3 yeni haber",
   "21.12 16:46:06  10 yeni haber",
-  "21.12 16:31:23  5 yeni haber",
-  "21.12 16:16:37  1 yeni haber"
+  "21.12 16:31:23  5 yeni haber"
  ],
  "otomatik": false
 }
