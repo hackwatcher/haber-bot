@@ -21810,7 +21810,8 @@
     "mesaj"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "6c022ad16d9e": {
    "id": "6c022ad16d9e",
@@ -31099,9 +31100,73 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "17a1214c52c4"
+  },
+  "50d08a5c0654": {
+   "id": "50d08a5c0654",
+   "kaynak": "TRT Haber",
+   "baslik": "IMF'den Ukrayna'ya 1,6 milyar dolarlık finansman imkanı",
+   "ozet": "Uluslararası Para Fonu IMF, Ukrayna'ya yönelik kredi programının ikinci ve üçüncü gözden geçirmelerini tamamlayarak ülkeye yaklaşık 1,6 milyar dolarlık finansman sağlanmasının önünü açtı.",
+   "link": "https://www.trthaber.com/haber/ekonomi/imfden-ukraynaya-16-milyar-dolarlik-finansman-imkani-967555.html",
+   "zaman": "2026-12-23T04:55:00+03:00",
+   "kelimeler": [
+    "den",
+    "dolar",
+    "finan",
+    "imf",
+    "imkan",
+    "milya",
+    "ukray",
+    "ya"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "26091827df75": {
+   "id": "26091827df75",
+   "kaynak": "TRT Haber",
+   "baslik": "AB ülkelerinden Yemen'deki Husilerin Taiz kentini kuşatmasına kınama",
+   "ozet": "Avrupa Birliği AB ülkeleri, Yemen'de İran destekli Husilerin Taiz kentini kuşatmasını kınayarak, ülkedeki insani durumdan \"derin endişe duyulduğunu\" açıkladı.",
+   "link": "https://www.trthaber.com/haber/dunya/ab-ulkelerinden-yemendeki-husilerin-taiz-kentini-kusatmasina-kinama-967556.html",
+   "zaman": "2026-12-23T04:58:00+03:00",
+   "kelimeler": [
+    "ab",
+    "deki",
+    "husil",
+    "kenti",
+    "kinam",
+    "kusat",
+    "taiz",
+    "ulkel",
+    "yemen"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "4df34aec6d13": {
+   "id": "4df34aec6d13",
+   "kaynak": "TRT Haber",
+   "baslik": "İletişim Başkanı Duran'dan Sudan'da hayatını kaybedenler için taziye mesajı",
+   "ozet": "İletişim Başkanı Duran, Sudan'ın Kassala eyaletinde maden kazası sonucu hayatını kaybedenler için taziye mesajı yayımladı.",
+   "link": "https://www.trthaber.com/haber/gundem/iletisim-baskani-durandan-sudanda-hayatini-kaybedenler-icin-taziye-mesaji-967557.html",
+   "zaman": "2026-12-23T05:11:00+03:00",
+   "kelimeler": [
+    "baska",
+    "dan",
+    "duran",
+    "hayat",
+    "ileti",
+    "kaybe",
+    "mesaj",
+    "sudan",
+    "taziy"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "93fd6eb06b4d"
   }
  },
  "kayit": [
+  "23.12 05:16:10  2 yeni haber",
   "23.12 04:46:09  1 yeni haber",
   "23.12 04:31:39  1 yeni haber",
   "23.12 04:01:39  1 yeni haber",
@@ -31300,8 +31365,7 @@
   "21.12 02:46:00  1 yeni haber",
   "21.12 02:01:38  1 yeni haber",
   "21.12 01:33:07  Paylaşıldı (otomatik, 5 slaytlık karusel + Story + Facebook): XHABER · Ertem Şener:",
-  "21.12 01:31:37  2 yeni haber",
-  "21.12 01:16:09  1 yeni haber"
+  "21.12 01:31:37  2 yeni haber"
  ],
  "otomatik": false
 }
