@@ -31654,9 +31654,71 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "60d180688d80": {
+   "id": "60d180688d80",
+   "kaynak": "Hürriyet",
+   "baslik": "Ege Denizi'nde 4 büyüklüğünde deprem",
+   "ozet": "Ege Denizi'nde 4 büyüklüğünde deprem meydana geldi. İzmir'de de hissedildi.",
+   "link": "https://www.hurriyet.com.tr/gundem/ege-denizinde-4-buyuklugunde-deprem-43423650",
+   "zaman": "2026-12-23T07:28:57+03:00",
+   "kelimeler": [
+    "buyuk",
+    "deniz",
+    "depre",
+    "ege",
+    "nde"
+   ],
+   "durum": "yeni",
+   "oncelikli": true,
+   "diger_kaynaklar": [
+    "NTV"
+   ]
+  },
+  "9f520ba04672": {
+   "id": "9f520ba04672",
+   "kaynak": "NTV",
+   "baslik": "Ege Denizi'nde 4 büyüklüğünde deprem. İzmir'de de hissedildi",
+   "ozet": "Ege Denizi'nde Yunanistan'ın Midilli Adası'nda saat 06.49'da 4 büyüklüğünde deprem meydana geldi. Sarsıntı İzmir'de de hissedildi.",
+   "link": "https://www.ntv.com.tr/turkiye/ege-denizinde-4-buyuklugunde-deprem-izmirde-de-hissedildi-1756818",
+   "zaman": "2026-12-23T07:40:58+03:00",
+   "kelimeler": [
+    "buyuk",
+    "deniz",
+    "depre",
+    "ege",
+    "hisse",
+    "izmir",
+    "nde"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "60d180688d80"
+  },
+  "5cfa274e5360": {
+   "id": "5cfa274e5360",
+   "kaynak": "Sözcü",
+   "baslik": "Altında ibre dibi gördü! 16.30'da taşlar yerinden oynayabilir",
+   "ozet": "",
+   "link": "https://www.sozcu.com.tr/altinda-ibre-dibi-gordu-16-30-da-taslar-yerinden-oynayabilir-p392861",
+   "zaman": "2026-12-23T07:44:08+03:00",
+   "kelimeler": [
+    "16",
+    "30",
+    "altin",
+    "dibi",
+    "gordu",
+    "ibre",
+    "oynay",
+    "tasla",
+    "yerin"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "23.12 07:46:26  2 yeni haber",
   "23.12 07:31:23  3 yeni haber",
   "23.12 07:23:01  14 yeni haber",
   "23.12 07:03:57  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Story + Facebook_reels): XHABER · Ali Mahir Başarır :",
@@ -31855,8 +31917,7 @@
   "21.12 07:16:04  8 yeni haber",
   "21.12 07:03:59  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): TRT Haber · Asgari ücrette kritik hafta",
   "21.12 07:01:22  2 yeni haber",
-  "21.12 06:31:26  1 yeni haber",
-  "21.12 06:16:09  4 yeni haber"
+  "21.12 06:31:26  1 yeni haber"
  ],
  "otomatik": false
 }
