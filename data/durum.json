@@ -1,68 +1,5 @@
 {
  "haberler": {
-  "be13ab79b793": {
-   "id": "be13ab79b793",
-   "kaynak": "AA",
-   "baslik": "KKTC Cumhurbaşkanı Erhürman yeni sınır kapıları için çalışmalara başlayacaklarını duyurdu",
-   "ozet": "KKTC Cumhurbaşkanı Tufan Erhürman, GKRY ile vardıkları yeni sınır kapılarının açılması konusundaki mutabakatın gereğini yerine getirmek üzere çalışmalara başlayacaklarını bildirdi.",
-   "link": "https://www.aa.com.tr/tr/dunya/kktc-cumhurbaskani-erhurman-yeni-sinir-kapilari-icin-calismalara-baslayacaklarini-duyurdu/4165375",
-   "zaman": "2026-12-20T21:37:34+03:00",
-   "kelimeler": [
-    "basla",
-    "calis",
-    "cumhu",
-    "duyur",
-    "erhur",
-    "kapil",
-    "kktc",
-    "sinir",
-    "yeni"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "60c7df996e63": {
-   "id": "60c7df996e63",
-   "kaynak": "TRT Haber",
-   "baslik": "Bakan Memişoğlu: Bugüne kadar 2 bin 773 projeye 3 milyar 477 milyon lira ARGE desteği sağladık",
-   "ozet": "Sağlık Bakanı Kemal Memişoğlu, Türkiye Sağlık Enstitüleri Başkanlığı TÜSEB aracılığıyla 2 bin 773 projeye 3 milyar 477 milyon lira ArGe desteği sağladıklarını belirtti.",
-   "link": "https://www.trthaber.com/haber/gundem/bakan-memisoglu-bugune-kadar-2-bin-773-projeye-3-milyar-477-milyon-lira-ar-ge-destegi-sagladik-967255.html",
-   "zaman": "2026-12-20T21:39:00+03:00",
-   "kelimeler": [
-    "477",
-    "773",
-    "arge",
-    "bakan",
-    "bin",
-    "bugun",
-    "deste",
-    "lira",
-    "memis",
-    "milya",
-    "milyo",
-    "proje",
-    "sagla"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "65f83f24b671"
-  },
-  "7e09fb907e52": {
-   "id": "7e09fb907e52",
-   "kaynak": "TRT Haber",
-   "baslik": "MSB: Tetikte, hızlı ve keskin",
-   "ozet": "Milli Savunma Bakanlığı MSB, 15'inci Komando Tugay Komutanlığınca \"Tatbikat Anlayışıyla Eğitim\" gerçekleştirildiğini duyurdu.",
-   "link": "https://www.trthaber.com/haber/savunma/msb-tetikte-hizli-ve-keskin-967256.html",
-   "zaman": "2026-12-20T21:41:00+03:00",
-   "kelimeler": [
-    "hizli",
-    "keski",
-    "msb",
-    "tetik"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "854a2e2b5a52": {
    "id": "854a2e2b5a52",
    "kaynak": "NTV",
@@ -34678,7 +34615,10 @@
     "yaral"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "NTV"
+   ]
   },
   "f012feefeff5": {
    "id": "f012feefeff5",
@@ -35420,9 +35360,71 @@
    ],
    "durum": "engelli",
    "oncelikli": true
+  },
+  "27974c1199a4": {
+   "id": "27974c1199a4",
+   "kaynak": "AA",
+   "baslik": "AFAD: Van'daki depremlerin ardından 1601 personel müdahale ve iyileştirme çalışmaları yürütüyor",
+   "ozet": "Afet ve Acil Durum Yönetimi Başkanlığı (AFAD), Van'ın Muradiye ilçesinde meydana gelen depremlerin ardından 1601 personelin müdahale ve iyileştirme çalışmaları yürüttüğünü bildirdi.",
+   "link": "https://www.aa.com.tr/tr/gundem/afad-vandaki-depremlerin-ardindan-1601-personel-mudahale-ve-iyilestirme-calismalari-yurutuyor/4169086",
+   "zaman": "2026-12-23T21:26:54+03:00",
+   "kelimeler": [
+    "1601",
+    "afad",
+    "ardin",
+    "calis",
+    "daki",
+    "depre",
+    "iyile",
+    "mudah",
+    "perso",
+    "van",
+    "yurut"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
+  },
+  "62fd8ba08e4b": {
+   "id": "62fd8ba08e4b",
+   "kaynak": "NTV",
+   "baslik": "İşçi servisi tarlaya devrildi. 14 yaralı",
+   "ozet": "Edirne'de tarım işçilerini taşıyan servis minibüsü takla attı. Araçtaki 14 kişi yaralandı.",
+   "link": "https://www.ntv.com.tr/turkiye/isci-servisi-tarlaya-devrildi-14-yarali-1756940",
+   "zaman": "2026-12-23T21:36:47+03:00",
+   "kelimeler": [
+    "14",
+    "devri",
+    "isci",
+    "servi",
+    "tarla",
+    "yaral"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "52db7665fa0d"
+  },
+  "c5b55b0aa4ec": {
+   "id": "c5b55b0aa4ec",
+   "kaynak": "AA",
+   "baslik": "Kültür ve Turizm Bakanı Ersoy, Rusya'da temaslarda bulundu",
+   "ozet": "Kültür ve Turizm Bakanı Mehmet Nuri Ersoy, 2027 turizm sezonuna yönelik hazırlıklar kapsamında Rusya'nın başkenti Moskova'da temaslarda bulundu.",
+   "link": "https://www.aa.com.tr/tr/gundem/kultur-ve-turizm-bakani-ersoy-rusyada-temaslarda-bulundu/4169096",
+   "zaman": "2026-12-23T21:37:27+03:00",
+   "kelimeler": [
+    "bakan",
+    "bulun",
+    "ersoy",
+    "kultu",
+    "rusya",
+    "temas",
+    "turiz"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "23.12 21:46:09  2 yeni haber",
   "23.12 21:31:49  3 yeni haber",
   "23.12 21:16:34  3 yeni haber",
   "23.12 21:01:32  3 yeni haber",
@@ -35621,8 +35623,7 @@
   "21.12 20:16:05  5 yeni haber",
   "21.12 20:01:34  5 yeni haber",
   "21.12 19:48:55  Paylaşıldı (otomatik, 4 slaytlık karusel + Reels + Story + Facebook_reels): XHABER · İstanbul’un birçok ilçesinde dijital reklam panolarına “Faşizm yenilec",
-  "21.12 19:46:18  2 yeni haber",
-  "21.12 19:32:11  1 yeni haber"
+  "21.12 19:46:18  2 yeni haber"
  ],
  "otomatik": false
 }
