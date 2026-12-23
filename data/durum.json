@@ -1,58 +1,5 @@
 {
  "haberler": {
-  "d7f7f9978cf0": {
-   "id": "d7f7f9978cf0",
-   "kaynak": "TRT Haber",
-   "baslik": "Büyükçekmece'de zincirleme trafik kazası: İETT otobüsü dahil 4 araç çarpıştı",
-   "ozet": "İstanbul Büyükçekmece'de, 2 otomobil, hafif ticari araç ile İETT otobüsünün karıştığı zincirleme kazada yaralanan 3 kişi hastaneye kaldırıldı.",
-   "link": "https://www.trthaber.com/haber/turkiye/buyukcekmecede-zincirleme-trafik-kazasi-iett-otobusu-dahil-4-arac-carpisti-967240.html",
-   "zaman": "2026-12-20T16:11:00+03:00",
-   "kelimeler": [
-    "arac",
-    "buyuk",
-    "carpi",
-    "dahil",
-    "iett",
-    "kazas",
-    "otobu",
-    "trafi",
-    "zinci"
-   ],
-   "durum": "yeni",
-   "oncelikli": true
-  },
-  "3cce93e53a92": {
-   "id": "3cce93e53a92",
-   "kaynak": "Hürriyet",
-   "baslik": "Malatya'da 4.2 büyüklüğünde deprem",
-   "ozet": "AFAD'dan yapılan açıklamaya göre merkez üssü Malatya'nın Doğanşehir ilçesi olan 4.2 büyüklüğünde deprem meydana geldi.",
-   "link": "https://www.hurriyet.com.tr/gundem/son-dakika-malatyada-4-2-buyuklugunde-deprem-43420888",
-   "zaman": "2026-12-20T16:14:00+03:00",
-   "kelimeler": [
-    "buyuk",
-    "depre",
-    "malat"
-   ],
-   "durum": "tekrar",
-   "oncelikli": true,
-   "tekrar_of": "e343f9091b21"
-  },
-  "7b5d235cadd1": {
-   "id": "7b5d235cadd1",
-   "kaynak": "TRT Haber",
-   "baslik": "Malatya'da 4,2 büyüklüğünde deprem",
-   "ozet": "Malatya'nın Doğanşehir ilçesinde 4,2 büyüklüğünde deprem meydana geldi.",
-   "link": "https://www.trthaber.com/haber/turkiye/malatyada-42-buyuklugunde-deprem-967241.html",
-   "zaman": "2026-12-20T16:16:00+03:00",
-   "kelimeler": [
-    "buyuk",
-    "depre",
-    "malat"
-   ],
-   "durum": "tekrar",
-   "oncelikli": true,
-   "tekrar_of": "e343f9091b21"
-  },
   "42c77f29a627": {
    "id": "42c77f29a627",
    "kaynak": "Sözcü",
@@ -17196,7 +17143,8 @@
     "semas"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "0377db079bea": {
    "id": "0377db079bea",
@@ -28520,7 +28468,8 @@
    "oncelikli": true,
    "diger_kaynaklar": [
     "AA",
-    "Hürriyet"
+    "Hürriyet",
+    "XHABER"
    ],
    "paylasildi": "2026-12-23T09:33:26.912712+03:00",
    "ig_id": "17962120416297668",
@@ -34383,11 +34332,20 @@
     "istif",
     "vekil"
    ],
-   "durum": "yeni",
+   "durum": "paylasildi",
    "oncelikli": true,
    "diger_kaynaklar": [
     "AA"
-   ]
+   ],
+   "paylasildi": "2026-12-23T16:17:47.748083+03:00",
+   "ig_id": "18025564613972373",
+   "reels_id": "17997574212076093",
+   "story_id": "17924151387520850",
+   "yorum_id": null,
+   "fb_id": null,
+   "fb_reels_id": "1669276184935581",
+   "slayt": 1,
+   "kanca": "BARIŞ GÖKTÜRK İSTİFA ETTİ"
   },
   "9befc0f36612": {
    "id": "9befc0f36612",
@@ -34689,9 +34647,155 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "94815a0bc60c"
+  },
+  "debabd5cc4c0": {
+   "id": "debabd5cc4c0",
+   "kaynak": "Hürriyet",
+   "baslik": "İmamoğlu çıkar amaçlı suç örgütü davası! Pembe Köşk'te dikkat çeken baz sinyali: KİPTAŞ projelerinde milyon dolarlık iddialar",
+   "ozet": "\"İmamoğlu çıkar amaçlı suç örgütü\"ne ilişkin 37'si tutuklu 436 sanığın yargılandığı davada, cumhuriyet savcısının esas hakkındaki mütalaasında, İstanbul Büyükşehir Belediyesi (İBB) iştiraki KİPTAŞ bünyesindeki konut projelerinin satış ve devir işlemleri ile bir taşınmazın…",
+   "link": "https://www.hurriyet.com.tr/gundem/imamoglu-cikar-amacli-suc-orgutu-davasi-pembe-koskte-dikkat-ceken-baz-sinyali-kiptas-projelerinde-milyon-dolarlik-iddialar-43424401",
+   "zaman": "2026-12-23T15:54:49+03:00",
+   "kelimeler": [
+    "amacl",
+    "baz",
+    "ceken",
+    "cikar",
+    "davas",
+    "dikka",
+    "dolar",
+    "iddia",
+    "imamo",
+    "kipta",
+    "kosk",
+    "milyo",
+    "orgut",
+    "pembe",
+    "proje",
+    "sinya",
+    "suc",
+    "te"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "893e0648944d"
+  },
+  "70dc2ed2b573": {
+   "id": "70dc2ed2b573",
+   "kaynak": "TRT Haber",
+   "baslik": "2026 yılının kelimesini halk seçecek: İşte TDK'nın belirlediği 5 aday",
+   "ozet": "Türk Dil Kurumu TDK ile Ankara Üniversitesi İletişim Araştırmaları ve Uygulama Merkezi İLAUM iş birliğinde yürütülen \"2026 Yılının Kelimesi/Kavramı\" çalışması kapsamında belirlenen 5 kelime ve kavram halk oylamasına sunuldu.",
+   "link": "https://www.trthaber.com/haber/turkiye/2026-yilinin-kelimesini-halk-sececek-iste-tdknin-belirledigi-5-aday-967646.html",
+   "zaman": "2026-12-23T16:02:00+03:00",
+   "kelimeler": [
+    "2026",
+    "aday",
+    "belir",
+    "halk",
+    "iste",
+    "kelim",
+    "nin",
+    "secec",
+    "tdk",
+    "yilin"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "3dd4071601e7": {
+   "id": "3dd4071601e7",
+   "kaynak": "AA",
+   "baslik": "Aksa Jeneratör, Suudi Arabistanlı Gulf Power'ın hisselerinin yüzde 51'ini almak için anlaşma imzaladı",
+   "ozet": "Aksa Jeneratör, Suudi Arabistan merkezli Alkhorayef Grubu şirketlerinden Alkhorayef Energy Systems'in hisselerinin (Gulf Power) yüzde 51'lik kısmını satın almak üzere Alkhorayef Industries ile anlaşma imzaladı.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/aksa-jenerator-suudi-arabistanli-gulf-powerin-hisselerinin-yuzde-51ini-almak-icin-anlasma-imzaladi/4168703",
+   "zaman": "2026-12-23T16:03:19+03:00",
+   "kelimeler": [
+    "51",
+    "aksa",
+    "almak",
+    "anlas",
+    "arabi",
+    "gulf",
+    "hisse",
+    "imzal",
+    "in",
+    "ini",
+    "jener",
+    "power",
+    "suudi",
+    "yuzde"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "b0709ba67c5e": {
+   "id": "b0709ba67c5e",
+   "kaynak": "Hürriyet",
+   "baslik": "Bakan Gürlek: Atamalarda hedef süre ve mesleki başarı esas alınıyor",
+   "ozet": "Adalet Bakanı Akın Gürlek, hazırlıkları devam eden 13. Yargı Paketi'nde bir kısım önemli düzenlemeler olduğunu söyledi.",
+   "link": "https://www.hurriyet.com.tr/gundem/bakan-gurlek-marmara-bolgesi-milletvekilleri-ile-bir-araya-geldi-43424413",
+   "zaman": "2026-12-23T16:04:00+03:00",
+   "kelimeler": [
+    "alini",
+    "atama",
+    "bakan",
+    "basar",
+    "esas",
+    "gurle",
+    "hedef",
+    "mesle",
+    "sure"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "4742e72850e4": {
+   "id": "4742e72850e4",
+   "kaynak": "XHABER",
+   "baslik": "Cumhurbaşkanı Erdoğan'dan S-400 sorusuna yanıt:",
+   "ozet": "\"Yaşar Paşam’la irtibat kurarsanız isabetli olur.\"",
+   "link": "https://t.me/sahinozkan000/31413",
+   "zaman": "2026-12-23T16:06:54+03:00",
+   "tg_kanal": "sahinozkan000",
+   "tg_metin": "Cumhurbaşkanı Erdoğan'dan S-400 sorusuna yanıt:\n\"Yaşar Paşam’la irtibat kurarsanız isabetli olur.\"",
+   "tg_foto_url": "https://cdn4.telesco.pe/file/Z2K4VXQo1RM0vcOlRx9ibL9JfsVKloV1oBOZDxlFVbq-AXvJi7YKeBA7yZgT1mipeb_nrC1yeCrwEa5n6Tbh_7c7dNjzNnMCWfhR6YG0qq7vIHUXIhyPIoSS9svbpqmQxDkM7kgtaMmqoHdOR0SxGKbYyOk2ebjtQfiGqMIuZh-Io9HchbS6GzhW_VYhT2KerkpozkRJgQChjasC-mzlpfUZaGd0Qhw5BqMMDpyVDw8zZR2lmoXk7gvsdG_oHM7TvgKXGMfOEjW3zIg56Ajh09P8I35CqOdArcVlM5yEhzu0lt-UNIBFMsTncRfoPPS2dXq1-7skALKt-gCkpqXQ8Q",
+   "tg_video_url": "https://cdn4.telesco.pe/file/62fa8ba940.mp4?token=SmITJVono9XhF5aDH5Gc6wdIFsoANekiO8QhJi-JJMvYdJbTR-y2dhONP6Oi8Rp8yCzU1wRZn7Ltc20QHTnMHZlqK1qrbVHz7pVIbcItE2KczqAbluNxt1Sl0C7I12cs6_xez4aU42Q7knp9i5dCIijgTm0B_820KcWTYrPesaz-GU_fN4CbkuUx7xo4YKd34w6_TDBoo8Ay3FrcgAX2CMXJMochLEmLDalnPSUKwbkRKYVH4abJpvuE1J2a72rRiiw8i31YA9dBa3BMwj6zbDmM14Nq6bsMEOVBmorr1dWcDVtdZADbUkclO-8CZopA1lsOKMXKbnR6id259Q8ovQ",
+   "kelimeler": [
+    "400",
+    "cumhu",
+    "dan",
+    "erdog",
+    "sorus",
+    "yanit"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "521c515d11ad"
+  },
+  "ce8e4647273f": {
+   "id": "ce8e4647273f",
+   "kaynak": "NTV",
+   "baslik": "Konya'da yıkılan binadaki acı ayrıntı: Evine bakmak için bir günlüğüne gelmişti",
+   "ozet": "Konya'da kısmen çöken binada yaşamını yitiren Serpil Şener'in, güçlendirme çalışması yapılan evine bakmak için bir günlüğüne geldiği ortaya çıktı.",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-konyada-yikilan-binadaki-aci-ayrinti-evine-bakmak-icin-bir-gunlugune-gelmisti-1756917",
+   "zaman": "2026-12-23T16:12:36+03:00",
+   "kelimeler": [
+    "aci",
+    "ayrin",
+    "bakma",
+    "binad",
+    "evine",
+    "gelmi",
+    "gunlu",
+    "konya",
+    "yikil"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "23.12 16:17:47  Paylaşıldı (otomatik, tek kart + Reels + Story + Facebook_reels): XHABER · Fenerbahçe Başkan Vekili Barış Göktürk görevinden istifa etti.",
+  "23.12 16:16:09  4 yeni haber",
   "23.12 16:01:40  7 yeni haber",
   "23.12 15:46:14  9 yeni haber",
   "23.12 15:31:22  7 yeni haber",
@@ -34889,9 +34993,7 @@
   "21.12 15:46:07  5 yeni haber",
   "21.12 15:31:36  2 yeni haber",
   "21.12 15:18:55  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): TRT Haber · Deprem bölgesine 10 milyon liralık kaynak",
-  "21.12 15:16:02  3 yeni haber",
-  "21.12 15:01:45  7 yeni haber",
-  "21.12 14:46:03  4 yeni haber"
+  "21.12 15:16:02  3 yeni haber"
  ],
  "otomatik": false
 }
