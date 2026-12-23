@@ -1,48 +1,5 @@
 {
  "haberler": {
-  "76f29c008715": {
-   "id": "76f29c008715",
-   "kaynak": "TRT Haber",
-   "baslik": "Van'daki deprem bu yıl kaydedilen en büyük deprem oldu",
-   "ozet": "Gazi Üniversitesi Mühendislik Fakültesi Öğretim Üyesi ve Afet Yönetimi Uzmanı Doç. Dr. Bülent Özmen, Van'ın Muradiye ilçesinde meydana gelen 5,7 büyüklüğündeki depremin, bu yıl Türkiye'de bugüne kadar kaydedilen en büyük deprem olduğunu açıkladı.",
-   "link": "https://www.trthaber.com/haber/turkiye/vandaki-deprem-bu-yil-kaydedilen-en-buyuk-deprem-oldu-967227.html",
-   "zaman": "2026-12-20T13:02:00+03:00",
-   "kelimeler": [
-    "buyuk",
-    "daki",
-    "depre",
-    "kayde",
-    "van",
-    "yil"
-   ],
-   "durum": "tekrar",
-   "oncelikli": true,
-   "tekrar_of": "6a0fb6b365b8"
-  },
-  "80883aaae905": {
-   "id": "80883aaae905",
-   "kaynak": "Hürriyet",
-   "baslik": "Danimarka'dan Osmaniye'ye uzanan aşk: Otelde başlayan tanışıklık köy düğünüyle taçlandı",
-   "ozet": "Antalya'da turizm sektöründe çalışırken Danimarkalı Cecilie'nin engelli kardeşlerine gösterdiği ilgiyle ailenin sevgisini kazanan Mehmet Anıl Yılmaz, Danimarkalı sevgilisiyle Osmaniye'nin Düziçi ilçesinde evlendi.",
-   "link": "https://www.hurriyet.com.tr/gundem/danimarkadan-osmaniyeye-uzanan-ask-otelde-baslayan-tanisiklik-koy-dugunuyle-taclandi-43420733",
-   "zaman": "2026-12-20T13:03:57+03:00",
-   "kelimeler": [
-    "ask",
-    "basla",
-    "dan",
-    "danim",
-    "dugun",
-    "koy",
-    "osman",
-    "oteld",
-    "tacla",
-    "tanis",
-    "uzana",
-    "ye"
-   ],
-   "durum": "yeni",
-   "oncelikli": true
-  },
   "6f015f507c6e": {
    "id": "6f015f507c6e",
    "kaynak": "TRT Haber",
@@ -31789,7 +31746,10 @@
     "soyki"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "AA"
+   ]
   },
   "027a8b99fb75": {
    "id": "027a8b99fb75",
@@ -31833,7 +31793,10 @@
     "zeka"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "7a88e20cd718": {
    "id": "7a88e20cd718",
@@ -33592,7 +33555,10 @@
     "tezga"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "Hürriyet"
+   ]
   },
   "e3452f37753e": {
    "id": "e3452f37753e",
@@ -33652,7 +33618,8 @@
     "veriy"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "4a6f7f3c4093": {
    "id": "4a6f7f3c4093",
@@ -33738,9 +33705,250 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "2de6d1bcfb9b": {
+   "id": "2de6d1bcfb9b",
+   "kaynak": "AA",
+   "baslik": "Gazze'de çadırlarda saf tutan Filistinliler, soykırımın 4. yılında camilerin imar edilmesini istiyor",
+   "ozet": "İsrail ordusunun 2023'ten bu yana saldırıları ve ablukayı sürdürdüğü Gazze'deki Filistinliler, yıkık camilerin enkazı üzerine kurdukları çadır mescitlerde saf tutmaya devam ediyor.",
+   "link": "https://www.aa.com.tr/tr/dunya/gazzede-cadirlarda-saf-tutan-filistinliler-soykirimin-4-yilinda-camilerin-imar-edilmesini-istiyor/4168145",
+   "zaman": "2026-12-23T11:14:01+03:00",
+   "kelimeler": [
+    "cadir",
+    "camil",
+    "edilm",
+    "filis",
+    "gazze",
+    "imar",
+    "istiy",
+    "saf",
+    "soyki",
+    "tutan",
+    "yilin"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "d602a5f85b76": {
+   "id": "d602a5f85b76",
+   "kaynak": "AA",
+   "baslik": "İsrail saldırısında evini kaybeden Gazzeli kadın, \"sadece bir çadır\" istedi",
+   "ozet": "Gazze kentinin Zeytune Mahallesi'ndeki evine yerleşmesinden sadece birkaç gün sonra, İsrail'in düzenlediği saldırı sonucu çocuklarıyla evsiz kalan Filistinli Hadir Hassan, dondurucu kış soğuğundan korunabilmek için sadece bir çadır talebinde bulundu.",
+   "link": "https://www.aa.com.tr/tr/dunya/israil-saldirisinda-evini-kaybeden-gazzeli-kadin-sadece-bir-cadir-istedi/4168148",
+   "zaman": "2026-12-23T11:14:41+03:00",
+   "kelimeler": [
+    "cadir",
+    "evini",
+    "gazze",
+    "israi",
+    "isted",
+    "kadin",
+    "kaybe",
+    "sadec",
+    "saldi"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "c928f80bcf7d"
+  },
+  "dd432711ff70": {
+   "id": "dd432711ff70",
+   "kaynak": "AA",
+   "baslik": "Yemen'de Taiz kuşatması sonucu yerlerinden edilen aileler hayatta kalma mücadelesi veriyor",
+   "ozet": "İran destekli Husilerin Yemen'in güneybatısındaki Taiz kentinde devam eden saldırıları ve uyguladığı kuşatma nedeniyle yerinden edilen aileler, sokak aralarına kurdukları derme çatma çadırlarda zorlu koşullar altında hayatta kalmaya çalışıyor.",
+   "link": "https://www.aa.com.tr/tr/dunya/yemende-taiz-kusatmasi-sonucu-yerlerinden-edilen-aileler-hayatta-kalma-mucadelesi-veriyor/4168151",
+   "zaman": "2026-12-23T11:15:02+03:00",
+   "kelimeler": [
+    "ailel",
+    "edile",
+    "hayat",
+    "kalma",
+    "kusat",
+    "mucad",
+    "sonuc",
+    "taiz",
+    "veriy",
+    "yemen",
+    "yerle"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "b19adf3d9c31": {
+   "id": "b19adf3d9c31",
+   "kaynak": "AA",
+   "baslik": "Cumhurbaşkanı Erdoğan: Türkiye, barışın mücadelesini veriyor",
+   "ozet": "Cumhurbaşkanı Erdoğan, \"Türkiye ekonomisi sapasağlam ayakta. Türkiye, barış ve istikrar adası olarak tüm kaos, çatışma, savaş ve soykırım çemberinde maruz kaldığı onca saldırıya karşın en güçlü, en etkin şekilde barışın mücadelesini veriyor.\" dedi.",
+   "link": "https://www.aa.com.tr/tr/gundem/-cumhurbaskani-erdogan-turkiye-barisin-mucadelesini-veriyor/4168172",
+   "zaman": "2026-12-23T11:24:18+03:00",
+   "kelimeler": [
+    "baris",
+    "cumhu",
+    "erdog",
+    "mucad",
+    "turki",
+    "veriy"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "0783edea8de3"
+  },
+  "7bbde5518500": {
+   "id": "7bbde5518500",
+   "kaynak": "TRT Haber",
+   "baslik": "Cumhurbaşkanı Erdoğan: Terörsüz Türkiye Projesi bir grubun projesi değil, Türkiye projesidir",
+   "ozet": "Cumhurbaşkanı ve AK Parti Genel Başkanı Recep Tayyip Erdoğan, \"Terörsüz Türkiye Projesi bir partinin, bir grubun projesi değil, Türkiye projesidir.",
+   "link": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-terorsuz-turkiye-projesi-bir-grubun-projesi-degil-turkiye-projesidir-967614.html",
+   "zaman": "2026-12-23T12:19:00+03:00",
+   "kelimeler": [
+    "cumhu",
+    "degil",
+    "erdog",
+    "grubu",
+    "proje",
+    "teror",
+    "turki"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "b635c44ff001": {
+   "id": "b635c44ff001",
+   "kaynak": "Hürriyet",
+   "baslik": "Tezgahın farkındayız | Cumhurbaşkanı Erdoğan: Birileri sahtekarlıkla diploma almış, çapsızın biri de ayakçılığını yapmış",
+   "ozet": "Cumhurbaşkanı ve AK Parti Genel Başkanı Recep Tayyip Erdoğan, partisinin TBMM grup toplantısında açıklamalarda bulundu. Ekrem İmamoğlu'nun Belçika'dan aldığı diplomaya ilişkin konuşan Erdoğan, \"Birileri sahtekarlıklarla, düzenbazlıklarla diploma sahibi olmuş.",
+   "link": "https://www.hurriyet.com.tr/gundem/tezgahin-farkindayiz-cumhurbaskani-erdogan-birileri-sahtekarlikla-diploma-almis-capsizin-biri-de-ayakciligini-yapmis-43423687",
+   "zaman": "2026-12-23T12:19:00+03:00",
+   "kelimeler": [
+    "almis",
+    "ayakc",
+    "biri",
+    "biril",
+    "capsi",
+    "cumhu",
+    "diplo",
+    "erdog",
+    "farki",
+    "sahte",
+    "tezga",
+    "yapmi"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "26bb68536334"
+  },
+  "061f188a0467": {
+   "id": "061f188a0467",
+   "kaynak": "Hürriyet",
+   "baslik": "Bolu'da kayıp olarak aranan kişi, tarlada yarı baygın halde bulundu",
+   "ozet": "Bolu’da kaybolduktan sonra aranan 79 yaşındaki İsa Bilgin, gece saatlerinde tarlada yarı baygın halde bulundu.",
+   "link": "https://www.hurriyet.com.tr/gundem/boluda-kayip-olarak-aranan-kisi-tarlada-yari-baygin-halde-bulundu-43424124",
+   "zaman": "2026-12-23T12:52:12+03:00",
+   "kelimeler": [
+    "arana",
+    "baygi",
+    "bolu",
+    "bulun",
+    "halde",
+    "kayip",
+    "kisi",
+    "tarla",
+    "yari"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "bc5ff8ccfafd": {
+   "id": "bc5ff8ccfafd",
+   "kaynak": "AA",
+   "baslik": "Lübnan Başbakanı Selam'dan Hizbullah destekçilerinin protestolarına \"fitne\" uyarısı",
+   "ozet": "Lübnan Başbakanı Nevvaf Selam, Hizbullah destekçilerinin Beyrut ve diğer bölgelerdeki protestolarına işaret ederek \"fitnenin körüklenmemesi\" konusunda uyarıda bulundu.",
+   "link": "https://www.aa.com.tr/tr/dunya/lubnan-basbakani-selamdan-hizbullah-destekcilerinin-protestolarina-fitne-uyarisi/4168358",
+   "zaman": "2026-12-23T12:59:44+03:00",
+   "kelimeler": [
+    "basba",
+    "dan",
+    "deste",
+    "fitne",
+    "hizbu",
+    "lubna",
+    "prote",
+    "selam",
+    "uyari"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "0d2811e1fb68": {
+   "id": "0d2811e1fb68",
+   "kaynak": "TRT Haber",
+   "baslik": "MEB'in platformu DİLİM ile yabancı dil öğrenimi kolaylaşıyor",
+   "ozet": "Milli Eğitim Bakanlığınca MEB hayata geçirilen yapay zeka destekli Türkiye'nin Yabancı Dil Öğrenme Platformundan DİLİM bu yıl 453 bin 222 kullanıcı faydalandı.",
+   "link": "https://www.trthaber.com/haber/egitim/mebin-platformu-dilim-ile-yabanci-dil-ogrenimi-kolaylasiyor-967621.html",
+   "zaman": "2026-12-23T13:06:00+03:00",
+   "kelimeler": [
+    "dil",
+    "dilim",
+    "in",
+    "kolay",
+    "meb",
+    "ogren",
+    "platf",
+    "yaban"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "341483a6b9f0"
+  },
+  "9e51df23724d": {
+   "id": "9e51df23724d",
+   "kaynak": "Hürriyet",
+   "baslik": "Bakan Çiftçi, Şanlıurfa'da kaymakamlarla buluştu: Devletimizin otoritesini zafiyete uğratabilecek hiçbir girişime müsaade etmeyeceksiniz",
+   "ozet": "İçişleri Bakanı Mustafa Çiftçi, \"Kaymakamlar Hizmet İçi Eğitim Semineri\"ndeki konuşmasında, Terörsüz Türkiye sürecine ilişkin \"Sürecin her aşamasını tespit, takip ve tasfiye esaslarına dayanan güvenlik anlayışımızla, sahadaki somut gelişmeler ve doğrulanabilir neticeler…",
+   "link": "https://www.hurriyet.com.tr/gundem/bakan-ciftci-sanliurfada-kaymakamlarla-bulustu-devletimizin-otoritesini-zafiyete-ugratabilecek-hicbir-girisime-musaade-etmeyeceksiniz-43424145",
+   "zaman": "2026-12-23T13:08:14+03:00",
+   "kelimeler": [
+    "bakan",
+    "bulus",
+    "ciftc",
+    "devle",
+    "etmey",
+    "giris",
+    "hicbi",
+    "kayma",
+    "musaa",
+    "otori",
+    "sanli",
+    "ugrat",
+    "zafiy"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "a8efbd7c34a4": {
+   "id": "a8efbd7c34a4",
+   "kaynak": "AA",
+   "baslik": "İçişleri Bakanı Çiftçi: Terörsüz Türkiye sürecinin her aşamasını değerlendireceğiz",
+   "ozet": "İçişleri Bakanı Mustafa Çiftçi, Terörsüz Türkiye sürecine ilişkin, \"Sürecin her aşamasını tespit, takip ve tasfiye esaslarına dayanan güvenlik anlayışımızla, sahadaki somut gelişmeler ve doğrulanabilir neticeler üzerinden değerlendireceğiz.\" dedi.",
+   "link": "https://www.aa.com.tr/tr/gundem/icisleri-bakani-ciftci-terorsuz-turkiye-surecinin-her-asamasini-degerlendirecegiz/4168386",
+   "zaman": "2026-12-23T13:08:18+03:00",
+   "kelimeler": [
+    "asama",
+    "bakan",
+    "ciftc",
+    "deger",
+    "her",
+    "icisl",
+    "surec",
+    "teror",
+    "turki"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "23.12 13:16:19  7 yeni haber",
   "23.12 13:01:35  4 yeni haber",
   "23.12 12:52:46  4 yeni haber",
   "23.12 12:46:21  8 yeni haber",
@@ -33939,8 +34147,7 @@
   "21.12 12:46:35  7 yeni haber",
   "21.12 12:31:20  6 yeni haber",
   "21.12 12:16:09  9 yeni haber",
-  "21.12 12:05:17  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): TRT Haber · Aile ve Gençlik Fonu ile bu ay 1 milyar 42 milyon lira ödeme yapıldı",
-  "21.12 12:01:35  15 yeni haber"
+  "21.12 12:05:17  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): TRT Haber · Aile ve Gençlik Fonu ile bu ay 1 milyar 42 milyon lira ödeme yapıldı"
  ],
  "otomatik": false
 }
