@@ -32492,8 +32492,17 @@
     "ten",
     "turab"
    ],
-   "durum": "yeni",
-   "oncelikli": false
+   "durum": "paylasildi",
+   "oncelikli": false,
+   "paylasildi": "2026-12-24T01:17:03.973081+03:00",
+   "ig_id": "18148246948615274",
+   "reels_id": null,
+   "story_id": "18101526359677118",
+   "yorum_id": null,
+   "fb_id": "1276642895542042_122127050019472027",
+   "fb_reels_id": null,
+   "slayt": 1,
+   "kanca": "YARIŞMADAN ÇEKİLDİ"
   },
   "bfc90be9fdca": {
    "id": "bfc90be9fdca",
@@ -35582,7 +35591,8 @@
    "durum": "yeni",
    "oncelikli": false,
    "diger_kaynaklar": [
-    "TRT Haber"
+    "TRT Haber",
+    "BBC Türkçe"
    ]
   },
   "ca9a68fc0349": {
@@ -35619,9 +35629,31 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "7995488e75f2": {
+   "id": "7995488e75f2",
+   "kaynak": "BBC Türkçe",
+   "baslik": "Ukrayna ile Rusya arasında iki günlük Noel ateşkesi başladı",
+   "ozet": "Rusya Savunma Bakanlığı, Perşembe günü erken saatlerde yaptığı açıklamada, Ukrayna ile savaşta Noel ve yılbaşı dönemi için kararlaştırılan üç ateşkesin ilkinin yürürlüğe girdiğini ve Rus güçlerinin ateşkese uyduğunu duyurdu",
+   "link": "https://www.bbc.com/turkce/articles/crq88vvlj2eeo",
+   "zaman": "2026-12-24T01:14:58+03:00",
+   "kelimeler": [
+    "arasi",
+    "atesk",
+    "basla",
+    "gunlu",
+    "iki",
+    "noel",
+    "rusya",
+    "ukray"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "c82d934addf9"
   }
  },
  "kayit": [
+  "24.12 01:17:03  Paylaşıldı (otomatik, tek kart + Story + Facebook): XHABER · Turabi, Beast Games'ten çekildi.",
   "24.12 00:46:13  1 yeni haber",
   "24.12 00:31:18  1 yeni haber",
   "24.12 00:18:08  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): TRT Haber · Bakan Kacır: Türkiye otomotiv yatırımları için en doğru adres olmayı s",
@@ -35820,8 +35852,7 @@
   "21.12 23:01:31  3 yeni haber",
   "21.12 22:46:01  2 yeni haber",
   "21.12 22:31:21  5 yeni haber",
-  "21.12 22:16:06  3 yeni haber",
-  "21.12 22:01:30  3 yeni haber"
+  "21.12 22:16:06  3 yeni haber"
  ],
  "otomatik": false
 }
