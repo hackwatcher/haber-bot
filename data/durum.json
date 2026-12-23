@@ -1,76 +1,5 @@
 {
  "haberler": {
-  "eabcc29c78c8": {
-   "id": "eabcc29c78c8",
-   "kaynak": "AA",
-   "baslik": "Hürmüz Boğazı'nda mayına çarpan 2 petrol tankerinde patlama meydana geldi",
-   "ozet": "İran Devrim Muhafızları, Hürmüz Boğazı'nda mayına çarpan 2 petrol tankerinde patlama meydana geldiğini bildirdi.",
-   "link": "https://www.aa.com.tr/tr/dunya/hurmuz-bogazinda-mayina-carpan-2-petrol-tankerinde-patlama-meydana-geldi/4165331",
-   "zaman": "2026-12-20T20:07:13+03:00",
-   "kelimeler": [
-    "bogaz",
-    "carpa",
-    "geldi",
-    "hurmu",
-    "mayin",
-    "meyda",
-    "nda",
-    "patla",
-    "petro",
-    "tanke"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "baee72e87b07"
-  },
-  "949f323c090e": {
-   "id": "949f323c090e",
-   "kaynak": "AA",
-   "baslik": "Nijerya'da 10 ayda kızamık salgını nedeniyle 119 çocuk hayatını kaybetti",
-   "ozet": "Nijerya'da kızamık salgını nedeniyle 10 ayda 119 çocuğun hayatını kaybettiği, 8 bin civarında kişide hastalığın tespit edildiği bildirildi.",
-   "link": "https://www.aa.com.tr/tr/dunya/nijeryada-10-ayda-kizamik-salgini-nedeniyle-119-cocuk-hayatini-kaybetti/4165335",
-   "zaman": "2026-12-20T20:09:26+03:00",
-   "kelimeler": [
-    "10",
-    "119",
-    "ayda",
-    "cocuk",
-    "hayat",
-    "kaybe",
-    "kizam",
-    "neden",
-    "nijer",
-    "salgi"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "ff37c0b3fb0d": {
-   "id": "ff37c0b3fb0d",
-   "kaynak": "AA",
-   "baslik": "İran Devrim Muhafızları: Hürmüz Boğazı'nda mayına çarpan 2 petrol tankerinde patlama meydana geldi",
-   "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nda izin verilmeyen güzergahlardan geçtiği öne sürülen 2 petrol tankerinin deniz mayınlarına çarparak patladığını ve alev aldığını duyurdu.",
-   "link": "https://www.aa.com.tr/tr/dunya/iran-devrim-muhafizlari-hurmuz-bogazinda-mayina-carpan-2-petrol-tankerinde-patlama-meydana-geldi/4165331",
-   "zaman": "2026-12-20T20:07:13+03:00",
-   "kelimeler": [
-    "bogaz",
-    "carpa",
-    "devri",
-    "geldi",
-    "hurmu",
-    "iran",
-    "mayin",
-    "meyda",
-    "muhaf",
-    "nda",
-    "patla",
-    "petro",
-    "tanke"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "baee72e87b07"
-  },
   "3bce4d7db81a": {
    "id": "3bce4d7db81a",
    "kaynak": "AA",
@@ -1052,31 +981,6 @@
    ],
    "durum": "yeni",
    "oncelikli": false
-  },
-  "bae506357237": {
-   "id": "bae506357237",
-   "kaynak": "AA",
-   "baslik": "İran ordusu: Hürmüz Boğazı'nda mayına çarpan bir gemi alev aldı",
-   "ozet": "İran ordusu, Hürmüz Boğazı'nda deniz mayınına çarpan bir geminin alev aldığını duyurdu.",
-   "link": "https://www.aa.com.tr/tr/dunya/iran-ordusu-hurmuz-bogazinda-mayina-carpan-bir-gemi-alev-aldi/4165331",
-   "zaman": "2026-12-20T20:07:13+03:00",
-   "kelimeler": [
-    "aldi",
-    "alev",
-    "bogaz",
-    "carpa",
-    "gemi",
-    "hurmu",
-    "iran",
-    "mayin",
-    "nda",
-    "ordus"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "TRT Haber"
-   ]
   },
   "12f310a2d207": {
    "id": "12f310a2d207",
@@ -34731,7 +34635,10 @@
     "yakit"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "2e2bbde54e24": {
    "id": "2e2bbde54e24",
@@ -34829,7 +34736,10 @@
     "yakla"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "2a8dca15a209": {
    "id": "2a8dca15a209",
@@ -35069,9 +34979,146 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "2a8dca15a209"
+  },
+  "716debdaf488": {
+   "id": "716debdaf488",
+   "kaynak": "TRT Haber",
+   "baslik": "Polonya'da vatandaşlara siber saldırılara karşı yakıt ve nakit para bulundurma çağrısı",
+   "ozet": "Polonya Enerji Bakan Yardımcısı Piotr Maslowski, ülkede artan siber saldırılar nedeniyle vatandaşlara Noel ve yılbaşı döneminde araçlarının yakıt depolarını doldurmaları ve evlerinde nakit para bulundurmaları çağrısında bulundu.",
+   "link": "https://www.trthaber.com/haber/dunya/polonyada-vatandaslara-siber-saldirilara-karsi-yakit-ve-nakit-para-bulundurma-cagrisi-967668.html",
+   "zaman": "2026-12-23T19:53:00+03:00",
+   "kelimeler": [
+    "bulun",
+    "cagri",
+    "karsi",
+    "nakit",
+    "para",
+    "polon",
+    "saldi",
+    "siber",
+    "vatan",
+    "yakit"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "d22f652c90c9"
+  },
+  "68ba4440b194": {
+   "id": "68ba4440b194",
+   "kaynak": "AA",
+   "baslik": "Bakan Kacır: Türkiye'de elektrikli araç dönüşümünü hızlandıracağız",
+   "ozet": "Sanayi ve Teknoloji Bakanı Kacır, \"Türkiye'de elektrikli araç dönüşümünü hızlandıracağız. Kamu alımları, destek ve teşviklerle sektörün önüne bir perspektif sunacak ve mutlaka elektrifikasyonu hızlandıracağız.\" dedi.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/bakan-kacir-turkiyede-elektrikli-arac-donusumunu-hizlandiracagiz/4169003",
+   "zaman": "2026-12-23T19:53:03+03:00",
+   "kelimeler": [
+    "arac",
+    "bakan",
+    "donus",
+    "elekt",
+    "hizla",
+    "kacir",
+    "turki"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "d8e6446cad0b": {
+   "id": "d8e6446cad0b",
+   "kaynak": "TRT Haber",
+   "baslik": "Kuveyt İçişleri Bakanlığı, ülkede kritik bir tesise yönelik saldırı planının engellendiğini açıkladı",
+   "ozet": "Kuveyt İçişleri Bakanlığı, Devlet Güvenlik Teşkilatının ülkedeki kritik tesislerden birini hedef alan terör saldırısı planını engellediğini duyurdu.",
+   "link": "https://www.trthaber.com/haber/dunya/kuveyt-icisleri-bakanligi-ulkede-kritik-bir-tesise-yonelik-saldiri-planinin-engellendigini-acikladi-967669.html",
+   "zaman": "2026-12-23T19:56:00+03:00",
+   "kelimeler": [
+    "bakan",
+    "engel",
+    "icisl",
+    "kriti",
+    "kuvey",
+    "plani",
+    "saldi",
+    "tesis",
+    "ulked",
+    "yonel"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "ca26ec82d629": {
+   "id": "ca26ec82d629",
+   "kaynak": "TRT Haber",
+   "baslik": "Terörist İsrail, iki haftada Batı Şeria'da yaklaşık 900 gözaltı ve saha sorgusu gerçekleştirdi",
+   "ozet": "Katil İsrail ordusunun, işgal altındaki Batı Şeria'da 9 Aralık'tan bu yana yaklaşık 900 gözaltı ve saha sorgusu gerçekleştirdiği bildirildi.",
+   "link": "https://www.trthaber.com/haber/dunya/terorist-israil-iki-haftada-bati-seriada-yaklasik-900-gozalti-ve-saha-sorgusu-gerceklestirdi-967670.html",
+   "zaman": "2026-12-23T20:04:00+03:00",
+   "kelimeler": [
+    "900",
+    "bati",
+    "gerce",
+    "gozal",
+    "hafta",
+    "iki",
+    "israi",
+    "saha",
+    "seria",
+    "sorgu",
+    "teror",
+    "yakla"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "a415eb08ec16"
+  },
+  "41743f66fa82": {
+   "id": "41743f66fa82",
+   "kaynak": "AA",
+   "baslik": "Dışişleri Bakanı Fidan, bazı büyükelçilikler için yeni görevleri tebliğ etti",
+   "ozet": "Dışişleri Bakanı Hakan Fidan, bazı büyükelçilik ve daimi temsilcilikler için yeni görevleri tebliğ etti.",
+   "link": "https://www.aa.com.tr/tr/gundem/disisleri-bakani-fidan-bazi-buyukelcilikler-icin-yeni-gorevleri-teblig-etti/4169012",
+   "zaman": "2026-12-23T20:04:10+03:00",
+   "kelimeler": [
+    "bakan",
+    "bazi",
+    "buyuk",
+    "disis",
+    "etti",
+    "fidan",
+    "gorev",
+    "tebli",
+    "yeni"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "22ea36a29d10": {
+   "id": "22ea36a29d10",
+   "kaynak": "AA",
+   "baslik": "İranlı ekonomist Macidi: Savaş sonrası İran'ın petrol gelirlerinde 24 milyar dolarlık kayıp yaşandı",
+   "ozet": "İranlı ekonomist Macidi, ABD ve İsrail'in İran'a yönelik saldırılarının başlamasının ardından uygulanan yaptırımlar ve abluka nedeniyle petrol ihracatı gerileyen ülkenin yaklaşık 24 milyar dolarlık gelir kaybına uğradığını öne sürdü.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/iranli-ekonomist-macidi-savas-sonrasi-iranin-petrol-gelirlerinde-24-milyar-dolarlik-kayip-yasandi/4169018",
+   "zaman": "2026-12-23T20:09:52+03:00",
+   "kelimeler": [
+    "24",
+    "dolar",
+    "ekono",
+    "gelir",
+    "in",
+    "iran",
+    "iranl",
+    "kayip",
+    "macid",
+    "milya",
+    "petro",
+    "savas",
+    "sonra",
+    "yasan"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "23.12 20:16:17  4 yeni haber",
   "23.12 20:02:20  6 yeni haber",
   "23.12 19:31:20  2 yeni haber",
   "23.12 19:04:36  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): Hürriyet · 8 yaşındaki Sümeyye olay günü okula gitmek istememiş: Baba beni bugün ",
@@ -35270,8 +35317,7 @@
   "21.12 19:16:10  3 yeni haber",
   "21.12 19:01:30  8 yeni haber",
   "21.12 18:46:08  4 yeni haber",
-  "21.12 18:31:22  6 yeni haber",
-  "21.12 18:16:45  3 yeni haber"
+  "21.12 18:31:22  6 yeni haber"
  ],
  "otomatik": false
 }
