@@ -1,29 +1,5 @@
 {
  "haberler": {
-  "cd8ef45a0468": {
-   "id": "cd8ef45a0468",
-   "kaynak": "Hürriyet",
-   "baslik": "Batıda fırtına ve sağanak, doğuda kar ve buzlanma: Meteoroloji'den peş peşe uyarılar",
-   "ozet": "Meteoroloji Genel Müdürlüğü, sıcaklıkların ülke genelinde mevsim normalleri üzerinde seyretmeyi sürdüreceğini bildirirken Balıkesir'in Edremit ilçesinde kuvvetli sağanak, Marmara'nın batısı ile Kuzey Ege kıyılarında ise saatte 60 kilometreye varan rüzgar beklendiğini duyurdu.",
-   "link": "https://www.hurriyet.com.tr/gundem/batida-firtina-ve-saganak-doguda-kar-ve-buzlanma-meteorolojiden-pes-pese-uyarilar-43420437",
-   "zaman": "2026-12-20T08:08:00+03:00",
-   "kelimeler": [
-    "batid",
-    "buzla",
-    "den",
-    "dogud",
-    "firti",
-    "kar",
-    "meteo",
-    "pes",
-    "pese",
-    "sagan",
-    "uyari"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": []
-  },
   "eb4a86656290": {
    "id": "eb4a86656290",
    "kaynak": "Hürriyet",
@@ -31649,11 +31625,21 @@
     "ege",
     "nde"
    ],
-   "durum": "yeni",
+   "durum": "paylasildi",
    "oncelikli": true,
    "diger_kaynaklar": [
-    "NTV"
-   ]
+    "NTV",
+    "TRT Haber"
+   ],
+   "paylasildi": "2026-12-23T08:17:59.151341+03:00",
+   "ig_id": "17924571093538146",
+   "reels_id": "17952669795071979",
+   "story_id": null,
+   "yorum_id": null,
+   "fb_id": null,
+   "fb_reels_id": "1154746824021182",
+   "slayt": 5,
+   "kanca": "MİDİLLİ ADASI AÇIKLARI"
   },
   "9f520ba04672": {
    "id": "9f520ba04672",
@@ -31799,9 +31785,99 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "c4977be8c5f3": {
+   "id": "c4977be8c5f3",
+   "kaynak": "Hürriyet",
+   "baslik": "Türkiye yeniden soğuk havanın etkisine giriyor! Meteoroloji ve AKOM peş peşe uyardı: Sağanak ve fırtına geliyor | İstanbul için tarih verildi",
+   "ozet": "Mevsim normallerinin üzerinde seyreden ılık hava dalgası yerini sert kış şartlarına bırakmaya hazırlanıyor. Yurt genelinde soğuk hava yeniden etkili olacak. Meteoroloji Genel Müdürlüğü sağanak ve kar yağışı uyarısında bulunurken, üç kent için ise \"sarı kodlu\" alarm verdi.",
+   "link": "https://www.hurriyet.com.tr/gundem/turkiye-yeniden-soguk-havanin-etkisine-giriyor-meteoroloji-ve-akom-pes-pese-uyardi-saganak-ve-firtina-geliyor-istanbul-icin-tarih-43423649",
+   "zaman": "2026-12-23T07:52:00+03:00",
+   "kelimeler": [
+    "akom",
+    "etkis",
+    "firti",
+    "geliy",
+    "giriy",
+    "havan",
+    "istan",
+    "meteo",
+    "pes",
+    "pese",
+    "sagan",
+    "soguk",
+    "tarih",
+    "turki",
+    "uyard",
+    "veril",
+    "yenid"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "c2d549ffd7c6": {
+   "id": "c2d549ffd7c6",
+   "kaynak": "TRT Haber",
+   "baslik": "Ege Denizi'nde deprem: İzmir'de de hissedildi",
+   "ozet": "Ege Denizi'nde merkez üssü Midilli Adası olan Richter ölçeğine göre 4 büyüklüğünde deprem meydana geldi. Deprem, İzmir'de de hissedildi.",
+   "link": "https://www.trthaber.com/haber/gundem/ege-denizinde-deprem-izmirde-de-hissedildi-967578.html",
+   "zaman": "2026-12-23T07:57:00+03:00",
+   "kelimeler": [
+    "deniz",
+    "depre",
+    "ege",
+    "hisse",
+    "izmir",
+    "nde"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "60d180688d80"
+  },
+  "521c515d11ad": {
+   "id": "521c515d11ad",
+   "kaynak": "TRT Haber",
+   "baslik": "Cumhurbaşkanı Erdoğan'dan taziye mesajı",
+   "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, AK Parti Yalova teşkilatı kurucularından olan Reşat Sözen'in vefatı dolayısıyla taziye mesajı paylaştı.",
+   "link": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogandan-taziye-mesaji-967579.html",
+   "zaman": "2026-12-23T08:08:00+03:00",
+   "kelimeler": [
+    "cumhu",
+    "dan",
+    "erdog",
+    "mesaj",
+    "taziy"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
+  },
+  "76b415bea48b": {
+   "id": "76b415bea48b",
+   "kaynak": "NTV",
+   "baslik": "Vodafone, Türkiye'de 20 yılı geride bıraktı, yatırımı 630 milyar lirayı aştı",
+   "ozet": "Türkiye’deki 20. yılını kutlayan Vodafone, Cumhuriyet tarihinin en büyük uluslararası doğrudan yatırımcılarından biri olarak ekonomiye katkısını artırarak sürdürüyor.",
+   "link": "https://www.ntv.com.tr/turkiye/vodafone-turkiyede-20-yili-geride-birakti-yatirimi-630-milyar-lirayi-asti-1756820",
+   "zaman": "2026-12-23T08:12:10+03:00",
+   "kelimeler": [
+    "20",
+    "630",
+    "asti",
+    "birak",
+    "gerid",
+    "liray",
+    "milya",
+    "turki",
+    "vodaf",
+    "yatir",
+    "yili"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "23.12 08:17:59  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): Hürriyet · Ege Denizi'nde 4 büyüklüğünde deprem",
+  "23.12 08:16:25  3 yeni haber",
   "23.12 08:01:38  5 yeni haber",
   "23.12 07:46:26  2 yeni haber",
   "23.12 07:31:23  3 yeni haber",
@@ -31999,9 +32075,7 @@
   "21.12 08:16:06  3 yeni haber",
   "21.12 08:01:41  3 yeni haber",
   "21.12 07:46:12  1 yeni haber",
-  "21.12 07:16:04  8 yeni haber",
-  "21.12 07:03:59  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): TRT Haber · Asgari ücrette kritik hafta",
-  "21.12 07:01:22  2 yeni haber"
+  "21.12 07:16:04  8 yeni haber"
  ],
  "otomatik": false
 }
