@@ -1,58 +1,5 @@
 {
  "haberler": {
-  "799965ca37a5": {
-   "id": "799965ca37a5",
-   "kaynak": "AA",
-   "baslik": "Arjantin'den Türkiye'ye iadesi sağlanan suç örgütü elebaşı Camgöz'ü taşıyan uçak İstanbul Havalimanı'na indi",
-   "ozet": "Brezilya ve Arjantin güvenlik birimleriyle yapılan işbirliği sonucunda Arjantin'de yakalanan ve Türkiye'ye iadesi sağlanan suç örgütü elebaşı Lider Camgöz'ü taşıyan uçak, İstanbul Havalimanı'na indi.",
-   "link": "https://www.aa.com.tr/tr/gundem/arjantinden-turkiyeye-iadesi-saglanan-suc-orgutu-elebasi-camgozu-tasiyan-ucak-istanbul-havalimanina-indi-/4164878",
-   "zaman": "2026-12-20T04:50:15+03:00",
-   "kelimeler": [
-    "arjan",
-    "camgo",
-    "den",
-    "eleba",
-    "haval",
-    "iades",
-    "indi",
-    "istan",
-    "na",
-    "orgut",
-    "sagla",
-    "suc",
-    "tasiy",
-    "turki",
-    "ucak",
-    "ye"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "d0f4bb3c57db": {
-   "id": "d0f4bb3c57db",
-   "kaynak": "AA",
-   "baslik": "Haaretz yazarı: İsrail'in BM askerlerine ölümcül saldırısı Suriye'den çekilme çağrılarını güçlendirdi",
-   "ozet": "İsrail'deki Haaretz gazetesi yazarı Zvi Barel, İsrail ordusunun Suriye'nin güneyindeki BM yerleşkesine düzenlediği saldırının, Türkiye'nin Suriye'deki siyasi-ekonomik varlığını güçlendirdiğini ileri sürdü.",
-   "link": "https://www.aa.com.tr/tr/dunya/haaretz-yazari-israilin-bm-askerlerine-olumcul-saldirisi-suriyeden-cekilme-cagrilarini-guclendirdi/4164876",
-   "zaman": "2026-12-20T04:46:36+03:00",
-   "kelimeler": [
-    "asker",
-    "bm",
-    "cagri",
-    "cekil",
-    "den",
-    "gucle",
-    "haare",
-    "in",
-    "israi",
-    "olumc",
-    "saldi",
-    "suriy",
-    "yazar"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "34dd540cd0f0": {
    "id": "34dd540cd0f0",
    "kaynak": "Sözcü",
@@ -23488,7 +23435,9 @@
    ],
    "durum": "yeni",
    "oncelikli": false,
-   "diger_kaynaklar": []
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "24cdf798581b": {
    "id": "24cdf798581b",
@@ -30421,7 +30370,10 @@
     "nebat"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "6a2c07295f63": {
    "id": "6a2c07295f63",
@@ -31102,6 +31054,51 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "b18d0356c8b4": {
+   "id": "b18d0356c8b4",
+   "kaynak": "TRT Haber",
+   "baslik": "Arap Koalisyonu: Suudi Arabistan'ın batısına yönelik füze ve İHA saldırıları engellendi",
+   "ozet": "Yemen'de meşru hükümeti destekleyen Suudi Arabistan öncülüğündeki Arap Koalisyonu, İran destekli Husiler tarafından Suudi Arabistan'ın batı bölgesine fırlatılan bir seyir füzesi ile bir insansız hava aracının İHA hava savunma sistemlerince engellenerek imha edildiğini duyurdu.",
+   "link": "https://www.trthaber.com/haber/dunya/arap-koalisyonu-suudi-arabistanin-batisina-yonelik-fuze-ve-iha-saldirilari-engellendi-967553.html",
+   "zaman": "2026-12-23T04:52:00+03:00",
+   "kelimeler": [
+    "arabi",
+    "arap",
+    "batis",
+    "engel",
+    "fuze",
+    "iha",
+    "in",
+    "koali",
+    "saldi",
+    "suudi",
+    "yonel"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "114e3f98e2c0"
+  },
+  "688b295d47c6": {
+   "id": "688b295d47c6",
+   "kaynak": "TRT Haber",
+   "baslik": "Katil İsrail, Lübnan'ın güneyinde Bint Cübeyl'i bombaladı",
+   "ozet": "Katil İsrail ordusu, Lübnan'ın güneyindeki ihlallerini sürdürerek Bint Cübeyl kentine bağlı Beraşit beldesinin çevresini bombaladı, Nebatiye kentinde ise 2 evi 4 insansız hava aracıyla İHA hedef aldı.",
+   "link": "https://www.trthaber.com/haber/dunya/katil-israil-lubnanin-guneyinde-bint-cubeyli-bombaladi-967554.html",
+   "zaman": "2026-12-23T04:54:00+03:00",
+   "kelimeler": [
+    "bint",
+    "bomba",
+    "cubey",
+    "guney",
+    "in",
+    "israi",
+    "katil",
+    "lubna"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "17a1214c52c4"
   }
  },
  "kayit": [
