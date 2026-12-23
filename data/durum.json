@@ -1,27 +1,5 @@
 {
  "haberler": {
-  "4db4827507b5": {
-   "id": "4db4827507b5",
-   "kaynak": "BBC Türkçe",
-   "baslik": "'Küba'da muhtemelen bir şeyler olacak' diyen Trump bir ABD işgali sinyali mi veriyor?",
-   "ozet": "ABD Başkanı Donald Trump, Küba rejiminin çöküşünün “yakında gerçekleşeceğini” açıklarken, uzmanlar BBC Dünya Servisi'ne önümüzdeki üç haftanın Havana için “özellikle tehlikeli bir dönem” olduğunu söylüyor.",
-   "link": "https://www.bbc.com/turkce/articles/cw782pzdnm2eo",
-   "zaman": "2026-12-20T17:12:40+03:00",
-   "kelimeler": [
-    "abd",
-    "diyen",
-    "isgal",
-    "kuba",
-    "muhte",
-    "olaca",
-    "seyle",
-    "sinya",
-    "trump",
-    "veriy"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "3607cc90f763": {
    "id": "3607cc90f763",
    "kaynak": "XHABER",
@@ -21567,7 +21545,8 @@
     "tanke"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "0a95f8fe6431": {
    "id": "0a95f8fe6431",
@@ -34874,9 +34853,190 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "c29fc6f2ccf4"
+  },
+  "1369a0c9225b": {
+   "id": "1369a0c9225b",
+   "kaynak": "AA",
+   "baslik": "60 saniyede ekonomide bugün (23 Aralık 2026)",
+   "ozet": "Bir bakışta ekonomide günün gelişmeleri. Halkbank'ın katkılarıyla…",
+   "link": "https://www.aa.com.tr/tr/ekonomi/60-saniyede-ekonomide-bugun-23-aralik-2026/4168674",
+   "zaman": "2026-12-23T15:47:47+03:00",
+   "kelimeler": [
+    "2026",
+    "23",
+    "60",
+    "arali",
+    "bugun",
+    "ekono",
+    "saniy"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "dced341661d7"
+  },
+  "6969a0acd145": {
+   "id": "6969a0acd145",
+   "kaynak": "AA",
+   "baslik": "60 saniyede bugün (23 Aralık 2026)",
+   "ozet": "Türkiye ve dünya gündeminin 60 saniyelik özeti. AJet'in katkılarıyla...",
+   "link": "https://www.aa.com.tr/tr/gundem/60-saniyede-bugun-23-aralik-2026/4168677",
+   "zaman": "2026-12-23T15:49:33+03:00",
+   "kelimeler": [
+    "2026",
+    "23",
+    "60",
+    "arali",
+    "bugun",
+    "saniy"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "dced341661d7"
+  },
+  "c24391cd2a75": {
+   "id": "c24391cd2a75",
+   "kaynak": "AA",
+   "baslik": "ABD ekonomisi üçüncü çeyrekte yüzde 4,3 büyüdü",
+   "ozet": "ABD ekonomisi, bu yılın üçüncü çeyreğinde yüzde 4,3 ile tahminler doğrultusunda büyüme kaydetti.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/abd-ekonomisi-ucuncu-ceyrekte-yuzde-4-3-buyudu/4168757",
+   "zaman": "2026-12-23T16:35:23+03:00",
+   "kelimeler": [
+    "abd",
+    "buyud",
+    "ceyre",
+    "ekono",
+    "ucunc",
+    "yuzde"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "57f8821af73a"
+  },
+  "8fee3994664d": {
+   "id": "8fee3994664d",
+   "kaynak": "AA",
+   "baslik": "Irak'ın Basra Limanı'nda iki petrol tankerine İHA ile saldırı düzenlendi",
+   "ozet": "Irak'ın güneyindeki Basra Limanı'nda iki petrol tankerine insansız hava aracıyla (İHA) saldırı düzenlendiği bildirildi.",
+   "link": "https://www.aa.com.tr/tr/dunya/irakin-basra-limaninda-iki-petrol-tankerine-iha-ile-saldiri-duzenlendi/4168780",
+   "zaman": "2026-12-23T16:44:40+03:00",
+   "kelimeler": [
+    "basra",
+    "duzen",
+    "iha",
+    "iki",
+    "in",
+    "irak",
+    "liman",
+    "nda",
+    "petro",
+    "saldi",
+    "tanke"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "c55061d08a6f"
+  },
+  "a671e7a1bcb6": {
+   "id": "a671e7a1bcb6",
+   "kaynak": "TRT Haber",
+   "baslik": "Bakan Göktaş: Çocuklarımızı algoritmaların insafına bırakmayacağız",
+   "ozet": "Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş, \"Çocuklarımızın üstün yararı, her türlü ticari menfaatin üzerindedir. Her zaman vurguladığım gibi, çocuklarımızı algoritmaların insafına bırakamayız, bırakmayacağız.\" ifadelerini kullandı.",
+   "link": "https://www.trthaber.com/haber/gundem/bakan-goktas-cocuklarimizi-algoritmalarin-insafina-birakmayacagiz-967657.html",
+   "zaman": "2026-12-23T16:58:00+03:00",
+   "kelimeler": [
+    "algor",
+    "bakan",
+    "birak",
+    "cocuk",
+    "gokta",
+    "insaf"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "80be0d9bd302": {
+   "id": "80be0d9bd302",
+   "kaynak": "AA",
+   "baslik": "Etnospor Kültür Festivali'nin 2027'de Rusya'da düzenlenmesi planlanıyor",
+   "ozet": "Yurt dışında ilk kez bu yıl Suudi Arabistan'da düzenlenen Etnospor Kültür Festivali'nin gelecek yıl Rusya'da gerçekleştirilmesi için görüşmeler yapıldı.",
+   "link": "https://www.aa.com.tr/tr/spor/etnospor-kultur-festivalinin-2027de-rusyada-duzenlenmesi-planlaniyor/4168809",
+   "zaman": "2026-12-23T16:58:44+03:00",
+   "kelimeler": [
+    "2027",
+    "duzen",
+    "etnos",
+    "festi",
+    "kultu",
+    "nin",
+    "planl",
+    "rusya"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "6700aeb3cd8e": {
+   "id": "6700aeb3cd8e",
+   "kaynak": "AA",
+   "baslik": "İsrail ordusu, Suriye'nin Kuneytra ilinde tarlalarını süren 5 çiftçiyi alıkoydu",
+   "ozet": "İsrail ordusunun, Suriye'nin güneyindeki Kuneytra ilinin orta kesiminde yer alan Ruveyhine köyünde tarlalarını süren 5 çiftçiyi alıkoyduğu bildirildi.",
+   "link": "https://www.aa.com.tr/tr/dunya/israil-ordusu-suriyenin-kuneytra-ilinde-tarlalarini-suren-5-ciftciyi-alikoydu/4168820",
+   "zaman": "2026-12-23T17:01:41+03:00",
+   "kelimeler": [
+    "aliko",
+    "ciftc",
+    "ilind",
+    "israi",
+    "kuney",
+    "nin",
+    "ordus",
+    "suren",
+    "suriy",
+    "tarla"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "9a72aaeb900b": {
+   "id": "9a72aaeb900b",
+   "kaynak": "TRT Haber",
+   "baslik": "İmamoğlu davası mütalaasında ihale ve konut usulsüzlükleri anlatıldı",
+   "ozet": "\"İmamoğlu çıkar amaçlı suç örgütü\" davasında, cumhuriyet savcısının esas hakkındaki mütalaasında, İstanbul Büyükşehir Belediyesi İBB ve iştiraklerinin konut projeleri, ihaleleri ve hak ediş ödemeleri üzerinden örgüte menfaat sağlanmasına ilişkin eylemler anlatıldı.",
+   "link": "https://www.trthaber.com/haber/gundem/imamoglu-davasi-mutalaasinda-ihale-ve-konut-usulsuzlukleri-anlatildi-967658.html",
+   "zaman": "2026-12-23T17:04:00+03:00",
+   "kelimeler": [
+    "anlat",
+    "davas",
+    "ihale",
+    "imamo",
+    "konut",
+    "mutal",
+    "usuls"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "6cc4042ecc17": {
+   "id": "6cc4042ecc17",
+   "kaynak": "AA",
+   "baslik": "Din İşleri Yüksek Kuruluna 7 uzman yardımcısı alınacak",
+   "ozet": "Diyanet İşleri Başkanlığı Din İşleri Yüksek Kuruluna 7 uzman yardımcısı alınacak.",
+   "link": "https://www.aa.com.tr/tr/gundem/din-isleri-yuksek-kuruluna-7-uzman-yardimcisi-alinacak/4168830",
+   "zaman": "2026-12-23T17:11:13+03:00",
+   "kelimeler": [
+    "alina",
+    "din",
+    "isler",
+    "kurul",
+    "uzman",
+    "yardi",
+    "yukse"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "23.12 17:16:47  5 yeni haber",
   "23.12 17:01:31  2 yeni haber",
   "23.12 16:46:18  9 yeni haber",
   "23.12 16:31:45  8 yeni haber",
@@ -35075,8 +35235,7 @@
   "21.12 16:46:06  10 yeni haber",
   "21.12 16:31:23  5 yeni haber",
   "21.12 16:16:37  1 yeni haber",
-  "21.12 16:07:53  16 yeni haber",
-  "21.12 15:46:07  5 yeni haber"
+  "21.12 16:07:53  16 yeni haber"
  ],
  "otomatik": false
 }
