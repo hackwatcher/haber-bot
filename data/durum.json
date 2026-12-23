@@ -1,47 +1,5 @@
 {
  "haberler": {
-  "d763a9a1a1ea": {
-   "id": "d763a9a1a1ea",
-   "kaynak": "NTV",
-   "baslik": "22 gün önce evlilik teklif etmişti. 19 yaşındaki İrem'i silahla öldürdü",
-   "ozet": "Diyarbakır'da Özgür Aktaş isimli kişi, 22 gün önce evlilik teklifinde bulunduğu 19 yaşındaki sevgilisi İrem Beyaz'ı silahla vurarak öldürdü.",
-   "link": "https://www.ntv.com.tr/turkiye/22-gun-once-evlilik-teklif-etmisti-19-yasindaki-iremi-silahla-oldurdu-1756421",
-   "zaman": "2026-12-20T13:34:42+03:00",
-   "kelimeler": [
-    "19",
-    "22",
-    "etmis",
-    "evlil",
-    "gun",
-    "irem",
-    "oldur",
-    "silah",
-    "tekli",
-    "yasin"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "f8e2ae88e0f2"
-  },
-  "56098ce4ad74": {
-   "id": "56098ce4ad74",
-   "kaynak": "TRT Haber",
-   "baslik": "Karda piknik yapmaya giden grup mahsur kaldı",
-   "ozet": "Mersin'in Erdemli ilçesinde kar nedeniyle yolda mahsur kalan araçtaki 4 kişi kurtarıldı. Arkadaş grubunun karda piknik yapmaya gittiği, dönerken mahsur kaldıkları öğrenildi.",
-   "link": "https://www.trthaber.com/haber/turkiye/karda-piknik-yapmaya-giden-grup-mahsur-kaldi-967231.html",
-   "zaman": "2026-12-20T13:32:00+03:00",
-   "kelimeler": [
-    "giden",
-    "grup",
-    "kaldi",
-    "karda",
-    "mahsu",
-    "pikni",
-    "yapma"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "637f940c9dde": {
    "id": "637f940c9dde",
    "kaynak": "Hürriyet",
@@ -31417,7 +31375,10 @@
     "yerin"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "dd0b318ffe86": {
    "id": "dd0b318ffe86",
@@ -33356,7 +33317,8 @@
    "diger_kaynaklar": [
     "NTV",
     "TRT Haber",
-    "BBC Türkçe"
+    "BBC Türkçe",
+    "Hürriyet"
    ]
   },
   "bde8968675d9": {
@@ -33943,9 +33905,237 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "948439ccac36": {
+   "id": "948439ccac36",
+   "kaynak": "AA",
+   "baslik": "AA'nın \"Tanık\" eserindeki fotoğraflar \"Gazze'nin Susturulamayan Tanıkları Paneli\"nde sergilendi",
+   "ozet": "Radyo ve Televizyon Üst Kurulu (RTÜK) Başkanı Mehmet Daniş, Anadolu Ajansının (AA) İsrail'in Gazze'deki saldırılarını belgelediği \"Kanıt\", \"Tanık\" ve \"Sanık\" üçlemesinin gelecek kuşaklara bıraktığı önemli bir tarihi vesika olduğunu söyledi.",
+   "link": "https://www.aa.com.tr/tr/gundem/aanin-tanik-eserindeki-fotograflar-gazzenin-susturulamayan-taniklari-panelinde-sergilendi/4168417",
+   "zaman": "2026-12-23T13:16:50+03:00",
+   "kelimeler": [
+    "aa",
+    "eseri",
+    "fotog",
+    "gazze",
+    "nde",
+    "nin",
+    "panel",
+    "sergi",
+    "sustu",
+    "tanik"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "87513c157de0": {
+   "id": "87513c157de0",
+   "kaynak": "TRT Haber",
+   "baslik": "Hatay'da trafodan kablo çalan hırsızlar 16 mahalleyi elektriksiz bıraktı",
+   "ozet": "Hatay'ın Kırıkhan ilçesinde elektrik dağıtım tesisindeki trafodan 72 metre bakır kablo çalınması nedeniyle 16 mahallede elektrik kesintisi yaşandı.",
+   "link": "https://www.trthaber.com/haber/turkiye/hatayda-trafodan-kablo-calan-hirsizlar-16-mahalleyi-elektriksiz-birakti-967622.html",
+   "zaman": "2026-12-23T13:20:00+03:00",
+   "kelimeler": [
+    "16",
+    "birak",
+    "calan",
+    "elekt",
+    "hatay",
+    "hirsi",
+    "kablo",
+    "mahal",
+    "trafo"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "0fd7167d2824": {
+   "id": "0fd7167d2824",
+   "kaynak": "TRT Haber",
+   "baslik": "Yerin derinliklerinden gelen numuneler TPAO laboratuvarlarında ekonomik değere dönüşüyor",
+   "ozet": "Türkiye Petrolleri Anonim Ortaklığı TPAO ARGE Merkezi, yurt içi ve dışındaki sondaj faaliyetlerinden elde edilen kayaç, su, petrol ve doğal gaz numunelerini ileri teknolojiyle analiz ederek hem enerji arama ve üretim süreçlerine bilimsel destek sağlıyor hem de yerli imkanların…",
+   "link": "https://www.trthaber.com/haber/gundem/yerin-derinliklerinden-gelen-numuneler-tpao-laboratuvarlarinda-ekonomik-degere-donusuyor-967624.html",
+   "zaman": "2026-12-23T13:27:00+03:00",
+   "kelimeler": [
+    "deger",
+    "derin",
+    "donus",
+    "ekono",
+    "gelen",
+    "labor",
+    "numun",
+    "tpao",
+    "yerin"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "a1774f062d83"
+  },
+  "46cb4520f9c0": {
+   "id": "46cb4520f9c0",
+   "kaynak": "TRT Haber",
+   "baslik": "MEB'den özel eğitim ihtiyacı olan bireylere erken telafi eğitimi düzenlemesi",
+   "ozet": "Milli Eğitim Bakanlığı MEB özel eğitim ihtiyacı olan bireylere yönelik erken telafi eğitimi uygulamasını hayata geçirecek.",
+   "link": "https://www.trthaber.com/haber/egitim/mebden-ozel-egitim-ihtiyaci-olan-bireylere-erken-telafi-egitimi-duzenlemesi-967623.html",
+   "zaman": "2026-12-23T13:30:00+03:00",
+   "kelimeler": [
+    "birey",
+    "den",
+    "duzen",
+    "egiti",
+    "erken",
+    "ihtiy",
+    "meb",
+    "ozel",
+    "telaf"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "90c74f537271": {
+   "id": "90c74f537271",
+   "kaynak": "AA",
+   "baslik": "Almanya Ekonomi ve Enerji Bakanı Reiche'den \"nükleer enerjiden çıkış kararını gözden geçirme\" çağrısı",
+   "ozet": "Almanya Ekonomi ve Enerji Bakanı Katherina Reiche, ülkesinin Nisan 2023'te son nükleer reaktörlerini devre dışı bırakmasıyla hayata geçirilen nükleer enerjiden çıkış kararının yeniden gözden geçirilmesi gerektiğini belirtti.",
+   "link": "https://www.aa.com.tr/tr/dunya/almanya-ekonomi-ve-enerji-bakani-reicheden-nukleer-enerjiden-cikis-kararini-gozden-gecirme-cagrisi/4168426",
+   "zaman": "2026-12-23T13:31:34+03:00",
+   "kelimeler": [
+    "alman",
+    "bakan",
+    "cagri",
+    "cikis",
+    "den",
+    "ekono",
+    "enerj",
+    "gecir",
+    "gozde",
+    "karar",
+    "nukle",
+    "reich"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "909ed3357c43": {
+   "id": "909ed3357c43",
+   "kaynak": "Hürriyet",
+   "baslik": "Bakan Gürlek'ten Tayfun Kahraman açıklaması",
+   "ozet": "Adalet Bakanı Akın Gürlek, Anayasa Mahkemesi'nin (AYM) Gezi Parkı davası hükümlüsü Tayfun Kahraman hakkında verdiği ikinci hak ihlali kararına ilişkin, \"Yerel mahkeme, ihlal kararının gereğini yerine getirdi.",
+   "link": "https://www.hurriyet.com.tr/gundem/bakan-gurlekten-tayfun-kahraman-aciklamasi-43424179",
+   "zaman": "2026-12-23T13:33:00+03:00",
+   "kelimeler": [
+    "acikl",
+    "bakan",
+    "gurle",
+    "kahra",
+    "tayfu",
+    "ten"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "978dfc822377"
+  },
+  "29334a240e9a": {
+   "id": "29334a240e9a",
+   "kaynak": "AA",
+   "baslik": "Rusya ocakta benzin ithalatını sürdürecek",
+   "ozet": "Rusya Başbakan Yardımcısı Aleksandr Novak, akaryakıt ihracatına yönelik kısıtlamaların ocak ortasında tekrar gözden geçirileceğini belirterek, Ocak 2027'de benzin ithalatına devam edileceğini bildirdi.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/rusya-ocakta-benzin-ithalatini-surdurecek/4168431",
+   "zaman": "2026-12-23T13:34:12+03:00",
+   "kelimeler": [
+    "benzi",
+    "ithal",
+    "ocakt",
+    "rusya",
+    "surdu"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "8eb54f96ae08": {
+   "id": "8eb54f96ae08",
+   "kaynak": "TRT Haber",
+   "baslik": "ASELSAN, GÖKBAĞI projesiyle 198 uyduluk haberleşme sistemi kuracak",
+   "ozet": "ASELSANın haberleşme alanında yarım asra yaklaşan birikiminin uzay teknolojilerindeki yansıması olan GÖKBAĞI Haberleşme Uydu Takımı, yurt içinde ve dışında stratejik kazanımlar sağlayacak.",
+   "link": "https://www.trthaber.com/haber/savunma/aselsan-gokbagi-projesiyle-198-uyduluk-haberlesme-sistemi-kuracak-967625.html",
+   "zaman": "2026-12-23T13:35:00+03:00",
+   "kelimeler": [
+    "198",
+    "asels",
+    "gokba",
+    "haber",
+    "kurac",
+    "proje",
+    "siste",
+    "uydul"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
+  },
+  "dc8c1ed37d2d": {
+   "id": "dc8c1ed37d2d",
+   "kaynak": "XHABER",
+   "baslik": "Trump, Türkiye-İsrail ilişkileri hakkında konuştu:",
+   "ozet": "— \"Erdoğan benim tarafımda, dolayısıyla İsrail'in de tarafında. — İsrail, Türkiye'ye o kadar yakın değil ama ben yakınım. Cumhurbaşkanı Erdoğan'a büyük saygı duyuyorum. — Türkiye'nin İsrail açısından çok iyi olacağına inanıyorum.",
+   "link": "https://t.me/sahinozkan000/31409",
+   "zaman": "2026-12-23T13:37:58+03:00",
+   "tg_kanal": "sahinozkan000",
+   "tg_metin": "Trump, Türkiye-İsrail ilişkileri hakkında konuştu:\n— \"Erdoğan benim tarafımda, dolayısıyla İsrail'in de tarafında.\n— İsrail, Türkiye'ye o kadar yakın değil ama ben yakınım. Cumhurbaşkanı Erdoğan'a büyük saygı duyuyorum.\n— Türkiye'nin İsrail açısından çok iyi olacağına inanıyorum. Cumhurbaşkanı Erdoğan'la son derece özel bir ilişkim var.\n— İnsanlar Suriye'deki yönetimi devirenin aslında Türkiye olduğunun farkında değil. Bunu yapan Erdoğan'dı. Kendisi bundan bahsetmiyor, bahsetmek zorunda da değil.\n— Erdoğan, Orta Doğu'da çok güçlü bir lider ve muazzam bir orduya sahip. İnsanlar ordusunun ne kadar büyük olduğunun farkında değil.\"\n(Haskologlu)",
+   "tg_foto_url": "https://cdn4.telesco.pe/file/lbQu6ZC0R8f2ns9Dhhi6HtCoH-bBW4hRv19aBm8SE2jCKoTO9G0F5Pc4089dzU5gX4TKzMh4kIV9Tm1nE7DzTQVb9W_t2barWZS_VfW_GZbz1VE8FVPodlN11cMAaTR_SY3QQGQwZmmWUsKfoHdYof2eItlG5Je270-MNPjv1yKR6Fvl7xZksJN8wBUUDCro-vwYSri1SsvITeu_ncrYEk3zszJg53VEe5kTUXRqF3Nc4SulmK1wDfHSg-ahH9imW086Gf-CZlaxtS-g-mI0P2U-OZKzcNwLgF3frtl0lxdDSCUqBjFPfaGGpbyskw3s9GObU9FpYDRFD4cvR-127Q",
+   "tg_video_url": "https://cdn4.telesco.pe/file/be5a19d437.mp4?token=lnn5p0B7zqldK40xtlB34RGNUA598GRs6yEC1kZhkXmKfigd6XDZNUvmMcZv9C3oU13INn7qxdwVMlrkfiRAtho8olBTIkbNOAVasI9VMAK2Ee-eI5oh4lLtxSj6211KHLS9DQQcTMFGZsK2eyNrozfIp9tManJdwGVJrbILfijIbGVHCQgQ1rI1woOEFIgsliFHOayuRwULv-oMHc9OzQZwE-HICV2A0HQ36cigPT7nUXbWeQTHmf55LVCf14DFKYToIntn6BzDFQG6F_fRPnu7kOqMTIbyuHi9oL0vsa_IcpVD76mozwfQarJPluUREWyuspepUWTa4ecbs9sxdQ",
+   "kelimeler": [
+    "hakki",
+    "ilisk",
+    "israi",
+    "konus",
+    "trump",
+    "turki"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "f70c07022727": {
+   "id": "f70c07022727",
+   "kaynak": "AA",
+   "baslik": "Yunanistan'da son 8 yılın en büyük grip salgını yaşanıyor",
+   "ozet": "Yunanistan'da son 8 yılın en büyük grip salgını yaşanırken grip ve Kovid-19 nedeniyle bir haftada 13 kişi hayatını kaybetti.",
+   "link": "https://www.aa.com.tr/tr/dunya/yunanistanda-son-8-yilin-en-buyuk-grip-salgini-yasaniyor/4168437",
+   "zaman": "2026-12-23T13:38:10+03:00",
+   "kelimeler": [
+    "buyuk",
+    "grip",
+    "salgi",
+    "yasan",
+    "yilin",
+    "yunan"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "0e65684ad78e": {
+   "id": "0e65684ad78e",
+   "kaynak": "AA",
+   "baslik": "Fransa Dışişleri Bakanı Barrot: Önceliğimiz, Ukrayna hava sahasını korumak",
+   "ozet": "Fransa Dışişleri Bakanı Jean-Noel Barrot, Rus füzelerini durdurabilecek savunma sistemlerine sahip olmak gerektiğini belirterek, \"Önceliğimiz, Ukrayna hava sahasını korumak.\" dedi.",
+   "link": "https://www.aa.com.tr/tr/dunya/fransa-disisleri-bakani-barrot-onceligimiz-ukrayna-hava-sahasini-korumak/4168441",
+   "zaman": "2026-12-23T13:40:14+03:00",
+   "kelimeler": [
+    "bakan",
+    "barro",
+    "disis",
+    "frans",
+    "hava",
+    "korum",
+    "oncel",
+    "sahas",
+    "ukray"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "23.12 13:46:15  9 yeni haber",
   "23.12 13:31:37  3 yeni haber",
   "23.12 13:16:19  7 yeni haber",
   "23.12 13:01:35  4 yeni haber",
@@ -34144,8 +34334,7 @@
   "21.12 13:21:10  11 yeni haber",
   "21.12 13:01:40  9 yeni haber",
   "21.12 12:46:35  7 yeni haber",
-  "21.12 12:31:20  6 yeni haber",
-  "21.12 12:16:09  9 yeni haber"
+  "21.12 12:31:20  6 yeni haber"
  ],
  "otomatik": false
 }
