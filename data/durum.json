@@ -1,28 +1,5 @@
 {
  "haberler": {
-  "2f4a3728d78e": {
-   "id": "2f4a3728d78e",
-   "kaynak": "Hürriyet",
-   "baslik": "15 Temmuz Şehitler Köprüsü'nde alevli gece! Otomobil yandı, trafik kilitlendi",
-   "ozet": "15 Temmuz Şehitler Köprüsü'nde seyir halindeki otomobil alev aldı. Yangın nedeniyle 2 şerit kapatıldı, trafik aksadı. Alevlerin yükseldiği anlar kameraya yansıdı.",
-   "link": "https://www.hurriyet.com.tr/gundem/15-temmuz-sehitler-koprusunde-alevli-gece-otomobil-yandi-trafik-kilitlendi-43420424",
-   "zaman": "2026-12-20T06:39:00+03:00",
-   "kelimeler": [
-    "15",
-    "alevl",
-    "gece",
-    "kilit",
-    "kopru",
-    "nde",
-    "otomo",
-    "sehit",
-    "temmu",
-    "trafi",
-    "yandi"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "d6c40c3fdd49": {
    "id": "d6c40c3fdd49",
    "kaynak": "Hürriyet",
@@ -31163,7 +31140,10 @@
     "yasin"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "40bd90cb22bd": {
    "id": "40bd90cb22bd",
@@ -31315,9 +31295,52 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "75734f344149": {
+   "id": "75734f344149",
+   "kaynak": "TRT Haber",
+   "baslik": "Soluk borusuna yiyecek kaçan öğrenci Heimlich manevrasıyla kurtuldu",
+   "ozet": "İstanbul Gaziosmanpaşa'da ilköğretim okulunda soluk borusuna yiyecek kaçan öğrenci, kantincinin yaptığı Heimlich manevrası sayesinde kurtuldu.",
+   "link": "https://www.trthaber.com/haber/turkiye/soluk-borusuna-yiyecek-kacan-ogrenci-heimlich-manevrasiyla-kurtuldu-967550.html",
+   "zaman": "2026-12-23T02:28:00+03:00",
+   "kelimeler": [
+    "borus",
+    "heiml",
+    "kacan",
+    "kurtu",
+    "manev",
+    "ogren",
+    "soluk",
+    "yiyec"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "3a47163f8334": {
+   "id": "3a47163f8334",
+   "kaynak": "TRT Haber",
+   "baslik": "Usta oyuncu ve yönetmen Clint Eastwood 96 yaşında hayatını kaybetti",
+   "ozet": "Oscar ödüllü oyuncu ve yönetmen Clint Eastwood, 96 yaşında hayatını kaybetti. Temsilcisi Susie Arons yaptığı açıklamada, \"Carmel, Kaliforniya'daki çiftliğinde, yemyeşil tepeler ile yaşlı meşe ve çam ağaçları arasında huzur içinde vefat etti.\" dedi.",
+   "link": "https://www.trthaber.com/haber/dunya/usta-oyuncu-ve-yonetmen-clint-eastwood-96-yasinda-hayatini-kaybetti-967565.html",
+   "zaman": "2026-12-23T06:30:00+03:00",
+   "kelimeler": [
+    "96",
+    "clint",
+    "eastw",
+    "hayat",
+    "kaybe",
+    "oyunc",
+    "usta",
+    "yasin",
+    "yonet"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "0da3a9b0cb23"
   }
  },
  "kayit": [
+  "23.12 06:46:19  1 yeni haber",
   "23.12 06:31:24  3 yeni haber",
   "23.12 06:16:21  1 yeni haber",
   "23.12 05:31:21  1 yeni haber",
@@ -31516,8 +31539,7 @@
   "21.12 05:46:21  3 yeni haber",
   "21.12 04:01:30  1 yeni haber",
   "21.12 03:41:30  2 yeni haber",
-  "21.12 03:11:15  1 yeni haber",
-  "21.12 02:46:00  1 yeni haber"
+  "21.12 03:11:15  1 yeni haber"
  ],
  "otomatik": false
 }
