@@ -1,50 +1,5 @@
 {
  "haberler": {
-  "67bb2dc89c9f": {
-   "id": "67bb2dc89c9f",
-   "kaynak": "AA",
-   "baslik": "Avrupa'daki bazı teşkilatların, Rusya'yla paylaşabileceği endişesiyle ABD'den istihbarat gizlediği iddiası",
-   "ozet": "Avrupa'daki bazı istihbarat teşkilatlarının, Ukrayna'nın düzenleyeceği saldırılarla ilgili bazı bilgileri Rusya'ya ifşa edebileceğinden endişelendikleri için ABD ile paylaşmayı azalttığı öne sürüldü.",
-   "link": "https://www.aa.com.tr/tr/dunya/avrupadaki-bazi-teskilatlarin-rusyayla-paylasabilecegi-endisesiyle-abdden-istihbarat-gizledigi-iddiasi/4165349",
-   "zaman": "2026-12-20T20:33:54+03:00",
-   "kelimeler": [
-    "abd",
-    "avrup",
-    "bazi",
-    "daki",
-    "den",
-    "endis",
-    "gizle",
-    "iddia",
-    "istih",
-    "payla",
-    "rusya",
-    "teski",
-    "yla"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "c78e700e110e": {
-   "id": "c78e700e110e",
-   "kaynak": "BBC Türkçe",
-   "baslik": "CHP lideri Kemal Kılıçdaroğlu Diyarbakır'da hangi mesajları verdi?",
-   "ozet": "CHP Genel Başkanı Kemal Kılıçdaroğlu, mutlak butlan kararıyla yeniden döndüğü parti liderliğinde ilk kez Diyarbakır'a gitti. Kılıçdaroğlu ziyarette Yeni Parti'nin İzleme Komisyonu'na üye vermemesini eleştirdi.",
-   "link": "https://www.bbc.com/turkce/articles/c60rrw5wkg22o",
-   "zaman": "2026-12-20T20:42:17+03:00",
-   "kelimeler": [
-    "chp",
-    "diyar",
-    "hangi",
-    "kemal",
-    "kilic",
-    "lider",
-    "mesaj",
-    "verdi"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "8a5a8b9366a3": {
    "id": "8a5a8b9366a3",
    "kaynak": "NTV",
@@ -20889,7 +20844,8 @@
     "yunan"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "918ead2d46d7": {
    "id": "918ead2d46d7",
@@ -34465,7 +34421,10 @@
     "yeni"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "af516b021264": {
    "id": "af516b021264",
@@ -35005,7 +34964,10 @@
     "yeni"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "22ea36a29d10": {
    "id": "22ea36a29d10",
@@ -35154,9 +35116,112 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "36f44c20cb93": {
+   "id": "36f44c20cb93",
+   "kaynak": "TRT Haber",
+   "baslik": "Fransa'da cumhurbaşkanı seçiminin yeni tarihleri 11 ve 25 Nisan olarak belirlendi",
+   "ozet": "Fransada gelecek yıl yapılacak 2 turlu cumhurbaşkanı seçimleri için daha önce belirlenen tarihler, muhalefet partilerinin itirazı üzerine değiştirilirken, yeni seçim tarihleri 11 ve 25 Nisan oldu.",
+   "link": "https://www.trthaber.com/haber/dunya/fransada-cumhurbaskani-seciminin-yeni-tarihleri-11-ve-25-nisan-olarak-belirlendi-967672.html",
+   "zaman": "2026-12-23T20:12:00+03:00",
+   "kelimeler": [
+    "11",
+    "25",
+    "belir",
+    "cumhu",
+    "frans",
+    "nisan",
+    "secim",
+    "tarih",
+    "yeni"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "2cdb5a93fb7c"
+  },
+  "01738006fd2a": {
+   "id": "01738006fd2a",
+   "kaynak": "TRT Haber",
+   "baslik": "Bakan Fidan bazı büyükelçilikler için yeni görevleri tebliğ etti",
+   "ozet": "Dışişleri Bakanı Hakan Fidan, bazı büyükelçilik ve daimi temsilcilikler için yeni görevleri tebliğ etti.",
+   "link": "https://www.trthaber.com/haber/gundem/bakan-fidan-bazi-buyukelcilikler-icin-yeni-gorevleri-teblig-etti-967671.html",
+   "zaman": "2026-12-23T20:25:00+03:00",
+   "kelimeler": [
+    "bakan",
+    "bazi",
+    "buyuk",
+    "etti",
+    "fidan",
+    "gorev",
+    "tebli",
+    "yeni"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "41743f66fa82"
+  },
+  "27e4380b5736": {
+   "id": "27e4380b5736",
+   "kaynak": "TRT Haber",
+   "baslik": "İsrail bağlantılı dinleme skandalında Yunanistan Başbakanı Miçotakis'in yeğenine gözaltı kararı",
+   "ozet": "Yunanistan'daki İsrail bağlantılı dinleme skandalına ilişkin duruşmada mahkeme, dönemin Başbakanlık Genel Sekreteri ve aynı zamanda Başbakan Kiryakos Miçotakis'in yeğeni olan Grigoris Dimitriadis'in gözaltına alınarak savcılığa sevk edilmesine karar verdi.",
+   "link": "https://www.trthaber.com/haber/dunya/israil-baglantili-dinleme-skandalinda-yunanistan-basbakani-micotakisin-yegenine-gozalti-karari-967673.html",
+   "zaman": "2026-12-23T20:28:00+03:00",
+   "kelimeler": [
+    "bagla",
+    "basba",
+    "dinle",
+    "gozal",
+    "in",
+    "israi",
+    "karar",
+    "micot",
+    "skand",
+    "yegen",
+    "yunan"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "6a5b7f6e2d2f"
+  },
+  "24a5fa0750d2": {
+   "id": "24a5fa0750d2",
+   "kaynak": "TRT Haber",
+   "baslik": "Ekrem İmamoğlu ile 3 sanığın yargılandığı casusluk davası",
+   "ozet": "\"İmamoğlu çıkar amaçlı suç örgütü\" davası kapsamında tutuklanmasının ardından İstanbul Büyükşehir Belediye İBB Başkanlığı görevinden uzaklaştırılan Ekrem İmamoğlu ile Hüseyin Gün, Necati Özkan ve Merdan Yanardağ hakkında \"casusluk\" suçundan 20'şer yıla kadar hapis cezası…",
+   "link": "https://www.trthaber.com/haber/gundem/ekrem-imamoglu-ile-3-sanigin-yargilandigi-casusluk-davasi-967674.html",
+   "zaman": "2026-12-23T20:29:00+03:00",
+   "kelimeler": [
+    "casus",
+    "davas",
+    "ekrem",
+    "imamo",
+    "sanig",
+    "yargi"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "e1ba921175e6": {
+   "id": "e1ba921175e6",
+   "kaynak": "TRT Haber",
+   "baslik": "İngiltere'de grip vakalarında artış bekleniyor",
+   "ozet": "İngiltere'de erken başlayan grip sezonu nedeniyle hastanelerdeki doluluk oranlarının ve vakaların aile üyelerinin bir araya geldiği Noel kutlamaları sonrası daha da artması beklenirken, hastanelerde çalışanlara ve ziyaretçilere maske takmaları tavsiye edildi.",
+   "link": "https://www.trthaber.com/haber/dunya/ingilterede-grip-vakalarinda-artis-bekleniyor-967675.html",
+   "zaman": "2026-12-23T20:35:00+03:00",
+   "kelimeler": [
+    "artis",
+    "bekle",
+    "grip",
+    "ingil",
+    "vakal"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "23.12 20:46:06  2 yeni haber",
   "23.12 20:31:28  5 yeni haber",
   "23.12 20:16:17  4 yeni haber",
   "23.12 20:02:20  6 yeni haber",
@@ -35355,8 +35420,7 @@
   "21.12 19:32:11  1 yeni haber",
   "21.12 19:32:11  Akış okunamadı: AA: HTTPSConnectionPool(host='www.aa.com.tr', port=443): Read timed out. (read timeout=20)",
   "21.12 19:16:10  3 yeni haber",
-  "21.12 19:01:30  8 yeni haber",
-  "21.12 18:46:08  4 yeni haber"
+  "21.12 19:01:30  8 yeni haber"
  ],
  "otomatik": false
 }
