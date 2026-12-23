@@ -1,27 +1,5 @@
 {
  "haberler": {
-  "c0c9da4caffa": {
-   "id": "c0c9da4caffa",
-   "kaynak": "AA",
-   "baslik": "Güneydoğu Anadolu'nun hububat ihracatı 11 ayda 3,3 milyar dolara ulaştı",
-   "ozet": "Güneydoğu Anadolu Bölgesi'nin hububat, bakliyat, yağlı tohumlar ve mamulleri ihracatı, yılın 11 ayında geçen yılın aynı dönemine göre yüzde 3,9 artarak 3,3 milyar dolara ulaştı.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/guneydogu-anadolunun-hububat-ihracati-11-ayda-3-3-milyar-dolara-ulasti/4165033",
-   "zaman": "2026-12-20T12:47:43+03:00",
-   "kelimeler": [
-    "11",
-    "anado",
-    "ayda",
-    "dolar",
-    "guney",
-    "hubub",
-    "ihrac",
-    "milya",
-    "nun",
-    "ulast"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "b2d157f63559": {
    "id": "b2d157f63559",
    "kaynak": "AA",
@@ -32827,7 +32805,10 @@
     "veril"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "1806e72a0e03": {
    "id": "1806e72a0e03",
@@ -33436,7 +33417,10 @@
     "yildi"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "AA"
+   ]
   },
   "803f3890456b": {
    "id": "803f3890456b",
@@ -33545,9 +33529,158 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "7903163902c4": {
+   "id": "7903163902c4",
+   "kaynak": "TRT Haber",
+   "baslik": "Aç kalan geyik yerleşim yerine indi",
+   "ozet": "Ankara'nın Beypazarı ilçesi Kaplan Mahallesi'ndeki cami avlusuna inen geyik, güvenlik kameralarınca görüntülendi.",
+   "link": "https://www.trthaber.com/haber/yasam/ac-kalan-geyik-yerlesim-yerine-indi-967607.html",
+   "zaman": "2026-12-23T11:27:00+03:00",
+   "kelimeler": [
+    "ac",
+    "geyik",
+    "indi",
+    "kalan",
+    "yerin",
+    "yerle"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "978dfc822377": {
+   "id": "978dfc822377",
+   "kaynak": "AA",
+   "baslik": "Adalet Bakanı Gürlek, İstanbul 13. Ağır Ceza Mahkemesinin \"Tayfun Kahraman\" kararını değerlendirdi",
+   "ozet": "Adalet Bakanı Akın Gürlek, İstanbul 13. Ağır Ceza Mahkemesinin \"Tayfun Kahraman\" ile ilgili kararına ilişkin, \"Yerel mahkeme ihlal kararının gereğini yerine getirdi. Orada ihlal kararı gerekçesini tam olarak mahkemenin yerine koymamasıydı.\" dedi.",
+   "link": "https://www.aa.com.tr/tr/gundem/adalet-bakani-gurlek-istanbul-13-agir-ceza-mahkemesinin-tayfun-kahraman-kararini-degerlendirdi/4168254",
+   "zaman": "2026-12-23T12:24:35+03:00",
+   "kelimeler": [
+    "13",
+    "adale",
+    "agir",
+    "bakan",
+    "ceza",
+    "deger",
+    "gurle",
+    "istan",
+    "kahra",
+    "karar",
+    "mahke",
+    "tayfu"
+   ],
+   "durum": "yeni",
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "NTV"
+   ]
+  },
+  "bde8968675d9": {
+   "id": "bde8968675d9",
+   "kaynak": "AA",
+   "baslik": "Bilim insanları, 13 milyar yıldan daha uzun süredir var olduğu tahmin edilen bir yıldız keşfetti",
+   "ozet": "Gökbilimciler, sıra dışı kimyasal bileşimiyle evrenin ilk yıldızlarının oluşumuna ışık tutabilecek, 13 milyar yıldan daha uzun süredir var olduğu tahmin edilen bir yıldız keşfetti.",
+   "link": "https://www.aa.com.tr/tr/dunya/bilim-insanlari-13-milyar-yildan-daha-uzun-suredir-var-oldugu-tahmin-edilen-bir-yildiz-kesfetti/4168265",
+   "zaman": "2026-12-23T12:27:56+03:00",
+   "kelimeler": [
+    "13",
+    "bilim",
+    "edile",
+    "insan",
+    "kesfe",
+    "milya",
+    "oldug",
+    "sured",
+    "tahmi",
+    "uzun",
+    "yilda",
+    "yildi"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "5d0a21443f8e"
+  },
+  "c02fb4dcf122": {
+   "id": "c02fb4dcf122",
+   "kaynak": "TRT Haber",
+   "baslik": "Asgari ücret artışını fırsata çevirmek isteyen işletmeler mercek altında",
+   "ozet": "Ticaret Bakanlığı ekipleri, asgari ücretin açıklanması nedeniyle fahiş fiyat denetimlerine ağırlık verdi. Haksız fiyat artışı yapan işletmelere aykırılık başına 2027'de 230 bin 882 liradan 2 milyon 308 bin 836 liraya kadar para cezası uygulanabilecek.",
+   "link": "https://www.trthaber.com/haber/ekonomi/asgari-ucret-artisini-firsata-cevirmek-isteyen-isletmeler-mercek-altinda-967618.html",
+   "zaman": "2026-12-23T12:42:00+03:00",
+   "kelimeler": [
+    "altin",
+    "artis",
+    "asgar",
+    "cevir",
+    "firsa",
+    "islet",
+    "istey",
+    "merce",
+    "ucret"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
+  },
+  "6a92d3de7879": {
+   "id": "6a92d3de7879",
+   "kaynak": "TRT Haber",
+   "baslik": "İletişim Başkanlığı, Türkiye Marka İzleme Sistemi verilerini paylaştı",
+   "ozet": "İletişim Başkanlığı, Türkiye Marka İzleme Sistemi verilerine göre 137 ülkede Türk dizilerinin yayınlandığını ve son 30 günde Türk şarkılarının 56 ülkenin müzik listelerine girdiğini açıkladı.",
+   "link": "https://www.trthaber.com/haber/gundem/iletisim-baskanligi-turkiye-marka-izleme-sistemi-verilerini-paylasti-967619.html",
+   "zaman": "2026-12-23T12:45:00+03:00",
+   "kelimeler": [
+    "baska",
+    "ileti",
+    "izlem",
+    "marka",
+    "payla",
+    "siste",
+    "turki",
+    "veril"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "784b3838ef5b"
+  },
+  "26bb68536334": {
+   "id": "26bb68536334",
+   "kaynak": "NTV",
+   "baslik": "Cumhurbaşkanı Erdoğan: Diploma tezgahının farkındayız",
+   "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, \"Diploma tezgahının farkındayız. Türk siyasetine virüs bulaştırmaya çalışanları tanıyoruz.\" dedi.",
+   "link": "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-diploma-tezgahinin-farkindayiz-1756886",
+   "zaman": "2026-12-23T12:50:16+03:00",
+   "kelimeler": [
+    "cumhu",
+    "diplo",
+    "erdog",
+    "farki",
+    "tezga"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "e3452f37753e": {
+   "id": "e3452f37753e",
+   "kaynak": "NTV",
+   "baslik": "Bakan Gürlek'ten Tayfun Kahraman açıklaması",
+   "ozet": "Adalet Bakanı Akın Gürlek, yerel mahkemenin Gezi Parkı davasında tutuklu Tayfun Kahraman hakkındaki kararına ilişkin \"Tutukluluğu ayrıntılı olarak gerekçelendirdi.\" dedi.",
+   "link": "https://www.ntv.com.tr/turkiye/bakan-gurlekten-tayfun-kahraman-aciklamasi-1756888",
+   "zaman": "2026-12-23T12:50:29+03:00",
+   "kelimeler": [
+    "acikl",
+    "bakan",
+    "gurle",
+    "kahra",
+    "tayfu",
+    "ten"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "978dfc822377"
   }
  },
  "kayit": [
+  "23.12 12:52:46  4 yeni haber",
   "23.12 12:46:21  8 yeni haber",
   "23.12 12:33:59  Paylaşıldı (otomatik, 7 slaytlık karusel + Reels + Facebook_reels): AA · Kendi kendini geliştiren yapay zeka yarışı, sektördeki \"güvenlik istif",
   "23.12 12:31:19  9 yeni haber",
@@ -33746,8 +33879,7 @@
   "21.12 12:16:09  9 yeni haber",
   "21.12 12:05:17  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): TRT Haber · Aile ve Gençlik Fonu ile bu ay 1 milyar 42 milyon lira ödeme yapıldı",
   "21.12 12:01:35  15 yeni haber",
-  "21.12 11:46:08  8 yeni haber",
-  "21.12 11:31:24  11 yeni haber"
+  "21.12 11:46:08  8 yeni haber"
  ],
  "otomatik": false
 }
