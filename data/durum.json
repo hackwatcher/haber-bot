@@ -1,25 +1,5 @@
 {
  "haberler": {
-  "9ed2fcf9fa4a": {
-   "id": "9ed2fcf9fa4a",
-   "kaynak": "Hürriyet",
-   "baslik": "Milli Savunma Bakanlığı acı haberi duyurdu: Van'da bir asker şehit oldu",
-   "ozet": "Başkale'deki hudut karakolunda görevi başında rahatsızlanarak hastaneye kaldırılan Piyade Er Mehmet Emin Topuz, doktorların tüm müdahalelerine rağmen kurtarılamayarak şehit düştü.",
-   "link": "https://www.hurriyet.com.tr/gundem/milli-savunma-bakanligi-aci-haberi-duyurdu-vanda-bir-asker-sehit-oldu-43420435",
-   "zaman": "2026-12-20T07:49:00+03:00",
-   "kelimeler": [
-    "aci",
-    "asker",
-    "bakan",
-    "duyur",
-    "milli",
-    "savun",
-    "sehit",
-    "van"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "cd8ef45a0468": {
    "id": "cd8ef45a0468",
    "kaynak": "Hürriyet",
@@ -31715,9 +31695,114 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "7d85189210a4": {
+   "id": "7d85189210a4",
+   "kaynak": "TRT Haber",
+   "baslik": "Rusya'nın Ukrayna'ya saldırılarında Noel ateşkesinden saatler önce 7 kişi öldü",
+   "ozet": "Ukraynalı yetkililer çarşamba günü yaptıkları açıklamada, Rusya'nın Ukrayna'ya balistik füzeler fırlattığını ve Noel ateşkesinin yürürlüğe girmesinden saatler önce düzenlenen saldırılarda en az 7 kişinin hayatını kaybettiğini bildirdi.",
+   "link": "https://www.trthaber.com/haber/dunya/rusyanin-ukraynaya-saldirilarinda-noel-ateskesinden-saatler-once-7-kisi-oldu-967573.html",
+   "zaman": "2026-12-23T07:40:00+03:00",
+   "kelimeler": [
+    "atesk",
+    "kisi",
+    "nin",
+    "noel",
+    "rusya",
+    "saatl",
+    "saldi",
+    "ukray",
+    "ya"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "0e3a6c6417a6": {
+   "id": "0e3a6c6417a6",
+   "kaynak": "TRT Haber",
+   "baslik": "Bursa'da köfteci dükkanında 1 gün arayla ikinci yangın",
+   "ozet": "Bursa'nın Osmangazi ilçesinde bir köfteci dükkanının çatısında çıkan yangın, bitişikteki iş yerlerine sıçramadan söndürüldü. Aynı işletmede dün akşam da yangın çıktığı öğrenildi.",
+   "link": "https://www.trthaber.com/haber/turkiye/bursada-kofteci-dukkaninda-1-gun-arayla-ikinci-yangin-967574.html",
+   "zaman": "2026-12-23T07:41:00+03:00",
+   "kelimeler": [
+    "arayl",
+    "bursa",
+    "dukka",
+    "gun",
+    "ikinc",
+    "kofte",
+    "yangi"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "bae6651720e0": {
+   "id": "bae6651720e0",
+   "kaynak": "TRT Haber",
+   "baslik": "Avustralya'dan siber saldırı uyarısı: Taktikler artık daha karmaşık",
+   "ozet": "Avustralya istihbarat yetkilileri, işletmelere ve kamu kurumlarına yönelik siber saldırıların sıklık, karmaşıklık ve süreklilik bakımından arttığı uyarısında bulundu.",
+   "link": "https://www.trthaber.com/haber/dunya/avustralyadan-siber-saldiri-uyarisi-taktikler-artik-daha-karmasik-967575.html",
+   "zaman": "2026-12-23T07:45:00+03:00",
+   "kelimeler": [
+    "artik",
+    "avust",
+    "dan",
+    "karma",
+    "saldi",
+    "siber",
+    "takti",
+    "uyari"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "25b71b169113": {
+   "id": "25b71b169113",
+   "kaynak": "TRT Haber",
+   "baslik": "OpenAI bazı ortaklarına halka açık olmayan gelişmiş yapay zeka modelleri sunuyor",
+   "ozet": "OpenAI, seçili ortaklarına müşterilerine halka açık olarak sunduğundan daha gelişmiş yapay zeka modellerine erişim sağlayan Voyager adlı yeni bir programı pazartesi günü duyurdu.",
+   "link": "https://www.trthaber.com/haber/dunya/openai-bazi-ortaklarina-halka-acik-olmayan-gelismis-yapay-zeka-modelleri-sunuyor-967576.html",
+   "zaman": "2026-12-23T07:48:00+03:00",
+   "kelimeler": [
+    "acik",
+    "bazi",
+    "gelis",
+    "halka",
+    "model",
+    "olmay",
+    "opena",
+    "ortak",
+    "sunuy",
+    "yapay",
+    "zeka"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "00e44def6adf": {
+   "id": "00e44def6adf",
+   "kaynak": "TRT Haber",
+   "baslik": "Anthropic yapay zekayı daha iyi denetlemek için Claude'un kurallarını güncelledi",
+   "ozet": "Anthropic, yapay zeka modellerini yöneten ve \"anayasa\" olarak adlandırılan kuralları, ajanların gruplar halinde çalışırken gerçekleştirdiği eylemleri daha iyi düzenlemek amacıyla güncelledi.",
+   "link": "https://www.trthaber.com/haber/dunya/anthropic-yapay-zekayi-daha-iyi-denetlemek-icin-claudeun-kurallarini-guncelledi-967577.html",
+   "zaman": "2026-12-23T07:50:00+03:00",
+   "kelimeler": [
+    "anthr",
+    "claud",
+    "denet",
+    "gunce",
+    "iyi",
+    "kural",
+    "un",
+    "yapay",
+    "zekay"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "23.12 08:01:38  5 yeni haber",
   "23.12 07:46:26  2 yeni haber",
   "23.12 07:31:23  3 yeni haber",
   "23.12 07:23:01  14 yeni haber",
@@ -31916,8 +32001,7 @@
   "21.12 07:46:12  1 yeni haber",
   "21.12 07:16:04  8 yeni haber",
   "21.12 07:03:59  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): TRT Haber · Asgari ücrette kritik hafta",
-  "21.12 07:01:22  2 yeni haber",
-  "21.12 06:31:26  1 yeni haber"
+  "21.12 07:01:22  2 yeni haber"
  ],
  "otomatik": false
 }
