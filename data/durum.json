@@ -1,67 +1,5 @@
 {
  "haberler": {
-  "769f687aca89": {
-   "id": "769f687aca89",
-   "kaynak": "Sözcü",
-   "baslik": "MHK soruşturmasında TFF yöneticisi Okan Terzi ve Orhan Terzi dahil 3 tutuklama",
-   "ozet": "",
-   "link": "https://www.sozcu.com.tr/mhk-sorusturmasi-yeni-gelisme-21-aralik-2026-p392541",
-   "zaman": "2026-12-21T22:44:08+03:00",
-   "kelimeler": [
-    "dahil",
-    "mhk",
-    "okan",
-    "orhan",
-    "sorus",
-    "terzi",
-    "tff",
-    "tutuk",
-    "yonet"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "e31093ad3ab2": {
-   "id": "e31093ad3ab2",
-   "kaynak": "NTV",
-   "baslik": "Yabancı sevgilisinin 1,5 yıldır gümrükte takılıp kaldığını sanıyor, 2 milyon lira gönderdi",
-   "ozet": "58 yaşındaki bir adam yabancı sevgilisinin 1,5 yıldır gümrükte takılı kaldığını sanıyor. Eşref amca sevgilisini kurtarmak için televizyon programlarına çıktı.",
-   "link": "https://www.ntv.com.tr/turkiye/yabanci-sevgilisinin-15-yildir-gumrukte-takilip-kaldigini-saniyor-2-milyon-lira-gonderdi-1756614",
-   "zaman": "2026-12-21T22:44:40+03:00",
-   "kelimeler": [
-    "gonde",
-    "gumru",
-    "kaldi",
-    "lira",
-    "milyo",
-    "saniy",
-    "sevgi",
-    "takil",
-    "yaban",
-    "yildi"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "4137a354d4d7": {
-   "id": "4137a354d4d7",
-   "kaynak": "AA",
-   "baslik": "Trabzonspor'da puan kayıpları sürdü",
-   "ozet": "Kocaelispor'a sahasında 1-0 yenilen bordo-mavililer, bu sezonki resmi maçlarda ilk kez art arda 3 yenilgi yaşadı .",
-   "link": "https://www.aa.com.tr/tr/spor/trabzonsporda-puan-kayiplari-surdu/4166501",
-   "zaman": "2026-12-21T22:44:23+03:00",
-   "kelimeler": [
-    "kayip",
-    "puan",
-    "surdu",
-    "trabz"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "TRT Haber"
-   ]
-  },
   "fbe53cc69ecb": {
    "id": "fbe53cc69ecb",
    "kaynak": "AA",
@@ -24725,7 +24663,8 @@
     "ye"
    ],
    "durum": "yeni",
-   "oncelikli": true
+   "oncelikli": true,
+   "diger_kaynaklar": []
   },
   "ff78e55bc354": {
    "id": "ff78e55bc354",
@@ -36015,9 +35954,82 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "b6d44bc38cd5"
+  },
+  "35fc4b4802be": {
+   "id": "35fc4b4802be",
+   "kaynak": "TRT Haber",
+   "baslik": "Bakan Çiftçi: Van'ın Muradiye ilçesine 230 yaşam konteyneri sevk edildi",
+   "ozet": "İçişleri Bakanı Mustafa Çiftçi, Van'ın Muradiye ilçesinde meydana gelen depremlerin ardından bölgeye 230 yaşam konteyneri sevk edildiğini, 118'inin kurulumunun tamamlandığını ve 112'sinin kurulumunun sürdüğünü açıkladı.",
+   "link": "https://www.trthaber.com/haber/gundem/bakan-ciftci-vanin-muradiye-ilcesine-230-yasam-konteyneri-sevk-edildi-967806.html",
+   "zaman": "2026-12-24T22:24:00+03:00",
+   "kelimeler": [
+    "230",
+    "bakan",
+    "ciftc",
+    "edild",
+    "ilces",
+    "in",
+    "konte",
+    "murad",
+    "sevk",
+    "van",
+    "yasam"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "4a8dc5d7b92a"
+  },
+  "ce46775a9d53": {
+   "id": "ce46775a9d53",
+   "kaynak": "AA",
+   "baslik": "Beşiktaş, Eskişehirspor'u 5 golle geçerek kupada son 16 turuna yükseldi",
+   "ozet": "Ziraat Türkiye Kupası 5. turunda Nesine 3. Lig takımlarından Eskişehirspor'u konuk eden Beşiktaş, rakibini 5-0 yenerek son 16 turuna yükseldi.",
+   "link": "https://www.aa.com.tr/tr/spor/besiktas-eskisehirsporu-5-golle-gecerek-kupada-son-16-turuna-yukseldi/4170404",
+   "zaman": "2026-12-24T22:27:28+03:00",
+   "kelimeler": [
+    "16",
+    "besik",
+    "eskis",
+    "gecer",
+    "golle",
+    "kupad",
+    "turun",
+    "yukse"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "1648712d3f19": {
+   "id": "1648712d3f19",
+   "kaynak": "AA",
+   "baslik": "ABD'li Kongre Üyesi Green'den \"sınırları müzakere edilecek şekilde\" Filistin Devleti'nin tanınması çağrısı",
+   "ozet": "ABD'de Temsilciler Meclisi'nin Demokrat Üyesi Al Green, Başkan Donald Trump'a gönderdiği bildiride, Filistin Devleti'nin \"sınırları müzakere edilecek şekilde\" egemenliğinin tanınması çağrısı yaptı.",
+   "link": "https://www.aa.com.tr/tr/dunya/abdli-kongre-uyesi-greenden-sinirlari-muzakere-edilecek-sekilde-filistin-devletinin-taninmasi-cagrisi/4170406",
+   "zaman": "2026-12-24T22:30:29+03:00",
+   "kelimeler": [
+    "abd",
+    "cagri",
+    "den",
+    "devle",
+    "edile",
+    "filis",
+    "green",
+    "kongr",
+    "li",
+    "muzak",
+    "nin",
+    "sekil",
+    "sinir",
+    "tanin",
+    "uyesi"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "01438d2297da"
   }
  },
  "kayit": [
+  "24.12 22:46:06  1 yeni haber",
   "24.12 22:31:54  4 yeni haber",
   "24.12 22:16:03  3 yeni haber",
   "24.12 22:01:58  5 yeni haber",
@@ -36216,8 +36228,7 @@
   "22.12 21:31:27  5 yeni haber",
   "22.12 21:12:28  4 yeni haber",
   "22.12 20:52:29  3 yeni haber",
-  "22.12 20:31:25  6 yeni haber",
-  "22.12 20:01:36  2 yeni haber"
+  "22.12 20:31:25  6 yeni haber"
  ],
  "otomatik": false
 }
