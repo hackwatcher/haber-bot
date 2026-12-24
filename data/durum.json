@@ -1,47 +1,5 @@
 {
  "haberler": {
-  "85103782421b": {
-   "id": "85103782421b",
-   "kaynak": "AA",
-   "baslik": "Filozof Byung-Chul Han, toplumsal bağların zayıflamasının, insanı bağımlılığa sürüklediğini vurguladı",
-   "ozet": "Güney Kore doğumlu Alman filozof Byung-Chul Han, bireysel özgürlük anlayışının toplumsal bağları zayıflattığını, insanları yalnızlığa ve bağımlılığa sürüklediğini belirtti.",
-   "link": "https://www.aa.com.tr/tr/kultur/filozof-byung-chul-han-toplumsal-baglarin-zayiflamasinin-insani-bagimliliga-surukledigini-vurguladi/4166439",
-   "zaman": "2026-12-21T21:03:02+03:00",
-   "kelimeler": [
-    "bagim",
-    "bagla",
-    "byung",
-    "chul",
-    "filoz",
-    "han",
-    "insan",
-    "suruk",
-    "toplu",
-    "vurgu",
-    "zayif"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "3c03e8c416ea": {
-   "id": "3c03e8c416ea",
-   "kaynak": "AA",
-   "baslik": "Haldun Dormen, vefatının birinci yılında son rejisiyle anılacak",
-   "ozet": "Türk tiyatrosunun önemli isimlerinden Haldun Dormen, vefatının birinci yılında son kez yönetmen koltuğuna oturduğu \"Hisseli Harikalar Kumpanyası\" müzikaliyle anılacak.",
-   "link": "https://www.aa.com.tr/tr/kultur/haldun-dormen-vefatinin-birinci-yilinda-son-rejisiyle-anilacak/4166449",
-   "zaman": "2026-12-21T21:15:59+03:00",
-   "kelimeler": [
-    "anila",
-    "birin",
-    "dorme",
-    "haldu",
-    "rejis",
-    "vefat",
-    "yilin"
-   ],
-   "durum": "yeni",
-   "oncelikli": true
-  },
   "da1d5de5815d": {
    "id": "da1d5de5815d",
    "kaynak": "AA",
@@ -18333,7 +18291,8 @@
     "turki"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "cbaa75031e1e": {
    "id": "cbaa75031e1e",
@@ -23596,7 +23555,8 @@
    "durum": "yeni",
    "oncelikli": false,
    "diger_kaynaklar": [
-    "TRT Haber"
+    "TRT Haber",
+    "Sözcü"
    ]
   },
   "b478843bd7e8": {
@@ -36138,9 +36098,98 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "b6bb8c6dbc7f"
+  },
+  "079e120e0138": {
+   "id": "079e120e0138",
+   "kaynak": "TRT Haber",
+   "baslik": "Savunma Sanayii Başkanı Görgün: KAAN 15 dakika süren uçuşunda 10 bin feet irtifaya ulaştı",
+   "ozet": "Savunma Sanayii Başkanı Haluk Görgün, \"KAAN, 15 dakika süren uçuşunda 10 bin feet irtifaya ve 230 knot sürate ulaştı\" dedi.",
+   "link": "https://www.trthaber.com/haber/savunma/savunma-sanayii-baskani-gorgun-kaan-15-dakika-suren-ucusunda-10-bin-feet-irtifaya-ulasti-967801.html",
+   "zaman": "2026-12-24T20:54:00+03:00",
+   "kelimeler": [
+    "10",
+    "15",
+    "baska",
+    "bin",
+    "feet",
+    "gorgu",
+    "irtif",
+    "kaan",
+    "sanay",
+    "savun",
+    "suren",
+    "ucusu",
+    "ulast"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "c2350c96c437": {
+   "id": "c2350c96c437",
+   "kaynak": "AA",
+   "baslik": "İran ordusu: Hürmüz Boğazı’nda mayına çarpan petrol tankerinde patlama meydana geldi",
+   "ozet": "İran ordusu, Hürmüz Boğazı’nda mayına çarpan petrol tankerinde patlama meydana geldiğini duyurdu.",
+   "link": "https://www.aa.com.tr/tr/dunya/iran-ordusu-hurmuz-bogazi-nda-mayina-carpan-petrol-tankerinde-patlama-meydana-geldi/4170340",
+   "zaman": "2026-12-24T21:01:23+03:00",
+   "kelimeler": [
+    "bogaz",
+    "carpa",
+    "geldi",
+    "hurmu",
+    "iran",
+    "mayin",
+    "meyda",
+    "nda",
+    "ordus",
+    "patla",
+    "petro",
+    "tanke"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "813ebb84431c"
+  },
+  "d38416296e83": {
+   "id": "d38416296e83",
+   "kaynak": "Sözcü",
+   "baslik": "Hürmüz Boğazı'nda patlama",
+   "ozet": "",
+   "link": "https://www.sozcu.com.tr/son-dakika-hurmuz-bogazi-nda-patlama-p393441",
+   "zaman": "2026-12-24T21:02:53+03:00",
+   "kelimeler": [
+    "bogaz",
+    "hurmu",
+    "nda",
+    "patla"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "813ebb84431c"
+  },
+  "d22e50422553": {
+   "id": "d22e50422553",
+   "kaynak": "AA",
+   "baslik": "Trabzonspor, Ziraat Türkiye Kupası'nda son 16 turuna yükseldi",
+   "ozet": "Trabzonspor, Ziraat Türkiye Kupası 5. eleme turunda Sebatspor'u 4-1 yenerek son 16 turuna yükseldi.",
+   "link": "https://www.aa.com.tr/tr/spor/trabzonspor-ziraat-turkiye-kupasinda-son-16-turuna-yukseldi/4170343",
+   "zaman": "2026-12-24T21:05:33+03:00",
+   "kelimeler": [
+    "16",
+    "kupas",
+    "nda",
+    "trabz",
+    "turki",
+    "turun",
+    "yukse",
+    "ziraa"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "8061d4deb53f"
   }
  },
  "kayit": [
+  "24.12 21:16:28  1 yeni haber",
   "24.12 21:01:59  1 yeni haber",
   "24.12 20:31:51  4 yeni haber",
   "24.12 20:16:11  1 yeni haber",
@@ -36339,8 +36388,7 @@
   "22.12 19:46:09  3 yeni haber",
   "22.12 19:34:51  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): AA · Antalya'da 9 Esenlik Merkezi faaliyete geçti",
   "22.12 19:32:21  5 yeni haber",
-  "22.12 19:16:49  4 yeni haber",
-  "22.12 18:46:18  2 yeni haber"
+  "22.12 19:16:49  4 yeni haber"
  ],
  "otomatik": false
 }
