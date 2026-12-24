@@ -1,29 +1,5 @@
 {
  "haberler": {
-  "0627c589741d": {
-   "id": "0627c589741d",
-   "kaynak": "AA",
-   "baslik": "Husiler: Suudi Arabistan'ın Yemen'e yönelik saldırılarında 28 sivil hayatını kaybetti",
-   "ozet": "Yemen'deki İran destekli Husiler, Suudi Arabistan'ın son 48 saatte düzenlediği saldırılarda 28 sivilin hayatını kaybettiğini, 72 kişinin yaralandığını duyurdu.",
-   "link": "https://www.aa.com.tr/tr/dunya/husiler-suudi-arabistanin-yemene-yonelik-saldirilarinda-28-sivil-hayatini-kaybetti/4166546",
-   "zaman": "2026-12-21T23:23:08+03:00",
-   "kelimeler": [
-    "28",
-    "arabi",
-    "hayat",
-    "husil",
-    "in",
-    "kaybe",
-    "saldi",
-    "sivil",
-    "suudi",
-    "yemen",
-    "yonel"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": []
-  },
   "4d248a10af92": {
    "id": "4d248a10af92",
    "kaynak": "NTV",
@@ -52,29 +28,6 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "4fa53b2d9643"
-  },
-  "17ddbb243920": {
-   "id": "17ddbb243920",
-   "kaynak": "TRT Haber",
-   "baslik": "Bangladeş'te çok sayıda banka, siber saldırı endişesiyle dijital hizmetlerini kısıtladı",
-   "ozet": "Bangladeş'te banka hesaplarından izinsiz para çekildiğine ilişkin iddialar ve siber saldırı tehditlerinin ardından çok sayıda banka, siber güvenlik endişeleri nedeniyle dijital bankacılık hizmetlerine kısıtlama getirdi.",
-   "link": "https://www.trthaber.com/haber/dunya/bangladeste-cok-sayida-banka-siber-saldiri-endisesiyle-dijital-hizmetlerini-kisitladi-967379.html",
-   "zaman": "2026-12-21T23:28:00+03:00",
-   "kelimeler": [
-    "bangl",
-    "banka",
-    "dijit",
-    "endis",
-    "hizme",
-    "kisit",
-    "saldi",
-    "sayid",
-    "siber",
-    "te"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "2aba852f8477"
   },
   "b3000272a027": {
    "id": "b3000272a027",
@@ -24390,7 +24343,8 @@
     "yurut"
    ],
    "durum": "yeni",
-   "oncelikli": true
+   "oncelikli": true,
+   "diger_kaynaklar": []
   },
   "62fd8ba08e4b": {
    "id": "62fd8ba08e4b",
@@ -34864,7 +34818,10 @@
     "ye"
    ],
    "durum": "yeni",
-   "oncelikli": true
+   "oncelikli": true,
+   "diger_kaynaklar": [
+    "AA"
+   ]
   },
   "a57b366f0a25": {
    "id": "a57b366f0a25",
@@ -35566,7 +35523,8 @@
    "durum": "yeni",
    "oncelikli": false,
    "diger_kaynaklar": [
-    "TRT Haber"
+    "TRT Haber",
+    "Hürriyet"
    ]
   },
   "fa3cccedb7f0": {
@@ -35937,9 +35895,104 @@
    ],
    "durum": "engelli",
    "oncelikli": true
+  },
+  "25320042bab2": {
+   "id": "25320042bab2",
+   "kaynak": "AA",
+   "baslik": "MSB: KAAN-1'in ilk uçuşu, milli havacılık ve savunma sanayimiz açısından tarihi bir dönüm noktasıdır",
+   "ozet": "Milli Savunma Bakanlığı (MSB), Hava Kuvvetleri Komutanlığının tecrübe ve katkılarıyla TUSAŞ tarafından geliştirilen KAAN-1'in ilk uçuşunun milli havacılık ve savunma sanayisi açısından tarihi bir dönüm noktası olduğunu bildirdi.",
+   "link": "https://www.aa.com.tr/tr/gundem/msb-kaan-1in-ilk-ucusu-milli-havacilik-ve-savunma-sanayimiz-acisindan-tarihi-bir-donum-noktasidir/4170428",
+   "zaman": "2026-12-24T22:59:30+03:00",
+   "kelimeler": [
+    "acisi",
+    "donum",
+    "havac",
+    "ilk",
+    "in",
+    "kaan",
+    "milli",
+    "msb",
+    "nokta",
+    "sanay",
+    "savun",
+    "tarih",
+    "ucusu"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "928706178e34": {
+   "id": "928706178e34",
+   "kaynak": "AA",
+   "baslik": "Bakan Çiftçi: Van'daki depremlerin ardından bölgede müdahale ve iyileştirme çalışmaları aralıksız sürüyor",
+   "ozet": "İçişleri Bakanı Mustafa Çiftçi, Van'ın Muradiye ilçesinde 20 ve 21 Aralık'ta meydana gelen 5,7 ve 5,4 büyüklüğündeki depremlerin ardından bölgede müdahale ve iyileştirme çalışmalarının aralıksız sürdüğünü bildirdi.",
+   "link": "https://www.aa.com.tr/tr/gundem/bakan-ciftci-vandaki-depremlerin-ardindan-bolgede-mudahale-ve-iyilestirme-calismalari-araliksiz-suruyor/4170433",
+   "zaman": "2026-12-24T23:10:53+03:00",
+   "kelimeler": [
+    "arali",
+    "ardin",
+    "bakan",
+    "bolge",
+    "calis",
+    "ciftc",
+    "daki",
+    "depre",
+    "iyile",
+    "mudah",
+    "suruy",
+    "van"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "27974c1199a4"
+  },
+  "cf7062f48b06": {
+   "id": "cf7062f48b06",
+   "kaynak": "Hürriyet",
+   "baslik": "BDDK'dan kredi kartı limitlerine yeni düzenleme",
+   "ozet": "Bankacılık Düzenleme ve Denetleme Kurumu (BDDK), mevcut kredi kartlarının kullanılmayan limitlerinin azaltılmasına ilişkin hükümleri yürürlükten kaldırdı.",
+   "link": "https://www.hurriyet.com.tr/gundem/bddkdan-kredi-karti-limitlerine-yeni-duzenleme-43426104",
+   "zaman": "2026-12-24T23:14:41+03:00",
+   "kelimeler": [
+    "bddk",
+    "dan",
+    "duzen",
+    "karti",
+    "kredi",
+    "limit",
+    "yeni"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "987ec81c309c"
+  },
+  "3c20cb6c6c02": {
+   "id": "3c20cb6c6c02",
+   "kaynak": "AA",
+   "baslik": "İsim benzerliği nedeniyle Bulgaristan'da 3 ay tutuklu kalan gurbetçi Türkiye'ye getirildi",
+   "ozet": "Bulgaristan'da isim benzerliği nedeniyle tutuklandığını belirten Türk vatandaşı Sacettin Demir, yürütülen girişimler sonucu 3 ay sonra tahliye edilerek Türkiye'ye getirildi.",
+   "link": "https://www.aa.com.tr/tr/gundem/isim-benzerligi-nedeniyle-bulgaristanda-3-ay-tutuklu-kalan-gurbetci-turkiyeye-getirildi/4170438",
+   "zaman": "2026-12-24T23:20:04+03:00",
+   "kelimeler": [
+    "ay",
+    "benze",
+    "bulga",
+    "getir",
+    "gurbe",
+    "isim",
+    "kalan",
+    "neden",
+    "turki",
+    "tutuk",
+    "ye"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "21b1cf0ba0bd"
   }
  },
  "kayit": [
+  "24.12 23:31:22  1 yeni haber",
   "24.12 23:16:07  2 yeni haber",
   "24.12 23:01:27  2 yeni haber",
   "24.12 22:46:06  1 yeni haber",
@@ -36138,8 +36191,7 @@
   "22.12 22:16:22  3 yeni haber",
   "22.12 22:07:19  2 yeni haber",
   "22.12 21:46:05  5 yeni haber",
-  "22.12 21:31:27  5 yeni haber",
-  "22.12 21:12:28  4 yeni haber"
+  "22.12 21:31:27  5 yeni haber"
  ],
  "otomatik": false
 }
