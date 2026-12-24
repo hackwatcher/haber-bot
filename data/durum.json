@@ -35447,7 +35447,10 @@
     "ye"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "f0fde881e474": {
    "id": "f0fde881e474",
@@ -35725,6 +35728,26 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "39b5065ad54f": {
+   "id": "39b5065ad54f",
+   "kaynak": "TRT Haber",
+   "baslik": "ABD ve Çin, Busan mutabakatını uzatma konusunda anlaştı",
+   "ozet": "ABD Hazine Bakanı Bessent, ABD ile Çin'in Busan mutabakatını 6 ay uzatarak 10 Temmuz 2027'ye kadar yürürlükte tutma konusunda anlaştığını duyurdu.",
+   "link": "https://www.trthaber.com/haber/dunya/abd-ve-cin-busan-mutabakatini-uzatma-konusunda-anlasti-967692.html",
+   "zaman": "2026-12-24T04:16:00+03:00",
+   "kelimeler": [
+    "abd",
+    "anlas",
+    "busan",
+    "cin",
+    "konus",
+    "mutab",
+    "uzatm"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "9ca56b0cb5e8"
   }
  },
  "kayit": [
