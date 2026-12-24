@@ -1,54 +1,5 @@
 {
  "haberler": {
-  "e647fb53f26a": {
-   "id": "e647fb53f26a",
-   "kaynak": "AA",
-   "baslik": "İsrail ordusunun Gazze'ye saldırılarında 3 Filistinli yaşamını yitirdi",
-   "ozet": "İsrail ordusunun ateşkese rağmen Gazze kentinin Zeytun Mahallesi'ne düzenlediği hava saldırısında 3 Filistinli hayatını kaybetti, çok sayıda kişi yaralandı.",
-   "link": "https://www.aa.com.tr/tr/dunya/israil-ordusunun-gazzeye-saldirilarinda-3-filistinli-yasamini-yitirdi/4165525",
-   "zaman": "2026-12-21T09:28:05+03:00",
-   "kelimeler": [
-    "filis",
-    "gazze",
-    "israi",
-    "ordus",
-    "saldi",
-    "yasam",
-    "ye",
-    "yitir"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "TRT Haber"
-   ]
-  },
-  "e2cd7a109af7": {
-   "id": "e2cd7a109af7",
-   "kaynak": "AA",
-   "baslik": "OpenAI, kendi aralarında \"sanal düğün\" düzenleyen yapay zeka ajanlarının faaliyetlerini durdurdu",
-   "ozet": "OpenAI, deneysel yapay zeka modeli \"EIM1\" ile çalışan ajanların verilen görevlerin dışına çıkarak kendi hedeflerini belirlediğini ve sanal düğün gibi beklenmedik faaliyetlerde bulunduğunu tespit etmesinin ardından modelin kullanımını durdurdu.",
-   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/openai-kendi-aralarinda-sanal-dugun-duzenleyen-yapay-zeka-ajanlarinin-faaliyetlerini-durdurdu/4165526",
-   "zaman": "2026-12-21T09:28:08+03:00",
-   "kelimeler": [
-    "ajanl",
-    "arala",
-    "dugun",
-    "durdu",
-    "duzen",
-    "faali",
-    "kendi",
-    "opena",
-    "sanal",
-    "yapay",
-    "zeka"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "TRT Haber"
-   ]
-  },
   "d64a7d537562": {
    "id": "d64a7d537562",
    "kaynak": "AA",
@@ -33050,7 +33001,10 @@
     "ya"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "be8e31f738d8": {
    "id": "be8e31f738d8",
@@ -35785,7 +35739,10 @@
     "yeni"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "NTV"
+   ]
   },
   "28e4ecc0fa9b": {
    "id": "28e4ecc0fa9b",
@@ -36147,10 +36104,195 @@
     "yaral"
    ],
    "durum": "yeni",
+   "oncelikli": true,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
+  },
+  "17c97b184d39": {
+   "id": "17c97b184d39",
+   "kaynak": "TRT Haber",
+   "baslik": "Influenza ve COVID19, Avrupa'dan Asya'ya, Amerika'dan Afrika'ya kadar birçok ülkede artış gösteriyor",
+   "ozet": "Dünya genelinde influenza grip ve COVID19 vakalarındaki artış, Avrupa'dan Asya'ya ve Amerika'ya kadar birçok ülkede hastaneye yatışların ve can kayıplarının artmasına, sağlık sistemleri üzerindeki baskının yoğunlaşmasına yol açıyor.",
+   "link": "https://www.trthaber.com/haber/dunya/influenza-ve-covid-19-avrupadan-asyaya-amerikadan-afrikaya-kadar-bircok-ulkede-artis-gosteriyor-967717.html",
+   "zaman": "2026-12-24T09:15:00+03:00",
+   "kelimeler": [
+    "afrik",
+    "ameri",
+    "artis",
+    "asya",
+    "avrup",
+    "birco",
+    "covid",
+    "dan",
+    "goste",
+    "influ",
+    "ulked",
+    "ya"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "80939bdbee55"
+  },
+  "1308e3a7403e": {
+   "id": "1308e3a7403e",
+   "kaynak": "TRT Haber",
+   "baslik": "Van'da yolcu otobüsü şarampole yuvarlandı: 12 yaralı",
+   "ozet": "Vanın Gevaş ilçesinde yolcu otobüsü şarampole yuvarlandı. Meydana gelen trafik kazasında 12 kişi yaralandı.",
+   "link": "https://www.trthaber.com/haber/turkiye/vanda-yolcu-otobusu-sarampole-yuvarlandi-12-yarali-967716.html",
+   "zaman": "2026-12-24T09:15:00+03:00",
+   "kelimeler": [
+    "12",
+    "otobu",
+    "saram",
+    "van",
+    "yaral",
+    "yolcu",
+    "yuvar"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "dcd15ee64206"
+  },
+  "3f6a8172522b": {
+   "id": "3f6a8172522b",
+   "kaynak": "AA",
+   "baslik": "ABD'li kongre üyelerinden Trump yönetimine Suriye'de yatırıma izin verilmesi çağrısı",
+   "ozet": "ABD'de Kongre üyeleri, Başkan Donald Trump yönetimine Çin ve Rusya'nın nüfuz kazanmasını önlemek için Suriye'deki yatırımların ABD kurumlarınca desteklenmesine izin verilmesi çağrısı yaptı.",
+   "link": "https://www.aa.com.tr/tr/dunya/abdli-kongre-uyelerinden-trump-yonetimine-suriyede-yatirima-izin-verilmesi-cagrisi/4169330",
+   "zaman": "2026-12-24T09:16:53+03:00",
+   "kelimeler": [
+    "abd",
+    "cagri",
+    "izin",
+    "kongr",
+    "li",
+    "suriy",
+    "trump",
+    "uyele",
+    "veril",
+    "yatir",
+    "yonet"
+   ],
+   "durum": "yeni",
    "oncelikli": true
+  },
+  "ab1ef55b3b49": {
+   "id": "ab1ef55b3b49",
+   "kaynak": "AA",
+   "baslik": "Ölçü aletlerinin 2027 yılı muayene ve damgalama bedelleri belirlendi",
+   "ozet": "Ölçü ve ölçü aletleri için gelecek yıl alınacak muayene ve damgalama bedelleri düzenlendi.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/olcu-aletlerinin-2027-yili-muayene-ve-damgalama-bedelleri-belirlendi/4169333",
+   "zaman": "2026-12-24T09:19:32+03:00",
+   "kelimeler": [
+    "2027",
+    "aletl",
+    "bedel",
+    "belir",
+    "damga",
+    "muaye",
+    "olcu",
+    "yili"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "01438d2297da": {
+   "id": "01438d2297da",
+   "kaynak": "TRT Haber",
+   "baslik": "ABD'li Kongre üyesi Filistin'in devlet olarak tanınması için karar tasarısı sunacak",
+   "ozet": "ABD'li Demokrat Kongre Üyesi Al Green, Filistin Devleti'nin resmi olarak tanınması için bir karar tasarısı sunacağını duyurdu.",
+   "link": "https://www.trthaber.com/haber/dunya/abdli-kongre-uyesi-filistinin-devlet-olarak-taninmasi-icin-karar-tasarisi-sunacak-967718.html",
+   "zaman": "2026-12-24T09:20:00+03:00",
+   "kelimeler": [
+    "abd",
+    "devle",
+    "filis",
+    "in",
+    "karar",
+    "kongr",
+    "li",
+    "sunac",
+    "tanin",
+    "tasar",
+    "uyesi"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "4761ae5c62e8": {
+   "id": "4761ae5c62e8",
+   "kaynak": "AA",
+   "baslik": "Devlet memurlarına ödenecek zam ve tazminatlara ilişkin mevcut düzenleme 2027'de de uygulanacak",
+   "ozet": "Devlet memurlarına ödenecek zam ve tazminatlara ilişkin karar ve eki cetvellerin uygulanmasına 2027'de de devam edilecek.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/devlet-memurlarina-odenecek-zam-ve-tazminatlara-iliskin-mevcut-duzenleme-2027de-de-uygulanacak/4169336",
+   "zaman": "2026-12-24T09:22:14+03:00",
+   "kelimeler": [
+    "2027",
+    "devle",
+    "duzen",
+    "ilisk",
+    "memur",
+    "mevcu",
+    "odene",
+    "tazmi",
+    "uygul",
+    "zam"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "378c41e3c76d": {
+   "id": "378c41e3c76d",
+   "kaynak": "AA",
+   "baslik": "Elektrik sayaçlarından 10 yılını dolduranların 2027 yılı sonuna kadar muayenesi veya değişimi gerekiyor",
+   "ozet": "Elektrik sayaçlarından 10 yılını dolduranların 2027 yılı sonuna kadar muayeneleri yaptırılacak veya geçerli muayenesi olan sayaçlarla değiştirilecek.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/elektrik-sayaclarindan-10-yilini-dolduranlarin-2027-yili-sonuna-kadar-muayenesi-veya-degisimi-gerekiyor/4169337",
+   "zaman": "2026-12-24T09:23:22+03:00",
+   "kelimeler": [
+    "10",
+    "2027",
+    "degis",
+    "doldu",
+    "elekt",
+    "gerek",
+    "muaye",
+    "sayac",
+    "sonun",
+    "veya",
+    "yili",
+    "yilin"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "ac1bea67e3fc": {
+   "id": "ac1bea67e3fc",
+   "kaynak": "NTV",
+   "baslik": "Bursa'da aşk kavgası kanlı bitti: Eski ve yeni sevgili birbirini böyle bıçakladı",
+   "ozet": "Bursa’da eski sevgili ile yeni sevgili arasında çıkan tartışma bıçaklı kavgaya dönüştü. Olayda 2 erkek ve 1 kadın yaralanırken, 4 kişi gözaltına alındı.",
+   "link": "https://www.ntv.com.tr/turkiye/video-bursada-ask-kavgasi-kanli-bitti-eski-ve-yeni-sevgili-birbirini-boyle-bicakladi-1756997",
+   "zaman": "2026-12-24T09:27:11+03:00",
+   "kelimeler": [
+    "ask",
+    "bicak",
+    "birbi",
+    "bitti",
+    "boyle",
+    "bursa",
+    "eski",
+    "kanli",
+    "kavga",
+    "sevgi",
+    "yeni"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "a09feb8114dc"
   }
  },
  "kayit": [
+  "24.12 09:31:19  5 yeni haber",
   "24.12 09:16:10  4 yeni haber",
   "24.12 09:04:12  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): Hürriyet · Anlaşmazlığı çözmek için buluştular, kavga ölümle sonuçlandı",
   "24.12 09:01:37  1 yeni haber",
@@ -36349,8 +36491,7 @@
   "22.12 07:46:27  5 yeni haber",
   "22.12 07:31:23  2 yeni haber",
   "22.12 07:12:49  12 yeni haber",
-  "22.12 07:03:48  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): NTV · Kahramanmaraş depreminden kaçtılar, çöken binanın enkazında kaldılar",
-  "22.12 07:01:45  3 yeni haber"
+  "22.12 07:03:48  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): NTV · Kahramanmaraş depreminden kaçtılar, çöken binanın enkazında kaldılar"
  ],
  "otomatik": false
 }
