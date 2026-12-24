@@ -1,64 +1,5 @@
 {
  "haberler": {
-  "a6220120f6f9": {
-   "id": "a6220120f6f9",
-   "kaynak": "NTV",
-   "baslik": "Kuzey Marmara Otoyolu'nda zincirleme kaza: Yaralılar var",
-   "ozet": "İstanbul'un Eyüpsultan ilçesi Kuzey Marmara Otoyolu Fenertepe Gişeleri mevkisinde meydana gelen kazada yaralıların olduğu belirtiliyor.",
-   "link": "https://www.ntv.com.tr/turkiye/kuzey-marmara-otoyolunda-zincirleme-kaza-yaralilar-var-1756587",
-   "zaman": "2026-12-21T15:20:37+03:00",
-   "kelimeler": [
-    "kaza",
-    "kuzey",
-    "marma",
-    "nda",
-    "otoyo",
-    "yaral",
-    "zinci"
-   ],
-   "durum": "tekrar",
-   "oncelikli": true,
-   "tekrar_of": "1f24809dfdbc"
-  },
-  "b883c73220f4": {
-   "id": "b883c73220f4",
-   "kaynak": "AA",
-   "baslik": "TBF Başkanı Türkoğlu, Dünya Basketbol Günü'nü kutladı",
-   "ozet": "Türkiye Basketbol Federasyonu (TBF) Başkanı Hidayet Türkoğlu, 21 Aralık Dünya Basketbol Günü için kutlama mesajı yayımladı.",
-   "link": "https://www.aa.com.tr/tr/spor/tbf-baskani-turkoglu-dunya-basketbol-gununu-kutladi/4166004",
-   "zaman": "2026-12-21T15:25:00+03:00",
-   "kelimeler": [
-    "baska",
-    "baske",
-    "dunya",
-    "gunu",
-    "kutla",
-    "nu",
-    "tbf",
-    "turko"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "884fc833fcee": {
-   "id": "884fc833fcee",
-   "kaynak": "TRT Haber",
-   "baslik": "14 yaşındaki Mahmutun ölümünde 8 şüpheliye hapis talebi",
-   "ozet": "İstanbul Fatihte su birikintisine basınca elektrik akımına kapılarak hayatını kaybeden Mahmut Işıldakın ölümüne ilişkin soruşturma tamamlandı.",
-   "link": "https://www.trthaber.com/haber/turkiye/14-yasindaki-mahmutun-olumunde-8-supheliye-hapis-talebi-967344.html",
-   "zaman": "2026-12-21T15:21:00+03:00",
-   "kelimeler": [
-    "14",
-    "hapis",
-    "mahmu",
-    "olumu",
-    "suphe",
-    "taleb",
-    "yasin"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "2db474f9cd08": {
    "id": "2db474f9cd08",
    "kaynak": "Hürriyet",
@@ -213,25 +154,6 @@
     "uzlas",
     "ye",
     "yine"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "52b96e58c74b": {
-   "id": "52b96e58c74b",
-   "kaynak": "AA",
-   "baslik": "UKMTO: Umman açıklarında bir tanker bilinmeyen bir mühimmatla vuruldu",
-   "ozet": "İngiltere Deniz Ticaret Operasyonları (UKMTO), Umman'ın Sohar kenti açıklarında bir tankerin \"bilinmeyen bir mühimmatla\" vurulduğunu bildirdi.",
-   "link": "https://www.aa.com.tr/tr/dunya/ukmto-umman-aciklarinda-bir-tanker-bilinmeyen-bir-muhimmatla-vuruldu/4166003",
-   "zaman": "2026-12-21T15:24:14+03:00",
-   "kelimeler": [
-    "acikl",
-    "bilin",
-    "muhim",
-    "tanke",
-    "ukmto",
-    "umman",
-    "vurul"
    ],
    "durum": "yeni",
    "oncelikli": false
@@ -839,25 +761,6 @@
    "durum": "tekrar",
    "oncelikli": true,
    "tekrar_of": "bb4f3dc8c1e1"
-  },
-  "fe727d07d19b": {
-   "id": "fe727d07d19b",
-   "kaynak": "AA",
-   "baslik": "Bakan Uraloğlu: Demir yollarımız nesilleri birbirine bağlıyor",
-   "ozet": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, \"Yeni sezonda 10 binin üzerinde seyahat tutkununu Anadolu'nun kış güzellikleriyle buluşturmayı hedefliyoruz.\" dedi.",
-   "link": "https://www.aa.com.tr/tr/kultur/bakan-uraloglu-demir-yollarimiz-nesilleri-birbirine-bagliyor/4165992",
-   "zaman": "2026-12-21T15:17:07+03:00",
-   "kelimeler": [
-    "bagli",
-    "bakan",
-    "birbi",
-    "demir",
-    "nesil",
-    "uralo",
-    "yolla"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
   },
   "aa90bb3a4776": {
    "id": "aa90bb3a4776",
@@ -36403,7 +36306,10 @@
     "otel"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "Hürriyet"
+   ]
   },
   "0fc9ea00a31c": {
    "id": "0fc9ea00a31c",
@@ -36645,9 +36551,112 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "ed5381312078": {
+   "id": "ed5381312078",
+   "kaynak": "AA",
+   "baslik": "TANAP, 1811 kilometrelik doğal gaz boru hattının dijital ikizini oluşturdu",
+   "ozet": "Trans Anadolu Doğal Gaz Boru Hattı (TANAP), 1811 kilometrelik boru hattının dijital ikizini oluşturdu.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/tanap-1811-kilometrelik-dogal-gaz-boru-hattinin-dijital-ikizini-olusturdu/4169965",
+   "zaman": "2026-12-24T15:14:47+03:00",
+   "kelimeler": [
+    "1811",
+    "boru",
+    "dijit",
+    "dogal",
+    "gaz",
+    "hatti",
+    "ikizi",
+    "kilom",
+    "olust",
+    "tanap"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "105772836927": {
+   "id": "105772836927",
+   "kaynak": "AA",
+   "baslik": "Sağlık Bakanlığından grip vakalarına ilişkin açıklama",
+   "ozet": "Sağlık Bakanlığı Halk Sağlığı Genel Müdürü Erdoğan Öz, kış aylarında solunum yolu enfeksiyonlarında görülen artışın mevsimsel olduğunu belirterek, \"Şu an için bir salgından bahsetmek mümkün değil.\" dedi.",
+   "link": "https://www.aa.com.tr/tr/gundem/saglik-bakanligindan-grip-vakalarina-iliskin-aciklama/4169969",
+   "zaman": "2026-12-24T15:17:39+03:00",
+   "kelimeler": [
+    "acikl",
+    "bakan",
+    "grip",
+    "ilisk",
+    "sagli",
+    "vakal"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "8496b1f410f3": {
+   "id": "8496b1f410f3",
+   "kaynak": "AA",
+   "baslik": "Yahoo Mail'de erişim ve oturum açma sorunları yaşanıyor",
+   "ozet": "Çeşitli ülkelerdeki kullanıcılar, ABD merkezli teknoloji şirketi Yahoo'nun e-posta hizmeti Yahoo Mail'e erişemiyor, oturum açamıyor ve e-posta gönderip alamıyor.",
+   "link": "https://www.aa.com.tr/tr/dunya/yahoo-mailde-erisim-ve-oturum-acma-sorunlari-yasaniyor/4169978",
+   "zaman": "2026-12-24T15:24:17+03:00",
+   "kelimeler": [
+    "acma",
+    "erisi",
+    "mail",
+    "oturu",
+    "sorun",
+    "yahoo",
+    "yasan"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "73a952cd5ce4": {
+   "id": "73a952cd5ce4",
+   "kaynak": "Hürriyet",
+   "baslik": "Otel inşaatında iskele çöktü: 2 işçi hayatını kaybetti",
+   "ozet": "Artvin’in Hopa ilçesinde otel inşaatında çalışırken mobil iskelenin çökmesi sonucu 12 metre yüksekten düşen Musa Erkan (35) ve Tunahan Sarı (31) hayatını kaybetti.",
+   "link": "https://www.hurriyet.com.tr/gundem/otel-insaatinda-iskele-coktu-2-isci-hayatini-kaybetti-43425593",
+   "zaman": "2026-12-24T15:25:00+03:00",
+   "kelimeler": [
+    "coktu",
+    "hayat",
+    "insaa",
+    "isci",
+    "iskel",
+    "kaybe",
+    "otel"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "287142fa4549"
+  },
+  "26b32993ccbb": {
+   "id": "26b32993ccbb",
+   "kaynak": "XHABER",
+   "baslik": "Marmaray'da bir şahıs tren içinde elektronik sigara içti.",
+   "ozet": "",
+   "link": "https://t.me/sahinozkan000/31422",
+   "zaman": "2026-12-24T15:28:49+03:00",
+   "tg_kanal": "sahinozkan000",
+   "tg_metin": "Marmaray'da bir şahıs tren içinde elektronik sigara içti.",
+   "tg_foto_url": "https://cdn4.telesco.pe/file/Q1TQ2QffV-15c6yviww2fD-42n7YIrXwPPb24EdFyW1n7HxSMEJ9Pl6hgWS0Kcv21xOUvnHVAp1FKJAtxu9BVYCdHlpWAzOHGsckkIg7WcMUve6ugQpZokcfhLZXfTgaTCi6-L46rHc5R-yeRIg4DoEzGuZdxw5UE0WzIpDU8EygOlOzb_zVz4XEoYdWiJ-hBZZi4kxiFK0bq_XnsQOVBLXbgXzdfyLKBAeaFkVsSLvofIznpE6C80qBXApIb1UdFxcOY1hplB9EINP28NwIXPyRnQEzby8ethiVeVmjVfVVyuqUqcUDMuhg6ubnfjz6c6KDsP55qIWtJdzTg5wGsA",
+   "tg_video_url": "https://cdn4.telesco.pe/file/69d32e2d6d.mp4?token=Oq_geJ4zwKiV88DNy3bYVzvN-WHKp1WEmP8eCN3kuRqYTDAczs9t6zqVfhnmx1VkzRhFkAbhV3AZE6xWBaBe3wvqxuLuscDDV_TUdXB3EeDLp-0K11oNH8GKZE6Ni0LccScsl4isozIetPWY40OKnsSzpiF5DwgiZGNtEUkeJ5rhwAZbtc-qomX6gpxi7d0IStcBn7zVhXr2Gk9-ZwSwpFkbRbbIJKcTv--h2bJW_6t8hihiU14LOymOz9z3siw4T-reIkCUPLlsX-QL8PZACGoTiW2LiCb6T820PH-8DILcJlOu8GxGc_yHuO6oP4T9OA4euGs9tIZwhULXTGsyyw",
+   "kelimeler": [
+    "elekt",
+    "icind",
+    "icti",
+    "marma",
+    "sahis",
+    "sigar",
+    "tren"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "24.12 15:31:23  4 yeni haber",
   "24.12 15:16:23  5 yeni haber",
   "24.12 15:02:03  6 yeni haber",
   "24.12 14:46:21  1 yeni haber",
@@ -36846,8 +36855,7 @@
   "22.12 14:16:36  8 yeni haber",
   "22.12 14:01:30  10 yeni haber",
   "22.12 13:48:19  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): TRT Haber · Asgari ücrette 3. toplantı bugün yapılacak",
-  "22.12 13:46:08  5 yeni haber",
-  "22.12 13:31:50  13 yeni haber"
+  "22.12 13:46:08  5 yeni haber"
  ],
  "otomatik": false
 }
