@@ -1,81 +1,5 @@
 {
  "haberler": {
-  "58d411988967": {
-   "id": "58d411988967",
-   "kaynak": "AA",
-   "baslik": "Konya'da 6 katlı bir bina kısmen çöktü",
-   "ozet": "",
-   "link": "https://www.aa.com.tr/tr/gundem/konyada-6-katli-bir-bina-kismen-coktu-/4166588",
-   "zaman": "2026-12-22T00:10:13+03:00",
-   "kelimeler": [
-    "bina",
-    "coktu",
-    "katli",
-    "kisme",
-    "konya"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "b0ba1e330c6d"
-  },
-  "cde48420c4ad": {
-   "id": "cde48420c4ad",
-   "kaynak": "Sözcü",
-   "baslik": "Konya'da 6 katlı bina çöktü: Bölgeye çok sayıda ekip sevk edildi",
-   "ozet": "",
-   "link": "https://www.sozcu.com.tr/konya-da-6-katli-bina-yikildi-ihbari-p392555",
-   "zaman": "2026-12-22T00:15:00+03:00",
-   "kelimeler": [
-    "bina",
-    "bolge",
-    "coktu",
-    "edild",
-    "ekip",
-    "katli",
-    "konya",
-    "sayid",
-    "sevk"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "b0ba1e330c6d"
-  },
-  "4f06ac37bf96": {
-   "id": "4f06ac37bf96",
-   "kaynak": "TRT Haber",
-   "baslik": "Hakemler dosyası soruşturmasında 2 kişi tutuklandı",
-   "ozet": "İstanbul merkezli 4 ilde \"hakemler dosyası\" olarak bilinen soruşturma kapsamında gözaltına alınan 6 şüpheliden 2'si tutuklandı.",
-   "link": "https://www.trthaber.com/haber/gundem/hakemler-dosyasi-sorusturmasinda-2-kisi-tutuklandi-967382.html",
-   "zaman": "2026-12-22T00:12:00+03:00",
-   "kelimeler": [
-    "dosya",
-    "hakem",
-    "kisi",
-    "sorus",
-    "tutuk"
-   ],
-   "durum": "tekrar",
-   "oncelikli": true,
-   "tekrar_of": "196fc17c9051"
-  },
-  "cd720e0d61e8": {
-   "id": "cd720e0d61e8",
-   "kaynak": "AA",
-   "baslik": "Konya'da 6 katlı bir bina kısmen çöktü",
-   "ozet": "Konya'nın Karatay ilçesinde 6 katlı bir bina kısmen çöktü.",
-   "link": "https://www.aa.com.tr/tr/gundem/konyada-6-katli-bir-bina-kismen-coktu/4166588",
-   "zaman": "2026-12-22T00:10:13+03:00",
-   "kelimeler": [
-    "bina",
-    "coktu",
-    "katli",
-    "kisme",
-    "konya"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "b0ba1e330c6d"
-  },
   "845f857c8ed0": {
    "id": "845f857c8ed0",
    "kaynak": "XHABER",
@@ -848,29 +772,6 @@
    ],
    "durum": "yeni",
    "oncelikli": false
-  },
-  "7b2bb5759666": {
-   "id": "7b2bb5759666",
-   "kaynak": "AA",
-   "baslik": "Konya'da kısmen çöken binanın enkazından 1 kişi daha sağ çıkarıldı",
-   "ozet": "Konya Valisi İbrahim Akın, Konya'da kısmen çöken 6 katlı binanın enkazından 1 kişinin daha sağ çıkarıldığını belirtti.",
-   "link": "https://www.aa.com.tr/tr/gundem/konyada-kismen-coken-binanin-enkazindan-1-kisi-daha-sag-cikarildi/4166588",
-   "zaman": "2026-12-22T00:10:13+03:00",
-   "kelimeler": [
-    "binan",
-    "cikar",
-    "coken",
-    "enkaz",
-    "kisi",
-    "kisme",
-    "konya",
-    "sag"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "Hürriyet"
-   ]
   },
   "a0ebdd79ae05": {
    "id": "a0ebdd79ae05",
@@ -32750,7 +32651,8 @@
    "durum": "yeni",
    "oncelikli": false,
    "diger_kaynaklar": [
-    "TRT Haber"
+    "TRT Haber",
+    "BBC Türkçe"
    ]
   },
   "47c24b81dd23": {
@@ -36034,6 +35936,26 @@
    ],
    "durum": "engelli",
    "oncelikli": true
+  },
+  "e9782a62565c": {
+   "id": "e9782a62565c",
+   "kaynak": "BBC Türkçe",
+   "baslik": "Hollanda'da Meta'nın akıllı gözlüklerine satış yasağı",
+   "ozet": "Hollanda'da mahkeme, Meta'nın kameralı akıllı gözlüklerinin mahremiyeti korumaya yönelik yeterli önlemler alınmadan satışa sunulduğuna hükmetti ve ülke genelinde gözlüklerin satışı yasaklandı",
+   "link": "https://www.bbc.com/turkce/articles/c3j44v0p2gyjo",
+   "zaman": "2026-12-25T00:06:35+03:00",
+   "kelimeler": [
+    "akill",
+    "gozlu",
+    "holla",
+    "meta",
+    "nin",
+    "satis",
+    "yasag"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "7b9324bfa54b"
   }
  },
  "kayit": [
