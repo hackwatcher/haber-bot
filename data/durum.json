@@ -210,26 +210,6 @@
    "oncelikli": false,
    "tekrar_of": "4137a354d4d7"
   },
-  "84cd8dce392b": {
-   "id": "84cd8dce392b",
-   "kaynak": "TRT Haber",
-   "baslik": "İstanbul'da 4 katlı bina tahliye edildi",
-   "ozet": "İstanbul Ümraniye'de çatısından beton parçalar düşen 4 katlı bina tahliye edildi.",
-   "link": "https://www.trthaber.com/haber/turkiye/istanbulda-4-katli-bina-tahliye-edildi-967383.html",
-   "zaman": "2026-12-22T00:26:00+03:00",
-   "kelimeler": [
-    "bina",
-    "edild",
-    "istan",
-    "katli",
-    "tahli"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "NTV"
-   ]
-  },
   "d39574015583": {
    "id": "d39574015583",
    "kaynak": "TRT Haber",
@@ -24986,7 +24966,10 @@
     "resmi"
    ],
    "durum": "yeni",
-   "oncelikli": true
+   "oncelikli": true,
+   "diger_kaynaklar": [
+    "NTV"
+   ]
   },
   "0c3953dcd675": {
    "id": "0c3953dcd675",
@@ -35956,9 +35939,147 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "7b9324bfa54b"
+  },
+  "e3224327be1b": {
+   "id": "e3224327be1b",
+   "kaynak": "AA",
+   "baslik": "İsrail'de çeşitli kentlerde gösteriler düzenleyen hükümet karşıtları \"Araplara ölüm\" sloganları attı",
+   "ozet": "İsrail'de Gadi Eisenkot liderliğindeki hükümete karşı çeşitli kentlerde gösteriler düzenleyen aşırı sağcılar, \"Araplara ölüm\" sloganları attı.",
+   "link": "https://www.aa.com.tr/tr/dunya/israilde-cesitli-kentlerde-gosteriler-duzenleyen-hukumet-karsitlari-araplara-olum-sloganlari-atti/4170478",
+   "zaman": "2026-12-25T00:06:14+03:00",
+   "kelimeler": [
+    "arapl",
+    "atti",
+    "cesit",
+    "duzen",
+    "goste",
+    "hukum",
+    "israi",
+    "karsi",
+    "kentl",
+    "olum",
+    "sloga"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "385fb4a113a9": {
+   "id": "385fb4a113a9",
+   "kaynak": "TRT Haber",
+   "baslik": "Tarihi arşivlere yapay zeka ablukası: İngilterede müze ve kütüphane siteleri çöküyor",
+   "ozet": "İngilteredeki müze, kütüphane ve ulusal arşivler, yapay zeka modellerini eğitmek için kontrolsüz veri toplayan \"kötü botların\" yarattığı yoğun trafik nedeniyle çökme noktasına geldi.",
+   "link": "https://www.trthaber.com/haber/dunya/tarihi-arsivlere-yapay-zeka-ablukasi-ingilterede-muze-ve-kutuphane-siteleri-cokuyor-967812.html",
+   "zaman": "2026-12-25T00:12:00+03:00",
+   "kelimeler": [
+    "abluk",
+    "arsiv",
+    "cokuy",
+    "ingil",
+    "kutup",
+    "muze",
+    "sitel",
+    "tarih",
+    "yapay",
+    "zeka"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "192a3fc78c66": {
+   "id": "192a3fc78c66",
+   "kaynak": "Hürriyet",
+   "baslik": "İçişleri Bakanı Çiftçi duyurdu! 152 mülki idare amirini kapsayan kararname Resmi Gazete'de",
+   "ozet": "İçişleri Bakanı Mustafa Çiftçi, Resmi Gazete'de yayımlanan 2026 Yılı Ara Kararnamesi kapsamında 132 mülki idare amirinin atandığını, 20 mülki idare amirinin ise görev yerinin değiştirildiğini açıkladı. Çiftçi, AFAD yönetiminde de yeni görevlendirmeler yapıldığını bildirdi.",
+   "link": "https://www.hurriyet.com.tr/gundem/icisleri-bakani-ciftci-duyurdu-152-mulki-idare-amirini-kapsayan-kararname-resmi-gazetede-43426119",
+   "zaman": "2026-12-25T00:17:07+03:00",
+   "kelimeler": [
+    "152",
+    "amiri",
+    "bakan",
+    "ciftc",
+    "duyur",
+    "gazet",
+    "icisl",
+    "idare",
+    "kapsa",
+    "karar",
+    "mulki",
+    "resmi"
+   ],
+   "durum": "paylasildi",
+   "oncelikli": true,
+   "paylasildi": "2026-12-25T00:33:23.384976+03:00",
+   "ig_id": "17975840415217554",
+   "reels_id": "18109720430549703",
+   "story_id": null,
+   "yorum_id": null,
+   "fb_id": null,
+   "fb_reels_id": "1169090759207313",
+   "slayt": 6,
+   "kanca": "152 MÜLKİ AMİR"
+  },
+  "689880882c8c": {
+   "id": "689880882c8c",
+   "kaynak": "TRT Haber",
+   "baslik": "Yapay zeka hastalar ısrar edince hayati tıbbi tavsiyelerden vazgeçiyor",
+   "ozet": "Yeni bir araştırma, yapay zeka sohbet robotlarının ilk aşamada doğru tıbbi yönlendirme yapsa da kullanıcılar itiraz ettiginde değil itiraz ettiğinde geri adım attığını ortaya koydu.",
+   "link": "https://www.trthaber.com/haber/dunya/yapay-zeka-hastalar-israr-edince-hayati-tibbi-tavsiyelerden-vazgeciyor-967813.html",
+   "zaman": "2026-12-25T00:18:00+03:00",
+   "kelimeler": [
+    "edinc",
+    "hasta",
+    "hayat",
+    "israr",
+    "tavsi",
+    "tibbi",
+    "vazge",
+    "yapay",
+    "zeka"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "2a8c774c912f": {
+   "id": "2a8c774c912f",
+   "kaynak": "NTV",
+   "baslik": "Atamalar Resmi Gazete'de",
+   "ozet": "Atama kararları, Resmi Gazete'de yayımlandı. Çok sayıda ilde mülki idare kadrolarında değişikliğe gidildi.",
+   "link": "https://www.ntv.com.tr/turkiye/atamalar-resmi-gazetede-1757126",
+   "zaman": "2026-12-25T00:25:50+03:00",
+   "kelimeler": [
+    "atama",
+    "gazet",
+    "resmi"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "beb1089a7a75"
+  },
+  "d823ffed1c45": {
+   "id": "d823ffed1c45",
+   "kaynak": "Sözcü",
+   "baslik": "İkinci el araç satışında 6 ay 6 bin kilometre şartı değişti",
+   "ozet": "",
+   "link": "https://www.sozcu.com.tr/resmi-gazete-arac-satisi-yonetmeligi-25-aralik-2026-p393471",
+   "zaman": "2026-12-25T00:30:09+03:00",
+   "kelimeler": [
+    "arac",
+    "ay",
+    "bin",
+    "degis",
+    "el",
+    "ikinc",
+    "kilom",
+    "sarti",
+    "satis"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "25.12 00:33:23  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): Hürriyet · İçişleri Bakanı Çiftçi duyurdu! 152 mülki idare amirini kapsayan karar",
+  "25.12 00:31:15  5 yeni haber",
   "25.12 00:04:28  Paylaşıldı (otomatik, 4 slaytlık karusel + Reels + Story + Facebook_reels): XHABER · Van'da meydana gelen depremin ardından depremzedeler yardım gelmemesin",
   "25.12 00:01:37  4 yeni haber",
   "24.12 23:45:08  5 yeni haber",
@@ -36156,9 +36277,7 @@
   "22.12 23:31:25  4 yeni haber",
   "22.12 23:16:03  1 yeni haber",
   "22.12 23:01:45  5 yeni haber",
-  "22.12 22:46:08  5 yeni haber",
-  "22.12 22:31:25  4 yeni haber",
-  "22.12 22:16:22  3 yeni haber"
+  "22.12 22:46:08  5 yeni haber"
  ],
  "otomatik": false
 }
