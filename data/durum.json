@@ -1,106 +1,5 @@
 {
  "haberler": {
-  "73e8bc043b34": {
-   "id": "73e8bc043b34",
-   "kaynak": "AA",
-   "baslik": "Gazprom 2027 bütçesini enerji fiyatlarının düşeceği varsayımıyla hazırladı",
-   "ozet": "Rus enerji şirketi Gazprom, gelecek yıla ilişkin bütçesini küresel piyasalarda petrol ve doğal gaz fiyatlarının bu yıla kıyasla önemli ölçüde düşeceği varsayımıyla hazırladığını bildirdi.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/gazprom-2027-butcesini-enerji-fiyatlarinin-dusecegi-varsayimiyla-hazirladi/4167648",
-   "zaman": "2026-12-22T19:49:15+03:00",
-   "kelimeler": [
-    "2027",
-    "butce",
-    "dusec",
-    "enerj",
-    "fiyat",
-    "gazpr",
-    "hazir",
-    "varsa"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "5ffc9cda88c8": {
-   "id": "5ffc9cda88c8",
-   "kaynak": "TRT Haber",
-   "baslik": "Kayan kamyonunu durdurmak isteyen şoför yaşamını yitirdi",
-   "ozet": "Esenyurt'ta park ettiği kamyonun kayması üzerine aracı durdurmaya çalışan şoför, kamyonla direk arasında sıkışarak hayatını kaybetti.",
-   "link": "https://www.trthaber.com/haber/turkiye/kayan-kamyonunu-durdurmak-isteyen-sofor-yasamini-yitirdi-967520.html",
-   "zaman": "2026-12-22T19:50:00+03:00",
-   "kelimeler": [
-    "durdu",
-    "istey",
-    "kamyo",
-    "kayan",
-    "sofor",
-    "yasam",
-    "yitir"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "19a65e69631c"
-  },
-  "d6e5e5126640": {
-   "id": "d6e5e5126640",
-   "kaynak": "Hürriyet",
-   "baslik": "AK Parti Sözcüsü Çelik, İran Büyükelçisi Habibollahzadeh ile bir araya geldi",
-   "ozet": "AK Parti Genel Başkan Yardımcısı ve Parti Sözcüsü Ömer Çelik, İran’ın Ankara Büyükelçisi Mohammad Hassan Habibollahzadeh ile AK Parti genel merkezinde bir araya geldi.",
-   "link": "https://www.hurriyet.com.tr/gundem/ak-parti-sozcusu-celik-iran-buyukelcisi-habibollahzadeh-ile-bir-araya-geldi-43423413",
-   "zaman": "2026-12-22T19:52:40+03:00",
-   "kelimeler": [
-    "ak",
-    "araya",
-    "buyuk",
-    "celik",
-    "geldi",
-    "habib",
-    "iran",
-    "parti",
-    "sozcu"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "b23214bbdd12": {
-   "id": "b23214bbdd12",
-   "kaynak": "Hürriyet",
-   "baslik": "Cumhurbaşkanı Erdoğan'dan önemli açıklamalar",
-   "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, Kültür-Sanat Ödülleri töreninde açıklamalarda bulunuyor.",
-   "link": "https://www.hurriyet.com.tr/gundem/son-dakika-cumhurbaskani-erdogandan-onemli-aciklamalar-43423418",
-   "zaman": "2026-12-22T19:57:00+03:00",
-   "kelimeler": [
-    "acikl",
-    "cumhu",
-    "dan",
-    "erdog",
-    "oneml"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "670d1f43e073"
-  },
-  "c3fddc24e954": {
-   "id": "c3fddc24e954",
-   "kaynak": "TRT Haber",
-   "baslik": "Bakan Uraloğlu: Uçuş ağımızı 133 ülkede 357 noktaya ulaştırdık",
-   "ozet": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, \"Türk Hava Yollarımızın Çinin Chengdu şehrine başlattığı seferlerle uluslararası uçuş ağımıza yeni bir halka daha ekleyerek 357 noktaya yükseldik.",
-   "link": "https://www.trthaber.com/haber/ekonomi/bakan-uraloglu-ucus-agimizi-133-ulkede-357-noktaya-ulastirdik-967521.html",
-   "zaman": "2026-12-22T19:57:00+03:00",
-   "kelimeler": [
-    "133",
-    "357",
-    "agimi",
-    "bakan",
-    "nokta",
-    "ucus",
-    "ulast",
-    "ulked",
-    "uralo"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "501cf245f1db"
-  },
   "2382aaea7a5e": {
    "id": "2382aaea7a5e",
    "kaynak": "Sözcü",
@@ -33177,7 +33076,10 @@
     "yunan"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "75e949dfbf17": {
    "id": "75e949dfbf17",
@@ -33202,7 +33104,10 @@
     "yi"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "Hürriyet"
+   ]
   },
   "2b4a1ba04fca": {
    "id": "2b4a1ba04fca",
@@ -33242,9 +33147,126 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "146041036ed8": {
+   "id": "146041036ed8",
+   "kaynak": "TRT Haber",
+   "baslik": "Yunan basını, KAAN'ın yeni prototipinin ilk uçuşunu ve hava gücü dengelerine etkisini değerlendirdi",
+   "ozet": "Türkiye'nin milli muharip uçağı KAAN'ın P1 prototipinin ilk uçuşunu başarıyla gerçekleştirmesi Yunan basınında geniş yankı buldu.",
+   "link": "https://www.trthaber.com/haber/dunya/yunan-basini-kaanin-yeni-prototipinin-ilk-ucusunu-ve-hava-gucu-dengelerine-etkisini-degerlendirdi-967909.html",
+   "zaman": "2026-12-25T19:27:00+03:00",
+   "kelimeler": [
+    "basin",
+    "deger",
+    "denge",
+    "etkis",
+    "gucu",
+    "hava",
+    "ilk",
+    "in",
+    "kaan",
+    "proto",
+    "ucusu",
+    "yeni",
+    "yunan"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "83de12626a85"
+  },
+  "1ba9d3188e38": {
+   "id": "1ba9d3188e38",
+   "kaynak": "TRT Haber",
+   "baslik": "Gana'da otobüs faciası: 10 kişi öldü, 50 kişi yaralandı",
+   "ozet": "Gana'nın Bono East vilayetinde meydana gelen trafik kazasında ilk belirlemelere göre 10 kişi hayatını kaybetti, 50 kişi yaralandı.",
+   "link": "https://www.trthaber.com/haber/dunya/ganada-otobus-faciasi-10-kisi-oldu-50-kisi-yaralandi-967910.html",
+   "zaman": "2026-12-25T19:42:00+03:00",
+   "kelimeler": [
+    "10",
+    "50",
+    "facia",
+    "gana",
+    "kisi",
+    "otobu",
+    "yaral"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
+  },
+  "c8ade0e630c6": {
+   "id": "c8ade0e630c6",
+   "kaynak": "Hürriyet",
+   "baslik": "Bakan Kacır: 'Made in Türkiye'yi kapsamayan bir 'Made in Europe' kesinlikle eksik kalacaktır",
+   "ozet": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, \"Avrupa'nın, Türkiye ile arasına mesafe koyarak küresel rakipleriyle arasındaki mesafeyi kapatması mümkün değildir. 'Made in Türkiye'yi kapsamayan bir 'Made in Europe' kesinlikle eksik kalacaktır.",
+   "link": "https://www.hurriyet.com.tr/gundem/bakan-kacir-made-in-turkiyeyi-kapsamayan-bir-made-in-europe-kesinlikle-eksik-kalacaktir-43427240",
+   "zaman": "2026-12-25T19:47:00+03:00",
+   "kelimeler": [
+    "bakan",
+    "eksik",
+    "europ",
+    "in",
+    "kacir",
+    "kalac",
+    "kapsa",
+    "kesin",
+    "made",
+    "turki",
+    "yi"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "75e949dfbf17"
+  },
+  "aecfd717fc89": {
+   "id": "aecfd717fc89",
+   "kaynak": "AA",
+   "baslik": "\"İmamoğlu çıkar amaçlı suç örgütü\" davasının mütalaasında rüşvet ve irtikap eylemlerinin detayları anlatıldı",
+   "ozet": "\"İmamoğlu çıkar amaçlı suç örgütü\"ne ilişkin davanın mütalaasında, Boğaziçi İmar Müdürlüğünün yetki alanındaki taşınmazların ruhsat işlemleri ile imara aykırılıklara göz yumulması karşılığında menfaat temin edilmesine ilişkin eylemler anlatıldı.",
+   "link": "https://www.aa.com.tr/tr/gundem/imamoglu-cikar-amacli-suc-orgutu-davasinin-mutalaasinda-rusvet-ve-irtikap-eylemlerinin-detaylari-anlatildi/4171238",
+   "zaman": "2026-12-25T19:49:25+03:00",
+   "kelimeler": [
+    "amacl",
+    "anlat",
+    "cikar",
+    "davas",
+    "detay",
+    "eylem",
+    "imamo",
+    "irtik",
+    "mutal",
+    "orgut",
+    "rusve",
+    "suc"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "9ab68e434e98"
+  },
+  "0eea15cf825f": {
+   "id": "0eea15cf825f",
+   "kaynak": "NTV",
+   "baslik": "Konya'da çöken binanın müteahhidi tutuklandı: Bina şans eseri ayakta duruyordu",
+   "ozet": "Konya'da üç kişinin öldüğü binanın güçlendirme çalışmasını yapan müteahhit tutuklandı. Müteahhit ifadesinde binanın yıkılmak üzere olduğunu ve oturanları çıkmaları için uyardığını söyledi.",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-konyada-coken-binanin-muteahhidi-tutuklandi-bina-sans-eseri-ayakta-duruyordu-1757161",
+   "zaman": "2026-12-25T19:58:46+03:00",
+   "kelimeler": [
+    "ayakt",
+    "bina",
+    "binan",
+    "coken",
+    "duruy",
+    "eseri",
+    "konya",
+    "mutea",
+    "sans",
+    "tutuk"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
   }
  },
  "kayit": [
+  "25.12 20:01:42  2 yeni haber",
   "25.12 19:46:17  3 yeni haber",
   "25.12 19:31:24  3 yeni haber",
   "25.12 19:19:09  Paylaşıldı (otomatik, 4 slaytlık karusel + Reels + Story + Facebook_reels): XHABER · Bir vatandaş, Erdoğan'ın geçmişte yaptığı \"asgari ücret\" hesabını günü",
@@ -33443,8 +33465,7 @@
   "23.12 16:31:45  8 yeni haber",
   "23.12 16:17:47  Paylaşıldı (otomatik, tek kart + Reels + Story + Facebook_reels): XHABER · Fenerbahçe Başkan Vekili Barış Göktürk görevinden istifa etti.",
   "23.12 16:16:09  4 yeni haber",
-  "23.12 16:01:40  7 yeni haber",
-  "23.12 15:46:14  9 yeni haber"
+  "23.12 16:01:40  7 yeni haber"
  ],
  "otomatik": false
 }
