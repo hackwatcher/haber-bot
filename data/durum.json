@@ -1,28 +1,5 @@
 {
  "haberler": {
-  "b71a185d17d7": {
-   "id": "b71a185d17d7",
-   "kaynak": "NTV",
-   "baslik": "Konya'da 6 katlı bina çöktü. Bir kişi hayatını kaybetti, 8 kişi kurtarıldı, 4 kişi enkaz altında",
-   "ozet": "Konya'da 6 katlı bir bina çöktü. Bir kişinin cansız bedenine ulaşılırken, 8 kişi sağ kurtarıldı. Enkaz altındaki 4 kişi için kurtarma çalışmaları devam ediyor.",
-   "link": "https://www.ntv.com.tr/turkiye/konyada-6-katli-bina-coktu-bir-kisi-hayatini-kaybetti-8-kisi-kurtarildi-4-kisi-enkaz-altinda-1756622",
-   "zaman": "2026-12-22T05:10:03+03:00",
-   "kelimeler": [
-    "altin",
-    "bina",
-    "coktu",
-    "enkaz",
-    "hayat",
-    "katli",
-    "kaybe",
-    "kisi",
-    "konya",
-    "kurta"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "b0ba1e330c6d"
-  },
   "aa53d554c05d": {
    "id": "aa53d554c05d",
    "kaynak": "NTV",
@@ -35251,7 +35228,10 @@
     "teror"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "8cf5045b3c4d": {
    "id": "8cf5045b3c4d",
@@ -36116,6 +36096,30 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "7089dd1b2334": {
+   "id": "7089dd1b2334",
+   "kaynak": "TRT Haber",
+   "baslik": "İletişim Başkanı Duran'dan Pakistan'daki terör saldırısında hayatını kaybedenler için taziye",
+   "ozet": "İletişim Başkanı Duran, Pakistan'ın Hayber Pahtunhva eyaletinde bir cenaze namazı sırasında gerçekleştirilen terör saldırısında hayatını kaybedenler için taziye mesajı yayımladı.",
+   "link": "https://www.trthaber.com/haber/gundem/iletisim-baskani-durandan-pakistandaki-teror-saldirisinda-hayatini-kaybedenler-icin-taziye-967822.html",
+   "zaman": "2026-12-25T04:55:00+03:00",
+   "kelimeler": [
+    "baska",
+    "daki",
+    "dan",
+    "duran",
+    "hayat",
+    "ileti",
+    "kaybe",
+    "pakis",
+    "saldi",
+    "taziy",
+    "teror"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "b73ec47a24ea"
   }
  },
  "kayit": [
