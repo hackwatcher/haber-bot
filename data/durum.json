@@ -23844,7 +23844,8 @@
     "yakal"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "b1c9c235822d": {
    "id": "b1c9c235822d",
@@ -33110,9 +33111,93 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "d51a5452dfad"
+  },
+  "1dc4b597943b": {
+   "id": "1dc4b597943b",
+   "kaynak": "AA",
+   "baslik": "Samsunlu para milli sporcu, kendisine ait Avrupa rekorunu kırmak istiyor",
+   "ozet": "Türkiye Özel Sporcular Spor Federasyonu (TÖSSFED) bünyesinde mücadele eden Samsunlu milli para atletizm sporcusu Edanur Akın, 2024 VIRTUS Avrupa Atletizm Şampiyonası'nda 3000 metre su engelli yarışında kırdığı Avrupa rekorunu geliştirmek istiyor.",
+   "link": "https://www.aa.com.tr/tr/spor/samsunlu-para-milli-sporcu-kendisine-ait-avrupa-rekorunu-kirmak-istiyor/4171433",
+   "zaman": "2026-12-26T00:07:35+03:00",
+   "kelimeler": [
+    "ait",
+    "avrup",
+    "istiy",
+    "kendi",
+    "kirma",
+    "milli",
+    "para",
+    "rekor",
+    "samsu",
+    "sporc"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
+  },
+  "18c13c9f4761": {
+   "id": "18c13c9f4761",
+   "kaynak": "AA",
+   "baslik": "Minik kayakla atlamacılar şampiyonluk yolunda yükseklik korkularını aşıyor",
+   "ozet": "Türkiye'de yalnızca Erzurum'da yapılan kayakla atlama branşında yetişen minik sporcular, geleceğin şampiyonları olma hedefiyle yükseklik korkularını aşarak rampalardan atlıyor.",
+   "link": "https://www.aa.com.tr/tr/spor/minik-kayakla-atlamacilar-sampiyonluk-yolunda-yukseklik-korkularini-asiyor/4171434",
+   "zaman": "2026-12-26T00:07:57+03:00",
+   "kelimeler": [
+    "asiyo",
+    "atlam",
+    "kayak",
+    "korku",
+    "minik",
+    "sampi",
+    "yolun",
+    "yukse"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
+  },
+  "21427783172a": {
+   "id": "21427783172a",
+   "kaynak": "AA",
+   "baslik": "Piyanonun çocuk yetenekleri ilk kez katıldıkları uluslararası yarışmada başarıya ulaştı",
+   "ozet": "Sakarya'dan 5 çocuk, \"Golden Time Talent Uluslararası Piyano Yarışması\"ndaki başarılarıyla Londra'da düzenlenecek gala konserinde sahne alarak dünyaya seslerini duyuracak.",
+   "link": "https://www.aa.com.tr/tr/kultur/piyanonun-cocuk-yetenekleri-ilk-kez-katildiklari-uluslararasi-yarismada-basariya-ulasti/4171436",
+   "zaman": "2026-12-26T00:08:39+03:00",
+   "kelimeler": [
+    "basar",
+    "cocuk",
+    "ilk",
+    "katil",
+    "kez",
+    "piyan",
+    "ulast",
+    "ulusl",
+    "yaris",
+    "yeten"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "0eeff086f428": {
+   "id": "0eeff086f428",
+   "kaynak": "TRT Haber",
+   "baslik": "Uyuşturucu operasyonlarında yakalanan 15 kişi tutuklandı",
+   "ozet": "Mersin'de düzenlenen uyuşturucu operasyonlarında gözaltına alınan 15 şüpheli tutuklandı.",
+   "link": "https://www.trthaber.com/haber/turkiye/uyusturucu-operasyonlarinda-yakalanan-15-kisi-tutuklandi-967939.html",
+   "zaman": "2026-12-26T01:45:00+03:00",
+   "kelimeler": [
+    "15",
+    "kisi",
+    "opera",
+    "tutuk",
+    "uyust",
+    "yakal"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "d2be35f4ed87"
   }
  },
  "kayit": [
+  "26.12 02:16:02  3 yeni haber",
   "26.12 02:01:28  2 yeni haber",
   "26.12 01:33:08  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): Hürriyet · 15 yıl önce kaybolan Sevda Ayhan soruşturmasında 4 şüpheli tutuklandı",
   "26.12 01:31:21  1 yeni haber",
@@ -33311,8 +33396,7 @@
   "23.12 23:16:10  3 yeni haber",
   "23.12 23:01:31  7 yeni haber",
   "23.12 22:31:19  2 yeni haber",
-  "23.12 22:16:14  3 yeni haber",
-  "23.12 22:01:51  4 yeni haber"
+  "23.12 22:16:14  3 yeni haber"
  ],
  "otomatik": false
 }
