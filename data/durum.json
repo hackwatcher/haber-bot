@@ -1,27 +1,5 @@
 {
  "haberler": {
-  "fb2074fb36cc": {
-   "id": "fb2074fb36cc",
-   "kaynak": "XHABER",
-   "baslik": "Asgari ücret 36.521 TL oldu.",
-   "ozet": "",
-   "link": "https://t.me/sahinozkan000/31400",
-   "zaman": "2026-12-22T20:45:43+03:00",
-   "tg_kanal": "sahinozkan000",
-   "tg_metin": "Asgari ücret 36.521 TL oldu.",
-   "tg_foto_url": "https://cdn4.telesco.pe/file/jSlzDsXqQoxu9RnZwPdcEXSwrsy8ICacfQ_tyyMX2pQSSXbS4_JLGoJw69QKK95PFr_xle4M6u3pN2k25C4kXCaLEQeFaksVnHzqaBtyET4QYkDt48gzd1SlKO0OSeaCUSvpiRKdT4t90Qa07RMmHKPZ_Iv0MO4baaDbhOnfKECyh_vmwl_BY3gRpNgfP8iuMSEFchci9npb2GcBTPLilu0cO9Prmt1tiElFVmR2WRO0_VOy96m_zXDKmmNqe_szFsZZPYi4G_nf_hpzRncRgvrsThhGL_9nQJwiS7Uwhn2b6kL9E3zuXjETSZEzTYL_Y48Ioegci6XyEkACCxZlIg.jpg",
-   "tg_video_url": "",
-   "kelimeler": [
-    "36",
-    "521",
-    "asgar",
-    "tl",
-    "ucret"
-   ],
-   "durum": "tekrar",
-   "oncelikli": true,
-   "tekrar_of": "3db40d8e6fb5"
-  },
   "690b7ef36c7a": {
    "id": "690b7ef36c7a",
    "kaynak": "Sözcü",
@@ -269,29 +247,6 @@
     "suriy",
     "tahki",
     "yapiy"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "8432f39827a5": {
-   "id": "8432f39827a5",
-   "kaynak": "AA",
-   "baslik": "Kars'ta \"Sarıkamış Şehitleri\" için sıfırın altında 13 derecede temsili nöbet tutuldu",
-   "ozet": "Kars'ta Sarıkamış Harekatı'nın 112. yılı dolayısıyla düzenlenen anma etkinliklerinde, şehitler için sıfırın altında 13 derecede yürüyüş yapıldı, temsili nöbet tutuldu.",
-   "link": "https://www.aa.com.tr/tr/gundem/karsta-sarikamis-sehitleri-icin-sifirin-altinda-13-derecede-temsili-nobet-tutuldu/4167691",
-   "zaman": "2026-12-22T20:33:38+03:00",
-   "kelimeler": [
-    "13",
-    "altin",
-    "derec",
-    "kars",
-    "nobet",
-    "sarik",
-    "sehit",
-    "sifir",
-    "ta",
-    "temsi",
-    "tutul"
    ],
    "durum": "yeni",
    "oncelikli": false
@@ -25160,7 +25115,10 @@
     "yapan"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "Sözcü"
+   ]
   },
   "7089dd1b2334": {
    "id": "7089dd1b2334",
@@ -26666,7 +26624,10 @@
     "suphe"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "160e0911b824": {
    "id": "160e0911b824",
@@ -33291,9 +33252,148 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "d2a834ad8383"
+  },
+  "db537ae2a857": {
+   "id": "db537ae2a857",
+   "kaynak": "TRT Haber",
+   "baslik": "İsrailli eski bakan ve milletvekilleri, aşırı sağcıların İsrail vatandaşı Filistinlilere saldırılarını kınadı",
+   "ozet": "İsrail'de 136 eski bakan ve milletvekili, muhalefet lideri Binyamin Netanyahu'nun çağrısıyla düzenlenen protestolarda aşırı sağcı İsraillilerin, İsrail vatandaşı Filistinlileri hedef alan saldırılarını kınadı.",
+   "link": "https://www.trthaber.com/haber/dunya/israilli-eski-bakan-ve-milletvekilleri-asiri-sagcilarin-israil-vatandasi-filistinlilere-saldirilarini-kinadi-967913.html",
+   "zaman": "2026-12-25T20:05:00+03:00",
+   "kelimeler": [
+    "asiri",
+    "bakan",
+    "eski",
+    "filis",
+    "israi",
+    "kinad",
+    "mille",
+    "sagci",
+    "saldi",
+    "vatan"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "bd51098fef7e": {
+   "id": "bd51098fef7e",
+   "kaynak": "AA",
+   "baslik": "Bakan Bolat: AB ile ticaret ortaklığımızın korunması için gereken her şeyi yapmaya devam edeceğiz",
+   "ozet": "Ticaret Bakanı Ömer Bolat, \"Made in EU\" düzenlemesine ilişkin, \"Türkiye olarak AB ile olan ticaret ortaklığımızın korunması ve iki tarafın da güçlü entegrasyonunun devam etmesi için gereken her şeyi yapmaya devam edeceğiz.” dedi.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/bakan-bolat-ab-ile-ticaret-ortakligimizin-korunmasi-icin-gereken-her-seyi-yapmaya-devam-edecegiz/4171264",
+   "zaman": "2026-12-25T20:17:52+03:00",
+   "kelimeler": [
+    "ab",
+    "bakan",
+    "bolat",
+    "devam",
+    "edece",
+    "gerek",
+    "her",
+    "korun",
+    "ortak",
+    "seyi",
+    "ticar",
+    "yapma"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "796de7139e3e": {
+   "id": "796de7139e3e",
+   "kaynak": "TRT Haber",
+   "baslik": "Kuveyt, İHA saldırısının Irak'taki silahlı milislerden kaynaklandığını açıkladı",
+   "ozet": "Kuveyt, dün akşam insansız hava araçlarıyla İHA ülkeye düzenlenen hava saldırılarının kaynağının Irak'taki silahlı milisler olduğunu duyurdu.",
+   "link": "https://www.trthaber.com/haber/dunya/kuveyt-iha-saldirisinin-iraktaki-silahli-milislerden-kaynaklandigini-acikladi-967914.html",
+   "zaman": "2026-12-25T20:31:00+03:00",
+   "kelimeler": [
+    "iha",
+    "irak",
+    "kayna",
+    "kuvey",
+    "milis",
+    "saldi",
+    "silah",
+    "taki"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "019bd4646e71": {
+   "id": "019bd4646e71",
+   "kaynak": "NTV",
+   "baslik": "On Numara sonuçları sorgulama 2026: Büyük ikramiye çıktı mı? 28 Ağustos 2026 MPİ On Numara bilet sorgulama ekranı ve kazanan numaralar",
+   "ozet": "Şans oyunları tutkunlarının heyecanla beklediği On Numara çekiliş sonuçları belli oldu. Kazandıran şanslı numaralar ve ikramiye dağılımı açıklanırken, Milli Piyango İdaresi (MPİ) bilet sorgulama ekranı üzerinden hızlıca sonuçları öğrenebilirsiniz.",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-on-numara-sonuclari-sorgulama-2026-buyuk-ikramiye-cikti-mi-mpi-on-numara-bilet-sorgulama-ekrani-1757247",
+   "zaman": "2026-12-25T20:31:41+03:00",
+   "kelimeler": [
+    "2026",
+    "28",
+    "agust",
+    "bilet",
+    "buyuk",
+    "cikti",
+    "ekran",
+    "ikram",
+    "kazan",
+    "mpi",
+    "numar",
+    "on",
+    "sonuc",
+    "sorgu"
+   ],
+   "durum": "engelli",
+   "oncelikli": true
+  },
+  "2eb28f93f450": {
+   "id": "2eb28f93f450",
+   "kaynak": "TRT Haber",
+   "baslik": "İmamoğlu çıkar amaçlı suç örgütü soruşturmasında 19 şüpheliye tutuklama talebi",
+   "ozet": "\"İmamoğlu çıkar amaçlı suç örgütü\"ne yönelik yürütülen soruşturma kapsamında, suçtan elde edildiği öne sürülen gelirlerin bir kısmının kripto para platformları aracılığıyla yurt dışına aktarıldığı iddiasına ilişkin gözaltına alınan 19 şüpheli tutuklama hakimliğe sevk edildi.",
+   "link": "https://www.trthaber.com/haber/gundem/imamoglu-cikar-amacli-suc-orgutu-sorusturmasinda-19-supheliye-tutuklama-talebi-967915.html",
+   "zaman": "2026-12-25T20:32:00+03:00",
+   "kelimeler": [
+    "19",
+    "amacl",
+    "cikar",
+    "imamo",
+    "orgut",
+    "sorus",
+    "suc",
+    "suphe",
+    "taleb",
+    "tutuk"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "23ff28f9c7a9"
+  },
+  "c758a49ff781": {
+   "id": "c758a49ff781",
+   "kaynak": "Sözcü",
+   "baslik": "Şehit Eren Bülbül ve annesine hakaret içerikli paylaşım yapan şüpheli tutuklandı",
+   "ozet": "",
+   "link": "https://www.sozcu.com.tr/eren-bulbul-ve-annesine-hakaret-icerikli-paylasim-yapan-supheli-tutuklandi-p393727",
+   "zaman": "2026-12-25T20:34:19+03:00",
+   "kelimeler": [
+    "annes",
+    "bulbu",
+    "eren",
+    "hakar",
+    "iceri",
+    "payla",
+    "sehit",
+    "suphe",
+    "tutuk",
+    "yapan"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "d41dfecaee7e"
   }
  },
  "kayit": [
+  "25.12 20:46:11  4 yeni haber",
   "25.12 20:31:17  2 yeni haber",
   "25.12 20:16:07  1 yeni haber",
   "25.12 20:01:42  2 yeni haber",
@@ -33492,8 +33592,7 @@
   "23.12 17:16:47  5 yeni haber",
   "23.12 17:01:31  2 yeni haber",
   "23.12 16:46:18  9 yeni haber",
-  "23.12 16:31:45  8 yeni haber",
-  "23.12 16:17:47  Paylaşıldı (otomatik, tek kart + Reels + Story + Facebook_reels): XHABER · Fenerbahçe Başkan Vekili Barış Göktürk görevinden istifa etti."
+  "23.12 16:31:45  8 yeni haber"
  ],
  "otomatik": false
 }
