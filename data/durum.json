@@ -1,49 +1,5 @@
 {
  "haberler": {
-  "f7444f8298ab": {
-   "id": "f7444f8298ab",
-   "kaynak": "Hürriyet",
-   "baslik": "İletişim Başkanı Duran: Gazeteciler için Türkçe yapay zeka modeli paylaşmayı hedefliyoruz",
-   "ozet": "İLETİŞİM Başkanı Burhanettin Duran, gazeteciler için 2 milyar parametreli, açık kaynaklı Türkçe dil modelini 2027 yılında paylaşmayı hedeflediklerini açıkladı.",
-   "link": "https://www.hurriyet.com.tr/gundem/iletisim-baskani-duran-gazeteciler-icin-turkce-yapay-zeka-modeli-paylasmayi-hedefliyoruz-43423594",
-   "zaman": "2026-12-23T00:26:46+03:00",
-   "kelimeler": [
-    "baska",
-    "duran",
-    "gazet",
-    "hedef",
-    "ileti",
-    "model",
-    "payla",
-    "turkc",
-    "yapay",
-    "zeka"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "7fe37c40a7d2": {
-   "id": "7fe37c40a7d2",
-   "kaynak": "TRT Haber",
-   "baslik": "TFF Tahkim Kurulu, bahis nedeniyle sevk edilen 447 kişiyi cezalandırdı",
-   "ozet": "Türkiye Futbol Federasyonu TFF Tahkim Kurulu, bahis eylemi sebebiyle PFDK'ye sevk edilen 448 kişiden 447'sini cezalandırdı.",
-   "link": "https://www.trthaber.com/haber/gundem/tff-tahkim-kurulu-bahis-nedeniyle-sevk-edilen-447-kisiyi-cezalandirdi-967548.html",
-   "zaman": "2026-12-23T00:27:00+03:00",
-   "kelimeler": [
-    "447",
-    "bahis",
-    "cezal",
-    "edile",
-    "kisiy",
-    "kurul",
-    "neden",
-    "sevk",
-    "tahki",
-    "tff"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "3915f557636b": {
    "id": "3915f557636b",
    "kaynak": "AA",
@@ -21445,7 +21401,8 @@
    "oncelikli": false,
    "diger_kaynaklar": [
     "Hürriyet",
-    "NTV"
+    "NTV",
+    "TRT Haber"
    ]
   },
   "99def3ee2876": {
@@ -33018,9 +32975,85 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "4844ff082727"
+  },
+  "bc68ea721771": {
+   "id": "bc68ea721771",
+   "kaynak": "TRT Haber",
+   "baslik": "Milli Muharip Uçak KAAN'a TÜBİTAK imzası",
+   "ozet": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, Türkiye'nin Milli Muharip Uçağı KAAN'ın geliştirilmesinde Türkiye Bilimsel ve Teknolojik Araştırma Kurumu TÜBİTAK enstitülerinin üstlendiği kritik görevleri paylaştı.",
+   "link": "https://www.trthaber.com/haber/savunma/milli-muharip-ucak-kaana-tubitak-imzasi-967933.html",
+   "zaman": "2026-12-26T00:07:00+03:00",
+   "kelimeler": [
+    "imzas",
+    "kaan",
+    "milli",
+    "muhar",
+    "tubit",
+    "ucak"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "29d5eb046846"
+  },
+  "e7d3bb972ef4": {
+   "id": "e7d3bb972ef4",
+   "kaynak": "AA",
+   "baslik": "Yeni nesil suç örgütlerine yönelik Ankara merkezli operasyonda 24 şüpheli tutuklandı",
+   "ozet": "Ankara merkezli 11 ilde yeni nesil suç örgütlerine yönelik düzenlenen operasyonda 24 şüpheli tutuklandı.",
+   "link": "https://www.aa.com.tr/tr/gundem/yeni-nesil-suc-orgutlerine-yonelik-ankara-merkezli-operasyonda-24-supheli-tutuklandi/4171440",
+   "zaman": "2026-12-26T00:16:11+03:00",
+   "kelimeler": [
+    "24",
+    "ankar",
+    "merke",
+    "nesil",
+    "opera",
+    "orgut",
+    "suc",
+    "suphe",
+    "tutuk",
+    "yeni",
+    "yonel"
+   ],
+   "durum": "paylasildi",
+   "oncelikli": true,
+   "paylasildi": "2026-12-26T00:34:05.298774+03:00",
+   "ig_id": "18104285438424155",
+   "reels_id": "18208865323334433",
+   "story_id": null,
+   "yorum_id": null,
+   "fb_id": null,
+   "fb_reels_id": "1678102279818084",
+   "slayt": 5,
+   "kanca": "11 İLDE OPERASYON"
+  },
+  "218bb8bfa232": {
+   "id": "218bb8bfa232",
+   "kaynak": "AA",
+   "baslik": "Rusya ile Ukrayna arasında Noel nedeniyle ilan edilen geçici ateşkes sona erdi",
+   "ozet": "Rusya ile Ukrayna arasında Katoliklerin Noel tatili dolayısıyla ilan edilen 48 saatlik geçici ateşkes sona erdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/rusya-ile-ukrayna-arasinda-noel-nedeniyle-ilan-edilen-gecici-ateskes-sona-erdi/4171442",
+   "zaman": "2026-12-26T00:19:43+03:00",
+   "kelimeler": [
+    "arasi",
+    "atesk",
+    "edile",
+    "erdi",
+    "gecic",
+    "ilan",
+    "neden",
+    "noel",
+    "rusya",
+    "sona",
+    "ukray"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "26.12 00:34:05  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): AA · Yeni nesil suç örgütlerine yönelik Ankara merkezli operasyonda 24 şüph",
+  "26.12 00:31:20  2 yeni haber",
   "26.12 00:16:08  1 yeni haber",
   "26.12 00:04:34  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): TRT Haber · 14 ilde Alihan Kuriş suç örgütüne operasyon: 14 şüpheli tutuklandı",
   "25.12 23:31:16  2 yeni haber",
@@ -33218,9 +33251,7 @@
   "23.12 21:16:34  3 yeni haber",
   "23.12 21:01:32  3 yeni haber",
   "23.12 20:46:06  2 yeni haber",
-  "23.12 20:31:28  5 yeni haber",
-  "23.12 20:16:17  4 yeni haber",
-  "23.12 20:02:20  6 yeni haber"
+  "23.12 20:31:28  5 yeni haber"
  ],
  "otomatik": false
 }
