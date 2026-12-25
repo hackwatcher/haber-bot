@@ -1,25 +1,5 @@
 {
  "haberler": {
-  "868f6db7080f": {
-   "id": "868f6db7080f",
-   "kaynak": "TRT Haber",
-   "baslik": "Turistik Doğu Ekspresi Kars'ta coşkuyla karşılandı",
-   "ozet": "Tarihi Ankara Garı'ndan bu sezonun ilk seferine çıkan Turistik Doğu Ekspresi, yaklaşık 32,5 saatlik yolculuğun ardından son durak olan Kars'a ulaştı.",
-   "link": "https://www.trthaber.com/haber/yasam/turistik-dogu-ekspresi-karsta-coskuyla-karsilandi-967549.html",
-   "zaman": "2026-12-23T01:19:00+03:00",
-   "kelimeler": [
-    "cosku",
-    "dogu",
-    "ekspr",
-    "kars",
-    "karsi",
-    "ta",
-    "turis"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "6a2c07295f63"
-  },
   "50ff9f0b9f51": {
    "id": "50ff9f0b9f51",
    "kaynak": "AA",
@@ -32971,8 +32951,17 @@
     "tutuk",
     "yil"
    ],
-   "durum": "yeni",
-   "oncelikli": true
+   "durum": "paylasildi",
+   "oncelikli": true,
+   "paylasildi": "2026-12-26T01:33:08.191927+03:00",
+   "ig_id": "18088768634379694",
+   "reels_id": "18101658170140021",
+   "story_id": null,
+   "yorum_id": null,
+   "fb_id": null,
+   "fb_reels_id": "2770195263378814",
+   "slayt": 5,
+   "kanca": "4 ŞÜPHELİ TUTUKLANDI"
   },
   "6c1302f342de": {
    "id": "6c1302f342de",
@@ -33146,9 +33135,28 @@
    "durum": "tekrar",
    "oncelikli": true,
    "tekrar_of": "6c84a46facc0"
+  },
+  "3accec8d1b24": {
+   "id": "3accec8d1b24",
+   "kaynak": "Sözcü",
+   "baslik": "Hürmüz'de sıcak saatler: 4 tankerde patlama",
+   "ozet": "",
+   "link": "https://www.sozcu.com.tr/hurmuz-de-sicak-saatler-4-tankerde-patlama-p393747",
+   "zaman": "2026-12-26T01:25:00+03:00",
+   "kelimeler": [
+    "hurmu",
+    "patla",
+    "saatl",
+    "sicak",
+    "tanke"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "26.12 01:33:08  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): Hürriyet · 15 yıl önce kaybolan Sevda Ayhan soruşturmasında 4 şüpheli tutuklandı",
+  "26.12 01:31:21  1 yeni haber",
   "26.12 01:04:23  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): NTV · Bilirkişi ve tanık ücret tarifeleri yenilendi",
   "26.12 01:01:37  2 yeni haber",
   "26.12 00:46:31  5 yeni haber",
@@ -33346,9 +33354,7 @@
   "23.12 22:31:19  2 yeni haber",
   "23.12 22:16:14  3 yeni haber",
   "23.12 22:01:51  4 yeni haber",
-  "23.12 21:46:09  2 yeni haber",
-  "23.12 21:31:49  3 yeni haber",
-  "23.12 21:16:34  3 yeni haber"
+  "23.12 21:46:09  2 yeni haber"
  ],
  "otomatik": false
 }
