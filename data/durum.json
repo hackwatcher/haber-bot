@@ -1,54 +1,5 @@
 {
  "haberler": {
-  "1b211b52c716": {
-   "id": "1b211b52c716",
-   "kaynak": "NTV",
-   "baslik": "Konya'da 6 katlı bina çöktü. Bir kişi hayatını kaybetti, 8 kişi kurtarıldı, 4 kişi enkaz altında",
-   "ozet": "Konya'da 6 katlı bir bina kısmen çöktü. Bir kişinin cansız bedenine ulaşılırken, biri çocuk 8 kişi sağ kurtarıldı. Enkaz altındaki 4 kişi için kurtarma çalışmaları devam ediyor.",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-konyada-6-katli-bina-coktu-bir-kisi-hayatini-kaybetti-8-kisi-kurtarildi-4-kisi-enkaz-altinda-1756632",
-   "zaman": "2026-12-22T06:21:28+03:00",
-   "kelimeler": [
-    "altin",
-    "bina",
-    "coktu",
-    "enkaz",
-    "hayat",
-    "katli",
-    "kaybe",
-    "kisi",
-    "konya",
-    "kurta"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "b0ba1e330c6d"
-  },
-  "34b2586f22c9": {
-   "id": "34b2586f22c9",
-   "kaynak": "TRT Haber",
-   "baslik": "İsrail Savunma Bakanı Liberman, katil Netanyahu'nun İran'a saldırı için yasa dışı emir verdiğini söyledi",
-   "ozet": "İsrail Savunma Bakanı Avigdor Liberman, eski Başbakan katil Binyamin Netanyahu'nun İran'a saldırıya ilişkin yasa dışı bir emir verdiğini belirtti.",
-   "link": "https://www.trthaber.com/haber/dunya/israil-savunma-bakani-liberman-katil-netanyahunun-irana-saldiri-icin-yasa-disi-emir-verdigini-soyledi-967392.html",
-   "zaman": "2026-12-22T06:23:00+03:00",
-   "kelimeler": [
-    "bakan",
-    "disi",
-    "emir",
-    "iran",
-    "israi",
-    "katil",
-    "liber",
-    "netan",
-    "nun",
-    "saldi",
-    "savun",
-    "soyle",
-    "verdi",
-    "yasa"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "a0ebdd79ae05": {
    "id": "a0ebdd79ae05",
    "kaynak": "NTV",
@@ -35178,7 +35129,10 @@
     "ugrad"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "ca24c67c75b4": {
    "id": "ca24c67c75b4",
@@ -36065,9 +36019,76 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "676a6cb107d5": {
+   "id": "676a6cb107d5",
+   "kaynak": "TRT Haber",
+   "baslik": "Belçika'nın en büyük telekomünikasyon şirketi siber saldırıya uğradı",
+   "ozet": "Belçika merkezli en büyük telekomünikasyon şirketi Proximus, internet sitesinin siber saldırının hedefi olduğunu, müşterilerin kişisel bilgilerini içeren bazı dosyalara yetkisiz erişim sağlandığını duyurdu.",
+   "link": "https://www.trthaber.com/haber/dunya/belcikanin-en-buyuk-telekomunikasyon-sirketi-siber-saldiriya-ugradi-967824.html",
+   "zaman": "2026-12-25T06:11:00+03:00",
+   "kelimeler": [
+    "belci",
+    "buyuk",
+    "nin",
+    "saldi",
+    "siber",
+    "sirke",
+    "telek",
+    "ugrad"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "8cf5045b3c4d"
+  },
+  "04a30e4e3995": {
+   "id": "04a30e4e3995",
+   "kaynak": "TRT Haber",
+   "baslik": "Uluslararası Uzay İstasyonu'ndaki uzay yürüyüşü sorunlu bağlantı parçası nedeniyle aksadı",
+   "ozet": "NASA, Uluslararası Uzay İstasyonu'ndaki ISS arızalı bir pompayı değiştirmek amacıyla Noel arifesinde gerçekleştirilen uzay yürüyüşünün \"sorun çıkaran\" bir bağlantı parçası nedeniyle aksadığını bildirdi.",
+   "link": "https://www.trthaber.com/haber/dunya/uluslararasi-uzay-istasyonundaki-uzay-yuruyusu-sorunlu-baglanti-parcasi-nedeniyle-aksadi-967825.html",
+   "zaman": "2026-12-25T06:17:00+03:00",
+   "kelimeler": [
+    "aksad",
+    "bagla",
+    "istas",
+    "ndaki",
+    "neden",
+    "parca",
+    "sorun",
+    "ulusl",
+    "uzay",
+    "yuruy"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "af461ec197c7": {
+   "id": "af461ec197c7",
+   "kaynak": "TRT Haber",
+   "baslik": "Zelenski ve Putin ateşkesin büyük ölçüde sürdüğünü söyledi, Ukrayna ve müttefikleri uzatılmasını istedi",
+   "ozet": "Ukrayna ve Rusya liderleri, bazı ihlal bildirimlerine rağmen 48 saatlik Noel ateşkesinin büyük ölçüde korunduğunu belirtti. Kiev ve başlıca Avrupalı müttefikleri ise ateşkesin bayram dönemi boyunca uzatılması çağrısında bulundu.",
+   "link": "https://www.trthaber.com/haber/dunya/zelenski-ve-putin-ateskesin-buyuk-olcude-surdugunu-soyledi-ukrayna-ve-muttefikleri-uzatilmasini-istedi-967826.html",
+   "zaman": "2026-12-25T06:18:00+03:00",
+   "kelimeler": [
+    "atesk",
+    "buyuk",
+    "isted",
+    "mutte",
+    "olcud",
+    "putin",
+    "soyle",
+    "surdu",
+    "ukray",
+    "uzati",
+    "zelen"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "25.12 06:31:26  2 yeni haber",
   "25.12 06:01:29  1 yeni haber",
   "25.12 05:01:40  2 yeni haber",
   "25.12 04:01:31  1 yeni haber",
@@ -36266,8 +36287,7 @@
   "23.12 01:59:03  1 yeni haber",
   "23.12 01:34:04  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): Hürriyet · AK Parti Sözcüsü Çelik'ten Sudan'a taziye mesajı",
   "23.12 01:31:34  2 yeni haber",
-  "23.12 01:16:37  3 yeni haber",
-  "23.12 01:03:54  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): TRT Haber · YÖK üyeliklerine 4 yeni isim seçildi"
+  "23.12 01:16:37  3 yeni haber"
  ],
  "otomatik": false
 }
