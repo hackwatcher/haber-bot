@@ -1,28 +1,5 @@
 {
  "haberler": {
-  "b38d18b2dc86": {
-   "id": "b38d18b2dc86",
-   "kaynak": "NTV",
-   "baslik": "Konya'da 6 katlı bina çöktü. Bir kişi hayatını kaybetti, 7 kişi kurtarıldı, 5 kişi enkaz altında",
-   "ozet": "Konya'da 6 katlı bir bina çöktü. Olayda bir kişi hayatını kaybetti. Enkazdan 7 kişi sağ kurtarıldı, 5 kişi için kurtarma çalışmaları devam ediyor.",
-   "link": "https://www.ntv.com.tr/turkiye/konyada-6-katli-bina-coktu-bir-kisi-hayatini-kaybetti-7-kisi-kurtarildi-5-kisi-enkaz-altinda-1756622",
-   "zaman": "2026-12-22T04:30:17+03:00",
-   "kelimeler": [
-    "altin",
-    "bina",
-    "coktu",
-    "enkaz",
-    "hayat",
-    "katli",
-    "kaybe",
-    "kisi",
-    "konya",
-    "kurta"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "b0ba1e330c6d"
-  },
   "93361fc38e8b": {
    "id": "93361fc38e8b",
    "kaynak": "TRT Haber",
@@ -36080,7 +36057,10 @@
     "ucret"
    ],
    "durum": "yeni",
-   "oncelikli": true
+   "oncelikli": true,
+   "diger_kaynaklar": [
+    "AA"
+   ]
   },
   "9dff6fb7f358": {
    "id": "9dff6fb7f358",
@@ -36117,6 +36097,26 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "6d4ac937980b": {
+   "id": "6d4ac937980b",
+   "kaynak": "AA",
+   "baslik": "Asgari ücret kararına ilişkin tebliğ Resmi Gazete'de",
+   "ozet": "Asgari Ücret Tespit Komisyonu Kararına ilişkin tebliğ Resmi Gazete'de yayımlandı.",
+   "link": "https://www.aa.com.tr/tr/gundem/asgari-ucret-kararina-iliskin-teblig-resmi-gazetede/4170524",
+   "zaman": "2026-12-25T04:21:48+03:00",
+   "kelimeler": [
+    "asgar",
+    "gazet",
+    "ilisk",
+    "karar",
+    "resmi",
+    "tebli",
+    "ucret"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "6d852b16a866"
   }
  },
  "kayit": [
