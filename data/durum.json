@@ -1,24 +1,5 @@
 {
  "haberler": {
-  "4c5b49bf16d1": {
-   "id": "4c5b49bf16d1",
-   "kaynak": "BBC Türkçe",
-   "baslik": "CHP ile Yeni Parti arasında imza çuvalları tartışması",
-   "ozet": "CHP'nin teslim alınmasını istediği Ekrem İmamoğlu'nun cumhurbaşkanı adaylığı için toplanan imzaların bulunduğu çuvalları önce almaya karar veren Yeni Parti, iki parti arasında yapılan temasların ardından bu kararından vazgeçti",
-   "link": "https://www.bbc.com/turkce/articles/cwn77ye1mk7lo",
-   "zaman": "2026-12-23T03:52:02+03:00",
-   "kelimeler": [
-    "arasi",
-    "chp",
-    "cuval",
-    "imza",
-    "parti",
-    "tarti",
-    "yeni"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "88c87f9025f8": {
    "id": "88c87f9025f8",
    "kaynak": "NTV",
@@ -30014,7 +29995,10 @@
     "tutuk"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "BBC Türkçe"
+   ]
   },
   "7fec8031a2b5": {
    "id": "7fec8031a2b5",
@@ -33015,9 +32999,47 @@
    "durum": "tekrar",
    "oncelikli": true,
    "tekrar_of": "160366b17ad0"
+  },
+  "1bc08510aed2": {
+   "id": "1bc08510aed2",
+   "kaynak": "BBC Türkçe",
+   "baslik": "İBB'de 'kripto para soruşturması' kapsamında 14 kişi tutuklandı",
+   "ozet": "İstanbul Büyükşehir Belediyesi'nde suç gelirlerinin kripto para aracılığıyla yurt dışına aktarıldığı iddialarıyla ilgili soruşturma kapsamında gözaltına alınan şüphelilerden 14'ü tutuklandı",
+   "link": "https://www.bbc.com/turkce/articles/ckedqp1136jwo",
+   "zaman": "2026-12-26T03:50:13+03:00",
+   "kelimeler": [
+    "14",
+    "ibb",
+    "kapsa",
+    "kisi",
+    "kript",
+    "para",
+    "sorus",
+    "tutuk"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "3f3b105d9220"
+  },
+  "68b15adfdf72": {
+   "id": "68b15adfdf72",
+   "kaynak": "Sözcü",
+   "baslik": "Endonezya 5,5 büyüklüğünde depremle sarsıldı",
+   "ozet": "",
+   "link": "https://www.sozcu.com.tr/endonezya-5-5-buyuklugunde-depremle-sarsildi-p393752",
+   "zaman": "2026-12-26T03:53:32+03:00",
+   "kelimeler": [
+    "buyuk",
+    "depre",
+    "endon",
+    "sarsi"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
   }
  },
  "kayit": [
+  "26.12 04:01:35  1 yeni haber",
   "26.12 03:16:04  3 yeni haber",
   "26.12 02:46:07  1 yeni haber",
   "26.12 02:16:02  3 yeni haber",
@@ -33216,8 +33238,7 @@
   "24.12 00:16:10  2 yeni haber",
   "23.12 23:46:07  1 yeni haber",
   "23.12 23:31:38  3 yeni haber",
-  "23.12 23:16:10  3 yeni haber",
-  "23.12 23:01:31  7 yeni haber"
+  "23.12 23:16:10  3 yeni haber"
  ],
  "otomatik": false
 }
