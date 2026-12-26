@@ -1,48 +1,5 @@
 {
  "haberler": {
-  "37a44290a3ef": {
-   "id": "37a44290a3ef",
-   "kaynak": "AA",
-   "baslik": "Borsa günü yükselişle tamamladı",
-   "ozet": "Borsa İstanbul'da BIST 100 endeksi, günü yüzde 0,18 değer kazanarak 10.949,43 puandan tamamladı.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-yukselisle-tamamladi/4168926",
-   "zaman": "2026-12-23T18:22:40+03:00",
-   "kelimeler": [
-    "borsa",
-    "gunu",
-    "tamam",
-    "yukse"
-   ],
-   "durum": "yeni",
-   "oncelikli": true,
-   "diger_kaynaklar": []
-  },
-  "c7db26f76d5a": {
-   "id": "c7db26f76d5a",
-   "kaynak": "AA",
-   "baslik": "Guterres: İşgal altındaki Filistin toprakları büyük acılara sahne olmaya devam ediyor",
-   "ozet": "BM Genel Sekreteri Guterres, Filistin topraklarında \"büyük acıların\" sürdüğünü; Gazze'de dondurucu soğukların, Batı Şeria ve Doğu Kudüs'te ise yasa dışı yerleşimler ile İsrailli yerleşimci şiddetinin halkı zorladığını söyledi.",
-   "link": "https://www.aa.com.tr/tr/dunya/guterres-isgal-altindaki-filistin-topraklari-buyuk-acilara-sahne-olmaya-devam-ediyor/4168934",
-   "zaman": "2026-12-23T18:30:34+03:00",
-   "kelimeler": [
-    "acila",
-    "altin",
-    "buyuk",
-    "devam",
-    "ediyo",
-    "filis",
-    "guter",
-    "isgal",
-    "olmay",
-    "sahne",
-    "topra"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "TRT Haber"
-   ]
-  },
   "6d8fea0c7ad8": {
    "id": "6d8fea0c7ad8",
    "kaynak": "AA",
@@ -29320,7 +29277,8 @@
    "durum": "yeni",
    "oncelikli": false,
    "diger_kaynaklar": [
-    "TRT Haber"
+    "TRT Haber",
+    "Hürriyet"
    ]
   },
   "eac48b7305ea": {
@@ -29381,7 +29339,8 @@
     "yozga"
    ],
    "durum": "yeni",
-   "oncelikli": true
+   "oncelikli": true,
+   "diger_kaynaklar": []
   },
   "8a03476e519d": {
    "id": "8a03476e519d",
@@ -29885,9 +29844,161 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "e83528604e84": {
+   "id": "e83528604e84",
+   "kaynak": "AA",
+   "baslik": "Almanya'nın Düsseldorf Havalimanı'nda bagaj sistemi arızası nedeniyle çok sayıda uçuş aksadı",
+   "ozet": "Almanya’daki Düsseldorf Havalimanı'nda sabah saatlerinde bagaj sisteminde meydana gelen teknik arıza nedeniyle çok sayıda uçuş aksadı ve terminalde uzun kuyruklar oluştu.",
+   "link": "https://www.aa.com.tr/tr/dunya/almanyanin-dusseldorf-havalimaninda-bagaj-sistemi-arizasi-nedeniyle-cok-sayida-ucus-aksadi/4171934",
+   "zaman": "2026-12-26T18:09:34+03:00",
+   "kelimeler": [
+    "aksad",
+    "alman",
+    "ariza",
+    "bagaj",
+    "dusse",
+    "haval",
+    "nda",
+    "neden",
+    "nin",
+    "sayid",
+    "siste",
+    "ucus"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "3bb8f695763a": {
+   "id": "3bb8f695763a",
+   "kaynak": "TRT Haber",
+   "baslik": "Türkiye'den Çad'daki terör saldırısına tepki",
+   "ozet": "Dışişleri Bakanlığı, Çad'da Boko Haram terör örgütü tarafından gerçekleştirilen ve çok sayıda askerin yaşamını yitirmesine yol açan terör saldırısını şiddetle kınadı.",
+   "link": "https://www.trthaber.com/haber/gundem/turkiyeden-caddaki-teror-saldirisina-tepki-967989.html",
+   "zaman": "2026-12-26T18:11:00+03:00",
+   "kelimeler": [
+    "cad",
+    "daki",
+    "den",
+    "saldi",
+    "tepki",
+    "teror",
+    "turki"
+   ],
+   "durum": "yeni",
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "AA",
+    "Hürriyet"
+   ]
+  },
+  "24100d6cf56a": {
+   "id": "24100d6cf56a",
+   "kaynak": "Hürriyet",
+   "baslik": "MİT'ten, siber suçların finansal altyapısına operasyon",
+   "ozet": "Milli İstihbarat Teşkilatı (MİT) tarafından siber suç gelirlerinin transfer edildiği ödeme altyapılarının deşifresine yönelik operasyonda 2 şüpheli yakalandı.",
+   "link": "https://www.hurriyet.com.tr/gundem/mitten-siber-suclarin-finansal-altyapisina-operasyon-43428103",
+   "zaman": "2026-12-26T18:16:26+03:00",
+   "kelimeler": [
+    "altya",
+    "finan",
+    "mit",
+    "opera",
+    "siber",
+    "sucla",
+    "ten"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "0a0ee0c4e94b"
+  },
+  "8a506ab4dc55": {
+   "id": "8a506ab4dc55",
+   "kaynak": "AA",
+   "baslik": "Türkiye, Çad'da düzenlenen terör saldırısını şiddetle kınadı",
+   "ozet": "Dışişleri Bakanlığı, Çad’da gerçekleştirilen ve çok sayıda askerin yaşamını yitirmesine yol açan terör saldırısını kınadı.",
+   "link": "https://www.aa.com.tr/tr/gundem/turkiye-cadda-duzenlenen-teror-saldirisini-siddetle-kinadi/4171949",
+   "zaman": "2026-12-26T18:18:02+03:00",
+   "kelimeler": [
+    "cad",
+    "duzen",
+    "kinad",
+    "saldi",
+    "sidde",
+    "teror",
+    "turki"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "3bb8f695763a"
+  },
+  "e0b0366a98c6": {
+   "id": "e0b0366a98c6",
+   "kaynak": "Hürriyet",
+   "baslik": "Türkiye’den Çad'da düzenlenen terör saldırısına kınama",
+   "ozet": "Dışişleri Bakanlığı, Çad’da gerçekleştirilen ve çok sayıda askerin yaşamını yitirmesine yol açan terör saldırısını kınadı.",
+   "link": "https://www.hurriyet.com.tr/gundem/turkiyeden-cadda-duzenlenen-teror-saldirisina-kinama-43428107",
+   "zaman": "2026-12-26T18:19:49+03:00",
+   "kelimeler": [
+    "cad",
+    "den",
+    "duzen",
+    "kinam",
+    "saldi",
+    "teror",
+    "turki"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "3bb8f695763a"
+  },
+  "84bcab0a9077": {
+   "id": "84bcab0a9077",
+   "kaynak": "AA",
+   "baslik": "WSJ: Kuzey Koreli hackerlar siber saldırılarda Amerikan yapay zeka modellerini kullandı",
+   "ozet": "Kuzey Koreli hackerların, düzenledikleri siber saldırılarda ABD merkezli şirketlerin yapay zeka modellerinden yararlandığı iddia edildi.",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/wsj-kuzey-koreli-hackerlar-siber-saldirilarda-amerikan-yapay-zeka-modellerini-kullandi/4171950",
+   "zaman": "2026-12-26T18:20:31+03:00",
+   "kelimeler": [
+    "ameri",
+    "hacke",
+    "korel",
+    "kulla",
+    "kuzey",
+    "model",
+    "saldi",
+    "siber",
+    "wsj",
+    "yapay",
+    "zeka"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "bfbfda8db1aa": {
+   "id": "bfbfda8db1aa",
+   "kaynak": "Hürriyet",
+   "baslik": "Menfeze çarpan otomobil alev aldı: 2 kişi hayatını kaybetti",
+   "ozet": "Yozgat'ın Boğazlıyan ilçesinde beton menfeze çarpan otomobil alev aldı. Feci kazada 2 kişi hayatını kaybetti, 1 kişi yaralandı.",
+   "link": "https://www.hurriyet.com.tr/gundem/menfeze-carpan-otomobil-alev-aldi-2-kisi-hayatini-kaybetti-43428114",
+   "zaman": "2026-12-26T18:25:27+03:00",
+   "kelimeler": [
+    "aldi",
+    "alev",
+    "carpa",
+    "hayat",
+    "kaybe",
+    "kisi",
+    "menfe",
+    "otomo"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "0db28540464c"
   }
  },
  "kayit": [
+  "26.12 18:31:30  3 yeni haber",
   "26.12 18:16:08  3 yeni haber",
   "26.12 18:02:12  4 yeni haber",
   "26.12 17:46:10  2 yeni haber",
@@ -30086,8 +30197,7 @@
   "24.12 14:31:35  14 yeni haber",
   "24.12 14:19:03  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): NTV · 11 kişi can vermişti. Kuzey Marmara Otoyolu'ndaki katliam gibi kazaya ",
   "24.12 14:16:08  9 yeni haber",
-  "24.12 14:01:38  2 yeni haber",
-  "24.12 13:46:15  8 yeni haber"
+  "24.12 14:01:38  2 yeni haber"
  ],
  "otomatik": false
 }
