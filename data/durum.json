@@ -1,75 +1,5 @@
 {
  "haberler": {
-  "fa0d2f0c459f": {
-   "id": "fa0d2f0c459f",
-   "kaynak": "BBC Türkçe",
-   "baslik": "Canavarlar, tabutlar ve iç çamaşırları: Sizi şaşırtabilecek Noel ve yılbaşı gelenekleri",
-   "ozet": "Tayland'da tabuta girmekten Türkiye'de nar kırmaya, İspanya'da un savaşlarından Meksika'da renkli iç çamaşırları giymeye, dünyanın dört bir yanındaki sıra dışı Noel ve yılbaşı geleneklerini derledik",
-   "link": "https://www.bbc.com/turkce/articles/cwvgg3rl7ng5o",
-   "zaman": "2026-12-23T03:06:49+03:00",
-   "kelimeler": [
-    "camas",
-    "canav",
-    "gelen",
-    "ic",
-    "noel",
-    "sasir",
-    "sizi",
-    "tabut",
-    "yilba"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "b0d0673a11c1": {
-   "id": "b0d0673a11c1",
-   "kaynak": "BBC Türkçe",
-   "baslik": "Kaza mı, Rusya'nın saldırısı mı? Sırbistan'daki patlayıcı fabrikasında yaşanan faciaya ilişkin teoriler",
-   "ozet": "Sırbistan'da en az 16 kişinin hayatını kaybettiği patlayıcı fabrikasındaki patlamanın nedeni araştırılırken, Batı'da bazı çevreler olayın arkasında Rusya'nın olabileceğini düşünüyor.",
-   "link": "https://www.bbc.com/turkce/articles/cwj0041gm7g3o",
-   "zaman": "2026-12-23T03:12:51+03:00",
-   "kelimeler": [
-    "daki",
-    "fabri",
-    "facia",
-    "ilisk",
-    "kaza",
-    "nin",
-    "patla",
-    "rusya",
-    "saldi",
-    "sirbi",
-    "teori",
-    "yasan"
-   ],
-   "durum": "yeni",
-   "oncelikli": true
-  },
-  "a9ead57f7377": {
-   "id": "a9ead57f7377",
-   "kaynak": "AA",
-   "baslik": "Yemen'deki Taiz Valiliği: Husiler, Kızılhaç'a ait ilaç yüklü tırların kente girişini engelledi",
-   "ozet": "Yemen'in güneybatısındaki Taiz vilayeti yerel yönetimi, Husilerin Uluslararası Kızılhaç Komitesi (ICRC) tarafından gönderilen tıbbi malzeme yüklü 6 tırın kentteki hastanelere ulaşmasını engellediğini bildirdi.",
-   "link": "https://www.aa.com.tr/tr/dunya/yemendeki-taiz-valiligi-husiler-kizilhaca-ait-ilac-yuklu-tirlarin-kente-girisini-engelledi/4167946",
-   "zaman": "2026-12-23T03:15:04+03:00",
-   "kelimeler": [
-    "ait",
-    "deki",
-    "engel",
-    "giris",
-    "husil",
-    "ilac",
-    "kente",
-    "kizil",
-    "taiz",
-    "tirla",
-    "valil",
-    "yemen",
-    "yuklu"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "ec57b4071663": {
    "id": "ec57b4071663",
    "kaynak": "Sözcü",
@@ -24186,7 +24116,10 @@
     "van"
    ],
    "durum": "yeni",
-   "oncelikli": true
+   "oncelikli": true,
+   "diger_kaynaklar": [
+    "AA"
+   ]
   },
   "132f8a7a9174": {
    "id": "132f8a7a9174",
@@ -33081,9 +33014,85 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "d51a5452dfad"
+  },
+  "300edefc91b3": {
+   "id": "300edefc91b3",
+   "kaynak": "Hürriyet",
+   "baslik": "Üsküdar'da otomobil diğer araçlara çarparak ilerledi",
+   "ozet": "Üsküdar sahilinde bir araç etraftaki araçlara ve yoldaki trafik lambasına çarparak ilerlemeye çalıştı.",
+   "link": "https://www.hurriyet.com.tr/gundem/uskudarda-otomobil-diger-araclara-carparak-ilerledi-43427466",
+   "zaman": "2026-12-26T02:54:50+03:00",
+   "kelimeler": [
+    "aracl",
+    "carpa",
+    "diger",
+    "ilerl",
+    "otomo",
+    "uskud"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "f6555761766f": {
+   "id": "f6555761766f",
+   "kaynak": "BBC Türkçe",
+   "baslik": "2026'nın en iyi doğa fotoğrafları",
+   "ozet": "BBC editörleri, Namibya çöllerinde yas tutan bir filden İskoçya'nın karanlık sularında ışıldayan köpekbalıklarına uzanan 2026'nın en çarpıcı 12 doğa fotoğrafını seçti",
+   "link": "https://www.bbc.com/turkce/articles/cq988l5zegkdo",
+   "zaman": "2026-12-26T03:04:34+03:00",
+   "kelimeler": [
+    "2026",
+    "doga",
+    "fotog",
+    "iyi",
+    "nin"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "a6b773e65adc": {
+   "id": "a6b773e65adc",
+   "kaynak": "BBC Türkçe",
+   "baslik": "Harry Potter'daki Felsefe Taşı'nın gerçek hikayesini anlatan altı şaşırtıcı bilgi",
+   "ozet": "Harry Potter'la geniş kitlelerin tanıdığı Felsefe Taşı'nı bulmak için 2 bin yıldır süren arayış, modern kimyanın temellerinin atılmasına ve fosforun keşfine öncülük etti",
+   "link": "https://www.bbc.com/turkce/articles/cmedd8njp755o",
+   "zaman": "2026-12-26T03:05:11+03:00",
+   "kelimeler": [
+    "alti",
+    "anlat",
+    "bilgi",
+    "daki",
+    "felse",
+    "gerce",
+    "harry",
+    "hikay",
+    "nin",
+    "potte",
+    "sasir",
+    "tasi"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "f7e45108ef10": {
+   "id": "f7e45108ef10",
+   "kaynak": "AA",
+   "baslik": "Endonezya'da 5,5 büyüklüğünde deprem",
+   "ozet": "Endonezya'da Sulawesi Adası'nın Minahasa bölgesinde 5,5 büyüklüğünde deprem meydana geldi.",
+   "link": "https://www.aa.com.tr/tr/dunya/endonezyada-5-5-buyuklugunde-deprem/4171461",
+   "zaman": "2026-12-26T03:10:55+03:00",
+   "kelimeler": [
+    "buyuk",
+    "depre",
+    "endon"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "160366b17ad0"
   }
  },
  "kayit": [
+  "26.12 03:16:04  3 yeni haber",
   "26.12 02:46:07  1 yeni haber",
   "26.12 02:16:02  3 yeni haber",
   "26.12 02:01:28  2 yeni haber",
@@ -33282,8 +33291,7 @@
   "23.12 23:46:07  1 yeni haber",
   "23.12 23:31:38  3 yeni haber",
   "23.12 23:16:10  3 yeni haber",
-  "23.12 23:01:31  7 yeni haber",
-  "23.12 22:31:19  2 yeni haber"
+  "23.12 23:01:31  7 yeni haber"
  ],
  "otomatik": false
 }
