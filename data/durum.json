@@ -1,70 +1,5 @@
 {
  "haberler": {
-  "8068beb16dd2": {
-   "id": "8068beb16dd2",
-   "kaynak": "AA",
-   "baslik": "Ortak Liste'nin liderlerinden Tıybi, İsrail Meclisi Sağlık Komisyonu Başkanı olarak atandı",
-   "ozet": "İsrail vatandaşı Filistinlileri temsil eden Ortak Liste'nin liderlerinden Ahmed Tıybi'nin, aşırı sağcı milletvekillerinin itirazları nedeniyle gergin geçen toplantı sonucunda, İsrail Meclisi Sağlık Komisyonu Başkanı olarak atandığı bildirildi.",
-   "link": "https://www.aa.com.tr/tr/dunya/ortak-listenin-liderlerinden-tiybi-israil-meclisi-saglik-komisyonu-baskani-olarak-atandi/4169181",
-   "zaman": "2026-12-23T23:17:42+03:00",
-   "kelimeler": [
-    "atand",
-    "baska",
-    "israi",
-    "komis",
-    "lider",
-    "liste",
-    "mecli",
-    "nin",
-    "ortak",
-    "sagli",
-    "tiybi"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "3eab484759a7": {
-   "id": "3eab484759a7",
-   "kaynak": "AA",
-   "baslik": "Arap Koalisyonu, Husilerin Suudi Arabistan'a 4 İHA ile düzenlediği saldırıların engellendiğini açıkladı",
-   "ozet": "Suudi Arabistan öncülüğündeki Arap Koalisyonu, İran destekli Husilerin Riyad bölgesine düzenlediği 4 İHA saldırısının engellendiğini bildirdi.",
-   "link": "https://www.aa.com.tr/tr/dunya/arap-koalisyonu-husilerin-suudi-arabistana-4-iha-ile-duzenledigi-saldirilarin-engellendigini-acikladi/4169184",
-   "zaman": "2026-12-23T23:20:07+03:00",
-   "kelimeler": [
-    "arabi",
-    "arap",
-    "duzen",
-    "engel",
-    "husil",
-    "iha",
-    "koali",
-    "saldi",
-    "suudi"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "114e3f98e2c0"
-  },
-  "24e359d393c1": {
-   "id": "24e359d393c1",
-   "kaynak": "AA",
-   "baslik": "Peru'da toprak kayması sonucu ölenlerin sayısı 54'e yükseldi",
-   "ozet": "Peru'nun güneyinde meydana gelen toprak kaymasında nehir yakınındaki otobüs ve otomobillerin sürüklenmesi sonucu hayatını kaybedenlerin sayısı 54'e, kayıp sayısı 60'a yükseldi.",
-   "link": "https://www.aa.com.tr/tr/dunya/peruda-toprak-kaymasi-sonucu-olenlerin-sayisi-54e-yukseldi/4169186",
-   "zaman": "2026-12-23T23:23:05+03:00",
-   "kelimeler": [
-    "54",
-    "kayma",
-    "olenl",
-    "peru",
-    "sayis",
-    "sonuc",
-    "topra",
-    "yukse"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "66f44a60da07": {
    "id": "66f44a60da07",
    "kaynak": "NTV",
@@ -81,26 +16,6 @@
    ],
    "durum": "yeni",
    "oncelikli": false
-  },
-  "93e9df493c1f": {
-   "id": "93e9df493c1f",
-   "kaynak": "Hürriyet",
-   "baslik": "Bakan Gürlek, Yargıda Birlik Derneğini ziyaret etti",
-   "ozet": "Adalet Bakanı Akın Gürlek, Yargıda Birlik Derneğinin kendileri için çok kıymetli olduğunu belirterek, “FETÖ'nün devleti devirmek için hain darbe girişimi yaptığı süreçlerde, bu dernek görüş ayırt etmeksizin bir araya geldi. İyi ki de bir araya geldi.",
-   "link": "https://www.hurriyet.com.tr/gundem/bakan-gurlek-yargida-birlik-dernegini-ziyaret-etti-43424789",
-   "zaman": "2026-12-23T23:25:49+03:00",
-   "kelimeler": [
-    "bakan",
-    "birli",
-    "derne",
-    "etti",
-    "gurle",
-    "yargi",
-    "ziyar"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "a8c54c406330"
   },
   "b4a34d75ebfa": {
    "id": "b4a34d75ebfa",
@@ -24789,7 +24704,8 @@
     "seria"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "0f9600c1e286": {
    "id": "0f9600c1e286",
@@ -29401,7 +29317,9 @@
    ],
    "durum": "yeni",
    "oncelikli": false,
-   "diger_kaynaklar": []
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "1393e5ec447d": {
    "id": "1393e5ec447d",
@@ -29446,9 +29364,94 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "e018d27dc587"
+  },
+  "55831c110a38": {
+   "id": "55831c110a38",
+   "kaynak": "TRT Haber",
+   "baslik": "İstanbul'da denize düşen bebeği suya atlayan genç kurtardı",
+   "ozet": "İstanbul Fatih'te bebek arabasıyla denize düşen 1 yaşındaki bebek, suya atlayan genç tarafından kurtarıldı. Hastaneye kaldırılan bebeğin hayati tehlikesinin sürdüğü öğrenildi.",
+   "link": "https://www.trthaber.com/haber/turkiye/istanbulda-denize-dusen-bebegi-suya-atlayan-genc-kurtardi-967999.html",
+   "zaman": "2026-12-26T23:03:00+03:00",
+   "kelimeler": [
+    "atlay",
+    "bebeg",
+    "deniz",
+    "dusen",
+    "genc",
+    "istan",
+    "kurta",
+    "suya"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "f7d4cd236709": {
+   "id": "f7d4cd236709",
+   "kaynak": "TRT Haber",
+   "baslik": "Cumhurbaşkanı Erdoğan'dan Bulgaristan Türklerinin direnişinin sembolü 'Türkan bebek' paylaşımı",
+   "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, \"Henüz 18 aylık bir bebekken annesinin kucağında kurşunların hedefi olan Türkan Feyzullah yavrumuz, hem Jivkov rejiminde yaşanan zulmün hem de soydaşlarımızın hak ve özgürlük mücadelesinin simgesi oldu\" ifadesini kullandı.",
+   "link": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogandan-bulgaristan-turklerinin-direnisinin-sembolu-turkan-bebek-paylasimi-968000.html",
+   "zaman": "2026-12-26T23:16:00+03:00",
+   "kelimeler": [
+    "bebek",
+    "bulga",
+    "cumhu",
+    "dan",
+    "diren",
+    "erdog",
+    "payla",
+    "sembo",
+    "turka",
+    "turkl"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "e018d27dc587"
+  },
+  "22ba03f13cdf": {
+   "id": "22ba03f13cdf",
+   "kaynak": "AA",
+   "baslik": "İsrail, Batı Şeria'da 44 dönüm araziye el koyma kararı aldı",
+   "ozet": "İsrail'in, işgal altındaki Batı Şeria'da Filistinlilere ait yaklaşık 44 dönüm araziye \"askeri amaçlarla kullanılacağı\" bahanesiyle el koyma kararı aldığı bildirildi.",
+   "link": "https://www.aa.com.tr/tr/dunya/israil-bati-seriada-44-donum-araziye-el-koyma-karari-aldi/4172082",
+   "zaman": "2026-12-26T23:16:35+03:00",
+   "kelimeler": [
+    "44",
+    "aldi",
+    "arazi",
+    "bati",
+    "donum",
+    "el",
+    "israi",
+    "karar",
+    "koyma",
+    "seria"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "46ff0827351d"
+  },
+  "0957c98cf9e5": {
+   "id": "0957c98cf9e5",
+   "kaynak": "Hürriyet",
+   "baslik": "Eski işyerinde dehşet saçtı: 1 ölü, 1 yaralı",
+   "ozet": "Olay, akşam saatlerinde Organize Sanayi Bölgesi 2'nci Etap'taki bir iş yerinde meydana geldi. F.P., eski iş yerine giderek tabancayla ateş açtı. Saldırıda iş yeri sahibi V.C. bel altından yaralanırken, kardeşi Remziye Cengiz ise hayatını kaybetti.",
+   "link": "https://www.hurriyet.com.tr/gundem/eski-isyerinde-dehset-sacti-1-olu-1-yarali-43428266",
+   "zaman": "2026-12-26T23:20:35+03:00",
+   "kelimeler": [
+    "dehse",
+    "eski",
+    "isyer",
+    "olu",
+    "sacti",
+    "yaral"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "26.12 23:27:25  2 yeni haber",
   "26.12 23:16:16  1 yeni haber",
   "26.12 23:01:46  4 yeni haber",
   "26.12 22:31:24  1 yeni haber",
@@ -29647,8 +29650,7 @@
   "24.12 19:16:08  4 yeni haber",
   "24.12 19:01:47  2 yeni haber",
   "24.12 18:46:38  1 yeni haber",
-  "24.12 18:20:27  5 yeni haber",
-  "24.12 18:02:08  3 yeni haber"
+  "24.12 18:20:27  5 yeni haber"
  ],
  "otomatik": false
 }
