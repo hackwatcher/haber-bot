@@ -1,80 +1,5 @@
 {
  "haberler": {
-  "813ebb84431c": {
-   "id": "813ebb84431c",
-   "kaynak": "AA",
-   "baslik": "İran ordusu: Hürmüz Boğazı'nda doğal gaz taşıyan gemide mayına çarpma sonucu patlama meydana geldi",
-   "ozet": "İran ordususu, Hürmüz Boğazı'nda doğal gaz taşıyan gemide mayına çarpma sonucu patlama meydana geldiğini duyurdu.",
-   "link": "https://www.aa.com.tr/tr/dunya/iran-ordusu-hurmuz-bogazinda-dogal-gaz-tasiyan-gemide-mayina-carpma-sonucu-patlama-meydana-geldi/4168841",
-   "zaman": "2026-12-23T17:19:15+03:00",
-   "kelimeler": [
-    "bogaz",
-    "carpm",
-    "dogal",
-    "gaz",
-    "geldi",
-    "gemid",
-    "hurmu",
-    "iran",
-    "mayin",
-    "meyda",
-    "nda",
-    "ordus",
-    "patla",
-    "sonuc",
-    "tasiy"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "TRT Haber",
-    "Sözcü"
-   ]
-  },
-  "65b1014a8e38": {
-   "id": "65b1014a8e38",
-   "kaynak": "AA",
-   "baslik": "İran ordusu: Hürmüz Boğazı'nda doğal gaz taşıyan gemi mayına çarparak alev aldı",
-   "ozet": "İran Ordusu Deniz Kuvvetleri, Hürmüz Boğazı'nın doğu ucunda, Umman Denizi girişinde doğal gaz taşıyan bir geminin deniz mayınına çarparak alev aldığını duyurdu.",
-   "link": "https://www.aa.com.tr/tr/dunya/iran-ordusu-hurmuz-bogazinda-dogal-gaz-tasiyan-gemi-mayina-carparak-alev-aldi/4168841",
-   "zaman": "2026-12-23T17:19:15+03:00",
-   "kelimeler": [
-    "aldi",
-    "alev",
-    "bogaz",
-    "carpa",
-    "dogal",
-    "gaz",
-    "gemi",
-    "hurmu",
-    "iran",
-    "mayin",
-    "nda",
-    "ordus",
-    "tasiy"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "1e40b546659e"
-  },
-  "f4eb3785228a": {
-   "id": "f4eb3785228a",
-   "kaynak": "Hürriyet",
-   "baslik": "Hatay'da orman yangını! Rüzgarın etkisiyle büyüdü",
-   "ozet": "Hatay'ın Samandağ ilçesinde yerleşim yerlerine yakın ormanda yangın çıktı. Orman yangını rüzgarın da etkisiyle kısa sürede çevreye yayıldı. Ekipler, yangının söndürülmesi için çalışma başlattı.",
-   "link": "https://www.hurriyet.com.tr/gundem/hatayda-orman-yangini-ruzgarin-etkisiyle-buyudu-43424551",
-   "zaman": "2026-12-23T17:27:39+03:00",
-   "kelimeler": [
-    "buyud",
-    "etkis",
-    "hatay",
-    "orman",
-    "ruzga",
-    "yangi"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "2e3ba4a683d6": {
    "id": "2e3ba4a683d6",
    "kaynak": "TRT Haber",
@@ -21355,7 +21280,8 @@
     "parti"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "e5f30317950e": {
    "id": "e5f30317950e",
@@ -29874,9 +29800,150 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "e8a4d75a95f0": {
+   "id": "e8a4d75a95f0",
+   "kaynak": "TRT Haber",
+   "baslik": "Yurt genelindeki operasyonlarda 13 yasa dışı içki imalathanesi tespit edildi",
+   "ozet": "İçişleri Bakanlığı, ülke genelinde kaçak ve sahte alkollü içkiye yönelik operasyonlarda 13 yasa dışı içki imalathanesinin tespit edildiğini ve 122 şüpheli hakkında adli işlem yapıldığını duyurdu.",
+   "link": "https://www.trthaber.com/haber/gundem/yurt-genelindeki-operasyonlarda-13-yasa-disi-icki-imalathanesi-tespit-edildi-967987.html",
+   "zaman": "2026-12-26T17:14:00+03:00",
+   "kelimeler": [
+    "13",
+    "disi",
+    "edild",
+    "genel",
+    "icki",
+    "imala",
+    "opera",
+    "tespi",
+    "yasa",
+    "yurt"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "d43dd1661eca": {
+   "id": "d43dd1661eca",
+   "kaynak": "AA",
+   "baslik": "MİT, yasa dışı ödeme hizmeti sunan 18 internet sitesini devre dışı bıraktı",
+   "ozet": "Milli İstihbarat Teşkilatı (MİT), suç gelirlerinin transferinde kullanılan ödeme sistemlerinin yurt dışındaki sunucularına müdahale ederek yasa dışı ödeme hizmeti sunan 18 internet sitesini devre dışı bıraktı.",
+   "link": "https://www.aa.com.tr/tr/gundem/mit-yasa-disi-odeme-hizmeti-sunan-18-internet-sitesini-devre-disi-birakti/4171875",
+   "zaman": "2026-12-26T17:21:48+03:00",
+   "kelimeler": [
+    "18",
+    "birak",
+    "devre",
+    "disi",
+    "hizme",
+    "inter",
+    "mit",
+    "odeme",
+    "sites",
+    "sunan",
+    "yasa"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "2a5261dab5dd": {
+   "id": "2a5261dab5dd",
+   "kaynak": "AA",
+   "baslik": "Hava Kuvvetlerine ait ambulans uçakla İstanbul'dan Ankara'ya karaciğer grefti ulaştırıldı",
+   "ozet": "Milli Savunma Bakanlığı (MSB), Hava Kuvvetleri Komutanlığına ait ambulans uçakla organ nakli bekleyen bir hasta için İstanbul'dan Ankara'ya karaciğer grefti ulaştırıldığını bildirdi.",
+   "link": "https://www.aa.com.tr/tr/gundem/hava-kuvvetlerine-ait-ambulans-ucakla-istanbuldan-ankaraya-karaciger-grefti-ulastirildi/4171882",
+   "zaman": "2026-12-26T17:26:26+03:00",
+   "kelimeler": [
+    "ait",
+    "ambul",
+    "ankar",
+    "dan",
+    "greft",
+    "hava",
+    "istan",
+    "karac",
+    "kuvve",
+    "ucakl",
+    "ulast",
+    "ya"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "870141638214": {
+   "id": "870141638214",
+   "kaynak": "AA",
+   "baslik": "Yunan dijital bankasına siber saldırıda 20 binden fazla müşterinin verileri sızdırılmış olabilir",
+   "ozet": "Yunanistan'da dijital banka Snappi'nin siber saldırıya uğradığı ve 20 bin 737 müşterinin kişisel verilerinin sızdırılmış olabileceği bildirildi.",
+   "link": "https://www.aa.com.tr/tr/dunya/yunan-dijital-bankasina-siber-saldirida-20-binden-fazla-musterinin-verileri-sizdirilmis-olabilir/4171883",
+   "zaman": "2026-12-26T17:27:11+03:00",
+   "kelimeler": [
+    "20",
+    "banka",
+    "binde",
+    "dijit",
+    "fazla",
+    "muste",
+    "olabi",
+    "saldi",
+    "siber",
+    "sizdi",
+    "veril",
+    "yunan"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "cda1eff3c8a0": {
+   "id": "cda1eff3c8a0",
+   "kaynak": "AA",
+   "baslik": "Suudi Arabistan Sivil Savunma Müdürlüğü: Riyad'a füze saldırısında şarapnellerin düşmesi sonucu 2 kadın öldü",
+   "ozet": "Suudi Arabistan Sivil Savunma Müdürlüğü: Husilerin başkent Riyad'a füze saldırısında şarapnellerin düşmesi sonucu 2 kadın öldü, 24 kişi yaralandı",
+   "link": "https://www.aa.com.tr/tr/dunya/suudi-arabistan-sivil-savunma-mudurlugu-riyada-fuze-saldirisinda-sarapnellerin-dusmesi-sonucu-2-kadin-oldu/4171886",
+   "zaman": "2026-12-26T17:29:10+03:00",
+   "kelimeler": [
+    "arabi",
+    "dusme",
+    "fuze",
+    "kadin",
+    "mudur",
+    "riyad",
+    "saldi",
+    "sarap",
+    "savun",
+    "sivil",
+    "sonuc",
+    "suudi"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "add263f85614": {
+   "id": "add263f85614",
+   "kaynak": "XHABER",
+   "baslik": "AK Partili eski Bakan Hüseyin Çelik:",
+   "ozet": "\"Biz doğru yolun sapık kullarıyız kardeşim. Siz Londra'da Oxford Street'te alışveriş yaparken mi kazıklanacağınız duygusuna kapılıyorsunuz, yoksa Mekke'de Kabe'nin etrafındaki dükkanlarda mı?\" (KararTV)",
+   "link": "https://t.me/sahinozkan000/31471",
+   "zaman": "2026-12-26T17:30:32+03:00",
+   "tg_kanal": "sahinozkan000",
+   "tg_metin": "AK Partili eski Bakan Hüseyin Çelik:\n\"Biz doğru yolun sapık kullarıyız kardeşim.\nSiz Londra'da Oxford Street'te alışveriş yaparken mi kazıklanacağınız duygusuna kapılıyorsunuz, yoksa Mekke'de Kabe'nin etrafındaki dükkanlarda mı?\" (KararTV)",
+   "tg_foto_url": "https://cdn4.telesco.pe/file/vHx4jS2-mnRpboilt3xUc1-Uoz88XRx7LEQ6j5je6VHyv9osPs2U6pQLxByQPCShK9TA65NUMuay70RvsWUvKTuzEcxEhx4PKKL_TDkwEKpVPg15aWGNYCWFulNPZDT3QtlPl5KQ2Y3Nt_ZMNEL6nwXIyxVP0d0sP3krTNqjsRAf267ea27pu0CsTUDa61xe9igOdZQ5M8zeqzdHUCoN5yz8mkn8ptzMcWjoXhhnV6SmiALanv7xHfWjvj9aNjjaKUiSKv3DS-Mb2JXv1-8YIzQtTz9rQo7rJMSrzqk5IIqflOUvHk-oKYA5xj858i4R4Eu1_wwQ76PyrgvM4bXCfg",
+   "tg_video_url": "https://cdn4.telesco.pe/file/8253d9a923.mp4?token=Js4ZHMCb5iwj2FkRuu0fPJqmO6QCUK6M37LfZfL3vf6qQWxtCQGQASVvJ_r3qydiPkdrQBgTVTCw0BOlJl1LH2wmpVh_O9mddsMWLM05gsc54_ARQunHBJJqF40Snb4bentkJ9q1P4FiE7HpYtjouP4wn-XIvUo2JlOZV8jXF-uE6AHHETXRpUh4QuWrEIPTPlrD_wQ5Lm5q_d4-fYyPw2FaedfBM-Wn70l07unPhPSc95EbFJdx-M86rVSBZUcsWEk4nNplzIkQQT1PxEQx18G8F_smxwFdcYQXOhKR-kpGmCwBnPeDZk3WIFZNTx7EF9GM1zMAzK9DqQsch15j2g",
+   "kelimeler": [
+    "ak",
+    "bakan",
+    "celik",
+    "eski",
+    "husey",
+    "parti"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "8bfd5ada88cc"
   }
  },
  "kayit": [
+  "26.12 17:31:20  5 yeni haber",
   "26.12 17:16:06  3 yeni haber",
   "26.12 17:01:31  6 yeni haber",
   "26.12 16:46:06  6 yeni haber",
@@ -30075,8 +30142,7 @@
   "24.12 13:46:15  8 yeni haber",
   "24.12 13:31:40  9 yeni haber",
   "24.12 13:16:11  4 yeni haber",
-  "24.12 13:01:30  9 yeni haber",
-  "24.12 12:49:57  Ek paylaşılamadı: facebook_reels: Facebook: Unable to fetch video file from URL. (kod 389/1363057)"
+  "24.12 13:01:30  9 yeni haber"
  ],
  "otomatik": false
 }
