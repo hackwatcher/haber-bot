@@ -1,65 +1,5 @@
 {
  "haberler": {
-  "62fd8ba08e4b": {
-   "id": "62fd8ba08e4b",
-   "kaynak": "NTV",
-   "baslik": "İşçi servisi tarlaya devrildi. 14 yaralı",
-   "ozet": "Edirne'de tarım işçilerini taşıyan servis minibüsü takla attı. Araçtaki 14 kişi yaralandı.",
-   "link": "https://www.ntv.com.tr/turkiye/isci-servisi-tarlaya-devrildi-14-yarali-1756940",
-   "zaman": "2026-12-23T21:36:47+03:00",
-   "kelimeler": [
-    "14",
-    "devri",
-    "isci",
-    "servi",
-    "tarla",
-    "yaral"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "52db7665fa0d"
-  },
-  "c5b55b0aa4ec": {
-   "id": "c5b55b0aa4ec",
-   "kaynak": "AA",
-   "baslik": "Kültür ve Turizm Bakanı Ersoy, Rusya'da temaslarda bulundu",
-   "ozet": "Kültür ve Turizm Bakanı Mehmet Nuri Ersoy, 2027 turizm sezonuna yönelik hazırlıklar kapsamında Rusya'nın başkenti Moskova'da temaslarda bulundu.",
-   "link": "https://www.aa.com.tr/tr/gundem/kultur-ve-turizm-bakani-ersoy-rusyada-temaslarda-bulundu/4169096",
-   "zaman": "2026-12-23T21:37:27+03:00",
-   "kelimeler": [
-    "bakan",
-    "bulun",
-    "ersoy",
-    "kultu",
-    "rusya",
-    "temas",
-    "turiz"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "4a8dc5d7b92a": {
-   "id": "4a8dc5d7b92a",
-   "kaynak": "TRT Haber",
-   "baslik": "AFAD: Van Muradiye'ye 205 yaşam konteyneri sevk edildi",
-   "ozet": "Afet ve Acil Durum Yönetimi Başkanlığı AFAD, Van'ın Muradiye ilçesinde meydana gelen depremlerin ardından bölgeye 205 yaşam konteyneri sevk edildiğini, 56'sının yerleştirildiğini, 149'unun ise kurulumunun sürdüğünü açıkladı.",
-   "link": "https://www.trthaber.com/haber/turkiye/afad-van-muradiyeye-205-yasam-konteyneri-sevk-edildi-967680.html",
-   "zaman": "2026-12-23T21:35:00+03:00",
-   "kelimeler": [
-    "205",
-    "afad",
-    "edild",
-    "konte",
-    "murad",
-    "sevk",
-    "van",
-    "yasam",
-    "ye"
-   ],
-   "durum": "yeni",
-   "oncelikli": true,
-   "diger_kaynaklar": []
-  },
   "ff78e55bc354": {
    "id": "ff78e55bc354",
    "kaynak": "AA",
@@ -15491,7 +15431,10 @@
     "yeni"
    ],
    "durum": "yeni",
-   "oncelikli": true
+   "oncelikli": true,
+   "diger_kaynaklar": [
+    "BBC Türkçe"
+   ]
   },
   "3012c7c74c1f": {
    "id": "3012c7c74c1f",
@@ -29527,9 +29470,88 @@
    "durum": "tekrar",
    "oncelikli": true,
    "tekrar_of": "fc23fe0091e5"
+  },
+  "b0892b7dad76": {
+   "id": "b0892b7dad76",
+   "kaynak": "BBC Türkçe",
+   "baslik": "Sırbistan'da cumhurbaşkanlığı yarışı",
+   "ozet": "Sırbistan'da öğrenci hareketi zaferiyle sonuçlanan genel seçimlerden iki ay sonra ülke bu kez cumhurbaşkanlığı seçimlerine gidiyor. Pazar günü saat 20.00'ye kadar sürecek olan seçimlerde 8 binden fazla sandık hazırlandı.",
+   "link": "https://www.bbc.com/turkce/articles/c65yyvdr8rp8o",
+   "zaman": "2026-12-26T21:34:15+03:00",
+   "kelimeler": [
+    "cumhu",
+    "sirbi",
+    "yaris"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "00bc3e6192af"
+  },
+  "fcc4371290cd": {
+   "id": "fcc4371290cd",
+   "kaynak": "AA",
+   "baslik": "Ramazan imsakiyeleri erişime açıldı",
+   "ozet": "Diyanet İşleri Başkanlığı, 2027 yılı ramazan ayı için hazırlanan yurt içi ve yurt dışı imsakiyelerinin erişime açıldığını bildirdi.",
+   "link": "https://www.aa.com.tr/tr/gundem/ramazan-imsakiyeleri-erisime-acildi/4172026",
+   "zaman": "2026-12-26T21:37:51+03:00",
+   "kelimeler": [
+    "acild",
+    "erisi",
+    "imsak",
+    "ramaz"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "8c54ac1caa44": {
+   "id": "8c54ac1caa44",
+   "kaynak": "Hürriyet",
+   "baslik": "Bolu'da ATV uçuruma yuvarlandı: 1 ölü, 1 yaralı",
+   "ozet": "Bolu’nun Mudurnu ilçesinde karlı yayla yolunda kontrolden çıkarak uçuruma yuvarlanan ATV’de bulunan MHP Merkez Yönetim Kurulu (MYK) yedek üyesi Mesut Gönül (45) hayatını kaybetti, yanındaki M.U. (36) yaralandı.",
+   "link": "https://www.hurriyet.com.tr/gundem/boluda-atv-ucuruma-yuvarlandi-1-olu-1-yarali-43428215",
+   "zaman": "2026-12-26T21:39:00+03:00",
+   "kelimeler": [
+    "atv",
+    "bolu",
+    "olu",
+    "ucuru",
+    "yaral",
+    "yuvar"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "267725d472b0": {
+   "id": "267725d472b0",
+   "kaynak": "NTV",
+   "baslik": "Sayısal Loto sonuçları açıklandı: Dev ikramiye sahibini buldu mu? 24 Ağustos 2026 MPİ Çılgın Sayısal Loto bilet sorgulama ekranı",
+   "ozet": "Milyonların hayalini süsleyen Çılgın Sayısal Loto çekilişi tamamlandı. Büyük ikramiye miktarının katlanarak büyüdüğü çekilişte şanslı rakamlar belli oldu.",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-sayisal-loto-sonuclari-aciklandi-dev-ikramiye-sahibini-buldu-mu-mpi-cilgin-sayisal-loto-sorgulama-1757399",
+   "zaman": "2026-12-26T21:42:54+03:00",
+   "kelimeler": [
+    "2026",
+    "24",
+    "acikl",
+    "agust",
+    "bilet",
+    "buldu",
+    "cilgi",
+    "dev",
+    "ekran",
+    "ikram",
+    "loto",
+    "mpi",
+    "sahib",
+    "sayis",
+    "sonuc",
+    "sorgu"
+   ],
+   "durum": "engelli",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "26.12 21:46:11  3 yeni haber",
   "26.12 21:31:20  3 yeni haber",
   "26.12 21:16:09  1 yeni haber",
   "26.12 21:01:30  1 yeni haber",
@@ -29728,8 +29750,7 @@
   "24.12 17:46:11  2 yeni haber",
   "24.12 17:34:12  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): Hürriyet · Kuzey Marmara Otoyolu’ndaki 11 can kayıplı kazada karar: 2 otobüs şofö",
   "24.12 17:31:33  4 yeni haber",
-  "24.12 17:16:19  2 yeni haber",
-  "24.12 17:01:24  5 yeni haber"
+  "24.12 17:16:19  2 yeni haber"
  ],
  "otomatik": false
 }
