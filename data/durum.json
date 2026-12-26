@@ -1,65 +1,5 @@
 {
  "haberler": {
-  "8dfdea649acb": {
-   "id": "8dfdea649acb",
-   "kaynak": "AA",
-   "baslik": "Galatasaray, Muşspor'u farklı yendi",
-   "ozet": "Galatasaray, Ziraat Türkiye Kupası 5. eleme turunda konuk ettiği Muşspor'u 7-0 yenerek son 16 turuna yükseldi.",
-   "link": "https://www.aa.com.tr/tr/spor/galatasaray-mussporu-farkli-yendi/4169158",
-   "zaman": "2026-12-23T22:47:37+03:00",
-   "kelimeler": [
-    "farkl",
-    "galat",
-    "mussp",
-    "yendi"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "66edf82aa53b": {
-   "id": "66edf82aa53b",
-   "kaynak": "AA",
-   "baslik": "Filistin topraklarını gasbeden İsrailliler El Halil'de çiftçilere ve evlere saldırdı",
-   "ozet": "Filistin topraklarını gasbeden silahlı İsraillilerin, işgal altındaki Batı Şeria'nın El Halil kentine bağlı Es-Semu beldesinde Filistinli çiftçilere ve evlere saldırdığı, bir aracı ateşe verdiği bildirildi.",
-   "link": "https://www.aa.com.tr/tr/dunya/filistin-topraklarini-gasbeden-israilliler-el-halilde-ciftcilere-ve-evlere-saldirdi-/4169161",
-   "zaman": "2026-12-23T22:53:02+03:00",
-   "kelimeler": [
-    "ciftc",
-    "el",
-    "evler",
-    "filis",
-    "gasbe",
-    "halil",
-    "israi",
-    "saldi",
-    "topra"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "b6d44bc38cd5": {
-   "id": "b6d44bc38cd5",
-   "kaynak": "AA",
-   "baslik": "Galatasaray, Ziraat Türkiye Kupası'nda son 16 turuna kaldı",
-   "ozet": "Galatasaray, Ziraat Türkiye Kupası 5. eleme turunda konuk ettiği Muşspor'u 7-0 yenerek son 16 turuna yükseldi.",
-   "link": "https://www.aa.com.tr/tr/spor/galatasaray-ziraat-turkiye-kupasinda-son-16-turuna-kaldi/4169158",
-   "zaman": "2026-12-23T22:47:37+03:00",
-   "kelimeler": [
-    "16",
-    "galat",
-    "kaldi",
-    "kupas",
-    "nda",
-    "turki",
-    "turun",
-    "ziraa"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "XHABER"
-   ]
-  },
   "b3c92f943d86": {
    "id": "b3c92f943d86",
    "kaynak": "AA",
@@ -28402,7 +28342,8 @@
    "durum": "paylasildi",
    "oncelikli": true,
    "diger_kaynaklar": [
-    "Hürriyet"
+    "Hürriyet",
+    "TRT Haber"
    ],
    "paylasildi": "2026-12-26T19:18:16.788163+03:00",
    "ig_id": "18355219417251473",
@@ -29362,9 +29303,118 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "fc9bb862bcdb": {
+   "id": "fc9bb862bcdb",
+   "kaynak": "TRT Haber",
+   "baslik": "Van Valisi Balcı: 1308 bağımsız bölüm ağır hasarlı ve yıkık olarak tespit edildi",
+   "ozet": "Van Valisi Ozan Balcı, Muradiye ilçesinde meydana gelen 5,7 ve 5,4 büyüklüğündeki depremlerden etkilenen ve ildeki Uygulama Oteli'nde misafir edilen vatandaşları ziyaret etti.",
+   "link": "https://www.trthaber.com/haber/turkiye/van-valisi-balci-1308-bagimsiz-bolum-agir-hasarli-ve-yikik-olarak-tespit-edildi-967997.html",
+   "zaman": "2026-12-26T22:21:00+03:00",
+   "kelimeler": [
+    "1308",
+    "agir",
+    "bagim",
+    "balci",
+    "bolum",
+    "edild",
+    "hasar",
+    "tespi",
+    "valis",
+    "van",
+    "yikik"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "cf2e941144b1"
+  },
+  "68c91466f375": {
+   "id": "68c91466f375",
+   "kaynak": "AA",
+   "baslik": "AK Parti Genel Başkan Yardımcısı Yalçın, Mısır'da Filistinli hastaları ve aileleri ziyaret etti",
+   "ozet": "AK Parti Genel Başkan Yardımcısı Hasan Basri Yalçın, Gazze'deki İsrail saldırıları ve abluka nedeniyle Mısır'a gitmek zorunda kalan Filistinlilerin ciddi sağlık ve insani yardım ihtiyaçları bulunduğunu belirtti.",
+   "link": "https://www.aa.com.tr/tr/dunya/ak-parti-genel-baskan-yardimcisi-yalcin-misirda-filistinli-hastalari-ve-aileleri-ziyaret-etti/4172055",
+   "zaman": "2026-12-26T22:24:49+03:00",
+   "kelimeler": [
+    "ailel",
+    "ak",
+    "baska",
+    "etti",
+    "filis",
+    "genel",
+    "hasta",
+    "misir",
+    "parti",
+    "yalci",
+    "yardi",
+    "ziyar"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "d24a235eaf62": {
+   "id": "d24a235eaf62",
+   "kaynak": "Hürriyet",
+   "baslik": "Muradiye'de deprem nedeniyle okullara 5 gün ara verildi",
+   "ozet": "Van'ın Muradiye ilçesinde 20 ve 21 Aralık tarihlerinde meydana gelen 5.7 ve 5.4 büyüklüğündeki depremlerin ardından okullarda eğitime 5 gün daha ara verildi.",
+   "link": "https://www.hurriyet.com.tr/gundem/muradiyede-deprem-nedeniyle-okullara-5-gun-ara-verildi-43428252",
+   "zaman": "2026-12-26T22:49:00+03:00",
+   "kelimeler": [
+    "ara",
+    "depre",
+    "gun",
+    "murad",
+    "neden",
+    "okull",
+    "veril"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
+  },
+  "e584d5159f9c": {
+   "id": "e584d5159f9c",
+   "kaynak": "Hürriyet",
+   "baslik": "AK Parti Sözcüsü Çelik, Çad’daki terör saldırısını kınadı",
+   "ozet": "AK Parti Sözcüsü Ömer Çelik, Çad Gölü bölgesine Boko Haram terör örgütünün gerçekleştirdiği saldırıyı kınadı.",
+   "link": "https://www.hurriyet.com.tr/gundem/ak-parti-sozcusu-celik-caddaki-teror-saldirisini-kinadi-43428258",
+   "zaman": "2026-12-26T22:51:00+03:00",
+   "kelimeler": [
+    "ak",
+    "cad",
+    "celik",
+    "daki",
+    "kinad",
+    "parti",
+    "saldi",
+    "sozcu",
+    "teror"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "304e9fc5f42d": {
+   "id": "304e9fc5f42d",
+   "kaynak": "AA",
+   "baslik": "Küba nörodejeneratif hastalıklardan Alzheimer için geliştirilen ilaca onay verdi",
+   "ozet": "Küba Devlet Başkanı Miguel Diaz-Canel, Alzheimer'ın tedavisi için ülkede geliştirilen \"NeuralCIM\" adlı ilacın piyasaya sürülmesine onay verildiğini duyurdu.",
+   "link": "https://www.aa.com.tr/tr/dunya/kuba-norodejeneratif-hastaliklardan-alzheimer-icin-gelistirilen-ilaca-onay-verdi/4172065",
+   "zaman": "2026-12-26T22:51:37+03:00",
+   "kelimeler": [
+    "alzhe",
+    "gelis",
+    "hasta",
+    "ilaca",
+    "kuba",
+    "norod",
+    "onay",
+    "verdi"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "26.12 23:01:46  4 yeni haber",
   "26.12 22:31:24  1 yeni haber",
   "26.12 22:16:45  1 yeni haber",
   "26.12 21:46:11  3 yeni haber",
@@ -29563,8 +29613,7 @@
   "24.12 18:46:38  1 yeni haber",
   "24.12 18:20:27  5 yeni haber",
   "24.12 18:02:08  3 yeni haber",
-  "24.12 17:46:11  2 yeni haber",
-  "24.12 17:34:12  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): Hürriyet · Kuzey Marmara Otoyolu’ndaki 11 can kayıplı kazada karar: 2 otobüs şofö"
+  "24.12 17:46:11  2 yeni haber"
  ],
  "otomatik": false
 }
