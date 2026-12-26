@@ -1,72 +1,5 @@
 {
  "haberler": {
-  "b55442d523fd": {
-   "id": "b55442d523fd",
-   "kaynak": "NTV",
-   "baslik": "Hazine ve Maliye Bakanlığı'nda üst düzey atamalar",
-   "ozet": "Hazine ve Maliye Bakanlığı'nda atamalar gerçekleşti. Finansal Piyasalar ve Kambiyo Genel Müdürü Deniz Yılmaz görevden alınırken, yerine Genel Müdür Yardımcısı Serdar Ülker atandı.",
-   "link": "https://www.ntv.com.tr/turkiye/hazine-ve-maliye-bakanliginda-ust-duzey-atamalar-1756953",
-   "zaman": "2026-12-24T00:16:23+03:00",
-   "kelimeler": [
-    "atama",
-    "bakan",
-    "duzey",
-    "hazin",
-    "maliy",
-    "nda",
-    "ust"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "a3bca2e19a57"
-  },
-  "c82d934addf9": {
-   "id": "c82d934addf9",
-   "kaynak": "AA",
-   "baslik": "Rusya ile Ukrayna arasında Noel nedeniyle ilan edilen geçici ateşkes başladı",
-   "ozet": "Rusya ile Ukrayna arasında Noel bayramı ve yılbaşı nedeniyle ilan edilen ilk geçici ateşkes yürürlüğe girdi.",
-   "link": "https://www.aa.com.tr/tr/dunya/rusya-ile-ukrayna-arasinda-noel-nedeniyle-ilan-edilen-gecici-ateskes-basladi/4169228",
-   "zaman": "2026-12-24T00:24:14+03:00",
-   "kelimeler": [
-    "arasi",
-    "atesk",
-    "basla",
-    "edile",
-    "gecic",
-    "ilan",
-    "neden",
-    "noel",
-    "rusya",
-    "ukray"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "TRT Haber",
-    "BBC Türkçe",
-    "XHABER",
-    "Hürriyet"
-   ]
-  },
-  "ca9a68fc0349": {
-   "id": "ca9a68fc0349",
-   "kaynak": "TRT Haber",
-   "baslik": "Rusya ile Ukrayna arasında geçici ateşkes başladı",
-   "ozet": "Rusya ile Ukrayna arasında Noel bayramı ve yılbaşı nedeniyle ilan edilen ilk geçici ateşkes yürürlüğe girdi.",
-   "link": "https://www.trthaber.com/haber/dunya/rusya-ile-ukrayna-arasinda-gecici-ateskes-basladi-967687.html",
-   "zaman": "2026-12-24T00:28:00+03:00",
-   "kelimeler": [
-    "arasi",
-    "atesk",
-    "basla",
-    "gecic",
-    "rusya",
-    "ukray"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "c82d934addf9"
-  },
   "6246c7ccfcc5": {
    "id": "6246c7ccfcc5",
    "kaynak": "NTV",
@@ -29044,8 +28977,17 @@
     "okull",
     "veril"
    ],
-   "durum": "yeni",
-   "oncelikli": true
+   "durum": "paylasildi",
+   "oncelikli": true,
+   "paylasildi": "2026-12-27T00:33:57.032501+03:00",
+   "ig_id": "18133646854890963",
+   "reels_id": "18346493944277560",
+   "story_id": null,
+   "yorum_id": null,
+   "fb_id": null,
+   "fb_reels_id": "2489445061589206",
+   "slayt": 5,
+   "kanca": "MURADİYE'DE İDARİ İZİN"
   },
   "e584d5159f9c": {
    "id": "e584d5159f9c",
@@ -29413,9 +29355,58 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "9af247993b1e": {
+   "id": "9af247993b1e",
+   "kaynak": "AA",
+   "baslik": "İsrail ordusu, Hizbullah’ın askeri kanadının liderini hedef aldığını ileri sürdü",
+   "ozet": "İsrail ordusu, Lübnan'ın orta kesimine düzenlediği hava saldırısında Hizbullah'ın askeri kanadının lideri olduğu belirtilen Bilal Ebu İsa'yı hedef aldığını iddia etti.",
+   "link": "https://www.aa.com.tr/tr/dunya/israil-ordusu-hizbullah-in-askeri-kanadinin-liderini-hedef-aldigini-ileri-surdu/4172072",
+   "zaman": "2026-12-26T23:02:50+03:00",
+   "kelimeler": [
+    "aldig",
+    "asker",
+    "hedef",
+    "hizbu",
+    "ileri",
+    "in",
+    "israi",
+    "kanad",
+    "lider",
+    "ordus",
+    "surdu"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "917ac8cf541a": {
+   "id": "917ac8cf541a",
+   "kaynak": "AA",
+   "baslik": "Lübnan'da Hizbullah destekçilerinin protestosu nedeniyle Beyrut'ta öğleden önceki uçuşlar askıya alındı",
+   "ozet": "Lübnan Sivil Havacılık Genel İdaresi ile Beyrut Uluslararası Havalimanı İşletmesi, Hizbullah destekçileri tarafından düzenlenen protestolarda yolların trafiğe kapatılması nedeniyle 06.00-12.00 arasındaki uçuşların askıya alındığını duyurdu.",
+   "link": "https://www.aa.com.tr/tr/dunya/lubnanda-hizbullah-destekcilerinin-protestosu-nedeniyle-beyrutta-ogleden-onceki-ucuslar-askiya-alindi/4172115",
+   "zaman": "2026-12-27T00:15:45+03:00",
+   "kelimeler": [
+    "alind",
+    "askiy",
+    "beyru",
+    "deste",
+    "hizbu",
+    "lubna",
+    "neden",
+    "ogled",
+    "oncek",
+    "prote",
+    "ta",
+    "ucusl"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "27.12 00:33:57  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): Hürriyet · Muradiye'de deprem nedeniyle okullara 5 gün ara verildi",
+  "27.12 00:31:21  2 yeni haber",
   "27.12 00:16:04  1 yeni haber",
   "27.12 00:03:33  Paylaşıldı (otomatik, tek kart + Reels + Facebook_reels): AA · Bolu'da ATV kazasında MHP MYK yedek üyesi Mesut Gönül hayatını kaybett",
   "27.12 00:01:34  2 yeni haber",
@@ -29613,9 +29604,7 @@
   "24.12 20:31:51  4 yeni haber",
   "24.12 20:16:11  1 yeni haber",
   "24.12 20:01:42  5 yeni haber",
-  "24.12 19:48:17  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Story + Facebook_reels): XHABER · CHP'den istifa eden Mansur Yavaş,",
-  "24.12 19:45:59  2 yeni haber",
-  "24.12 19:31:18  1 yeni haber"
+  "24.12 19:48:17  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Story + Facebook_reels): XHABER · CHP'den istifa eden Mansur Yavaş,"
  ],
  "otomatik": false
 }
