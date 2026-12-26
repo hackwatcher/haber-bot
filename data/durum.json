@@ -1,94 +1,5 @@
 {
  "haberler": {
-  "90c74f537271": {
-   "id": "90c74f537271",
-   "kaynak": "AA",
-   "baslik": "Almanya Ekonomi ve Enerji Bakanı Reiche'den \"nükleer enerjiden çıkış kararını gözden geçirme\" çağrısı",
-   "ozet": "Almanya Ekonomi ve Enerji Bakanı Katherina Reiche, ülkesinin Nisan 2023'te son nükleer reaktörlerini devre dışı bırakmasıyla hayata geçirilen nükleer enerjiden çıkış kararının yeniden gözden geçirilmesi gerektiğini belirtti.",
-   "link": "https://www.aa.com.tr/tr/dunya/almanya-ekonomi-ve-enerji-bakani-reicheden-nukleer-enerjiden-cikis-kararini-gozden-gecirme-cagrisi/4168426",
-   "zaman": "2026-12-23T13:31:34+03:00",
-   "kelimeler": [
-    "alman",
-    "bakan",
-    "cagri",
-    "cikis",
-    "den",
-    "ekono",
-    "enerj",
-    "gecir",
-    "gozde",
-    "karar",
-    "nukle",
-    "reich"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "909ed3357c43": {
-   "id": "909ed3357c43",
-   "kaynak": "Hürriyet",
-   "baslik": "Bakan Gürlek'ten Tayfun Kahraman açıklaması",
-   "ozet": "Adalet Bakanı Akın Gürlek, Anayasa Mahkemesi'nin (AYM) Gezi Parkı davası hükümlüsü Tayfun Kahraman hakkında verdiği ikinci hak ihlali kararına ilişkin, \"Yerel mahkeme, ihlal kararının gereğini yerine getirdi.",
-   "link": "https://www.hurriyet.com.tr/gundem/bakan-gurlekten-tayfun-kahraman-aciklamasi-43424179",
-   "zaman": "2026-12-23T13:33:00+03:00",
-   "kelimeler": [
-    "acikl",
-    "bakan",
-    "gurle",
-    "kahra",
-    "tayfu",
-    "ten"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "978dfc822377"
-  },
-  "29334a240e9a": {
-   "id": "29334a240e9a",
-   "kaynak": "AA",
-   "baslik": "Rusya ocakta benzin ithalatını sürdürecek",
-   "ozet": "Rusya Başbakan Yardımcısı Aleksandr Novak, akaryakıt ihracatına yönelik kısıtlamaların ocak ortasında tekrar gözden geçirileceğini belirterek, Ocak 2027'de benzin ithalatına devam edileceğini bildirdi.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/rusya-ocakta-benzin-ithalatini-surdurecek/4168431",
-   "zaman": "2026-12-23T13:34:12+03:00",
-   "kelimeler": [
-    "benzi",
-    "ithal",
-    "ocakt",
-    "rusya",
-    "surdu"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "8eb54f96ae08": {
-   "id": "8eb54f96ae08",
-   "kaynak": "TRT Haber",
-   "baslik": "ASELSAN, GÖKBAĞI projesiyle 198 uyduluk haberleşme sistemi kuracak",
-   "ozet": "ASELSANın haberleşme alanında yarım asra yaklaşan birikiminin uzay teknolojilerindeki yansıması olan GÖKBAĞI Haberleşme Uydu Takımı, yurt içinde ve dışında stratejik kazanımlar sağlayacak.",
-   "link": "https://www.trthaber.com/haber/savunma/aselsan-gokbagi-projesiyle-198-uyduluk-haberlesme-sistemi-kuracak-967625.html",
-   "zaman": "2026-12-23T13:35:00+03:00",
-   "kelimeler": [
-    "198",
-    "asels",
-    "gokba",
-    "haber",
-    "kurac",
-    "proje",
-    "siste",
-    "uydul"
-   ],
-   "durum": "paylasildi",
-   "oncelikli": true,
-   "paylasildi": "2026-12-23T14:18:05.468820+03:00",
-   "ig_id": "17962906137291755",
-   "reels_id": "18194545375413550",
-   "story_id": null,
-   "yorum_id": null,
-   "fb_id": null,
-   "fb_reels_id": "1750495533360917",
-   "slayt": 5,
-   "kanca": "198 UYDULUK SİSTEM"
-  },
   "dc8c1ed37d2d": {
    "id": "dc8c1ed37d2d",
    "kaynak": "XHABER",
@@ -29283,7 +29194,10 @@
     "tum"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "49a9150ccf1c": {
    "id": "49a9150ccf1c",
@@ -29969,7 +29883,10 @@
     "yiyec"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "0e4881aa9caf": {
    "id": "0e4881aa9caf",
@@ -30507,9 +30424,70 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "a6e630797bf2": {
+   "id": "a6e630797bf2",
+   "kaynak": "TRT Haber",
+   "baslik": "Yiyecek içecek sektöründen 27 teşebbüse rekabet soruşturması",
+   "ozet": "Rekabet Kurulu, yiyecek ve içecek sektöründe faaliyet gösteren 27 teşebbüs hakkında kapsamlı soruşturma başlatılmasına karar verdi.",
+   "link": "https://www.trthaber.com/haber/ekonomi/yiyecek-icecek-sektorunden-27-tesebbuse-rekabet-sorusturmasi-967975.html",
+   "zaman": "2026-12-26T13:26:00+03:00",
+   "kelimeler": [
+    "27",
+    "icece",
+    "rekab",
+    "sekto",
+    "sorus",
+    "teseb",
+    "yiyec"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "0559c208df38"
+  },
+  "8ca4241822b5": {
+   "id": "8ca4241822b5",
+   "kaynak": "TRT Haber",
+   "baslik": "Milli hızlı tren tüm testlerden geçti",
+   "ozet": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, 225 kilometre hız kapasiteli milli hızlı trenin tüm testleri başarıyla tamamladığını ve test sürecinde 36 bin 200 kilometre katettiğini açıkladı.",
+   "link": "https://www.trthaber.com/haber/ekonomi/milli-hizli-tren-tum-testlerden-gecti-967976.html",
+   "zaman": "2026-12-26T13:27:00+03:00",
+   "kelimeler": [
+    "gecti",
+    "hizli",
+    "milli",
+    "testl",
+    "tren",
+    "tum"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "6b72b2316913"
+  },
+  "c4f5e99c30b3": {
+   "id": "c4f5e99c30b3",
+   "kaynak": "AA",
+   "baslik": "Sırbistan'da halk erken cumhurbaşkanı seçimi için yarın sandık başına gidecek",
+   "ozet": "Sırbistan'da seçmenler, 25 Ekim'deki erken genel seçimden iki ay sonra bu kez yeni cumhurbaşkanını belirlemek üzere yarın sandık başına gidecek.",
+   "link": "https://www.aa.com.tr/tr/dunya/sirbistanda-halk-erken-cumhurbaskani-secimi-icin-yarin-sandik-basina-gidecek/4171655",
+   "zaman": "2026-12-26T13:34:32+03:00",
+   "kelimeler": [
+    "basin",
+    "cumhu",
+    "erken",
+    "gidec",
+    "halk",
+    "sandi",
+    "secim",
+    "sirbi",
+    "yarin"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "26.12 13:36:48  1 yeni haber",
   "26.12 13:31:20  4 yeni haber",
   "26.12 13:16:13  6 yeni haber",
   "26.12 13:01:43  4 yeni haber",
@@ -30708,8 +30686,7 @@
   "24.12 10:31:17  9 yeni haber",
   "24.12 10:18:31  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): AA · Asgari ücretteki artış birçok ödeme kalemini etkileyecek",
   "24.12 10:16:16  5 yeni haber",
-  "24.12 10:01:37  5 yeni haber",
-  "24.12 09:46:09  10 yeni haber"
+  "24.12 10:01:37  5 yeni haber"
  ],
  "otomatik": false
 }
