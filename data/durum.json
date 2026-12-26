@@ -1,52 +1,5 @@
 {
  "haberler": {
-  "acc850146dba": {
-   "id": "acc850146dba",
-   "kaynak": "AA",
-   "baslik": "\"2026 Yılının Kelimesi/Kavramı\"nda 5 kelime ve kavram halk oylamasına açıldı",
-   "ozet": "Türk Dil Kurumu (TDK) ile Ankara Üniversitesi İletişim Araştırmaları ve Uygulama Merkezi (İLAUM) işbirliğinde yürütülen çalışma sonucunda \"2026 Yılının Kelimesi/Kavramı\"nda 5 kelime ve kavram halk oylamasına açıldı.",
-   "link": "https://www.aa.com.tr/tr/gundem/2026-yilinin-kelimesi-kavraminda-5-kelime-ve-kavram-halk-oylamasina-acildi/4168972",
-   "zaman": "2026-12-23T19:11:05+03:00",
-   "kelimeler": [
-    "2026",
-    "acild",
-    "halk",
-    "kavra",
-    "kelim",
-    "nda",
-    "oylam",
-    "yilin"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "a2833c0c745f"
-  },
-  "a415eb08ec16": {
-   "id": "a415eb08ec16",
-   "kaynak": "AA",
-   "baslik": "İsrail, iki haftada Batı Şeria'da yaklaşık 900 gözaltı ve saha sorgusu gerçekleştirdi",
-   "ozet": "İsrail ordusunun, işgal altındaki Batı Şeria'da 9 Aralık'tan bu yana yaklaşık 900 gözaltı ve saha sorgusu gerçekleştirdiği bildirildi.",
-   "link": "https://www.aa.com.tr/tr/dunya/israil-iki-haftada-bati-seriada-yaklasik-900-gozalti-ve-saha-sorgusu-gerceklestirdi/4168974",
-   "zaman": "2026-12-23T19:11:33+03:00",
-   "kelimeler": [
-    "900",
-    "bati",
-    "gerce",
-    "gozal",
-    "hafta",
-    "iki",
-    "israi",
-    "saha",
-    "seria",
-    "sorgu",
-    "yakla"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "TRT Haber"
-   ]
-  },
   "2a8dca15a209": {
    "id": "2a8dca15a209",
    "kaynak": "Sözcü",
@@ -22339,7 +22292,8 @@
     "yeni"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "83b1332ee41d": {
    "id": "83b1332ee41d",
@@ -27328,7 +27282,8 @@
    "fb_id": null,
    "fb_reels_id": "1183623641242459",
    "slayt": 5,
-   "kanca": "7.500 TL BONUS"
+   "kanca": "7.500 TL BONUS",
+   "diger_kaynaklar": []
   },
   "9e6f0d4fb000": {
    "id": "9e6f0d4fb000",
@@ -29853,11 +29808,20 @@
     "van",
     "yikik"
    ],
-   "durum": "yeni",
+   "durum": "paylasildi",
    "oncelikli": true,
    "diger_kaynaklar": [
     "Hürriyet"
-   ]
+   ],
+   "paylasildi": "2026-12-26T19:18:16.788163+03:00",
+   "ig_id": "18355219417251473",
+   "reels_id": "17919411930585468",
+   "story_id": null,
+   "yorum_id": null,
+   "fb_id": null,
+   "fb_reels_id": "3430989947288695",
+   "slayt": 5,
+   "kanca": "1308 BÖLÜM HASARLI"
   },
   "28e6614075f4": {
    "id": "28e6614075f4",
@@ -29974,9 +29938,103 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "86516a3a53b0"
+  },
+  "939a8fce0cef": {
+   "id": "939a8fce0cef",
+   "kaynak": "XHABER",
+   "baslik": "Gençlere 7.500 TL’ye Varan Bonus Fırsatı!",
+   "ozet": "Garanti BBVA Mobil’den müşteri ol, 1.000 TL’lik kredi kartı harcamana 3.000 TL, 6 ay boyunca restoran harcamalarına 4.500 TL’ye varan bonus kazan! 👉 Detaylı Bilgi #reklam · Garanti BBVA",
+   "link": "https://t.me/sahinozkan000/31475",
+   "zaman": "2026-12-26T19:02:25+03:00",
+   "tg_kanal": "sahinozkan000",
+   "tg_metin": "Gençlere 7.500 TL’ye Varan Bonus Fırsatı!\nGaranti BBVA Mobil’den müşteri ol, 1.000 TL’lik kredi kartı harcamana 3.000 TL, 6 ay boyunca restoran harcamalarına 4.500 TL’ye varan bonus kazan!\n👉 Detaylı Bilgi\n#reklam · Garanti BBVA",
+   "tg_foto_url": "https://cdn4.telesco.pe/file/WcmBkXH6dIEtZj7w6STCFPw5bfaPJmBDmmox0HjfF7DxxjY6xMTR4UySTmXygjmNJY8hQVxDZkkkjQVZC6RuobMKIeqiDeNxoOLu5W2c8ST7Jt9KMGw_a9vH7YAOoy75vFnkHuBBaXraQ55YU-1G7MJf4SjRE2tDDsQ5twSUK4h5CC45_l5j4YIQFQ5RSYcI3xDPBdy52mNDWqSdwIZShXoXaFrWToO2QeausCvMBj82oJgMIFrbHEy7BHHUrTupCDl3wxBuVL0g5xpLtO0eTvXqKXSUda-VHgcq1GZu4D4sO7wp-lgj5uxNaN4oBLKA5C0EkSU_KZy7d72-3NKXFw.jpg",
+   "tg_video_url": "",
+   "kelimeler": [
+    "500",
+    "bonus",
+    "firsa",
+    "gencl",
+    "tl",
+    "varan",
+    "ye"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "eaf766bb7817"
+  },
+  "84a317c4e5e8": {
+   "id": "84a317c4e5e8",
+   "kaynak": "XHABER",
+   "baslik": "Acun Ilıcalı: “Hadise ve Murat Boz arasında duygusal anlamda bir şey yok.",
+   "ozet": "Yıllardır olmadı, olacağı da yok. Zaten kızımızı da verdik, seyredersiniz.”",
+   "link": "https://t.me/sahinozkan000/31477",
+   "zaman": "2026-12-26T19:07:33+03:00",
+   "tg_kanal": "sahinozkan000",
+   "tg_metin": "Acun Ilıcalı: “Hadise ve Murat Boz arasında duygusal anlamda bir şey yok.\nYıllardır olmadı, olacağı da yok.\nZaten kızımızı da verdik, seyredersiniz.”",
+   "tg_foto_url": "https://cdn4.telesco.pe/file/iggMT2x5M6n9ouzIxqopwaeGZKounFjzqgen5jlsC_zkvrAXiKBv_3UUME53gHoMtTufa_rBFBhw-L82yircQvfhA_xoPdqFbB3lp1OFAJmoRCUyjizobNNLwTCZuv0Tx_tBiv3nGOmxraZThVFB6B7aXl--LNwJxDXa-6HZcx3jdbXC6BzEy04iawsTAOEVUE9ObZC7-BAG-q_4Kv56bMi1yUxBuoCl2_yc40leG6kEyo2_WKZpj1sbGdmfCeEP-KpUQkOzt_P5fMf6v-BuR6RRxQJRjLrn9AaGKnUj2zDLLLW0SG04wOfm_ORTSMszClAPnxwp1Uleq47PaDS2BQ",
+   "tg_video_url": "https://cdn4.telesco.pe/file/66c2e4bdc9.mp4?token=Zd6WvLDKKylL4ri1cBwXyg_pd4bU5qYon8DmePnbfLQYH10vJ5Kx39TK_cgUH4MQ1DePaSVuGleglQHie01Ce-4AwCa1Ya02zN6KWlIo4CE-2r_pgt-vWhhmfO6xhIY51B4gt42FiJzzKq4Y047ySuKMuBeiduVaY_6sXX1wf72CLEsgeR97LL_GTgRRG-ZWgq-ptOVFESfyLk7hvObywaGuJxpiv0XbduDXENbbmRIQ9p69rNCCRPpCGu18kqTNn8IUxp4L2Rb0gnMEU4Xy8bb2-IklIhm16ej80TrTnJaxdSZEuqqDNZO33pt-GyjJ8-xPXo4Pww1DFCGjuYL7yg",
+   "kelimeler": [
+    "acun",
+    "anlam",
+    "arasi",
+    "boz",
+    "duygu",
+    "hadis",
+    "ilica",
+    "murat",
+    "sey"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "850eed32ad08": {
+   "id": "850eed32ad08",
+   "kaynak": "AA",
+   "baslik": "Nobel ödüllü bilim insanı Geoffrey Hinton, yapay zekayı anlamanın giderek zorlaştığını söyledi",
+   "ozet": "Nobel ödüllü bilim insanı Geoffrey Hinton, yapay zeka modellerinin karmaşık işlemleri gerçekleştirirken izledikleri adımları açıkça ortaya koymamasının, bu sistemlerin nasıl karar verdiğini anlamayı zorlaştırdığını belirtti.",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/nobel-odullu-bilim-insani-geoffrey-hinton-yapay-zekayi-anlamanin-giderek-zorlastigini-soyledi/4171972",
+   "zaman": "2026-12-26T19:09:42+03:00",
+   "kelimeler": [
+    "anlam",
+    "bilim",
+    "geoff",
+    "gider",
+    "hinto",
+    "insan",
+    "nobel",
+    "odull",
+    "soyle",
+    "yapay",
+    "zekay",
+    "zorla"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "30d4d53b8921": {
+   "id": "30d4d53b8921",
+   "kaynak": "Hürriyet",
+   "baslik": "İzmir Belediye Başkanı Tugay: İzmir'i daha da büyütmek istiyoruz",
+   "ozet": "İzmir Büyükşehir Belediye Başkanı Cemil Tugay, \"İzmir, bütün kurumlarının ortak hedefler doğrultusunda uyumlu çalışmasıyla kalkınma hamlesini büyütecektir.\" dedi.",
+   "link": "https://www.hurriyet.com.tr/gundem/izmir-belediye-baskani-tugay-izmiri-daha-da-buyutmek-istiyoruz-43428138",
+   "zaman": "2026-12-26T19:11:04+03:00",
+   "kelimeler": [
+    "baska",
+    "beled",
+    "buyut",
+    "istiy",
+    "izmir",
+    "tugay"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "ff63dc6d2d3a"
   }
  },
  "kayit": [
+  "26.12 19:18:16  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): AA · Van'da depremlerin ardından 1308 bağımsız bölümün ağır hasarlı ve yıkı",
+  "26.12 19:16:10  2 yeni haber",
   "26.12 19:02:05  3 yeni haber",
   "26.12 18:46:37  1 yeni haber",
   "26.12 18:31:30  3 yeni haber",
@@ -30174,9 +30232,7 @@
   "24.12 15:31:23  4 yeni haber",
   "24.12 15:16:23  5 yeni haber",
   "24.12 15:02:03  6 yeni haber",
-  "24.12 14:46:21  1 yeni haber",
-  "24.12 14:31:35  14 yeni haber",
-  "24.12 14:19:03  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): NTV · 11 kişi can vermişti. Kuzey Marmara Otoyolu'ndaki katliam gibi kazaya "
+  "24.12 14:46:21  1 yeni haber"
  ],
  "otomatik": false
 }
