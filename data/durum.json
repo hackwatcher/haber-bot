@@ -1,61 +1,5 @@
 {
  "haberler": {
-  "b3c92f943d86": {
-   "id": "b3c92f943d86",
-   "kaynak": "AA",
-   "baslik": "Berlin’de Filistin’e destek gösterisi düzenlendi",
-   "ozet": "Almanya’nın başkenti Berlin’de Filistin’e destek gösterisi gerçekleştirildi.",
-   "link": "https://www.aa.com.tr/tr/dunya/berlin-de-filistin-e-destek-gosterisi-duzenlendi/4169171",
-   "zaman": "2026-12-23T23:05:32+03:00",
-   "kelimeler": [
-    "berli",
-    "deste",
-    "duzen",
-    "filis",
-    "goste"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "629251938b82": {
-   "id": "629251938b82",
-   "kaynak": "AA",
-   "baslik": "Dışişleri Bakanlığından Peru'da meydana gelen heyelanlara ilişkin açıklama",
-   "ozet": "Dışişleri Bakanlığı, Peru'da meydana gelen heyelanların yol açtığı can kayıpları ve maddi hasardan dolayı derin üzüntü duyulduğunu belirtti.",
-   "link": "https://www.aa.com.tr/tr/gundem/disisleri-bakanligindan-peruda-meydana-gelen-heyelanlara-iliskin-aciklama/4169174",
-   "zaman": "2026-12-23T23:09:00+03:00",
-   "kelimeler": [
-    "acikl",
-    "bakan",
-    "disis",
-    "gelen",
-    "heyel",
-    "ilisk",
-    "meyda",
-    "peru"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "f62667d893ac": {
-   "id": "f62667d893ac",
-   "kaynak": "TRT Haber",
-   "baslik": "Türkiye'den Peru'ya taziye mesajı",
-   "ozet": "Dışişleri Bakanlığı, Peru'da meydana gelen heyelanların yol açtığı can kayıpları ve maddi hasardan dolayı derin üzüntü duyulduğunu açıkladı.",
-   "link": "https://www.trthaber.com/haber/gundem/turkiyeden-peruya-taziye-mesaji-967685.html",
-   "zaman": "2026-12-23T23:12:00+03:00",
-   "kelimeler": [
-    "den",
-    "mesaj",
-    "peru",
-    "taziy",
-    "turki",
-    "ya"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "8ea84c724ed5"
-  },
   "8068beb16dd2": {
    "id": "8068beb16dd2",
    "kaynak": "AA",
@@ -28798,7 +28742,8 @@
     "yaral"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "ac4bc29cce18": {
    "id": "ac4bc29cce18",
@@ -29411,9 +29356,100 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "f92b07d61d0a": {
+   "id": "f92b07d61d0a",
+   "kaynak": "TRT Haber",
+   "baslik": "AK Parti Sözcüsü Çelik'ten Çad'daki terör saldırısına tepki",
+   "ozet": "AK Parti Genel Başkan Yardımcısı ve Parti Sözcüsü Ömer Çelik, Çad'da Boko Haram terör örgütünün düzenlediği saldırıyı kınadı.",
+   "link": "https://www.trthaber.com/haber/gundem/ak-parti-sozcusu-celikten-caddaki-teror-saldirisina-tepki-967998.html",
+   "zaman": "2026-12-26T22:53:00+03:00",
+   "kelimeler": [
+    "ak",
+    "cad",
+    "celik",
+    "daki",
+    "parti",
+    "saldi",
+    "sozcu",
+    "ten",
+    "tepki",
+    "teror"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "3bb8f695763a"
+  },
+  "e018d27dc587": {
+   "id": "e018d27dc587",
+   "kaynak": "AA",
+   "baslik": "Cumhurbaşkanı Erdoğan'dan Bulgaristan Türklerinin direnişinin sembolü \"Türkan bebek\" paylaşımı",
+   "ozet": "Cumhurbaşkanı Erdoğan, \"Henüz 18 aylık bir bebekken annesinin kucağında kurşunların hedefi olan Türkan Feyzullah yavrumuz, hem Jivkov rejiminde yaşanan zulmün hem de soydaşlarımızın hak ve özgürlük mücadelesinin simgesi oldu.\" ifadesini kullandı.",
+   "link": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogandan-bulgaristan-turklerinin-direnisinin-sembolu-turkan-bebek-paylasimi/4172075",
+   "zaman": "2026-12-26T23:07:28+03:00",
+   "kelimeler": [
+    "bebek",
+    "bulga",
+    "cumhu",
+    "dan",
+    "diren",
+    "erdog",
+    "payla",
+    "sembo",
+    "turka",
+    "turkl"
+   ],
+   "durum": "yeni",
+   "oncelikli": false,
+   "diger_kaynaklar": []
+  },
+  "1393e5ec447d": {
+   "id": "1393e5ec447d",
+   "kaynak": "NTV",
+   "baslik": "Trabzon'da bir günde 20 örtü yangını. Bir itfaiyeci yaralandı",
+   "ozet": "Trabzon’da bir günde 20 örtü ve ot yangını yaşandı. Ortahisar ilçesinde yangına müdahale ettiği sırada dengesini kaybederek düşen itfaiye eri yaralandı.",
+   "link": "https://www.ntv.com.tr/turkiye/trabzonda-bir-gunde-20-ortu-yangini-bir-itfaiyeci-yaralandi-1757395",
+   "zaman": "2026-12-26T23:11:18+03:00",
+   "kelimeler": [
+    "20",
+    "gunde",
+    "itfai",
+    "ortu",
+    "trabz",
+    "yangi",
+    "yaral"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "0edf8ded426f"
+  },
+  "ac74a2848dbf": {
+   "id": "ac74a2848dbf",
+   "kaynak": "AA",
+   "baslik": "Bulgaristan Türklerinin direnişinin sembolü \"Türkan bebek\" ölümünün 42. yılında Kırcaali'de anıldı",
+   "ozet": "Bulgaristan'da 1984 yılındaki asimilasyon girişimi sırasında annesinin kucağında hayata gözlerini yuman 18 aylık Türkan Feyzullah ve diğer şehitler için şehadetlerinin 42. yılında anma töreni düzenlendi.",
+   "link": "https://www.aa.com.tr/tr/dunya/bulgaristan-turklerinin-direnisinin-sembolu-turkan-bebek-olumunun-42-yilinda-kircaalide-anildi/4172080",
+   "zaman": "2026-12-26T23:13:17+03:00",
+   "kelimeler": [
+    "42",
+    "anild",
+    "bebek",
+    "bulga",
+    "diren",
+    "kirca",
+    "olumu",
+    "sembo",
+    "turka",
+    "turkl",
+    "yilin"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "e018d27dc587"
   }
  },
  "kayit": [
+  "26.12 23:16:16  1 yeni haber",
   "26.12 23:01:46  4 yeni haber",
   "26.12 22:31:24  1 yeni haber",
   "26.12 22:16:45  1 yeni haber",
@@ -29612,8 +29648,7 @@
   "24.12 19:01:47  2 yeni haber",
   "24.12 18:46:38  1 yeni haber",
   "24.12 18:20:27  5 yeni haber",
-  "24.12 18:02:08  3 yeni haber",
-  "24.12 17:46:11  2 yeni haber"
+  "24.12 18:02:08  3 yeni haber"
  ],
  "otomatik": false
 }
