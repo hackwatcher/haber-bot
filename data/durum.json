@@ -1,76 +1,5 @@
 {
  "haberler": {
-  "dd186cba9772": {
-   "id": "dd186cba9772",
-   "kaynak": "Hürriyet",
-   "baslik": "'Teknik servis bile çözüm bulamadı': WhatsApp’ta yeni tuzak! İşte fark etmenizi sağlayacak 8 işaret…",
-   "ozet": "Son aylarda pek çok kişinin karşı karşıya kaldığı WhatsApp dolandırıcılığından korunmak için neler yapmalıyız?",
-   "link": "https://www.hurriyet.com.tr/gundem/teknik-servis-bile-cozum-bulamadi-whatsappta-yeni-tuzak-iste-fark-etmenizi-saglayacak-8-isaret-43419847",
-   "zaman": "2026-12-23T08:17:00+03:00",
-   "kelimeler": [
-    "bile",
-    "bulam",
-    "cozum",
-    "etmen",
-    "fark",
-    "isare",
-    "iste",
-    "sagla",
-    "servi",
-    "ta",
-    "tekni",
-    "tuzak",
-    "whats",
-    "yeni"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "9e56acdf658b": {
-   "id": "9e56acdf658b",
-   "kaynak": "TRT Haber",
-   "baslik": "İletişim Başkanı Duran: Yapay zeka destekli sahte içerikler milyonlarca kişiyi etkileyebiliyor",
-   "ozet": "İletişim Başkanı Burhanettin Duran, \"Bugün tek bir kişi, birkaç saniyede binlerce sahte görüntü, sahte ses, sahte belge üretebilecek duruma geldi. Yapay zeka ürünü tek bir sahte video resmi teyit mekanizması devreye girmeden milyonlarca zihinde kaygı dalgası üretebiliyor\" dedi.",
-   "link": "https://www.trthaber.com/haber/gundem/iletisim-baskani-duran-yapay-zeka-destekli-sahte-icerikler-milyonlarca-kisiyi-etkileyebiliyor-967580.html",
-   "zaman": "2026-12-23T08:21:00+03:00",
-   "kelimeler": [
-    "baska",
-    "deste",
-    "duran",
-    "etkil",
-    "iceri",
-    "ileti",
-    "kisiy",
-    "milyo",
-    "sahte",
-    "yapay",
-    "zeka"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "c043d659c061": {
-   "id": "c043d659c061",
-   "kaynak": "AA",
-   "baslik": "Cumhurbaşkanı Erdoğan'dan vefat eden Reşat Sözen için başsağlığı mesajı",
-   "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, AK Parti'nin Yalova teşkilatı kurucularından Reşat Sözen için başsağlığı mesajı yayımladı.",
-   "link": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogandan-vefat-eden-resat-sozen-icin-bassagligi-mesaji/4167969",
-   "zaman": "2026-12-23T08:23:04+03:00",
-   "kelimeler": [
-    "bassa",
-    "cumhu",
-    "dan",
-    "eden",
-    "erdog",
-    "mesaj",
-    "resat",
-    "sozen",
-    "vefat"
-   ],
-   "durum": "tekrar",
-   "oncelikli": true,
-   "tekrar_of": "521c515d11ad"
-  },
   "62c30c5c335a": {
    "id": "62c30c5c335a",
    "kaynak": "Hürriyet",
@@ -450,31 +379,6 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "6cc2723f8ec0"
-  },
-  "da83fae44681": {
-   "id": "da83fae44681",
-   "kaynak": "AA",
-   "baslik": "Lübnan'da Hizbullah destekçileri gösterilerin 23. gününde ülkenin farklı bölgelerinde yolları trafiğe kapattı",
-   "ozet": "Lübnan'da Hizbullah destekçileri, hükümet karşıtı gösterilerin 23. gününde başta başkent Beyrut olmak üzere ülkenin farklı bölgelerinde çok sayıda yolu trafiğe kapattı.",
-   "link": "https://www.aa.com.tr/tr/dunya/lubnanda-hizbullah-destekcileri-gosterilerin-23-gununde-ulkenin-farkli-bolgelerinde-yollari-trafige-kapatti/4167968",
-   "zaman": "2026-12-23T08:20:39+03:00",
-   "kelimeler": [
-    "23",
-    "bolge",
-    "deste",
-    "farkl",
-    "goste",
-    "gunun",
-    "hizbu",
-    "kapat",
-    "lubna",
-    "trafi",
-    "ulken",
-    "yolla"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "64b471e3c251"
   },
   "dbb210ad8706": {
    "id": "dbb210ad8706",
@@ -31108,7 +31012,10 @@
     "yeni"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "AA"
+   ]
   },
   "15a452e11722": {
    "id": "15a452e11722",
@@ -32364,9 +32271,87 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "68631bdd98c2": {
+   "id": "68631bdd98c2",
+   "kaynak": "TRT Haber",
+   "baslik": "Ankara'da 'sanal tetik' operasyonlarında 11 kişi gözaltına alındı",
+   "ozet": "Ankara Emniyet Müdürlüğü Çocuk Şube Müdürlüğü ekiplerince sosyal medya üzerinden silahlı fotoğraf ve video paylaşımı yapan 11 çocuk gözaltına alındı.",
+   "link": "https://www.trthaber.com/haber/turkiye/ankarada-sanal-tetik-operasyonlarinda-11-kisi-gozaltina-alindi-967946.html",
+   "zaman": "2026-12-26T08:01:00+03:00",
+   "kelimeler": [
+    "11",
+    "alind",
+    "ankar",
+    "gozal",
+    "kisi",
+    "opera",
+    "sanal",
+    "tetik"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "030b502f503e": {
+   "id": "030b502f503e",
+   "kaynak": "AA",
+   "baslik": "Başkentte \"sanal tetik\" operasyonlarında 11 şüpheli gözaltına alındı",
+   "ozet": "Ankara Emniyet Müdürlüğü Çocuk Şube Müdürlüğü ekiplerince sosyal medya üzerinden silahlı fotoğraf ve video paylaşımı yapan 11 çocuk gözaltına alındı.",
+   "link": "https://www.aa.com.tr/tr/gundem/baskentte-sanal-tetik-operasyonlarinda-11-supheli-gozaltina-alindi/4171467",
+   "zaman": "2026-12-26T08:04:48+03:00",
+   "kelimeler": [
+    "11",
+    "alind",
+    "baske",
+    "gozal",
+    "opera",
+    "sanal",
+    "suphe",
+    "tetik"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "074c0585dc89"
+  },
+  "acf6b90b57fa": {
+   "id": "acf6b90b57fa",
+   "kaynak": "TRT Haber",
+   "baslik": "Ekvador'da heyelan: 17 kişi hayatını kaybetti",
+   "ozet": "Ekvador'un kuzeyinde El Nino hava olayıyla bağlantılı şiddetli yağışların yol açtığı toprak kaymalarında ilk belirlemelere göre 17 kişi hayatını kaybetti.",
+   "link": "https://www.trthaber.com/haber/dunya/ekvadorda-heyelan-17-kisi-hayatini-kaybetti-967947.html",
+   "zaman": "2026-12-26T08:15:00+03:00",
+   "kelimeler": [
+    "17",
+    "ekvad",
+    "hayat",
+    "heyel",
+    "kaybe",
+    "kisi"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "4cceae23b4a2": {
+   "id": "4cceae23b4a2",
+   "kaynak": "NTV",
+   "baslik": "İstanbul'da Mahmutbey yolu gece yarısı kapanacak",
+   "ozet": "İstanbul'da O-3 Karayolu'nda devam eden çalışmalar nedeniyle karayolunun Mahmutbey yönü gece yarısı 00.00'da trafiğe kapatılacak.",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-istanbulda-mahmutbey-yolu-gece-yarisi-kapanacak-1757281",
+   "zaman": "2026-12-26T08:23:34+03:00",
+   "kelimeler": [
+    "gece",
+    "istan",
+    "kapan",
+    "mahmu",
+    "yaris",
+    "yolu"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "26.12 08:31:24  3 yeni haber",
   "26.12 08:19:59  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): Hürriyet · Yavaş bağımsız kalmaya devam",
   "26.12 08:16:37  1 yeni haber",
   "26.12 08:01:39  2 yeni haber",
@@ -32565,8 +32550,7 @@
   "24.12 04:46:38  1 yeni haber",
   "24.12 04:16:38  1 yeni haber",
   "24.12 04:01:38  1 yeni haber",
-  "24.12 03:31:52  3 yeni haber",
-  "24.12 03:16:11  1 yeni haber"
+  "24.12 03:31:52  3 yeni haber"
  ],
  "otomatik": false
 }
