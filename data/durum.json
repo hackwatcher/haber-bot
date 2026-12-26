@@ -1,77 +1,5 @@
 {
  "haberler": {
-  "d4017a2255fd": {
-   "id": "d4017a2255fd",
-   "kaynak": "AA",
-   "baslik": "Hamas: Avrupa'nın İsrail'le ilişkilerini normalleştirmesi, İsrail'in suçlarını ödüllendirmek anlamına gelir",
-   "ozet": "Hamas, Avrupa Birliği (AB) ülkelerinin yeni İsrail hükümetiyle ilişkilerini normalleştirmesinin, İsrail'i ödüllendirmek ve Filistin halkına yönelik suçlarını sürdürmeye teşvik etmek anlamına geleceğini bildirdi.",
-   "link": "https://www.aa.com.tr/tr/dunya/hamas-avrupanin-israille-iliskilerini-normallestirmesi-israilin-suclarini-odullendirmek-anlamina-gelir/4169126",
-   "zaman": "2026-12-23T22:12:57+03:00",
-   "kelimeler": [
-    "anlam",
-    "avrup",
-    "gelir",
-    "hamas",
-    "ilisk",
-    "in",
-    "israi",
-    "le",
-    "nin",
-    "norma",
-    "odull",
-    "sucla"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "d35bae4dc70f": {
-   "id": "d35bae4dc70f",
-   "kaynak": "TRT Haber",
-   "baslik": "Hatay'da sobadan sızan gaz can aldı",
-   "ozet": "Hatay'ın Belen ilçesinde sobadan sızan karbonmonoksit gazından zehirlenen 1 kişi hayatını kaybetti, 1 kişi hastaneye kaldırıldı.",
-   "link": "https://www.trthaber.com/haber/turkiye/hatayda-sobadan-sizan-gaz-can-aldi-967682.html",
-   "zaman": "2026-12-23T22:10:00+03:00",
-   "kelimeler": [
-    "aldi",
-    "can",
-    "gaz",
-    "hatay",
-    "sizan",
-    "sobad"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "e982bdbe7258": {
-   "id": "e982bdbe7258",
-   "kaynak": "TRT Haber",
-   "baslik": "Bakan Kacır: Türkiye otomotiv yatırımları için en doğru adres olmayı sürdürecek",
-   "ozet": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, Türkiye'nin Avrupa ülkeleri ile otomotivde derin bir iş birliğinin olduğunu belirterek, \"Birlikte üretiyor, birlikte kazanıyoruz. Bu nedenle 'Made in Türkiye'yi kapsamayan bir 'Made in Europe' eksik kalacaktır.\" ifadesini kullandı.",
-   "link": "https://www.trthaber.com/haber/ekonomi/bakan-kacir-turkiye-otomotiv-yatirimlari-icin-en-dogru-adres-olmayi-surdurecek-967683.html",
-   "zaman": "2026-12-23T22:15:00+03:00",
-   "kelimeler": [
-    "adres",
-    "bakan",
-    "dogru",
-    "kacir",
-    "olmay",
-    "otomo",
-    "surdu",
-    "turki",
-    "yatir"
-   ],
-   "durum": "paylasildi",
-   "oncelikli": true,
-   "paylasildi": "2026-12-24T00:18:08.963870+03:00",
-   "ig_id": "18343739887261719",
-   "reels_id": "18084389009752505",
-   "story_id": null,
-   "yorum_id": null,
-   "fb_id": null,
-   "fb_reels_id": "2401572110697639",
-   "slayt": 6,
-   "kanca": "HEDEF 2 MİLYON ARAÇ"
-  },
   "185a8aed38ff": {
    "id": "185a8aed38ff",
    "kaynak": "NTV",
@@ -100,25 +28,6 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "d27af85d447c"
-  },
-  "421b910a4b4b": {
-   "id": "421b910a4b4b",
-   "kaynak": "AA",
-   "baslik": "Sakarya'da düzenlenen seminerde \"dijital diplomasi\" ele alındı",
-   "ozet": "Sakarya'da \"Dışişleri Bakanlığının Dijital Diplomasi Yönetimi (2015-2025)\" başlıklı seminer düzenlendi.",
-   "link": "https://www.aa.com.tr/tr/gundem/sakaryada-duzenlenen-seminerde-dijital-diplomasi-ele-alindi/4169125",
-   "zaman": "2026-12-23T22:08:23+03:00",
-   "kelimeler": [
-    "alind",
-    "dijit",
-    "diplo",
-    "duzen",
-    "ele",
-    "sakar",
-    "semin"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
   },
   "1cfcf0612d79": {
    "id": "1cfcf0612d79",
@@ -28047,7 +27956,10 @@
     "yurt"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "AA"
+   ]
   },
   "d43dd1661eca": {
    "id": "d43dd1661eca",
@@ -29310,7 +29222,8 @@
    "durum": "yeni",
    "oncelikli": true,
    "diger_kaynaklar": [
-    "NTV"
+    "NTV",
+    "TRT Haber"
    ]
   },
   "764f3f46e054": {
@@ -29408,7 +29321,10 @@
     "ramaz"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "8c54ac1caa44": {
    "id": "8c54ac1caa44",
@@ -29455,9 +29371,95 @@
    ],
    "durum": "engelli",
    "oncelikli": false
+  },
+  "be8e73b1b6f6": {
+   "id": "be8e73b1b6f6",
+   "kaynak": "AA",
+   "baslik": "Yurt genelindeki operasyonlarda 13 yasa dışı içki imalathanesi tespit edildi",
+   "ozet": "İçişleri Bakanlığı, ülke genelinde kaçak ve sahte alkollü içkiye yönelik operasyonlarda 13 yasa dışı içki imalathanesinin tespit edildiğini ve 122 şüpheli hakkında adli işlem yapıldığını bildirdi.",
+   "link": "https://www.aa.com.tr/tr/gundem/yurt-genelindeki-operasyonlarda-13-yasa-disi-icki-imalathanesi-tespit-edildi/4171866",
+   "zaman": "2026-12-26T17:09:07+03:00",
+   "kelimeler": [
+    "13",
+    "disi",
+    "edild",
+    "genel",
+    "icki",
+    "imala",
+    "opera",
+    "tespi",
+    "yasa",
+    "yurt"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "e8a4d75a95f0"
+  },
+  "4dd0a87bfb59": {
+   "id": "4dd0a87bfb59",
+   "kaynak": "TRT Haber",
+   "baslik": "MHP MYK yedek üyesi Mesut Gönül Bolu'da ATV kazasında hayatını kaybetti",
+   "ozet": "Bolu'nun Mudurnu ilçesinde meydana gelen ATV kazasında MHP MYK yedek üyesi Mesut Gönül hayatını kaybetti, 1 kişi yaralandı.",
+   "link": "https://www.trthaber.com/haber/gundem/mhp-myk-yedek-uyesi-mesut-gonul-boluda-atv-kazasinda-hayatini-kaybetti-967995.html",
+   "zaman": "2026-12-26T21:48:00+03:00",
+   "kelimeler": [
+    "atv",
+    "bolu",
+    "gonul",
+    "hayat",
+    "kaybe",
+    "kazas",
+    "mesut",
+    "mhp",
+    "myk",
+    "uyesi",
+    "yedek"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "fc23fe0091e5"
+  },
+  "96a9aeefbfe7": {
+   "id": "96a9aeefbfe7",
+   "kaynak": "AA",
+   "baslik": "Voleybol SMS Grup Efeler Ligi'nde ilk devre tamamlandı",
+   "ozet": "Ziraat Bankkart, Voleybol SMS Grup Efeler Ligi'nin ilk devresini lider tamamladı.",
+   "link": "https://www.aa.com.tr/tr/spor/voleybol-sms-grup-efeler-liginde-ilk-devre-tamamlandi/4172045",
+   "zaman": "2026-12-26T22:06:09+03:00",
+   "kelimeler": [
+    "devre",
+    "efele",
+    "grup",
+    "ilk",
+    "ligi",
+    "nde",
+    "sms",
+    "tamam",
+    "voley"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "c4dbb966bee3": {
+   "id": "c4dbb966bee3",
+   "kaynak": "TRT Haber",
+   "baslik": "Ramazan imsakiyeleri erişime açıldı",
+   "ozet": "Diyanet İşleri Başkanlığı, 2027 yılı ramazan ayı için hazırlanan yurt içi ve yurt dışı imsakiyelerinin erişime açıldığını duyurdu.",
+   "link": "https://www.trthaber.com/haber/gundem/ramazan-imsakiyeleri-erisime-acildi-967996.html",
+   "zaman": "2026-12-26T22:09:00+03:00",
+   "kelimeler": [
+    "acild",
+    "erisi",
+    "imsak",
+    "ramaz"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "fcc4371290cd"
   }
  },
  "kayit": [
+  "26.12 22:16:45  1 yeni haber",
   "26.12 21:46:11  3 yeni haber",
   "26.12 21:31:20  3 yeni haber",
   "26.12 21:16:09  1 yeni haber",
@@ -29656,8 +29658,7 @@
   "24.12 18:02:08  3 yeni haber",
   "24.12 17:46:11  2 yeni haber",
   "24.12 17:34:12  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): Hürriyet · Kuzey Marmara Otoyolu’ndaki 11 can kayıplı kazada karar: 2 otobüs şofö",
-  "24.12 17:31:33  4 yeni haber",
-  "24.12 17:16:19  2 yeni haber"
+  "24.12 17:31:33  4 yeni haber"
  ],
  "otomatik": false
 }
