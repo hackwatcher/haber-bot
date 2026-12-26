@@ -1,109 +1,5 @@
 {
  "haberler": {
-  "9f520ba04672": {
-   "id": "9f520ba04672",
-   "kaynak": "NTV",
-   "baslik": "Ege Denizi'nde 4 büyüklüğünde deprem. İzmir'de de hissedildi",
-   "ozet": "Ege Denizi'nde Yunanistan'ın Midilli Adası'nda saat 06.49'da 4 büyüklüğünde deprem meydana geldi. Sarsıntı İzmir'de de hissedildi.",
-   "link": "https://www.ntv.com.tr/turkiye/ege-denizinde-4-buyuklugunde-deprem-izmirde-de-hissedildi-1756818",
-   "zaman": "2026-12-23T07:40:58+03:00",
-   "kelimeler": [
-    "buyuk",
-    "deniz",
-    "depre",
-    "ege",
-    "hisse",
-    "izmir",
-    "nde"
-   ],
-   "durum": "tekrar",
-   "oncelikli": true,
-   "tekrar_of": "60d180688d80"
-  },
-  "5cfa274e5360": {
-   "id": "5cfa274e5360",
-   "kaynak": "Sözcü",
-   "baslik": "Altında ibre dibi gördü! 16.30'da taşlar yerinden oynayabilir",
-   "ozet": "",
-   "link": "https://www.sozcu.com.tr/altinda-ibre-dibi-gordu-16-30-da-taslar-yerinden-oynayabilir-p392861",
-   "zaman": "2026-12-23T07:44:08+03:00",
-   "kelimeler": [
-    "16",
-    "30",
-    "altin",
-    "dibi",
-    "gordu",
-    "ibre",
-    "oynay",
-    "tasla",
-    "yerin"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "7d85189210a4": {
-   "id": "7d85189210a4",
-   "kaynak": "TRT Haber",
-   "baslik": "Rusya'nın Ukrayna'ya saldırılarında Noel ateşkesinden saatler önce 7 kişi öldü",
-   "ozet": "Ukraynalı yetkililer çarşamba günü yaptıkları açıklamada, Rusya'nın Ukrayna'ya balistik füzeler fırlattığını ve Noel ateşkesinin yürürlüğe girmesinden saatler önce düzenlenen saldırılarda en az 7 kişinin hayatını kaybettiğini bildirdi.",
-   "link": "https://www.trthaber.com/haber/dunya/rusyanin-ukraynaya-saldirilarinda-noel-ateskesinden-saatler-once-7-kisi-oldu-967573.html",
-   "zaman": "2026-12-23T07:40:00+03:00",
-   "kelimeler": [
-    "atesk",
-    "kisi",
-    "nin",
-    "noel",
-    "rusya",
-    "saatl",
-    "saldi",
-    "ukray",
-    "ya"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "AA"
-   ]
-  },
-  "0e3a6c6417a6": {
-   "id": "0e3a6c6417a6",
-   "kaynak": "TRT Haber",
-   "baslik": "Bursa'da köfteci dükkanında 1 gün arayla ikinci yangın",
-   "ozet": "Bursa'nın Osmangazi ilçesinde bir köfteci dükkanının çatısında çıkan yangın, bitişikteki iş yerlerine sıçramadan söndürüldü. Aynı işletmede dün akşam da yangın çıktığı öğrenildi.",
-   "link": "https://www.trthaber.com/haber/turkiye/bursada-kofteci-dukkaninda-1-gun-arayla-ikinci-yangin-967574.html",
-   "zaman": "2026-12-23T07:41:00+03:00",
-   "kelimeler": [
-    "arayl",
-    "bursa",
-    "dukka",
-    "gun",
-    "ikinc",
-    "kofte",
-    "yangi"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "bae6651720e0": {
-   "id": "bae6651720e0",
-   "kaynak": "TRT Haber",
-   "baslik": "Avustralya'dan siber saldırı uyarısı: Taktikler artık daha karmaşık",
-   "ozet": "Avustralya istihbarat yetkilileri, işletmelere ve kamu kurumlarına yönelik siber saldırıların sıklık, karmaşıklık ve süreklilik bakımından arttığı uyarısında bulundu.",
-   "link": "https://www.trthaber.com/haber/dunya/avustralyadan-siber-saldiri-uyarisi-taktikler-artik-daha-karmasik-967575.html",
-   "zaman": "2026-12-23T07:45:00+03:00",
-   "kelimeler": [
-    "artik",
-    "avust",
-    "dan",
-    "karma",
-    "saldi",
-    "siber",
-    "takti",
-    "uyari"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "25b71b169113": {
    "id": "25b71b169113",
    "kaynak": "TRT Haber",
@@ -31531,7 +31427,10 @@
     "yukse"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "6c84a46facc0": {
    "id": "6c84a46facc0",
@@ -32480,9 +32379,79 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "48fb966186b5": {
+   "id": "48fb966186b5",
+   "kaynak": "TRT Haber",
+   "baslik": "İşgalci İsrail, Batı Şeria'daki 59 yasa dışı yerleşim yerinin adını değiştirdi",
+   "ozet": "Katil İsrail Batı Şeria'daki işgali kalıcı hale getirme girişimleri kapsamında 2023 yılından bu yana 59 yasa dışı yerleşim yeri ve yerleşim projesinin adını değiştirdi.",
+   "link": "https://www.trthaber.com/haber/dunya/isgalci-israil-bati-seriadaki-59-yasa-disi-yerlesim-yerinin-adini-degistirdi-967940.html",
+   "zaman": "2026-12-26T02:31:00+03:00",
+   "kelimeler": [
+    "59",
+    "adini",
+    "bati",
+    "daki",
+    "degis",
+    "disi",
+    "isgal",
+    "israi",
+    "seria",
+    "yasa",
+    "yerin",
+    "yerle"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "9453d4d3b885": {
+   "id": "9453d4d3b885",
+   "kaynak": "TRT Haber",
+   "baslik": "Husiler: Suudi Arabistan, Sana ve Ras İsa Limanı'nı hava saldırılarıyla hedef aldı",
+   "ozet": "Yemen'deki İran destekli Husiler, kontrollerindeki başkent Sana'nın yanı sıra Hudeyde kentindeki Ras İsa Limanı ve Amran kentindeki 3 elektrik santralinin Suudi Arabistan tarafından hava saldırılarıyla hedef alındığını duyurdu.",
+   "link": "https://www.trthaber.com/haber/dunya/husiler-suudi-arabistan-sana-ve-ras-isa-limanini-hava-saldirilariyla-hedef-aldi-967944.html",
+   "zaman": "2026-12-26T07:27:00+03:00",
+   "kelimeler": [
+    "aldi",
+    "arabi",
+    "hava",
+    "hedef",
+    "husil",
+    "isa",
+    "liman",
+    "ni",
+    "ras",
+    "saldi",
+    "sana",
+    "suudi"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "d68c339835dd": {
+   "id": "d68c339835dd",
+   "kaynak": "TRT Haber",
+   "baslik": "Peru'da toprak kayması sonucu can kaybı 73'e yükseldi",
+   "ozet": "Peru'nun güneyinde meydana gelen toprak kaymasında nehir yakınındaki otobüs ve otomobillerin sürüklenmesi sonucu hayatını kaybedenlerin sayısı 73'e çıktı.",
+   "link": "https://www.trthaber.com/haber/dunya/peruda-toprak-kaymasi-sonucu-can-kaybi-73e-yukseldi-967945.html",
+   "zaman": "2026-12-26T07:32:00+03:00",
+   "kelimeler": [
+    "73",
+    "can",
+    "kaybi",
+    "kayma",
+    "peru",
+    "sonuc",
+    "topra",
+    "yukse"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "ed770b729bde"
   }
  },
  "kayit": [
+  "26.12 07:46:04  2 yeni haber",
   "26.12 07:31:24  1 yeni haber",
   "26.12 07:16:07  12 yeni haber",
   "26.12 07:04:06  Paylaşıldı (otomatik, 4 slaytlık karusel + Reels + Story + Facebook_reels): XHABER · İsmet İnönü'yü anma töreninde Özgür Özel, Kemal Kılıçdaroğlu'nun elini",
@@ -32681,8 +32650,7 @@
   "24.12 03:16:11  1 yeni haber",
   "24.12 02:16:52  1 yeni haber",
   "24.12 01:46:05  1 yeni haber",
-  "24.12 01:31:26  2 yeni haber",
-  "24.12 01:17:03  Paylaşıldı (otomatik, tek kart + Story + Facebook): XHABER · Turabi, Beast Games'ten çekildi."
+  "24.12 01:31:26  2 yeni haber"
  ],
  "otomatik": false
 }
