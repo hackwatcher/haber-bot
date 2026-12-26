@@ -1,100 +1,5 @@
 {
  "haberler": {
-  "25b71b169113": {
-   "id": "25b71b169113",
-   "kaynak": "TRT Haber",
-   "baslik": "OpenAI bazı ortaklarına halka açık olmayan gelişmiş yapay zeka modelleri sunuyor",
-   "ozet": "OpenAI, seçili ortaklarına müşterilerine halka açık olarak sunduğundan daha gelişmiş yapay zeka modellerine erişim sağlayan Voyager adlı yeni bir programı pazartesi günü duyurdu.",
-   "link": "https://www.trthaber.com/haber/dunya/openai-bazi-ortaklarina-halka-acik-olmayan-gelismis-yapay-zeka-modelleri-sunuyor-967576.html",
-   "zaman": "2026-12-23T07:48:00+03:00",
-   "kelimeler": [
-    "acik",
-    "bazi",
-    "gelis",
-    "halka",
-    "model",
-    "olmay",
-    "opena",
-    "ortak",
-    "sunuy",
-    "yapay",
-    "zeka"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "00e44def6adf": {
-   "id": "00e44def6adf",
-   "kaynak": "TRT Haber",
-   "baslik": "Anthropic yapay zekayı daha iyi denetlemek için Claude'un kurallarını güncelledi",
-   "ozet": "Anthropic, yapay zeka modellerini yöneten ve \"anayasa\" olarak adlandırılan kuralları, ajanların gruplar halinde çalışırken gerçekleştirdiği eylemleri daha iyi düzenlemek amacıyla güncelledi.",
-   "link": "https://www.trthaber.com/haber/dunya/anthropic-yapay-zekayi-daha-iyi-denetlemek-icin-claudeun-kurallarini-guncelledi-967577.html",
-   "zaman": "2026-12-23T07:50:00+03:00",
-   "kelimeler": [
-    "anthr",
-    "claud",
-    "denet",
-    "gunce",
-    "iyi",
-    "kural",
-    "un",
-    "yapay",
-    "zekay"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "AA"
-   ]
-  },
-  "c4977be8c5f3": {
-   "id": "c4977be8c5f3",
-   "kaynak": "Hürriyet",
-   "baslik": "Türkiye yeniden soğuk havanın etkisine giriyor! Meteoroloji ve AKOM peş peşe uyardı: Sağanak ve fırtına geliyor | İstanbul için tarih verildi",
-   "ozet": "Mevsim normallerinin üzerinde seyreden ılık hava dalgası yerini sert kış şartlarına bırakmaya hazırlanıyor. Yurt genelinde soğuk hava yeniden etkili olacak. Meteoroloji Genel Müdürlüğü sağanak ve kar yağışı uyarısında bulunurken, üç kent için ise \"sarı kodlu\" alarm verdi.",
-   "link": "https://www.hurriyet.com.tr/gundem/turkiye-yeniden-soguk-havanin-etkisine-giriyor-meteoroloji-ve-akom-pes-pese-uyardi-saganak-ve-firtina-geliyor-istanbul-icin-tarih-43423649",
-   "zaman": "2026-12-23T07:52:00+03:00",
-   "kelimeler": [
-    "akom",
-    "etkis",
-    "firti",
-    "geliy",
-    "giriy",
-    "havan",
-    "istan",
-    "meteo",
-    "pes",
-    "pese",
-    "sagan",
-    "soguk",
-    "tarih",
-    "turki",
-    "uyard",
-    "veril",
-    "yenid"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "c2d549ffd7c6": {
-   "id": "c2d549ffd7c6",
-   "kaynak": "TRT Haber",
-   "baslik": "Ege Denizi'nde deprem: İzmir'de de hissedildi",
-   "ozet": "Ege Denizi'nde merkez üssü Midilli Adası olan Richter ölçeğine göre 4 büyüklüğünde deprem meydana geldi. Deprem, İzmir'de de hissedildi.",
-   "link": "https://www.trthaber.com/haber/gundem/ege-denizinde-deprem-izmirde-de-hissedildi-967578.html",
-   "zaman": "2026-12-23T07:57:00+03:00",
-   "kelimeler": [
-    "deniz",
-    "depre",
-    "ege",
-    "hisse",
-    "izmir",
-    "nde"
-   ],
-   "durum": "tekrar",
-   "oncelikli": true,
-   "tekrar_of": "60d180688d80"
-  },
   "521c515d11ad": {
    "id": "521c515d11ad",
    "kaynak": "TRT Haber",
@@ -32448,9 +32353,66 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "ed770b729bde"
+  },
+  "eefb7c45ef2e": {
+   "id": "eefb7c45ef2e",
+   "kaynak": "Hürriyet",
+   "baslik": "Balkanlar'dan gelen soğuk hava vuracak: İstanbul dahil birçok ilde sağanak ve fırtına bekleniyor! Sel, dolu, heyelan ve hortum...",
+   "ozet": "Meteoroloji ve AKOM'dan yurt geneli için kritik uyarılar peş peşe geldi. Balkanlar üzerinden gelen soğuk hava dalgasıyla birlikte İstanbul başta olmak üzere birçok ilde sıcaklıklar hızla düşüyor.",
+   "link": "https://www.hurriyet.com.tr/gundem/balkanlardan-gelen-soguk-hava-vuracak-istanbul-dahil-bircok-ilde-saganak-ve-firtina-bekleniyor-sel-dolu-heyelan-ve-hortum-43427475",
+   "zaman": "2026-12-26T07:46:28+03:00",
+   "kelimeler": [
+    "balka",
+    "bekle",
+    "birco",
+    "dahil",
+    "dan",
+    "dolu",
+    "firti",
+    "gelen",
+    "hava",
+    "heyel",
+    "hortu",
+    "ilde",
+    "istan",
+    "sagan",
+    "sel",
+    "soguk",
+    "vurac"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "3e110bec76fd": {
+   "id": "3e110bec76fd",
+   "kaynak": "Hürriyet",
+   "baslik": "Pelin Batu ile Galata'dan Pera'ya: Atatürk’ün şaşırtan favori rengi, sokakta ıstakoz gezdiren şair...",
+   "ozet": "Atatürk’ün en sevdiği renkle döşeli Pera Palas’taki odasından, sokakta boynuna bağladığı mavi kurdeleyle ıstakoz gezdiren Fransız şaire… Yıllardır yaşadığımız İstanbul’a bu kez bir turist gözüyle bakmak için Pelin Batu’nun peşine takıldık.",
+   "link": "https://www.hurriyet.com.tr/gundem/pelin-batu-ile-galatadan-peraya-ataturkun-sasirtan-favori-rengi-sokakta-istakoz-gezdiren-sair-43423111",
+   "zaman": "2026-12-26T07:54:13+03:00",
+   "kelimeler": [
+    "atatu",
+    "batu",
+    "dan",
+    "favor",
+    "galat",
+    "gezdi",
+    "istak",
+    "pelin",
+    "pera",
+    "rengi",
+    "sair",
+    "sasir",
+    "sokak",
+    "un",
+    "ya"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "26.12 08:01:39  2 yeni haber",
   "26.12 07:46:04  2 yeni haber",
   "26.12 07:31:24  1 yeni haber",
   "26.12 07:16:07  12 yeni haber",
@@ -32649,8 +32611,7 @@
   "24.12 03:31:52  3 yeni haber",
   "24.12 03:16:11  1 yeni haber",
   "24.12 02:16:52  1 yeni haber",
-  "24.12 01:46:05  1 yeni haber",
-  "24.12 01:31:26  2 yeni haber"
+  "24.12 01:46:05  1 yeni haber"
  ],
  "otomatik": false
 }
