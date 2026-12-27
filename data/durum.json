@@ -1,109 +1,5 @@
 {
  "haberler": {
-  "47c24b81dd23": {
-   "id": "47c24b81dd23",
-   "kaynak": "TRT Haber",
-   "baslik": "Uluslararası seviyede aranan 3 şahıs Antalya'da yakalandı",
-   "ozet": "Rusya adli makamlarınca kırmızı bültenle uluslararası seviyede aranan Albina Agaigeldieva ile difüzyonla uluslararası seviyede aranan İrina Khartaniuk ve Andrei Khartaniuk isimli şahıslar Antalyada yakalandı.",
-   "link": "https://www.trthaber.com/haber/gundem/uluslararasi-seviyede-aranan-3-sahis-antalyada-yakalandi-967774.html",
-   "zaman": "2026-12-24T15:48:00+03:00",
-   "kelimeler": [
-    "antal",
-    "arana",
-    "sahis",
-    "seviy",
-    "ulusl",
-    "yakal"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "ac191c777887": {
-   "id": "ac191c777887",
-   "kaynak": "AA",
-   "baslik": "Türkiye'nin ilk bilgisayarı \"IBM 650\" Samsun'da sergileniyor",
-   "ozet": "Samsun Büyükşehir Belediyesi ve TÜBİTAK işbirliğiyle hayata geçirilen Samsun Bilim Merkezi ve Planetaryum'da Türkiye'nin ilk bilgisayarı \"IBM 650\" sergileniyor.",
-   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/turkiyenin-ilk-bilgisayari-ibm-650-samsunda-sergileniyor/4170027",
-   "zaman": "2026-12-24T15:52:42+03:00",
-   "kelimeler": [
-    "650",
-    "bilgi",
-    "ibm",
-    "ilk",
-    "nin",
-    "samsu",
-    "sergi",
-    "turki"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "6f6e4b1095f2": {
-   "id": "6f6e4b1095f2",
-   "kaynak": "AA",
-   "baslik": "\"İmamoğlu çıkar amaçlı suç örgütü\" davasının mütalaasında örgütün Şişli Belediyesindeki yapılanması anlatıldı",
-   "ozet": "Mütalaada, örgütün Şişli Belediyesindeki yapılanması, görev dağılımı ve iş insanlarından menfaat temin edilmesine ilişkin yöntemler anlatıldı.",
-   "link": "https://www.aa.com.tr/tr/gundem/imamoglu-cikar-amacli-suc-orgutu-davasinin-mutalaasinda-orgutun-sisli-belediyesindeki-yapilanmasi-anlatildi/4170032",
-   "zaman": "2026-12-24T15:56:48+03:00",
-   "kelimeler": [
-    "amacl",
-    "anlat",
-    "beled",
-    "cikar",
-    "davas",
-    "imamo",
-    "mutal",
-    "orgut",
-    "sisli",
-    "suc",
-    "yapil"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "917c0a34ef0e"
-  },
-  "0532f21c5031": {
-   "id": "0532f21c5031",
-   "kaynak": "AA",
-   "baslik": "Türk yapımı filmler 56. Uluslararası Rotterdam Film Festivali'ne seçildi",
-   "ozet": "\"Festivaller İstanbul'da\" projesinde yer alan Türkiye yapımı \"Veha\" ve \"Zero\" filmleri, 56. Uluslararası Rotterdam Film Festivali'ne seçildi.",
-   "link": "https://www.aa.com.tr/tr/kultur/turk-yapimi-filmler-56-uluslararasi-rotterdam-film-festivaline-secildi/4170030",
-   "zaman": "2026-12-24T15:54:51+03:00",
-   "kelimeler": [
-    "56",
-    "festi",
-    "film",
-    "filml",
-    "rotte",
-    "secil",
-    "turk",
-    "ulusl",
-    "yapim"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "7bde44221897": {
-   "id": "7bde44221897",
-   "kaynak": "TRT Haber",
-   "baslik": "İmamoğlu davasının mütalaasında örgütün Şişli Belediyesindeki yapılanması anlatıldı",
-   "ozet": "\"İmamoğlu çıkar amaçlı suç örgütü\"ne ilişkin 37'si tutuklu 436 sanığın yargılandığı davada, cumhuriyet savcısının esas hakkındaki mütalaasında, örgütün Şişli Belediyesindeki yapılanması, görev dağılımı ve iş insanlarından menfaat temin edilmesine ilişkin yöntemler anlatıldı.",
-   "link": "https://www.trthaber.com/haber/turkiye/imamoglu-davasinin-mutalaasinda-orgutun-sisli-belediyesindeki-yapilanmasi-anlatildi-967775.html",
-   "zaman": "2026-12-24T15:57:00+03:00",
-   "kelimeler": [
-    "anlat",
-    "beled",
-    "davas",
-    "imamo",
-    "mutal",
-    "orgut",
-    "sisli",
-    "yapil"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "917c0a34ef0e"
-  },
   "7189b3e63e14": {
    "id": "7189b3e63e14",
    "kaynak": "TRT Haber",
@@ -23126,7 +23022,8 @@
     "yilin"
    ],
    "durum": "yeni",
-   "oncelikli": true
+   "oncelikli": true,
+   "diger_kaynaklar": []
   },
   "d6a89d2de545": {
    "id": "d6a89d2de545",
@@ -25791,7 +25688,8 @@
     "yildi"
    ],
    "durum": "yeni",
-   "oncelikli": true
+   "oncelikli": true,
+   "diger_kaynaklar": []
   },
   "8249d4ce632f": {
    "id": "8249d4ce632f",
@@ -25907,9 +25805,151 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "a2fe8ed22887"
+  },
+  "9668997b0067": {
+   "id": "9668997b0067",
+   "kaynak": "AA",
+   "baslik": "2026 Dünya Hızlı ve Yıldırım Satranç Şampiyonası'nda ikinci gün",
+   "ozet": "Türkiye'nin ilk kez ev sahipliğini yaptığı 2026 Dünya Hızlı ve Yıldırım Satranç Şampiyonası'nın ikinci günü başladı.",
+   "link": "https://www.aa.com.tr/tr/spor/2026-dunya-hizli-ve-yildirim-satranc-sampiyonasinda-ikinci-gun-/4172454",
+   "zaman": "2026-12-27T15:18:44+03:00",
+   "kelimeler": [
+    "2026",
+    "dunya",
+    "gun",
+    "hizli",
+    "ikinc",
+    "nda",
+    "sampi",
+    "satra",
+    "yildi"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "a2d151d58be6"
+  },
+  "c072a3bc41a4": {
+   "id": "c072a3bc41a4",
+   "kaynak": "AA",
+   "baslik": "Muğla'nın Seydikemer ilçesinin yüksek kesimlerinde kar yağışı etkili oldu",
+   "ozet": "Muğla'nın Seydikemer ilçesinin yüksek kesimlerinde kar yağışı etkili oldu. İlçeye bağlı Seki, Dont, Yayla Ceylan Temel, Bekçiler, Doğanlar mahalleleri de kar yağışı dolayısıyla beyaza büründü.",
+   "link": "https://www.aa.com.tr/tr/gundem/muglanin-seydikemer-ilcesinin-yuksek-kesimlerinde-kar-yagisi-etkili-oldu/4172479",
+   "zaman": "2026-12-27T15:48:06+03:00",
+   "kelimeler": [
+    "etkil",
+    "ilces",
+    "kar",
+    "kesim",
+    "mugla",
+    "nin",
+    "seydi",
+    "yagis",
+    "yukse"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "e438c3828625": {
+   "id": "e438c3828625",
+   "kaynak": "NTV",
+   "baslik": "Antalya'da sağanak etkili oldu: Araçlar suyun içinde kaldı",
+   "ozet": "Antalya'da şiddetli sağanak su baskınlarına neden oldu. Bazı araçlar yolda mahsur kaldı.",
+   "link": "https://www.ntv.com.tr/turkiye/video-antalyada-saganak-etkili-oldu-araclar-suyun-icinde-kaldi-1757504",
+   "zaman": "2026-12-27T15:52:57+03:00",
+   "kelimeler": [
+    "antal",
+    "aracl",
+    "etkil",
+    "icind",
+    "kaldi",
+    "sagan",
+    "suyun"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "d0a31b59ae14": {
+   "id": "d0a31b59ae14",
+   "kaynak": "AA",
+   "baslik": "İletişim Başkanı Duran, milli şair Mehmet Akif Ersoy'u vefatının 90. yılında andı",
+   "ozet": "Cumhurbaşkanlığı İletişim Başkanı Burhanettin Duran, İstiklal Marşı'nın şairi Mehmet Akif Ersoy'un vefatının 90. yılı dolayısıyla mesaj yayımladı.",
+   "link": "https://www.aa.com.tr/tr/gundem/iletisim-baskani-duran-milli-sair-mehmet-akif-ersoyu-vefatinin-90-yilinda-andi/4172480",
+   "zaman": "2026-12-27T15:53:33+03:00",
+   "kelimeler": [
+    "90",
+    "akif",
+    "andi",
+    "baska",
+    "duran",
+    "ersoy",
+    "ileti",
+    "mehme",
+    "milli",
+    "sair",
+    "vefat",
+    "yilin"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "6ddddb8bdd96"
+  },
+  "93323b979e43": {
+   "id": "93323b979e43",
+   "kaynak": "XHABER",
+   "baslik": "Çin’in Uygur Türkçesine uyguladığı yasak Üsküdar Meydanı'nda protesto edildi.",
+   "ozet": "",
+   "link": "https://t.me/sahinozkan000/31490",
+   "zaman": "2026-12-27T15:59:43+03:00",
+   "tg_kanal": "sahinozkan000",
+   "tg_metin": "Çin’in Uygur Türkçesine uyguladığı yasak Üsküdar Meydanı'nda protesto edildi.",
+   "tg_foto_url": "https://cdn4.telesco.pe/file/lWdvAj0m2Re9XtpYzLxxSq08hOfDEunsWMb04ql147udLBmrH_fIMIg8ZD5WGTzMvDG038v_z4uDABkz3svM9eE0TFRTTstz0V-T9jIzn8w1fADrUdFfcxKFHhgfvx7_sJCmh7_zbU1cFYO-X0hkmWBYirzLvxGDEvL60ZCvHVZAHXxagb_rKGSk3nhI7pRxn_6ST0hCNhYssTp9gM3iZq1uIWPKGxL972XULXvureIIVF1uKC2pPLRmfOY4SRED7oHVttt-cK5liJTS1s6unhaW-i_za5Py74MfHiscL4FlqwN5-wKTVYb69hv8NP-PfmJr6CC6qsghbYboaO8l2A",
+   "tg_video_url": "https://cdn4.telesco.pe/file/f6dab263df.mp4?token=sxpNsxRR9GIBnu3nQtdmKRPLdLs-Pc1GwBiuXrFvhhWqvNNnS9XtfsGQbjdaMkMJ_QsLthW-DTTnxvxFJP0dMvsW16cnmagrBxwFnTeBQfFnsC45T0xQB5ZJx3xO6Six8WXdMvWEXi9-WpudHDN94wiwJw5wIYiAix-X_Sp3E8eWnvh7SrWcKj7e6Sh-QpvXsm2ZZuLT5WwS2hDem__OfuzQxXgcGB5JNXDUApUlR-XO5cDJP_CbwTnpfsKGwE8OINM8bzUk7lXy7hULdt8ERfwFqw9qudWiX3z002FBFx6mDyItf_DGsiU8iyVr8dbFLBRIEkF1zIPGjkqvgnoZeYi-rc8JTn60jg3WQw8tSra5FJxajnlRbgTcvWPed9A7hoA88mFEYCu96vjiXAEZIAWkQueE-1qfgrnZIiKZoOLSGAUdxqESUh_wv6CWr27chfsCsgVoKSxYSAmHOwd9qM7iqlPdgl1WkxUyV4FV1b61Q8iTvryYmw13wykAZmAL84M8Ol7JirvcyAAKeOKp5D_ZEhqwoY_cuXrmIQkPFgzhCGz6UMwuTUnj_s4PDZe4dZ6NOvNp-dJRftmQqnzb8PDbBsTnn49KDphInnbCV3xZTrl6vLoFMz2QYxq3AZWfks8FtguR1kxPhFOt7Z_JSDXnBAlnUdZaDVx7DBCB7MQ",
+   "kelimeler": [
+    "cin",
+    "edild",
+    "in",
+    "meyda",
+    "nda",
+    "prote",
+    "turkc",
+    "uskud",
+    "uygul",
+    "uygur",
+    "yasak"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "c5f1f1e20aa5": {
+   "id": "c5f1f1e20aa5",
+   "kaynak": "XHABER",
+   "baslik": "ABD’de bir caminin içerisinde uzun namlulu silahlarla nöbet tutan güvenlik görevlileri görüntülendi.",
+   "ozet": "",
+   "link": "https://t.me/sahinozkan000/31491",
+   "zaman": "2026-12-27T16:00:37+03:00",
+   "tg_kanal": "sahinozkan000",
+   "tg_metin": "ABD’de bir caminin içerisinde uzun namlulu silahlarla nöbet tutan güvenlik görevlileri görüntülendi.",
+   "tg_foto_url": "https://cdn4.telesco.pe/file/ik7eFDYynIDZLmEbqCmR5M2IgEKC0UCc8rpLrESsl3gDc_Uaj9DNGXPSccoAJYQNF_3FK6x1Ai1utjZSYLshPGABtVbRy5H-IVOxQmFB-oJcb-B05f7JpJ8oF6-B7qhlxYvZtH1yShlgk4DvuOUtogw5PRzMZd5o1PQ6SvogO-LUrP3dtUbrh83-GdcN0brqi7B4ozKIfKOBluFkpwgvu8upM7P5JzTwDyXNA2LXQek0eZUDplVmHedfATAd5cA7jId-Mbx4iQ8MfKJbNtfMuNZCn1hJrhyRPYc7frWDdL9zM1lFWjMMK_j4_3LYsgtyk57RXeVT3b-qwTrZyjHHrw",
+   "tg_video_url": "https://cdn4.telesco.pe/file/54f7d794fc.mp4?token=fJsHizSygl5l0DmaLtmUF2ZzbX7qFxKEtcjVmDEEGm41WO9nsq9FXAcePryZe2lt_KPu4m8P-7a7UGPmqn6JE3ugMrWY9zVCQxeLj4qTwiL9FmqvczRdk1pmEsXVlPRFOQaGrZ5YpRBiGswMCoSr8bciilXHMDSl7A21d2TPeQGjjalFaA4__Y2aBZXBr7c-Rz-p0ns9SqN5i67VQbtipaau63bdj_MX-Vtx__AHo59uzxeUxCI3XXPKQ1kF9gG5vRyeOp_fYY8iIS3j0BMOvKldmLQwgdxzOoEK1x46hd9I_0-K4hFgrOW4e-IEoPQRikfOXYZRuI_aa67FHqVYSg",
+   "kelimeler": [
+    "abd",
+    "camin",
+    "gorev",
+    "gorun",
+    "guven",
+    "iceri",
+    "namlu",
+    "nobet",
+    "silah",
+    "tutan",
+    "uzun"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "27.12 16:01:37  4 yeni haber",
   "27.12 15:46:50  2 yeni haber",
   "27.12 15:31:24  4 yeni haber",
   "27.12 15:19:09  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): AA · Bakan Çiftçi'den Van'daki depremlerin ardından yapılan çalışmalara ili",
@@ -26108,8 +26148,7 @@
   "25.12 13:31:28  4 yeni haber",
   "25.12 13:16:27  6 yeni haber",
   "25.12 13:01:34  4 yeni haber",
-  "25.12 12:49:14  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): AA · 8 ilde mali suçlarla mücadele operasyonlarında yakalanan 55 kişi tutuk",
-  "25.12 12:46:10  2 yeni haber"
+  "25.12 12:49:14  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): AA · 8 ilde mali suçlarla mücadele operasyonlarında yakalanan 55 kişi tutuk"
  ],
  "otomatik": false
 }
