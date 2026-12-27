@@ -1,70 +1,5 @@
 {
  "haberler": {
-  "e9782a62565c": {
-   "id": "e9782a62565c",
-   "kaynak": "BBC Türkçe",
-   "baslik": "Hollanda'da Meta'nın akıllı gözlüklerine satış yasağı",
-   "ozet": "Hollanda'da mahkeme, Meta'nın kameralı akıllı gözlüklerinin mahremiyeti korumaya yönelik yeterli önlemler alınmadan satışa sunulduğuna hükmetti ve ülke genelinde gözlüklerin satışı yasaklandı",
-   "link": "https://www.bbc.com/turkce/articles/c3j44v0p2gyjo",
-   "zaman": "2026-12-25T00:06:35+03:00",
-   "kelimeler": [
-    "akill",
-    "gozlu",
-    "holla",
-    "meta",
-    "nin",
-    "satis",
-    "yasag"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "7b9324bfa54b"
-  },
-  "e3224327be1b": {
-   "id": "e3224327be1b",
-   "kaynak": "AA",
-   "baslik": "İsrail'de çeşitli kentlerde gösteriler düzenleyen hükümet karşıtları \"Araplara ölüm\" sloganları attı",
-   "ozet": "İsrail'de Gadi Eisenkot liderliğindeki hükümete karşı çeşitli kentlerde gösteriler düzenleyen aşırı sağcılar, \"Araplara ölüm\" sloganları attı.",
-   "link": "https://www.aa.com.tr/tr/dunya/israilde-cesitli-kentlerde-gosteriler-duzenleyen-hukumet-karsitlari-araplara-olum-sloganlari-atti/4170478",
-   "zaman": "2026-12-25T00:06:14+03:00",
-   "kelimeler": [
-    "arapl",
-    "atti",
-    "cesit",
-    "duzen",
-    "goste",
-    "hukum",
-    "israi",
-    "karsi",
-    "kentl",
-    "olum",
-    "sloga"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "385fb4a113a9": {
-   "id": "385fb4a113a9",
-   "kaynak": "TRT Haber",
-   "baslik": "Tarihi arşivlere yapay zeka ablukası: İngilterede müze ve kütüphane siteleri çöküyor",
-   "ozet": "İngilteredeki müze, kütüphane ve ulusal arşivler, yapay zeka modellerini eğitmek için kontrolsüz veri toplayan \"kötü botların\" yarattığı yoğun trafik nedeniyle çökme noktasına geldi.",
-   "link": "https://www.trthaber.com/haber/dunya/tarihi-arsivlere-yapay-zeka-ablukasi-ingilterede-muze-ve-kutuphane-siteleri-cokuyor-967812.html",
-   "zaman": "2026-12-25T00:12:00+03:00",
-   "kelimeler": [
-    "abluk",
-    "arsiv",
-    "cokuy",
-    "ingil",
-    "kutup",
-    "muze",
-    "sitel",
-    "tarih",
-    "yapay",
-    "zeka"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "192a3fc78c66": {
    "id": "192a3fc78c66",
    "kaynak": "Hürriyet",
@@ -24985,7 +24920,10 @@
     "tekin"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "4e0a872c0c44": {
    "id": "4e0a872c0c44",
@@ -25038,7 +24976,8 @@
    "durum": "yeni",
    "oncelikli": false,
    "diger_kaynaklar": [
-    "Hürriyet"
+    "Hürriyet",
+    "TRT Haber"
    ]
   },
   "211d61beb02b": {
@@ -25269,6 +25208,52 @@
    "durum": "tekrar",
    "oncelikli": true,
    "tekrar_of": "26cced85a88b"
+  },
+  "12322735d134": {
+   "id": "12322735d134",
+   "kaynak": "TRT Haber",
+   "baslik": "Bakan Tekin: Şu an için ara tatilleri kaldırmak gündemimizde yok",
+   "ozet": "Milli Eğitim Bakanı Yusuf Tekin, \"Şu an için ara tatilleri kaldırmak gündemimizde yok ama bu yıl da yine Ramazan Bayramı ile ikinci yarıyıldaki ara tatili birleştirmiş olduk biz kendi akademik takvimimizde\" dedi.",
+   "link": "https://www.trthaber.com/haber/gundem/bakan-tekin-su-an-icin-ara-tatilleri-kaldirmak-gundemimizde-yok-968059.html",
+   "zaman": "2026-12-27T23:58:00+03:00",
+   "kelimeler": [
+    "an",
+    "ara",
+    "bakan",
+    "gunde",
+    "kaldi",
+    "su",
+    "tatil",
+    "tekin"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "79be10cdfa64"
+  },
+  "f435693c9fe6": {
+   "id": "f435693c9fe6",
+   "kaynak": "TRT Haber",
+   "baslik": "Bakan Memişoğlu: Uzaktan Hasta Değerlendirme Sistemi kapsamında 336 bin 489 muayene yapıldı",
+   "ozet": "Sağlık Bakanı Kemal Memişoğlu, Uzaktan Hasta Değerlendirme Sistemi kapsamında 11 ayda 336 bin 489 muayene yapıldığını belirtti.",
+   "link": "https://www.trthaber.com/haber/gundem/bakan-memisoglu-uzaktan-hasta-degerlendirme-sistemi-kapsaminda-336-bin-489-muayene-yapildi-968060.html",
+   "zaman": "2026-12-28T00:00:00+03:00",
+   "kelimeler": [
+    "336",
+    "489",
+    "bakan",
+    "bin",
+    "deger",
+    "hasta",
+    "kapsa",
+    "memis",
+    "muaye",
+    "siste",
+    "uzakt",
+    "yapil"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "9ec50c5279f1"
   }
  },
  "kayit": [
