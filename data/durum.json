@@ -1,69 +1,5 @@
 {
  "haberler": {
-  "5a9010f630d3": {
-   "id": "5a9010f630d3",
-   "kaynak": "Hürriyet",
-   "baslik": "Samsun'da 3 kilo 80 gram sentetik uyuşturucu ele geçirildi",
-   "ozet": "Samsun'un İlkadım ilçesinde 3 kilo 80 gram sentetik uyuşturucu ele geçirildi, 1 şüpheli yakalandı.",
-   "link": "https://www.hurriyet.com.tr/gundem/samsunda-3-kilo-80-gram-sentetik-uyusturucu-ele-gecirildi-43425923",
-   "zaman": "2026-12-24T19:07:00+03:00",
-   "kelimeler": [
-    "80",
-    "ele",
-    "gecir",
-    "gram",
-    "kilo",
-    "samsu",
-    "sente",
-    "uyust"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "6a93c720f59e": {
-   "id": "6a93c720f59e",
-   "kaynak": "TRT Haber",
-   "baslik": "Antalya'da dereye düşen 10 yaşındaki Murat'tan acı haber",
-   "ozet": "Antalya'nın Serik ilçesinde dereye düşen iki kardeşten 10 yaşındaki Murat Çakar'ın da cesedine ulaşıldı.",
-   "link": "https://www.trthaber.com/haber/turkiye/antalyada-dereye-dusen-10-yasindaki-murattan-aci-haber-967795.html",
-   "zaman": "2026-12-24T19:09:00+03:00",
-   "kelimeler": [
-    "10",
-    "aci",
-    "antal",
-    "derey",
-    "dusen",
-    "murat",
-    "tan",
-    "yasin"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "55c1c50f0e6f"
-  },
-  "e8f99af3a4c5": {
-   "id": "e8f99af3a4c5",
-   "kaynak": "AA",
-   "baslik": "Bakan Kacır, Kalkınma Yolu Projesi'nde mutabakat zaptı imzalanmasını değerlendirdi",
-   "ozet": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, Kalkınma Yolu Projesi güzergahında oluşturacakları yeni sanayi hatlarıyla Türkiye'nin üretim ve ihracat gücünü daha da ileriye taşıyacaklarını bildirdi.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/bakan-kacir-kalkinma-yolu-projesinde-mutabakat-zapti-imzalanmasini-degerlendirdi/4170242",
-   "zaman": "2026-12-24T19:15:56+03:00",
-   "kelimeler": [
-    "bakan",
-    "deger",
-    "imzal",
-    "kacir",
-    "kalki",
-    "mutab",
-    "nde",
-    "proje",
-    "yolu",
-    "zapti"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "7b2361dce6a2"
-  },
   "e2abe484c473": {
    "id": "e2abe484c473",
    "kaynak": "NTV",
@@ -25485,7 +25421,10 @@
     "uyust"
    ],
    "durum": "yeni",
-   "oncelikli": true
+   "oncelikli": true,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "de4c0fb22ac2": {
    "id": "de4c0fb22ac2",
@@ -25504,9 +25443,117 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "313bccd6cf6c": {
+   "id": "313bccd6cf6c",
+   "kaynak": "Hürriyet",
+   "baslik": "Bakan Yumaklı duyurdu: Türkşeker'e 259 sürekli işçi alınacak",
+   "ozet": "Türkiye Şeker Fabrikaları AŞ (Türkşeker), bünyesindeki şeker ve makine fabrikalarında istihdam edilmek üzere 259 sürekli işçi alımı yapacak.",
+   "link": "https://www.hurriyet.com.tr/gundem/bakan-yumakli-duyurdu-turksekere-259-surekli-isci-alinacak-43428947",
+   "zaman": "2026-12-27T18:55:44+03:00",
+   "kelimeler": [
+    "259",
+    "alina",
+    "bakan",
+    "duyur",
+    "isci",
+    "surek",
+    "turks",
+    "yumak"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "8a8e9bc8b0f2": {
+   "id": "8a8e9bc8b0f2",
+   "kaynak": "TRT Haber",
+   "baslik": "Ankara'da uyuşturucu operasyonu: 31 şüpheli tutuklandı",
+   "ozet": "Ankara'da uyuşturucu ticaretinin önlenmesine yönelik son bir haftada düzenlenen operasyonlarda yakalanan 77 zanlıdan 31'i tutuklandı.",
+   "link": "https://www.trthaber.com/haber/turkiye/ankarada-uyusturucu-operasyonu-31-supheli-tutuklandi-968050.html",
+   "zaman": "2026-12-27T18:57:00+03:00",
+   "kelimeler": [
+    "31",
+    "ankar",
+    "opera",
+    "suphe",
+    "tutuk",
+    "uyust"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "060b7f71c70c"
+  },
+  "e3cf40414c2c": {
+   "id": "e3cf40414c2c",
+   "kaynak": "XHABER",
+   "baslik": "Gençlere 7.500 TL’ye Varan Bonus Fırsatı!",
+   "ozet": "Garanti BBVA Mobil’den müşteri ol, 1.000 TL’lik kredi kartı harcamana 3.000 TL, 6 ay boyunca restoran harcamalarına 4.500 TL’ye varan bonus kazan! 👉 Detaylı Bilgi #reklam · Garanti BBVA",
+   "link": "https://t.me/sahinozkan000/31493",
+   "zaman": "2026-12-27T19:01:38+03:00",
+   "tg_kanal": "sahinozkan000",
+   "tg_metin": "Gençlere 7.500 TL’ye Varan Bonus Fırsatı!\nGaranti BBVA Mobil’den müşteri ol, 1.000 TL’lik kredi kartı harcamana 3.000 TL, 6 ay boyunca restoran harcamalarına 4.500 TL’ye varan bonus kazan!\n👉 Detaylı Bilgi\n#reklam · Garanti BBVA",
+   "tg_foto_url": "https://cdn4.telesco.pe/file/gW-zphHGAfSpOnzDNiR3rBzQhe9oHB78_TtNTK4A_UFfj7kkMejOEMWUowqUo8GqgeGrTvlZIJLcu-BHLtY4XnFMuI2kw-JGlqZ3EZtrwhDDeCN7X9oTjw3wZ7rgRZ7Nc26E77xiSPzqljI0EP8QYiwjDeOX7extFio8DgZyiwIdj59Ao84a-uplxAzaFySgw4MOm11dNyBW8CULAneQBGRSiwWufN3C9KAMjyV6Tr3b6k9IqgOIKqzca7B65d6eyyRysboAqff7Wg8JQq6I33JTcPtZjp-z047279gndG3mrSdsAvEv42mP9kSBVmwqwDWJMS9ONvx2K3gIBJVYCA.jpg",
+   "tg_video_url": "",
+   "kelimeler": [
+    "500",
+    "bonus",
+    "firsa",
+    "gencl",
+    "tl",
+    "varan",
+    "ye"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "eaf766bb7817"
+  },
+  "0f30f51a03ba": {
+   "id": "0f30f51a03ba",
+   "kaynak": "Hürriyet",
+   "baslik": "Yalova'da İHA alarmı… Kontrollü şekilde imha edildi",
+   "ozet": "Yalova'nın Çiftlikköy ilçesi sahilinde bulunan insansız hava aracı (İHA) enkazı, bomba imha uzmanları tarafından kontrollü şekilde patlatıldı. İlk incelemelerde enkaz üzerinde herhangi bir mühimmat bulunmadığı belirlendi.",
+   "link": "https://www.hurriyet.com.tr/gundem/yalovada-iha-alarmi-kontrollu-sekilde-imha-edildi-43428956",
+   "zaman": "2026-12-27T19:03:48+03:00",
+   "kelimeler": [
+    "alarm",
+    "edild",
+    "iha",
+    "imha",
+    "kontr",
+    "sekil",
+    "yalov"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "3372d99bd86d": {
+   "id": "3372d99bd86d",
+   "kaynak": "XHABER",
+   "baslik": "Celal Şengör, Çanakkale seminerinde bir grup öğrenci tarafından protesto edildi.",
+   "ozet": "(Kanal17)",
+   "link": "https://t.me/sahinozkan000/31495",
+   "zaman": "2026-12-27T19:03:58+03:00",
+   "tg_kanal": "sahinozkan000",
+   "tg_metin": "Celal Şengör, Çanakkale seminerinde bir grup öğrenci tarafından protesto edildi.\n(Kanal17)",
+   "tg_foto_url": "https://cdn4.telesco.pe/file/HcvYru5L1-wlrF-DXzG5VQrzN4F-T1n8mr9QSpgS-vnD5eiaZcb0gN1bxOEFqBFohw-u5Ci6steIpczoufgTLMwwh9iYu5UcgdaPGRLLOydsiIm_QMx6DTJfXxKcEe5zozkQjabNpP3tUJ4yYyp0h8qa8SZI7YNLeRaS4skVng5egDUjlm_eNy47WZROjdD7hlDYT97Z5VbIrvx0c94lNg-4hArCtoRFz1j3Y5PrTzVdwwEgxTTS857iBfg9wcEnuUUEhdRi7X3DsU57_q-OAZqvPS0ML4AI2bmi4T3_uVu4MNWhhIbivX4zcvR6YWTqSu42W0-cMAcTJjFhvvsZhA",
+   "tg_video_url": "",
+   "kelimeler": [
+    "canak",
+    "celal",
+    "edild",
+    "grup",
+    "ogren",
+    "prote",
+    "semin",
+    "sengo",
+    "taraf"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "27.12 19:16:32  3 yeni haber",
   "27.12 19:01:36  6 yeni haber",
   "27.12 18:46:15  3 yeni haber",
   "27.12 18:31:37  2 yeni haber",
@@ -25705,8 +25752,7 @@
   "25.12 16:31:51  4 yeni haber",
   "25.12 16:16:17  1 yeni haber",
   "25.12 16:01:28  7 yeni haber",
-  "25.12 15:46:31  3 yeni haber",
-  "25.12 15:31:25  10 yeni haber"
+  "25.12 15:46:31  3 yeni haber"
  ],
  "otomatik": false
 }
