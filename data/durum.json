@@ -1,22 +1,5 @@
 {
  "haberler": {
-  "525f724c1407": {
-   "id": "525f724c1407",
-   "kaynak": "TRT Haber",
-   "baslik": "Çorum'da otomobil tırın altına girdi",
-   "ozet": "ÇorumSamsun kara yolunda otomobilin tıra arkadan çarpması sonucu yaralanan 4 kişi, itfaiye ekiplerince sıkıştıkları araçtan çıkarılarak hastaneye kaldırıldı.",
-   "link": "https://www.trthaber.com/haber/turkiye/corumda-otomobil-tirin-altina-girdi-967694.html",
-   "zaman": "2026-12-24T06:07:00+03:00",
-   "kelimeler": [
-    "altin",
-    "corum",
-    "girdi",
-    "otomo",
-    "tirin"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "b0163df23fbb": {
    "id": "b0163df23fbb",
    "kaynak": "TRT Haber",
@@ -29435,7 +29418,30 @@
     "yaral"
    ],
    "durum": "yeni",
-   "oncelikli": true
+   "oncelikli": true,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
+  },
+  "e84056679f49": {
+   "id": "e84056679f49",
+   "kaynak": "TRT Haber",
+   "baslik": "İstanbul'da üç otomobilin karıştığı kazada 9 kişi yaralandı",
+   "ozet": "İstanbul'un Sarıyer ilçesinde üç otomobilin karıştığı kazada 9 kişi yaralandı.",
+   "link": "https://www.trthaber.com/haber/turkiye/istanbulda-uc-otomobilin-karistigi-kazada-9-kisi-yaralandi-968006.html",
+   "zaman": "2026-12-27T06:03:00+03:00",
+   "kelimeler": [
+    "istan",
+    "karis",
+    "kazad",
+    "kisi",
+    "otomo",
+    "uc",
+    "yaral"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "be1fa2a6b624"
   }
  },
  "kayit": [
