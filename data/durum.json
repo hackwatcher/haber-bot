@@ -25459,7 +25459,10 @@
     "turki"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "a558acbcae9e": {
    "id": "a558acbcae9e",
@@ -25482,9 +25485,76 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "684c03f5419e"
+  },
+  "1d50e99beb19": {
+   "id": "1d50e99beb19",
+   "kaynak": "AA",
+   "baslik": "Bakan Göktaş: Hedefimiz çocukların dijital dünyadan güvenle yararlanmalarını sağlamak",
+   "ozet": "Aile ve Sosyal Hizmetler Bakanı Göktaş, \"Hedefimiz çocukları dijital dünyadan uzaklaştırmak değil, risklerden koruyarak bu dünyanın imkanlarından güvenle yararlanmalarını sağlamak. Bu konuda tavrımız net, irademiz kararlıdır.\" ifadesini kullandı.",
+   "link": "https://www.aa.com.tr/tr/gundem/bakan-goktas-hedefimiz-cocuklarin-dijital-dunyadan-guvenle-yararlanmalarini-saglamak/4172645",
+   "zaman": "2026-12-27T20:15:49+03:00",
+   "kelimeler": [
+    "bakan",
+    "cocuk",
+    "dijit",
+    "dunya",
+    "gokta",
+    "guven",
+    "hedef",
+    "sagla",
+    "yarar"
+   ],
+   "durum": "yeni",
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
+  },
+  "bc9f63ede601": {
+   "id": "bc9f63ede601",
+   "kaynak": "TRT Haber",
+   "baslik": "Kadınlar basketbolu Türkiye Kupası finali olaylar nedeniyle durdu",
+   "ozet": "Galatasaray Çağdaş Faktoring ile Fenerbahçe Tarfin'in karşılaştığı Halkbank Kadınlar Türkiye Kupası finalindeki olaylar nedeniyle tribünler boşaltıldı.",
+   "link": "https://www.trthaber.com/haber/turkiye/kadinlar-basketbolu-turkiye-kupasi-finali-olaylar-nedeniyle-durdu-968053.html",
+   "zaman": "2026-12-27T20:20:00+03:00",
+   "kelimeler": [
+    "baske",
+    "durdu",
+    "final",
+    "kadin",
+    "kupas",
+    "neden",
+    "olayl",
+    "turki"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "d30df4d150d0"
+  },
+  "2d4a0bd4775f": {
+   "id": "2d4a0bd4775f",
+   "kaynak": "TRT Haber",
+   "baslik": "Bakan Göktaş: Çocuklarımızı gerçek dünyada koruduğumuz gibi dijital dünyada da korumalıyız",
+   "ozet": "Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş, \"Hedefimiz çocukları dijital dünyadan uzaklaştırmak değil, risklerden koruyarak bu dünyanın imkanlarından güvenle yararlanmalarını sağlamak. Bu konuda tavrımız net, irademiz kararlıdır\" dedi.",
+   "link": "https://www.trthaber.com/haber/gundem/bakan-goktas-cocuklarimizi-gercek-dunyada-korudugumuz-gibi-dijital-dunyada-da-korumaliyiz-968054.html",
+   "zaman": "2026-12-27T20:22:00+03:00",
+   "kelimeler": [
+    "bakan",
+    "cocuk",
+    "dijit",
+    "dunya",
+    "gerce",
+    "gokta",
+    "korud",
+    "korum"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "1d50e99beb19"
   }
  },
  "kayit": [
+  "27.12 20:46:07  1 yeni haber",
   "27.12 20:31:22  4 yeni haber",
   "27.12 20:16:02  5 yeni haber",
   "27.12 19:57:00  3 yeni haber",
@@ -25683,8 +25753,7 @@
   "25.12 18:01:27  1 yeni haber",
   "25.12 17:43:47  2 yeni haber",
   "25.12 17:31:26  4 yeni haber",
-  "25.12 17:16:10  4 yeni haber",
-  "25.12 17:01:21  4 yeni haber"
+  "25.12 17:16:10  4 yeni haber"
  ],
  "otomatik": false
 }
