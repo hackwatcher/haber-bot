@@ -1,75 +1,5 @@
 {
  "haberler": {
-  "5740019bc37e": {
-   "id": "5740019bc37e",
-   "kaynak": "NTV",
-   "baslik": "Süper Loto çekiliş sonuçları belli oldu: 24 Aralık 2026 MPİ Süper Loto kazandıran numaraları sorgulama ekranı",
-   "ozet": "Süper Loto sonuçları için beklenen an geldi. Milyonlarca liralık büyük ikramiyenin sahibini bulup bulmadığı merak ediliyor. Süper Loto oyununda 6 bilen büyük ikramiyeyi almaya hak kazanırken; 5, 4, 3 ve 2 bilenler de farklı oranlarda ikramiye kazanıyor.",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-super-loto-cekilis-sonuclari-belli-oldu-mpi-super-loto-kazandiran-numaralari-sorgulama-ekrani-1757119",
-   "zaman": "2026-12-24T23:13:02+03:00",
-   "kelimeler": [
-    "2026",
-    "24",
-    "arali",
-    "belli",
-    "cekil",
-    "ekran",
-    "kazan",
-    "loto",
-    "mpi",
-    "numar",
-    "sonuc",
-    "sorgu",
-    "super"
-   ],
-   "durum": "engelli",
-   "oncelikli": true
-  },
-  "928706178e34": {
-   "id": "928706178e34",
-   "kaynak": "AA",
-   "baslik": "Bakan Çiftçi: Van'daki depremlerin ardından bölgede müdahale ve iyileştirme çalışmaları aralıksız sürüyor",
-   "ozet": "İçişleri Bakanı Mustafa Çiftçi, Van'ın Muradiye ilçesinde 20 ve 21 Aralık'ta meydana gelen 5,7 ve 5,4 büyüklüğündeki depremlerin ardından bölgede müdahale ve iyileştirme çalışmalarının aralıksız sürdüğünü bildirdi.",
-   "link": "https://www.aa.com.tr/tr/gundem/bakan-ciftci-vandaki-depremlerin-ardindan-bolgede-mudahale-ve-iyilestirme-calismalari-araliksiz-suruyor/4170433",
-   "zaman": "2026-12-24T23:10:53+03:00",
-   "kelimeler": [
-    "arali",
-    "ardin",
-    "bakan",
-    "bolge",
-    "calis",
-    "ciftc",
-    "daki",
-    "depre",
-    "iyile",
-    "mudah",
-    "suruy",
-    "van"
-   ],
-   "durum": "tekrar",
-   "oncelikli": true,
-   "tekrar_of": "27974c1199a4"
-  },
-  "cf7062f48b06": {
-   "id": "cf7062f48b06",
-   "kaynak": "Hürriyet",
-   "baslik": "BDDK'dan kredi kartı limitlerine yeni düzenleme",
-   "ozet": "Bankacılık Düzenleme ve Denetleme Kurumu (BDDK), mevcut kredi kartlarının kullanılmayan limitlerinin azaltılmasına ilişkin hükümleri yürürlükten kaldırdı.",
-   "link": "https://www.hurriyet.com.tr/gundem/bddkdan-kredi-karti-limitlerine-yeni-duzenleme-43426104",
-   "zaman": "2026-12-24T23:14:41+03:00",
-   "kelimeler": [
-    "bddk",
-    "dan",
-    "duzen",
-    "karti",
-    "kredi",
-    "limit",
-    "yeni"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "987ec81c309c"
-  },
   "3c20cb6c6c02": {
    "id": "3c20cb6c6c02",
    "kaynak": "AA",
@@ -25240,7 +25170,10 @@
     "nin"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "73e1eab969c5": {
    "id": "73e1eab969c5",
@@ -25300,9 +25233,55 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "8a7c8ff6adcf": {
+   "id": "8a7c8ff6adcf",
+   "kaynak": "AA",
+   "baslik": "Vodafone İngiltere, siber saldırıda bazı müşteri bilgilerine erişildiğini açıkladı",
+   "ozet": "İngiliz telekomünikasyon şirketi Vodafone, 22 Aralık'ta siber saldırıya uğradığını ve 25 binden az müşteriye ait sınırlı bilgilere yetkisiz erişim sağlandığını açıkladı.",
+   "link": "https://www.aa.com.tr/tr/dunya/vodafone-ingiltere-siber-saldirida-bazi-musteri-bilgilerine-erisildigini-acikladi/4172733",
+   "zaman": "2026-12-27T23:05:33+03:00",
+   "kelimeler": [
+    "bazi",
+    "bilgi",
+    "erisi",
+    "ingil",
+    "muste",
+    "saldi",
+    "siber",
+    "vodaf"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "71d15f476525": {
+   "id": "71d15f476525",
+   "kaynak": "TRT Haber",
+   "baslik": "İran: Hürmüz Boğazı'nın doğusunda bugüne kadar 112'den fazla gemi hasar gördü",
+   "ozet": "İran Deniz Kuvvetleri Komutan Yardımcısı Feramerz Bemani, Hürmüz Boğazı'nın doğusunda bugüne kadar 112'den fazla geminin hasar gördüğünü belirterek, boğazdan geçecek gemilere İran'ın duyurduğu mekanizmalara uyma çağrısında bulundu.",
+   "link": "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinin-dogusunda-bugune-kadar-112den-fazla-gemi-hasar-gordu-968058.html",
+   "zaman": "2026-12-27T23:06:00+03:00",
+   "kelimeler": [
+    "112",
+    "bogaz",
+    "bugun",
+    "den",
+    "dogus",
+    "fazla",
+    "gemi",
+    "gordu",
+    "hasar",
+    "hurmu",
+    "iran",
+    "nin"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "b27247fbd338"
   }
  },
  "kayit": [
+  "27.12 23:16:14  1 yeni haber",
   "27.12 23:01:58  2 yeni haber",
   "27.12 22:46:01  4 yeni haber",
   "27.12 22:31:19  3 yeni haber",
@@ -25501,8 +25480,7 @@
   "25.12 19:46:17  3 yeni haber",
   "25.12 19:31:24  3 yeni haber",
   "25.12 19:19:09  Paylaşıldı (otomatik, 4 slaytlık karusel + Reels + Story + Facebook_reels): XHABER · Bir vatandaş, Erdoğan'ın geçmişte yaptığı \"asgari ücret\" hesabını günü",
-  "25.12 19:16:19  4 yeni haber",
-  "25.12 19:01:30  5 yeni haber"
+  "25.12 19:16:19  4 yeni haber"
  ],
  "otomatik": false
 }
