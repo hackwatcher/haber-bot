@@ -1,86 +1,5 @@
 {
  "haberler": {
-  "c78d8fbc2000": {
-   "id": "c78d8fbc2000",
-   "kaynak": "AA",
-   "baslik": "Borsa günü yükselişle tamamladı",
-   "ozet": "Borsa İstanbul'da BIST 100 endeksi, günü yüzde 1,32 değer kazanarak 11.094,44 puandan tamamladı.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-yukselisle-tamamladi/4170212",
-   "zaman": "2026-12-24T18:23:31+03:00",
-   "kelimeler": [
-    "borsa",
-    "gunu",
-    "tamam",
-    "yukse"
-   ],
-   "durum": "tekrar",
-   "oncelikli": true,
-   "tekrar_of": "37a44290a3ef"
-  },
-  "9c219c830d2c": {
-   "id": "9c219c830d2c",
-   "kaynak": "AA",
-   "baslik": "İsrail'in Gazze'ye yönelik saldırılarında 3 Filistinli hayatını kaybetti",
-   "ozet": "İsrail ordusunun Gazze Şeridi'nin çeşitli bölgelerine düzenlediği saldırılarda aralarında bir çiftin de bulunduğu 3 Filistinli hayatını kaybetti, çiftin 2 çocuğunun da aralarında olduğu 12 kişi yaralandı.",
-   "link": "https://www.aa.com.tr/tr/dunya/israilin-gazzeye-yonelik-saldirilarinda-3-filistinli-hayatini-kaybetti/4170213",
-   "zaman": "2026-12-24T18:25:13+03:00",
-   "kelimeler": [
-    "filis",
-    "gazze",
-    "hayat",
-    "in",
-    "israi",
-    "kaybe",
-    "saldi",
-    "ye",
-    "yonel"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "794eac1e1477"
-  },
-  "553a95e95eb9": {
-   "id": "553a95e95eb9",
-   "kaynak": "NTV",
-   "baslik": "Ömer Çelik'ten Kılıçdaroğlu'na tepki. \"İftira atması kabul edilemez\"",
-   "ozet": "AK Parti Sözcüsü Ömer Çelik, CHP Genel Başkanı Kemal Kılıçdaroğlu'nun AK Parti il ve ilçe başkanlarına ilişkin sözlerini iftira olarak nitelendirdi.",
-   "link": "https://www.ntv.com.tr/turkiye/omer-celikten-kilicdarogluna-tepki-iftira-atmasi-kabul-edilemez-1757107",
-   "zaman": "2026-12-24T18:29:03+03:00",
-   "kelimeler": [
-    "atmas",
-    "celik",
-    "edile",
-    "iftir",
-    "kabul",
-    "kilic",
-    "na",
-    "omer",
-    "ten",
-    "tepki"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "cbd19951b2c1"
-  },
-  "f28335f8b89a": {
-   "id": "f28335f8b89a",
-   "kaynak": "TRT Haber",
-   "baslik": "Altın günü nasıl kapattı? İşte fiyatlar...",
-   "ozet": "Borsa İstanbul Kıymetli Madenler ve Kıymetli Taşlar Piyasası'nda KMKTP standart altının kilogram fiyatı, günün sonunda 6 milyon 90 bin lira oldu.",
-   "link": "https://www.trthaber.com/haber/ekonomi/altin-gunu-nasil-kapatti-iste-fiyatlar-967793.html",
-   "zaman": "2026-12-24T18:25:00+03:00",
-   "kelimeler": [
-    "altin",
-    "fiyat",
-    "gunu",
-    "iste",
-    "kapat",
-    "nasil"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "2f13d6fe3d56"
-  },
   "12fff71e237c": {
    "id": "12fff71e237c",
    "kaynak": "AA",
@@ -21857,7 +21776,8 @@
    "durum": "yeni",
    "oncelikli": true,
    "diger_kaynaklar": [
-    "Hürriyet"
+    "Hürriyet",
+    "TRT Haber"
    ]
   },
   "d6a89d2de545": {
@@ -25470,9 +25390,93 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "32986699596e"
+  },
+  "c55d7afb01a6": {
+   "id": "c55d7afb01a6",
+   "kaynak": "TRT Haber",
+   "baslik": "Cumhurbaşkanı Erdoğan, milli şair Mehmet Akif Ersoy'u andı",
+   "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, İstiklal Marşı'nın şairi Mehmet Akif Ersoy'un vefatının 90'ıncı yılı dolayısıyla mesaj yayımladı.",
+   "link": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-milli-sair-mehmet-akif-ersoyu-andi-968048.html",
+   "zaman": "2026-12-27T18:07:00+03:00",
+   "kelimeler": [
+    "akif",
+    "andi",
+    "cumhu",
+    "erdog",
+    "ersoy",
+    "mehme",
+    "milli",
+    "sair"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "6ddddb8bdd96"
+  },
+  "193ab7eb3a17": {
+   "id": "193ab7eb3a17",
+   "kaynak": "AA",
+   "baslik": "Yemen'de ağustos ayından bu yana yaşanan çatışmalarda 2 bin 874 kişi hayatını kaybetti",
+   "ozet": "Dünya Sağlık Örgütü (DSÖ), Yemen'de hükümet güçleri ile İran destekli Husiler arasında yaşanan çatışmalarda ağustos ayından 20 Aralık'a kadar geçen sürede 2 bin 874 kişinin hayatını kaybettiğini bildirdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/yemende-agustos-ayindan-bu-yana-yasanan-catismalarda-2-bin-874-kisi-hayatini-kaybetti/4172570",
+   "zaman": "2026-12-27T18:18:49+03:00",
+   "kelimeler": [
+    "874",
+    "agust",
+    "ayind",
+    "bin",
+    "catis",
+    "hayat",
+    "kaybe",
+    "kisi",
+    "yana",
+    "yasan",
+    "yemen"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "684c03f5419e": {
+   "id": "684c03f5419e",
+   "kaynak": "Hürriyet",
+   "baslik": "Durakta tartıştığı komşusunun çocuğunu öldürdü",
+   "ozet": "AKSARAY'da Suhanmir Başbuğ (17), durakta beklediği sırada yanına gelen ve tartıştığı komşusu Mesut Kılıç’ın (50) tabancayla açtığı ateş sonucu hayatını kaybetti. Olaydan sonra Başbuğ'un aile fertleri de cinayet şüphelisi Kılıç’ı darbetti.",
+   "link": "https://www.hurriyet.com.tr/gundem/durakta-tartistigi-komsusunun-cocugunu-oldurdu-43428928",
+   "zaman": "2026-12-27T18:21:07+03:00",
+   "kelimeler": [
+    "cocug",
+    "durak",
+    "komsu",
+    "oldur",
+    "tarti"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "c4940f58f7b2": {
+   "id": "c4940f58f7b2",
+   "kaynak": "AA",
+   "baslik": "Cumhurbaşkanı Erdoğan, Mehmet Akif Ersoy'u vefatının 90. yılında andı",
+   "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, İstiklal Marşı'nın şairi Mehmet Akif Ersoy'u vefatının 90. yılında yad etti.",
+   "link": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-mehmet-akif-ersoyu-vefatinin-90-yilinda-andi/4172571",
+   "zaman": "2026-12-27T18:26:04+03:00",
+   "kelimeler": [
+    "90",
+    "akif",
+    "andi",
+    "cumhu",
+    "erdog",
+    "ersoy",
+    "mehme",
+    "vefat",
+    "yilin"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "6ddddb8bdd96"
   }
  },
  "kayit": [
+  "27.12 18:31:37  2 yeni haber",
   "27.12 17:46:02  3 yeni haber",
   "27.12 17:31:22  4 yeni haber",
   "27.12 17:18:24  Paylaşıldı (otomatik, 4 slaytlık karusel + Reels + Facebook_reels): AA · 2026 Dünya Hızlı ve Yıldırım Satranç Şampiyonası'nda ikinci gün başlad",
@@ -25671,8 +25675,7 @@
   "25.12 15:46:31  3 yeni haber",
   "25.12 15:31:25  10 yeni haber",
   "25.12 15:16:05  5 yeni haber",
-  "25.12 15:02:00  4 yeni haber",
-  "25.12 14:46:05  7 yeni haber"
+  "25.12 15:02:00  4 yeni haber"
  ],
  "otomatik": false
 }
