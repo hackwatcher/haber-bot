@@ -24935,7 +24935,8 @@
    "kanca": "DATÇA AÇIKLARI SALLANDI",
    "diger_kaynaklar": [
     "TRT Haber",
-    "Sözcü"
+    "Sözcü",
+    "Hürriyet"
    ]
   },
   "b55980a0cdc5": {
@@ -25036,9 +25037,51 @@
    "durum": "tekrar",
    "oncelikli": true,
    "tekrar_of": "774203c9044c"
+  },
+  "0b36537b3574": {
+   "id": "0b36537b3574",
+   "kaynak": "AA",
+   "baslik": "Ankara'da düzenlenen çocukların dijital güvenliği toplantısı BM raporunda \"küresel dönüm noktası\" olarak gösterildi",
+   "ozet": "Aile ve Sosyal Hizmetler Bakanlığı, Ankara'da düzenlenen çocukların dijital ortamda korunmasına ilişkin uluslararası toplantının, BM'nin \"2026 Temel Başarılar Raporu\"nda yılın üç küresel dönüm noktasından biri olarak gösterildiğini bildirdi.",
+   "link": "https://www.aa.com.tr/tr/gundem/ankarada-duzenlenen-cocuklarin-dijital-guvenligi-toplantisi-bm-raporunda-kuresel-donum-noktasi-olarak-gosterildi/4172813",
+   "zaman": "2026-12-28T02:01:48+03:00",
+   "kelimeler": [
+    "ankar",
+    "bm",
+    "cocuk",
+    "dijit",
+    "donum",
+    "duzen",
+    "goste",
+    "guven",
+    "kures",
+    "nokta",
+    "rapor",
+    "topla"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "3d5836a6bbe4": {
+   "id": "3d5836a6bbe4",
+   "kaynak": "Hürriyet",
+   "baslik": "Ege Denizinde deprem hareketliği",
+   "ozet": "Ege Denizi'nde Muğla’nın Datça ilçesi açıklarında 1 saat 25 dakikada büyüklükleri 4.8 ile 5.0 arasında değişen 3 ayrı deprem meydana geldi. Depremler Ege bölgesindeki sahil kesiminde herhangi bir olumsuzluğa yol açmadı.",
+   "link": "https://www.hurriyet.com.tr/gundem/ege-denizinde-deprem-hareketligi-43429114",
+   "zaman": "2026-12-28T02:19:53+03:00",
+   "kelimeler": [
+    "deniz",
+    "depre",
+    "ege",
+    "harek"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "774203c9044c"
   }
  },
  "kayit": [
+  "28.12 02:31:19  1 yeni haber",
   "28.12 02:16:08  2 yeni haber",
   "28.12 02:01:31  1 yeni haber",
   "28.12 01:47:59  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): AA · Ege Denizi'nde 5 büyüklüğünde deprem",
@@ -25237,8 +25280,7 @@
   "25.12 23:31:16  2 yeni haber",
   "25.12 23:16:33  1 yeni haber",
   "25.12 23:09:50  1 yeni haber",
-  "25.12 23:01:28  1 yeni haber",
-  "25.12 22:46:09  2 yeni haber"
+  "25.12 23:01:28  1 yeni haber"
  ],
  "otomatik": false
 }
