@@ -1,75 +1,5 @@
 {
  "haberler": {
-  "99b3b52d68b8": {
-   "id": "99b3b52d68b8",
-   "kaynak": "TRT Haber",
-   "baslik": "Hafta sonu yağışlı geçecek: İşte bölge bölge hava durumu",
-   "ozet": "Hafta sonu yurt genelinde yağışlı hava etkisini gösterecek. Batı ve güney bölgelerde yağmur beklenirken, Doğu Anadolu'nun doğusunda kar yağışı tahmin ediliyor.",
-   "link": "https://www.trthaber.com/haber/turkiye/hafta-sonu-yagisli-gececek-iste-bolge-bolge-hava-durumu-967707.html",
-   "zaman": "2026-12-24T07:08:00+03:00",
-   "kelimeler": [
-    "bolge",
-    "durum",
-    "gecec",
-    "hafta",
-    "hava",
-    "iste",
-    "sonu",
-    "yagis"
-   ],
-   "durum": "engelli",
-   "oncelikli": false
-  },
-  "5629c1362ade": {
-   "id": "5629c1362ade",
-   "kaynak": "Hürriyet",
-   "baslik": "Avrupa’da tedarik rotasını sarstı! Türkiye’nin teklifi dengeleri nasıl değiştirdi? 'Bu konuda rakibimiz yok'",
-   "ozet": "Son üç yıldır farklı üreticilerin tekliflerini masaya yatıran ve Polonya’yı en yakın seçenek olarak gören Slovakya, yaklaşık 70 milyon avroluk hava savunma alımında ibreyi son anda Türkiye’ye çevirdi.",
-   "link": "https://www.hurriyet.com.tr/gundem/avrupada-tedarik-rotasini-sarsti-turkiyenin-teklifi-dengeleri-nasil-degistirdi-bu-konuda-rakibimiz-yok-43424394",
-   "zaman": "2026-12-24T07:05:00+03:00",
-   "kelimeler": [
-    "avrup",
-    "degis",
-    "denge",
-    "konud",
-    "nasil",
-    "nin",
-    "rakib",
-    "rotas",
-    "sarst",
-    "tedar",
-    "tekli",
-    "turki"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "68b7be103932": {
-   "id": "68b7be103932",
-   "kaynak": "Hürriyet",
-   "baslik": "Mutfaklardaki yeni tehlike: Hem sağlığımızdan hem cebimizden oluyoruz! Yeni gıda ifşa listesi sonrası uzmanlardan kritik açıklamalar",
-   "ozet": "Tarım ve Orman Bakanlığı’nın son denetimlerinde 36 ürünün daha ifşa edilmesinin ardından uzmanlardan çok kritik açıklamalar geldi.",
-   "link": "https://www.hurriyet.com.tr/gundem/mutfaklardaki-yeni-tehlike-hem-sagligimizdan-hem-cebimizden-oluyoruz-yeni-gida-ifsa-listesi-sonrasi-uzmanlardan-kritik-aciklamalar-43423027",
-   "zaman": "2026-12-24T07:07:12+03:00",
-   "kelimeler": [
-    "acikl",
-    "cebim",
-    "gida",
-    "hem",
-    "ifsa",
-    "kriti",
-    "liste",
-    "mutfa",
-    "oluyo",
-    "sagli",
-    "sonra",
-    "tehli",
-    "uzman",
-    "yeni"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "1abb2853a294": {
    "id": "1abb2853a294",
    "kaynak": "AA",
@@ -22124,7 +22054,8 @@
    "durum": "yeni",
    "oncelikli": false,
    "diger_kaynaklar": [
-    "TRT Haber"
+    "TRT Haber",
+    "Hürriyet"
    ]
   },
   "7607509c139e": {
@@ -25845,7 +25776,10 @@
     "ozgur"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "Hürriyet"
+   ]
   },
   "bf9295ff0b14": {
    "id": "bf9295ff0b14",
@@ -28827,9 +28761,222 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "6cbd695f5832": {
+   "id": "6cbd695f5832",
+   "kaynak": "Hürriyet",
+   "baslik": "21 milyonluk arsa vurgunu",
+   "ozet": "Eskişehir’de ‘imara açık’ vaadiyle 21 milyon lira karşılığı satılan arsaların hacizli tarla olduğu ortaya çıktı. Mağdur 3 kişi, tapularını alamadıkları gerekçesiyle aralarında emlakçı ve avukatın da bulunduğu 5 kişi hakkında savcılığa suç duyurusunda bulundu.",
+   "link": "https://www.hurriyet.com.tr/gundem/21-milyonluk-arsa-vurgunu-43428278",
+   "zaman": "2026-12-27T07:00:00+03:00",
+   "kelimeler": [
+    "21",
+    "arsa",
+    "milyo",
+    "vurgu"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "511ad1db2e6a": {
+   "id": "511ad1db2e6a",
+   "kaynak": "Hürriyet",
+   "baslik": "Hazırlık sınıfında ALES rekoru",
+   "ozet": "Boğaziçi Üniversitesi lisans eğitimine bu yıl başlayan Miraç Kağan Kama, çoğunlukla mezunların girdiği yüksek lisans eğitimine giriş sınavı olan ALES’te, sayısal ve eşit ağırlık alanlarında Türkiye birincisi olarak 100 tam puan aldı.",
+   "link": "https://www.hurriyet.com.tr/gundem/hazirlik-sinifinda-ales-rekoru-43428283",
+   "zaman": "2026-12-27T07:00:00+03:00",
+   "kelimeler": [
+    "ales",
+    "hazir",
+    "rekor",
+    "sinif"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "216f170dab2b": {
+   "id": "216f170dab2b",
+   "kaynak": "Hürriyet",
+   "baslik": "Akran zorbalığında çarpıcı veri",
+   "ozet": "LİSELERDE yaşanan ve televizyonlara yansıyan akran zorbalığı görüntülerini, veriler doğruladı.",
+   "link": "https://www.hurriyet.com.tr/gundem/akran-zorbaliginda-carpici-veri-43428284",
+   "zaman": "2026-12-27T07:00:00+03:00",
+   "kelimeler": [
+    "akran",
+    "carpi",
+    "veri",
+    "zorba"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "d6abc26230f1": {
+   "id": "d6abc26230f1",
+   "kaynak": "Hürriyet",
+   "baslik": "Geleneksel Türk okçuluğuna ilgi artıyor",
+   "ozet": "TÜRKİYE Geleneksel Türk Okçuluk Federasyonu’nun (TGTOF) 2026 yılı değerlendirme ve istişare kampı, hakem gelişim ve vize semineri Antalya’nın Kemer ilçesindeki bir otelde yapıldı.",
+   "link": "https://www.hurriyet.com.tr/gundem/geleneksel-turk-okculuguna-ilgi-artiyor-43428285",
+   "zaman": "2026-12-27T07:00:00+03:00",
+   "kelimeler": [
+    "artiy",
+    "gelen",
+    "ilgi",
+    "okcul",
+    "turk"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "730f781c5b34": {
+   "id": "730f781c5b34",
+   "kaynak": "Hürriyet",
+   "baslik": "Cumhurbaşkanı Erdoğan 7 projeyi açıkladı: İzmir’de hizmet seferberliği başlatıyoruz",
+   "ozet": "İzmir’de toplu açılış törenlerine katılan Cumhurbaşkanı Erdoğan, “Planımız, programımız hazır. İşinin ehli olan kadrolarımız zaten hazır. Bugün hep beraber ‘Bismillah’ diyoruz.",
+   "link": "https://www.hurriyet.com.tr/gundem/cumhurbaskani-erdogan-7-projeyi-acikladi-izmirde-hizmet-seferberligi-baslatiyoruz-43428293",
+   "zaman": "2026-12-27T07:00:00+03:00",
+   "kelimeler": [
+    "basla",
+    "cumhu",
+    "erdog",
+    "hizme",
+    "izmir",
+    "proje",
+    "sefer"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "c7bde23c8a5b"
+  },
+  "6cdadbbaa1a2": {
+   "id": "6cdadbbaa1a2",
+   "kaynak": "Hürriyet",
+   "baslik": "Yasadışı ödeme sistemine darbe... MİT VE Emniyetten ortak operasyon",
+   "ozet": "MİT, suç gelirlerinin toplanması, yönetilmesi ve transferinde kullanılan ‘AlfaSystems’ adlı yasadışı ödeme sistemi ile farklı adlar altında faaliyet gösteren 10’dan fazla ödeme altyapısını deşifre etti.",
+   "link": "https://www.hurriyet.com.tr/gundem/yasadisi-odeme-sistemine-darbe-mit-ve-emniyetten-ortak-operasyon-43428301",
+   "zaman": "2026-12-27T07:00:00+03:00",
+   "kelimeler": [
+    "darbe",
+    "emniy",
+    "mit",
+    "odeme",
+    "opera",
+    "ortak",
+    "siste",
+    "yasad"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "f569c861e347": {
+   "id": "f569c861e347",
+   "kaynak": "Hürriyet",
+   "baslik": "Kaçak ve sahte içkiye geçit yok",
+   "ozet": "İÇİŞLERİ Bakanlığı, ülke genelinde kaçak ve sahte alkollü içkiye yönelik operasyonlarda 13 yasadışı içki imalathanesinin tespit edildiğini ve 122 şüpheli hakkında adli işlem yapıldığını bildirdi.",
+   "link": "https://www.hurriyet.com.tr/gundem/kacak-ve-sahte-ickiye-gecit-yok-43428303",
+   "zaman": "2026-12-27T07:00:00+03:00",
+   "kelimeler": [
+    "gecit",
+    "ickiy",
+    "kacak",
+    "sahte"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "c6ebcdb94f0a": {
+   "id": "c6ebcdb94f0a",
+   "kaynak": "Hürriyet",
+   "baslik": "Gökyüzünden hayata uzanan umut",
+   "ozet": "MİLLİ Savunma Bakanlığı (MSB), Hava Kuvvetleri Komutanlığı’na ait ambulans uçakla organ nakli bekleyen bir hasta için İstanbul’dan Ankara’ya karaciğer grefti ulaştırıldığını bildirdi.",
+   "link": "https://www.hurriyet.com.tr/gundem/gokyuzunden-hayata-uzanan-umut-43428304",
+   "zaman": "2026-12-27T07:00:00+03:00",
+   "kelimeler": [
+    "gokyu",
+    "hayat",
+    "umut",
+    "uzana"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "e055af2d2c72": {
+   "id": "e055af2d2c72",
+   "kaynak": "Hürriyet",
+   "baslik": "Özgür Özel: Millet kararını verdi",
+   "ozet": "Kırşehir’de vatandaşlara seslenen Özel, “Ben milletin onlardan ümidi kestiğine, ben bu aziz milletin kimi göndereceğine karar verdiğine, kimi getireceğine karar verdiğine yürekten inanıyorum. İktidara gelmemiz bir sandık mesafesidir” dedi.",
+   "link": "https://www.hurriyet.com.tr/gundem/ozgur-ozel-millet-kararini-verdi-43428305",
+   "zaman": "2026-12-27T07:00:00+03:00",
+   "kelimeler": [
+    "karar",
+    "mille",
+    "ozel",
+    "ozgur",
+    "verdi"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "07166c24b305"
+  },
+  "886466d70295": {
+   "id": "886466d70295",
+   "kaynak": "Hürriyet",
+   "baslik": "Bin yıllık ‘kanıt’ olacak... Gazze’deki soykırım zaman kapsülünde",
+   "ozet": "Gazze’deki soykırımın Anadolu Ajansı muhabirleri tarafından yapılan haberleri ve çekilen fotoğraflarından oluşan “Kanıt-The Evidence” kitabı, zaman kapsüllerine konuldu. Dünya genelinde 15 gizli noktaya gömülecek kapsüller bin yıl sonra da Gazze’de yaşananlara kanıt olacak...",
+   "link": "https://www.hurriyet.com.tr/gundem/bin-yillik-kanit-olacak-gazzedeki-soykirim-zaman-kapsulunde-43428308",
+   "zaman": "2026-12-27T07:00:00+03:00",
+   "kelimeler": [
+    "bin",
+    "deki",
+    "gazze",
+    "kanit",
+    "kapsu",
+    "olaca",
+    "soyki",
+    "yilli",
+    "zaman"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "9a6f09815d71": {
+   "id": "9a6f09815d71",
+   "kaynak": "Hürriyet",
+   "baslik": "Terör örgütlerine ‘finans’ darbesi",
+   "ozet": "TERÖR örgütlerine finansman sağladıkları gerekçesiyle 9 gerçek ve 11 tüzel kişinin malvarlıkları donduruldu. Tedbir uygulanan kurumlar arasında FETÖ ile bağlantılı olduğu değerlendirilen eğitim kurumları ve dernekler de var.",
+   "link": "https://www.hurriyet.com.tr/gundem/teror-orgutlerine-finans-darbesi-43428310",
+   "zaman": "2026-12-27T07:00:00+03:00",
+   "kelimeler": [
+    "darbe",
+    "finan",
+    "orgut",
+    "teror"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "f2afecb8b9f5": {
+   "id": "f2afecb8b9f5",
+   "kaynak": "Hürriyet",
+   "baslik": "Likya’dan Karya’ya tarih ve sanat dolu bir rota",
+   "ozet": "Kültür ve Turizm Bakanlığı, ‘Likya’dan Karya’ya Denizin Ardındaki Muğla’ konseptiyle seyahat rotası oluşturdu. Yeni rota Likya ve Karya’nın mirasına uzanıyor. Rotada ‘Ormancı Türküsü’nün geçtiği Belen Kahvesi ile Osman Hamdi Bey’in kaldığı konak da bulunuyor.",
+   "link": "https://www.hurriyet.com.tr/gundem/likyadan-karyaya-tarih-ve-sanat-dolu-bir-rota-43428325",
+   "zaman": "2026-12-27T07:00:00+03:00",
+   "kelimeler": [
+    "dan",
+    "dolu",
+    "karya",
+    "likya",
+    "rota",
+    "sanat",
+    "tarih",
+    "ya"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "27.12 07:16:08  10 yeni haber",
   "27.12 07:03:55  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Story + Facebook_reels): XHABER · Oyuncu Şevket Çoruh'tan asgari ücret tepkisi:",
   "27.12 07:01:34  1 yeni haber",
   "27.12 06:46:10  2 yeni haber",
@@ -29028,8 +29175,7 @@
   "25.12 00:46:18  1 yeni haber",
   "25.12 00:33:23  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): Hürriyet · İçişleri Bakanı Çiftçi duyurdu! 152 mülki idare amirini kapsayan karar",
   "25.12 00:31:15  5 yeni haber",
-  "25.12 00:04:28  Paylaşıldı (otomatik, 4 slaytlık karusel + Reels + Story + Facebook_reels): XHABER · Van'da meydana gelen depremin ardından depremzedeler yardım gelmemesin",
-  "25.12 00:01:37  4 yeni haber"
+  "25.12 00:04:28  Paylaşıldı (otomatik, 4 slaytlık karusel + Reels + Story + Facebook_reels): XHABER · Van'da meydana gelen depremin ardından depremzedeler yardım gelmemesin"
  ],
  "otomatik": false
 }
