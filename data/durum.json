@@ -1,85 +1,5 @@
 {
  "haberler": {
-  "83b1332ee41d": {
-   "id": "83b1332ee41d",
-   "kaynak": "TRT Haber",
-   "baslik": "İstanbul Boğazı'nda gemi trafiği açıldı",
-   "ozet": "Karadeniz açıklarında saldırıya uğrayan \"BARRA\" isimli yük gemisinin geçişi nedeniyle İstanbul Boğazı'nda askıya alınan gemi trafiği kuzeygüney yönlü açıldı.",
-   "link": "https://www.trthaber.com/haber/turkiye/istanbul-bogazinda-gemi-trafigi-acildi-967917.html",
-   "zaman": "2026-12-25T20:49:00+03:00",
-   "kelimeler": [
-    "acild",
-    "bogaz",
-    "gemi",
-    "istan",
-    "nda",
-    "trafi"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "7a514362b486"
-  },
-  "e55561ea531f": {
-   "id": "e55561ea531f",
-   "kaynak": "AA",
-   "baslik": "Bahçeşehir Koleji, Trabzonspor'u 101-79 mağlup etti",
-   "ozet": "Bahçeşehir Koleji, Türkiye Sigorta Basketbol Süper Ligi'nin 13. haftasında konuk ettiği Trabzonspor'u 101-79 mağlup etti.",
-   "link": "https://www.aa.com.tr/tr/spor/bahcesehir-koleji-trabzonsporu-101-79-maglup-etti/4171291",
-   "zaman": "2026-12-25T20:54:11+03:00",
-   "kelimeler": [
-    "101",
-    "79",
-    "bahce",
-    "etti",
-    "kolej",
-    "maglu",
-    "trabz"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "396500bdaf67": {
-   "id": "396500bdaf67",
-   "kaynak": "AA",
-   "baslik": "Hollanda'da Türk dünyasını buluşturan İpek Yolu Festivali başladı",
-   "ozet": "Hollanda'nın Zaandam kentinde, farklı coğrafyaları, kültürleri, toplumları ve insanları ortak tarih ve medeniyet mirası etrafında buluşturmayı hedefleyen İpek Yolu Festivali başladı.",
-   "link": "https://www.aa.com.tr/tr/kultur/hollandada-turk-dunyasini-bulusturan-ipek-yolu-festivali-basladi/4171286",
-   "zaman": "2026-12-25T20:50:00+03:00",
-   "kelimeler": [
-    "basla",
-    "bulus",
-    "dunya",
-    "festi",
-    "holla",
-    "ipek",
-    "turk",
-    "yolu"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "71002b5ee329": {
-   "id": "71002b5ee329",
-   "kaynak": "Hürriyet",
-   "baslik": "Mersin-Çamlıyayla’da soba faciası: 4 kişi hayatını kaybetti",
-   "ozet": "Mersin'in Çamlıyayla ilçesinde sobadan sızan gazdan zehirlendikleri değerlendirilen aynı aileden 4 kişi hayatını kaybetti.",
-   "link": "https://www.hurriyet.com.tr/gundem/mersin-camliyaylada-soba-faciasi-4-kisi-hayatini-kaybetti-43427287",
-   "zaman": "2026-12-25T20:58:00+03:00",
-   "kelimeler": [
-    "camli",
-    "facia",
-    "hayat",
-    "kaybe",
-    "kisi",
-    "mersi",
-    "soba"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "NTV"
-   ]
-  },
   "7060e5e240d4": {
    "id": "7060e5e240d4",
    "kaynak": "TRT Haber",
@@ -16208,7 +16128,8 @@
     "vurul"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "ea2680cd6753": {
    "id": "ea2680cd6753",
@@ -16319,7 +16240,10 @@
     "ulusa"
    ],
    "durum": "yeni",
-   "oncelikli": true
+   "oncelikli": true,
+   "diger_kaynaklar": [
+    "AA"
+   ]
   },
   "774203c9044c": {
    "id": "774203c9044c",
@@ -25082,7 +25006,10 @@
     "zirve"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "AA"
+   ]
   },
   "239235d76088": {
    "id": "239235d76088",
@@ -25311,9 +25238,100 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "6caaa12d044b": {
+   "id": "6caaa12d044b",
+   "kaynak": "AA",
+   "baslik": "Bakanlar Çiftçi ve Ersoy, Körfez ve Avrupa ülkelerine yönelik vize uygulamalarını değerlendirdi",
+   "ozet": "İçişleri Bakanı Mustafa Çiftçi ile Kültür ve Turizm Bakanı Mehmet Nuri Ersoy'un katılımıyla \"Körfez ve Avrupa Ülkeleri Vizeleri\" konulu toplantı yapıldı.",
+   "link": "https://www.aa.com.tr/tr/gundem/bakanlar-ciftci-ve-ersoy-korfez-ve-avrupa-ulkelerine-yonelik-vize-uygulamalarini-degerlendirdi/4173929",
+   "zaman": "2026-12-28T20:44:38+03:00",
+   "kelimeler": [
+    "avrup",
+    "bakan",
+    "ciftc",
+    "deger",
+    "ersoy",
+    "korfe",
+    "ulkel",
+    "uygul",
+    "vize",
+    "yonel"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "cbe364847edb"
+  },
+  "4d5f75dc7227": {
+   "id": "4d5f75dc7227",
+   "kaynak": "AA",
+   "baslik": "İngiltere Deniz Ticaret Operasyonları: Umman açıklarında bir tanker vuruldu",
+   "ozet": "İngiltere Deniz Ticaret Operasyonları (UKMTO), Umman açıklarında Hürmüz Boğazı'ndan çıkış yönünde geçişini tamamlayan bir tankerin kaynağı belirsiz mühimmatla vurulduğunu, olayda 1 mürettebatın yaralandığını bildirdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/ingiltere-deniz-ticaret-operasyonlari-umman-aciklarinda-bir-tanker-vuruldu/4173930",
+   "zaman": "2026-12-28T20:45:27+03:00",
+   "kelimeler": [
+    "acikl",
+    "deniz",
+    "ingil",
+    "opera",
+    "tanke",
+    "ticar",
+    "umman",
+    "vurul"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "1475eab67576"
+  },
+  "1cf9c60633f2": {
+   "id": "1cf9c60633f2",
+   "kaynak": "NTV",
+   "baslik": "On Numara sonuçları sorgulama 2026: Büyük ikramiye çıktı mı? 28 Aralık 2026 MPİ On Numara bilet sorgulama ekranı ve kazanan numaralar",
+   "ozet": "Şans oyunları tutkunlarının heyecanla beklediği On Numara çekiliş sonuçları belli oldu. Kazandıran şanslı numaralar ve ikramiye dağılımı açıklanırken, Milli Piyango İdaresi (MPİ) bilet sorgulama ekranı üzerinden hızlıca sonuçları öğrenebilirsiniz.",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-on-numara-sonuclari-sorgulama-2026-buyuk-ikramiye-cikti-mi-mpi-on-numara-bilet-sorgulama-ekrani-1757679",
+   "zaman": "2026-12-28T20:50:08+03:00",
+   "kelimeler": [
+    "2026",
+    "28",
+    "arali",
+    "bilet",
+    "buyuk",
+    "cikti",
+    "ekran",
+    "ikram",
+    "kazan",
+    "mpi",
+    "numar",
+    "on",
+    "sonuc",
+    "sorgu"
+   ],
+   "durum": "engelli",
+   "oncelikli": true
+  },
+  "6407c942de0f": {
+   "id": "6407c942de0f",
+   "kaynak": "AA",
+   "baslik": "Ulusal İş Sağlığı ve Güvenliği Politika Belgesi yayımlandı",
+   "ozet": "2027-2031 Ulusal İş Sağlığı ve Güvenliği Politika Belgesi, Çalışma ve Sosyal Güvenlik Bakanlığının internet sitesinde yayımlandı.",
+   "link": "https://www.aa.com.tr/tr/gundem/ulusal-is-sagligi-ve-guvenligi-politika-belgesi-yayimlandi/4173933",
+   "zaman": "2026-12-28T20:55:53+03:00",
+   "kelimeler": [
+    "belge",
+    "guven",
+    "is",
+    "polit",
+    "sagli",
+    "ulusa",
+    "yayim"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "d299cd5ef677"
   }
  },
  "kayit": [
+  "28.12 21:01:39  1 yeni haber",
   "28.12 20:46:09  3 yeni haber",
   "28.12 20:31:38  4 yeni haber",
   "28.12 20:16:10  1 yeni haber",
@@ -25512,8 +25530,7 @@
   "26.12 18:16:08  3 yeni haber",
   "26.12 18:02:12  4 yeni haber",
   "26.12 17:46:10  2 yeni haber",
-  "26.12 17:31:20  5 yeni haber",
-  "26.12 17:16:06  3 yeni haber"
+  "26.12 17:31:20  5 yeni haber"
  ],
  "otomatik": false
 }
