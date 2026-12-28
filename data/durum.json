@@ -1,27 +1,5 @@
 {
  "haberler": {
-  "6d852b16a866": {
-   "id": "6d852b16a866",
-   "kaynak": "TRT Haber",
-   "baslik": "Asgari Ücret Tespit Komisyonu kararı Resmi Gazete'de",
-   "ozet": "Asgari Ücret Tespit Komisyonu kararı Resmi Gazete'de yayımladı. Karar, 1 Ocak itibariyle yürürlüğe girecek.",
-   "link": "https://www.trthaber.com/haber/gundem/asgari-ucret-tespit-komisyonu-karari-resmi-gazetede-967818.html",
-   "zaman": "2026-12-25T03:00:00+03:00",
-   "kelimeler": [
-    "asgar",
-    "gazet",
-    "karar",
-    "komis",
-    "resmi",
-    "tespi",
-    "ucret"
-   ],
-   "durum": "yeni",
-   "oncelikli": true,
-   "diger_kaynaklar": [
-    "AA"
-   ]
-  },
   "9dff6fb7f358": {
    "id": "9dff6fb7f358",
    "kaynak": "BBC Türkçe",
@@ -17614,7 +17592,8 @@
     "yonel"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "7995488e75f2": {
    "id": "7995488e75f2",
@@ -25144,10 +25123,81 @@
     "ta"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
+  },
+  "c3577fa04654": {
+   "id": "c3577fa04654",
+   "kaynak": "AA",
+   "baslik": "Sırbistan'da Devlet Seçim Komisyonu sonuçlarına göre cumhurbaşkanı seçimini Saicic kazandı",
+   "ozet": "Sırbistan'da düzenlenen erken cumhurbaşkanı seçiminin kesin olmayan ilk resmi sonuçlarına göre öğrenci hareketinin desteklediği kimya profesörü Radomir Saicic, oyların yüzde 83,75'ini alarak seçimi kazandı.",
+   "link": "https://www.aa.com.tr/tr/dunya/sirbistanda-devlet-secim-komisyonu-sonuclarina-gore-cumhurbaskani-secimini-saicic-kazandi/4172771",
+   "zaman": "2026-12-27T23:46:26+03:00",
+   "kelimeler": [
+    "cumhu",
+    "devle",
+    "gore",
+    "kazan",
+    "komis",
+    "saici",
+    "secim",
+    "sirbi",
+    "sonuc"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
+  },
+  "b539ca99cae0": {
+   "id": "b539ca99cae0",
+   "kaynak": "AA",
+   "baslik": "Lübnan'ın başkenti Beyrut'ta Dahiye bölgesinde patlama sesleri duyuldu",
+   "ozet": "Lübnan'ın başkenti Beyrut'ta, Hizbullah'ın kalesi olarak bilinen Dahiye bölgesinde patlama sesleri duyulurken, bölgeden dumanların yükseldiği görüldü.",
+   "link": "https://www.aa.com.tr/tr/dunya/lubnanin-baskenti-beyrutta-dahiye-bolgesinde-patlama-sesleri-duyuldu-/4172817",
+   "zaman": "2026-12-28T02:36:32+03:00",
+   "kelimeler": [
+    "baske",
+    "beyru",
+    "bolge",
+    "dahiy",
+    "duyul",
+    "in",
+    "lubna",
+    "patla",
+    "sesle",
+    "ta"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "d2c3ab199f6e"
+  },
+  "f9f17052af6a": {
+   "id": "f9f17052af6a",
+   "kaynak": "AA",
+   "baslik": "Husiler: Suudi Arabistan'ın Yemen'e yönelik saldırılarında 1 çocuk hayatını kaybetti, 4 kişi yaralandı",
+   "ozet": "Yemen'deki Husiler, Suudi Arabistan'ın ülkenin çeşitli bölgelerine düzenlediği hava saldırılarında 1 çocuğun hayatını kaybettiğini, 4 kişinin yaralandığını ileri sürdü.",
+   "link": "https://www.aa.com.tr/tr/dunya/husiler-suudi-arabistanin-yemene-yonelik-saldirilarinda-1-cocuk-hayatini-kaybetti-4-kisi-yaralandi/4172821",
+   "zaman": "2026-12-28T02:39:49+03:00",
+   "kelimeler": [
+    "arabi",
+    "cocuk",
+    "hayat",
+    "husil",
+    "in",
+    "kaybe",
+    "kisi",
+    "saldi",
+    "suudi",
+    "yaral",
+    "yemen",
+    "yonel"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "759e7b662680"
   }
  },
  "kayit": [
+  "28.12 03:02:18  1 yeni haber",
   "28.12 02:46:12  4 yeni haber",
   "28.12 02:31:19  1 yeni haber",
   "28.12 02:16:08  2 yeni haber",
@@ -25346,8 +25396,7 @@
   "26.12 00:16:08  1 yeni haber",
   "26.12 00:04:34  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): TRT Haber · 14 ilde Alihan Kuriş suç örgütüne operasyon: 14 şüpheli tutuklandı",
   "25.12 23:31:16  2 yeni haber",
-  "25.12 23:16:33  1 yeni haber",
-  "25.12 23:09:50  1 yeni haber"
+  "25.12 23:16:33  1 yeni haber"
  ],
  "otomatik": false
 }
