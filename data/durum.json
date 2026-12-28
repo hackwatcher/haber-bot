@@ -24145,7 +24145,10 @@
     "ye"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "9ec50c5279f1": {
    "id": "9ec50c5279f1",
@@ -25172,6 +25175,31 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "acdcd2ef599a": {
+   "id": "acdcd2ef599a",
+   "kaynak": "TRT Haber",
+   "baslik": "İran Ordusu: Hürmüz Boğazı'nda ABD'ye ait MQM170 tipi İHA düşürüldü",
+   "ozet": "İran ordusu, ABD'ye ait MQM170 tipi insansız hava aracının İHA Hürmüz Boğazı'ndaki Keşm Adası'nın güneyinde yerli elektronik harp sistemleriyle düşürüldüğünü duyurdu.",
+   "link": "https://www.trthaber.com/haber/dunya/iran-ordusu-hurmuz-bogazinda-abdye-ait-mqm-170-tipi-iha-dusuruldu-968068.html",
+   "zaman": "2026-12-28T05:14:00+03:00",
+   "kelimeler": [
+    "abd",
+    "ait",
+    "bogaz",
+    "dusur",
+    "hurmu",
+    "iha",
+    "iran",
+    "mqm17",
+    "nda",
+    "ordus",
+    "tipi",
+    "ye"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "4e0a872c0c44"
   }
  },
  "kayit": [
