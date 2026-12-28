@@ -24786,7 +24786,10 @@
    "fb_id": null,
    "fb_reels_id": "1199148152816080",
    "slayt": 5,
-   "kanca": "TEK BELGE DÖNEMİ"
+   "kanca": "TEK BELGE DÖNEMİ",
+   "diger_kaynaklar": [
+    "NTV"
+   ]
   },
   "b7de80b205e7": {
    "id": "b7de80b205e7",
@@ -24837,9 +24840,48 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "1475eab67576"
+  },
+  "735127032aa9": {
+   "id": "735127032aa9",
+   "kaynak": "NTV",
+   "baslik": "Uluslararası Sağlık Turizmi ve Turistin Sağlığı yönetmeliğinden değişiklik",
+   "ozet": "Uluslararası Sağlık Turizmi ve Turistin Sağlığı Hakkında Yönetmelik’te Değişiklik Yapılmasına Dair Yönetmelik, Resmi Gazete’de yayımlanarak yürürlüğe girdi.",
+   "link": "https://www.ntv.com.tr/turkiye/uluslararasi-saglik-turizmi-ve-turistin-sagligi-yonetmeliginden-degisiklik-1757692",
+   "zaman": "2026-12-29T02:01:26+03:00",
+   "kelimeler": [
+    "degis",
+    "sagli",
+    "turis",
+    "turiz",
+    "ulusl",
+    "yonet"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "a783301be076"
+  },
+  "442aa0629f52": {
+   "id": "442aa0629f52",
+   "kaynak": "NTV",
+   "baslik": "Sağlık hizmetlerinde yeni denetim modeli Resmi Gazete’de",
+   "ozet": "Sağlık Bakanlığı tarafından hazırlanan \"Sağlık Hizmetlerinin Denetimine İlişkin Usul ve Esaslar Hakkında Yönetmelik\", Resmi Gazete’de yayımlanarak yürürlüğe girdi.",
+   "link": "https://www.ntv.com.tr/turkiye/saglik-hizmetlerinde-yeni-denetim-modeli-resmi-gazetede-1757693",
+   "zaman": "2026-12-29T02:07:11+03:00",
+   "kelimeler": [
+    "denet",
+    "gazet",
+    "hizme",
+    "model",
+    "resmi",
+    "sagli",
+    "yeni"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
   }
  },
  "kayit": [
+  "29.12 02:16:04  1 yeni haber",
   "29.12 01:16:05  1 yeni haber",
   "29.12 01:03:47  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): Hürriyet · Sağlık turizminde yönetmelik değişikliği Resmî Gazete’de yayımlandı",
   "29.12 01:01:29  3 yeni haber",
@@ -25038,8 +25080,7 @@
   "26.12 22:16:45  1 yeni haber",
   "26.12 21:46:11  3 yeni haber",
   "26.12 21:31:20  3 yeni haber",
-  "26.12 21:16:09  1 yeni haber",
-  "26.12 21:01:30  1 yeni haber"
+  "26.12 21:16:09  1 yeni haber"
  ],
  "otomatik": false
 }
