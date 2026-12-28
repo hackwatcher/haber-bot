@@ -1,66 +1,5 @@
 {
  "haberler": {
-  "2b4a1ba04fca": {
-   "id": "2b4a1ba04fca",
-   "kaynak": "AA",
-   "baslik": "Suriye'de devrik rejimin Savunma Bakan Yardımcısı Talal Tlas ve oğlu yakalandı",
-   "ozet": "Suriye'de İç Güvenlik Güçleri, devrik rejim döneminde Savunma Bakan Yardımcılığı görevini yürüten orgeneral Talal Tlas ile tuğgeneral rütbesindeki oğlu Mustafa Tlas'ı yakaladı.",
-   "link": "https://www.aa.com.tr/tr/dunya/suriyede-devrik-rejimin-savunma-bakan-yardimcisi-talal-tlas-ve-oglu-yakalandi/4171231",
-   "zaman": "2026-12-25T19:35:14+03:00",
-   "kelimeler": [
-    "bakan",
-    "devri",
-    "oglu",
-    "rejim",
-    "savun",
-    "suriy",
-    "talal",
-    "tlas",
-    "yakal",
-    "yardi"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "TRT Haber"
-   ]
-  },
-  "274a835510e5": {
-   "id": "274a835510e5",
-   "kaynak": "Sözcü",
-   "baslik": "İstanbul’da akşam trafiği kabusa döndü",
-   "ozet": "",
-   "link": "https://www.sozcu.com.tr/istanbul-da-aksam-trafigi-kabusa-dondu-p393721",
-   "zaman": "2026-12-25T19:36:18+03:00",
-   "kelimeler": [
-    "aksam",
-    "dondu",
-    "istan",
-    "kabus",
-    "trafi"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "1ba9d3188e38": {
-   "id": "1ba9d3188e38",
-   "kaynak": "TRT Haber",
-   "baslik": "Gana'da otobüs faciası: 10 kişi öldü, 50 kişi yaralandı",
-   "ozet": "Gana'nın Bono East vilayetinde meydana gelen trafik kazasında ilk belirlemelere göre 10 kişi hayatını kaybetti, 50 kişi yaralandı.",
-   "link": "https://www.trthaber.com/haber/dunya/ganada-otobus-faciasi-10-kisi-oldu-50-kisi-yaralandi-967910.html",
-   "zaman": "2026-12-25T19:42:00+03:00",
-   "kelimeler": [
-    "10",
-    "50",
-    "facia",
-    "gana",
-    "kisi",
-    "otobu",
-    "yaral"
-   ],
-   "durum": "yeni",
-   "oncelikli": true
-  },
   "c8ade0e630c6": {
    "id": "c8ade0e630c6",
    "kaynak": "Hürriyet",
@@ -14690,7 +14629,10 @@
     "urete"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "AA"
+   ]
   },
   "aa689cf8a8b2": {
    "id": "aa689cf8a8b2",
@@ -25205,11 +25147,20 @@
     "tutuk",
     "veril"
    ],
-   "durum": "yeni",
+   "durum": "paylasildi",
    "oncelikli": true,
    "diger_kaynaklar": [
     "AA"
-   ]
+   ],
+   "paylasildi": "2026-12-28T19:48:32.580299+03:00",
+   "ig_id": "18160247518557384",
+   "reels_id": "18137983225826576",
+   "story_id": null,
+   "yorum_id": null,
+   "fb_id": null,
+   "fb_reels_id": "1430833822244054",
+   "slayt": 5,
+   "kanca": "19 ŞÜPHELİ TUTUKLANDI"
   },
   "9c14126537ff": {
    "id": "9c14126537ff",
@@ -25235,9 +25186,179 @@
    "durum": "tekrar",
    "oncelikli": true,
    "tekrar_of": "a5a4805542dd"
+  },
+  "9ba5901044a0": {
+   "id": "9ba5901044a0",
+   "kaynak": "Hürriyet",
+   "baslik": "Sakarya kıyılarına vurdu! İHA'nın sırrı Ankara'da çözülecek",
+   "ozet": "Sakarya’nın Kocaali ilçesinde sahile insansız hava aracı (İHA) vurdu. Hava aracı, gerekli incelemelerin yapılması için Ankara’ya gönderildi.",
+   "link": "https://www.hurriyet.com.tr/dunya/sakarya-kiyilarina-vurdu-ihanin-sirri-ankarada-cozulecek-43429969",
+   "zaman": "2026-12-28T19:16:00+03:00",
+   "kelimeler": [
+    "ankar",
+    "cozul",
+    "iha",
+    "kiyil",
+    "nin",
+    "sakar",
+    "sirri",
+    "vurdu"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "c15d3467d7f2": {
+   "id": "c15d3467d7f2",
+   "kaynak": "Hürriyet",
+   "baslik": "Hulusi Akar: Düne kadar parasıyla alamadıklarımızı bugün ihraç ediyoruz",
+   "ozet": "TBMM Milli Savunma Komisyonu Başkanı AK Parti Kayseri Milletvekili Hulusi Akar, “Düne kadar parasıyla alamadıklarımızı bugün ihraç ediyoruz. İHA’ları, SİHA’ları, Kızıl Elma’ları, TİHA’ları, ANKA’ları, düne kadar alamadığımız zırhlı araçları, gemileri yapıyoruz.",
+   "link": "https://www.hurriyet.com.tr/gundem/hulusi-akar-dune-kadar-parasiyla-alamadiklarimizi-bugun-ihrac-ediyoruz-43429975",
+   "zaman": "2026-12-28T19:28:55+03:00",
+   "kelimeler": [
+    "akar",
+    "alama",
+    "bugun",
+    "dune",
+    "ediyo",
+    "hulus",
+    "ihrac",
+    "paras"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "3d5f8df8d2e7": {
+   "id": "3d5f8df8d2e7",
+   "kaynak": "AA",
+   "baslik": "Ukrayna: Rusya'da havacılık fabrikasına saldırı düzenledik",
+   "ozet": "Ukrayna Genelkurmay Başkanlığı, Rusya'daki Smolensk Havacılık Fabrikası'nın hedef alındığını bildirdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/ukrayna-rusyada-havacilik-fabrikasina-saldiri-duzenledik-/4173862",
+   "zaman": "2026-12-28T19:29:14+03:00",
+   "kelimeler": [
+    "duzen",
+    "fabri",
+    "havac",
+    "rusya",
+    "saldi",
+    "ukray"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "498bbb1995ce"
+  },
+  "6496309c7deb": {
+   "id": "6496309c7deb",
+   "kaynak": "Hürriyet",
+   "baslik": "Kırşehir'de otomobil ile tır çarpıştı, aynı aileden 4 kişi öldü",
+   "ozet": "Kırşehir'in Mucur ilçesinde otomobil ile tırın çarpışması sonucu aynı aileden 4 kişi hayatını kaybetti.",
+   "link": "https://www.hurriyet.com.tr/gundem/kirsehirde-otomobil-ile-tir-carpisti-ayni-aileden-4-kisi-oldu-43429979",
+   "zaman": "2026-12-28T19:33:00+03:00",
+   "kelimeler": [
+    "ailed",
+    "ayni",
+    "carpi",
+    "kirse",
+    "kisi",
+    "otomo",
+    "tir"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "eaf3163851e4": {
+   "id": "eaf3163851e4",
+   "kaynak": "AA",
+   "baslik": "İsrail'den işgal altındaki Batı Şeria'da Filistinlilere ait 79 dönüm araziye daha el koyma kararı",
+   "ozet": "İsrail'in, işgal altındaki Batı Şeria'nın Tubas kenti ve Kuzey Ürdün Vadisi'nde Filistinlilere ait yaklaşık 79 dönüm araziye daha el koymak için 3 askeri karar yayımladığı bildirildi.",
+   "link": "https://www.aa.com.tr/tr/dunya/israilden-isgal-altindaki-bati-seriada-filistinlilere-ait-79-donum-araziye-daha-el-koyma-karari/4173866",
+   "zaman": "2026-12-28T19:34:56+03:00",
+   "kelimeler": [
+    "79",
+    "ait",
+    "altin",
+    "arazi",
+    "bati",
+    "den",
+    "donum",
+    "el",
+    "filis",
+    "isgal",
+    "israi",
+    "karar",
+    "koyma",
+    "seria"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "5b1bff35128e": {
+   "id": "5b1bff35128e",
+   "kaynak": "AA",
+   "baslik": "Türkiye'den Küba'daki gelişmelere ilişkin diyalog ve hukuk vurgusu",
+   "ozet": "Dışişleri Bakanlığı, Küba'daki gelişmelerin yakından takip edildiğini, gelişmelerin uluslararası güvenliği olumsuz etkilememesi gerektiğini ve Türkiye'nin sorunların uluslararası hukuk temelinde ve diyalog yoluyla çözülmesini desteklediğini bildirdi.",
+   "link": "https://www.aa.com.tr/tr/gundem/turkiyeden-kubadaki-gelismelere-iliskin-diyalog-ve-hukuk-vurgusu/4173868",
+   "zaman": "2026-12-28T19:38:26+03:00",
+   "kelimeler": [
+    "daki",
+    "den",
+    "diyal",
+    "gelis",
+    "hukuk",
+    "ilisk",
+    "kuba",
+    "turki",
+    "vurgu"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "0f1c599c74c3": {
+   "id": "0f1c599c74c3",
+   "kaynak": "Hürriyet",
+   "baslik": "Dışişleri Bakanlığından ABD’nin Küba'ya saldırısına ilişkin açıklama",
+   "ozet": "Dışişleri Bakanlığı, Küba'da yaşanan gelişmelerin yakından takip edildiğini, gelişmelerin uluslararası güvenliği olumsuz etkilememesi gerektiğini ve Türkiye'nin sorunların uluslararası hukuk temelinde ve diyalog yoluyla çözülmesini desteklediğini bildirdi.",
+   "link": "https://www.hurriyet.com.tr/gundem/disisleri-bakanligindan-abdnin-kubaya-saldirisina-iliskin-aciklama-43429982",
+   "zaman": "2026-12-28T19:40:17+03:00",
+   "kelimeler": [
+    "abd",
+    "acikl",
+    "bakan",
+    "disis",
+    "ilisk",
+    "kuba",
+    "nin",
+    "saldi",
+    "ya"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "7d548e91ebfb": {
+   "id": "7d548e91ebfb",
+   "kaynak": "NTV",
+   "baslik": "Dışişleri'nden ABD'nin Küba saldırısı sonrası uluslararası hukuk vurgusu",
+   "ozet": "Dışişleri Bakanlığı, ABD'nin Küba'ya yönelik saldırısının ardından uluslararası hukuk ve diyalog vurgusu yaptı.",
+   "link": "https://www.ntv.com.tr/turkiye/disislerinden-abdnin-kuba-saldirisi-sonrasi-uluslararasi-hukuk-vurgusu-1757670",
+   "zaman": "2026-12-28T19:42:08+03:00",
+   "kelimeler": [
+    "abd",
+    "disis",
+    "hukuk",
+    "kuba",
+    "nden",
+    "nin",
+    "saldi",
+    "sonra",
+    "ulusl",
+    "vurgu"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "28.12 19:48:32  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): Hürriyet · Kişisel verileri ele geçirdikleri iddiasıyla 19 şüpheli tutuklandı",
+  "28.12 19:46:13  7 yeni haber",
   "28.12 19:31:24  2 yeni haber",
   "28.12 19:16:17  1 yeni haber",
   "28.12 19:01:34  1 yeni haber",
@@ -25435,9 +25556,7 @@
   "26.12 17:01:31  6 yeni haber",
   "26.12 16:46:06  6 yeni haber",
   "26.12 16:33:40  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): AA · Sanayi ve Teknoloji Bakanı Kacır, vefat yıl dönümünde Cahit Arf'ı \"yap",
-  "26.12 16:31:49  5 yeni haber",
-  "26.12 16:16:10  1 yeni haber",
-  "26.12 16:01:31  3 yeni haber"
+  "26.12 16:31:49  5 yeni haber"
  ],
  "otomatik": false
 }
