@@ -1,65 +1,5 @@
 {
  "haberler": {
-  "5edfe2913c22": {
-   "id": "5edfe2913c22",
-   "kaynak": "NTV",
-   "baslik": "Özge'nin sır ölümünde son telefon ortaya çıktı: \"Abla beni kurtar\"",
-   "ozet": "Aksaray'da beşinci kattan düşerek yaşamını yitiren Özge Koca'nın olaydan kısa bir süre önce ablasını arayarak yardım istediği ortaya çıktı.",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-ozgenin-sir-olumunde-son-telefon-ortaya-cikti-abla-beni-kurtar-1757232",
-   "zaman": "2026-12-25T16:04:43+03:00",
-   "kelimeler": [
-    "abla",
-    "beni",
-    "cikti",
-    "kurta",
-    "nin",
-    "olumu",
-    "ortay",
-    "ozge",
-    "sir",
-    "telef"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "6bda01051d31"
-  },
-  "0f087d41e837": {
-   "id": "0f087d41e837",
-   "kaynak": "Sözcü",
-   "baslik": "Ekrem İmamoğlu ile ilgili bir dava daha ertelendi",
-   "ozet": "",
-   "link": "https://www.sozcu.com.tr/ekrem-imamoglu-ile-ilgili-bir-dava-daha-ertelendi-p393687",
-   "zaman": "2026-12-25T16:05:29+03:00",
-   "kelimeler": [
-    "dava",
-    "ekrem",
-    "ertel",
-    "ilgil",
-    "imamo"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "ea4529786ffe"
-  },
-  "1492e7e3feda": {
-   "id": "1492e7e3feda",
-   "kaynak": "Hürriyet",
-   "baslik": "İmamoğlu'nun 'kişisel veri' davası ertelendi",
-   "ozet": "YÖK denetleme kurulu üyelerinin isimlerini açıkça paylaştığı iddialarıyla yargılanan Ekrem İmamoğlu'nun davası 28 Mayıs 2027'ye ertelendi.",
-   "link": "https://www.hurriyet.com.tr/gundem/imamoglunun-kisisel-veri-davasi-ertelendi-43426985",
-   "zaman": "2026-12-25T16:06:32+03:00",
-   "kelimeler": [
-    "davas",
-    "ertel",
-    "imamo",
-    "kisis",
-    "nun",
-    "veri"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "83cfb9177217"
-  },
   "06c54fb327ef": {
    "id": "06c54fb327ef",
    "kaynak": "Hürriyet",
@@ -16336,7 +16276,8 @@
    "oncelikli": false,
    "diger_kaynaklar": [
     "AA",
-    "TRT Haber"
+    "TRT Haber",
+    "XHABER"
    ]
   },
   "dcbe4a746728": {
@@ -19578,7 +19519,10 @@
     "vakal"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "AA"
+   ]
   },
   "20cea43affd5": {
    "id": "20cea43affd5",
@@ -20599,7 +20543,10 @@
     "yakin"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "AA"
+   ]
   },
   "26fb99b2c2af": {
    "id": "26fb99b2c2af",
@@ -23121,7 +23068,10 @@
     "talep"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "AA"
+   ]
   },
   "9a9b10f72957": {
    "id": "9a9b10f72957",
@@ -25224,7 +25174,8 @@
    "durum": "yeni",
    "oncelikli": false,
    "diger_kaynaklar": [
-    "Sözcü"
+    "Sözcü",
+    "TRT Haber"
    ]
   },
   "fff953bda434": {
@@ -25329,9 +25280,358 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "24f0cab01322": {
+   "id": "24f0cab01322",
+   "kaynak": "AA",
+   "baslik": "Japonya'da 2026'da 640 milyona yakın kişisel veri kaydının sızdırılmış olabileceği belirtildi",
+   "ozet": "Japonya'da bu yıl şirketlerin sistemlerine yönelik \"yetkisiz erişim\" nedeniyle 640 milyona yakın kişisel veri kaydının sızdırılmış olabileceği ifade edildi.",
+   "link": "https://www.aa.com.tr/tr/dunya/japonyada-2026da-640-milyona-yakin-kisisel-veri-kaydinin-sizdirilmis-olabilecegi-belirtildi/4173520",
+   "zaman": "2026-12-28T15:28:29+03:00",
+   "kelimeler": [
+    "2026",
+    "640",
+    "belir",
+    "japon",
+    "kaydi",
+    "kisis",
+    "milyo",
+    "olabi",
+    "sizdi",
+    "veri",
+    "yakin"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "bda3ea843228"
+  },
+  "6b248011533a": {
+   "id": "6b248011533a",
+   "kaynak": "AA",
+   "baslik": "Almanya'da 2027'nin iş gücü piyasası için zor bir yıl olması bekleniyor",
+   "ozet": "Almanya'da imalat sanayisindeki durgunluk nedeniyle 2027'nin iş gücü piyasası için zor bir yıl olması ve işsiz sayısının 3 milyon civarında kalması bekleniyor.",
+   "link": "https://www.aa.com.tr/tr/dunya/almanyada-2027nin-is-gucu-piyasasi-icin-zor-bir-yil-olmasi-bekleniyor/4173527",
+   "zaman": "2026-12-28T15:29:41+03:00",
+   "kelimeler": [
+    "2027",
+    "alman",
+    "bekle",
+    "gucu",
+    "is",
+    "nin",
+    "olmas",
+    "piyas",
+    "yil",
+    "zor"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "e291c226ee3b": {
+   "id": "e291c226ee3b",
+   "kaynak": "AA",
+   "baslik": "Yemen'in kuşatma altındaki Taiz kentinde derinleşen insani kriz için BM'ye acil müdahale çağrısı yapıldı",
+   "ozet": "Yemen'in güneybatısındaki Taiz'de İran destekli Husilerin 2015'ten beri sürdürdüğü kuşatmanın son aylarda artan askeri gerilimle ağırlaşması ve gıda, su, yakıt ile ilaç sıkıntısını büyütmesi üzerine BM'ye acil müdahale çağrısı yapıldı.",
+   "link": "https://www.aa.com.tr/tr/dunya/yemenin-kusatma-altindaki-taiz-kentinde-derinlesen-insani-kriz-icin-bmye-acil-mudahale-cagrisi-yapildi/4173529",
+   "zaman": "2026-12-28T15:29:50+03:00",
+   "kelimeler": [
+    "altin",
+    "bm",
+    "cagri",
+    "derin",
+    "in",
+    "insan",
+    "kenti",
+    "kriz",
+    "kusat",
+    "mudah",
+    "taiz",
+    "yapil",
+    "ye",
+    "yemen"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "d1a8044c6a93": {
+   "id": "d1a8044c6a93",
+   "kaynak": "AA",
+   "baslik": "İran: Taleplerimiz karşılanmadığı sürece ABD ile doğrudan görüşme olmayacak",
+   "ozet": "İran Dışişleri Bakanlığı Sözcüsü İsmail Bekayi, Tahran'ın talepleri karşılanmadığı sürece ABD ile doğrudan görüşmelerin olmayacağını belirterek, İran'ın müzakere için ortaya koyduğu şartların \"açık olduğunu\" söyledi.",
+   "link": "https://www.aa.com.tr/tr/dunya/iran-taleplerimiz-karsilanmadigi-surece-abd-ile-dogrudan-gorusme-olmayacak/4173531",
+   "zaman": "2026-12-28T15:30:07+03:00",
+   "kelimeler": [
+    "abd",
+    "dogru",
+    "gorus",
+    "iran",
+    "karsi",
+    "olmay",
+    "surec",
+    "talep"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "fed2f80f8c38"
+  },
+  "ffce4313d6b9": {
+   "id": "ffce4313d6b9",
+   "kaynak": "AA",
+   "baslik": "Fransa'da salgınlar nedeniyle hastanelerin acil servislerinde yoğunluk yaşanıyor",
+   "ozet": "Fransa'da grip, Kovid-19 ve bronşiolit salgınları hastanelerin acil servislerinde yoğunluğa yol açtı.",
+   "link": "https://www.aa.com.tr/tr/dunya/fransada-salginlar-nedeniyle-hastanelerin-acil-servislerinde-yogunluk-yasaniyor/4173532",
+   "zaman": "2026-12-28T15:30:18+03:00",
+   "kelimeler": [
+    "frans",
+    "hasta",
+    "neden",
+    "salgi",
+    "servi",
+    "yasan",
+    "yogun"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "515e9b7de291": {
+   "id": "515e9b7de291",
+   "kaynak": "AA",
+   "baslik": "İsrail, dış temsilciliklerine yabancı ülkelerdeki seçim kampanyalarına müdahale etmeme talimatı verdi",
+   "ozet": "İsrail Dışişleri Bakanı Yair Lapid, dünya genelindeki İsrail temsilciliklerine gönderdiği mektupla yabancı ülkelerdeki seçim kampanyalarına müdahale edilmemesi talimatı verdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/israil-dis-temsilciliklerine-yabanci-ulkelerdeki-secim-kampanyalarina-mudahale-etmeme-talimati-verdi/4173533",
+   "zaman": "2026-12-28T15:30:28+03:00",
+   "kelimeler": [
+    "dis",
+    "etmem",
+    "israi",
+    "kampa",
+    "mudah",
+    "secim",
+    "talim",
+    "temsi",
+    "ulkel",
+    "verdi",
+    "yaban"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "6a7275e799b7": {
+   "id": "6a7275e799b7",
+   "kaynak": "AA",
+   "baslik": "İsrail'in 2027 bütçesinin 4'te birini orduya ayırmayı planlaması vergi artışına işaret ediyor",
+   "ozet": "İsrail'in 2027 bütçesinin dörtte birini orduya ayırma planı, bütçe açığını kapatmak için vergilerin artırılacağına işaret ederken İsrail basınında Tel Aviv yönetiminin 2023'ten beri yürüttüğü savaşın maliyetine yönelik eleştirilere yol açıyor.",
+   "link": "https://www.aa.com.tr/tr/dunya/israilin-2027-butcesinin-4te-birini-orduya-ayirmayi-planlamasi-vergi-artisina-isaret-ediyor/4173535",
+   "zaman": "2026-12-28T15:31:24+03:00",
+   "kelimeler": [
+    "2027",
+    "artis",
+    "ayirm",
+    "birin",
+    "butce",
+    "ediyo",
+    "in",
+    "isare",
+    "israi",
+    "orduy",
+    "planl",
+    "te",
+    "vergi"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "4a35fa49498a": {
+   "id": "4a35fa49498a",
+   "kaynak": "AA",
+   "baslik": "2026 Dünya Hızlı ve Yıldırım Satranç Şampiyonası'nda üçüncü gün başladı",
+   "ozet": "İstanbul'da düzenlenen 2026 Dünya Hızlı ve Yıldırım Satranç Şampiyonası'nda üçüncü gün başladı.",
+   "link": "https://www.aa.com.tr/tr/spor/2026-dunya-hizli-ve-yildirim-satranc-sampiyonasinda-ucuncu-gun-basladi/4173556",
+   "zaman": "2026-12-28T15:43:59+03:00",
+   "kelimeler": [
+    "2026",
+    "basla",
+    "dunya",
+    "gun",
+    "hizli",
+    "nda",
+    "sampi",
+    "satra",
+    "ucunc",
+    "yildi"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "a2d151d58be6"
+  },
+  "3cae69f28c9e": {
+   "id": "3cae69f28c9e",
+   "kaynak": "TRT Haber",
+   "baslik": "Kamu kurumlarına yerleştirilen adaylar belli oldu",
+   "ozet": "Ölçme, Seçme ve Yerleştirme Merkezi ÖSYM Başkanlığınca, 2026 Kamu Personel Seçme Sınavı KPSS2026/2 ile bazı kamu kurum ve kuruluşlarının kadro ve pozisyonlarına yerleştirme sonuçları açıklandı.",
+   "link": "https://www.trthaber.com/haber/egitim/kamu-kurumlarina-yerlestirilen-adaylar-belli-oldu-968150.html",
+   "zaman": "2026-12-28T15:57:00+03:00",
+   "kelimeler": [
+    "adayl",
+    "belli",
+    "kamu",
+    "kurum",
+    "yerle"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "5f5fb21e7199"
+  },
+  "c4dda4fb48ea": {
+   "id": "c4dda4fb48ea",
+   "kaynak": "AA",
+   "baslik": "ABD Başkanı Trump, misilleme olmaması durumunda Küba'ya ilave saldırı planlanmadığını belirtti",
+   "ozet": "ABD Başkanı Donald Trump, Küba'ya düzenlenen saldırının ardından misilleme olmaması durumunda ilave saldırı planlanmadığını belirtti.",
+   "link": "https://www.aa.com.tr/tr/dunya/abd-baskani-trump-misilleme-olmamasi-durumunda-kubaya-ilave-saldiri-planlanmadigini-belirtti/4173575",
+   "zaman": "2026-12-28T15:57:54+03:00",
+   "kelimeler": [
+    "abd",
+    "baska",
+    "belir",
+    "durum",
+    "ilave",
+    "kuba",
+    "misil",
+    "olmam",
+    "planl",
+    "saldi",
+    "trump",
+    "ya"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "35e26d3aad9f"
+  },
+  "e710bcc882da": {
+   "id": "e710bcc882da",
+   "kaynak": "AA",
+   "baslik": "Ankara'da vaşaklar sitenin güvenlik kamerasınca görüntülendi",
+   "ozet": "Ankara'nın Gölbaşı ilçesinde vaşaklar, sitenin güvenlik kamerasınca görüntülendi.",
+   "link": "https://www.aa.com.tr/tr/gundem/ankarada-vasaklar-sitenin-guvenlik-kamerasinca-goruntulendi/4173576",
+   "zaman": "2026-12-28T15:58:14+03:00",
+   "kelimeler": [
+    "ankar",
+    "gorun",
+    "guven",
+    "kamer",
+    "siten",
+    "vasak"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "2a377c6fc7f1": {
+   "id": "2a377c6fc7f1",
+   "kaynak": "AA",
+   "baslik": "Bakan Işıkhan: İş sağlığı ve güvenliğinin bir yükümlülükten öte bir yaşam kültürü haline gelmesini istiyoruz",
+   "ozet": "Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, \"Devletimizin, işverenlerimizin, çalışanlarımızın ve tüm sosyal taraflarımızın ortak gayretiyle ülkemizde güvenli çalışma kültürünü çok daha ileriye taşıyacağız.\" dedi.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/bakan-isikhan-is-sagligi-ve-guvenliginin-bir-yukumlulukten-ote-bir-yasam-kulturu-haline-gelmesini-istiyoruz/4173579",
+   "zaman": "2026-12-28T16:00:49+03:00",
+   "kelimeler": [
+    "bakan",
+    "gelme",
+    "guven",
+    "halin",
+    "is",
+    "isikh",
+    "istiy",
+    "kultu",
+    "ote",
+    "sagli",
+    "yasam",
+    "yukum"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "ee5f4820ac99": {
+   "id": "ee5f4820ac99",
+   "kaynak": "AA",
+   "baslik": "Kongo Demokratik Cumhuriyeti'nde Ebola salgınında ölü sayısı 7 bini aştı",
+   "ozet": "Kongo Demokratik Cumhuriyeti'nde (KDC) 15 Mayıs'ta ilan edilen Ebola salgınında hayatını kaybedenlerin sayısı 7 bin 66'ya yükseldi.",
+   "link": "https://www.aa.com.tr/tr/dunya/kongo-demokratik-cumhuriyetinde-ebola-salgininda-olu-sayisi-7-bini-asti/4173589",
+   "zaman": "2026-12-28T16:09:19+03:00",
+   "kelimeler": [
+    "asti",
+    "bini",
+    "cumhu",
+    "demok",
+    "ebola",
+    "kongo",
+    "nde",
+    "olu",
+    "salgi",
+    "sayis"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "c4787d4b2183"
+  },
+  "e62ce7b63ee6": {
+   "id": "e62ce7b63ee6",
+   "kaynak": "AA",
+   "baslik": "İsrail'in Ekim 2023'ten bu yana Gazze saldırılarında hayatını kaybeden Filistinlilerin sayısı 75 bine ulaştı",
+   "ozet": "İsrail'in Ekim 2023'ten bu yana Gazze'ye düzenlediği saldırılarda hayatını kaybeden Filistinlilerin sayısı 75 bine ulaştı.",
+   "link": "https://www.aa.com.tr/tr/dunya/israilin-ekim-2023ten-bu-yana-gazze-saldirilarinda-hayatini-kaybeden-filistinlilerin-sayisi-75-bine-ulasti/4173591",
+   "zaman": "2026-12-28T16:10:09+03:00",
+   "kelimeler": [
+    "2023",
+    "75",
+    "bine",
+    "ekim",
+    "filis",
+    "gazze",
+    "hayat",
+    "in",
+    "israi",
+    "kaybe",
+    "saldi",
+    "sayis",
+    "ten",
+    "ulast",
+    "yana"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "25ea062dc0b4"
+  },
+  "6bf9f6cc6431": {
+   "id": "6bf9f6cc6431",
+   "kaynak": "XHABER",
+   "baslik": "Cumhurbaşkanı Erdoğan, yeni ambulans ve UMKE araçlarının hizmete alım töreninde GÖKBEY helikopterini imzaladı.",
+   "ozet": "",
+   "link": "https://t.me/sahinozkan000/31515",
+   "zaman": "2026-12-28T16:13:53+03:00",
+   "tg_kanal": "sahinozkan000",
+   "tg_metin": "Cumhurbaşkanı Erdoğan, yeni ambulans ve UMKE araçlarının hizmete alım töreninde GÖKBEY helikopterini imzaladı.",
+   "tg_foto_url": "https://cdn4.telesco.pe/file/VpSaZqqPUgqAqxXrV8jut_rNstQ8fXWczcBuBVIwMUKJSJRRm2SRnuIXESbOJQpkrkI2_5IoNGsoB57YusdNlkGW68PCbvekEX1rzOaT26YaFeabn3Dhp5c8tj_SuOgYkrKrNus5OMMEekU-NDM5JoWx75myuAxLH7EvGGB05IjrntwNou7Yfb9qPi-CMRm7NF4A81uyESgKsg31LQXpecgUpIt80tj5K2FsmwIkeLBbZXqTP-hPA5mfohWIzmECQ9vXzCOuY3j8B1d3aLJvwnNA9teodAz3xfWhQFIPpcd2zze6X_PMyVHNTL6nNDPI6BBQgmmvJ3umdVP5tnSuzg",
+   "tg_video_url": "https://cdn4.telesco.pe/file/bdfaceb731.mp4?token=sqWQ55gPfgcM6OK6koJzzKWq_hXy6xcuikEZ4CGYLdVKY0AbCLCk4lcIsJZU9Feij5vwT6Yzu7LUoZy2o4hV4BaFP99Vq3DBLwRdBakylCIs7z1rf2YAbxQH_hbX-MYv_owqTSJp60E_N4KP0WPEDqKxk7r5QpB-3Y6JBfpyCgi9w3bEFiDWeZLjewJT-Y2QBb5qa4rvx574n1Bk2k0uNpFTVq4Dw95zhmx3C_pD4uXTi67NOmsIniW2mofnMeP3Bd3y1fHbkr5T5CJsCWBsBWpppiGhgxrcdUG8ywYYzE0BDRxgI5KtHk4GaJBUgaByXasbO-fr_hbSTKMnW_V8kw",
+   "kelimeler": [
+    "alim",
+    "ambul",
+    "aracl",
+    "cumhu",
+    "erdog",
+    "gokbe",
+    "helik",
+    "hizme",
+    "imzal",
+    "toren",
+    "umke",
+    "yeni"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "aa689cf8a8b2"
   }
  },
  "kayit": [
+  "28.12 16:16:10  7 yeni haber",
   "28.12 16:01:57  6 yeni haber",
   "28.12 15:46:24  6 yeni haber",
   "28.12 15:33:27  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): AA · İstanbul Anadolu Cumhuriyet Başsavcılığından Pendik Anadolu Lisesi müd",
@@ -25530,8 +25830,7 @@
   "26.12 13:36:48  1 yeni haber",
   "26.12 13:31:20  4 yeni haber",
   "26.12 13:16:13  6 yeni haber",
-  "26.12 13:01:43  4 yeni haber",
-  "26.12 12:48:16  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Story + Facebook_reels): XHABER · Hopi’nle önce TotalEnergies'e kazanmaya, sonra Boyner'de 4'e katlamaya"
+  "26.12 13:01:43  4 yeni haber"
  ],
  "otomatik": false
 }
