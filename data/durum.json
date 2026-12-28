@@ -1,31 +1,5 @@
 {
  "haberler": {
-  "c52e17150416": {
-   "id": "c52e17150416",
-   "kaynak": "NTV",
-   "baslik": "Balkanlardan soğuk hava, kar, yağmur ve fırtına geri dönüyor. 12 il için sarı kodlu alarm verildi",
-   "ozet": "Yurt genelinde lodosla birlikte gelen sıcak hava dalgası yerini yağışlı ve soğuk havaya bırakıyor. 12 il için sarı kod verilirken kuvvetli sağanağa ve fırtınaya karşı uyarı yapıldı.",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-balkanlardan-soguk-hava-kar-yagmur-ve-firtina-geri-donuyor-12-il-icin-sari-kodlu-alarm-verildi-1757145",
-   "zaman": "2026-12-25T08:30:36+03:00",
-   "kelimeler": [
-    "12",
-    "alarm",
-    "balka",
-    "donuy",
-    "firti",
-    "geri",
-    "hava",
-    "il",
-    "kar",
-    "kodlu",
-    "sari",
-    "soguk",
-    "veril",
-    "yagmu"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "363e0eeac4d0": {
    "id": "363e0eeac4d0",
    "kaynak": "NTV",
@@ -22129,7 +22103,10 @@
     "yildi"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "5bf60480f82b": {
    "id": "5bf60480f82b",
@@ -23311,7 +23288,10 @@
     "zekay"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "b27247fbd338": {
    "id": "b27247fbd338",
@@ -24977,9 +24957,100 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "f2524f8c68a8": {
+   "id": "f2524f8c68a8",
+   "kaynak": "TRT Haber",
+   "baslik": "Uluslararası Af Örgütü'nden İsrail'in 2 yıldır alıkoyduğu doktor Ebu Safiyye'nin serbest bırakılması çağrısı",
+   "ozet": "Uluslararası Af Örgütü, İsrail'in herhangi bir suçlama yöneltilmeden 2 yıldır alıkoyduğu Gazze Şeridi'ndeki Kemal Advan Hastanesi Müdürü Filistinli doktor Hüsam Ebu Safiyye ve diğer tüm Filistinlilerin derhal, koşulsuz şekilde serbest bırakılması çağrısında bulundu.",
+   "link": "https://www.trthaber.com/haber/dunya/uluslararasi-af-orgutunden-israilin-2-yildir-alikoydugu-doktor-ebu-safiyyenin-serbest-birakilmasi-cagrisi-968072.html",
+   "zaman": "2026-12-28T07:45:00+03:00",
+   "kelimeler": [
+    "af",
+    "aliko",
+    "birak",
+    "cagri",
+    "dokto",
+    "ebu",
+    "in",
+    "israi",
+    "nden",
+    "nin",
+    "orgut",
+    "safiy",
+    "serbe",
+    "ulusl",
+    "yildi"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "534d7a00b1c4"
+  },
+  "71e9748f9079": {
+   "id": "71e9748f9079",
+   "kaynak": "TRT Haber",
+   "baslik": "Batı Avrupalılar ve ABD'liler, şirketlerin yapay zekayı sorumlu şekilde geliştireceğine güvenmiyor",
+   "ozet": "ABD, Danimarka, Fransa, Almanya, İtalya ve İngiltere'de yürütülen ankete göre, katılımcılar yapay zeka şirketlerinin bu teknolojiyi sorumlu biçimde geliştireceğine güven duymuyor.",
+   "link": "https://www.trthaber.com/haber/dunya/bati-avrupalilar-ve-abdliler-sirketlerin-yapay-zekayi-sorumlu-sekilde-gelistirecegine-guvenmiyor-968073.html",
+   "zaman": "2026-12-28T08:00:00+03:00",
+   "kelimeler": [
+    "abd",
+    "avrup",
+    "bati",
+    "gelis",
+    "guven",
+    "liler",
+    "sekil",
+    "sirke",
+    "sorum",
+    "yapay",
+    "zekay"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "c387ed7930fb"
+  },
+  "c38edf9b22cd": {
+   "id": "c38edf9b22cd",
+   "kaynak": "Hürriyet",
+   "baslik": "İstanbul'da trafik yoğunluğu",
+   "ozet": "İstanbul'da haftanın ilk iş gününde trafik yoğunluğu oluştu. İstanbul Büyükşehir Belediyesi Trafik Yoğunluk Haritası verilerine göre saat 08.00 itibarıyla yoğunluk yüzde 74 olarak ölçüldü.",
+   "link": "https://www.hurriyet.com.tr/gundem/istanbulda-trafik-yogunlugu-43429164",
+   "zaman": "2026-12-28T08:13:00+03:00",
+   "kelimeler": [
+    "istan",
+    "trafi",
+    "yogun"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "f4a45c63c4fb": {
+   "id": "f4a45c63c4fb",
+   "kaynak": "Hürriyet",
+   "baslik": "İş yerine ateş açıp kaçtılar, ardından teslim oldular: Çatışmada berber de vuruldu",
+   "ozet": "Denizli'de oto yıkama işletmesine düzenlenen saldırıya iş yeri sahiplerinden birinin karşılık vermesiyle çatışma çıktı. Başından vurulup aracıyla ayrıldığı noktanın 10 metre ilerisinde bulunan Serdar Karataş'ın hayati tehlikesi sürüyor.",
+   "link": "https://www.hurriyet.com.tr/gundem/is-yerine-ates-acip-kactilar-ardindan-teslim-oldular-catismada-berber-de-vuruldu-43429168",
+   "zaman": "2026-12-28T08:20:06+03:00",
+   "kelimeler": [
+    "acip",
+    "ardin",
+    "ates",
+    "berbe",
+    "catis",
+    "is",
+    "kacti",
+    "oldul",
+    "tesli",
+    "vurul",
+    "yerin"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "28.12 08:31:23  2 yeni haber",
   "28.12 08:16:17  1 yeni haber",
   "28.12 08:01:39  1 yeni haber",
   "28.12 07:46:09  1 yeni haber",
@@ -25178,8 +25249,7 @@
   "26.12 02:46:07  1 yeni haber",
   "26.12 02:16:02  3 yeni haber",
   "26.12 02:01:28  2 yeni haber",
-  "26.12 01:33:08  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): Hürriyet · 15 yıl önce kaybolan Sevda Ayhan soruşturmasında 4 şüpheli tutuklandı",
-  "26.12 01:31:21  1 yeni haber"
+  "26.12 01:33:08  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): Hürriyet · 15 yıl önce kaybolan Sevda Ayhan soruşturmasında 4 şüpheli tutuklandı"
  ],
  "otomatik": false
 }
