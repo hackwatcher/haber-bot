@@ -1,25 +1,5 @@
 {
  "haberler": {
-  "6d4ac937980b": {
-   "id": "6d4ac937980b",
-   "kaynak": "AA",
-   "baslik": "Asgari ücret kararına ilişkin tebliğ Resmi Gazete'de",
-   "ozet": "Asgari Ücret Tespit Komisyonu Kararına ilişkin tebliğ Resmi Gazete'de yayımlandı.",
-   "link": "https://www.aa.com.tr/tr/gundem/asgari-ucret-kararina-iliskin-teblig-resmi-gazetede/4170524",
-   "zaman": "2026-12-25T04:21:48+03:00",
-   "kelimeler": [
-    "asgar",
-    "gazet",
-    "ilisk",
-    "karar",
-    "resmi",
-    "tebli",
-    "ucret"
-   ],
-   "durum": "tekrar",
-   "oncelikli": true,
-   "tekrar_of": "6d852b16a866"
-  },
   "21edde0bd196": {
    "id": "21edde0bd196",
    "kaynak": "TRT Haber",
@@ -25085,7 +25065,9 @@
    ],
    "durum": "yeni",
    "oncelikli": false,
-   "diger_kaynaklar": []
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "c3577fa04654": {
    "id": "c3577fa04654",
@@ -25174,9 +25156,51 @@
    ],
    "durum": "yeni",
    "oncelikli": true
+  },
+  "36f00d34c67a": {
+   "id": "36f00d34c67a",
+   "kaynak": "AA",
+   "baslik": "Google, Gemini'nin kriptografik yöntemlerin güvenliğini zayıflatmak için kullanımını kısıtlayacak",
+   "ozet": "Google, yaygın olarak kullanılan kriptografik yöntemlerin güvenliğini zayıflatmak amacıyla Gemini yapay zeka modellerinin kullanılmasına yönelik kısıtlamaları sıkılaştıracağını duyurdu.",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/google-gemininin-kriptografik-yontemlerin-guvenligini-zayiflatmak-icin-kullanimini-kisitlayacak/4172829",
+   "zaman": "2026-12-28T03:43:51+03:00",
+   "kelimeler": [
+    "gemin",
+    "googl",
+    "guven",
+    "kisit",
+    "kript",
+    "kulla",
+    "nin",
+    "yonte",
+    "zayif"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "bef921b674d5": {
+   "id": "bef921b674d5",
+   "kaynak": "TRT Haber",
+   "baslik": "Lübnan'ın başkenti Beyrut'ta patlama sesleri",
+   "ozet": "Lübnan'ın başkenti Beyrut'ta, Hizbullah'ın kalesi olarak bilinen Dahiye bölgesinde patlama sesleri duyulurken, bölgeden dumanların yükseldiği görüldü.",
+   "link": "https://www.trthaber.com/haber/dunya/lubnanin-baskenti-beyrutta-patlama-sesleri-968067.html",
+   "zaman": "2026-12-28T04:08:00+03:00",
+   "kelimeler": [
+    "baske",
+    "beyru",
+    "in",
+    "lubna",
+    "patla",
+    "sesle",
+    "ta"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "d2c3ab199f6e"
   }
  },
  "kayit": [
+  "28.12 04:31:31  1 yeni haber",
   "28.12 04:16:09  1 yeni haber",
   "28.12 03:02:18  1 yeni haber",
   "28.12 02:46:12  4 yeni haber",
@@ -25375,8 +25399,7 @@
   "26.12 00:34:05  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): AA · Yeni nesil suç örgütlerine yönelik Ankara merkezli operasyonda 24 şüph",
   "26.12 00:31:20  2 yeni haber",
   "26.12 00:16:08  1 yeni haber",
-  "26.12 00:04:34  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): TRT Haber · 14 ilde Alihan Kuriş suç örgütüne operasyon: 14 şüpheli tutuklandı",
-  "25.12 23:31:16  2 yeni haber"
+  "26.12 00:04:34  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): TRT Haber · 14 ilde Alihan Kuriş suç örgütüne operasyon: 14 şüpheli tutuklandı"
  ],
  "otomatik": false
 }
