@@ -1,85 +1,5 @@
 {
  "haberler": {
-  "65beae8fe5ef": {
-   "id": "65beae8fe5ef",
-   "kaynak": "Hürriyet",
-   "baslik": "Yeni Parti Genel Başkanı Özel, ABB Başkanı Yavaş ile görüştü",
-   "ozet": "Yeni Parti Genel Başkanı Özgür Özel, Ankara Büyükşehir Belediye (ABB) Başkanı Mansur Yavaş ile Yeni Parti Genel Merkezi'nde bir araya geldi. Görüşme sonrası basın toplantısında konuşan Özel, \"Erken seçim bana sorsanız 60 gün sonra olsun.",
-   "link": "https://www.hurriyet.com.tr/gundem/yeni-parti-genel-baskani-ozel-abb-baskani-yavas-ile-gorustu-43427186",
-   "zaman": "2026-12-25T18:51:00+03:00",
-   "kelimeler": [
-    "abb",
-    "baska",
-    "genel",
-    "gorus",
-    "ozel",
-    "parti",
-    "yavas",
-    "yeni"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "8c6e2a1074eb"
-  },
-  "1f02baca916a": {
-   "id": "1f02baca916a",
-   "kaynak": "BBC Türkçe",
-   "baslik": "Çin: ABD'nin yeni çip yasası küresel ekonomide kaosa yol açabilir",
-   "ozet": "Çin, ABD'nin çip ihracatına yönelik yeni kısıtlamalarının yasalaşması halinde \"uluslararası tedarik zincirlerinde büyük çaplı aksamalara ve kaosa\" yol açacağı uyarısında bulundu. Trump yeni yasaların büyük çaplı bir ticaret savaşına sebep olabileceğini söyledi.",
-   "link": "https://www.bbc.com/turkce/articles/cmn44xxqz5p9o",
-   "zaman": "2026-12-25T18:52:37+03:00",
-   "kelimeler": [
-    "abd",
-    "acabi",
-    "cin",
-    "cip",
-    "ekono",
-    "kaosa",
-    "kures",
-    "nin",
-    "yasas",
-    "yeni",
-    "yol"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "1e6665b8f1ab": {
-   "id": "1e6665b8f1ab",
-   "kaynak": "AA",
-   "baslik": "Bu hafta yatırım araçlarının performansı",
-   "ozet": "Borsa İstanbul'da işlem gören hisse senetleri haftalık bazda yüzde 0,58, dolar/TL yüzde 0,39, avro/TL yüzde 0,54 ve altının gram fiyatı yüzde 0,47 değer kazandı.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/bu-hafta-yatirim-araclarinin-performansi/4171202",
-   "zaman": "2026-12-25T18:58:28+03:00",
-   "kelimeler": [
-    "aracl",
-    "hafta",
-    "perfo",
-    "yatir"
-   ],
-   "durum": "yeni",
-   "oncelikli": true
-  },
-  "66ece6ea3a5f": {
-   "id": "66ece6ea3a5f",
-   "kaynak": "AA",
-   "baslik": "Yemen ordusu: Taiz'deki çatışmalarda 325 Husi öldürüldü",
-   "ozet": "Yemen ordusu, ülkenin güneybatısındaki Taiz vilayetinde yaşanan çatışmalar ve düzenlenen hava saldırılarında 300'den fazla Husinin öldürüldüğünü açıkladı.",
-   "link": "https://www.aa.com.tr/tr/dunya/yemen-ordusu-taizdeki-catismalarda-325-husi-olduruldu/4171206",
-   "zaman": "2026-12-25T19:01:05+03:00",
-   "kelimeler": [
-    "325",
-    "catis",
-    "deki",
-    "husi",
-    "oldur",
-    "ordus",
-    "taiz",
-    "yemen"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "31b53ea6614e": {
    "id": "31b53ea6614e",
    "kaynak": "NTV",
@@ -120,30 +40,6 @@
    ],
    "durum": "yeni",
    "oncelikli": true
-  },
-  "af797c8dee91": {
-   "id": "af797c8dee91",
-   "kaynak": "AA",
-   "baslik": "Galatasaray Çağdaş Faktoring, Halkbank Kadınlar Türkiye Kupası'nda adını finale yazdırdı",
-   "ozet": "Halkbank Kadınlar Basketbol Türkiye Kupası yarı finalinde Galatasaray Çağdaş Faktoring, BOTAŞ'ı 77-56 yenerek adını finale yazdırdı.",
-   "link": "https://www.aa.com.tr/tr/spor/galatasaray-cagdas-faktoring-halkbank-kadinlar-turkiye-kupasinda-adini-finale-yazdirdi/4171200",
-   "zaman": "2026-12-25T18:57:50+03:00",
-   "kelimeler": [
-    "adini",
-    "cagda",
-    "fakto",
-    "final",
-    "galat",
-    "halkb",
-    "kadin",
-    "kupas",
-    "nda",
-    "turki",
-    "yazdi"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "9b99b6a72ba3"
   },
   "e319a6ca63fd": {
    "id": "e319a6ca63fd",
@@ -23939,7 +23835,10 @@
     "yolun"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "19b00c356b38": {
    "id": "19b00c356b38",
@@ -25401,9 +25300,53 @@
    "durum": "tekrar",
    "oncelikli": true,
    "tekrar_of": "d30df4d150d0"
+  },
+  "9a25f85607e5": {
+   "id": "9a25f85607e5",
+   "kaynak": "TRT Haber",
+   "baslik": "Esenyurt'ta binanın D100 kara yoluna doğru yıkılmasına soruşturma",
+   "ozet": "Büyükçekmece Cumhuriyet Başsavcılığı, Esenyurt'ta kentsel dönüşüm kapsamında kontrollü yıkım çalışması yapılan 11 katlı binanın, D100 kara yoluna doğru yıkılmasıyla ilgili soruşturma başlatıldığını belirtti.",
+   "link": "https://www.trthaber.com/haber/turkiye/esenyurtta-binanin-d-100-kara-yoluna-dogru-yikilmasina-sorusturma-968161.html",
+   "zaman": "2026-12-28T18:40:00+03:00",
+   "kelimeler": [
+    "binan",
+    "d100",
+    "dogru",
+    "eseny",
+    "kara",
+    "sorus",
+    "ta",
+    "yikil",
+    "yolun"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "fff953bda434"
+  },
+  "1056c36ddc8f": {
+   "id": "1056c36ddc8f",
+   "kaynak": "AA",
+   "baslik": "Orta Avrupa ülkelerinden ABD'nin Küba'ya saldırısına tepki",
+   "ozet": "ABD'nin Küba'ya yönelik askeri saldırısına Slovakya, Avusturya ve Çekya'dan farklı tepkiler gelirken Macaristan, vatandaşlarına Küba'ya seyahat etmemeleri çağrısında bulundu.",
+   "link": "https://www.aa.com.tr/tr/dunya/orta-avrupa-ulkelerinden-abdnin-kubaya-saldirisina-tepki/4173826",
+   "zaman": "2026-12-28T18:51:36+03:00",
+   "kelimeler": [
+    "abd",
+    "avrup",
+    "kuba",
+    "nin",
+    "orta",
+    "saldi",
+    "tepki",
+    "ulkel",
+    "ya"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "28.12 19:01:34  1 yeni haber",
   "28.12 18:46:33  2 yeni haber",
   "28.12 18:25:03  3 yeni haber",
   "28.12 18:01:36  3 yeni haber",
@@ -25602,8 +25545,7 @@
   "26.12 16:16:10  1 yeni haber",
   "26.12 16:01:31  3 yeni haber",
   "26.12 15:46:04  2 yeni haber",
-  "26.12 15:31:36  3 yeni haber",
-  "26.12 15:16:13  2 yeni haber"
+  "26.12 15:31:36  3 yeni haber"
  ],
  "otomatik": false
 }
