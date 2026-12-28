@@ -1,24 +1,5 @@
 {
  "haberler": {
-  "bea13acf9cfa": {
-   "id": "bea13acf9cfa",
-   "kaynak": "TRT Haber",
-   "baslik": "Gazze'deki yenidoğan servisinde yaşam, ölüm ve umut",
-   "ozet": "Gazze'de faaliyet gösteren az sayıdaki yenidoğan yoğun bakım ünitesinden elSahaba'da küvöz, solunum cihazı ve oksijen yetersizliği yaşanıyor.",
-   "link": "https://www.trthaber.com/haber/dunya/gazzedeki-yenidogan-servisinde-yasam-olum-ve-umut-967829.html",
-   "zaman": "2026-12-25T06:33:00+03:00",
-   "kelimeler": [
-    "deki",
-    "gazze",
-    "olum",
-    "servi",
-    "umut",
-    "yasam",
-    "yenid"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "3526c508beca": {
    "id": "3526c508beca",
    "kaynak": "TRT Haber",
@@ -25050,7 +25031,10 @@
     "yayla"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "Hürriyet"
+   ]
   },
   "acdcd2ef599a": {
    "id": "acdcd2ef599a",
@@ -25076,6 +25060,27 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "4e0a872c0c44"
+  },
+  "a9bbaefc8e01": {
+   "id": "a9bbaefc8e01",
+   "kaynak": "Hürriyet",
+   "baslik": "Muğla'da kar yağışı! Mahsur kalan 10 kişi kurtarıldı",
+   "ozet": "Muğla'nın Seydikemer ilçesinin yüksek kesimlerinde kar ve tipi etkili oldu. Kar yağışı nedeniyle yaylada mahsur kalan 10 kişi kurtarıldı.",
+   "link": "https://www.hurriyet.com.tr/gundem/muglada-kar-yagisi-mahsur-kalan-10-kisi-kurtarildi-43429138",
+   "zaman": "2026-12-28T06:34:02+03:00",
+   "kelimeler": [
+    "10",
+    "kalan",
+    "kar",
+    "kisi",
+    "kurta",
+    "mahsu",
+    "mugla",
+    "yagis"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "fa8917e8db75"
   }
  },
  "kayit": [
