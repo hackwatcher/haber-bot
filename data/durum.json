@@ -1,86 +1,5 @@
 {
  "haberler": {
-  "194e836d4140": {
-   "id": "194e836d4140",
-   "kaynak": "AA",
-   "baslik": "Küresel piyasalar tatil havasında",
-   "ozet": "Küresel piyasalarda, Noel tatili nedeniyle birçok borsada işlem gerçekleşmezken, açık olan az sayıdaki borsada da likiditenin oldukça düşük olduğu görülüyor.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/kuresel-piyasalar-tatil-havasinda/4170551",
-   "zaman": "2026-12-25T09:08:37+03:00",
-   "kelimeler": [
-    "havas",
-    "kures",
-    "piyas",
-    "tatil"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "86b9246d1cef"
-  },
-  "2917300bee55": {
-   "id": "2917300bee55",
-   "kaynak": "TRT Haber",
-   "baslik": "İzmir'de kaçak kazı yapan 7 şüpheli gözaltına alındı",
-   "ozet": "İzmir'in Çeşme ilçesindeki sit alanında kaçak kazı yaparken yakalanan 7 şüpheli gözaltına alındı.",
-   "link": "https://www.trthaber.com/haber/turkiye/izmirde-kacak-kazi-yapan-7-supheli-gozaltina-alindi-967839.html",
-   "zaman": "2026-12-25T09:07:00+03:00",
-   "kelimeler": [
-    "alind",
-    "gozal",
-    "izmir",
-    "kacak",
-    "kazi",
-    "suphe",
-    "yapan"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "ec7fd051bf0b": {
-   "id": "ec7fd051bf0b",
-   "kaynak": "AA",
-   "baslik": "İş yeri dışında kurulan sözleşmelerin parasal sınırı yükseltildi",
-   "ozet": "İş yeri dışında kurulan sözleşmelerde uygulanacak parasal sınır, yeniden değerleme oranında artırıldı.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/is-yeri-disinda-kurulan-sozlesmelerin-parasal-siniri-yukseltildi/4170552",
-   "zaman": "2026-12-25T09:09:04+03:00",
-   "kelimeler": [
-    "disin",
-    "is",
-    "kurul",
-    "paras",
-    "sinir",
-    "sozle",
-    "yeri",
-    "yukse"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "b5c591feded4": {
-   "id": "b5c591feded4",
-   "kaynak": "AA",
-   "baslik": "Tüketici hakem heyetlerine başvurularda parasal limit 237 bin liraya çıkarıldı",
-   "ozet": "Tüketici hakem heyetlerine 2027 yılında yapılacak başvurular için parasal limit 237 bin liraya yükseltildi.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/tuketici-hakem-heyetlerine-basvurularda-parasal-limit-237-bin-liraya-cikarildi/4170558",
-   "zaman": "2026-12-25T09:13:30+03:00",
-   "kelimeler": [
-    "237",
-    "basvu",
-    "bin",
-    "cikar",
-    "hakem",
-    "heyet",
-    "limit",
-    "liray",
-    "paras",
-    "tuket"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "TRT Haber"
-   ]
-  },
   "47910717e527": {
    "id": "47910717e527",
    "kaynak": "Hürriyet",
@@ -16940,7 +16859,12 @@
     "van"
    ],
    "durum": "yeni",
-   "oncelikli": true
+   "oncelikli": true,
+   "diger_kaynaklar": [
+    "Hürriyet",
+    "TRT Haber",
+    "NTV"
+   ]
   },
   "ad24c3820582": {
    "id": "ad24c3820582",
@@ -22610,8 +22534,17 @@
     "yandi",
     "zemin"
    ],
-   "durum": "yeni",
-   "oncelikli": false
+   "durum": "paylasildi",
+   "oncelikli": false,
+   "paylasildi": "2026-12-28T09:19:43.638556+03:00",
+   "ig_id": "18015423506779760",
+   "reels_id": "17926863042242969",
+   "story_id": "18110712785352500",
+   "yorum_id": null,
+   "fb_id": null,
+   "fb_reels_id": "29941279515494363",
+   "slayt": 4,
+   "kanca": "FENERBAHÇE LOGOSU YANDI"
   },
   "bfc401e370a5": {
    "id": "bfc401e370a5",
@@ -25217,10 +25150,172 @@
     "su"
    ],
    "durum": "yeni",
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
+  },
+  "81572e4523ef": {
+   "id": "81572e4523ef",
+   "kaynak": "TRT Haber",
+   "baslik": "ABD'li Senatör Sanders, OpenAI CEO'su Altman'ın kıyamet senaryolarına karşı hazırlıklarını sorguladı",
+   "ozet": "ABD'li Senatör Bernie Sanders, OpenAI Üst Yöneticisi CEO Sam Altman'ın California'daki mülküne milyonlarca dolarlık enerji ve acil durum altyapısı kurdurmasını eleştirerek milyarderlerin \"kıyamet senaryolarına\" karşı neden hazırlık yaptıklarını sorguladı.",
+   "link": "https://www.trthaber.com/haber/dunya/abdli-senator-sanders-openai-ceosu-altmanin-kiyamet-senaryolarina-karsi-hazirliklarini-sorguladi-968082.html",
+   "zaman": "2026-12-28T09:00:00+03:00",
+   "kelimeler": [
+    "abd",
+    "altma",
+    "ceo",
+    "hazir",
+    "in",
+    "karsi",
+    "kiyam",
+    "li",
+    "opena",
+    "sande",
+    "senar",
+    "senat",
+    "sorgu",
+    "su"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "11ca10354b73"
+  },
+  "418435dc7c04": {
+   "id": "418435dc7c04",
+   "kaynak": "Hürriyet",
+   "baslik": "Van’da 4.4 büyüklüğünde deprem",
+   "ozet": "Son dakika... Van’da sabah saatlerinde 4.4 büyüklüğünde deprem meydana geldi.",
+   "link": "https://www.hurriyet.com.tr/gundem/vanda-4-4-buyuklugunde-deprem-43429188",
+   "zaman": "2026-12-28T09:01:00+03:00",
+   "kelimeler": [
+    "buyuk",
+    "depre",
+    "van"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "ce999973c1c1"
+  },
+  "433aeec740a9": {
+   "id": "433aeec740a9",
+   "kaynak": "TRT Haber",
+   "baslik": "Van'da 4,4 büyüklüğünde deprem",
+   "ozet": "Van'ın Muradiye ilçesine saat 08.54te 4.4 büyüklüğünde deprem meydana geldi.",
+   "link": "https://www.trthaber.com/haber/turkiye/vanda-44-buyuklugunde-deprem-968083.html",
+   "zaman": "2026-12-28T09:02:00+03:00",
+   "kelimeler": [
+    "buyuk",
+    "depre",
+    "van"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "ce999973c1c1"
+  },
+  "d234e2077f46": {
+   "id": "d234e2077f46",
+   "kaynak": "Hürriyet",
+   "baslik": "Bu belirtiler yalnızca grip olmayabilir: Uzmanından kış ayları için Covid-19 uyarısı",
+   "ozet": "Ateş, öksürük ve halsizliğin birçok solunum yolu enfeksiyonunda görüldüğünü aktaran Dr. Derya Deniz, özellikle nefes darlığı ve yüksek ateş durumlarında sağlık kuruluşuna başvurulması gerektiğini vurguladı.",
+   "link": "https://www.hurriyet.com.tr/gundem/bu-belirtiler-yalnizca-grip-olmayabilir-uzmanindan-kis-aylari-icin-covid-19-uyarisi-43429183",
+   "zaman": "2026-12-28T09:04:07+03:00",
+   "kelimeler": [
+    "19",
+    "aylar",
+    "belir",
+    "covid",
+    "grip",
+    "kis",
+    "olmay",
+    "uyari",
+    "uzman",
+    "yalni"
+   ],
+   "durum": "yeni",
    "oncelikli": false
+  },
+  "a336b9dc4e69": {
+   "id": "a336b9dc4e69",
+   "kaynak": "NTV",
+   "baslik": "Van'da 4,4 büyüklüğünde deprem",
+   "ozet": "Van'ın Muradiye ilçesinde saat 08.54'te 4,4 büyüklüğünde deprem meydana geldi.",
+   "link": "https://www.ntv.com.tr/turkiye/son-dakika-vanda-44-buyuklugunde-deprem-1757568",
+   "zaman": "2026-12-28T09:07:21+03:00",
+   "kelimeler": [
+    "buyuk",
+    "depre",
+    "van"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "ce999973c1c1"
+  },
+  "65a3866d4ba0": {
+   "id": "65a3866d4ba0",
+   "kaynak": "NTV",
+   "baslik": "Van'da deprem mi oldu? Az önce deprem Van'da nerede oldu? Van deprem Kandilli ve AFAD son depremler listesi 28 Aralık 2026",
+   "ozet": "Son dakika Van deprem haberleri.. Van'da deprem mi oldu? Az önce deprem Van'da nerede oldu? Van Kandilli ve AFAD son depremler.. 28 Aralık 2026 Van deprem son dakika haberleri haberin detayında... Artçı deprem mi oldu Van'da? Van son deprem büyüklüğü ne kadar?",
+   "link": "https://www.ntv.com.tr/turkiye/son-dakika-vanda-deprem-mi-oldu-az-once-deprem-vanda-nerede-oldu-van-deprem-kandilli-ve-afad-son-depremler-listesi-28-aralik-2026-1757572",
+   "zaman": "2026-12-28T09:10:00+03:00",
+   "kelimeler": [
+    "2026",
+    "28",
+    "afad",
+    "arali",
+    "az",
+    "depre",
+    "kandi",
+    "liste",
+    "nered",
+    "van"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "26cced85a88b"
+  },
+  "3a246fc6ef26": {
+   "id": "3a246fc6ef26",
+   "kaynak": "NTV",
+   "baslik": "31 yıllık kabusu spor tutkusuyla bitirdi: Yeni bir hayata başladı",
+   "ozet": "Kumar bağımlılığı nedeniyle ailesini ve işini kaybeden, yıllarca karanlık bir dönemden geçen Diyarbakırlı 54 yaşındaki Akın Değirmenciler, 31 yıllık bağımlılığını tedavi ve spor sayesinde yendi",
+   "link": "https://www.ntv.com.tr/turkiye/video-31-yillik-kabusu-spor-tutkusuyla-bitirdi-yeni-bir-hayata-basladi-1757569",
+   "zaman": "2026-12-28T09:12:46+03:00",
+   "kelimeler": [
+    "31",
+    "basla",
+    "bitir",
+    "hayat",
+    "kabus",
+    "spor",
+    "tutku",
+    "yeni",
+    "yilli"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "0e86e20bd90e": {
+   "id": "0e86e20bd90e",
+   "kaynak": "AA",
+   "baslik": "Van'da 4,4 büyüklüğünde deprem",
+   "ozet": "Van'ın Muradiye ilçesinde saat 08.54'te 4,4 büyüklüğünde deprem meydana geldi.",
+   "link": "https://www.aa.com.tr/tr/gundem/vanda-4-4-buyuklugunde-deprem/4172859",
+   "zaman": "2026-12-28T09:13:56+03:00",
+   "kelimeler": [
+    "buyuk",
+    "depre",
+    "van"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "ce999973c1c1"
   }
  },
  "kayit": [
+  "28.12 09:19:43  Paylaşıldı (otomatik, 4 slaytlık karusel + Reels + Story + Facebook_reels): XHABER · Sahaya atılan meşaleler nedeniyle zemindeki Fenerbahçe logosu yandı.",
+  "28.12 09:16:42  2 yeni haber",
   "28.12 09:01:34  5 yeni haber",
   "28.12 08:46:09  5 yeni haber",
   "28.12 08:31:23  2 yeni haber",
@@ -25418,9 +25513,7 @@
   "26.12 04:31:26  1 yeni haber",
   "26.12 04:16:14  1 yeni haber",
   "26.12 04:01:35  1 yeni haber",
-  "26.12 03:16:04  3 yeni haber",
-  "26.12 02:46:07  1 yeni haber",
-  "26.12 02:16:02  3 yeni haber"
+  "26.12 03:16:04  3 yeni haber"
  ],
  "otomatik": false
 }
