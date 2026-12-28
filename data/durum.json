@@ -1,49 +1,5 @@
 {
  "haberler": {
-  "21edde0bd196": {
-   "id": "21edde0bd196",
-   "kaynak": "TRT Haber",
-   "baslik": "İskeleden denize düşen kişi kurtarıldı",
-   "ozet": "Çanakkale'nin Gelibolu ilçesinde iskeleden denize düşen kişi ekiplerce kurtarıldı.",
-   "link": "https://www.trthaber.com/haber/turkiye/iskeleden-denize-dusen-kisi-kurtarildi-967820.html",
-   "zaman": "2026-12-25T04:41:00+03:00",
-   "kelimeler": [
-    "deniz",
-    "dusen",
-    "iskel",
-    "kisi",
-    "kurta"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "d41dfecaee7e": {
-   "id": "d41dfecaee7e",
-   "kaynak": "TRT Haber",
-   "baslik": "Şehit Eren Bülbül ve annesine hakaret içerikli paylaşım yapan kişi yakalandı",
-   "ozet": "Trabzon'un Maçka ilçesi kırsalında, teröristlerle çıkan çatışma sırasında şehit olan kahraman Eren Bülbül'ün hatırasına ve annesine yönelik hakaret içerikli paylaşımlar yaptığı belirlenen kişi gözaltına alındı.",
-   "link": "https://www.trthaber.com/haber/turkiye/sehit-eren-bulbul-ve-annesine-hakaret-icerikli-paylasim-yapan-kisi-yakalandi-967821.html",
-   "zaman": "2026-12-25T04:45:00+03:00",
-   "kelimeler": [
-    "annes",
-    "bulbu",
-    "eren",
-    "hakar",
-    "iceri",
-    "kisi",
-    "payla",
-    "sehit",
-    "yakal",
-    "yapan"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "Sözcü",
-    "Hürriyet",
-    "NTV"
-   ]
-  },
   "7089dd1b2334": {
    "id": "7089dd1b2334",
    "kaynak": "TRT Haber",
@@ -25155,7 +25111,10 @@
     "ulkem"
    ],
    "durum": "yeni",
-   "oncelikli": true
+   "oncelikli": true,
+   "diger_kaynaklar": [
+    "AA"
+   ]
   },
   "36f00d34c67a": {
    "id": "36f00d34c67a",
@@ -25197,6 +25156,27 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "d2c3ab199f6e"
+  },
+  "6faf36d394e7": {
+   "id": "6faf36d394e7",
+   "kaynak": "AA",
+   "baslik": "Trump, Fed'i ABD'nin \"en büyük ve en tehlikeli düşmanı\" olarak nitelendirdi",
+   "ozet": "ABD Başkanı Donald Trump, ABD'nin dünyadaki en düşük faiz oranına sahip olması gerektiğini savunarak, ABD Merkez Bankasını (Fed) ülkenin \"en büyük ve en tehlikeli düşmanı\" olarak nitelendirdi.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/trump-fedi-abdnin-en-buyuk-ve-en-tehlikeli-dusmani-olarak-nitelendirdi/4172834",
+   "zaman": "2026-12-28T04:25:08+03:00",
+   "kelimeler": [
+    "abd",
+    "buyuk",
+    "dusma",
+    "fed",
+    "nin",
+    "nitel",
+    "tehli",
+    "trump"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "de78189d3f7e"
   }
  },
  "kayit": [
