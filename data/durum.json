@@ -73,26 +73,6 @@
    "durum": "yeni",
    "oncelikli": false
   },
-  "1ae039a4536a": {
-   "id": "1ae039a4536a",
-   "kaynak": "TRT Haber",
-   "baslik": "Sabiha Gökçen Havalimanı'nın ikinci pisti 3 yaşında",
-   "ozet": "İstanbul Sabiha Gökçen Havalimanı'nda ikinci pistin hizmete açılmasının üzerinden 3 yıl geçti. Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, Sabiha Gökçen Havalimanı'nda bu yılın ilk 11 ayında hizmet verilen yolcu sayısının, 46 milyon 979 bin 631'e ulaştığını açıkladı.",
-   "link": "https://www.trthaber.com/haber/ekonomi/sabiha-gokcen-havalimaninin-ikinci-pisti-3-yasinda-967928.html",
-   "zaman": "2026-12-25T22:55:00+03:00",
-   "kelimeler": [
-    "gokce",
-    "haval",
-    "ikinc",
-    "nin",
-    "pisti",
-    "sabih",
-    "yasin"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "2ee9322bbdd8"
-  },
   "db584fe96a66": {
    "id": "db584fe96a66",
    "kaynak": "TRT Haber",
@@ -24904,7 +24884,8 @@
    "durum": "yeni",
    "oncelikli": false,
    "diger_kaynaklar": [
-    "AA"
+    "AA",
+    "NTV"
    ]
   },
   "fa080496b25c": {
@@ -25068,9 +25049,109 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "538b6805e3dd": {
+   "id": "538b6805e3dd",
+   "kaynak": "AA",
+   "baslik": "Kayseri'de fabrikada çıkan yangın söndürüldü",
+   "ozet": "Kayseri Organize Sanayi Bölgesi'ndeki (OSB) çelik fabrikasında çıkan yangın söndürüldü.",
+   "link": "https://www.aa.com.tr/tr/gundem/kayseride-fabrikada-cikan-yangin-sonduruldu/4173946",
+   "zaman": "2026-12-28T21:16:08+03:00",
+   "kelimeler": [
+    "cikan",
+    "fabri",
+    "kayse",
+    "sondu",
+    "yangi"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "ab2b2300c5fc"
+  },
+  "ee62c737d376": {
+   "id": "ee62c737d376",
+   "kaynak": "AA",
+   "baslik": "Cristiano Ronaldo'dan Arda Güler'e övgü",
+   "ozet": "Dünya futbolunun efsanelerinden 41 yaşındaki Portekizli oyuncu Cristiano Ronaldo, Real Madrid'de forma giyen 21 yaşındaki milli futbolcu Arda Güler'i, futbolun gelecekteki en büyük yıldızları arasında gördüğünü söyledi.",
+   "link": "https://www.aa.com.tr/tr/spor/cristiano-ronaldodan-arda-gulere-ovgu/4174000",
+   "zaman": "2026-12-28T22:49:33+03:00",
+   "kelimeler": [
+    "arda",
+    "crist",
+    "dan",
+    "guler",
+    "ovgu",
+    "ronal"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "81776a363acc": {
+   "id": "81776a363acc",
+   "kaynak": "AA",
+   "baslik": "Hakkari'de etkili olan kar nedeniyle eğitime bir gün ara verildi",
+   "ozet": "Hakkari'de etkili olan kar yağışı nedeniyle kent merkezi ve Yüksekova ilçesindeki okullarda eğitime bir gün ara verildi.",
+   "link": "https://www.aa.com.tr/tr/gundem/hakkaride-etkili-olan-kar-nedeniyle-egitime-bir-gun-ara-verildi/4174001",
+   "zaman": "2026-12-28T22:49:42+03:00",
+   "kelimeler": [
+    "ara",
+    "egiti",
+    "etkil",
+    "gun",
+    "hakka",
+    "kar",
+    "neden",
+    "veril"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "0ad488ed316b": {
+   "id": "0ad488ed316b",
+   "kaynak": "NTV",
+   "baslik": "Bakan Çiftçi'den kimlik kartı uyarısı. 8 milyondan fazla kişiyi ilgilendiriyor",
+   "ozet": "İçişleri Bakanı Mustafa Çiftçi, kimlik kartlarının geçerlilik süresinin 10 yılla sınırlandırıldığını hatırlatarak, geçerlilik süresi tamamlanan kimlik kartlarının yenilenmesi çağrısı yaptı.",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-bakan-ciftciden-kimlik-karti-uyarisi-8-milyondan-fazla-kisiyi-ilgilendiriyor-1757685",
+   "zaman": "2026-12-28T22:53:03+03:00",
+   "kelimeler": [
+    "bakan",
+    "ciftc",
+    "den",
+    "fazla",
+    "ilgil",
+    "karti",
+    "kimli",
+    "kisiy",
+    "milyo",
+    "uyari"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "d88c0fe2391b"
+  },
+  "564a0f45032b": {
+   "id": "564a0f45032b",
+   "kaynak": "AA",
+   "baslik": "Galatasaray Kulübü Başkanı Özbek: Kadın basketbolda bu sene çok iddialıyız",
+   "ozet": "Galatasaray Kulübü Başkanı Dursun Özbek, \"Kadın basketbolda bu sene çok iddialıyız. Nitekim Türkiye Kupası'nı da bu sene müzemize götürdük.\" dedi.",
+   "link": "https://www.aa.com.tr/tr/spor/galatasaray-kulubu-baskani-ozbek-kadin-basketbolda-bu-sene-cok-iddialiyiz/4174007",
+   "zaman": "2026-12-28T22:58:06+03:00",
+   "kelimeler": [
+    "baska",
+    "baske",
+    "galat",
+    "iddia",
+    "kadin",
+    "kulub",
+    "ozbek",
+    "sene"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "28.12 23:01:37  3 yeni haber",
   "28.12 22:46:14  1 yeni haber",
   "28.12 22:31:17  1 yeni haber",
   "28.12 22:16:20  3 yeni haber",
@@ -25269,8 +25350,7 @@
   "26.12 19:46:07  2 yeni haber",
   "26.12 19:39:13  1 yeni haber",
   "26.12 19:31:28  3 yeni haber",
-  "26.12 19:18:16  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): AA · Van'da depremlerin ardından 1308 bağımsız bölümün ağır hasarlı ve yıkı",
-  "26.12 19:16:10  2 yeni haber"
+  "26.12 19:18:16  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): AA · Van'da depremlerin ardından 1308 bağımsız bölümün ağır hasarlı ve yıkı"
  ],
  "otomatik": false
 }
