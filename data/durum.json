@@ -1,27 +1,5 @@
 {
  "haberler": {
-  "cab093859cef": {
-   "id": "cab093859cef",
-   "kaynak": "AA",
-   "baslik": "Fenerbahçe Tarfin, Halkbank Kadınlar Türkiye Kupası'nda finale yükseldi",
-   "ozet": "Halkbank Kadınlar Basketbol Türkiye Kupası yarı finalinde Fenerbahçe Tarfin, Nesibe Aydın Okulları'nı 88-55 yenerek finalde Galatasaray Çağdaş Faktoring'in rakibi oldu.",
-   "link": "https://www.aa.com.tr/tr/spor/fenerbahce-tarfin-halkbank-kadinlar-turkiye-kupasinda-finale-yukseldi/4171356",
-   "zaman": "2026-12-25T22:39:03+03:00",
-   "kelimeler": [
-    "fener",
-    "final",
-    "halkb",
-    "kadin",
-    "kupas",
-    "nda",
-    "tarfi",
-    "turki",
-    "yukse"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "9b99b6a72ba3"
-  },
   "4844ff082727": {
    "id": "4844ff082727",
    "kaynak": "TRT Haber",
@@ -24924,7 +24902,10 @@
     "uyari"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "AA"
+   ]
   },
   "fa080496b25c": {
    "id": "fa080496b25c",
@@ -25046,9 +25027,51 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "f6bbf2847af3": {
+   "id": "f6bbf2847af3",
+   "kaynak": "AA",
+   "baslik": "Bakan Çiftçi'den kimlik kartlarının geçerlilik süresine ilişkin uyarı",
+   "ozet": "İçişleri Bakanı Mustafa Çiftçi, yılın son günlerine yaklaşılırken 10 yıllık geçerlilik süresi dolmak üzere olan kimlik kartlarının yenilenmesi gerektiğini bildirdi.",
+   "link": "https://www.aa.com.tr/tr/gundem/bakan-ciftciden-kimlik-kartlarinin-gecerlilik-suresine-iliskin-uyari/4173975",
+   "zaman": "2026-12-28T22:08:26+03:00",
+   "kelimeler": [
+    "bakan",
+    "ciftc",
+    "den",
+    "gecer",
+    "ilisk",
+    "kartl",
+    "kimli",
+    "sures",
+    "uyari"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "d88c0fe2391b"
+  },
+  "cd2de271eece": {
+   "id": "cd2de271eece",
+   "kaynak": "AA",
+   "baslik": "ABD'nin saldırısının ardından Kübalılar yaşadıklarını anlattı",
+   "ozet": "ABD'nin Küba'nın başkenti Havana'ya düzenlediği hava saldırısının ardından yıkımın boyutları ortaya çıkarken, Kübalılar yaşadıklarını dile getirdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/abdnin-saldirisinin-ardindan-kubalilar-yasadiklarini-anlatti/4173984",
+   "zaman": "2026-12-28T22:27:43+03:00",
+   "kelimeler": [
+    "abd",
+    "anlat",
+    "ardin",
+    "kubal",
+    "nin",
+    "saldi",
+    "yasad"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "28.12 22:46:14  1 yeni haber",
   "28.12 22:31:17  1 yeni haber",
   "28.12 22:16:20  3 yeni haber",
   "28.12 22:02:01  1 yeni haber",
@@ -25247,8 +25270,7 @@
   "26.12 19:39:13  1 yeni haber",
   "26.12 19:31:28  3 yeni haber",
   "26.12 19:18:16  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): AA · Van'da depremlerin ardından 1308 bağımsız bölümün ağır hasarlı ve yıkı",
-  "26.12 19:16:10  2 yeni haber",
-  "26.12 19:02:05  3 yeni haber"
+  "26.12 19:16:10  2 yeni haber"
  ],
  "otomatik": false
 }
