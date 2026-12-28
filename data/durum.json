@@ -523,30 +523,6 @@
    "durum": "yeni",
    "oncelikli": false
   },
-  "48fb966186b5": {
-   "id": "48fb966186b5",
-   "kaynak": "TRT Haber",
-   "baslik": "İşgalci İsrail, Batı Şeria'daki 59 yasa dışı yerleşim yerinin adını değiştirdi",
-   "ozet": "Katil İsrail Batı Şeria'daki işgali kalıcı hale getirme girişimleri kapsamında 2023 yılından bu yana 59 yasa dışı yerleşim yeri ve yerleşim projesinin adını değiştirdi.",
-   "link": "https://www.trthaber.com/haber/dunya/isgalci-israil-bati-seriadaki-59-yasa-disi-yerlesim-yerinin-adini-degistirdi-967940.html",
-   "zaman": "2026-12-26T02:31:00+03:00",
-   "kelimeler": [
-    "59",
-    "adini",
-    "bati",
-    "daki",
-    "degis",
-    "disi",
-    "isgal",
-    "israi",
-    "seria",
-    "yasa",
-    "yerin",
-    "yerle"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "9453d4d3b885": {
    "id": "9453d4d3b885",
    "kaynak": "TRT Haber",
@@ -24725,7 +24701,10 @@
     "ulast"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "AA"
+   ]
   },
   "7fd1f295ae90": {
    "id": "7fd1f295ae90",
@@ -24878,9 +24857,63 @@
    ],
    "durum": "yeni",
    "oncelikli": true
+  },
+  "d51bddceeda0": {
+   "id": "d51bddceeda0",
+   "kaynak": "AA",
+   "baslik": "Gazze Sağlık Bakanlığı Genel Müdürü Burş: Ey dünya, 75 bin şehide ulaştık",
+   "ozet": "Gazze'deki Sağlık Bakanlığı Genel Müdürü Münir el-Burş, İsrail'in 3 yıl 2 ayı aşkın süredir Gazze Şeridi'nde yürüttüğü soykırımda can kaybının 75 bine ulaştığını belirterek, İslam alemine ve uluslararası topluma harekete geçme çağrısında bulundu.",
+   "link": "https://www.aa.com.tr/tr/dunya/gazze-saglik-bakanligi-genel-muduru-burs-ey-dunya-75-bin-sehide-ulastik/4174063",
+   "zaman": "2026-12-29T00:25:21+03:00",
+   "kelimeler": [
+    "75",
+    "bakan",
+    "bin",
+    "burs",
+    "dunya",
+    "ey",
+    "gazze",
+    "genel",
+    "mudur",
+    "sagli",
+    "sehid",
+    "ulast"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "3aa1ed418ec9"
+  },
+  "0b5ab15d7077": {
+   "id": "0b5ab15d7077",
+   "kaynak": "XHABER",
+   "baslik": "Menderes Samancılar, Haluk Bilginer’in başlattığı “Türk sineması mı, Türkiye sineması mı?” tartışmasına tepki gösterdi:",
+   "ozet": "“Bu kadar fon krizi varken derdimiz bu mu?”",
+   "link": "https://t.me/sahinozkan000/31529",
+   "zaman": "2026-12-29T02:25:56+03:00",
+   "tg_kanal": "sahinozkan000",
+   "tg_metin": "Menderes Samancılar, Haluk Bilginer’in başlattığı “Türk sineması mı, Türkiye sineması mı?” tartışmasına tepki gösterdi:\n“Bu kadar fon krizi varken derdimiz bu mu?”",
+   "tg_foto_url": "https://cdn4.telesco.pe/file/MOnACAqDdkRhhwu3CEGItQOSulv6hH6jyt77uR8urBlaFv-7NZ-BufvrsVlKlQOvyCAvtW0hEIbOBEE11h9U_1whezvwcJbmFY3st-7PEXY8NQN5Y2vWGhEoSelspfLMyhpZSsITT1kwo_AufwdFtbHrhO2TaQ91ZhCq0zOxPBBDAdYIFay2kD1OOVYsriljsm3jzZWrReqGhkgE11Taw1wIiidHeRyfGtEMhdMcs-jXsK6jcOV1osq4RJuG7I0B4Rmg4q4d_5Xw4Ua9rqS-19P2zI73r3QTtg0VA_4V04tvL2j_KdeF5uix3cPGf5psqxBZsUh4mswoJ-FGZjP3xQ",
+   "tg_video_url": "",
+   "kelimeler": [
+    "basla",
+    "bilgi",
+    "goste",
+    "haluk",
+    "in",
+    "mende",
+    "saman",
+    "sinem",
+    "tarti",
+    "tepki",
+    "turk",
+    "turki"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "29.12 02:31:32  1 yeni haber",
   "29.12 02:16:04  1 yeni haber",
   "29.12 01:16:05  1 yeni haber",
   "29.12 01:03:47  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): Hürriyet · Sağlık turizminde yönetmelik değişikliği Resmî Gazete’de yayımlandı",
@@ -25079,8 +25112,7 @@
   "26.12 22:31:24  1 yeni haber",
   "26.12 22:16:45  1 yeni haber",
   "26.12 21:46:11  3 yeni haber",
-  "26.12 21:31:20  3 yeni haber",
-  "26.12 21:16:09  1 yeni haber"
+  "26.12 21:31:20  3 yeni haber"
  ],
  "otomatik": false
 }
