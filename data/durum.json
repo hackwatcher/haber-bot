@@ -1,70 +1,5 @@
 {
  "haberler": {
-  "c6a1dae76c0e": {
-   "id": "c6a1dae76c0e",
-   "kaynak": "TRT Haber",
-   "baslik": "Başkalarıyla vakit geçirmek, sonrasında bile enerjiyi artırıyor ve yorgunluğu azaltıyor",
-   "ozet": "Başkalarıyla daha fazla vakit geçirdikçe tükenen \"sosyal pil\" hissi pek çok kişi için tanıdık olabilir. Ancak yeni bir araştırma, arkadaşlar, aile ve tanıdıklarla yüz yüze bağlantı kurmanın faydalı olabileceğini de öne sürüyor.",
-   "link": "https://www.trthaber.com/haber/dunya/baskalariyla-vakit-gecirmek-sonrasinda-bile-enerjiyi-artiriyor-ve-yorgunlugu-azaltiyor-967833.html",
-   "zaman": "2026-12-25T07:10:00+03:00",
-   "kelimeler": [
-    "artir",
-    "azalt",
-    "baska",
-    "bile",
-    "enerj",
-    "gecir",
-    "sonra",
-    "vakit",
-    "yorgu"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "351a604499e7": {
-   "id": "351a604499e7",
-   "kaynak": "TRT Haber",
-   "baslik": "İçişleri Bakanlığından 12 il için 'sarı' kodlu uyarı",
-   "ozet": "İçişleri Bakanlığı, bazı illerde beklenen kuvvetli yağış ve fırtına dolayısıyla \"sarı\" kodlu meteorolojik uyarıda bulundu.",
-   "link": "https://www.trthaber.com/haber/turkiye/icisleri-bakanligindan-12-il-icin-sari-kodlu-uyari-967834.html",
-   "zaman": "2026-12-25T07:12:00+03:00",
-   "kelimeler": [
-    "12",
-    "bakan",
-    "icisl",
-    "il",
-    "kodlu",
-    "sari",
-    "uyari"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "AA",
-    "Hürriyet"
-   ]
-  },
-  "589a263ee7f8": {
-   "id": "589a263ee7f8",
-   "kaynak": "AA",
-   "baslik": "İçişleri Bakanlığından bazı iller için \"sarı\" kodlu meteorolojik uyarı",
-   "ozet": "İçişleri Bakanlığı, bazı illerde beklenen kuvvetli yağış ve fırtına dolayısıyla \"sarı\" kodlu meteorolojik uyarıda bulundu.",
-   "link": "https://www.aa.com.tr/tr/gundem/icisleri-bakanligindan-bazi-iller-icin-sari-kodlu-meteorolojik-uyari/4170537",
-   "zaman": "2026-12-25T07:13:33+03:00",
-   "kelimeler": [
-    "bakan",
-    "bazi",
-    "icisl",
-    "iller",
-    "kodlu",
-    "meteo",
-    "sari",
-    "uyari"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "351a604499e7"
-  },
   "b4d4a1b97396": {
    "id": "b4d4a1b97396",
    "kaynak": "Hürriyet",
@@ -19783,7 +19718,8 @@
    "durum": "yeni",
    "oncelikli": true,
    "diger_kaynaklar": [
-    "TRT Haber"
+    "TRT Haber",
+    "Hürriyet"
    ]
   },
   "6a4d9056f74c": {
@@ -19850,7 +19786,8 @@
    "oncelikli": true,
    "diger_kaynaklar": [
     "NTV",
-    "BBC Türkçe"
+    "BBC Türkçe",
+    "Hürriyet"
    ]
   },
   "51cc38f0d68f": {
@@ -20211,7 +20148,8 @@
     "zorla"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "9764b30577d5": {
    "id": "9764b30577d5",
@@ -21796,7 +21734,10 @@
     "yikim"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "0c154532e6bc": {
    "id": "0c154532e6bc",
@@ -24729,9 +24670,206 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "fa8917e8db75"
+  },
+  "c3c70489a140": {
+   "id": "c3c70489a140",
+   "kaynak": "TRT Haber",
+   "baslik": "Katil İsrail'in yıkıma uğrattığı Gazze'de yeni yağışlı hava dalgası nedeniyle alarm seviyesi en üst düzeye çıkarıldı",
+   "ozet": "Terörist İsrail saldırıları ve ablukası altındaki Gazze Şeridi'nde yarın etkili olması beklenen fırtına ve yağışlı hava dalgası öncesinde en üst düzey alarm durumu ilan edildi.",
+   "link": "https://www.trthaber.com/haber/dunya/katil-israilin-yikima-ugrattigi-gazzede-yeni-yagisli-hava-dalgasi-nedeniyle-alarm-seviyesi-en-ust-duzeye-cikarildi-968069.html",
+   "zaman": "2026-12-28T06:26:00+03:00",
+   "kelimeler": [
+    "alarm",
+    "cikar",
+    "dalga",
+    "duzey",
+    "gazze",
+    "hava",
+    "in",
+    "israi",
+    "katil",
+    "neden",
+    "seviy",
+    "ugrat",
+    "ust",
+    "yagis",
+    "yeni",
+    "yikim"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "651dce1456a1"
+  },
+  "855ba6e309ab": {
+   "id": "855ba6e309ab",
+   "kaynak": "Hürriyet",
+   "baslik": "Dervişoğlu: Terzi işi siyaset yapacağız",
+   "ozet": "İYİ Parti Genel Başkanı Müsavat Dervişoğlu, her seçim bölgesine uygun bir metot belirleyeceklerini söyleyerek seçim startı verdi.",
+   "link": "https://www.hurriyet.com.tr/gundem/dervisoglu-terzi-isi-siyaset-yapacagiz-43429065",
+   "zaman": "2026-12-28T07:00:00+03:00",
+   "kelimeler": [
+    "dervi",
+    "isi",
+    "siyas",
+    "terzi",
+    "yapac"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "fadc6bd299da": {
+   "id": "fadc6bd299da",
+   "kaynak": "Hürriyet",
+   "baslik": "Ankara’da ‘Kızılca Gün’ün 107. yılı",
+   "ozet": "Büyük Önder Mustafa Kemal Atatürk’ün 27 Aralık 1919’da Ankara’ya gelişinin üzerinden 107 yıl geçti. Ankara’nın tarihine altın harflerle yazılan 27 Aralık 1919’un 107’nci yıldönümünde başkentte Kızılcagün heyecanı yaşandı.",
+   "link": "https://www.hurriyet.com.tr/gundem/ankarada-kizilca-gunun-107-yili-43429066",
+   "zaman": "2026-12-28T07:00:00+03:00",
+   "kelimeler": [
+    "107",
+    "ankar",
+    "gun",
+    "kizil",
+    "un",
+    "yili"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "f56900644e05": {
+   "id": "f56900644e05",
+   "kaynak": "Hürriyet",
+   "baslik": "Bahçeli’den ‘Barış 2027: Tam Not’",
+   "ozet": "MHP Genel Başkanı Devlet Bahçeli, “Barış 2027: Tam Not” başlıklı mesaj yayınlayarak, “2027’de kan dursun. Türk Barışı tüm dünyayı umutla doldursun. İlk adımı atmaya, ilk eli uzatmaya, sorumluluk üstlenmeye talibiz” çağrısında bulundu.",
+   "link": "https://www.hurriyet.com.tr/gundem/bahceliden-baris-2027-tam-not-43429067",
+   "zaman": "2026-12-28T07:00:00+03:00",
+   "kelimeler": [
+    "2027",
+    "bahce",
+    "baris",
+    "den",
+    "not",
+    "tam"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "3535f057eae7": {
+   "id": "3535f057eae7",
+   "kaynak": "Hürriyet",
+   "baslik": "İçişleri’nden sıfır atık seferberliği",
+   "ozet": "İçişleri Bakanlığı, merkez ve taşra teşkilatlarıyla birlikte “sıfır atık” seferberliği başlattı.",
+   "link": "https://www.hurriyet.com.tr/gundem/icislerinden-sifir-atik-seferberligi-43429068",
+   "zaman": "2026-12-28T07:00:00+03:00",
+   "kelimeler": [
+    "atik",
+    "icisl",
+    "nden",
+    "sefer",
+    "sifir"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "f346a7885f01": {
+   "id": "f346a7885f01",
+   "kaynak": "Hürriyet",
+   "baslik": "795 kazıdan 11 bin eser müzelere",
+   "ozet": "2026’da Türkiye genelinde 795 arkeolojik kazı ve araştırma gerçekleştirildi. Hitit tabletlerinden Athena heykeline kadar müzelere 11 bin 300 eser kazandırıldı.",
+   "link": "https://www.hurriyet.com.tr/gundem/795-kazidan-11-bin-eser-muzelere-43429091",
+   "zaman": "2026-12-28T07:00:00+03:00",
+   "kelimeler": [
+    "11",
+    "795",
+    "bin",
+    "eser",
+    "kazid",
+    "muzel"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "c95c908dd259"
+  },
+  "f0a0ebd716d4": {
+   "id": "f0a0ebd716d4",
+   "kaynak": "Hürriyet",
+   "baslik": "Muradiye afet bölgesi",
+   "ozet": "TARIM ve Orman Bakanı İbrahim Yumaklı, Van'da depremlerin merkez üssü olan Muradiye ilçesinin tamamının afet bölgesi ilan edildiğini açıkladı. Bakan Yumaklı depremin etkilediği Muradiye’de değerlendirme toplantısına katıldı.",
+   "link": "https://www.hurriyet.com.tr/gundem/muradiye-afet-bolgesi-43429096",
+   "zaman": "2026-12-28T07:00:00+03:00",
+   "kelimeler": [
+    "afet",
+    "bolge",
+    "murad"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "c19b7ff72646"
+  },
+  "0e2968ed74b5": {
+   "id": "0e2968ed74b5",
+   "kaynak": "Hürriyet",
+   "baslik": "Yuva yıkan talep",
+   "ozet": "70 yaşındaki işinsanı H.S., 32 yıllık eşi, 2 çocuğunun annesi 60 yaşındaki E.S.’nin ‘damat botoksu’ yaptırması için kendisine baskı uyguladığını, sürekli aşağıladığını ve psikolojik şiddet uyguladığını iddia ederek boşanma davası açtı.",
+   "link": "https://www.hurriyet.com.tr/gundem/yuva-yikan-talep-43429098",
+   "zaman": "2026-12-28T07:00:00+03:00",
+   "kelimeler": [
+    "talep",
+    "yikan",
+    "yuva"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "9db0a85a200f": {
+   "id": "9db0a85a200f",
+   "kaynak": "Hürriyet",
+   "baslik": "İntihar yalanını fizikçiler bozdu",
+   "ozet": "Evliliğine karşı çıktığı kızı Bilge Eroğlu’nu tartışma sonrası ikinci kattaki evinin balkonundan atarak öldüren ve olaya intihar süsü vermeye çalışan baba Osman Eroğlu, indirimsiz ağırlaştırılmış müebbet hapis cezasına çarptırıldı.",
+   "link": "https://www.hurriyet.com.tr/gundem/intihar-yalanini-fizikciler-bozdu-43429100",
+   "zaman": "2026-12-28T07:00:00+03:00",
+   "kelimeler": [
+    "bozdu",
+    "fizik",
+    "intih",
+    "yalan"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "9dfc8de9c39e": {
+   "id": "9dfc8de9c39e",
+   "kaynak": "Hürriyet",
+   "baslik": "Çekçeklerin ardındaki hayatlar",
+   "ozet": "5 Ocak’ta ‘Türkiye Bağımsız Atık Toplayıcıları Çalıştayı’ öncesi geri dönüşüm işçileriyle görüştük. İstanbul’da sayıları 20 bini buluyor. İnsanca çalışma koşulları, sosyal güvence ve biraz anlayış istiyorlar...",
+   "link": "https://www.hurriyet.com.tr/gundem/cekceklerin-ardindaki-hayatlar-43429111",
+   "zaman": "2026-12-28T07:00:00+03:00",
+   "kelimeler": [
+    "ardin",
+    "cekce",
+    "hayat"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "2545a29f84bb": {
+   "id": "2545a29f84bb",
+   "kaynak": "Hürriyet",
+   "baslik": "Antalya’da ‘sarı’ afet",
+   "ozet": "METEOROLOJİ Genel Müdürlüğü ile Afet ve Acil Durum Yönetimi Başkanlığı’nca kuvvetli yağış ve fırtına nedeniyle ‘sarı’ kodlu uyarı yapılan Antalya’da dün sabah saatlerinden itibaren sağanak etkili oldu.",
+   "link": "https://www.hurriyet.com.tr/gundem/antalyada-sari-afet-43429113",
+   "zaman": "2026-12-28T07:00:00+03:00",
+   "kelimeler": [
+    "afet",
+    "antal",
+    "sari"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "fe72306a1af5"
   }
  },
  "kayit": [
+  "28.12 07:16:10  7 yeni haber",
   "28.12 07:03:54  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): TRT Haber · Trump: Ülkemizin en büyük ve en tehlikeli düşmanı Fed'dir",
   "28.12 05:16:37  1 yeni haber",
   "28.12 04:31:31  1 yeni haber",
@@ -24930,8 +25068,7 @@
   "26.12 01:04:23  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): NTV · Bilirkişi ve tanık ücret tarifeleri yenilendi",
   "26.12 01:01:37  2 yeni haber",
   "26.12 00:46:31  5 yeni haber",
-  "26.12 00:34:05  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): AA · Yeni nesil suç örgütlerine yönelik Ankara merkezli operasyonda 24 şüph",
-  "26.12 00:31:20  2 yeni haber"
+  "26.12 00:34:05  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): AA · Yeni nesil suç örgütlerine yönelik Ankara merkezli operasyonda 24 şüph"
  ],
  "otomatik": false
 }
