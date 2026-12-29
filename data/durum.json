@@ -1,90 +1,5 @@
 {
  "haberler": {
-  "f273d745e186": {
-   "id": "f273d745e186",
-   "kaynak": "AA",
-   "baslik": "SETA'nın \"2026 Türk Dış Politikası\" belgeseli yayımlandı",
-   "ozet": "Siyaset, Ekonomi ve Toplum Araştırmaları Vakfı (SETA), 2026'da yaşanan bölgesel krizleri ve diplomasi trafiğini merkeze alan \"2026 Türk Dış Politikası\" başlıklı belgeseli yayımladı.",
-   "link": "https://www.aa.com.tr/tr/kultur/setanin-2026-turk-dis-politikasi-belgeseli-yayimlandi/4171809",
-   "zaman": "2026-12-26T16:19:20+03:00",
-   "kelimeler": [
-    "2026",
-    "belge",
-    "dis",
-    "nin",
-    "polit",
-    "seta",
-    "turk",
-    "yayim"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "58792c189fa1": {
-   "id": "58792c189fa1",
-   "kaynak": "AA",
-   "baslik": "Bakan Kacır'dan SOM seyir füzesi \"ŞAHİN\"in hedefini tam isabetle vurmasına ilişkin paylaşım",
-   "ozet": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, SOM seyir füzesi \"ŞAHİN\"in Bayraktar AKINCI'dan gerçekleştirilen ilk atış testinde hedefini tam isabetle vurduğunu belirtti.",
-   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/bakan-kacirdan-som-seyir-fuzesi-sahinin-hedefini-tam-isabetle-vurmasina-iliskin-paylasim/4171810",
-   "zaman": "2026-12-26T16:20:06+03:00",
-   "kelimeler": [
-    "bakan",
-    "dan",
-    "fuzes",
-    "hedef",
-    "ilisk",
-    "in",
-    "isabe",
-    "kacir",
-    "payla",
-    "sahin",
-    "seyir",
-    "som",
-    "tam",
-    "vurma"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "930dcf0a5a9e": {
-   "id": "930dcf0a5a9e",
-   "kaynak": "AA",
-   "baslik": "Cumhurbaşkanı Erdoğan, İzmir Valiliğini ziyaret etti",
-   "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, İzmir Valiliğini ziyaret etti.",
-   "link": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-izmir-valiligini-ziyaret-etti/4171815",
-   "zaman": "2026-12-26T16:24:15+03:00",
-   "kelimeler": [
-    "cumhu",
-    "erdog",
-    "etti",
-    "izmir",
-    "valil",
-    "ziyar"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "2aff19f514d9"
-  },
-  "e2bc32dab67e": {
-   "id": "e2bc32dab67e",
-   "kaynak": "AA",
-   "baslik": "Sanayi çalışanları motor seslerine klasik müzik molası verdi",
-   "ozet": "Müzik öğretmenleri ve öğrencilerinden oluşan Ars Classic Oda Orkestrası, klasik müziği farklı mekanlarda dinleyiciyle buluşturmak amacıyla İstanbul'daki bir oto tamir atölyesinde konser verdi.",
-   "link": "https://www.aa.com.tr/tr/kultur/sanayi-calisanlari-motor-seslerine-klasik-muzik-molasi-verdi/4171816",
-   "zaman": "2026-12-26T16:27:52+03:00",
-   "kelimeler": [
-    "calis",
-    "klasi",
-    "molas",
-    "motor",
-    "muzik",
-    "sanay",
-    "sesle",
-    "verdi"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "bd39c13f79ee": {
    "id": "bd39c13f79ee",
    "kaynak": "TRT Haber",
@@ -20593,7 +20508,8 @@
     "istan"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "a3b91ce6647e": {
    "id": "a3b91ce6647e",
@@ -27380,7 +27296,10 @@
     "yapil"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "b3358998644c": {
    "id": "b3358998644c",
@@ -27590,7 +27509,10 @@
     "yenil"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "AA"
+   ]
   },
   "63a41e1ae577": {
    "id": "63a41e1ae577",
@@ -27722,7 +27644,10 @@
     "veril"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "Hürriyet"
+   ]
   },
   "cc95df03960d": {
    "id": "cc95df03960d",
@@ -27766,9 +27691,168 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "d0157117453f": {
+   "id": "d0157117453f",
+   "kaynak": "TRT Haber",
+   "baslik": "TÜBA ve TÜBİTAK Bilim Ödülleri sahiplerine takdim edildi",
+   "ozet": "\"Türkiye Bilimler Akademisi TÜBA ve Türkiye Bilimsel ve Teknolojik Araştırma Kurumu TÜBİTAK Bilim Ödülleri\"ni kazanan isimler, ödüllerini Cumhurbaşkanı Recep Tayyip Erdoğan'ın elinden aldı.",
+   "link": "https://www.trthaber.com/haber/gundem/tuba-ve-tubitak-bilim-odulleri-sahiplerine-takdim-edildi-968301.html",
+   "zaman": "2026-12-29T16:09:00+03:00",
+   "kelimeler": [
+    "bilim",
+    "edild",
+    "odull",
+    "sahip",
+    "takdi",
+    "tuba",
+    "tubit"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "936acf926403"
+  },
+  "4ec55c226f03": {
+   "id": "4ec55c226f03",
+   "kaynak": "Hürriyet",
+   "baslik": "Konya'da çöken binada 2 kişi hayatını kaybetmişti: 7 sanığa hapis cezası verildi",
+   "ozet": "Konya'da 4 katlı Taşoluk Apartmanı'nın çökmesi sonucu 2 kişinin yaşamını yitirmesine ilişkin tutuksuz yargılanan 10 sanıktan 7'sine 2'şer yıl 6'şar aydan 5'er yıla kadar hapis cezası verildi.",
+   "link": "https://www.hurriyet.com.tr/gundem/konyada-coken-biinada-2-kisi-hayatini-kaybetmisti-7-saniga-hapis-cezasi-verildi-43430952",
+   "zaman": "2026-12-29T16:13:00+03:00",
+   "kelimeler": [
+    "binad",
+    "cezas",
+    "coken",
+    "hapis",
+    "hayat",
+    "kaybe",
+    "kisi",
+    "konya",
+    "sanig",
+    "veril"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "277518c22fb2": {
+   "id": "277518c22fb2",
+   "kaynak": "AA",
+   "baslik": "98 bin 89 kişi kimlik kartını, 567 bin 613 kişi ehliyetini henüz yenilemedi",
+   "ozet": "Bu yıl kimlik kartını yenilemesi gereken 98 bin 89 kişi ile sürücü belgesini yenilemesi gereken 567 bin 613 kişi henüz işlemlerini tamamlamadı.",
+   "link": "https://www.aa.com.tr/tr/gundem/98-bin-89-kisi-kimlik-kartini-567-bin-613-kisi-ehliyetini-henuz-yenilemedi/4174731",
+   "zaman": "2026-12-29T16:13:39+03:00",
+   "kelimeler": [
+    "567",
+    "613",
+    "89",
+    "98",
+    "bin",
+    "ehliy",
+    "henuz",
+    "karti",
+    "kimli",
+    "kisi",
+    "yenil"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "be6eb1726676"
+  },
+  "450cf69e3fe0": {
+   "id": "450cf69e3fe0",
+   "kaynak": "Hürriyet",
+   "baslik": "TIR'ın altında yakalanıp tutuklanmıştı: Arif Kocabıyık'a tahliye kararı",
+   "ozet": "Edirne'deki Kapıkule Sınır Kapısı'nda TIR dorsesinin altında gizlenirken yakalanan Arif Kocabıyık'ın Antalya'da yargılandığı davada yeni gelişme yaşandı.",
+   "link": "https://www.hurriyet.com.tr/gundem/tirin-altinda-yakalanip-tutuklanmisti-arif-kocabiyika-tahliye-karari-43430954",
+   "zaman": "2026-12-29T16:14:01+03:00",
+   "kelimeler": [
+    "altin",
+    "arif",
+    "in",
+    "karar",
+    "kocab",
+    "tahli",
+    "tir",
+    "tutuk",
+    "yakal"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "8978197bb6dd"
+  },
+  "2f1f7566e484": {
+   "id": "2f1f7566e484",
+   "kaynak": "Hürriyet",
+   "baslik": "Üniversite bahçesinde akademisyenin cansız bedeni bulundu: 2 ihtimal araştırılıyor",
+   "ozet": "Gaziantep'te özel bir üniversitenin Güzel Sanatlar ve Mimarlık Fakültesi'nde görev yapan akademisyen Mehmet Murat Uluğ, kampüs bahçesinde hareketsiz halde bulundu.",
+   "link": "https://www.hurriyet.com.tr/gundem/universite-bahcesinde-akademisyenin-cansiz-bedeni-bulundu-2-ihtimal-arastiriliyor-43430966",
+   "zaman": "2026-12-29T16:23:32+03:00",
+   "kelimeler": [
+    "akade",
+    "arast",
+    "bahce",
+    "beden",
+    "bulun",
+    "cansi",
+    "ihtim",
+    "unive"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "719b4ffea5b3"
+  },
+  "794416838ea6": {
+   "id": "794416838ea6",
+   "kaynak": "AA",
+   "baslik": "İletişim Başkanı Duran: Türkiye, Suriye'nin egemenliğini ve toprak bütünlüğünü kararlılıkla desteklemeye devam edecek",
+   "ozet": "İletişim Başkanı Duran \"Türkiye'nin, Suriye'nin egemenliğini ve toprak bütünlüğünü kararlılıkla desteklemeye ve Suriye halkının kendi geleceğini özgürce tayin etme iradesine sahip çıkmasına destek vermeye devam edeceğini ifade etmek isterim\" dedi.",
+   "link": "https://www.aa.com.tr/tr/gundem/iletisim-baskani-duran-turkiye-suriyenin-egemenligini-ve-toprak-butunlugunu-kararlilikla-desteklemeye-devam-edecek/4174745",
+   "zaman": "2026-12-29T16:23:46+03:00",
+   "kelimeler": [
+    "baska",
+    "butun",
+    "deste",
+    "devam",
+    "duran",
+    "edece",
+    "egeme",
+    "ileti",
+    "karar",
+    "nin",
+    "suriy",
+    "topra",
+    "turki"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "a75a117af618": {
+   "id": "a75a117af618",
+   "kaynak": "AA",
+   "baslik": "Türk Yatırım Fonundan Özbekistan'daki KOBİ'lere yönelik 10 milyon dolarlık finansman",
+   "ozet": "Türk devletlerinin ortaklaşa kurduğu ilk uluslararası finans kuruluşu Türk Yatırım Fonu (TYF), Özbekistan'daki KOBİ'lere yönelik oluşturulan finansman paketine 10 milyon dolarla destek verdi.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/turk-yatirim-fonundan-ozbekistandaki-kobilere-yonelik-10-milyon-dolarlik-finansman/4174758",
+   "zaman": "2026-12-29T16:28:29+03:00",
+   "kelimeler": [
+    "10",
+    "daki",
+    "dolar",
+    "finan",
+    "fonun",
+    "kobi",
+    "lere",
+    "milyo",
+    "ozbek",
+    "turk",
+    "yatir",
+    "yonel"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "29.12 16:31:26  3 yeni haber",
   "29.12 16:16:10  5 yeni haber",
   "29.12 16:01:41  7 yeni haber",
   "29.12 15:46:16  4 yeni haber",
@@ -27967,8 +28051,7 @@
   "27.12 13:02:03  7 yeni haber",
   "27.12 12:46:14  3 yeni haber",
   "27.12 12:31:18  7 yeni haber",
-  "27.12 12:16:14  3 yeni haber",
-  "27.12 12:04:38  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): AA · Emtia piyasasında bu hafta faiz endişeleri, jeopolitik gelişmeler ve k"
+  "27.12 12:16:14  3 yeni haber"
  ],
  "otomatik": false
 }
