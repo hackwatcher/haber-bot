@@ -1,30 +1,5 @@
 {
  "haberler": {
-  "1ffb708b80b4": {
-   "id": "1ffb708b80b4",
-   "kaynak": "AA",
-   "baslik": "ABD'nin \"Küba harekatı\" iddialarının yoğun olduğu dönemde Florida'daki hava hareketliliği dikkati çekti",
-   "ozet": "ABD Başkanı Donald Trump ve ekibinin Küba'ya askeri harekat hazırlığında olduğu yönündeki iddiaların yoğunlaştığı dönemde, ABD ordusunun Küba'ya en yakın nokta olan Florida eyaletindeki hava hareketliliği dikkati çekti.",
-   "link": "https://www.aa.com.tr/tr/dunya/abdnin-kuba-harekati-iddialarinin-yogun-oldugu-donemde-floridadaki-hava-hareketliligi-dikkati-cekti-/4172005",
-   "zaman": "2026-12-26T20:15:54+03:00",
-   "kelimeler": [
-    "abd",
-    "cekti",
-    "daki",
-    "dikka",
-    "donem",
-    "flori",
-    "harek",
-    "hava",
-    "iddia",
-    "kuba",
-    "nin",
-    "oldug",
-    "yogun"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "796c2e7c6864": {
    "id": "796c2e7c6864",
    "kaynak": "AA",
@@ -28249,7 +28224,10 @@
     "yapim"
    ],
    "durum": "yeni",
-   "oncelikli": true
+   "oncelikli": true,
+   "diger_kaynaklar": [
+    "AA"
+   ]
   },
   "114e08bff40c": {
    "id": "114e08bff40c",
@@ -28272,9 +28250,58 @@
    ],
    "durum": "yeni",
    "oncelikli": true
+  },
+  "b398a5a82c43": {
+   "id": "b398a5a82c43",
+   "kaynak": "TRT Haber",
+   "baslik": "Bakan Çiftçi: 114 bin tonu aşkın insani yardım malzemesini Gazze'ye ulaştırdık",
+   "ozet": "İçişleri Bakanı Mustafa Çiftçi, Van'ın Muradiye ilçesinde meydana gelen depremlerin ardından kalıcı konutların yapımına ilkbaharda başlayacaklarını, 2027'nin eylül ayından itibaren konutları vatandaşlara teslim etmeyi hedeflediklerini açıkladı.",
+   "link": "https://www.trthaber.com/haber/gundem/bakan-ciftci-114-bin-tonu-askin-insani-yardim-malzemesini-gazzeye-ulastirdik-968332.html",
+   "zaman": "2026-12-29T19:53:00+03:00",
+   "kelimeler": [
+    "114",
+    "askin",
+    "bakan",
+    "bin",
+    "ciftc",
+    "gazze",
+    "insan",
+    "malze",
+    "tonu",
+    "ulast",
+    "yardi",
+    "ye"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
+  },
+  "e62f2cade930": {
+   "id": "e62f2cade930",
+   "kaynak": "AA",
+   "baslik": "Bakan Çiftçi: Van'ın Muradiye ilçesinde kalıcı konutların yapımına ilkbaharda başlanacak",
+   "ozet": "İçişleri Bakanı Mustafa Çiftçi, Van'ın Muradiye ilçesinde meydana gelen depremlerin ardından kalıcı konutların yapımına ilkbaharda başlayacaklarını, 2027'nin eylül ayından itibaren konutları vatandaşlara teslim etmeyi hedeflediklerini bildirdi.",
+   "link": "https://www.aa.com.tr/tr/gundem/bakan-ciftci-vanin-muradiye-ilcesinde-kalici-konutlarin-yapimina-ilkbaharda-baslanacak/4174954",
+   "zaman": "2026-12-29T19:53:22+03:00",
+   "kelimeler": [
+    "bakan",
+    "basla",
+    "ciftc",
+    "ilces",
+    "ilkba",
+    "in",
+    "kalic",
+    "konut",
+    "murad",
+    "van",
+    "yapim"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "a85d9f777707"
   }
  },
  "kayit": [
+  "29.12 20:16:11  1 yeni haber",
   "29.12 20:01:41  4 yeni haber",
   "29.12 19:48:48  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): TRT Haber · Muradiye'ye 618 konteyner ve 1497 çadır kuruldu",
   "29.12 19:46:21  3 yeni haber",
@@ -28473,8 +28500,7 @@
   "27.12 16:16:20  4 yeni haber",
   "27.12 16:01:37  4 yeni haber",
   "27.12 15:46:50  2 yeni haber",
-  "27.12 15:31:24  4 yeni haber",
-  "27.12 15:19:09  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): AA · Bakan Çiftçi'den Van'daki depremlerin ardından yapılan çalışmalara ili"
+  "27.12 15:31:24  4 yeni haber"
  ],
  "otomatik": false
 }
