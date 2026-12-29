@@ -1,102 +1,5 @@
 {
  "haberler": {
-  "c4c350972adb": {
-   "id": "c4c350972adb",
-   "kaynak": "NTV",
-   "baslik": "Yavru Akdeniz foku ağlara takıldı",
-   "ozet": "Aydın Didim'de denize açılan balıkçıların ağlarına yavru bir Akdeniz foku takıldı. Fok bir süre sonra teknedekilerin de yardımıyla denize atladı.",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-yavru-akdeniz-foku-aglara-takildi-1757390",
-   "zaman": "2026-12-26T19:36:49+03:00",
-   "kelimeler": [
-    "aglar",
-    "akden",
-    "foku",
-    "takil",
-    "yavru"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "805478586c80": {
-   "id": "805478586c80",
-   "kaynak": "Hürriyet",
-   "baslik": "Kestiği ağacın altında can verdi",
-   "ozet": "KASTAMONU'nun Cide ilçesinde Recep Genç (62), kestiği ağacın üzerine devrilmesi sonucu yaşamını yitirdi.",
-   "link": "https://www.hurriyet.com.tr/gundem/kestigi-agacin-altinda-can-verdi-43428153",
-   "zaman": "2026-12-26T19:36:36+03:00",
-   "kelimeler": [
-    "agaci",
-    "altin",
-    "can",
-    "kesti",
-    "verdi"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "466bf27c4e36": {
-   "id": "466bf27c4e36",
-   "kaynak": "Hürriyet",
-   "baslik": "Cumhurbaşkanı Erdoğan, İzmir'de taksi esnafıyla bir araya geldi",
-   "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, İzmir ziyareti kapsamında Adnan Menderes Havalimanı Taksi Durağı'nda taksi esnafıyla bir araya geldi.",
-   "link": "https://www.hurriyet.com.tr/gundem/cumhurbaskani-erdogan-izmirde-taksi-esnafiyla-sohbet-etti-43428157",
-   "zaman": "2026-12-26T19:39:00+03:00",
-   "kelimeler": [
-    "araya",
-    "cumhu",
-    "erdog",
-    "esnaf",
-    "geldi",
-    "izmir",
-    "taksi"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "NTV"
-   ]
-  },
-  "449ee1e2f385": {
-   "id": "449ee1e2f385",
-   "kaynak": "AA",
-   "baslik": "Kuzuyayla'dan doğaya salınan kızıl geyikler havadan görüntülendi",
-   "ozet": "Kocaeli'nin Kartepe ilçesindeki Kuzuyayla'dan doğaya salınan kızıl geyikler, Gölcük'te Hisareyn bölgesindeki ormanlık alanda havadan görüntülendi.",
-   "link": "https://www.aa.com.tr/tr/gundem/kuzuyayladan-dogaya-salinan-kizil-geyikler-havadan-goruntulendi/4171991",
-   "zaman": "2026-12-26T19:37:44+03:00",
-   "kelimeler": [
-    "dan",
-    "dogay",
-    "geyik",
-    "gorun",
-    "havad",
-    "kizil",
-    "kuzuy",
-    "salin"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "bcc16ec399d4": {
-   "id": "bcc16ec399d4",
-   "kaynak": "TRT Haber",
-   "baslik": "6 ilde düzenlenen operasyonlarda 11'i doktor 21 kişi yakalandı",
-   "ozet": "Isparta merkezli 6 ilde düzenlenen operasyonlarda aralarında 11 beyin ve sinir cerrahisi uzmanı doktorun da bulunduğu 21 kişi gözaltına alındı.",
-   "link": "https://www.trthaber.com/haber/turkiye/6-ilde-duzenlenen-operasyonlarda-11i-doktor-21-kisi-yakalandi-967990.html",
-   "zaman": "2026-12-26T19:41:00+03:00",
-   "kelimeler": [
-    "11",
-    "21",
-    "dokto",
-    "duzen",
-    "ilde",
-    "kisi",
-    "opera",
-    "yakal"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "47da00c49d4b"
-  },
   "7a6022b4a197": {
    "id": "7a6022b4a197",
    "kaynak": "Hürriyet",
@@ -28234,7 +28137,10 @@
     "yuval"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "AA"
+   ]
   },
   "128cc75b447c": {
    "id": "128cc75b447c",
@@ -28252,9 +28158,132 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "f1bf329208ca": {
+   "id": "f1bf329208ca",
+   "kaynak": "TRT Haber",
+   "baslik": "Muradiye'ye 618 konteyner ve 1497 çadır kuruldu",
+   "ozet": "Van'ın Muradiye ilçesinde meydana gelen depremlerin ardından vatandaşlar için 618 konteyner, hayvanlar için de 1497 çadır kuruldu.",
+   "link": "https://www.trthaber.com/haber/turkiye/muradiyeye-618-konteyner-ve-1497-cadir-kuruldu-968328.html",
+   "zaman": "2026-12-29T19:22:00+03:00",
+   "kelimeler": [
+    "1497",
+    "618",
+    "cadir",
+    "konte",
+    "kurul",
+    "murad",
+    "ye"
+   ],
+   "durum": "paylasildi",
+   "oncelikli": true,
+   "diger_kaynaklar": [
+    "AA"
+   ],
+   "paylasildi": "2026-12-29T19:48:48.142604+03:00",
+   "ig_id": "18030200036937388",
+   "reels_id": "18667127407041064",
+   "story_id": null,
+   "yorum_id": null,
+   "fb_id": null,
+   "fb_reels_id": "1902049920928808",
+   "slayt": 5,
+   "kanca": "KONTEYNER VE ÇADIR KURULUMU"
+  },
+  "3df2f98ea5eb": {
+   "id": "3df2f98ea5eb",
+   "kaynak": "AA",
+   "baslik": "Bakan Kurum'dan Bahçelievler'deki \"Yarısı Bizden\" kampanyasına ilişkin paylaşım",
+   "ozet": "Çevre, Şehircilik ve İklim Değişikliği Bakanı Murat Kurum, İstanbul Bahçelievler'de \"Yarısı Bizden\" kampanyası kapsamında evlerini dönüştüren vatandaşların görüntülerine yer vererek paylaşımda bulundu.",
+   "link": "https://www.aa.com.tr/tr/gundem/bakan-kurumdan-bahcelievlerdeki-yarisi-bizden-kampanyasina-iliskin-paylasim/4174932",
+   "zaman": "2026-12-29T19:32:08+03:00",
+   "kelimeler": [
+    "bahce",
+    "bakan",
+    "bizde",
+    "dan",
+    "deki",
+    "ilisk",
+    "kampa",
+    "kurum",
+    "payla",
+    "yaris"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "1286ecf184d3"
+  },
+  "97c6f83e4974": {
+   "id": "97c6f83e4974",
+   "kaynak": "TRT Haber",
+   "baslik": "Bakan Kurum: Dönüşüme katılın, güvenli yuvalarımızı birlikte çoğaltalım",
+   "ozet": "Çevre, Şehircilik ve İklim Değişikliği Bakanı Murat Kurum, İstanbul Bahçelievler'de \"Yarısı Bizden\" kampanyası kapsamında evlerini dönüştüren vatandaşların görüntülerine yer vererek paylaşımda bulundu.",
+   "link": "https://www.trthaber.com/haber/turkiye/bakan-kurum-donusume-katilin-guvenli-yuvalarimizi-birlikte-cogaltalim-968329.html",
+   "zaman": "2026-12-29T19:34:00+03:00",
+   "kelimeler": [
+    "bakan",
+    "birli",
+    "cogal",
+    "donus",
+    "guven",
+    "katil",
+    "kurum",
+    "yuval"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "beda473c7c11": {
+   "id": "beda473c7c11",
+   "kaynak": "AA",
+   "baslik": "Nissan geri görüş kamerasındaki yazılım hatası nedeniyle ABD'de 196 bini aşkın aracı geri çağırıyor",
+   "ozet": "Japon otomobil üreticisi Nissan'ın, geri görüş kamerasındaki bir yazılım hatası nedeniyle ABD'de 196 bin 617 aracını geri çağırdığı bildirildi.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/nissan-geri-gorus-kamerasindaki-yazilim-hatasi-nedeniyle-abdde-196-bini-askin-araci-geri-cagiriyor/4174937",
+   "zaman": "2026-12-29T19:36:41+03:00",
+   "kelimeler": [
+    "196",
+    "abd",
+    "araci",
+    "askin",
+    "bini",
+    "cagir",
+    "geri",
+    "gorus",
+    "hatas",
+    "kamer",
+    "neden",
+    "nissa",
+    "yazil"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "da16fd8f347a": {
+   "id": "da16fd8f347a",
+   "kaynak": "AA",
+   "baslik": "Van'ın Muradiye ilçesinde 618 konteyner ve 1497 çadır kuruldu",
+   "ozet": "Van'ın Muradiye ilçesinde meydana gelen depremlerin ardından vatandaşlar için 618 konteyner, hayvanlar için de 1497 çadır kuruldu.",
+   "link": "https://www.aa.com.tr/tr/gundem/vanin-muradiye-ilcesinde-618-konteyner-ve-1497-cadir-kuruldu/4174940",
+   "zaman": "2026-12-29T19:40:00+03:00",
+   "kelimeler": [
+    "1497",
+    "618",
+    "cadir",
+    "ilces",
+    "in",
+    "konte",
+    "kurul",
+    "murad",
+    "van"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "f1bf329208ca"
   }
  },
  "kayit": [
+  "29.12 19:48:48  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): TRT Haber · Muradiye'ye 618 konteyner ve 1497 çadır kuruldu",
+  "29.12 19:46:21  3 yeni haber",
   "29.12 19:31:41  2 yeni haber",
   "29.12 19:16:19  4 yeni haber",
   "29.12 19:02:04  1 yeni haber",
@@ -28452,9 +28481,7 @@
   "27.12 15:46:50  2 yeni haber",
   "27.12 15:31:24  4 yeni haber",
   "27.12 15:19:09  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): AA · Bakan Çiftçi'den Van'daki depremlerin ardından yapılan çalışmalara ili",
-  "27.12 15:16:19  4 yeni haber",
-  "27.12 15:01:48  3 yeni haber",
-  "27.12 14:46:07  4 yeni haber"
+  "27.12 15:16:19  4 yeni haber"
  ],
  "otomatik": false
 }
