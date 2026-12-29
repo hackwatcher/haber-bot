@@ -1,26 +1,5 @@
 {
  "haberler": {
-  "019dce084a96": {
-   "id": "019dce084a96",
-   "kaynak": "Hürriyet",
-   "baslik": "Başkentte sanal tetik operasyonu: 11 şüpheli gözaltına alındı",
-   "ozet": "Ankara Emniyet Müdürlüğü Çocuk Şube Müdürlüğü ekiplerince sosyal medya üzerinden silahlı fotoğraf ve video paylaşımı yapan 11 çocuk gözaltına alındı.",
-   "link": "https://www.hurriyet.com.tr/gundem/baskentte-sanal-tetik-operasyonu-11-supheli-gozaltina-alindi-43427480",
-   "zaman": "2026-12-26T08:25:00+03:00",
-   "kelimeler": [
-    "11",
-    "alind",
-    "baske",
-    "gozal",
-    "opera",
-    "sanal",
-    "suphe",
-    "tetik"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "074c0585dc89"
-  },
   "4db1eb89628e": {
    "id": "4db1eb89628e",
    "kaynak": "NTV",
@@ -24873,8 +24852,17 @@
     "vefat",
     "yazar"
    ],
-   "durum": "yeni",
-   "oncelikli": true
+   "durum": "paylasildi",
+   "oncelikli": true,
+   "paylasildi": "2026-12-29T08:32:34.439706+03:00",
+   "ig_id": "18485514061185697",
+   "reels_id": "18109093175372370",
+   "story_id": null,
+   "yorum_id": null,
+   "fb_id": null,
+   "fb_reels_id": "1210817114807266",
+   "slayt": 1,
+   "kanca": "Son dakika"
   },
   "a39757e906ef": {
    "id": "a39757e906ef",
@@ -25144,9 +25132,68 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "a8f01cbbab5e": {
+   "id": "a8f01cbbab5e",
+   "kaynak": "TRT Haber",
+   "baslik": "Sağlık turizminde yeni dönem",
+   "ozet": "\"Uluslararası Sağlık Turizmi ve Turistin Sağlığı Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik\" Resmi Gazetede yayımlanarak yürürlüğe girdi.",
+   "link": "https://www.trthaber.com/haber/gundem/saglik-turizminde-yeni-donem-968200.html",
+   "zaman": "2026-12-29T08:14:00+03:00",
+   "kelimeler": [
+    "donem",
+    "sagli",
+    "turiz",
+    "yeni"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
+  },
+  "b9bdf56c72cc": {
+   "id": "b9bdf56c72cc",
+   "kaynak": "Sözcü",
+   "baslik": "İstanbul'da yılbaşı önlemleri açıklandı: 8 ilçeye araç yasağı getirildi",
+   "ozet": "",
+   "link": "https://www.sozcu.com.tr/istanbul-valiligi-yilbasi-tedbirlerini-acikladi-bu-araclar-8-ilceye-giremeyecek-p394508",
+   "zaman": "2026-12-29T08:30:12+03:00",
+   "kelimeler": [
+    "acikl",
+    "arac",
+    "getir",
+    "ilcey",
+    "istan",
+    "onlem",
+    "yasag",
+    "yilba"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "399ebba51d58": {
+   "id": "399ebba51d58",
+   "kaynak": "NTV",
+   "baslik": "Meteorolojiden uyarı: Lapa lapa kar geliyor, iki gün etkili olacak",
+   "ozet": "Türkiye'nin iç ve doğu bölgeleri bugünden itibaren yeni bir yağışlı hava sisteminin etkisi altına girecek. Bazı şehirlerde iki gün kuvvetli kar bekleniyor.",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-meteorolojiden-uyari-lapa-lapa-kar-geliyor-iki-gun-etkili-olacak-1757715",
+   "zaman": "2026-12-29T08:30:23+03:00",
+   "kelimeler": [
+    "etkil",
+    "geliy",
+    "gun",
+    "iki",
+    "kar",
+    "lapa",
+    "meteo",
+    "olaca",
+    "uyari"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "29.12 08:32:34  Paylaşıldı (otomatik, tek kart + Reels + Facebook_reels): Hürriyet · Kültür sanat yazarı Hayati Asılyazıcı vefat etti",
+  "29.12 08:31:28  3 yeni haber",
   "29.12 08:23:35  6 yeni haber",
   "29.12 08:01:37  2 yeni haber",
   "29.12 07:46:12  1 yeni haber",
@@ -25344,9 +25391,7 @@
   "27.12 02:51:48  1 yeni haber",
   "27.12 02:31:16  1 yeni haber",
   "27.12 02:16:35  1 yeni haber",
-  "27.12 02:01:36  1 yeni haber",
-  "27.12 01:33:56  Paylaşıldı (otomatik, 5 slaytlık karusel + Story + Facebook): XHABER · Cumhurbaşkanı Erdoğan:",
-  "27.12 01:16:08  3 yeni haber"
+  "27.12 02:01:36  1 yeni haber"
  ],
  "otomatik": false
 }
