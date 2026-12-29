@@ -1,28 +1,5 @@
 {
  "haberler": {
-  "f9e6ac381e06": {
-   "id": "f9e6ac381e06",
-   "kaynak": "AA",
-   "baslik": "İsrail ordusu: Suriye'nin güneyindeki İsrail askeri noktası yakınlarında silah sesleri duyuldu",
-   "ozet": "Suriye'nin güneyinde bulunan İsrail ordusuna ait bir askeri noktanın yakınlarında silah seslerinin duyulduğu bildirildi.",
-   "link": "https://www.aa.com.tr/tr/dunya/israil-ordusu-suriyenin-guneyindeki-israil-askeri-noktasi-yakinlarinda-silah-sesleri-duyuldu/4172126",
-   "zaman": "2026-12-27T02:21:06+03:00",
-   "kelimeler": [
-    "asker",
-    "duyul",
-    "guney",
-    "israi",
-    "nin",
-    "nokta",
-    "ordus",
-    "sesle",
-    "silah",
-    "suriy",
-    "yakin"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "fbb33f7d29bf": {
    "id": "fbb33f7d29bf",
    "kaynak": "AA",
@@ -28211,7 +28188,10 @@
     "yunan"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "XHABER"
+   ]
   },
   "6b2e63c216a7": {
    "id": "6b2e63c216a7",
@@ -29039,9 +29019,57 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "255e9c279007": {
+   "id": "255e9c279007",
+   "kaynak": "AA",
+   "baslik": "ABD'de bomba ihbarı yapılan yolcu uçağı New York'taki havalimanına indi",
+   "ozet": "ABD'de Frontier Airlines'a ait yolcu uçağı, bomba ihbarı üzerine New York'taki havalimanına güvenli şekilde iniş yaptı.",
+   "link": "https://www.aa.com.tr/tr/dunya/abdde-bomba-ihbari-yapilan-yolcu-ucagi-new-yorktaki-havalimanina-indi/4175151",
+   "zaman": "2026-12-30T02:18:20+03:00",
+   "kelimeler": [
+    "abd",
+    "bomba",
+    "haval",
+    "ihbar",
+    "indi",
+    "new",
+    "taki",
+    "ucagi",
+    "yapil",
+    "yolcu",
+    "york"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "4dde9a35a9b6": {
+   "id": "4dde9a35a9b6",
+   "kaynak": "XHABER",
+   "baslik": "Fenerbahçe Tarfin, Panathinaikos'u 76-72 mağlup etti.",
+   "ozet": "- EuroLeague'de üst üste 7. galibiyetini aldı.",
+   "link": "https://t.me/sahinozkan000/31553",
+   "zaman": "2026-12-30T02:27:56+03:00",
+   "tg_kanal": "sahinozkan000",
+   "tg_metin": "Fenerbahçe Tarfin, Panathinaikos'u 76-72 mağlup etti.\n- EuroLeague'de üst üste 7. galibiyetini aldı.",
+   "tg_foto_url": "https://cdn4.telesco.pe/file/nzp-Lqu1wt3k9KccMpyA5siGX5AGHSjm8KoJxLUavCRdHNSONuwmFAZ4fuyNEoL7X2M73U8Oajx9TgeHanvrXQ59yfQ2iPEvQl9W0aw-qAI2hcwZZh-zqe_gVF1pbp-0HKwPBVRMJ1RK7gH7qfPdAVDZcyRam1OEZkDuIYQqX6isGtro7jC_mtuqHuylUWTNqjSHDfS-p-V-3T-4bXdgDd872CEpHVJBP98Fcd4LyH3yyknuapMBqEt9R9_815AeXNcGxgQlibyE4EwOy-IZAeKybnn76Ey2apZotcaa2syLt3bQWqAkhjtqOA-Ph0Nk1PtW6GqHEYHJ6vm2vhgocQ.jpg",
+   "tg_video_url": "",
+   "kelimeler": [
+    "72",
+    "76",
+    "etti",
+    "fener",
+    "maglu",
+    "panat",
+    "tarfi"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "e890c74c19a7"
   }
  },
  "kayit": [
+  "30.12 02:31:16  1 yeni haber",
   "30.12 02:16:15  1 yeni haber",
   "30.12 02:01:46  2 yeni haber",
   "30.12 01:46:14  5 yeni haber",
@@ -29240,8 +29268,7 @@
   "27.12 23:16:14  1 yeni haber",
   "27.12 23:01:58  2 yeni haber",
   "27.12 22:46:01  4 yeni haber",
-  "27.12 22:31:19  3 yeni haber",
-  "27.12 22:16:17  3 yeni haber"
+  "27.12 22:31:19  3 yeni haber"
  ],
  "otomatik": false
 }
