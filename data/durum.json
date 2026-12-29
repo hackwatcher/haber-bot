@@ -1,27 +1,5 @@
 {
  "haberler": {
-  "fbb33f7d29bf": {
-   "id": "fbb33f7d29bf",
-   "kaynak": "AA",
-   "baslik": "Pendik'te bir binanın girişinde meydana gelen patlamada 1'i ağır 4 kişi yaralandı",
-   "ozet": "İstanbul'un Pendik ilçesinde 5 katlı binanın girişinde meydana gelen patlamada 1'i ağır 4 kişi yaralandı.",
-   "link": "https://www.aa.com.tr/tr/gundem/pendikte-bir-binanin-girisinde-meydana-gelen-patlamada-1i-agir-4-kisi-yaralandi/4172128",
-   "zaman": "2026-12-27T02:44:03+03:00",
-   "kelimeler": [
-    "agir",
-    "binan",
-    "gelen",
-    "giris",
-    "kisi",
-    "meyda",
-    "patla",
-    "pendi",
-    "te",
-    "yaral"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "c8972724898b": {
    "id": "c8972724898b",
    "kaynak": "TRT Haber",
@@ -24178,7 +24156,10 @@
     "zekan"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "Hürriyet"
+   ]
   },
   "d095677ae074": {
    "id": "d095677ae074",
@@ -28607,7 +28588,10 @@
     "ureti"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "NTV"
+   ]
   },
   "eb99a419a874": {
    "id": "eb99a419a874",
@@ -28700,7 +28684,10 @@
     "ussun"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "5bb759660cdb": {
    "id": "5bb759660cdb",
@@ -29066,6 +29053,70 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "e890c74c19a7"
+  },
+  "211ddce576ec": {
+   "id": "211ddce576ec",
+   "kaynak": "TRT Haber",
+   "baslik": "ABD'de hava üssündeki pistte 2 adet F16 savaş uçağı çarpıştı",
+   "ozet": "ABD'nin Arizona Ulusal Hava Muhafızları üssündeki pistte 2 adet F16 savaş uçağının çarpıştığı belirtildi.",
+   "link": "https://www.trthaber.com/haber/dunya/abdde-hava-ussundeki-pistte-2-adet-f-16-savas-ucagi-carpisti-968352.html",
+   "zaman": "2026-12-30T02:25:00+03:00",
+   "kelimeler": [
+    "abd",
+    "adet",
+    "carpi",
+    "f16",
+    "hava",
+    "pistt",
+    "savas",
+    "ucagi",
+    "ussun"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "26c1d370b800"
+  },
+  "1befeeef10bd": {
+   "id": "1befeeef10bd",
+   "kaynak": "NTV",
+   "baslik": "Depo görünümlü kaçak sigara imalathanesine operasyon. 32 şüpheli gözaltına alındı",
+   "ozet": "Adana'da kaçak sigara imalathanesine dönüştürülen inşaat malzemesi deposuna düzenlenen baskında paketlenmiş sigara ile makaron ve tütün ele geçirildi, yabancı uyruklu 32 şüpheli de gözaltına alındı.",
+   "link": "https://www.ntv.com.tr/turkiye/depo-gorunumlu-kacak-sigara-imalathanesine-operasyon-32-supheli-gozaltina-alindi-1757870",
+   "zaman": "2026-12-30T02:31:33+03:00",
+   "kelimeler": [
+    "32",
+    "alind",
+    "depo",
+    "gorun",
+    "gozal",
+    "imala",
+    "kacak",
+    "opera",
+    "sigar",
+    "suphe"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "c304377a9eca"
+  },
+  "e4872568d8c5": {
+   "id": "e4872568d8c5",
+   "kaynak": "Hürriyet",
+   "baslik": "Erdoğan: Yapay zekânın sınırları ele alınmalı",
+   "ozet": "Cumhurbaşkanı Tayyip Erdoğan, “Yapay zekânın hangi sınırlar içinde kalacağı tüm yönleriyle ele alınmalıdır. Başta biliminsanlarımız olmak üzere hepimizin bu konular üzerine titizlikle eğilmesi, kafa yorması gerektiği kanaatindeyim” dedi.",
+   "link": "https://www.hurriyet.com.tr/gundem/erdogan-yapay-zekanin-sinirlari-ele-alinmali-43431316",
+   "zaman": "2026-12-30T02:37:49+03:00",
+   "kelimeler": [
+    "alinm",
+    "ele",
+    "erdog",
+    "sinir",
+    "yapay",
+    "zekan"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "6797720c8716"
   }
  },
  "kayit": [
