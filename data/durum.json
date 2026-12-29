@@ -1,73 +1,5 @@
 {
  "haberler": {
-  "e98221bb05a4": {
-   "id": "e98221bb05a4",
-   "kaynak": "AA",
-   "baslik": "Stockholm'de İsrail'e destek veren İsveç Başbakanı, rahibe eşi ve Dışişleri Bakanı protesto edildi",
-   "ozet": "İsveç'in başkenti Stockholm'de, İsrail'e destek veren Başbakan Ulf Kristersson, eşi rahibe Birgitta Ed ile Dışişleri Bakanı Ebba Busch, üç kişilik oyunla protesto edildi.",
-   "link": "https://www.aa.com.tr/tr/dunya/stockholmde-israile-destek-veren-isvec-basbakani-rahibe-esi-ve-disisleri-bakani-protesto-edildi/4171901",
-   "zaman": "2026-12-26T17:46:16+03:00",
-   "kelimeler": [
-    "bakan",
-    "basba",
-    "deste",
-    "disis",
-    "edild",
-    "esi",
-    "israi",
-    "isvec",
-    "prote",
-    "rahib",
-    "stock",
-    "veren"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "126c459d05a0": {
-   "id": "126c459d05a0",
-   "kaynak": "AA",
-   "baslik": "Çin, Ay'ın güney kutbunu inceleyecek Çang'ı 7 keşif aracını 2027'de uzaya gönderecek",
-   "ozet": "Çin, Ay'ın güney kutbunda çevre ve kaynak incelemeleri yapacak Çang'ı 7 keşif aracını, 2027 yılında uzaya göndermeyi planlıyor.",
-   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/cin-ayin-guney-kutbunu-inceleyecek-cangi-7-kesif-aracini-2027de-uzaya-gonderecek/4171904",
-   "zaman": "2026-12-26T17:49:00+03:00",
-   "kelimeler": [
-    "2027",
-    "araci",
-    "ay",
-    "cang",
-    "cin",
-    "gonde",
-    "guney",
-    "in",
-    "incel",
-    "kesif",
-    "kutbu",
-    "uzaya"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "ca15a374c897": {
-   "id": "ca15a374c897",
-   "kaynak": "NTV",
-   "baslik": "Cumhurbaşkanı Erdoğan: Suni gündemlerle sanal krizlerle vakit kaybedemeyiz",
-   "ozet": "İzmir İş Dünyası Toplantısı'nda konuşan Cumhurbaşkanı Recep Tayyip Erdoğan, 2027 yılının çok daha iyi olacağını söylerken, \"Suni gündemlerle sanal krizlerle vakit kaybedemeyiz\" dedi.",
-   "link": "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-suni-gundemlerle-sanal-krizlerle-vakit-kaybedemeyiz-1757387",
-   "zaman": "2026-12-26T17:59:51+03:00",
-   "kelimeler": [
-    "cumhu",
-    "erdog",
-    "gunde",
-    "kaybe",
-    "krizl",
-    "sanal",
-    "suni",
-    "vakit"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "fc8804d734f4": {
    "id": "fc8804d734f4",
    "kaynak": "XHABER",
@@ -334,26 +266,6 @@
    "durum": "tekrar",
    "oncelikli": true,
    "tekrar_of": "cf2e941144b1"
-  },
-  "49f1c6835fce": {
-   "id": "49f1c6835fce",
-   "kaynak": "AA",
-   "baslik": "İmam Hatip Araştırmaları Merkezi'nin iki araştırma raporu açıklandı",
-   "ozet": "İmam Hatip Araştırmaları Merkezi (İHAMER), imam hatip lisesi mezunlarının üniversite tercihleri ve imam hatip okulları üzerine hazırlanan lisansüstü çalışmalara ilişkin iki araştırma raporunu kamuoyuyla paylaştı.",
-   "link": "https://www.aa.com.tr/tr/gundem/imam-hatip-arastirmalari-merkezinin-iki-arastirma-raporu-aciklandi/4171905",
-   "zaman": "2026-12-26T17:51:04+03:00",
-   "kelimeler": [
-    "acikl",
-    "arast",
-    "hatip",
-    "iki",
-    "imam",
-    "merke",
-    "nin",
-    "rapor"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
   },
   "27c58a3b9c5b": {
    "id": "27c58a3b9c5b",
@@ -27597,7 +27509,10 @@
     "yonel"
    ],
    "durum": "engelli",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "AA"
+   ]
   },
   "4a282fa293e7": {
    "id": "4a282fa293e7",
@@ -27662,7 +27577,10 @@
     "suphe"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "AA"
+   ]
   },
   "4b371eb9de96": {
    "id": "4b371eb9de96",
@@ -27950,9 +27868,239 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "606046c0feb0"
+  },
+  "7e32c91252ea": {
+   "id": "7e32c91252ea",
+   "kaynak": "AA",
+   "baslik": "Bakan Bolat: Temel önceliğimiz AB ile inşa ettiğimiz rekabetçi üretim ve tedarik zincirlerinin korunmasıdır",
+   "ozet": "Ticaret Bakanı Ömer Bolat, Avrupa Birliği'nin (AB) \"Made in EU\" politikasıyla ilgili, \"Temel önceliğimiz, Gümrük Birliği temelinde AB ile 30 yıldır birlikte inşa ettiğimiz rekabetçi üretim ve tedarik zincirlerinin korunmasıdır.\" ifadesini kullandı.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/bakan-bolat-temel-onceligimiz-ab-ile-insa-ettigimiz-rekabetci-uretim-ve-tedarik-zincirlerinin-korunmasidir/4174830",
+   "zaman": "2026-12-29T17:30:58+03:00",
+   "kelimeler": [
+    "ab",
+    "bakan",
+    "bolat",
+    "ettig",
+    "insa",
+    "korun",
+    "oncel",
+    "rekab",
+    "tedar",
+    "temel",
+    "ureti",
+    "zinci"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "8a9a2bb20892": {
+   "id": "8a9a2bb20892",
+   "kaynak": "TRT Haber",
+   "baslik": "Bireysel Sosyal Hizmet Danışmanlığı ile 4 bin 878 aileye destek sağlanıyor",
+   "ozet": "Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş, engelli vatandaşların hayatın her alanında hak ve fırsat eşitliğine sahip olması için çalıştıklarını belirterek, \"Bireysel Sosyal Hizmet Danışmanlığı hizmetimizle 34 ilimizde 888 danışmanımız aracılığıyla 4 bin 878…",
+   "link": "https://www.trthaber.com/haber/turkiye/bireysel-sosyal-hizmet-danismanligi-ile-4-bin-878-aileye-destek-saglaniyor-968316.html",
+   "zaman": "2026-12-29T17:38:00+03:00",
+   "kelimeler": [
+    "878",
+    "ailey",
+    "bin",
+    "birey",
+    "danis",
+    "deste",
+    "hizme",
+    "sagla",
+    "sosya"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "2c396c45ed49": {
+   "id": "2c396c45ed49",
+   "kaynak": "TRT Haber",
+   "baslik": "Ukrayna: Rusya'nın saldırılarında 11 kişi hayatını kaybetti",
+   "ozet": "Rus ordusunun Ukrayna'nın farklı bölgelerine yönelik gerçekleştirdiği saldırılarda 11 kişinin hayatını kaybettiği, 27 kişinin ise yaralandığı bildirildi.",
+   "link": "https://www.trthaber.com/haber/dunya/ukrayna-rusyanin-saldirilarinda-11-kisi-hayatini-kaybetti-968317.html",
+   "zaman": "2026-12-29T17:43:00+03:00",
+   "kelimeler": [
+    "11",
+    "hayat",
+    "kaybe",
+    "kisi",
+    "nin",
+    "rusya",
+    "saldi",
+    "ukray"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "fa2ddc3d06ee": {
+   "id": "fa2ddc3d06ee",
+   "kaynak": "Hürriyet",
+   "baslik": "Market çalışanından skandal hareket: O anlar kamerada",
+   "ozet": "Adana'da bir market çalışanının, reyondaki ürünleri deviren kediyi tekmelediği anlar güvenlik kamerasına yansıdı.",
+   "link": "https://www.hurriyet.com.tr/gundem/market-calisanindan-skandal-hareket-o-anlar-kamerada-43431058",
+   "zaman": "2026-12-29T17:43:00+03:00",
+   "kelimeler": [
+    "anlar",
+    "calis",
+    "harek",
+    "kamer",
+    "marke",
+    "skand"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "e9d57534b138": {
+   "id": "e9d57534b138",
+   "kaynak": "AA",
+   "baslik": "5 bin 735 göçmen yıl başından bu yana İspanya'ya ulaşmaya çalışırken öldü",
+   "ozet": "İspanyol sivil toplum kuruluşu Caminando Fronteras'ın raporuna göre bu yıl başından bu yana İspanya'ya ulaşmaya çalışan 5 bin 735 düzensiz göçmen hayatını kaybetti.",
+   "link": "https://www.aa.com.tr/tr/dunya/5-bin-735-gocmen-yil-basindan-bu-yana-ispanyaya-ulasmaya-calisirken-oldu/4174845",
+   "zaman": "2026-12-29T17:45:13+03:00",
+   "kelimeler": [
+    "735",
+    "basin",
+    "bin",
+    "calis",
+    "gocme",
+    "ispan",
+    "ulasm",
+    "ya",
+    "yana",
+    "yil"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "73891911b8e9": {
+   "id": "73891911b8e9",
+   "kaynak": "AA",
+   "baslik": "Konya'da 6 katlı binanın kısmen çökmesine ilişkin 3 şüpheli daha gözaltına alındı",
+   "ozet": "Konya'nın Karatay ilçesinde 3 kişinin yaşamını yitirmesine, 10 kişinin yaralanmasına neden olan binanın çökmesiyle ilgili 3 şüpheli daha gözaltına alındı.",
+   "link": "https://www.aa.com.tr/tr/gundem/konyada-6-katli-binanin-kismen-cokmesine-iliskin-3-supheli-daha-gozaltina-alindi/4174847",
+   "zaman": "2026-12-29T17:46:40+03:00",
+   "kelimeler": [
+    "alind",
+    "binan",
+    "cokme",
+    "gozal",
+    "ilisk",
+    "katli",
+    "kisme",
+    "konya",
+    "suphe"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "26e25e4cf536"
+  },
+  "d68c14dbc3d9": {
+   "id": "d68c14dbc3d9",
+   "kaynak": "Hürriyet",
+   "baslik": "Reyondaki ürünleri deviren kediyi tekmeledi! O anlar kameraya yansıdı",
+   "ozet": "Adana'da market çalışanı, reyondaki ürünleri deviren sokak kedisini tekmeledi. Kedinin kaçtığı anlar güvenlik kamerasına yansıdı.",
+   "link": "https://www.hurriyet.com.tr/gundem/reyondaki-urunleri-deviren-kediyi-tekmeledi-o-anlar-kameraya-yansidi-43431059",
+   "zaman": "2026-12-29T17:47:06+03:00",
+   "kelimeler": [
+    "anlar",
+    "devir",
+    "kamer",
+    "kediy",
+    "reyon",
+    "tekme",
+    "urunl",
+    "yansi"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "8b9867f19f48": {
+   "id": "8b9867f19f48",
+   "kaynak": "TRT Haber",
+   "baslik": "Miraç Kandili 4 Ocak Pazartesi günü idrak edilecek",
+   "ozet": "Hazreti Muhammed'in, Allah'ın daveti üzerine Mescidi Haram'dan Mescidi Aksa'ya, oradan semaya, yüce alemlere ve ilahi huzura yükseldiği gece olarak kabul edilen Miraç Kandili 4 Ocak Pazartesi günü idrak edilecek.",
+   "link": "https://www.trthaber.com/haber/gundem/mirac-kandili-4-ocak-pazartesi-gunu-idrak-edilecek-968318.html",
+   "zaman": "2026-12-29T17:48:00+03:00",
+   "kelimeler": [
+    "edile",
+    "gunu",
+    "idrak",
+    "kandi",
+    "mirac",
+    "ocak",
+    "pazar"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "73ef3377e914": {
+   "id": "73ef3377e914",
+   "kaynak": "AA",
+   "baslik": "Emre Belözoğlu başarıya inanıyor",
+   "ozet": "Fenerbahçe Teknik Direktörü Emre Belözoğlu, oyun gücünde gelişim olduğunu ve hiçbir hedeflerinden vazgeçmediklerini söyledi.",
+   "link": "https://www.aa.com.tr/tr/spor/emre-belozoglu-basariya-inaniyor/4174850",
+   "zaman": "2026-12-29T17:49:59+03:00",
+   "kelimeler": [
+    "basar",
+    "beloz",
+    "emre",
+    "inani"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "0123c2e30b00": {
+   "id": "0123c2e30b00",
+   "kaynak": "TRT Haber",
+   "baslik": "AsyaPasifik ülkelerinden ABD'nin Küba'ya yönelik saldırısına tepki",
+   "ozet": "Japonya, Endonezya ve Yeni Zelanda gibi AsyaPasifik bölgesindeki bazı ülkeler, ABD'nin Küba'ya yönelik askeri saldırılarından endişe duyduklarını belirterek, gerilimin düşürülmesi çağrısında bulundu.",
+   "link": "https://www.trthaber.com/haber/dunya/asya-pasifik-ulkelerinden-abdnin-kubaya-yonelik-saldirisina-tepki-968319.html",
+   "zaman": "2026-12-29T17:53:00+03:00",
+   "kelimeler": [
+    "abd",
+    "asyap",
+    "kuba",
+    "nin",
+    "saldi",
+    "tepki",
+    "ulkel",
+    "ya",
+    "yonel"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "1056c36ddc8f"
+  },
+  "3916c81c15fd": {
+   "id": "3916c81c15fd",
+   "kaynak": "AA",
+   "baslik": "Singapur'da piyango şirketine yönelik siber saldırıda 494 bin müşterinin verileri ele geçirildi",
+   "ozet": "Singapur'da devlete ait piyango ve bahis şirketi Singapore Pools'a yönelik siber saldırıda 494 bin müşterinin kişisel verilerinin ele geçirildiği bildirildi.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/singapurda-piyango-sirketine-yonelik-siber-saldirida-494-bin-musterinin-verileri-ele-gecirildi/4174855",
+   "zaman": "2026-12-29T17:53:47+03:00",
+   "kelimeler": [
+    "494",
+    "bin",
+    "ele",
+    "gecir",
+    "muste",
+    "piyan",
+    "saldi",
+    "siber",
+    "singa",
+    "sirke",
+    "veril",
+    "yonel"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "a87e420338ee"
   }
  },
  "kayit": [
+  "29.12 18:01:39  8 yeni haber",
   "29.12 17:46:06  4 yeni haber",
   "29.12 17:31:47  2 yeni haber",
   "29.12 17:18:51  Paylaşıldı (otomatik, 4 slaytlık karusel + Reels + Facebook_reels): NTV · İzmir’in yeni nesil durağına taşlı saldırı",
@@ -28151,8 +28299,7 @@
   "27.12 14:16:19  3 yeni haber",
   "27.12 14:01:39  4 yeni haber",
   "27.12 13:46:09  2 yeni haber",
-  "27.12 13:34:19  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): AA · Mehmet Akif Ersoy İstanbul'da kabri başında anıldı",
-  "27.12 13:31:23  3 yeni haber"
+  "27.12 13:34:19  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): AA · Mehmet Akif Ersoy İstanbul'da kabri başında anıldı"
  ],
  "otomatik": false
 }
