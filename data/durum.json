@@ -1,85 +1,5 @@
 {
  "haberler": {
-  "2865faf36881": {
-   "id": "2865faf36881",
-   "kaynak": "NTV",
-   "baslik": "BEDAŞ ilçe ilçe duyurdu: İstanbul'un 18 ilçesinde onlarca sokakta elektrik kesintisi",
-   "ozet": "İstanbul'un Avrupa Yakası'ndaki 18 ilçesinde birçok sokakta bugün elektrik kesintisi yapılacak. BEDAŞ'ın açıklamasına göre bazı noktalarda elektrik kesintisi süresi 8 saati bulacak.",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-bedas-ilce-ilce-duyurdu-istanbulun-18-ilcesinde-onlarca-sokakta-elektrik-kesintisi-1757277",
-   "zaman": "2026-12-26T08:09:44+03:00",
-   "kelimeler": [
-    "18",
-    "bedas",
-    "duyur",
-    "elekt",
-    "ilce",
-    "ilces",
-    "istan",
-    "kesin",
-    "onlar",
-    "sokak",
-    "un"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "030b502f503e": {
-   "id": "030b502f503e",
-   "kaynak": "AA",
-   "baslik": "Başkentte \"sanal tetik\" operasyonlarında 11 şüpheli gözaltına alındı",
-   "ozet": "Ankara Emniyet Müdürlüğü Çocuk Şube Müdürlüğü ekiplerince sosyal medya üzerinden silahlı fotoğraf ve video paylaşımı yapan 11 çocuk gözaltına alındı.",
-   "link": "https://www.aa.com.tr/tr/gundem/baskentte-sanal-tetik-operasyonlarinda-11-supheli-gozaltina-alindi/4171467",
-   "zaman": "2026-12-26T08:04:48+03:00",
-   "kelimeler": [
-    "11",
-    "alind",
-    "baske",
-    "gozal",
-    "opera",
-    "sanal",
-    "suphe",
-    "tetik"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "074c0585dc89"
-  },
-  "acf6b90b57fa": {
-   "id": "acf6b90b57fa",
-   "kaynak": "TRT Haber",
-   "baslik": "Ekvador'da heyelan: 17 kişi hayatını kaybetti",
-   "ozet": "Ekvador'un kuzeyinde El Nino hava olayıyla bağlantılı şiddetli yağışların yol açtığı toprak kaymalarında ilk belirlemelere göre 17 kişi hayatını kaybetti.",
-   "link": "https://www.trthaber.com/haber/dunya/ekvadorda-heyelan-17-kisi-hayatini-kaybetti-967947.html",
-   "zaman": "2026-12-26T08:15:00+03:00",
-   "kelimeler": [
-    "17",
-    "ekvad",
-    "hayat",
-    "heyel",
-    "kaybe",
-    "kisi"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "4cceae23b4a2": {
-   "id": "4cceae23b4a2",
-   "kaynak": "NTV",
-   "baslik": "İstanbul'da Mahmutbey yolu gece yarısı kapanacak",
-   "ozet": "İstanbul'da O-3 Karayolu'nda devam eden çalışmalar nedeniyle karayolunun Mahmutbey yönü gece yarısı 00.00'da trafiğe kapatılacak.",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-istanbulda-mahmutbey-yolu-gece-yarisi-kapanacak-1757281",
-   "zaman": "2026-12-26T08:23:34+03:00",
-   "kelimeler": [
-    "gece",
-    "istan",
-    "kapan",
-    "mahmu",
-    "yaris",
-    "yolu"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "019dce084a96": {
    "id": "019dce084a96",
    "kaynak": "Hürriyet",
@@ -24761,7 +24681,8 @@
     "tamam"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "401ee75de752": {
    "id": "401ee75de752",
@@ -25079,9 +25000,154 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "27fcabaff520": {
+   "id": "27fcabaff520",
+   "kaynak": "TRT Haber",
+   "baslik": "Japonya'da 19 kişiyi öldüren saldırgan idam edildi",
+   "ozet": "Japonya'da 2016 yılında engelli bireylerin kaldığı bir bakım merkezine düzenlediği saldırıda 19 kişiyi öldüren Satoshi Uematsu idam edildi. Ülkede 1992 yılında işlediği cinayet nedeniyle ölüm cezasına çarptırılan bir mahkumun daha cezası infaz edildi.",
+   "link": "https://www.trthaber.com/haber/dunya/japonyada-19-kisiyi-olduren-saldirgan-idam-edildi-968194.html",
+   "zaman": "2026-12-29T07:56:00+03:00",
+   "kelimeler": [
+    "19",
+    "edild",
+    "idam",
+    "japon",
+    "kisiy",
+    "oldur",
+    "saldi"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "4b2d6cf41f76": {
+   "id": "4b2d6cf41f76",
+   "kaynak": "TRT Haber",
+   "baslik": "Hasina'nın ülkesine dönme girişimi Hindistan ile Bangladeş arasındaki gerilimi artırdı",
+   "ozet": "Bangladeş'in devrik Başbakanı Şeyh Hasina'nın sürgünde bulunduğu Hindistan'dan ülkesine dönme girişimi başarısızlıkla sonuçlandı. Hakkında idam kararı bulunan Hasina'nın hamlesi, Hindistan ile Bangladeş arasında normalleşme çabalarını tehlikeye attı.",
+   "link": "https://www.trthaber.com/haber/dunya/hasinanin-ulkesine-donme-girisimi-hindistan-ile-banglades-arasindaki-gerilimi-artirdi-968195.html",
+   "zaman": "2026-12-29T07:58:00+03:00",
+   "kelimeler": [
+    "arasi",
+    "artir",
+    "bangl",
+    "donme",
+    "geril",
+    "giris",
+    "hasin",
+    "hindi",
+    "nin",
+    "ulkes"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "aa6cb3229dbb": {
+   "id": "aa6cb3229dbb",
+   "kaynak": "TRT Haber",
+   "baslik": "Hatay'da kusma sorunu olan bebeğin ağzının bantlandığı iddiası",
+   "ozet": "Hatay'da beşikten düşerek yaralanan ve yoğun bakımda tedavi gören 4 aylık bebeğin emziğinin hemşire tarafından ağzına bantlandığını öne süren aile, savcılığa suç duyurusunda bulunacak.",
+   "link": "https://www.trthaber.com/haber/turkiye/hatayda-kusma-sorunu-olan-bebegin-agzinin-bantlandigi-iddiasi-968197.html",
+   "zaman": "2026-12-29T08:00:00+03:00",
+   "kelimeler": [
+    "agzin",
+    "bantl",
+    "bebeg",
+    "hatay",
+    "iddia",
+    "kusma",
+    "sorun"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "ffa20275318d": {
+   "id": "ffa20275318d",
+   "kaynak": "TRT Haber",
+   "baslik": "Küba lideri DiazCanel: Küba, ABD'ye ya da başka herhangi bir ulusa asla saldırmayacaktır",
+   "ozet": "Küba Devlet Başkanı Miguel DiazCanel, ABD'nin ülkesine saldırısına ilişkin, \"Küba, ABD'ye ya da başka herhangi bir ulusa asla saldırmayacaktır.\" ifadelerini kullandı.",
+   "link": "https://www.trthaber.com/haber/dunya/kuba-lideri-diaz-canel-kuba-abdye-ya-da-baska-herhangi-bir-ulusa-asla-saldirmayacaktir-968196.html",
+   "zaman": "2026-12-29T08:03:00+03:00",
+   "kelimeler": [
+    "abd",
+    "asla",
+    "baska",
+    "diazc",
+    "herha",
+    "kuba",
+    "lider",
+    "saldi",
+    "ulusa",
+    "ya",
+    "ye"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "c164f3165511": {
+   "id": "c164f3165511",
+   "kaynak": "TRT Haber",
+   "baslik": "Küba Devlet Başkanı DiazCanel, ABD'de yaşayan Kübalılara seslendi",
+   "ozet": "Küba Devlet Başkanı Miguel DiazCanel, Washington'ın düzenlediği saldırının ardından ABD'de yaşayan Kübalılara seslenerek, ülkelerini bu \"barbarlığa\" karşı savunmaları çağrısında bulundu.",
+   "link": "https://www.trthaber.com/haber/dunya/kuba-devlet-baskani-diaz-canel-abdde-yasayan-kubalilara-seslendi-968198.html",
+   "zaman": "2026-12-29T08:10:00+03:00",
+   "kelimeler": [
+    "abd",
+    "baska",
+    "devle",
+    "diazc",
+    "kuba",
+    "kubal",
+    "sesle",
+    "yasay"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "167aecadd88e"
+  },
+  "6f38ab3c1259": {
+   "id": "6f38ab3c1259",
+   "kaynak": "TRT Haber",
+   "baslik": "Muş'ta ambulans uçak yenidoğan bebek için havalandı",
+   "ozet": "Muşta tedavi gören yenidoğan bebek, ileri tetkik ve tedavi için ambulans uçakla İstanbula sevk edildi.",
+   "link": "https://www.trthaber.com/haber/turkiye/musta-ambulans-ucak-yenidogan-bebek-icin-havalandi-968199.html",
+   "zaman": "2026-12-29T08:12:00+03:00",
+   "kelimeler": [
+    "ambul",
+    "bebek",
+    "haval",
+    "mus",
+    "ta",
+    "ucak",
+    "yenid"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "1e8fbd810bf3": {
+   "id": "1e8fbd810bf3",
+   "kaynak": "NTV",
+   "baslik": "Dipte bekleyen tehlike. Marmara Denizi'nin derinliklerinde hala etkili",
+   "ozet": "Son yıllarda üstesinden gelinmiş bir tehlike gibi görünse de müsilaj halen özellikle de Marmara Denizi'nde deniz ekosistemini etkilemeye devam ediyor.",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-dipte-bekleyen-tehlike-marmara-denizinin-derinliklerinde-hala-etkili-1757709",
+   "zaman": "2026-12-29T08:21:46+03:00",
+   "kelimeler": [
+    "bekle",
+    "deniz",
+    "derin",
+    "dipte",
+    "etkil",
+    "hala",
+    "marma",
+    "nin",
+    "tehli"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "29.12 08:23:35  6 yeni haber",
   "29.12 08:01:37  2 yeni haber",
   "29.12 07:46:12  1 yeni haber",
   "29.12 07:16:06  13 yeni haber",
@@ -25280,8 +25346,7 @@
   "27.12 02:16:35  1 yeni haber",
   "27.12 02:01:36  1 yeni haber",
   "27.12 01:33:56  Paylaşıldı (otomatik, 5 slaytlık karusel + Story + Facebook): XHABER · Cumhurbaşkanı Erdoğan:",
-  "27.12 01:16:08  3 yeni haber",
-  "27.12 01:01:34  1 yeni haber"
+  "27.12 01:16:08  3 yeni haber"
  ],
  "otomatik": false
 }
