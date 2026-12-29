@@ -1,26 +1,5 @@
 {
  "haberler": {
-  "4db1eb89628e": {
-   "id": "4db1eb89628e",
-   "kaynak": "NTV",
-   "baslik": "Tahminler şekilleniyor. Yılbaşında kar yağacak mı, hava nasıl olacak?",
-   "ozet": "Yurt genelinde Balkanlardan gelen soğuk hava dalgasıyla birlikte sıcaklık sert düşüyor. Yılbaşında kar yağışı olup olmayacağı merak ediliyor. İşte yılbaşında beklenen hava durumu...",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-tahminler-sekilleniyor-yilbasinda-kar-yagacak-mi-hava-nasil-olacak-1757284",
-   "zaman": "2026-12-26T08:42:20+03:00",
-   "kelimeler": [
-    "hava",
-    "kar",
-    "nasil",
-    "olaca",
-    "sekil",
-    "tahmi",
-    "yagac",
-    "yilba"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": []
-  },
   "29b8fd921957": {
    "id": "29b8fd921957",
    "kaynak": "AA",
@@ -13984,7 +13963,8 @@
    "diger_kaynaklar": [
     "TRT Haber",
     "Sözcü",
-    "Hürriyet"
+    "Hürriyet",
+    "NTV"
    ]
   },
   "b55980a0cdc5": {
@@ -25189,9 +25169,122 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "9856ec9222da": {
+   "id": "9856ec9222da",
+   "kaynak": "TRT Haber",
+   "baslik": "İstanbul'da yılbaşında 52 bin güvenlik personeli görev yapacak",
+   "ozet": "İstanbul Valiliği, yılbaşı güvenlik tedbirleri kapsamında 1667 noktada toplam 52 bin 239 personelin görev yapacağını, sağlık, gıda ve fahiş fiyat denetimlerinin aralıksız süreceğini, ayrıca 8 ilçeye ağır tonajlı araç girişinin yasaklandığını bildirdi.",
+   "link": "https://www.trthaber.com/haber/gundem/istanbulda-yilbasinda-52-bin-guvenlik-personeli-gorev-yapacak-968201.html",
+   "zaman": "2026-12-29T08:21:00+03:00",
+   "kelimeler": [
+    "52",
+    "bin",
+    "gorev",
+    "guven",
+    "istan",
+    "perso",
+    "yapac",
+    "yilba"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "3105be54ddf7": {
+   "id": "3105be54ddf7",
+   "kaynak": "Hürriyet",
+   "baslik": "Adıyaman'da 3.9 büyüklüğünde deprem",
+   "ozet": "AFAD Adıyaman merkezli Gölbaşı ilçesinde 3.9 büyüklüğünde deprem olduğunu duyurdu.",
+   "link": "https://www.hurriyet.com.tr/gundem/son-dakika-adiyamanda-3-9-buyuklugunde-deprem-43430176",
+   "zaman": "2026-12-29T08:32:00+03:00",
+   "kelimeler": [
+    "adiya",
+    "buyuk",
+    "depre"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "774203c9044c"
+  },
+  "0ca431044bc7": {
+   "id": "0ca431044bc7",
+   "kaynak": "TRT Haber",
+   "baslik": "Putin, Rus füzesinin Finlandiyaya teknik arızayla düştüğünü açıkladı",
+   "ozet": "Rusya Devlet Başkanı Vladimir Putin, Finlandiya'nın hava sahasını ihlal ederek, bu ülkenin topraklarına düşen Rus füzesinin teknik arıza nedeniyle rotasından saptığını ve olayla ilgili soruşturma yürüttüklerini belirtti.",
+   "link": "https://www.trthaber.com/haber/dunya/putin-rus-fuzesinin-finlandiyaya-teknik-arizayla-dustugunu-acikladi-968202.html",
+   "zaman": "2026-12-29T08:33:00+03:00",
+   "kelimeler": [
+    "ariza",
+    "dustu",
+    "finla",
+    "fuzes",
+    "putin",
+    "rus",
+    "tekni"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "6ad5814d5514": {
+   "id": "6ad5814d5514",
+   "kaynak": "TRT Haber",
+   "baslik": "Nijerya'da uçak düştü: 4 kişi hayatını kaybetti",
+   "ozet": "Nijerya'daki yetkililer, ülkenin güneydoğusundaki Owerri kentinde bir havalimanına yaklaşan uçağın düştüğünü, dört kişinin yaşamını yitirdiğini ve bir kişinin yaralandığını açıkladı.",
+   "link": "https://www.trthaber.com/haber/dunya/nijeryada-ucak-dustu-4-kisi-hayatini-kaybetti-968203.html",
+   "zaman": "2026-12-29T08:35:00+03:00",
+   "kelimeler": [
+    "dustu",
+    "hayat",
+    "kaybe",
+    "kisi",
+    "nijer",
+    "ucak"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "cdbce5443976": {
+   "id": "cdbce5443976",
+   "kaynak": "NTV",
+   "baslik": "Yarıyıl tatili ne zaman, kaç gün kaldı? 2026-2027 MEB sömestr tatili takvimi",
+   "ozet": "Okullarda 1. dönem 2. ortak yazılı sınavları öncesinde gözler yarıyıl tatilinin başlayacağı tarihe çevrildi.",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-yariyil-tatili-ne-zaman-kac-gun-kaldi-2026-2027-meb-somestr-tatili-takvimi-1757717",
+   "zaman": "2026-12-29T08:44:29+03:00",
+   "kelimeler": [
+    "2026",
+    "2027",
+    "gun",
+    "kac",
+    "kaldi",
+    "meb",
+    "somes",
+    "takvi",
+    "tatil",
+    "yariy",
+    "zaman"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "8303ee778ff7": {
+   "id": "8303ee778ff7",
+   "kaynak": "NTV",
+   "baslik": "Adıyaman'da 3,9 büyüklüğünde deprem",
+   "ozet": "Adıyaman'ın Gölbaşı ilçesinde saat 08.27'de 3,9 büyüklüğünde deprem meydana geldi.",
+   "link": "https://www.ntv.com.tr/turkiye/adiyamanda-39-buyuklugunde-deprem-1757719",
+   "zaman": "2026-12-29T08:45:09+03:00",
+   "kelimeler": [
+    "adiya",
+    "buyuk",
+    "depre"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "774203c9044c"
   }
  },
  "kayit": [
+  "29.12 08:46:03  4 yeni haber",
   "29.12 08:32:34  Paylaşıldı (otomatik, tek kart + Reels + Facebook_reels): Hürriyet · Kültür sanat yazarı Hayati Asılyazıcı vefat etti",
   "29.12 08:31:28  3 yeni haber",
   "29.12 08:23:35  6 yeni haber",
@@ -25390,8 +25483,7 @@
   "27.12 03:01:42  2 yeni haber",
   "27.12 02:51:48  1 yeni haber",
   "27.12 02:31:16  1 yeni haber",
-  "27.12 02:16:35  1 yeni haber",
-  "27.12 02:01:36  1 yeni haber"
+  "27.12 02:16:35  1 yeni haber"
  ],
  "otomatik": false
 }
