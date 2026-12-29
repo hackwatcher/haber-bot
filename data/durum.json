@@ -1,27 +1,5 @@
 {
  "haberler": {
-  "c1b24ea5a1d2": {
-   "id": "c1b24ea5a1d2",
-   "kaynak": "TRT Haber",
-   "baslik": "Erken başlayan grip dalgasına karşı el hijyeni, maske ve aşı uyarısı",
-   "ozet": "Sağlık Bilimleri Üniversitesi Enfeksiyon Hastalıkları Anabilim Dalı Öğretim Üyesi Prof. Dr. Ümit Savaşçı, mevsimsel gribe karşı alınabilecek başlıca önlemler arasında el hijyeni, maske kullanımı, kapalı ortamların havalandırılması ve aşılanmanın yer aldığını belirtti.",
-   "link": "https://www.trthaber.com/haber/saglik/erken-baslayan-grip-dalgasina-karsi-el-hijyeni-maske-ve-asi-uyarisi-967968.html",
-   "zaman": "2026-12-26T12:17:00+03:00",
-   "kelimeler": [
-    "asi",
-    "basla",
-    "dalga",
-    "el",
-    "erken",
-    "grip",
-    "hijye",
-    "karsi",
-    "maske",
-    "uyari"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "9dc992fc448e": {
    "id": "9dc992fc448e",
    "kaynak": "NTV",
@@ -25548,7 +25526,8 @@
     "yangi"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "dc6266f770de": {
    "id": "dc6266f770de",
@@ -26802,7 +26781,10 @@
     "ucret"
    ],
    "durum": "yeni",
-   "oncelikli": true
+   "oncelikli": true,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "bdb89de39d58": {
    "id": "bdb89de39d58",
@@ -26845,6 +26827,43 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "659fd31b5c9b"
+  },
+  "fd5015666d08": {
+   "id": "fd5015666d08",
+   "kaynak": "Hürriyet",
+   "baslik": "Haydarpaşa Garı'ndaki duman yangın sanıldı",
+   "ozet": "Restorasyon çalışmalarının sürdüğü Haydarpaşa Garı'nda baca temizliği sırasında çıkan duman yangın şüphesine yol açtı.",
+   "link": "https://www.hurriyet.com.tr/gundem/haydarpasa-garinda-duman-yangin-sanildi-43430421",
+   "zaman": "2026-12-29T11:15:00+03:00",
+   "kelimeler": [
+    "duman",
+    "gari",
+    "hayda",
+    "ndaki",
+    "sanil",
+    "yangi"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "43c709213fcb"
+  },
+  "f9f779b8c7b3": {
+   "id": "f9f779b8c7b3",
+   "kaynak": "TRT Haber",
+   "baslik": "Arabuluculuğun yeni ücret tarifesi belli oldu",
+   "ozet": "Özel hukuk uyuşmazlıklarının arabuluculuk yoluyla çözümlenmesi için 2027'de yapılacak ödemeye ilişkin asgari ücret tarifesi belirlendi.",
+   "link": "https://www.trthaber.com/haber/ekonomi/arabuluculugun-yeni-ucret-tarifesi-belli-oldu-968262.html",
+   "zaman": "2026-12-29T12:10:00+03:00",
+   "kelimeler": [
+    "arabu",
+    "belli",
+    "tarif",
+    "ucret",
+    "yeni"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "1b390eedcff2"
   }
  },
  "kayit": [
