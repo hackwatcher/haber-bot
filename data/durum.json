@@ -11780,7 +11780,9 @@
    ],
    "durum": "yeni",
    "oncelikli": false,
-   "diger_kaynaklar": []
+   "diger_kaynaklar": [
+    "NTV"
+   ]
   },
   "c0d673e5d73e": {
    "id": "c0d673e5d73e",
@@ -18935,7 +18937,8 @@
    "durum": "yeni",
    "oncelikli": false,
    "diger_kaynaklar": [
-    "Hürriyet"
+    "Hürriyet",
+    "AA"
    ]
   },
   "ffa20275318d": {
@@ -21577,7 +21580,8 @@
    "oncelikli": false,
    "diger_kaynaklar": [
     "AA",
-    "NTV"
+    "NTV",
+    "Hürriyet"
    ]
   },
   "6792269b4caf": {
@@ -28701,6 +28705,105 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "c04b4e2e7c02": {
+   "id": "c04b4e2e7c02",
+   "kaynak": "Hürriyet",
+   "baslik": "ATAK’tan GÖKBEY’e Türkiye’nin helikopter vizyonu... 6 adet için daha imzalar atıldı, ülke ekonomisine toplam katkısı 35 milyarı doları aşkın",
+   "ozet": "TÜRK Havacılık ve Uzay Sanayii (TUSAŞ) tarafından bugün duyurulan, Bangladeş Hava Kuvvetleri’nin ihtiyaçları doğrultusunda 6 adet T129 ATAK Taktik Keşif ve Taarruz Helikopterinin tedarikine yönelik nihai sözleşmenin Dakka’da imzalanmasıyla Türk savunma sanayiinin ihracat…",
+   "link": "https://www.hurriyet.com.tr/gundem/ataktan-gokbeye-turkiyenin-helikopter-vizyonu-6-adet-icin-daha-imzalar-atildi-ulke-ekonomisine-toplam-katkisi-35-milyari-dolari-askin-43431222",
+   "zaman": "2026-12-29T22:28:37+03:00",
+   "kelimeler": [
+    "35",
+    "adet",
+    "askin",
+    "atak",
+    "atild",
+    "dolar",
+    "ekono",
+    "gokbe",
+    "helik",
+    "imzal",
+    "katki",
+    "milya",
+    "nin",
+    "tan",
+    "topla",
+    "turki",
+    "ulke",
+    "vizyo"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "585404721121"
+  },
+  "d39c3ce90bc9": {
+   "id": "d39c3ce90bc9",
+   "kaynak": "NTV",
+   "baslik": "TAYFUN Blok-3 füze, TSK envanterine girdi",
+   "ozet": "ROKETSAN tarafından geliştirilen TAYFUN Blok-3 balistik füze, Türk Silahlı Kuvvetleri'nin envanterine girdi.",
+   "link": "https://www.ntv.com.tr/turkiye/tayfun-blok-3-fuze-tsk-envanterine-girdi-1757855",
+   "zaman": "2026-12-29T22:39:23+03:00",
+   "kelimeler": [
+    "blok",
+    "envan",
+    "fuze",
+    "girdi",
+    "tayfu",
+    "tsk"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "ecd32a23357d"
+  },
+  "9818ee5a3aa8": {
+   "id": "9818ee5a3aa8",
+   "kaynak": "AA",
+   "baslik": "Hatay'da bebeğin emziğini ağzına bantladığı iddia edilen hemşire görevden uzaklaştırıldı",
+   "ozet": "Sağlık Bakanlığı, Hatay'da bir hastanede tedavi gören 4 aylık bir bebeğin emziğini ağzına bantladığı iddia edilen hemşirenin görevden uzaklaştırıldığını bildirdi.",
+   "link": "https://www.aa.com.tr/tr/gundem/hatayda-bebegin-emzigini-agzina-bantladigi-iddia-edilen-hemsire-gorevden-uzaklastirildi/4175056",
+   "zaman": "2026-12-29T22:42:32+03:00",
+   "kelimeler": [
+    "agzin",
+    "bantl",
+    "bebeg",
+    "edile",
+    "emzig",
+    "gorev",
+    "hatay",
+    "hemsi",
+    "iddia",
+    "uzakl"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "aa6cb3229dbb"
+  },
+  "072d28190d84": {
+   "id": "072d28190d84",
+   "kaynak": "NTV",
+   "baslik": "Süper Loto çekiliş sonuçları belli oldu: 29 Aralık 2026 MPİ Süper Loto kazandıran numaraları sorgulama ekranı",
+   "ozet": "Süper Loto sonuçları için beklenen an geldi. Milyonlarca liralık büyük ikramiyenin sahibini bulup bulmadığı merak ediliyor. Süper Loto oyununda 6 bilen büyük ikramiyeyi almaya hak kazanırken; 5, 4, 3 ve 2 bilenler de farklı oranlarda ikramiye kazanıyor.",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-super-loto-cekilis-sonuclari-belli-oldu-mpi-super-loto-kazandiran-numaralari-sorgulama-ekrani-1757856",
+   "zaman": "2026-12-29T22:42:49+03:00",
+   "kelimeler": [
+    "2026",
+    "29",
+    "arali",
+    "belli",
+    "cekil",
+    "ekran",
+    "kazan",
+    "loto",
+    "mpi",
+    "numar",
+    "sonuc",
+    "sorgu",
+    "super"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "1cf9c60633f2"
   }
  },
  "kayit": [
