@@ -1,84 +1,5 @@
 {
  "haberler": {
-  "8f543864c897": {
-   "id": "8f543864c897",
-   "kaynak": "NTV",
-   "baslik": "Sahte içki operasyonlarında bilanço: 68 bin 810 litre alkol ele geçirildi",
-   "ozet": "Türkiye genelinde düzenlenen kaçak ve sahte içki operasyonlarında 13 yasa dışı içki imalathanesi ortaya çıkarıldı. 122 şüpheli hakkında adli işlem yapıldı.",
-   "link": "https://www.ntv.com.tr/turkiye/sahte-icki-operasyonlarinda-bilanco-68-bin-810-litre-alkol-ele-gecirildi-1757373",
-   "zaman": "2026-12-26T15:59:20+03:00",
-   "kelimeler": [
-    "68",
-    "810",
-    "alkol",
-    "bilan",
-    "bin",
-    "ele",
-    "gecir",
-    "icki",
-    "litre",
-    "opera",
-    "sahte"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "c95012616df8"
-  },
-  "f3db0c079241": {
-   "id": "f3db0c079241",
-   "kaynak": "NTV",
-   "baslik": "Türk savaş uçakları Romanya'daki NATO eğitim faaliyetine katıldı",
-   "ozet": "Milli Savunma Bakanlığı, Romanya üzerindeki NATO hava sahasında gerçekleştirilen eğitim faaliyetine Türk Hava Kuvvetleri'ne ait uçakların katıldığını açıkladı.",
-   "link": "https://www.ntv.com.tr/turkiye/turk-savas-ucaklari-romanyadaki-nato-egitim-faaliyetine-katildi-1757370",
-   "zaman": "2026-12-26T15:59:38+03:00",
-   "kelimeler": [
-    "daki",
-    "egiti",
-    "faali",
-    "katil",
-    "nato",
-    "roman",
-    "savas",
-    "turk",
-    "ucakl"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "a750bfb1fec7": {
-   "id": "a750bfb1fec7",
-   "kaynak": "AA",
-   "baslik": "Sanayi ve Teknoloji Bakanı Kacır, vefat yıl dönümünde Cahit Arf'ı \"yapay zeka\" vurgusuyla andı",
-   "ozet": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, 2030 Yapay Zeka Eylem Planı kapsamında Türkiye'nin yapay zeka alanında kendi teknolojilerini geliştirmesi için çalışmaya devam ettiklerini bildirdi.",
-   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/sanayi-ve-teknoloji-bakani-kacir-vefat-yil-donumunde-cahit-arfi-yapay-zeka-vurgusuyla-andi/4171784",
-   "zaman": "2026-12-26T15:53:37+03:00",
-   "kelimeler": [
-    "andi",
-    "arf",
-    "bakan",
-    "cahit",
-    "donum",
-    "kacir",
-    "sanay",
-    "tekno",
-    "vefat",
-    "vurgu",
-    "yapay",
-    "yil",
-    "zeka"
-   ],
-   "durum": "paylasildi",
-   "oncelikli": true,
-   "paylasildi": "2026-12-26T16:33:40.961884+03:00",
-   "ig_id": "18363630790175201",
-   "reels_id": "18113711012635449",
-   "story_id": null,
-   "yorum_id": null,
-   "fb_id": null,
-   "fb_reels_id": "2146358139644131",
-   "slayt": 6,
-   "kanca": "YAPAY ZEKA VURGUSU"
-  },
   "856b9f3d9955": {
    "id": "856b9f3d9955",
    "kaynak": "AA",
@@ -211,33 +132,6 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "2aff19f514d9"
-  },
-  "4293683d9024": {
-   "id": "4293683d9024",
-   "kaynak": "AA",
-   "baslik": "AA Genel Müdürü Karagöz: Kanıt kitabı soykırıma şahit olan bir insanın kendisini sorumlu hissedip yapmış olduğu bir iş",
-   "ozet": "Anadolu Ajansı (AA) Yönetim Kurulu Başkanı ve Genel Müdürü Serdar Karagöz, \"(Kanıt kitabı) Bir gazetecilik faaliyeti değil bu, bu bir soykırıma şahit olan bir insanın kendisini sorumlu hissedip yapmış olduğu bir iş.\" dedi.",
-   "link": "https://www.aa.com.tr/tr/gundem/aa-genel-muduru-karagoz-kanit-kitabi-soykirima-sahit-olan-bir-insanin-kendisini-sorumlu-hissedip-yapmis-oldugu-bir-is/4171787",
-   "zaman": "2026-12-26T15:55:29+03:00",
-   "kelimeler": [
-    "aa",
-    "genel",
-    "hisse",
-    "insan",
-    "is",
-    "kanit",
-    "karag",
-    "kendi",
-    "kitab",
-    "mudur",
-    "oldug",
-    "sahit",
-    "sorum",
-    "soyki",
-    "yapmi"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
   },
   "e2bc32dab67e": {
    "id": "e2bc32dab67e",
@@ -22101,7 +21995,10 @@
     "topla"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "AA"
+   ]
   },
   "e5f3fc026ebe": {
    "id": "e5f3fc026ebe",
@@ -27460,7 +27357,10 @@
     "yer"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "3443c70dc266": {
    "id": "3443c70dc266",
@@ -27609,9 +27509,249 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "69cf83d51748": {
+   "id": "69cf83d51748",
+   "kaynak": "AA",
+   "baslik": "ABD'de Beyaz Saray'ın önünde toplanan kalabalık Küba saldırısını protesto etti",
+   "ozet": "ABD'de Beyaz Saray'ın önünde, Küba'ya düzenlenen saldırı protesto edildi.",
+   "link": "https://www.aa.com.tr/tr/dunya/abdde-beyaz-sarayin-onunde-toplanan-kalabalik-kuba-saldirisini-protesto-etti/4174164",
+   "zaman": "2026-12-29T09:42:55+03:00",
+   "kelimeler": [
+    "abd",
+    "beyaz",
+    "etti",
+    "in",
+    "kalab",
+    "kuba",
+    "onund",
+    "prote",
+    "saldi",
+    "saray",
+    "topla"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "66e6c748f40f"
+  },
+  "bf14d04edefe": {
+   "id": "bf14d04edefe",
+   "kaynak": "AA",
+   "baslik": "Prof. Dr. Medaim Yanık Yalova'da son yolculuğuna uğurlandı",
+   "ozet": "İbn Haldun Üniversitesi Psikoloji Bölümü Öğretim Üyesi ve Psikoterapi Uygulama ve Araştırma Merkezi (İPAM) Yönetim Kurulu Üyesi Prof. Dr. Medaim Yanık'ın cenazesi Yalova'da toprağa verildi.",
+   "link": "https://www.aa.com.tr/tr/gundem/prof-dr-medaim-yanik-yalovada-son-yolculuguna-ugurlandi/4174533",
+   "zaman": "2026-12-29T14:18:29+03:00",
+   "kelimeler": [
+    "dr",
+    "medai",
+    "prof",
+    "ugurl",
+    "yalov",
+    "yanik",
+    "yolcu"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "e003659293c7"
+  },
+  "770213ea9ebf": {
+   "id": "770213ea9ebf",
+   "kaynak": "TRT Haber",
+   "baslik": "Nijerya'da trafik kazasında 41 kişi öldü, 71 kişi yaralandı",
+   "ozet": "Nijerya'nın Niger eyaletinde meydana gelen trafik kazasında 41 kişi hayatını kaybetti, 71 kişi yaralandı.",
+   "link": "https://www.trthaber.com/haber/dunya/nijeryada-trafik-kazasinda-41-kisi-oldu-71-kisi-yaralandi-968294.html",
+   "zaman": "2026-12-29T15:33:00+03:00",
+   "kelimeler": [
+    "41",
+    "71",
+    "kazas",
+    "kisi",
+    "nijer",
+    "trafi",
+    "yaral"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
+  },
+  "aaba7fabfce0": {
+   "id": "aaba7fabfce0",
+   "kaynak": "TRT Haber",
+   "baslik": "Soykırımcı İsrail UNICEF İcra Kurulunda yer alacak",
+   "ozet": "Soykırımcı İsrail ordusunun Ekim 2023'ten bu yana Gazze Şeridi'ne düzenlediği saldırılarda yaklaşık 22 bin Filistinli çocuğun hayatını kaybetmesine ve çocuklara yönelik ağır ihlallerinin Birleşmiş Milletler BM tarafından belgelenmesine rağmen Tel Aviv yönetimi, yeni yılda BM…",
+   "link": "https://www.trthaber.com/haber/dunya/soykirimci-israil-unicef-icra-kurulunda-yer-alacak-968298.html",
+   "zaman": "2026-12-29T15:38:00+03:00",
+   "kelimeler": [
+    "alaca",
+    "icra",
+    "israi",
+    "kurul",
+    "soyki",
+    "unice",
+    "yer"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "c1edba1f6ac9"
+  },
+  "06c475258951": {
+   "id": "06c475258951",
+   "kaynak": "TRT Haber",
+   "baslik": "Türkiye'nin meyve veren en yaşlı zeytin ağacı 1665 yaşında",
+   "ozet": "Manisa'nın Kırkağaç ilçesinde bulunan ve geçen yıl 150 kilogram zeytin veren \"dünyanın en yaşlı üçüncü zeytin ağacı\"ndan bu sene 200 kilogram ürün alındı.",
+   "link": "https://www.trthaber.com/haber/turkiye/turkiyenin-meyve-veren-en-yasli-zeytin-agaci-1665-yasinda-968296.html",
+   "zaman": "2026-12-29T15:38:00+03:00",
+   "kelimeler": [
+    "1665",
+    "agaci",
+    "meyve",
+    "nin",
+    "turki",
+    "veren",
+    "yasin",
+    "yasli",
+    "zeyti"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "021b3cfe886c": {
+   "id": "021b3cfe886c",
+   "kaynak": "TRT Haber",
+   "baslik": "Bakan Kacır: 2027'de bilim ve teknoloji yolculuğumuzda yeni adımlar atacağız",
+   "ozet": "TÜBA ve TÜBİTAK Bilim Ödülleri Töreni'nde konuşan Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, 2027'de bilim ve teknoloji alanında yeni bir eşik aşılacağını duyurdu.",
+   "link": "https://www.trthaber.com/haber/gundem/bakan-kacir-2027de-bilim-ve-teknoloji-yolculugumuzda-yeni-adimlar-atacagiz-968297.html",
+   "zaman": "2026-12-29T15:39:00+03:00",
+   "kelimeler": [
+    "2027",
+    "adiml",
+    "ataca",
+    "bakan",
+    "bilim",
+    "kacir",
+    "tekno",
+    "yeni",
+    "yolcu"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "29eb34fac4cd": {
+   "id": "29eb34fac4cd",
+   "kaynak": "TRT Haber",
+   "baslik": "İletişim Başkanı Duran: Terörsüz Bölge hedefi yine 'Terörsüz Türkiye' vizyonumuzun ayrılmaz bir parçasıdır",
+   "ozet": "İletişim Başkanı Burhanettin Duran, \"Tabii biz her fırsatta Suriye'nin geleceğinde terör örgütlerinin, vekil odaklar ve benzer oluşumların kesinlikle yer almaması gerektiğini ifade ediyoruz.",
+   "link": "https://www.trthaber.com/haber/gundem/iletisim-baskani-duran-terorsuz-bolge-hedefi-yine-terorsuz-turkiye-vizyonumuzun-ayrilmaz-bir-parcasidir-968295.html",
+   "zaman": "2026-12-29T15:41:00+03:00",
+   "kelimeler": [
+    "ayril",
+    "baska",
+    "bolge",
+    "duran",
+    "hedef",
+    "ileti",
+    "parca",
+    "teror",
+    "turki",
+    "vizyo",
+    "yine"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "be6eb1726676": {
+   "id": "be6eb1726676",
+   "kaynak": "TRT Haber",
+   "baslik": "98 binden fazla kişi kimlik kartını, 567 binden fazla kişi ehliyetini yenilemedi",
+   "ozet": "Bu yıl kimlik kartını yenilemesi gereken 98 bin 89 kişi ile sürücü belgesini yenilemesi gereken 567 bin 613 kişi henüz işlemlerini tamamlamadı.",
+   "link": "https://www.trthaber.com/haber/turkiye/98-binden-fazla-kisi-kimlik-kartini-567-binden-fazla-kisi-ehliyetini-yenilemedi-968299.html",
+   "zaman": "2026-12-29T15:45:00+03:00",
+   "kelimeler": [
+    "567",
+    "98",
+    "binde",
+    "ehliy",
+    "fazla",
+    "karti",
+    "kimli",
+    "kisi",
+    "yenil"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "63a41e1ae577": {
+   "id": "63a41e1ae577",
+   "kaynak": "AA",
+   "baslik": "Irak'ta 2 askeri birliğin Nuceba Hareketi'yle bağlantısının kesilmesi ve Haşdi Şabi'ye dahil edilmesi talimatı",
+   "ozet": "Irak Başbakanı Ali ez-Zeydi, silahların devlet kontrolünde toplanması kapsamında İran destekli Nuceba Hareketi'ne bağlı iki askeri birliğin hareketle bağının kesilip Haşdi Şabi'ye dahil edilmesi talimatını verdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/irakta-2-askeri-birligin-nuceba-hareketiyle-baglantisinin-kesilmesi-ve-hasdi-sabiye-dahil-edilmesi-talimati/4174707",
+   "zaman": "2026-12-29T15:49:44+03:00",
+   "kelimeler": [
+    "asker",
+    "bagla",
+    "birli",
+    "dahil",
+    "edilm",
+    "harek",
+    "hasdi",
+    "irak",
+    "kesil",
+    "nuceb",
+    "sabi",
+    "ta",
+    "talim",
+    "ye",
+    "yle"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "e3228d431cc5": {
+   "id": "e3228d431cc5",
+   "kaynak": "NTV",
+   "baslik": "Danıştay'dan Şahap Kavcıoğlu kararı",
+   "ozet": "Danıştay 1. Dairesi, eski BDDK Başkanı Şahap Kavcıoğlu ile dört kurum yöneticisi hakkında verilen soruşturma iznine yapılan itirazı reddetti.",
+   "link": "https://www.ntv.com.tr/turkiye/danistaydan-sahap-kavcioglu-karari-1757830",
+   "zaman": "2026-12-29T15:52:54+03:00",
+   "kelimeler": [
+    "dan",
+    "danis",
+    "karar",
+    "kavci",
+    "sahap"
+   ],
+   "durum": "yeni",
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "Hürriyet"
+   ]
+  },
+  "dd9a370b8885": {
+   "id": "dd9a370b8885",
+   "kaynak": "Hürriyet",
+   "baslik": "Danıştay'dan kararını verdi: Şahap Kavcıoğlu ve 4 yöneticinin soruşturma izinleri kesinleşti",
+   "ozet": "Danıştay 1'inci Dairesi, fon soruşturması kapsamında eski BDDK Başkanı Şahap Kavcıoğlu ile 4 kurum yöneticisi hakkında Hazine ve Maliye Bakanı Mehmet Şimşek tarafından verilen soruşturma izinlerine yönelik itirazları oy birliğiyle reddetti.",
+   "link": "https://www.hurriyet.com.tr/gundem/danistaydan-kararini-verdi-sahap-kavcioglu-ve-4-yoneticinin-sorusturma-izinleri-kesinlesti-43430920",
+   "zaman": "2026-12-29T15:53:00+03:00",
+   "kelimeler": [
+    "dan",
+    "danis",
+    "izinl",
+    "karar",
+    "kavci",
+    "kesin",
+    "sahap",
+    "sorus",
+    "verdi",
+    "yonet"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "e3228d431cc5"
   }
  },
  "kayit": [
+  "29.12 16:01:41  7 yeni haber",
   "29.12 15:46:16  4 yeni haber",
   "29.12 15:31:22  6 yeni haber",
   "29.12 15:18:21  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): TRT Haber · Cumhurbaşkanı Erdoğan: Türkiye'ye çok nitelikli, çok şahsiyetli ufuk v",
@@ -27810,8 +27950,7 @@
   "27.12 12:31:18  7 yeni haber",
   "27.12 12:16:14  3 yeni haber",
   "27.12 12:04:38  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): AA · Emtia piyasasında bu hafta faiz endişeleri, jeopolitik gelişmeler ve k",
-  "27.12 12:01:39  6 yeni haber",
-  "27.12 11:46:07  8 yeni haber"
+  "27.12 12:01:39  6 yeni haber"
  ],
  "otomatik": false
 }
