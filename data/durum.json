@@ -1,23 +1,5 @@
 {
  "haberler": {
-  "300edefc91b3": {
-   "id": "300edefc91b3",
-   "kaynak": "Hürriyet",
-   "baslik": "Üsküdar'da otomobil diğer araçlara çarparak ilerledi",
-   "ozet": "Üsküdar sahilinde bir araç etraftaki araçlara ve yoldaki trafik lambasına çarparak ilerlemeye çalıştı.",
-   "link": "https://www.hurriyet.com.tr/gundem/uskudarda-otomobil-diger-araclara-carparak-ilerledi-43427466",
-   "zaman": "2026-12-26T02:54:50+03:00",
-   "kelimeler": [
-    "aracl",
-    "carpa",
-    "diger",
-    "ilerl",
-    "otomo",
-    "uskud"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "f6555761766f": {
    "id": "f6555761766f",
    "kaynak": "BBC Türkçe",
@@ -24000,7 +23982,8 @@
    "oncelikli": false,
    "diger_kaynaklar": [
     "TRT Haber",
-    "Hürriyet"
+    "Hürriyet",
+    "AA"
    ]
   },
   "b54287336a1a": {
@@ -24912,9 +24895,53 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "963330e9ba81"
+  },
+  "01f5fb7bb240": {
+   "id": "01f5fb7bb240",
+   "kaynak": "AA",
+   "baslik": "Türkiye’nin genç teknoloji geliştiricileri projelerini 81 ilde sergiledi",
+   "ozet": "5. Faz DENEYAP Takımlar Dönemi Final Sergisi, 3 bin 361 takım ve 13 bin 906 öğrencinin katılımıyla 81 ilde eş zamanlı gerçekleştirildi.",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/turkiye-nin-genc-teknoloji-gelistiricileri-projelerini-81-ilde-sergiledi/4174083",
+   "zaman": "2026-12-29T01:37:54+03:00",
+   "kelimeler": [
+    "81",
+    "gelis",
+    "genc",
+    "ilde",
+    "nin",
+    "proje",
+    "sergi",
+    "tekno",
+    "turki"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "44c8ac187a66": {
+   "id": "44c8ac187a66",
+   "kaynak": "AA",
+   "baslik": "Dışişleri Bakanı Fidan, Suudi Arabistan Dışişleri Bakanı Bin Ferhan ile telefonda konuştu",
+   "ozet": "Dışişleri Bakanı Hakan Fidan, Suudi Arabistan Dışişleri Bakanı Faysal bin Ferhan ile telefonda, bölgedeki son gelişmeleri ele aldı.",
+   "link": "https://www.aa.com.tr/tr/gundem/disisleri-bakani-fidan-suudi-arabistan-disisleri-bakani-bin-ferhan-ile-telefonda-konustu/4174086",
+   "zaman": "2026-12-29T01:43:48+03:00",
+   "kelimeler": [
+    "arabi",
+    "bakan",
+    "bin",
+    "disis",
+    "ferha",
+    "fidan",
+    "konus",
+    "suudi",
+    "telef"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "f4d01f4857ea"
   }
  },
  "kayit": [
+  "29.12 03:01:39  1 yeni haber",
   "29.12 02:49:20  1 yeni haber",
   "29.12 02:31:32  1 yeni haber",
   "29.12 02:16:04  1 yeni haber",
@@ -25113,8 +25140,7 @@
   "26.12 23:16:16  1 yeni haber",
   "26.12 23:01:46  4 yeni haber",
   "26.12 22:31:24  1 yeni haber",
-  "26.12 22:16:45  1 yeni haber",
-  "26.12 21:46:11  3 yeni haber"
+  "26.12 22:16:45  1 yeni haber"
  ],
  "otomatik": false
 }
