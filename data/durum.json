@@ -26718,7 +26718,10 @@
     "temel"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "AA"
+   ]
   },
   "32cd63fb261c": {
    "id": "32cd63fb261c",
@@ -27162,9 +27165,125 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "53058bddcc58": {
+   "id": "53058bddcc58",
+   "kaynak": "AA",
+   "baslik": "Savunmanın temelindeki çipler ASELSAN'dan",
+   "ozet": "ASELSAN, geliştirdiği çip tasarım ve üretim kabiliyetleriyle kritik savunma teknolojilerinde dışa bağımlılığın azaltılmasına ve Türkiye'nin yarı iletken ekosisteminin güçlenmesine katkı sağlıyor.",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/savunmanin-temelindeki-cipler-aselsandan/4174469",
+   "zaman": "2026-12-29T13:33:01+03:00",
+   "kelimeler": [
+    "asels",
+    "ciple",
+    "dan",
+    "savun",
+    "temel"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "8f463ae6ae0a"
+  },
+  "58b7924b800f": {
+   "id": "58b7924b800f",
+   "kaynak": "AA",
+   "baslik": "DOSYA: Avrupa'nın Tarihi Sembolleri ve Şehirleri",
+   "ozet": "Yüzyıllardır korunan tarihi dokusu ve farklı mimari tarzlarıyla öne çıkan Avrupa'nın eski şehir merkezleri, kültürel mirası ve estetik yapılarıyla ziyaretçileri büyülüyor.",
+   "link": "https://www.aa.com.tr/tr/dunya/dosya-avrupanin-tarihi-sembolleri-ve-sehirleri/4174489",
+   "zaman": "2026-12-29T13:45:12+03:00",
+   "kelimeler": [
+    "avrup",
+    "dosya",
+    "nin",
+    "sehir",
+    "sembo",
+    "tarih"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "f86f8d08e092": {
+   "id": "f86f8d08e092",
+   "kaynak": "TRT Haber",
+   "baslik": "Körfez ülkelerinden AB'ye enerji tedarik güvenliği uyarısı",
+   "ozet": "Körfez İşbirliği Konseyi KİK üyesi ülkeler, Avrupa Birliği'nin AB iklim ve sürdürülebilirlik düzenlemelerinin enerji tedarik güvenliğini tehlikeye atabileceği ve büyük şirketlerin Avrupa pazarından çekilmesine yol açabileceği uyarısında bulundu.",
+   "link": "https://www.trthaber.com/haber/ekonomi/korfez-ulkelerinden-abye-enerji-tedarik-guvenligi-uyarisi-968286.html",
+   "zaman": "2026-12-29T14:19:00+03:00",
+   "kelimeler": [
+    "ab",
+    "enerj",
+    "guven",
+    "korfe",
+    "tedar",
+    "ulkel",
+    "uyari",
+    "ye"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "d8cea63c5b32": {
+   "id": "d8cea63c5b32",
+   "kaynak": "Hürriyet",
+   "baslik": "Kılıçdaroğlu: Kul hakkı yiyenler yanımızda değil",
+   "ozet": "CHP Genel Başkanı Kemal Kılıçdaroğlu, \"Bizim kirlilikle işimiz yok, kul hakkı yemeyiz; kul hakkı yiyenler bizim yanımızda değil, başka yerlerdedir\" dedi.",
+   "link": "https://www.hurriyet.com.tr/gundem/kilicdaroglu-kul-hakki-yiyenler-yanimizda-degil-43430773",
+   "zaman": "2026-12-29T14:22:00+03:00",
+   "kelimeler": [
+    "degil",
+    "hakki",
+    "kilic",
+    "kul",
+    "yanim",
+    "yiyen"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "d0d770c4ec43": {
+   "id": "d0d770c4ec43",
+   "kaynak": "AA",
+   "baslik": "TRT 2 yeni yılı iki özel konserle karşılıyor",
+   "ozet": "TRT 2, yeni yıl yayınları kapsamında Cumhurbaşkanlığı Senfoni Orkestrası (CSO) ile Viyana Filarmoni Orkestrası'nın iki özel konserini izleyicilerle buluşturacak.",
+   "link": "https://www.aa.com.tr/tr/kultur/trt-2-yeni-yili-iki-ozel-konserle-karsiliyor/4174542",
+   "zaman": "2026-12-29T14:22:57+03:00",
+   "kelimeler": [
+    "iki",
+    "karsi",
+    "konse",
+    "ozel",
+    "trt",
+    "yeni",
+    "yili"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "60a234211857": {
+   "id": "60a234211857",
+   "kaynak": "AA",
+   "baslik": "Meteorolojiden kuvvetli kar ve sağanak nedeniyle 14 il için sarı kodlu uyarı",
+   "ozet": "Meteoroloji Genel Müdürlüğü, yarın beklenen kuvvetli yağış ve kuvvetli kar nedeniyle 14 il için sarı kodlu uyarıda bulundu.",
+   "link": "https://www.aa.com.tr/tr/gundem/meteorolojiden-kuvvetli-kar-ve-saganak-nedeniyle-14-il-icin-sari-kodlu-uyari/4174545",
+   "zaman": "2026-12-29T14:23:58+03:00",
+   "kelimeler": [
+    "14",
+    "il",
+    "kar",
+    "kodlu",
+    "kuvve",
+    "meteo",
+    "neden",
+    "sagan",
+    "sari",
+    "uyari"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "29.12 14:31:33  5 yeni haber",
   "29.12 14:16:12  5 yeni haber",
   "29.12 14:01:46  4 yeni haber",
   "29.12 13:48:47  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): AA · Arabuluculukta 2027 ücret tarifesi belirlendi",
@@ -27363,8 +27482,7 @@
   "27.12 11:01:33  3 yeni haber",
   "27.12 10:48:02  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): TRT Haber · Van'da hasar tespit çalışmaları tamamlandı",
   "27.12 10:46:08  3 yeni haber",
-  "27.12 10:31:32  3 yeni haber",
-  "27.12 10:16:08  3 yeni haber"
+  "27.12 10:31:32  3 yeni haber"
  ],
  "otomatik": false
 }
