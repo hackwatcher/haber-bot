@@ -1,23 +1,5 @@
 {
  "haberler": {
-  "7a16b815e944": {
-   "id": "7a16b815e944",
-   "kaynak": "Hürriyet",
-   "baslik": "Pendik'te bir binada patlama: Yaralılar var",
-   "ozet": "PENDİK'te bir binada patlama meydana geldi. Patlamanın nedeni araştırılırken, olayda 3 kişinin yaralandığı öğrenildi. İhbar üzerine olay yerine ekipler sevk edildi. Patlama anı güvenlik kamerasına yansıdı.",
-   "link": "https://www.hurriyet.com.tr/gundem/pendikte-bir-binada-patlama-yaralilar-var-43428302",
-   "zaman": "2026-12-27T01:28:00+03:00",
-   "kelimeler": [
-    "binad",
-    "patla",
-    "pendi",
-    "te",
-    "yaral"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "3fa9413960dc"
-  },
   "83c286089118": {
    "id": "83c286089118",
    "kaynak": "XHABER",
@@ -28843,8 +28825,20 @@
     "yapil",
     "yonet"
    ],
-   "durum": "yeni",
-   "oncelikli": true
+   "durum": "paylasildi",
+   "oncelikli": true,
+   "diger_kaynaklar": [
+    "Hürriyet"
+   ],
+   "paylasildi": "2026-12-30T01:33:32.119344+03:00",
+   "ig_id": "17988973029135395",
+   "reels_id": "17922452001494905",
+   "story_id": null,
+   "yorum_id": null,
+   "fb_id": null,
+   "fb_reels_id": "1046533221845534",
+   "slayt": 5,
+   "kanca": "BİRİMLER TEK ÇATI ALTINDA"
   },
   "e704b47023b3": {
    "id": "e704b47023b3",
@@ -28891,9 +28885,50 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "1dd8d29a2848": {
+   "id": "1dd8d29a2848",
+   "kaynak": "NTV",
+   "baslik": "Hasta Hakları Yönetmeliğinde değişiklik Resmi Gazete'de",
+   "ozet": "Hasta Hakları Yönetmeliği'nde yapılan değişiklik yürürlüğe girdi. Yeni düzenlemeyle Hasta ve Çalışan Hakları İletişim Birimleri oluşturulacak. Ayrıca, dijital başvuru sistemi de kurulacak.",
+   "link": "https://www.ntv.com.tr/turkiye/hasta-haklari-yonetmeliginde-degisiklik-resmi-gazetede-1757867",
+   "zaman": "2026-12-30T01:18:26+03:00",
+   "kelimeler": [
+    "degis",
+    "gazet",
+    "hakla",
+    "hasta",
+    "resmi",
+    "yonet"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "a783301be076"
+  },
+  "b747b91a904d": {
+   "id": "b747b91a904d",
+   "kaynak": "Hürriyet",
+   "baslik": "Hasta Hakları Yönetmeliği'nde yapılan değişiklik Resmi Gazete'de",
+   "ozet": "Hasta Hakları Yönetmeliği'nde yapılan değişiklik Resmi Gazete'de yayımlanarak yürürlüğe girdi.",
+   "link": "https://www.hurriyet.com.tr/gundem/hasta-haklari-yonetmeliginde-yapilan-degisiklik-resmi-gazetede-43431290",
+   "zaman": "2026-12-30T01:19:27+03:00",
+   "kelimeler": [
+    "degis",
+    "gazet",
+    "hakla",
+    "hasta",
+    "nde",
+    "resmi",
+    "yapil",
+    "yonet"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "4715eaa85a09"
   }
  },
  "kayit": [
+  "30.12 01:33:32  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): AA · Hasta Hakları Yönetmeliği'nde yapılan değişiklik Resmi Gazete'de",
   "30.12 01:16:13  3 yeni haber",
   "30.12 01:03:24  Paylaşıldı (otomatik, 4 slaytlık karusel + Reels + Facebook_reels): Hürriyet · 1 Ocak'ta 'ücretsiz taşıma' kararı Resmi Gazete'de",
   "30.12 01:01:28  2 yeni haber",
@@ -29092,8 +29127,7 @@
   "27.12 22:16:17  3 yeni haber",
   "27.12 22:01:33  3 yeni haber",
   "27.12 21:46:08  1 yeni haber",
-  "27.12 21:16:24  1 yeni haber",
-  "27.12 20:46:07  1 yeni haber"
+  "27.12 21:16:24  1 yeni haber"
  ],
  "otomatik": false
 }
