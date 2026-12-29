@@ -1,23 +1,5 @@
 {
  "haberler": {
-  "486d1c2125c6": {
-   "id": "486d1c2125c6",
-   "kaynak": "TRT Haber",
-   "baslik": "İstanbul'da iş hanının çatı katında yangın",
-   "ozet": "İstanbul'un Avcılar ilçesinde 5 katlı iş hanının çatı katında çıkan yangın itfaiye ekiplerince söndürüldü.",
-   "link": "https://www.trthaber.com/haber/turkiye/istanbulda-is-haninin-cati-katinda-yangin-967943.html",
-   "zaman": "2026-12-26T07:09:00+03:00",
-   "kelimeler": [
-    "cati",
-    "hanin",
-    "is",
-    "istan",
-    "katin",
-    "yangi"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "9453d4d3b885": {
    "id": "9453d4d3b885",
    "kaynak": "TRT Haber",
@@ -16352,7 +16334,10 @@
     "vatan"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "Hürriyet"
+   ]
   },
   "35e26d3aad9f": {
    "id": "35e26d3aad9f",
@@ -21829,7 +21814,10 @@
     "ya"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "Hürriyet"
+   ]
   },
   "097ef4cfd90e": {
    "id": "097ef4cfd90e",
@@ -24856,9 +24844,278 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "a3b91ce6647e": {
+   "id": "a3b91ce6647e",
+   "kaynak": "TRT Haber",
+   "baslik": "İstanbul bir kez daha Gazze'nin sesi olacak",
+   "ozet": "İstanbul, yeni yılın ilk sabahında Gazze'deki zulme karşı dördüncü kez Galata Köprüsü'nde buluşmaya hazırlanıyor.",
+   "link": "https://www.trthaber.com/haber/gundem/istanbul-bir-kez-daha-gazzenin-sesi-olacak-968191.html",
+   "zaman": "2026-12-29T06:51:00+03:00",
+   "kelimeler": [
+    "gazze",
+    "istan",
+    "kez",
+    "nin",
+    "olaca",
+    "sesi"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "167aecadd88e": {
+   "id": "167aecadd88e",
+   "kaynak": "TRT Haber",
+   "baslik": "Küba Devlet Başkanı DiazCanel: ABD'nin diyalog iddiaları tamamen asılsız",
+   "ozet": "Küba Devlet Başkanı Miguel DiazCanel, Havana Limanı'na düzenlenen hava saldırısının ardından Küba'nın ABD ile \"diyaloğa başvurduğu\" yönündeki iddiaların \"tamamen asılsız\" olduğunu bildirdi.",
+   "link": "https://www.trthaber.com/haber/dunya/kuba-devlet-baskani-diaz-canel-abdnin-diyalog-iddialari-tamamen-asilsiz-968190.html",
+   "zaman": "2026-12-29T06:52:00+03:00",
+   "kelimeler": [
+    "abd",
+    "asils",
+    "baska",
+    "devle",
+    "diazc",
+    "diyal",
+    "iddia",
+    "kuba",
+    "nin",
+    "tamam"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "401ee75de752": {
+   "id": "401ee75de752",
+   "kaynak": "Hürriyet",
+   "baslik": "Sağlık filosuna 600 ambulans takviyesi",
+   "ozet": "600 yeni kara ambulansı ve UMKE aracı sağlık filosunun envanterine girdi. Cumhurbaşkanı Tayyip Erdoğan, “Güçlü sağlık altyapımızı daha da kuvvetlendiriyoruz” derken milli Gökbey ambulans helikopterinin 2027’de hizmete gireceğini de duyurdu.",
+   "link": "https://www.hurriyet.com.tr/gundem/saglik-filosuna-600-ambulans-takviyesi-43430099",
+   "zaman": "2026-12-29T07:00:00+03:00",
+   "kelimeler": [
+    "600",
+    "ambul",
+    "filos",
+    "sagli",
+    "takvi"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "75de99d4c5ac": {
+   "id": "75de99d4c5ac",
+   "kaynak": "Hürriyet",
+   "baslik": "Ömer Çelik: Küba’ya saldırı kabul edilemez",
+   "ozet": "AK Parti Sözcüsü Ömer Çelik, ABD’nin Küba’ya yönelik saldırısıyla ilgili, “Küba’nın egemenliğine ve toprak bütünlüğüne dönük saldırıların kabul edilemez olduğunu ifade ediyoruz” dedi.",
+   "link": "https://www.hurriyet.com.tr/gundem/omer-celik-kubaya-saldiri-kabul-edilemez-43430100",
+   "zaman": "2026-12-29T07:00:00+03:00",
+   "kelimeler": [
+    "celik",
+    "edile",
+    "kabul",
+    "kuba",
+    "omer",
+    "saldi",
+    "ya"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "945e79662fda"
+  },
+  "cc04991f0624": {
+   "id": "cc04991f0624",
+   "kaynak": "Hürriyet",
+   "baslik": "-20’de vatan nöbeti",
+   "ozet": "Türkiye-İran sınırındaki 2 bin 345 rakımlı Kurudere Hudut Karakolu’nda görev yapan hudut kartalları, sıfırın altında 20 derecede vatan nöbetinde...",
+   "link": "https://www.hurriyet.com.tr/gundem/-20de-vatan-nobeti-43430101",
+   "zaman": "2026-12-29T07:00:00+03:00",
+   "kelimeler": [
+    "20",
+    "nobet",
+    "vatan"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "cf9e77ed5367"
+  },
+  "ad1cd30741a1": {
+   "id": "ad1cd30741a1",
+   "kaynak": "Hürriyet",
+   "baslik": "Bahçeli: Ankara barışın merkezi",
+   "ozet": "MHP Lideri Bahçeli, “Ankara, sömürgeci geçmişin utancını taşımayan, mazlumun yanında saf tutan, çatışan tarafları aynı müzakere masasında buluşturabilen nadir diplomatik meşruiyet odaklarından biridir” derken ‘Dünyanın barış ve adalet merkezinin Ankara’ olduğunu belirtti.",
+   "link": "https://www.hurriyet.com.tr/gundem/bahceli-ankara-barisin-merkezi-43430103",
+   "zaman": "2026-12-29T07:00:00+03:00",
+   "kelimeler": [
+    "ankar",
+    "bahce",
+    "baris",
+    "merke"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "014fdf64e60b": {
+   "id": "014fdf64e60b",
+   "kaynak": "Hürriyet",
+   "baslik": "Eskipazar Başkanı’ndan tepki çeken paylaşım",
+   "ozet": "AK Partili Karabük Eskipazar Belediye Başkanı Serkan Civa’nın, bir vatandaşın evine yardım ziyaretinde bulunduğu sırada kullandığı ifadeler tartışma yarattı.",
+   "link": "https://www.hurriyet.com.tr/gundem/eskipazar-baskanindan-tepki-ceken-paylasim-43430105",
+   "zaman": "2026-12-29T07:00:00+03:00",
+   "kelimeler": [
+    "baska",
+    "ceken",
+    "eskip",
+    "ndan",
+    "payla",
+    "tepki"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "d06828489b71": {
+   "id": "d06828489b71",
+   "kaynak": "Hürriyet",
+   "baslik": "Sığındıkları dere mezarları oldu",
+   "ozet": "Yaklaşık 200 kuş türüne kış geçene kadar ev sahipliği yapan Kastamonu’daki Ezine Deresi’nde peş peşe kuş ölümleri yaşandı. Kuş fotoğrafçısı Mehmet Şenol, “Maalesef Bozkurt ve Abana’nın kanalizasyonundan akan zehirli dışkı ve pis sular hayatlarına mal oldu” dedi.",
+   "link": "https://www.hurriyet.com.tr/gundem/sigindiklari-dere-mezarlari-oldu-43430121",
+   "zaman": "2026-12-29T07:00:00+03:00",
+   "kelimeler": [
+    "dere",
+    "mezar",
+    "sigin"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "d994dc7d1742": {
+   "id": "d994dc7d1742",
+   "kaynak": "Hürriyet",
+   "baslik": "Yapay zekâyla ölüme sürüklediler",
+   "ozet": "Pendik Anadolu Lisesi Müdürü İsmail Bayram’ın ölü bulunmasının altından yapay zekâ şantajı çıktı. 12’nci sınıf öğrencileri A.G. ve B.B. ile 18 yaşından küçük F.T.’nin Bayram’a yapay zekâyla üretilen sahte taciz görüntüleri göndererek şantaj yaptıkları tespit edildi.",
+   "link": "https://www.hurriyet.com.tr/gundem/yapay-zekayla-olume-suruklediler-43430128",
+   "zaman": "2026-12-29T07:00:00+03:00",
+   "kelimeler": [
+    "olume",
+    "suruk",
+    "yapay",
+    "zekay"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "51415c4ee0f5": {
+   "id": "51415c4ee0f5",
+   "kaynak": "Hürriyet",
+   "baslik": "15 yaşındaki Işıl’ın ölümüne beraat",
+   "ozet": "İstanbul Pendik’te 18 Mayıs 2025 tarihinde 15 yaşındaki Işıl Öykü Dinç’e çarparak ölümüne neden olan hemşire Ömer Faruk Ballı (26), ‘taksirle ölüme neden olma’ iddiasıyla 6 yıla kadar hapis istemiyle yargılandığı davanın dün karar duruşması görüldü.",
+   "link": "https://www.hurriyet.com.tr/gundem/15-yasindaki-isilin-olumune-beraat-43430130",
+   "zaman": "2026-12-29T07:00:00+03:00",
+   "kelimeler": [
+    "15",
+    "beraa",
+    "in",
+    "isil",
+    "olumu",
+    "yasin"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "3ab1bbc1e29d": {
+   "id": "3ab1bbc1e29d",
+   "kaynak": "Hürriyet",
+   "baslik": "Çorbacıya kurşun yağdırdılar: Emekli imam ve uzman çavuş hayatını kaybetti",
+   "ozet": "HATAY’ın Kırıkhan ilçesindeki bir çorbacıda önceki gece saatlerinde, B.H.H. ile başka bir masada oturan müşteriler arasında belirlenemeyen nedenle tartışma çıktı.",
+   "link": "https://www.hurriyet.com.tr/gundem/corbaciya-kursun-yagdirdilar-emekli-imam-ve-uzman-cavus-hayatini-kaybetti-43430131",
+   "zaman": "2026-12-29T07:00:00+03:00",
+   "kelimeler": [
+    "cavus",
+    "corba",
+    "emekl",
+    "hayat",
+    "imam",
+    "kaybe",
+    "kursu",
+    "uzman",
+    "yagdi"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "252129c5000f": {
+   "id": "252129c5000f",
+   "kaynak": "Hürriyet",
+   "baslik": "Esra’ya canice saldırmış",
+   "ozet": "MARDİN’nin Artuklu ilçesindeki bir sitenin önünde 25 Aralık’ta, Veli Özkan (30), 34 GDS 275 plakalı hafif ticari aracıyla yolda yürüyen eşi Esra Özkan (25) ile kardeşi Eda A.'ya (19) çarptı.",
+   "link": "https://www.hurriyet.com.tr/gundem/esraya-canice-saldirmis-43430133",
+   "zaman": "2026-12-29T07:00:00+03:00",
+   "kelimeler": [
+    "canic",
+    "esra",
+    "saldi",
+    "ya"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "f5ff2e680949": {
+   "id": "f5ff2e680949",
+   "kaynak": "Hürriyet",
+   "baslik": "Kültür sanat yazarı Hayati Asılyazıcı vefat etti",
+   "ozet": "KÜLTÜR sanat yazarı ve tiyatro eleştirmeni, Türkiye Gazeteciler Cemiyeti (TGC) üyesi Hayati Asılyazıcı, 95 yaşında hayatını kaybetti.",
+   "link": "https://www.hurriyet.com.tr/gundem/kultur-sanat-yazari-hayati-asilyazici-vefat-etti-43430138",
+   "zaman": "2026-12-29T07:00:00+03:00",
+   "kelimeler": [
+    "asily",
+    "etti",
+    "hayat",
+    "kultu",
+    "sanat",
+    "vefat",
+    "yazar"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
+  },
+  "a39757e906ef": {
+   "id": "a39757e906ef",
+   "kaynak": "Hürriyet",
+   "baslik": "İBB müdürünü kaçıranlar hâkim karşısında",
+   "ozet": "İSTANBUL Büyükşehir Belediyesi (İBB) Kültür A.Ş. Genel Müdür Yardımcısı Erhan Karaal’ın kaçırılarak iki gün boyunca farklı adreslerde alıkonulması ve işkenceye maruz bırakılmasına ilişkin davanın görülmesine başlandı.",
+   "link": "https://www.hurriyet.com.tr/gundem/ibb-mudurunu-kaciranlar-hakim-karsisinda-43430139",
+   "zaman": "2026-12-29T07:00:00+03:00",
+   "kelimeler": [
+    "hakim",
+    "ibb",
+    "kacir",
+    "karsi",
+    "mudur"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "dc6d40371855": {
+   "id": "dc6d40371855",
+   "kaynak": "Hürriyet",
+   "baslik": "Özel: Milletin oyları her şeyi düzene koyar",
+   "ozet": "İnönü Sergisi’nin açılışında konuşan YENİ Parti Genel Başkanı Özel, “Yapılacak ilk seçimlerde milletin oylarıyla her şeyi düzene koyacak bir müdahaleyi yapacağından hiç şüphem yok” dedi.",
+   "link": "https://www.hurriyet.com.tr/gundem/ozel-milletin-oylari-her-seyi-duzene-koyar-43430140",
+   "zaman": "2026-12-29T07:00:00+03:00",
+   "kelimeler": [
+    "duzen",
+    "her",
+    "koyar",
+    "mille",
+    "oylar",
+    "ozel",
+    "seyi"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "29.12 07:16:06  13 yeni haber",
   "29.12 07:02:54  Paylaşıldı (otomatik, tek kart + Reels + Facebook_reels): NTV · Özgür Özel'den cumhurbaşkanı adayı açıklaması. \"En güçlü aday kimse o ",
   "29.12 07:01:36  4 yeni haber",
   "29.12 06:46:34  2 yeni haber",
@@ -25057,8 +25314,7 @@
   "27.12 01:16:08  3 yeni haber",
   "27.12 01:01:34  1 yeni haber",
   "27.12 00:33:57  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): Hürriyet · Muradiye'de deprem nedeniyle okullara 5 gün ara verildi",
-  "27.12 00:31:21  2 yeni haber",
-  "27.12 00:16:04  1 yeni haber"
+  "27.12 00:31:21  2 yeni haber"
  ],
  "otomatik": false
 }
