@@ -22706,7 +22706,10 @@
     "ya"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "590625603499": {
    "id": "590625603499",
@@ -24861,7 +24864,10 @@
     "yi"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "a378062979c4": {
    "id": "a378062979c4",
@@ -24929,9 +24935,102 @@
    "durum": "tekrar",
    "oncelikli": true,
    "tekrar_of": "4a9214771ace"
+  },
+  "4f886ca6b1d5": {
+   "id": "4f886ca6b1d5",
+   "kaynak": "TRT Haber",
+   "baslik": "Latin Amerika ülkelerinden ABD'ye destek, kınama ve itidal mesajları",
+   "ozet": "Latin Amerika ülkelerinden ABD'nin Küba'ya düzenlediği saldırıya ilişkin destek, kınama ve itidal mesajları geldi.",
+   "link": "https://www.trthaber.com/haber/dunya/latin-amerika-ulkelerinden-abdye-destek-kinama-ve-itidal-mesajlari-968184.html",
+   "zaman": "2026-12-29T06:10:00+03:00",
+   "kelimeler": [
+    "abd",
+    "ameri",
+    "deste",
+    "itida",
+    "kinam",
+    "latin",
+    "mesaj",
+    "ulkel",
+    "ye"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "842093f4c275": {
+   "id": "842093f4c275",
+   "kaynak": "TRT Haber",
+   "baslik": "Brezilya Devlet Başkanı Lula da Silva, ABD'nin Küba saldırısı nedeniyle BMGK'yi acil toplantıya çağırdı",
+   "ozet": "Brezilya Devlet Başkanı Luiz Inacio Lula da Silva, ABD'nin Küba'ya yönelik askeri saldırısını kınamasının ardından Birleşmiş Milletler Güvenlik Konseyi'nin BMGK acil toplanmasını istedi.",
+   "link": "https://www.trthaber.com/haber/dunya/brezilya-devlet-baskani-lula-da-silva-abdnin-kuba-saldirisi-nedeniyle-bmgkyi-acil-toplantiya-cagirdi-968185.html",
+   "zaman": "2026-12-29T06:17:00+03:00",
+   "kelimeler": [
+    "abd",
+    "baska",
+    "bmgk",
+    "brezi",
+    "cagir",
+    "devle",
+    "kuba",
+    "lula",
+    "neden",
+    "nin",
+    "saldi",
+    "silva",
+    "topla",
+    "yi"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "457bcf6a940b"
+  },
+  "e382aeb8da09": {
+   "id": "e382aeb8da09",
+   "kaynak": "TRT Haber",
+   "baslik": "Bazı hava yolu şirketleri Küba uçuşlarını askıya aldı",
+   "ozet": "ABD'nin Küba'ya yönelik saldırısı ve hava sahası kısıtlamalarının ardından bazı hava yolu şirketleri, ada ülkesine düzenlediği uçuşları askıya aldı.",
+   "link": "https://www.trthaber.com/haber/dunya/bazi-hava-yolu-sirketleri-kuba-ucuslarini-askiya-aldi-968186.html",
+   "zaman": "2026-12-29T06:29:00+03:00",
+   "kelimeler": [
+    "aldi",
+    "askiy",
+    "bazi",
+    "hava",
+    "kuba",
+    "sirke",
+    "ucusl",
+    "yolu"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "85bd388ca3dd": {
+   "id": "85bd388ca3dd",
+   "kaynak": "TRT Haber",
+   "baslik": "Latin Amerika'nın bazı ülkelerinde ABD'nin Küba'ya saldırısı protesto edildi",
+   "ozet": "Latin Amerika'nın bazı ülkelerinde, ABD ordusunun Küba'ya yönelik hava saldırısına karşı protesto gösterileri düzenlendi.",
+   "link": "https://www.trthaber.com/haber/dunya/latin-amerikanin-bazi-ulkelerinde-abdnin-kubaya-saldirisi-protesto-edildi-968187.html",
+   "zaman": "2026-12-29T06:36:00+03:00",
+   "kelimeler": [
+    "abd",
+    "ameri",
+    "bazi",
+    "edild",
+    "kuba",
+    "latin",
+    "nin",
+    "prote",
+    "saldi",
+    "ulkel",
+    "ya"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "1056c36ddc8f"
   }
  },
  "kayit": [
+  "29.12 06:46:34  2 yeni haber",
   "29.12 06:16:41  1 yeni haber",
   "29.12 05:01:34  1 yeni haber",
   "29.12 04:46:07  1 yeni haber",
@@ -25130,8 +25229,7 @@
   "27.12 00:31:21  2 yeni haber",
   "27.12 00:16:04  1 yeni haber",
   "27.12 00:03:33  Paylaşıldı (otomatik, tek kart + Reels + Facebook_reels): AA · Bolu'da ATV kazasında MHP MYK yedek üyesi Mesut Gönül hayatını kaybett",
-  "27.12 00:01:34  2 yeni haber",
-  "26.12 23:46:22  2 yeni haber"
+  "27.12 00:01:34  2 yeni haber"
  ],
  "otomatik": false
 }
