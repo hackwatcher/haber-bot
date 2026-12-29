@@ -24391,7 +24391,8 @@
     "nered"
    ],
    "durum": "engelli",
-   "oncelikli": true
+   "oncelikli": true,
+   "diger_kaynaklar": []
   },
   "1c6e54b446cc": {
    "id": "1c6e54b446cc",
@@ -24883,9 +24884,55 @@
    ],
    "durum": "yeni",
    "oncelikli": true
+  },
+  "6579dc9b5dfd": {
+   "id": "6579dc9b5dfd",
+   "kaynak": "NTV",
+   "baslik": "Şemdinli’de yıldırım paniği. 3 evde yangın çıktı, 15 kişi ölümden döndü",
+   "ozet": "Hakkari’nin Şemdinli ilçesine bağlı Güzelkonak köyünde yıldırım düşmesi sonucu toplam 15 kişinin yaşadığı üç evde yangın çıktı.",
+   "link": "https://www.ntv.com.tr/turkiye/semdinlide-yildirim-panigi-3-evde-yangin-cikti-15-kisi-olumden-dondu-1757699",
+   "zaman": "2026-12-29T06:02:44+03:00",
+   "kelimeler": [
+    "15",
+    "cikti",
+    "dondu",
+    "evde",
+    "kisi",
+    "olumd",
+    "panig",
+    "semdi",
+    "yangi",
+    "yildi"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "0b6c70c2d650": {
+   "id": "0b6c70c2d650",
+   "kaynak": "NTV",
+   "baslik": "Muğla'da deprem mi oldu? Az önce deprem Muğla'da nerede oldu? Muğla deprem Kandilli ve AFAD son depremler listesi 29 Aralık 2026",
+   "ozet": "Son dakika Muğla deprem haberleri.. Muğla'da deprem mi oldu? Az önce deprem Muğla'da nerede oldu? Muğla Kandilli ve AFAD son depremler.. 29 Aralık 2026 Muğla deprem son dakika haberleri haberin detayında... Artçı deprem mi oldu Muğla'da? Muğla son deprem büyüklüğü ne kadar?",
+   "link": "https://www.ntv.com.tr/turkiye/son-dakika-muglada-deprem-mi-oldu-az-once-deprem-muglada-nerede-oldu-mugla-deprem-kandilli-ve-afad-son-depremler-listesi-29-aralik-2026-1757700",
+   "zaman": "2026-12-29T06:10:01+03:00",
+   "kelimeler": [
+    "2026",
+    "29",
+    "afad",
+    "arali",
+    "az",
+    "depre",
+    "kandi",
+    "liste",
+    "mugla",
+    "nered"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "4a9214771ace"
   }
  },
  "kayit": [
+  "29.12 06:16:41  1 yeni haber",
   "29.12 05:01:34  1 yeni haber",
   "29.12 04:46:07  1 yeni haber",
   "29.12 04:31:24  1 yeni haber",
@@ -25084,8 +25131,7 @@
   "27.12 00:16:04  1 yeni haber",
   "27.12 00:03:33  Paylaşıldı (otomatik, tek kart + Reels + Facebook_reels): AA · Bolu'da ATV kazasında MHP MYK yedek üyesi Mesut Gönül hayatını kaybett",
   "27.12 00:01:34  2 yeni haber",
-  "26.12 23:46:22  2 yeni haber",
-  "26.12 23:27:25  2 yeni haber"
+  "26.12 23:46:22  2 yeni haber"
  ],
  "otomatik": false
 }
