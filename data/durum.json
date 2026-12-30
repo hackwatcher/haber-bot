@@ -1,70 +1,5 @@
 {
  "haberler": {
-  "778dd2f75918": {
-   "id": "778dd2f75918",
-   "kaynak": "NTV",
-   "baslik": "Antalya'yı sağanak vurdu. Cadde ve sokaklar göle döndü",
-   "ozet": "Antalya'da şiddetli sağanak su baskınlarına neden oldu. Bazı araçlar yolda mahsur kaldı. Bölgede bazı evleri de su bastı.",
-   "link": "https://www.ntv.com.tr/turkiye/antalyayi-saganak-vurdu-cadde-ve-sokaklar-gole-dondu-1757478",
-   "zaman": "2026-12-27T14:30:50+03:00",
-   "kelimeler": [
-    "antal",
-    "cadde",
-    "dondu",
-    "gole",
-    "sagan",
-    "sokak",
-    "vurdu",
-    "yi"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "49c1a544f8ff"
-  },
-  "7b54ec2ce5c2": {
-   "id": "7b54ec2ce5c2",
-   "kaynak": "TRT Haber",
-   "baslik": "İran, nükleer çalışmalarını eskisinden daha güçlü sürdürme mesajı verdi",
-   "ozet": "İran Atom Enerjisi Kurumu Başkanı Muhammed İslami, ülkesinin nükleer çalışmalarını eskisinden daha güçlü şekilde sürdüreceğini belirterek, nükleer faaliyetlerin hızında veya ölçeğinde herhangi bir azalmanın olmadığını söyledi.",
-   "link": "https://www.trthaber.com/haber/dunya/iran-nukleer-calismalarini-eskisinden-daha-guclu-surdurme-mesaji-verdi-968039.html",
-   "zaman": "2026-12-27T14:28:00+03:00",
-   "kelimeler": [
-    "calis",
-    "eskis",
-    "guclu",
-    "iran",
-    "mesaj",
-    "nukle",
-    "surdu",
-    "verdi"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "95a68bdf644a"
-  },
-  "a20c066eac97": {
-   "id": "a20c066eac97",
-   "kaynak": "TRT Haber",
-   "baslik": "Gazze'deki Aksa Şehitleri Hastanesi'nin ana jeneratörü devre dışı kaldı",
-   "ozet": "Soykırımcı İsrail'in Gazze Şeridi'ne yönelik saldırıları ve bölgeye yakıt ile insani yardım girişini kısıtlaması nedeniyle ağır koşullarda hizmet vermeye çalışan Aksa Şehitleri Hastanesi'nin 650 kilovat kapasiteli ana jeneratörü, bakım malzemelerinin tükenmesi üzerine devre dışı…",
-   "link": "https://www.trthaber.com/haber/dunya/gazzedeki-aksa-sehitleri-hastanesinin-ana-jeneratoru-devre-disi-kaldi-968040.html",
-   "zaman": "2026-12-27T14:30:00+03:00",
-   "kelimeler": [
-    "aksa",
-    "ana",
-    "deki",
-    "devre",
-    "disi",
-    "gazze",
-    "hasta",
-    "jener",
-    "kaldi",
-    "nin",
-    "sehit"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "debe016786b6": {
    "id": "debe016786b6",
    "kaynak": "NTV",
@@ -31388,7 +31323,10 @@
     "ya"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "2d91f8709094": {
    "id": "2d91f8709094",
@@ -32787,9 +32725,223 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "e1bc2ea3e4b1": {
+   "id": "e1bc2ea3e4b1",
+   "kaynak": "AA",
+   "baslik": "Arz beklentilerindeki değişim alüminyumda satış baskısını derinleştiriyor",
+   "ozet": "Alüminyumun ton fiyatı, arz beklentisindeki değişim, üretimin artacağına yönelik tahminler ve yapay zeka yatırımlarının zayıflayabileceği endişeleriyle Londra Metal Borsası'nda 2 bin 516 dolara kadar inerek 2025'ten bu yana en düşük seviyeyi gördü.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/arz-beklentilerindeki-degisim-aluminyumda-satis-baskisini-derinlestiriyor/4175701",
+   "zaman": "2026-12-30T14:03:45+03:00",
+   "kelimeler": [
+    "alumi",
+    "arz",
+    "baski",
+    "bekle",
+    "degis",
+    "derin",
+    "satis"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "ee3346ce1df7": {
+   "id": "ee3346ce1df7",
+   "kaynak": "AA",
+   "baslik": "Süper Lig maçları Diyarbakır'ın turizmine ivme kattı",
+   "ozet": "Amed Sportif Faaliyetler'in 16 yıl aradan sonra Diyarbakır'ı Süper Lig'de temsil etmesi, kentin turizmine hareketlilik getirdi.",
+   "link": "https://www.aa.com.tr/tr/gundem/super-lig-maclari-diyarbakirin-turizmine-ivme-katti/4175704",
+   "zaman": "2026-12-30T14:05:37+03:00",
+   "kelimeler": [
+    "diyar",
+    "in",
+    "ivme",
+    "katti",
+    "lig",
+    "macla",
+    "super",
+    "turiz"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "21109c682a53": {
+   "id": "21109c682a53",
+   "kaynak": "TRT Haber",
+   "baslik": "Cumhurbaşkanı Yardımcısı Yılmaz'dan birlik ve kardeşlik vurgusu",
+   "ozet": "Cumhurbaşkanı Yardımcısı Cevdet Yılmaz, \"İnsanı merkeze alan, herkese bir nazarla bakan, muhabbeti ve adaleti yücelten Alevi inancı, inanıyorum ki Terörsüz Türkiye sürecinin de en büyük dayanaklarından biridir.\" dedi.",
+   "link": "https://www.trthaber.com/haber/gundem/cumhurbaskani-yardimcisi-yilmazdan-birlik-ve-kardeslik-vurgusu-968457.html",
+   "zaman": "2026-12-30T14:07:00+03:00",
+   "kelimeler": [
+    "birli",
+    "cumhu",
+    "dan",
+    "karde",
+    "vurgu",
+    "yardi",
+    "yilma"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "0d56491ed3fc": {
+   "id": "0d56491ed3fc",
+   "kaynak": "TRT Haber",
+   "baslik": "Türkiye'nin OSB sayısı 376'ya ulaştı",
+   "ozet": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, ülkenin sanayi alanlarını büyütmeye devam ettiklerini belirterek, \"Ankara ve Çorum'da kurulan iki yeni organize sanayi bölgesi OSB ile Türkiye'nin OSB sayısı 376'ya ulaştı\" dedi.",
+   "link": "https://www.trthaber.com/haber/ekonomi/turkiyenin-osb-sayisi-376ya-ulasti-968458.html",
+   "zaman": "2026-12-30T14:12:00+03:00",
+   "kelimeler": [
+    "376",
+    "nin",
+    "osb",
+    "sayis",
+    "turki",
+    "ulast",
+    "ya"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "407fde77938c"
+  },
+  "ee494d868360": {
+   "id": "ee494d868360",
+   "kaynak": "AA",
+   "baslik": "Avro Bölgesi'nde şirket kredilerinin yıllık büyümesi kasımda 44 ayın en yüksek seviyeye çıktı",
+   "ozet": "Avro Bölgesi'nde bankaların şirketlere sağladığı kredilerdeki artış, kasım ayında yıllık bazda yüzde 4,8'e yükselerek Mart 2023'ten bu yana en hızlı seviyesine ulaştı.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/avro-bolgesinde-sirket-kredilerinin-yillik-buyumesi-kasimda-44-ayin-en-yuksek-seviyeye-cikti/4175712",
+   "zaman": "2026-12-30T14:12:13+03:00",
+   "kelimeler": [
+    "44",
+    "avro",
+    "ayin",
+    "bolge",
+    "buyum",
+    "cikti",
+    "kasim",
+    "kredi",
+    "nde",
+    "seviy",
+    "sirke",
+    "yilli",
+    "yukse"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "8d9090eb0af7": {
+   "id": "8d9090eb0af7",
+   "kaynak": "TRT Haber",
+   "baslik": "Abdullah Güler: Engellilerimizin yaşam konforlarını artırmaya devam edeceğiz",
+   "ozet": "TBMM AK Parti Grup Başkanı Abdullah Güler, Sivas'ta hayırsever iş insanı tarafından bağışlanan tekerlekli sandalye dağıtım törenine katılarak, engellilerin yaşam konforlarını artırmaya devam edeceklerini söyledi.",
+   "link": "https://www.trthaber.com/haber/gundem/abdullah-guler-engellilerimizin-yasam-konforlarini-artirmaya-devam-edecegiz-968459.html",
+   "zaman": "2026-12-30T14:14:00+03:00",
+   "kelimeler": [
+    "abdul",
+    "artir",
+    "devam",
+    "edece",
+    "engel",
+    "guler",
+    "konfo",
+    "yasam"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "7cc1f133164c": {
+   "id": "7cc1f133164c",
+   "kaynak": "AA",
+   "baslik": "Letonya, Baltık Savunma Hattı'nın 23 kilometrelik kısmını tamamladığını duyurdu",
+   "ozet": "Letonya, Rusya ve Belarus sınırındaki güvenliği güçlendirmek amacıyla yürütülen Baltık Savunma Hattı projesi kapsamında bu yıl yaklaşık 23 kilometrelik savunma altyapısının inşasının tamamlandığını belirtti.",
+   "link": "https://www.aa.com.tr/tr/dunya/letonya-baltik-savunma-hattinin-23-kilometrelik-kismini-tamamladigini-duyurdu/4175718",
+   "zaman": "2026-12-30T14:15:31+03:00",
+   "kelimeler": [
+    "23",
+    "balti",
+    "duyur",
+    "hatti",
+    "kilom",
+    "kismi",
+    "leton",
+    "nin",
+    "savun",
+    "tamam"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "b7550064b709": {
+   "id": "b7550064b709",
+   "kaynak": "AA",
+   "baslik": "İsrail, 2026'da işgal altındaki Batı Şeria'da 7 bin 700 Filistinliyi gözaltına aldı",
+   "ozet": "İsrail'in 2026 yılı boyunca Doğu Kudüs dahil işgal altındaki Batı Şeria'da 7 bin 700 Filistinliyi gözaltına aldığı belirtildi.",
+   "link": "https://www.aa.com.tr/tr/dunya/israil-2026da-isgal-altindaki-bati-seriada-7-bin-700-filistinliyi-gozaltina-aldi/4175719",
+   "zaman": "2026-12-30T14:15:34+03:00",
+   "kelimeler": [
+    "2026",
+    "700",
+    "aldi",
+    "altin",
+    "bati",
+    "bin",
+    "filis",
+    "gozal",
+    "isgal",
+    "israi",
+    "seria"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "dfbf1cabd384": {
+   "id": "dfbf1cabd384",
+   "kaynak": "AA",
+   "baslik": "Katar, İran'dan komşu ülkeleri hedef alan saldırılarını derhal durdurmasını istedi",
+   "ozet": "Katar Bakanlar Kurulu, İran'ın komşu ülkeleri, kaynaklarını ve çıkarlarını hedef alan tüm düşmanca eylemlerini derhal durdurmasını istedi ve yinelenen saldırıları bölgede gerilimi düşürme çabalarını baltalayan tehlikeli bir tırmanış olarak niteledi.",
+   "link": "https://www.aa.com.tr/tr/dunya/katar-irandan-komsu-ulkeleri-hedef-alan-saldirilarini-derhal-durdurmasini-istedi/4175720",
+   "zaman": "2026-12-30T14:15:39+03:00",
+   "kelimeler": [
+    "alan",
+    "dan",
+    "derha",
+    "durdu",
+    "hedef",
+    "iran",
+    "isted",
+    "katar",
+    "komsu",
+    "saldi",
+    "ulkel"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "d2ad2c0a0c0d": {
+   "id": "d2ad2c0a0c0d",
+   "kaynak": "AA",
+   "baslik": "Gelir ve kurum geçici vergi beyannameleri 1 Ocak'tan itibaren \"e-Beyan\" uygulamasından alınacak",
+   "ozet": "Gelir İdaresi Başkanlığı (GİB), gelir ve kurum geçici vergi beyannamelerinin Ekim-Aralık 2026 vergilendirme döneminden başlamak üzere 1 Ocak'tan itibaren e-Beyan uygulaması üzerinden alınacağını bildirdi.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/gelir-ve-kurum-gecici-vergi-beyannameleri-1-ocaktan-itibaren-e-beyan-uygulamasindan-alinacak/4175727",
+   "zaman": "2026-12-30T14:18:10+03:00",
+   "kelimeler": [
+    "alina",
+    "beyan",
+    "gecic",
+    "gelir",
+    "itiba",
+    "kurum",
+    "ocak",
+    "tan",
+    "uygul",
+    "vergi"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "30.12 14:31:30  9 yeni haber",
   "30.12 14:19:38  Paylaşıldı (otomatik, 4 slaytlık karusel + Reels + Story + Facebook_reels): XHABER · İzmir'de iki otobüs durağını parçalayan kişi tutuklandı.",
   "30.12 14:16:10  5 yeni haber",
   "30.12 14:01:43  7 yeni haber",
@@ -32988,8 +33140,7 @@
   "28.12 11:31:46  10 yeni haber",
   "28.12 11:16:42  16 yeni haber",
   "28.12 11:04:21  1 yeni haber",
-  "28.12 11:03:06  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): TRT Haber · Prof. Dr. Medaim Yanık vefat etti",
-  "28.12 11:00:25  7 yeni haber"
+  "28.12 11:03:06  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): TRT Haber · Prof. Dr. Medaim Yanık vefat etti"
  ],
  "otomatik": false
 }
