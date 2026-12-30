@@ -1,32 +1,5 @@
 {
  "haberler": {
-  "ae4fe9113023": {
-   "id": "ae4fe9113023",
-   "kaynak": "BBC Türkçe",
-   "baslik": "Tuzla'daki Aslan Park'ta tepki çeken görüntülerin ardından hayvanlar nakledilecek",
-   "ozet": "",
-   "link": "https://www.bbc.com/turkce/articles/cmlyy4ndlq15o",
-   "zaman": "2026-12-27T21:15:00+03:00",
-   "kelimeler": [
-    "ardin",
-    "aslan",
-    "ceken",
-    "daki",
-    "gorun",
-    "hayva",
-    "nakle",
-    "park",
-    "ta",
-    "tepki",
-    "tuzla"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "AA",
-    "NTV"
-   ]
-  },
   "5e70e1592df3": {
    "id": "5e70e1592df3",
    "kaynak": "AA",
@@ -31481,7 +31454,8 @@
    "durum": "yeni",
    "oncelikli": false,
    "diger_kaynaklar": [
-    "AA"
+    "AA",
+    "Hürriyet"
    ]
   },
   "e9f3c8fa795d": {
@@ -34562,7 +34536,10 @@
     "veril"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "Hürriyet"
+   ]
   },
   "84dd5502ffce": {
    "id": "84dd5502ffce",
@@ -34871,9 +34848,118 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "238c998e061f": {
+   "id": "238c998e061f",
+   "kaynak": "Hürriyet",
+   "baslik": "İçişleri Bakanlığından 81 il valiliğine 'Üç Aylar ve Ramazan Ayı' yazısı",
+   "ozet": "İÇİŞLERİ Bakanlığı, üç aylar ve ramazan ayı boyunca gerçekleştirilecek sosyal yardım faaliyetleri, ziyaret programları ve alınacak güvenlik tedbirlerine ilişkin 81 il valiliğine yazı gönderdi.",
+   "link": "https://www.hurriyet.com.tr/gundem/icisleri-bakanligindan-81-il-valiligine-uc-aylar-ve-ramazan-ayi-yazisi-43432453",
+   "zaman": "2026-12-30T20:49:07+03:00",
+   "kelimeler": [
+    "81",
+    "ayi",
+    "aylar",
+    "bakan",
+    "icisl",
+    "il",
+    "ramaz",
+    "uc",
+    "valil",
+    "yazis"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "ff29db02fcf3"
+  },
+  "3482c6bb3488": {
+   "id": "3482c6bb3488",
+   "kaynak": "AA",
+   "baslik": "SpaceX mühendislerinin Grok'u eğitmek için Anthropic modellerini gizlice kullandığı iddia edildi",
+   "ozet": "ABD merkezli SpaceX şirketinin mühendislerinin, yapay zeka sohbet robotu Grok'u eğitmek amacıyla rakip şirket Anthropic'in yapay zeka modellerini gizlice kullandığı iddia edildi.",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/spacex-muhendislerinin-groku-egitmek-icin-anthropic-modellerini-gizlice-kullandigi-iddia-edildi/4176157",
+   "zaman": "2026-12-30T20:54:32+03:00",
+   "kelimeler": [
+    "anthr",
+    "edild",
+    "egitm",
+    "gizli",
+    "grok",
+    "iddia",
+    "kulla",
+    "model",
+    "muhen",
+    "space"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "a7553515caef": {
+   "id": "a7553515caef",
+   "kaynak": "Hürriyet",
+   "baslik": "Kars’ta eğitime ara verildi",
+   "ozet": "KARS’ta etkili olan olumsuz hava koşulları nedeniyle 31 Aralık 2026 Perşembe günü il genelinde eğitim ve öğretime bir gün ara verildi.",
+   "link": "https://www.hurriyet.com.tr/gundem/karsta-egitime-ara-verildi-43432457",
+   "zaman": "2026-12-30T20:55:38+03:00",
+   "kelimeler": [
+    "ara",
+    "egiti",
+    "kars",
+    "ta",
+    "veril"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "dbd227aa1b4a"
+  },
+  "99771ca9b964": {
+   "id": "99771ca9b964",
+   "kaynak": "XHABER",
+   "baslik": "Abartılı yılbaşı kutlamasıyla tanınan Yiğit Çalışkan:",
+   "ozet": "\"Yılbaşı videosuna hazır mıyız? Şafak 1\"",
+   "link": "https://t.me/sahinozkan000/31603",
+   "zaman": "2026-12-30T21:08:42+03:00",
+   "tg_kanal": "sahinozkan000",
+   "tg_metin": "Abartılı yılbaşı kutlamasıyla tanınan Yiğit Çalışkan:\n\"Yılbaşı videosuna hazır mıyız? Şafak 1\"",
+   "tg_foto_url": "https://cdn4.telesco.pe/file/ukymOFm6XO8oCxZKo8OvPPnXZ6GJTT9qkaMsfSW51Rd4yWS0Wno82kzxXk2c4vdNj5XMVfvbWD6N9A7EBXF5wjc402w1QlsZNnlvM2gnVq8iZfSHF_eosvUn8aX3vJj9QCCjG_tFS98IINkPDQgnkNSLAKT5JHnxNtyMJsLxCsGLf3yzU4YziyLH8-SZKU1qAKTdZzAwVgSNL6ooYFs1yEt0nwvYmW0G7oJTZVPpHauDsK55hiDKe9tuBfbVYUg6VdxjwQelk6IHmLWa5qTsDzIqsy_0EQZFLeqNN6E4LrK6YHvNepu3QcZe0C2GTwMDHUNzoI_B2fsg0S0m_vIkQA.jpg",
+   "tg_video_url": "",
+   "kelimeler": [
+    "abart",
+    "calis",
+    "kutla",
+    "tanin",
+    "yigit",
+    "yilba"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "1e52446458ac": {
+   "id": "1e52446458ac",
+   "kaynak": "AA",
+   "baslik": "Yemen Dışişleri Bakanından uluslararası topluma Taiz kuşatmasının kaldırılması için acil adım atma çağrısı",
+   "ozet": "Yemen Dışişleri Bakanı Efrah ez-Zube, Husilerin Taiz kuşatmasının kaldırılması, örgüte silah akışının önlenmesi ve sivillere yönelik saldırılardan sorumlu liderlere yaptırım uygulanması için uluslararası topluma acil çağrı yaptı.",
+   "link": "https://www.aa.com.tr/tr/dunya/yemen-disisleri-bakanindan-uluslararasi-topluma-taiz-kusatmasinin-kaldirilmasi-icin-acil-adim-atma-cagrisi/4176165",
+   "zaman": "2026-12-30T21:12:06+03:00",
+   "kelimeler": [
+    "adim",
+    "atma",
+    "bakan",
+    "cagri",
+    "disis",
+    "kaldi",
+    "kusat",
+    "taiz",
+    "toplu",
+    "ulusl",
+    "yemen"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "30.12 21:16:10  3 yeni haber",
   "30.12 21:00:28  3 yeni haber",
   "30.12 20:46:15  4 yeni haber",
   "30.12 20:31:30  7 yeni haber",
@@ -35072,8 +35158,7 @@
   "28.12 17:38:57  5 yeni haber",
   "28.12 17:18:06  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): AA · Van'da depremden etkilenen 1625 kişi, otel, yurt ve misafirhanelerde a",
   "28.12 17:16:08  3 yeni haber",
-  "28.12 17:01:33  6 yeni haber",
-  "28.12 16:46:15  5 yeni haber"
+  "28.12 17:01:33  6 yeni haber"
  ],
  "otomatik": false
 }
