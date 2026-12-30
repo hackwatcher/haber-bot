@@ -1,26 +1,5 @@
 {
  "haberler": {
-  "2bca3a4c8e88": {
-   "id": "2bca3a4c8e88",
-   "kaynak": "AA",
-   "baslik": "Irak'ta donanma ve hava savunma kuvvetlerine yeni komutanlar atandı",
-   "ozet": "Irak'ta İran destekli Ketaib Hizbullah'ın tehditlerinin ardından başkent Bağdat'ta güvenlik ve askeri hazırlık seviyesinin en üst düzeye çıkarılmasından bir gün sonra, donanma ve hava savunma kuvvetlerine yeni komutanlar atandı.",
-   "link": "https://www.aa.com.tr/tr/dunya/irakta-donanma-ve-hava-savunma-kuvvetlerine-yeni-komutanlar-atandi/4172514",
-   "zaman": "2026-12-27T16:47:39+03:00",
-   "kelimeler": [
-    "atand",
-    "donan",
-    "hava",
-    "irak",
-    "komut",
-    "kuvve",
-    "savun",
-    "ta",
-    "yeni"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "35d3e26d454f": {
    "id": "35d3e26d454f",
    "kaynak": "AA",
@@ -33668,7 +33647,10 @@
     "tahra"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "AA"
+   ]
   },
   "3698d5021cc2": {
    "id": "3698d5021cc2",
@@ -33854,7 +33836,10 @@
     "talep"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "AA"
+   ]
   },
   "594b21c965ed": {
    "id": "594b21c965ed",
@@ -33963,9 +33948,206 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "cfe7fbf6086e": {
+   "id": "cfe7fbf6086e",
+   "kaynak": "TRT Haber",
+   "baslik": "Altın günü düşüşle kapattı",
+   "ozet": "Borsa İstanbul Kıymetli Madenler ve Kıymetli Taşlar Piyasası'nda KMKTP standart altının kilogram fiyatı, günün sonunda 5 milyon 930 bin liraya geriledi.",
+   "link": "https://www.trthaber.com/haber/ekonomi/altin-gunu-dususle-kapatti-968483.html",
+   "zaman": "2026-12-30T16:39:00+03:00",
+   "kelimeler": [
+    "altin",
+    "dusus",
+    "gunu",
+    "kapat"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "8b57887f030b": {
+   "id": "8b57887f030b",
+   "kaynak": "Hürriyet",
+   "baslik": "Depremin vurduğu Muradiye'de 647 konteyner hazır: Hedef bin 200",
+   "ozet": "Van'ın Muradiye ilçesinde depremlerden etkilenen vatandaşlar için konteyner kurulumları devam ediyor. İlçe merkezi, kırsal mahalleler ve geçici konaklama merkezlerinde 647 konteyner kurulurken, Büyükşehir Belediyesi 702 personel ve 410 araçla çalışmalarını sürdürüyor.",
+   "link": "https://www.hurriyet.com.tr/gundem/depremin-vurdugu-muradiyede-647-konteyner-hazir-hedef-bin-200-43432276",
+   "zaman": "2026-12-30T16:40:38+03:00",
+   "kelimeler": [
+    "200",
+    "647",
+    "bin",
+    "depre",
+    "hazir",
+    "hedef",
+    "konte",
+    "murad",
+    "vurdu"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
+  },
+  "a19935ef01dc": {
+   "id": "a19935ef01dc",
+   "kaynak": "AA",
+   "baslik": "İsviçre, talep halinde ABD ile Küba arasında diplomatik girişimlerde bulunmaya hazır",
+   "ozet": "İsviçre, ABD'nin Küba'ya saldırısının ardından gelişmeleri endişeyle izlediğini belirterek talep doğrultusunda taraflar arasında diplomatik girişimlerde bulunmaya hazır olduğunu bildirdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/isvicre-talep-halinde-abd-ile-kuba-arasinda-diplomatik-girisimlerde-bulunmaya-hazir/4175910",
+   "zaman": "2026-12-30T16:42:51+03:00",
+   "kelimeler": [
+    "abd",
+    "arasi",
+    "bulun",
+    "diplo",
+    "giris",
+    "halin",
+    "hazir",
+    "isvic",
+    "kuba",
+    "talep"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "c2200b2fd502"
+  },
+  "45fb3dbf7c05": {
+   "id": "45fb3dbf7c05",
+   "kaynak": "AA",
+   "baslik": "İran basını: Tahran'da bilim insanına düzenlenen suikastın arkasında İsrail var",
+   "ozet": "İran basını, Tahran'ın Melard ilçesinde 20 Aralık'ta iki kişinin hayatını kaybettiği araç patlamasının İsrail tarafından düzenlenen bir suikast olduğunu öne sürdü.",
+   "link": "https://www.aa.com.tr/tr/dunya/iran-basini-tahranda-bilim-insanina-duzenlenen-suikastin-arkasinda-israil-var/4175912",
+   "zaman": "2026-12-30T16:43:12+03:00",
+   "kelimeler": [
+    "arkas",
+    "basin",
+    "bilim",
+    "duzen",
+    "insan",
+    "iran",
+    "israi",
+    "suika",
+    "tahra"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "fa129b04976e"
+  },
+  "2e0b86779e1a": {
+   "id": "2e0b86779e1a",
+   "kaynak": "AA",
+   "baslik": "Rusya ile Ukrayna arasında yeni esir takası yapıldı",
+   "ozet": "Rusya Savunma Bakanlığı, Ukrayna ile yapılan esir takası kapsamında 350 Rus ve 350 Ukraynalı askerin serbest bırakıldığını bildirdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/rusya-ile-ukrayna-arasinda-yeni-esir-takasi-yapildi-/4175918",
+   "zaman": "2026-12-30T16:45:54+03:00",
+   "kelimeler": [
+    "arasi",
+    "esir",
+    "rusya",
+    "takas",
+    "ukray",
+    "yapil",
+    "yeni"
+   ],
+   "durum": "yeni",
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
+  },
+  "00d6873fc081": {
+   "id": "00d6873fc081",
+   "kaynak": "TRT Haber",
+   "baslik": "Rusya ile Ukrayna arasında yeni esir takası yapıldı",
+   "ozet": "Rusya Savunma Bakanlığı, Ukrayna ile yapılan esir takası kapsamında 350 Rus ve 350 Ukraynalı askerin serbest bırakıldığını bildirdi.",
+   "link": "https://www.trthaber.com/haber/dunya/rusya-ile-ukrayna-arasinda-yeni-esir-takasi-yapildi-968484.html",
+   "zaman": "2026-12-30T16:47:00+03:00",
+   "kelimeler": [
+    "arasi",
+    "esir",
+    "rusya",
+    "takas",
+    "ukray",
+    "yapil",
+    "yeni"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "2e0b86779e1a"
+  },
+  "81f79d05d512": {
+   "id": "81f79d05d512",
+   "kaynak": "AA",
+   "baslik": "Eski İngiltere Başbakanı Blair'in, Lana Nuseybe'nin BM Genel Sekreterliği adaylığı için lobi yaptığı iddiası",
+   "ozet": "Eski İngiltere Başbakanı Tony Blair'in, İngiltere'nin BAE Devlet Bakanı Lana Zeki Nuseybe'nin BM Genel Sekreterliği adaylığına yönelik itirazından vazgeçmesi için Başbakan Andy Burnham nezdinde yoğun lobi faaliyetleri yürüttüğü iddia edildi.",
+   "link": "https://www.aa.com.tr/tr/dunya/eski-ingiltere-basbakani-blairin-lana-nuseybenin-bm-genel-sekreterligi-adayligi-icin-lobi-yaptigi-iddiasi/4175929",
+   "zaman": "2026-12-30T16:52:49+03:00",
+   "kelimeler": [
+    "adayl",
+    "basba",
+    "blair",
+    "bm",
+    "eski",
+    "genel",
+    "iddia",
+    "in",
+    "ingil",
+    "lana",
+    "lobi",
+    "nin",
+    "nusey",
+    "sekre",
+    "yapti"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "14130bb71809": {
+   "id": "14130bb71809",
+   "kaynak": "AA",
+   "baslik": "DMM'den \"Türkiye'ye ait F-16 savaş uçaklarının Somali'den geri çekildiği\" iddialarına yalanlama",
+   "ozet": "Cumhurbaşkanlığı İletişim Başkanlığı Dezenformasyonla Mücadele Merkezi (DMM), \"Türkiye'ye ait F-16 savaş uçaklarının Somali'den geri çekildiği\" iddialarını yalanladı.",
+   "link": "https://www.aa.com.tr/tr/gundem/dmmden-turkiyeye-ait-f-16-savas-ucaklarinin-somaliden-geri-cekildigi-iddialarina-yalanlama/4175932",
+   "zaman": "2026-12-30T16:54:42+03:00",
+   "kelimeler": [
+    "16",
+    "ait",
+    "cekil",
+    "den",
+    "dmm",
+    "geri",
+    "iddia",
+    "savas",
+    "somal",
+    "turki",
+    "ucakl",
+    "yalan",
+    "ye"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "18ff75162ad6": {
+   "id": "18ff75162ad6",
+   "kaynak": "AA",
+   "baslik": "İsrail ordusu, Suriye'nin güneyinde toprak ihlallerini sürdürüyor",
+   "ozet": "İsrail ordusu, Suriye'nin güneyindeki Kuneytra ve Dera illerinin kırsalında çeşitli bölgelere askeri araçlarla girerek toprak ihlallerinde bulundu, Batı Tel Ahmer'deki askeri üssünden çevredeki boş arazilere ateş açtı.",
+   "link": "https://www.aa.com.tr/tr/dunya/israil-ordusu-suriyenin-guneyinde-toprak-ihlallerini-surduruyor-/4175935",
+   "zaman": "2026-12-30T16:55:23+03:00",
+   "kelimeler": [
+    "guney",
+    "ihlal",
+    "israi",
+    "nin",
+    "ordus",
+    "surdu",
+    "suriy",
+    "topra"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "30.12 17:01:37  6 yeni haber",
   "30.12 16:46:34  4 yeni haber",
   "30.12 16:31:27  2 yeni haber",
   "30.12 16:19:53  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): TRT Haber · 7 ilde organize suçlarla mücadele operasyonu: 81 tutuklama",
@@ -34164,8 +34346,7 @@
   "28.12 13:49:47  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): Hürriyet · Bakan Gürlek duyurdu: 903 ton arek cevizi ele geçirildi, 5 şüpheli tut",
   "28.12 13:46:33  5 yeni haber",
   "28.12 13:31:24  11 yeni haber",
-  "28.12 13:16:15  4 yeni haber",
-  "28.12 13:01:36  9 yeni haber"
+  "28.12 13:16:15  4 yeni haber"
  ],
  "otomatik": false
 }
