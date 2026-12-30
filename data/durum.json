@@ -1,51 +1,5 @@
 {
  "haberler": {
-  "12a6558826d6": {
-   "id": "12a6558826d6",
-   "kaynak": "AA",
-   "baslik": "İsrail basını: ABD, Lübnan'daki suikast için Tel Aviv yönetimine \"yeşil ışık\" yaktı",
-   "ozet": "İsrail basını, ABD'nin Lübnan'da Hizbullah komutanlarından Muhammed Ali Şeref'in hedef alındığı saldırı için Tel Aviv yönetimine \"yeşil ışık yaktığını\" iddia etti.",
-   "link": "https://www.aa.com.tr/tr/dunya/israil-basini-abd-lubnandaki-suikast-icin-tel-aviv-yonetimine-yesil-isik-yakti/4172781",
-   "zaman": "2026-12-28T00:06:17+03:00",
-   "kelimeler": [
-    "abd",
-    "aviv",
-    "basin",
-    "daki",
-    "isik",
-    "israi",
-    "lubna",
-    "suika",
-    "tel",
-    "yakti",
-    "yesil",
-    "yonet"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "e5d7cdcf58f5": {
-   "id": "e5d7cdcf58f5",
-   "kaynak": "AA",
-   "baslik": "Yemen hükümeti: Husilerin Taiz'deki keskin nişancı ve topçu saldırılarında 5 sivil öldü",
-   "ozet": "Yemen hükümeti, İran destekli Husilerin kuşatma altında tuttukları Taiz kenti ve kırsalındaki yerleşim alanlarına düzenlediği keskin nişancı ve topçu saldırılarında 5 sivilin hayatını kaybettiğini, 9 kişinin yaralandığını bildirdi.",
-   "link": "https://www.aa.com.tr/tr/dunya/yemen-hukumeti-husilerin-taizdeki-keskin-nisanci-ve-topcu-saldirilarinda-5-sivil-oldu/4172782",
-   "zaman": "2026-12-28T00:07:21+03:00",
-   "kelimeler": [
-    "deki",
-    "hukum",
-    "husil",
-    "keski",
-    "nisan",
-    "saldi",
-    "sivil",
-    "taiz",
-    "topcu",
-    "yemen"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "3958a46661bb": {
    "id": "3958a46661bb",
    "kaynak": "Sözcü",
@@ -34954,7 +34908,10 @@
     "unive"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "674b6917ecaa": {
    "id": "674b6917ecaa",
@@ -35047,6 +35004,25 @@
    ],
    "durum": "engelli",
    "oncelikli": true
+  },
+  "677851755315": {
+   "id": "677851755315",
+   "kaynak": "TRT Haber",
+   "baslik": "Lisansüstü Başvuru Sistemi üniversitelerin kullanımına açıldı",
+   "ozet": "Yükseköğretim Kurulu YÖK, lisansüstü programlara yapılacak başvuruların tek bir platform üzerinden alınması amacıyla geliştirilen ve kullanımı isteğe bağlı olan Lisansüstü Başvuru Sistemi'nin üniversitelerin erişimine açıldığını duyurdu.",
+   "link": "https://www.trthaber.com/haber/egitim/lisansustu-basvuru-sistemi-universitelerin-kullanimina-acildi-968512.html",
+   "zaman": "2026-12-31T00:05:00+03:00",
+   "kelimeler": [
+    "acild",
+    "basvu",
+    "kulla",
+    "lisan",
+    "siste",
+    "unive"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "34617d502a66"
   }
  },
  "kayit": [
