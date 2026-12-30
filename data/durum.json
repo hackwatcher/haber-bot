@@ -1,57 +1,5 @@
 {
  "haberler": {
-  "a2fe8ed22887": {
-   "id": "a2fe8ed22887",
-   "kaynak": "Hürriyet",
-   "baslik": "Kocasını kızgın yağ ile öldüren kadına haksız tahrik indirimi! Savunmasında bunları anlattı... 'Konuşurken bile elim ayağım titriyor'",
-   "ozet": "Üsküdar’da eşi Sinan Gürsül’ün (53) üzerine kızgın yağ dökerek ölümüne neden olan Zeynep G.’nin (45) yargılandığı davada karar açıklandı.",
-   "link": "https://www.hurriyet.com.tr/gundem/kocasini-kizgin-yag-ile-olduren-kadina-haksiz-tahrik-indirimi-savunmasinda-bunlari-anlatti-konusurken-bile-elim-ayagim-titriyor-43428695",
-   "zaman": "2026-12-27T14:08:19+03:00",
-   "kelimeler": [
-    "anlat",
-    "ayagi",
-    "bile",
-    "bunla",
-    "elim",
-    "haksi",
-    "indir",
-    "kadin",
-    "kizgi",
-    "kocas",
-    "konus",
-    "oldur",
-    "savun",
-    "tahri",
-    "titri",
-    "yag"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "NTV"
-   ]
-  },
-  "200a0897139a": {
-   "id": "200a0897139a",
-   "kaynak": "TRT Haber",
-   "baslik": "Ekonomi Koordinasyon Kurulu yarın toplanacak",
-   "ozet": "Ekonomi Koordinasyon Kurulu yarın Cumhurbaşkanı Yardımcısı Cevdet Yılmaz başkanlığında toplanacak.",
-   "link": "https://www.trthaber.com/haber/ekonomi/ekonomi-koordinasyon-kurulu-yarin-toplanacak-968037.html",
-   "zaman": "2026-12-27T14:12:00+03:00",
-   "kelimeler": [
-    "ekono",
-    "koord",
-    "kurul",
-    "topla",
-    "yarin"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "Hürriyet",
-    "AA"
-   ]
-  },
   "778dd2f75918": {
    "id": "778dd2f75918",
    "kaynak": "NTV",
@@ -72,30 +20,6 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "49c1a544f8ff"
-  },
-  "9d01ada6e397": {
-   "id": "9d01ada6e397",
-   "kaynak": "TRT Haber",
-   "baslik": "İşgalci İsrail ordusu, Batı Şeria'da 14 Filistinliyi gözaltına aldı",
-   "ozet": "İşgalci İsrail ordusu, Batı Şeria'ya düzenlediği baskınlarda 14 Filistinliyi gözaltına aldı.",
-   "link": "https://www.trthaber.com/haber/dunya/isgalci-israil-ordusu-bati-seriada-14-filistinliyi-gozaltina-aldi-968038.html",
-   "zaman": "2026-12-27T14:08:00+03:00",
-   "kelimeler": [
-    "14",
-    "aldi",
-    "bati",
-    "filis",
-    "gozal",
-    "isgal",
-    "israi",
-    "ordus",
-    "seria"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "AA"
-   ]
   },
   "7b54ec2ce5c2": {
    "id": "7b54ec2ce5c2",
@@ -31346,7 +31270,8 @@
    "oncelikli": false,
    "diger_kaynaklar": [
     "AA",
-    "NTV"
+    "NTV",
+    "TRT Haber"
    ]
   },
   "084578084cb4": {
@@ -32017,8 +31942,17 @@
     "parca",
     "tutuk"
    ],
-   "durum": "yeni",
-   "oncelikli": true
+   "durum": "paylasildi",
+   "oncelikli": true,
+   "paylasildi": "2026-12-30T14:19:38.384428+03:00",
+   "ig_id": "18397286404233116",
+   "reels_id": "18124675589058315",
+   "story_id": "18121460564008952",
+   "yorum_id": null,
+   "fb_id": null,
+   "fb_reels_id": "1506834140809207",
+   "slayt": 4,
+   "kanca": "DURAKLARI PARÇALADI"
   },
   "a04f2f72e853": {
    "id": "a04f2f72e853",
@@ -32350,7 +32284,10 @@
     "uzere"
    ],
    "durum": "yeni",
-   "oncelikli": true
+   "oncelikli": true,
+   "diger_kaynaklar": [
+    "AA"
+   ]
   },
   "f28e92da5932": {
    "id": "f28e92da5932",
@@ -32698,9 +32635,163 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "34a8f5a48c52"
+  },
+  "8d8c515f8740": {
+   "id": "8d8c515f8740",
+   "kaynak": "AA",
+   "baslik": "Ticaret Bakanı Bolat: 2027'de başta emekliler olmak üzere toplumsal kesimler rahatlatılacak",
+   "ozet": "Bakan Bolat, 2027'de başta emekliler olmak üzere toplumun farklı kesimlerine yönelik adımlar atılacağını belirterek \"Bütçedeki deprem harcamalarının payı minimuma indiği için 2027'de başta emekli olmak üzere toplumsal kesimler rahatlatılacak\" dedi.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/ticaret-bakani-bolat-2027de-basta-emekliler-olmak-uzere-toplumsal-kesimler-rahatlatilacak/4175688",
+   "zaman": "2026-12-30T13:48:54+03:00",
+   "kelimeler": [
+    "2027",
+    "bakan",
+    "basta",
+    "bolat",
+    "emekl",
+    "kesim",
+    "olmak",
+    "rahat",
+    "ticar",
+    "toplu",
+    "uzere"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "64b073268d04"
+  },
+  "6a23b2208e2b": {
+   "id": "6a23b2208e2b",
+   "kaynak": "AA",
+   "baslik": "Aşırı sağcı Netanyahu hükümetinin Batı Şeria'daki toprak gaspları Eisenkot döneminde de sürüyor",
+   "ozet": "2026'da, işgal altındaki Batı Şeria'da İsrail ordusunun ve Filistin topraklarını gasbeden İsraillilerin saldırılarıyla birlikte yasa dışı yerleşimlerin kurulması da rekor düzeye ulaştı.",
+   "link": "https://www.aa.com.tr/tr/dunya/asiri-sagci-netanyahu-hukumetinin-bati-seriadaki-toprak-gasplari-eisenkot-doneminde-de-suruyor/4175695",
+   "zaman": "2026-12-30T13:57:24+03:00",
+   "kelimeler": [
+    "asiri",
+    "bati",
+    "daki",
+    "donem",
+    "eisen",
+    "gaspl",
+    "hukum",
+    "netan",
+    "sagci",
+    "seria",
+    "suruy",
+    "topra"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "f1817e6a948a": {
+   "id": "f1817e6a948a",
+   "kaynak": "TRT Haber",
+   "baslik": "2026 yılının kelimesi gerçeklik oldu",
+   "ozet": "Türk Dil Kurumu'nun 317 bini aşkın kişinin katılımıyla düzenlediği halk oylamasında 2026 yılının kelimesi \"gerçeklik\" seçildi.",
+   "link": "https://www.trthaber.com/haber/kultur-sanat/2026-yilinin-kelimesi-gerceklik-oldu-968454.html",
+   "zaman": "2026-12-30T14:00:00+03:00",
+   "kelimeler": [
+    "2026",
+    "gerce",
+    "kelim",
+    "yilin"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "813f74cb1077"
+  },
+  "0382bbbd3adb": {
+   "id": "0382bbbd3adb",
+   "kaynak": "TRT Haber",
+   "baslik": "İmamoğlu çıkar amaçlı suç örgütü davasında 36 sanığın tutukluluğuna devam kararı",
+   "ozet": "\"İmamoğlu çıkar amaçlı suç örgütü\"ne ilişkin 436 sanığın yargılandığı davada aylık tutukluluk incelemesi yapan mahkeme, tutuklu sanık Şeyhmus Sarıboğa'nın tahliyesine, 36 sanığın ise tutukluluk halinin devamına karar verdi.",
+   "link": "https://www.trthaber.com/haber/gundem/imamoglu-cikar-amacli-suc-orgutu-davasinda-36-sanigin-tutukluluguna-devam-karari-968456.html",
+   "zaman": "2026-12-30T14:02:00+03:00",
+   "kelimeler": [
+    "36",
+    "amacl",
+    "cikar",
+    "davas",
+    "devam",
+    "imamo",
+    "karar",
+    "orgut",
+    "sanig",
+    "suc",
+    "tutuk"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "11a0e63dc892": {
+   "id": "11a0e63dc892",
+   "kaynak": "TRT Haber",
+   "baslik": "Atık yağları boş araziye döken işletmeye 10,4 milyon lira ceza",
+   "ozet": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı ekiplerince Adana genelinde yürütülen denetimlerde, atık suları ve tehlikeli atık motor yağlarını boş araziye döken işletmeye 10 milyon 490 bin lira idari ceza uygulandı.",
+   "link": "https://www.trthaber.com/haber/ekonomi/atik-yaglari-bos-araziye-doken-isletmeye-104-milyon-lira-ceza-968455.html",
+   "zaman": "2026-12-30T14:04:00+03:00",
+   "kelimeler": [
+    "10",
+    "arazi",
+    "atik",
+    "bos",
+    "ceza",
+    "doken",
+    "islet",
+    "lira",
+    "milyo",
+    "yagla"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "a96d6229e3f2": {
+   "id": "a96d6229e3f2",
+   "kaynak": "AA",
+   "baslik": "Erdemir 2027'de ihracatta yeni pazarlara odaklanacak",
+   "ozet": "Erdemir Genel Müdürü Şaban Yazıcı, 2027'de Türkiye'nin üretim gücünü uluslararası pazarlarda daha güçlü temsil etmeye odaklanacaklarını söyledi.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/erdemir-2027de-ihracatta-yeni-pazarlara-odaklanacak/4175709",
+   "zaman": "2026-12-30T14:08:50+03:00",
+   "kelimeler": [
+    "2027",
+    "erdem",
+    "ihrac",
+    "odakl",
+    "pazar",
+    "yeni"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "81610f731cfc": {
+   "id": "81610f731cfc",
+   "kaynak": "NTV",
+   "baslik": "Ahmet Özer'in görevden uzaklaştırılma süresi iki ay daha uzatıldı. MHP tepki gösterdi",
+   "ozet": "İçişleri Bakanlığı, görevden uzaklaştırılan Esenyurt Belediye Başkanı Ahmet Özer hakkındaki tedbir kararını iki ay daha uzattı. Özer'in göreve iade edilmemesine MHP tepki gösterdi.",
+   "link": "https://www.ntv.com.tr/turkiye/ahmet-ozerin-gorevden-uzaklastirilma-suresi-iki-ay-daha-uzatildi-mhp-tepki-gosterdi-1757990",
+   "zaman": "2026-12-30T14:12:05+03:00",
+   "kelimeler": [
+    "ahmet",
+    "ay",
+    "gorev",
+    "goste",
+    "iki",
+    "in",
+    "mhp",
+    "ozer",
+    "sures",
+    "tepki",
+    "uzakl",
+    "uzati"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "30.12 14:19:38  Paylaşıldı (otomatik, 4 slaytlık karusel + Reels + Story + Facebook_reels): XHABER · İzmir'de iki otobüs durağını parçalayan kişi tutuklandı.",
+  "30.12 14:16:10  5 yeni haber",
   "30.12 14:01:43  7 yeni haber",
   "30.12 13:46:36  1 yeni haber",
   "30.12 13:37:39  3 yeni haber",
@@ -32898,9 +32989,7 @@
   "28.12 11:16:42  16 yeni haber",
   "28.12 11:04:21  1 yeni haber",
   "28.12 11:03:06  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): TRT Haber · Prof. Dr. Medaim Yanık vefat etti",
-  "28.12 11:00:25  7 yeni haber",
-  "28.12 10:46:07  3 yeni haber",
-  "28.12 10:31:22  4 yeni haber"
+  "28.12 11:00:25  7 yeni haber"
  ],
  "otomatik": false
 }
