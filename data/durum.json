@@ -1,110 +1,5 @@
 {
  "haberler": {
-  "4d903fca39eb": {
-   "id": "4d903fca39eb",
-   "kaynak": "AA",
-   "baslik": "Hizbullah, askeri komutanı Muhammed Ali Şeref'in İsrail saldırısında hayatını kaybettiğini duyurdu",
-   "ozet": "Lübnan'daki Hizbullah, askeri komutanlarından Muhammed Ali Şeref'in İsrail'in ülkenin orta kesimindeki Cebel-i Lübnan bölgesine düzenlediği hava saldırısında hayatını kaybettiğini duyurdu.",
-   "link": "https://www.aa.com.tr/tr/dunya/hizbullah-askeri-komutani-muhammed-ali-serefin-israil-saldirisinda-hayatini-kaybettigini-duyurdu/4172147",
-   "zaman": "2026-12-27T09:05:30+03:00",
-   "kelimeler": [
-    "ali",
-    "asker",
-    "duyur",
-    "hayat",
-    "hizbu",
-    "in",
-    "israi",
-    "kaybe",
-    "komut",
-    "muham",
-    "saldi",
-    "seref"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "ec36b6d29c9f": {
-   "id": "ec36b6d29c9f",
-   "kaynak": "AA",
-   "baslik": "Dünya Spor Zirvesi yarın Dubai'de başlayacak",
-   "ozet": "Dünyanın önde gelen sporcularını, spor yöneticilerini ve sektör temsilcilerini bir araya getirecek 2026 Dünya Spor Zirvesi (World Sports Summit), yarın Birleşik Arap Emirlikleri'nin Dubai kentinde başlayacak.",
-   "link": "https://www.aa.com.tr/tr/spor/dunya-spor-zirvesi-yarin-dubaide-baslayacak/4172148",
-   "zaman": "2026-12-27T09:07:57+03:00",
-   "kelimeler": [
-    "basla",
-    "dubai",
-    "dunya",
-    "spor",
-    "yarin",
-    "zirve"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": []
-  },
-  "205c02ae4329": {
-   "id": "205c02ae4329",
-   "kaynak": "AA",
-   "baslik": "EPDK elektrik piyasasında 2027 için lisans bedellerini belirledi",
-   "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), elektrik piyasasında 2027'de uygulanacak ön lisans ve lisans alma, yıllık lisans, lisans yenileme, ön lisans ve lisans tadili ile ön lisans ve lisans sureti çıkarma bedellerini belirledi.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/epdk-elektrik-piyasasinda-2027-icin-lisans-bedellerini-belirledi/4172153",
-   "zaman": "2026-12-27T09:13:02+03:00",
-   "kelimeler": [
-    "2027",
-    "bedel",
-    "belir",
-    "elekt",
-    "epdk",
-    "lisan",
-    "piyas"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "d762e9f44ad8": {
-   "id": "d762e9f44ad8",
-   "kaynak": "TRT Haber",
-   "baslik": "Elektrikte serbest tüketici limiti 300 kilovatsaat olacak",
-   "ozet": "Elektrikte serbest tüketici limiti, 2027'de 300 kilovatsaat olarak uygulanacak.",
-   "link": "https://www.trthaber.com/haber/ekonomi/elektrikte-serbest-tuketici-limiti-300-kilovatsaat-olacak-968013.html",
-   "zaman": "2026-12-27T09:12:00+03:00",
-   "kelimeler": [
-    "300",
-    "elekt",
-    "kilov",
-    "limit",
-    "olaca",
-    "serbe",
-    "tuket"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "AA"
-   ]
-  },
-  "71f626c8c8a7": {
-   "id": "71f626c8c8a7",
-   "kaynak": "AA",
-   "baslik": "Elektrikte serbest tüketici limiti 2027'de 300 kilovatsaat olacak",
-   "ozet": "Elektrikte serbest tüketici limiti, 2027'de 300 kilovatsaat olarak uygulanacak.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/elektrikte-serbest-tuketici-limiti-2027de-300-kilovatsaat-olacak/4172155",
-   "zaman": "2026-12-27T09:13:52+03:00",
-   "kelimeler": [
-    "2027",
-    "300",
-    "elekt",
-    "kilov",
-    "limit",
-    "olaca",
-    "serbe",
-    "tuket"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "d762e9f44ad8"
-  },
   "95c79d9c89b8": {
    "id": "95c79d9c89b8",
    "kaynak": "Hürriyet",
@@ -29681,7 +29576,10 @@
     "yeni"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "e7702505152b": {
    "id": "e7702505152b",
@@ -29705,9 +29603,52 @@
    ],
    "durum": "yeni",
    "oncelikli": true
+  },
+  "4f00a14585e9": {
+   "id": "4f00a14585e9",
+   "kaynak": "Hürriyet",
+   "baslik": "Diyarbakır'da suç ve kaçakçılığa geçit yok: 108 hükümlü yakalandı, kilolarca esrar ve binlerce kaçak ürün ele geçirildi",
+   "ozet": "Diyarbakır İl Jandarma Komutanlığı ekiplerince asayiş, narkotik ve kaçakçılığa yönelik operasyonlar düzenlendi.",
+   "link": "https://www.hurriyet.com.tr/gundem/diyarbakirda-suc-ve-kacakciliga-gecit-yok-108-hukumlu-yakalandi-kilolarca-esrar-ve-binlerce-kacak-urun-ele-gecirildi-43431365",
+   "zaman": "2026-12-30T09:01:00+03:00",
+   "kelimeler": [
+    "108",
+    "binle",
+    "diyar",
+    "ele",
+    "esrar",
+    "gecir",
+    "gecit",
+    "hukum",
+    "kacak",
+    "kilol",
+    "suc",
+    "urun",
+    "yakal"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "ee344908bbbb": {
+   "id": "ee344908bbbb",
+   "kaynak": "TRT Haber",
+   "baslik": "TürkiyeAB ticaretinde yeni dönem",
+   "ozet": "TürkiyeAB ticaretinde yeni dönem başlıyor. Gümrük işlemleri hızlanacak, maliyetler azalacak. Türkiye ile Avrupa Birliği arasında Yetkilendirilmiş Yükümlü Statüsü programlarının karşılıklı tanınması 1 Ocak 2027de yürürlüğe giriyor.",
+   "link": "https://www.trthaber.com/haber/ekonomi/turkiye-ab-ticaretinde-yeni-donem-968385.html",
+   "zaman": "2026-12-30T09:03:00+03:00",
+   "kelimeler": [
+    "donem",
+    "ticar",
+    "turki",
+    "yeni"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "821b78bd64ae"
   }
  },
  "kayit": [
+  "30.12 09:16:01  1 yeni haber",
   "30.12 09:01:55  5 yeni haber",
   "30.12 08:46:15  3 yeni haber",
   "30.12 08:31:29  5 yeni haber",
@@ -29906,8 +29847,7 @@
   "28.12 02:46:12  4 yeni haber",
   "28.12 02:31:19  1 yeni haber",
   "28.12 02:16:08  2 yeni haber",
-  "28.12 02:01:31  1 yeni haber",
-  "28.12 01:47:59  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): AA · Ege Denizi'nde 5 büyüklüğünde deprem"
+  "28.12 02:01:31  1 yeni haber"
  ],
  "otomatik": false
 }
