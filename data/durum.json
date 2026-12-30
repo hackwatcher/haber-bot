@@ -1,68 +1,5 @@
 {
  "haberler": {
-  "4ae6ead741c7": {
-   "id": "4ae6ead741c7",
-   "kaynak": "BBC Türkçe",
-   "baslik": "Van depremleri: Muradiye 'afet bölgesi' ilan edildi",
-   "ozet": "Van'ın Muradiye ilçesi, 20 ve 21 Aralık'ta art arda meydana gelen depremlerin ardından 'afet bölgesi' ilan edildi.",
-   "link": "https://www.bbc.com/turkce/articles/cmgqq2257qq9o",
-   "zaman": "2026-12-27T13:57:36+03:00",
-   "kelimeler": [
-    "afet",
-    "bolge",
-    "depre",
-    "edild",
-    "ilan",
-    "murad",
-    "van"
-   ],
-   "durum": "tekrar",
-   "oncelikli": true,
-   "tekrar_of": "c19b7ff72646"
-  },
-  "c77b869bf9dd": {
-   "id": "c77b869bf9dd",
-   "kaynak": "Hürriyet",
-   "baslik": "İstanbul’da inanılmaz olay… Ailenin çığlıklarını duyup denize atladı: 1 yaşındaki bebeği kurtardı",
-   "ozet": "Fatih'te ailesiyle parka gelen 1 yaşındaki Erdem Uzda, henüz bilinmeyen nedenle bebek arabasıyla denize düştü. Çığlıkları duyan Kadir Özkaya, kıyafetleriyle suya atlayarak bebeği kurtardı.",
-   "link": "https://www.hurriyet.com.tr/gundem/istanbulda-inanilmaz-olay-ailenin-cigliklarini-duyup-denize-atladi-1-yasindaki-bebegi-kurtardi-43428692",
-   "zaman": "2026-12-27T13:57:00+03:00",
-   "kelimeler": [
-    "ailen",
-    "atlad",
-    "bebeg",
-    "cigli",
-    "deniz",
-    "duyup",
-    "inani",
-    "istan",
-    "kurta",
-    "olay",
-    "yasin"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "32986699596e": {
-   "id": "32986699596e",
-   "kaynak": "AA",
-   "baslik": "Antalya'da sağanak ve kar yağışı yaşamı olumsuz etkiledi",
-   "ozet": "Antalya'da etkili olan sağanak sonrası araçlar yollarda mahsur kaldı, seralar zarar gördü, kar yağışı nedeniyle Korkuteli kara yolu ulaşıma kapandı.",
-   "link": "https://www.aa.com.tr/tr/gundem/antalyada-saganak-ve-kar-yagisi-yasami-olumsuz-etkiledi/4172406",
-   "zaman": "2026-12-27T14:01:07+03:00",
-   "kelimeler": [
-    "antal",
-    "etkil",
-    "kar",
-    "olums",
-    "sagan",
-    "yagis",
-    "yasam"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": []
-  },
   "a2fe8ed22887": {
    "id": "a2fe8ed22887",
    "kaynak": "Hürriyet",
@@ -538,24 +475,6 @@
    ],
    "durum": "yeni",
    "oncelikli": false
-  },
-  "8c88c8124d8f": {
-   "id": "8c88c8124d8f",
-   "kaynak": "AA",
-   "baslik": "Antalya'da yağış yaşamı olumsuz etkiledi",
-   "ozet": "Antalya'da etkili olan sağanak sonrası araçlar yollarda mahsur kaldı, seralar zarar gördü, kar nedeniyle kapanan Denizli kara yolu ekiplerin çalışması sonucu ulaşıma açıldı.",
-   "link": "https://www.aa.com.tr/tr/gundem/antalyada-yagis-yasami-olumsuz-etkiledi/4172406",
-   "zaman": "2026-12-27T14:01:07+03:00",
-   "kelimeler": [
-    "antal",
-    "etkil",
-    "olums",
-    "yagis",
-    "yasam"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "32986699596e"
   },
   "68f54f13882e": {
    "id": "68f54f13882e",
@@ -13956,7 +13875,10 @@
     "zarar"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "NTV"
+   ]
   },
   "c85f159bef44": {
    "id": "c85f159bef44",
@@ -14406,7 +14328,10 @@
     "merke"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "AA"
+   ]
   },
   "014fdf64e60b": {
    "id": "014fdf64e60b",
@@ -29738,7 +29663,10 @@
     "yasin"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "Hürriyet"
+   ]
   },
   "9cf255185e10": {
    "id": "9cf255185e10",
@@ -32535,9 +32463,245 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "3e034c982895": {
+   "id": "3e034c982895",
+   "kaynak": "TRT Haber",
+   "baslik": "Sinemalarda 2026'nın en çok izlenen filmi belli oldu",
+   "ozet": "Türkiye'deki sinema salonlarında bu yıl toplam izleyici sayısı 33 milyonu aştı. En çok izlenen film, 3 milyon 62 bin 73 seyirciyle \"2 Aile Arasında\" oldu.",
+   "link": "https://www.trthaber.com/haber/kultur-sanat/sinemalarda-2026nin-en-cok-izlenen-filmi-belli-oldu-968450.html",
+   "zaman": "2026-12-30T13:35:00+03:00",
+   "kelimeler": [
+    "2026",
+    "belli",
+    "filmi",
+    "izlen",
+    "nin",
+    "sinem"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "3cc514ca429d": {
+   "id": "3cc514ca429d",
+   "kaynak": "TRT Haber",
+   "baslik": "Türk mühendisler Akkuyu NGS'nin Ana Kontrol Odası'nda",
+   "ozet": "Nükleer Düzenleme Kurumunca yetki belgesi verilen Türk mühendisler, Mersin'deki Akkuyu Nükleer Güç Santralinin NGS \"beyni\" olarak nitelendirilen Ana Kontrol Odası'nda görev yapmanın gururunu yaşıyor.",
+   "link": "https://www.trthaber.com/haber/ekonomi/turk-muhendisler-akkuyu-ngsnin-ana-kontrol-odasinda-968451.html",
+   "zaman": "2026-12-30T13:40:00+03:00",
+   "kelimeler": [
+    "akkuy",
+    "ana",
+    "kontr",
+    "muhen",
+    "nda",
+    "ngs",
+    "nin",
+    "odasi",
+    "turk"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "b55fffe748d4": {
+   "id": "b55fffe748d4",
+   "kaynak": "AA",
+   "baslik": "MHP Genel Başkanı Bahçeli'den Ankara merkezli \"Küresel Barış Komisyonu\" açıklaması",
+   "ozet": "MHP Genel Başkanı Bahçeli, \"'Barış 2027 Ulusal, Bölgesel ve Uluslararası İletişim Platformu' ile Ankara merkezli 'Küresel Barış Komisyonu'nun tesis edilmesi öngörülmektedir.\" dedi.",
+   "link": "https://www.aa.com.tr/tr/gundem/mhp-genel-baskani-bahceliden-ankara-merkezli-kuresel-baris-komisyonu-aciklamasi/4175681",
+   "zaman": "2026-12-30T13:42:32+03:00",
+   "kelimeler": [
+    "acikl",
+    "ankar",
+    "bahce",
+    "baris",
+    "baska",
+    "den",
+    "genel",
+    "komis",
+    "kures",
+    "merke",
+    "mhp"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "ad1cd30741a1"
+  },
+  "5949e3cae6f8": {
+   "id": "5949e3cae6f8",
+   "kaynak": "AA",
+   "baslik": "Libya, Irak ve Suriye’de istikrar arayışları ve Türkiye'nin öncü rolü",
+   "ozet": "Türkiye Suriye, Irak ve Libya politikalarında “kazan-kazan” yaklaşımıyla hareket ediyor. Ankara, bu ülkelerde işbirliği yaptığı yönetimlerin kendi desteğiyle güçlenerek bölgeye barış ve istikrar getireceğine inanıyor.",
+   "link": "https://www.aa.com.tr/tr/analiz/libya-irak-ve-suriye-de-istikrar-arayislari-ve-turkiyenin-oncu-rolu/4175682",
+   "zaman": "2026-12-30T13:43:21+03:00",
+   "kelimeler": [
+    "arayi",
+    "irak",
+    "istik",
+    "libya",
+    "nin",
+    "oncu",
+    "rolu",
+    "suriy",
+    "turki"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
+  },
+  "7a837d1869a5": {
+   "id": "7a837d1869a5",
+   "kaynak": "TRT Haber",
+   "baslik": "Nail Olpak: Öncelikli hedefimiz Made in EU düzenlemesi kapsamına alınmak",
+   "ozet": "Dış Ekonomik İlişkiler Kurulu DEİK Başkanı Nail Olpak, Türkiyenin müzakereler yoluyla düzenleme kapsamına alınmasının öncelikli hedefleri olduğunu belirterek, \"Beklentimiz dışında bir gelişme olması halinde, mütekabiliyet temelinde 'Made in Türkiye' yaklaşımı dahil, farklı…",
+   "link": "https://www.trthaber.com/haber/ekonomi/nail-olpak-oncelikli-hedefimiz-made-in-eu-duzenlemesi-kapsamina-alinmak-968453.html",
+   "zaman": "2026-12-30T13:45:00+03:00",
+   "kelimeler": [
+    "alinm",
+    "duzen",
+    "eu",
+    "hedef",
+    "in",
+    "kapsa",
+    "made",
+    "nail",
+    "olpak",
+    "oncel"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "34a8f5a48c52": {
+   "id": "34a8f5a48c52",
+   "kaynak": "TRT Haber",
+   "baslik": "Yunanistan'da 15 yaşından küçük çocukların sosyal medya kullanımına yasak 1 Ocak'ta başlayacak",
+   "ozet": "Yunanistan'da 15 yaşından küçük çocukların sosyal medya platformlarına erişimini yasaklayan düzenleme, 1 Ocak 2027'de yürürlüğe girecek.",
+   "link": "https://www.trthaber.com/haber/dunya/yunanistanda-15-yasindan-kucuk-cocuklarin-sosyal-medya-kullanimina-yasak-1-ocakta-baslayacak-968452.html",
+   "zaman": "2026-12-30T13:46:00+03:00",
+   "kelimeler": [
+    "15",
+    "basla",
+    "cocuk",
+    "kucuk",
+    "kulla",
+    "medya",
+    "ocak",
+    "sosya",
+    "ta",
+    "yasak",
+    "yasin",
+    "yunan"
+   ],
+   "durum": "yeni",
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "AA"
+   ]
+  },
+  "eda8cab2e270": {
+   "id": "eda8cab2e270",
+   "kaynak": "Hürriyet",
+   "baslik": "Sırt ağrısı için gittiği klinikte akciğeri delindi! 'O klinikte ölüme terk edildim'",
+   "ozet": "Ankara'da yaşayan 37 yaşındaki Burak Balkı, sırt ağrısının tedavisi için gittiği klinikte ölümden döndü. Radyofrekans tedavisi yaptıran Burak Balkı'nın iddiaya göre işlem sırasında akciğeri delindi. Burak Balkı, \"O kliniktekiler beni ölüme terk etti, ambulans da çağırmadılar.",
+   "link": "https://www.hurriyet.com.tr/gundem/sirt-agrisi-icin-gittigi-klinikte-akcigeri-delindi-o-klinikte-olume-terk-edildim-43431905",
+   "zaman": "2026-12-30T13:47:00+03:00",
+   "kelimeler": [
+    "agris",
+    "akcig",
+    "delin",
+    "edild",
+    "gitti",
+    "klini",
+    "olume",
+    "sirt",
+    "terk"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "7a6197ec93d1": {
+   "id": "7a6197ec93d1",
+   "kaynak": "Hürriyet",
+   "baslik": "Eğlence mekanında kuzenler arasında silahlı kavga: 1 ölü, 1 yaralı",
+   "ozet": "Balıkesir'de aynı masada oturan iki kuzen arasında çıkan tartışma silahlı kavgaya dönüştü. U.Ö.'nün tabancayla göğsünden vurduğu Ozan Özyolcu (25) hastanede yaşamını yitirirken, seken kurşunun isabet ettiği işletme sahibi R.A. yaralandı. Şüpheli gözaltına alındı.",
+   "link": "https://www.hurriyet.com.tr/gundem/eglence-mekaninda-kuzenler-arasinda-silahli-kavga-1-olu-1-yarali-43431931",
+   "zaman": "2026-12-30T13:47:06+03:00",
+   "kelimeler": [
+    "arasi",
+    "eglen",
+    "kavga",
+    "kuzen",
+    "mekan",
+    "olu",
+    "silah",
+    "yaral"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "10fab156d5be": {
+   "id": "10fab156d5be",
+   "kaynak": "NTV",
+   "baslik": "D-100'de araç yangını",
+   "ozet": "İstanbul'un Esenyurt ilçesi D-100 Karayolu'nda bir araç alev alev yandı.",
+   "link": "https://www.ntv.com.tr/turkiye/d-100de-arac-yangini-1757988",
+   "zaman": "2026-12-30T13:48:47+03:00",
+   "kelimeler": [
+    "100",
+    "arac",
+    "yangi"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "c53416c56a82"
+  },
+  "5b81b93bc36d": {
+   "id": "5b81b93bc36d",
+   "kaynak": "Hürriyet",
+   "baslik": "5 yaşındaki çocuk influenza enfeksiyonu sonrası hayatını kaybetti",
+   "ozet": "Influenza A enfeksiyonu küçük Ecrin'i hayattan kopardı... Eskişehir Osmangazi Üniversitesi (ESOGÜ) Tıp Fakültesi Hastanesi’nde yüksek ateş ve boğaz ağrısı şikayetiyle tedaviye alınan anaokulu öğrencisi Ecrin Nur Alaca (5), hayatını kaybetti.",
+   "link": "https://www.hurriyet.com.tr/gundem/5-yasindaki-cocuk-influenza-enfeksiyonu-sonrasi-hayatini-kaybetti-43431930",
+   "zaman": "2026-12-30T13:49:12+03:00",
+   "kelimeler": [
+    "cocuk",
+    "enfek",
+    "hayat",
+    "influ",
+    "kaybe",
+    "sonra",
+    "yasin"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "f71d8664391c"
+  },
+  "e42ce9f9783c": {
+   "id": "e42ce9f9783c",
+   "kaynak": "AA",
+   "baslik": "Yunanistan'da 15 yaşından küçük çocukların sosyal medya kullanımına yasak 1 Ocak'ta başlayacak",
+   "ozet": "Yunanistan'da 15 yaşından küçük çocukların sosyal medya platformlarına erişimini yasaklayan düzenleme, 1 Ocak 2027'de yürürlüğe girecek.",
+   "link": "https://www.aa.com.tr/tr/dunya/yunanistanda-15-yasindan-kucuk-cocuklarin-sosyal-medya-kullanimina-yasak-1-ocakta-baslayacak/4175689",
+   "zaman": "2026-12-30T13:50:23+03:00",
+   "kelimeler": [
+    "15",
+    "basla",
+    "cocuk",
+    "kucuk",
+    "kulla",
+    "medya",
+    "ocak",
+    "sosya",
+    "ta",
+    "yasak",
+    "yasin",
+    "yunan"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "34a8f5a48c52"
   }
  },
  "kayit": [
+  "30.12 14:01:43  7 yeni haber",
   "30.12 13:46:36  1 yeni haber",
   "30.12 13:37:39  3 yeni haber",
   "30.12 13:31:34  5 yeni haber",
@@ -32736,8 +32900,7 @@
   "28.12 11:03:06  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): TRT Haber · Prof. Dr. Medaim Yanık vefat etti",
   "28.12 11:00:25  7 yeni haber",
   "28.12 10:46:07  3 yeni haber",
-  "28.12 10:31:22  4 yeni haber",
-  "28.12 10:16:20  7 yeni haber"
+  "28.12 10:31:22  4 yeni haber"
  ],
  "otomatik": false
 }
