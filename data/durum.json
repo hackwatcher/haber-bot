@@ -1,34 +1,5 @@
 {
  "haberler": {
-  "7190a01a1145": {
-   "id": "7190a01a1145",
-   "kaynak": "NTV",
-   "baslik": "Resmi Gazete'de bugün neler, hangi kararlar var? 27 Aralık Resmi Gazete kararları",
-   "ozet": "27 Aralık 2026 Pazar tarihli ve 33473 sayılı Resmî Gazete yayımlanarak yürürlüğe girdi. Bugünkü sayıda, özellikle enerji piyasalarını doğrudan ilgilendiren kapsamlı Enerji Piyasası Düzenleme Kurulu (EPDK) kararları öne çıktı. Peki, Resmi Gazete'de bugün neler, hangi kararlar var?",
-   "link": "https://www.ntv.com.tr/turkiye/resmi-gazetede-bugun-neler-hangi-kararlar-var-27-aralik-resmi-gazete-kararlari-1757421",
-   "zaman": "2026-12-27T08:27:21+03:00",
-   "kelimeler": [
-    "27",
-    "arali",
-    "bugun",
-    "gazet",
-    "hangi",
-    "karar",
-    "neler",
-    "resmi"
-   ],
-   "durum": "paylasildi",
-   "oncelikli": true,
-   "paylasildi": "2026-12-27T09:33:52.254991+03:00",
-   "ig_id": "18080255033760264",
-   "reels_id": "17946349584200660",
-   "story_id": null,
-   "yorum_id": null,
-   "fb_id": "hata: Facebook: Missing or invalid image file (kod 324/2069019)",
-   "fb_reels_id": "hata: Facebook: Unable to fetch video file from URL. (kod 389/1363057)",
-   "slayt": 5,
-   "kanca": "300 KWH LİMİTİ"
-  },
   "3cee6b8eb22b": {
    "id": "3cee6b8eb22b",
    "kaynak": "Hürriyet",
@@ -24280,7 +24251,8 @@
    "durum": "yeni",
    "oncelikli": false,
    "diger_kaynaklar": [
-    "AA"
+    "AA",
+    "Hürriyet"
    ]
   },
   "8978197bb6dd": {
@@ -27988,7 +27960,8 @@
    "durum": "yeni",
    "oncelikli": false,
    "diger_kaynaklar": [
-    "NTV"
+    "NTV",
+    "Hürriyet"
    ]
   },
   "eb99a419a874": {
@@ -28618,7 +28591,9 @@
    ],
    "durum": "yeni",
    "oncelikli": false,
-   "diger_kaynaklar": []
+   "diger_kaynaklar": [
+    "AA"
+   ]
   },
   "57506b6d046a": {
    "id": "57506b6d046a",
@@ -29215,7 +29190,10 @@
     "yangi"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "Hürriyet"
+   ]
   },
   "62052238d531": {
    "id": "62052238d531",
@@ -29333,9 +29311,211 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "e85e8b0aefe0": {
+   "id": "e85e8b0aefe0",
+   "kaynak": "AA",
+   "baslik": "Küba: Rusya ve Çin'in desteğiyle toplanan BMGK'de ABD saldırısı kınandı",
+   "ozet": "Küba yönetimi, Rusya ve Çin'in desteğiyle talep ettiği Birleşmiş Milletler Güvenlik Konseyi (BMGK) acil oturumunun, ABD'nin ülkesine yönelik yasa dışı ve haksız saldırısının geniş çapta kınandığını ortaya koyduğunu bildirdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/kuba-rusya-ve-cinin-destegiyle-toplanan-bmgkde-abd-saldirisi-kinandi/4175201",
+   "zaman": "2026-12-30T07:56:22+03:00",
+   "kelimeler": [
+    "abd",
+    "bmgk",
+    "cin",
+    "deste",
+    "in",
+    "kinan",
+    "kuba",
+    "rusya",
+    "saldi",
+    "topla"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "037a3e124705"
+  },
+  "d22f61a2bd91": {
+   "id": "d22f61a2bd91",
+   "kaynak": "TRT Haber",
+   "baslik": "Bisiklet sürmeyi asla unutmayacağınızı mı düşünüyorsunuz? 5 dakikalık deney ezber bozdu",
+   "ozet": "Almanya'da yapılan yeni bir araştırma, \"asla unutulmaz\" denilen bisiklet sürme becerisinin sadece 5 dakikalık bir deneyle geçici olarak sekteye uğratılabileceğini ortaya koydu.",
+   "link": "https://www.trthaber.com/haber/dunya/bisiklet-surmeyi-asla-unutmayacaginizi-mi-dusunuyorsunuz-5-dakikalik-deney-ezber-bozdu-968377.html",
+   "zaman": "2026-12-30T08:09:00+03:00",
+   "kelimeler": [
+    "asla",
+    "bisik",
+    "bozdu",
+    "dakik",
+    "deney",
+    "dusun",
+    "ezber",
+    "surme",
+    "unutm"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "bdfbab00d938": {
+   "id": "bdfbab00d938",
+   "kaynak": "TRT Haber",
+   "baslik": "Bilim insanları kedilerin nasıl mırladığına dair matematiksel bir model geliştirdi",
+   "ozet": "İngiltere'deki Sussex Üniversitesinden matematikçiler Konstantin Blyuss ve Yuliya Kyrychko, uzun süredir yanıt aranan bir soruyu aydınlatan yeni bir hipotez ortaya attı.",
+   "link": "https://www.trthaber.com/haber/dunya/bilim-insanlari-kedilerin-nasil-mirladigina-dair-matematiksel-bir-model-gelistirdi-968378.html",
+   "zaman": "2026-12-30T08:12:00+03:00",
+   "kelimeler": [
+    "bilim",
+    "dair",
+    "gelis",
+    "insan",
+    "kedil",
+    "matem",
+    "mirla",
+    "model",
+    "nasil"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "3085c15cfa25": {
+   "id": "3085c15cfa25",
+   "kaynak": "Hürriyet",
+   "baslik": "Kadıköy'de peronda bekleyen İETT otobüsü alev aldı",
+   "ozet": "Kadıköy'de Rıhtım Caddesi'nde peronda bekleyen İETT otobüsünün motor kısmında yangın çıktı. İtfaiyenin söndürdüğü yangında araçta hasar meydana geldi.",
+   "link": "https://www.hurriyet.com.tr/gundem/kadikoyde-peronda-bekleyen-iett-otobusu-alev-aldi-43431338",
+   "zaman": "2026-12-30T08:14:01+03:00",
+   "kelimeler": [
+    "aldi",
+    "alev",
+    "bekle",
+    "iett",
+    "kadik",
+    "otobu",
+    "peron"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "7484e3417579"
+  },
+  "e78d2b6bce3a": {
+   "id": "e78d2b6bce3a",
+   "kaynak": "TRT Haber",
+   "baslik": "NASA, Dünya'nın manyetik alanındaki dev ve büyüyen anomaliyi izliyor",
+   "ozet": "NASA, yıllardır Dünya'nın manyetik alanındaki tuhaf bir anomaliyi izliyor. Güney Amerika ile Afrika'nın güneybatısı arasına uzanan bu bölge, gökyüzünde manyetik yoğunluğun daha düşük olduğu dev bir alanı kapsıyor.",
+   "link": "https://www.trthaber.com/haber/dunya/nasa-dunyanin-manyetik-alanindaki-dev-ve-buyuyen-anomaliyi-izliyor-968379.html",
+   "zaman": "2026-12-30T08:15:00+03:00",
+   "kelimeler": [
+    "alani",
+    "anoma",
+    "buyuy",
+    "dev",
+    "dunya",
+    "izliy",
+    "manye",
+    "nasa",
+    "nin"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "8bfed09c9ce2": {
+   "id": "8bfed09c9ce2",
+   "kaynak": "TRT Haber",
+   "baslik": "İran Devrim Muhafızları: Hürmüz Boğazı'nda 2 petrol tankerinde patlama meydana geldi",
+   "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nın doğu ve batısında iki petrol tankerinde meydana gelen patlamanın ardından yangın çıktığını duyurdu.",
+   "link": "https://www.trthaber.com/haber/dunya/iran-devrim-muhafizlari-hurmuz-bogazinda-2-petrol-tankerinde-patlama-meydana-geldi-968380.html",
+   "zaman": "2026-12-30T08:18:00+03:00",
+   "kelimeler": [
+    "bogaz",
+    "devri",
+    "geldi",
+    "hurmu",
+    "iran",
+    "meyda",
+    "muhaf",
+    "nda",
+    "patla",
+    "petro",
+    "tanke"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "0df07fe17895": {
+   "id": "0df07fe17895",
+   "kaynak": "Hürriyet",
+   "baslik": "14 il için alarm verildi: Sağanak, Fırtına ve kar geliyor! Meteoroloji il il uyardı: Yeni yılda hava nasıl olacak?",
+   "ozet": "Meteoroloji Genel Müdürlüğü, yurdun iç ve doğu kesimlerinde etkisini artırması beklenen kuvvetli yağış, yoğun kar ve fırtına nedeniyle 14 il için sarı kodlu uyarı yayımladı.",
+   "link": "https://www.hurriyet.com.tr/gundem/14-il-icin-alarm-verildi-saganak-firtina-ve-kar-geliyor-meteoroloji-il-il-uyardi-yeni-yilda-hava-nasil-olacak-43431335",
+   "zaman": "2026-12-30T08:22:00+03:00",
+   "kelimeler": [
+    "14",
+    "alarm",
+    "firti",
+    "geliy",
+    "hava",
+    "il",
+    "kar",
+    "meteo",
+    "nasil",
+    "olaca",
+    "sagan",
+    "uyard",
+    "veril",
+    "yeni",
+    "yilda"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "9c0a16429182"
+  },
+  "a32e6162bff5": {
+   "id": "a32e6162bff5",
+   "kaynak": "Hürriyet",
+   "baslik": "Adana'da kaçak sigara imalathanesine operasyon: 32 gözaltı",
+   "ozet": "Adana'nın Seyhan ilçesinde depo görünümlü kaçak sigara imalathanesine operasyon düzenlendi. Çok sayıda sigara ve üretim malzemesi ele geçirildi, 32 kişi gözaltına alındı.",
+   "link": "https://www.hurriyet.com.tr/gundem/adanada-kacak-sigara-imalathanesine-operasyon-32-gozalti-43431340",
+   "zaman": "2026-12-30T08:23:40+03:00",
+   "kelimeler": [
+    "32",
+    "adana",
+    "gozal",
+    "imala",
+    "kacak",
+    "opera",
+    "sigar"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "c304377a9eca"
+  },
+  "da48dc67390d": {
+   "id": "da48dc67390d",
+   "kaynak": "NTV",
+   "baslik": "İstanbul'un en kalabalık ilçesine metro geliyor: Tünelde ışık göründü, açılış tarihi belli oldu",
+   "ozet": "Mahmutbey-Bahçeşehir-Esenyurt Metro Hattı'nın birinci etabında tünel kazısı tamamlandı. Esenyurt'a raylı sistemi getirecek projenin ilk etabı için açılış tarihi belli oldu.",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-istanbulun-en-kalabalik-ilcesine-metro-geliyor-tunelde-isik-gorundu-acilis-tarihi-belli-oldu-1757884",
+   "zaman": "2026-12-30T08:29:44+03:00",
+   "kelimeler": [
+    "acili",
+    "belli",
+    "geliy",
+    "gorun",
+    "ilces",
+    "isik",
+    "istan",
+    "kalab",
+    "metro",
+    "tarih",
+    "tunel",
+    "un"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "30.12 08:31:29  5 yeni haber",
   "30.12 08:19:08  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): TRT Haber · Çok sayıda edebiyat ödülü kazanan Avustralyalı yazar, kapsamlı yapay z",
   "30.12 08:16:12  2 yeni haber",
   "30.12 08:01:41  1 yeni haber",
@@ -29534,8 +29714,7 @@
   "28.12 02:01:31  1 yeni haber",
   "28.12 01:47:59  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): AA · Ege Denizi'nde 5 büyüklüğünde deprem",
   "28.12 01:46:04  3 yeni haber",
-  "28.12 01:31:21  1 yeni haber",
-  "28.12 01:04:26  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): AA · Sırbistan'da eski Cumhurbaşkanı Vucic, partisi SNS'nin yakın zamanda g"
+  "28.12 01:31:21  1 yeni haber"
  ],
  "otomatik": false
 }
