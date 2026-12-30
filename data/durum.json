@@ -1,26 +1,5 @@
 {
  "haberler": {
-  "2d9e90bab4e6": {
-   "id": "2d9e90bab4e6",
-   "kaynak": "Hürriyet",
-   "baslik": "Sağanak, kuvvetli rüzgar ve kar geliyor: 5 ile sarı kodlu uyarı",
-   "ozet": "Muğla ve Antalya çevrelerinde yerel kuvvetli yağış, Marmara ile Karadeniz’in bazı kesimlerinde ise saatte 40-60 kilometre hızla esecek rüzgar bekleniyor. İç Anadolu’nun kuzeydoğusundaki yüksek kesimlerde karla karışık yağmur ve kar görülecek.",
-   "link": "https://www.hurriyet.com.tr/gundem/saganak-kuvvetli-ruzgar-ve-kar-geliyor-5-ile-sari-kodlu-uyari-43428371",
-   "zaman": "2026-12-27T08:05:20+03:00",
-   "kelimeler": [
-    "geliy",
-    "kar",
-    "kodlu",
-    "kuvve",
-    "ruzga",
-    "sagan",
-    "sari",
-    "uyari"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": []
-  },
   "7190a01a1145": {
    "id": "7190a01a1145",
    "kaynak": "NTV",
@@ -3917,32 +3896,6 @@
    ],
    "durum": "yeni",
    "oncelikli": false
-  },
-  "732906af8a54": {
-   "id": "732906af8a54",
-   "kaynak": "Hürriyet",
-   "baslik": "Sağanak, kuvvetli rüzgar ve kar geliyor: 5 ile sarı kodlu uyarı | Antalya'da ve Muğla'da sağanak: Arabalar suya gömüldü",
-   "ozet": "Muğla ve Antalya çevrelerinde yerel kuvvetli yağış, Marmara ile Karadeniz’in bazı kesimlerinde ise saatte 40-60 kilometre hızla esecek rüzgar bekleniyor. İç Anadolu’nun kuzeydoğusundaki yüksek kesimlerde karla karışık yağmur ve kar görülecek.",
-   "link": "https://www.hurriyet.com.tr/gundem/live-saganak-kuvvetli-ruzgar-ve-kar-geliyor-5-ile-sari-kodlu-uyari-43428371",
-   "zaman": "2026-12-27T08:05:00+03:00",
-   "kelimeler": [
-    "antal",
-    "araba",
-    "geliy",
-    "gomul",
-    "kar",
-    "kodlu",
-    "kuvve",
-    "mugla",
-    "ruzga",
-    "sagan",
-    "sari",
-    "suya",
-    "uyari"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "2d9e90bab4e6"
   },
   "30b31cc940fa": {
    "id": "30b31cc940fa",
@@ -18904,7 +18857,8 @@
     "ortay"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "c276377ed4bb": {
    "id": "c276377ed4bb",
@@ -28794,7 +28748,8 @@
     "uc"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "9c08bcad510b": {
    "id": "9c08bcad510b",
@@ -28970,8 +28925,17 @@
     "yazar",
     "zeka"
    ],
-   "durum": "yeni",
-   "oncelikli": true
+   "durum": "paylasildi",
+   "oncelikli": true,
+   "paylasildi": "2026-12-30T08:19:08.030405+03:00",
+   "ig_id": "17973453753231968",
+   "reels_id": "18163301683537142",
+   "story_id": null,
+   "yorum_id": null,
+   "fb_id": null,
+   "fb_reels_id": "1554012279903789",
+   "slayt": 6,
+   "kanca": "8 EDEBİYAT ÖDÜLÜ"
   },
   "e1edbf225807": {
    "id": "e1edbf225807",
@@ -29275,9 +29239,105 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "c15e39bd3f22": {
+   "id": "c15e39bd3f22",
+   "kaynak": "TRT Haber",
+   "baslik": "Üç ilde okullara kar molası",
+   "ozet": "Van, Sivas ve Tunceli'nin bazı ilçelerinde olumsuz hava koşulları nedeniyle okullarda eğitime bir gün ara verildi.",
+   "link": "https://www.trthaber.com/haber/turkiye/uc-ilde-okullara-kar-molasi-968360.html",
+   "zaman": "2026-12-30T06:18:00+03:00",
+   "kelimeler": [
+    "ilde",
+    "kar",
+    "molas",
+    "okull",
+    "uc"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "994b18ce11e6"
+  },
+  "9a9f0f66c5b7": {
+   "id": "9a9f0f66c5b7",
+   "kaynak": "TRT Haber",
+   "baslik": "Uçakta elektronik şarj cihazının yaktığı kişi hastaneye kaldırıldı",
+   "ozet": "Salı gecesi Chicago'daki O'Hare Havalimanı'nda Toronto'ya giden bir United Airlines uçağında, elektronik şarj cihazı nedeniyle yanıklar oluşan bir kişi hastaneye kaldırıldı.",
+   "link": "https://www.trthaber.com/haber/dunya/ucakta-elektronik-sarj-cihazinin-yaktigi-kisi-hastaneye-kaldirildi-968375.html",
+   "zaman": "2026-12-30T07:56:00+03:00",
+   "kelimeler": [
+    "cihaz",
+    "elekt",
+    "hasta",
+    "kaldi",
+    "kisi",
+    "sarj",
+    "ucakt",
+    "yakti"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "9d379c0e7354": {
+   "id": "9d379c0e7354",
+   "kaynak": "Hürriyet",
+   "baslik": "Okul müdürü İsmail Bayram'ın ölümünde sır perdesi: İsmail hocanın son anlarına ait görüntüler ortaya çıktı | Yapay zeka iddiasına bilirkişi incelemesi",
+   "ozet": "Yalova’da cansız bedeni bulunan Pendik Anadolu Lisesi Müdürü İsmail Bayram’ın ölümüne ilişkin soruşturmada yeni detaylar gün yüzüne çıktı. Bayram’ın son görüntüsü ortaya çıkarken, yapay zeka iddiasının da bilirkişi tarafından inceleneceği öğrenildi.",
+   "link": "https://www.hurriyet.com.tr/gundem/okul-muduru-ismail-bayramin-olumunde-sir-perdesi-ismail-hocanin-son-anlarina-ait-goruntuler-ortaya-cikti-yapay-zeka-iddiasina-43431327",
+   "zaman": "2026-12-30T08:02:00+03:00",
+   "kelimeler": [
+    "ait",
+    "anlar",
+    "bayra",
+    "bilir",
+    "cikti",
+    "gorun",
+    "hocan",
+    "iddia",
+    "in",
+    "incel",
+    "ismai",
+    "mudur",
+    "okul",
+    "olumu",
+    "ortay",
+    "perde",
+    "sir",
+    "yapay",
+    "zeka"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "6b89e14f1e6d"
+  },
+  "d5226b314b00": {
+   "id": "d5226b314b00",
+   "kaynak": "XHABER",
+   "baslik": "Rapçi Ceza, Gazze için hazırladığı Mahçup adlı şarkısını yayımladı.",
+   "ozet": "",
+   "link": "https://t.me/sahinozkan000/31554",
+   "zaman": "2026-12-30T08:03:06+03:00",
+   "tg_kanal": "sahinozkan000",
+   "tg_metin": "Rapçi Ceza, Gazze için hazırladığı Mahçup adlı şarkısını yayımladı.",
+   "tg_foto_url": "https://cdn4.telesco.pe/file/Imka4XYYstAuW_ZL23Srmv4tPcNV9gg5WGAL6xQe7zfnC-5ho_5xvoOp9eWw5vRPsT7rU-n_zufqHbPrX6xFKoDcfzUNpGGdSODfzMdemgKf6aBdMrkfxPbALDUwFwbtLp_h9-w_y9ETojO9b6MiZ4qX_Ea69DI6OMPPU-8q1xlN-4qg0sQtc1XgdWMGtNp4Lm2xbm2Br4FBilLbJdr4eXX7WnORy1nMupTKCFhIvG4JhF6Y-otY4XtLalFvl6Y886gN6YFFWmdpaiyhg47_44yU4mFGn2VaWfg5FBlF6LMt6rEopi-6jSsou7yfCz2mlGeBwuHYSVjk-E894Ixhmg",
+   "tg_video_url": "",
+   "kelimeler": [
+    "adli",
+    "ceza",
+    "gazze",
+    "hazir",
+    "mahcu",
+    "rapci",
+    "sarki",
+    "yayim"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "30.12 08:19:08  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): TRT Haber · Çok sayıda edebiyat ödülü kazanan Avustralyalı yazar, kapsamlı yapay z",
+  "30.12 08:16:12  2 yeni haber",
   "30.12 08:01:41  1 yeni haber",
   "30.12 07:46:35  2 yeni haber",
   "30.12 07:31:54  1 yeni haber",
@@ -29475,9 +29535,7 @@
   "28.12 01:47:59  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): AA · Ege Denizi'nde 5 büyüklüğünde deprem",
   "28.12 01:46:04  3 yeni haber",
   "28.12 01:31:21  1 yeni haber",
-  "28.12 01:04:26  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): AA · Sırbistan'da eski Cumhurbaşkanı Vucic, partisi SNS'nin yakın zamanda g",
-  "28.12 01:01:54  3 yeni haber",
-  "28.12 00:46:07  2 yeni haber"
+  "28.12 01:04:26  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): AA · Sırbistan'da eski Cumhurbaşkanı Vucic, partisi SNS'nin yakın zamanda g"
  ],
  "otomatik": false
 }
