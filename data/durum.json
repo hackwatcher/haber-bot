@@ -28922,7 +28922,10 @@
     "york"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "4dde9a35a9b6": {
    "id": "4dde9a35a9b6",
@@ -29053,6 +29056,24 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "bdea1e7b4a9e": {
+   "id": "bdea1e7b4a9e",
+   "kaynak": "TRT Haber",
+   "baslik": "ABD'de yolcu uçağında bomba ihbarı",
+   "ozet": "ABD'de Frontier Airlines'a ait yolcu uçağı, bomba ihbarı üzerine New York'taki havalimanına güvenli şekilde iniş yaptı. Güvenlik güçlerinin uçakta yaptığı aramada şüpheli bir bulguya rastlanmadı.",
+   "link": "https://www.trthaber.com/haber/dunya/abdde-yolcu-ucaginda-bomba-ihbari-968353.html",
+   "zaman": "2026-12-30T04:02:00+03:00",
+   "kelimeler": [
+    "abd",
+    "bomba",
+    "ihbar",
+    "ucagi",
+    "yolcu"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "255e9c279007"
   }
  },
  "kayit": [
