@@ -1,24 +1,5 @@
 {
  "haberler": {
-  "50560576bcfc": {
-   "id": "50560576bcfc",
-   "kaynak": "Hürriyet",
-   "baslik": "Nusaybin’de karbonmonoksit gazından zehirlenen 2 kişi hayatını kaybetti",
-   "ozet": "MARDİN’in Nusaybin ilçesinde, dünden bu yana haber alınamayan Kadife Doğan (85) ve akrabası Hasan Doğan (26), evde karbonmonoksit gazından zehirlenmiş halde ölü bulundu.",
-   "link": "https://www.hurriyet.com.tr/gundem/nusaybinde-karbonmonoksit-gazindan-zehirlenen-2-kisi-hayatini-kaybetti-43429012",
-   "zaman": "2026-12-27T21:34:45+03:00",
-   "kelimeler": [
-    "gazin",
-    "hayat",
-    "karbo",
-    "kaybe",
-    "kisi",
-    "nusay",
-    "zehir"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "2e3602b0a902": {
    "id": "2e3602b0a902",
    "kaynak": "AA",
@@ -34974,7 +34955,10 @@
     "yilba"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "d6e57a4e4b7d": {
    "id": "d6e57a4e4b7d",
@@ -35052,9 +35036,48 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "7fe5643e1e06": {
+   "id": "7fe5643e1e06",
+   "kaynak": "TRT Haber",
+   "baslik": "İstanbul'da metro seferlerine yılbaşı düzenlemesi",
+   "ozet": "Metro İstanbul, yılbaşı gecesi 9 metro hattında seferlerin sabaha kadar devam edeceğini, bazı tramvay ve füniküler hatlarında ise sefer düzenlemelerine gidildiğini açıkladı.",
+   "link": "https://www.trthaber.com/haber/turkiye/istanbulda-metro-seferlerine-yilbasi-duzenlemesi-968506.html",
+   "zaman": "2026-12-30T21:31:00+03:00",
+   "kelimeler": [
+    "duzen",
+    "istan",
+    "metro",
+    "sefer",
+    "yilba"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "118b0066f394"
+  },
+  "6eb9be59cc39": {
+   "id": "6eb9be59cc39",
+   "kaynak": "Hürriyet",
+   "baslik": "Ünlü isimlerden 1 Ocak çağrısı: Herkes sussa biz susmayız",
+   "ozet": "Türkiye’nin sanat, televizyon ve spor dünyasından tanınan isimleri, Filistin ve Gazze’de yaşanan insanlık dramına dikkat çekmek için ortak bir çağrı filminde bir araya gelerek 1 Ocak’ta Galata Köprüsü’nde düzenlenecek destek yürüyüşüne katılım çağrısında bulundu.",
+   "link": "https://www.hurriyet.com.tr/gundem/unlu-isimlerden-1-ocak-cagrisi-herkes-sussa-biz-susmayiz-43432481",
+   "zaman": "2026-12-30T21:36:35+03:00",
+   "kelimeler": [
+    "biz",
+    "cagri",
+    "herke",
+    "isiml",
+    "ocak",
+    "susma",
+    "sussa",
+    "unlu"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "30.12 21:46:06  1 yeni haber",
   "30.12 21:31:52  5 yeni haber",
   "30.12 21:16:10  3 yeni haber",
   "30.12 21:00:28  3 yeni haber",
@@ -35253,8 +35276,7 @@
   "28.12 18:01:36  3 yeni haber",
   "28.12 17:46:28  1 yeni haber",
   "28.12 17:38:57  5 yeni haber",
-  "28.12 17:18:06  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): AA · Van'da depremden etkilenen 1625 kişi, otel, yurt ve misafirhanelerde a",
-  "28.12 17:16:08  3 yeni haber"
+  "28.12 17:18:06  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): AA · Van'da depremden etkilenen 1625 kişi, otel, yurt ve misafirhanelerde a"
  ],
  "otomatik": false
 }
