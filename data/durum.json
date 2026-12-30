@@ -1,46 +1,5 @@
 {
  "haberler": {
-  "779fcd737fb7": {
-   "id": "779fcd737fb7",
-   "kaynak": "Hürriyet",
-   "baslik": "Bursa'da sabaha karşı silahlı kavga: Yaralı kendi imkanlarıyla hastaneye gitti",
-   "ozet": "Osmangazi ilçesi Fatih Mahallesi'nde saat 03.00 sıralarında büyüyen tartışma silahlı kavgaya dönüştü. Açılan ateşle yaralanan Mesut Y.'nin sağlık durumunun iyi olduğu öğrenilirken, olaya karışan şüpheliler aranıyor.",
-   "link": "https://www.hurriyet.com.tr/gundem/bursada-sabaha-karsi-silahli-kavga-yarali-kendi-imkanlariyla-hastaneye-gitti-43428358",
-   "zaman": "2026-12-27T06:32:33+03:00",
-   "kelimeler": [
-    "bursa",
-    "gitti",
-    "hasta",
-    "imkan",
-    "karsi",
-    "kavga",
-    "kendi",
-    "sabah",
-    "silah",
-    "yaral"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "21877f9e5dc3": {
-   "id": "21877f9e5dc3",
-   "kaynak": "TRT Haber",
-   "baslik": "Muğla'da kontrolden çıkan otomobil iş yerine daldı",
-   "ozet": "Muğla'nın Bodrum ilçesinde, kontrolden çıkan bir otomobil iki motosiklete çarptıktan sonra iş yerine girdi.",
-   "link": "https://www.trthaber.com/haber/turkiye/muglada-kontrolden-cikan-otomobil-is-yerine-daldi-968008.html",
-   "zaman": "2026-12-27T06:41:00+03:00",
-   "kelimeler": [
-    "cikan",
-    "daldi",
-    "is",
-    "kontr",
-    "mugla",
-    "otomo",
-    "yerin"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "6cbd695f5832": {
    "id": "6cbd695f5832",
    "kaynak": "Hürriyet",
@@ -28675,7 +28634,10 @@
     "saha"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "5ac3fa236931": {
    "id": "5ac3fa236931",
@@ -29095,9 +29057,154 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "037a3e124705"
+  },
+  "994b18ce11e6": {
+   "id": "994b18ce11e6",
+   "kaynak": "TRT Haber",
+   "baslik": "Üç ilçede okullara kar molası",
+   "ozet": "Van'ın Başkale, Hakkari'nin Şemdinli ve Sivas'ın Zara ilçelerinde olumsuz hava koşulları nedeniyle okullarda eğitime bir gün ara verildi.",
+   "link": "https://www.trthaber.com/haber/turkiye/uc-ilcede-okullara-kar-molasi-968360.html",
+   "zaman": "2026-12-30T06:18:00+03:00",
+   "kelimeler": [
+    "ilced",
+    "kar",
+    "molas",
+    "okull",
+    "uc"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "9c08bcad510b": {
+   "id": "9c08bcad510b",
+   "kaynak": "TRT Haber",
+   "baslik": "Google'a siber saldırıda gelişmiş yapay zeka kodları çalındı",
+   "ozet": "Google salı günü yaptığı açıklamada, Noel döneminde yaşanan bir siber güvenlik ihlalinin ardından bilgisayar korsanlarının en gelişmiş iki yapay zeka modelinin kod kopyalarını çaldığını duyurdu.",
+   "link": "https://www.trthaber.com/haber/dunya/googlea-siber-saldirida-gelismis-yapay-zeka-kodlari-calindi-968361.html",
+   "zaman": "2026-12-30T06:25:00+03:00",
+   "kelimeler": [
+    "calin",
+    "gelis",
+    "googl",
+    "kodla",
+    "saldi",
+    "siber",
+    "yapay",
+    "zeka"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "0b26d36e1396": {
+   "id": "0b26d36e1396",
+   "kaynak": "TRT Haber",
+   "baslik": "Harry Potter dizisi dünya genelinde 46,8 milyon izleyiciye ulaştı",
+   "ozet": "HBO'nun sahibi Skydance, Harry Potter televizyon dizisinin Noel günü yayımlanmasından bu yana 46,8 milyondan fazla izleyiciye ulaştığını açıkladı.",
+   "link": "https://www.trthaber.com/haber/dunya/harry-potter-dizisi-dunya-genelinde-468-milyon-izleyiciye-ulasti-968362.html",
+   "zaman": "2026-12-30T06:28:00+03:00",
+   "kelimeler": [
+    "46",
+    "dizis",
+    "dunya",
+    "genel",
+    "harry",
+    "izley",
+    "milyo",
+    "potte",
+    "ulast"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "f430d8dff571": {
+   "id": "f430d8dff571",
+   "kaynak": "TRT Haber",
+   "baslik": "Fransa, göçmen botlarını durdurmak için yeni polis birimi kuruyor",
+   "ozet": "Kaçakçılık çetelerinin faaliyetlerini Fransa kıyıları boyunca batıya kaydırabileceği yönündeki uyarıların ardından, ıssız kıyı şeritlerinden hareket eden küçük botları durdurmak amacıyla özel bir Fransız polis birimi kuruluyor.",
+   "link": "https://www.trthaber.com/haber/dunya/fransa-gocmen-botlarini-durdurmak-icin-yeni-polis-birimi-kuruyor-968364.html",
+   "zaman": "2026-12-30T06:34:00+03:00",
+   "kelimeler": [
+    "birim",
+    "botla",
+    "durdu",
+    "frans",
+    "gocme",
+    "kuruy",
+    "polis",
+    "yeni"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "2a6fc0b94bc5": {
+   "id": "2a6fc0b94bc5",
+   "kaynak": "TRT Haber",
+   "baslik": "Halı saha maçında kalp krizi geçiren kişi kurtarılamadı: O anlar kamerada",
+   "ozet": "Antalyanın Serik ilçesinde halı saha maçında kalp krizi geçiren, evli ve 4 çocuk babası Ali Ünal hastanede hayatını kaybetti. O anlar güvenlik kamerası tarafından da kaydedildi.",
+   "link": "https://www.trthaber.com/haber/turkiye/hali-saha-macinda-kalp-krizi-geciren-kisi-kurtarilamadi-o-anlar-kamerada-968363.html",
+   "zaman": "2026-12-30T06:35:00+03:00",
+   "kelimeler": [
+    "anlar",
+    "gecir",
+    "hali",
+    "kalp",
+    "kamer",
+    "kisi",
+    "krizi",
+    "kurta",
+    "macin",
+    "saha"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "3512afcddac1"
+  },
+  "f24bc8eb89f1": {
+   "id": "f24bc8eb89f1",
+   "kaynak": "TRT Haber",
+   "baslik": "OpenAI kurucusu Sam Altman, kıyamete hazırlanmak için milyonlarca dolar harcıyor",
+   "ozet": "OpenAI Üst Yöneticisi CEO Sam Altman'ın, California'daki çiftliğinde bir kıyamet senaryosuna hazırlanmak için milyonlarca dolar harcadığı bildirildi.",
+   "link": "https://www.trthaber.com/haber/dunya/openai-kurucusu-sam-altman-kiyamete-hazirlanmak-icin-milyonlarca-dolar-harciyor-968365.html",
+   "zaman": "2026-12-30T06:37:00+03:00",
+   "kelimeler": [
+    "altma",
+    "dolar",
+    "harci",
+    "hazir",
+    "kiyam",
+    "kuruc",
+    "milyo",
+    "opena",
+    "sam"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "817a4389b12f": {
+   "id": "817a4389b12f",
+   "kaynak": "TRT Haber",
+   "baslik": "Anthropic, Claude güncellemesinin bilgisayarlara dair bilgi toplamasına izin verdiğini kabul etti",
+   "ozet": "Anthropic, değişikliğin dolandırıcılığa karşı koruma amaçlı olduğunu ancak düzgün yapılandırılmadığını açıkladı.",
+   "link": "https://www.trthaber.com/haber/dunya/anthropic-claude-guncellemesinin-bilgisayarlara-dair-bilgi-toplamasina-izin-verdigini-kabul-etti-968366.html",
+   "zaman": "2026-12-30T06:38:00+03:00",
+   "kelimeler": [
+    "anthr",
+    "bilgi",
+    "claud",
+    "dair",
+    "etti",
+    "gunce",
+    "izin",
+    "kabul",
+    "topla",
+    "verdi"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "30.12 06:46:06  6 yeni haber",
   "30.12 06:31:37  3 yeni haber",
   "30.12 03:46:03  1 yeni haber",
   "30.12 03:01:37  1 yeni haber",
@@ -29296,8 +29403,7 @@
   "28.12 00:03:36  Paylaşıldı (otomatik, 4 slaytlık karusel + Story + Facebook): XHABER · Fenerbahçe, Mert Hakan Yandaş'ın sözleşmesinin karşılıklı anlaşılarak ",
   "28.12 00:01:32  3 yeni haber",
   "27.12 23:46:05  2 yeni haber",
-  "27.12 23:31:29  4 yeni haber",
-  "27.12 23:16:14  1 yeni haber"
+  "27.12 23:31:29  4 yeni haber"
  ],
  "otomatik": false
 }
