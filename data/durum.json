@@ -1,53 +1,5 @@
 {
  "haberler": {
-  "95c79d9c89b8": {
-   "id": "95c79d9c89b8",
-   "kaynak": "Hürriyet",
-   "baslik": "Hastanede doktora büyük şok! Soyunma odasındaki kameralar gerçeği ortaya çıkardı: Personel gözaltına alındı",
-   "ozet": "Hatay'da üniversite hastanesinde görevli bir doktor, yaşadığı hırsızlık olayı karşısında şok oldu. Ameliyathanenin soyunma odasında 100 bin lira değerindeki bilekliğinin ve 3 gram altınının çalındığını fark eden doktor, polise şikayette bulundu.",
-   "link": "https://www.hurriyet.com.tr/gundem/ameliyathanenin-soyunma-odasindaki-kameralar-gercegi-ortaya-cikardi-43428390",
-   "zaman": "2026-12-27T09:21:00+03:00",
-   "kelimeler": [
-    "alind",
-    "buyuk",
-    "cikar",
-    "dokto",
-    "gerce",
-    "gozal",
-    "hasta",
-    "kamer",
-    "odasi",
-    "ortay",
-    "perso",
-    "sok",
-    "soyun"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "08f8418080ea": {
-   "id": "08f8418080ea",
-   "kaynak": "Hürriyet",
-   "baslik": "Hatay'da çalıştığı iş yerinden 600 bin liralık malzeme çalan şüpheli yakalandı",
-   "ozet": "Hatay'ın Antakya ilçesinde bir yedek parça dükkanında yaklaşık 3 yıldır çalışan O.A., iş yerinden otomobil farları ve çeşitli malzemeleri çaldığı iddiasıyla gözaltına alındı.",
-   "link": "https://www.hurriyet.com.tr/gundem/hatayda-calistigi-is-yerinden-600-bin-liralik-malzeme-calan-supheli-yakalandi-43428392",
-   "zaman": "2026-12-27T09:26:00+03:00",
-   "kelimeler": [
-    "600",
-    "bin",
-    "calan",
-    "calis",
-    "hatay",
-    "is",
-    "liral",
-    "malze",
-    "suphe",
-    "yakal",
-    "yerin"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "db35cd3e4c0f": {
    "id": "db35cd3e4c0f",
    "kaynak": "TRT Haber",
@@ -27500,7 +27452,10 @@
     "ucret"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "AA"
+   ]
   },
   "89e8b64dbbc2": {
    "id": "89e8b64dbbc2",
@@ -29601,8 +29556,17 @@
     "sario",
     "vefat"
    ],
-   "durum": "yeni",
-   "oncelikli": true
+   "durum": "paylasildi",
+   "oncelikli": true,
+   "paylasildi": "2026-12-30T09:33:26.330822+03:00",
+   "ig_id": "18141452498505350",
+   "reels_id": "18345228655275976",
+   "story_id": "18114025433566554",
+   "yorum_id": null,
+   "fb_id": null,
+   "fb_reels_id": "2454290058665998",
+   "slayt": 1,
+   "kanca": "CEMİL SARIOĞLU VEFAT ETTİ"
   },
   "4f00a14585e9": {
    "id": "4f00a14585e9",
@@ -29645,9 +29609,290 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "821b78bd64ae"
+  },
+  "ad3c85613952": {
+   "id": "ad3c85613952",
+   "kaynak": "AA",
+   "baslik": "Sivil havacılıkta 2027'de uygulanacak idari para cezaları belli oldu",
+   "ozet": "Türk Sivil Havacılık Kanunu'nun ilgili maddelerine aykırı davrananlara 2027 yılında uygulanacak idari para cezaları yeniden değerleme oranında (yüzde 27,83) artırıldı.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/sivil-havacilikta-2027de-uygulanacak-idari-para-cezalari-belli-oldu/4175219",
+   "zaman": "2026-12-30T08:45:14+03:00",
+   "kelimeler": [
+    "2027",
+    "belli",
+    "cezal",
+    "havac",
+    "idari",
+    "para",
+    "sivil",
+    "uygul"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "bed58337661a": {
+   "id": "bed58337661a",
+   "kaynak": "AA",
+   "baslik": "Tunceli ve Van'da kar yağışı nedeniyle bazı ilçelerde eğitime ara verildi",
+   "ozet": "Tunceli ve Van'da kar yağışı nedeniyle bazı ilçelerde bugün eğitime ara verildi.",
+   "link": "https://www.aa.com.tr/tr/gundem/tunceli-ve-vanda-kar-yagisi-nedeniyle-bazi-ilcelerde-egitime-ara-verildi/4175225",
+   "zaman": "2026-12-30T08:53:05+03:00",
+   "kelimeler": [
+    "ara",
+    "bazi",
+    "egiti",
+    "ilcel",
+    "kar",
+    "neden",
+    "tunce",
+    "van",
+    "veril",
+    "yagis"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "81776a363acc"
+  },
+  "8c9d42acb1ec": {
+   "id": "8c9d42acb1ec",
+   "kaynak": "AA",
+   "baslik": "Bazı raylı sistemlerle ulaşım yeni yılın ilk günü ücretsiz olacak",
+   "ozet": "Başkentray, Marmaray, İZBAN, Sirkeci-Kazlıçeşme Raylı Sistem Hattı ve Gayrettepe-İstanbul Havalimanı-Halkalı Metro Hattı yeni yılın ilk günü ücretsiz hizmet verecek.",
+   "link": "https://www.aa.com.tr/tr/gundem/bazi-rayli-sistemlerle-ulasim-yeni-yilin-ilk-gunu-ucretsiz-olacak/4175226",
+   "zaman": "2026-12-30T08:56:56+03:00",
+   "kelimeler": [
+    "bazi",
+    "gunu",
+    "ilk",
+    "olaca",
+    "rayli",
+    "siste",
+    "ucret",
+    "ulasi",
+    "yeni",
+    "yilin"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "a94315a3c61d"
+  },
+  "4880019898ba": {
+   "id": "4880019898ba",
+   "kaynak": "AA",
+   "baslik": "Ticaret Bakanlığı 245 personel alacak",
+   "ozet": "Ticaret Bakanlığı merkez ve taşra teşkilatlarında istihdam edilmek üzere 225 sözleşmeli ve 20 kadrolu personel alımı yapacak.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/ticaret-bakanligi-245-personel-alacak/4175236",
+   "zaman": "2026-12-30T09:05:10+03:00",
+   "kelimeler": [
+    "245",
+    "alaca",
+    "bakan",
+    "perso",
+    "ticar"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "4ebc4c0364ad": {
+   "id": "4ebc4c0364ad",
+   "kaynak": "TRT Haber",
+   "baslik": "ASELSAN ile Savunma Sanayii Başkanlığı arasında 274,3 milyon dolarlık sözleşme",
+   "ozet": "ASELSAN ile Savunma Sanayii Başkanlığı arasında farklı tiplerde güdümlü mühimmatların tedarikine yönelik 274 milyon 390 bin dolarlık sözleşme imzalandı.",
+   "link": "https://www.trthaber.com/haber/savunma/aselsan-ile-savunma-sanayii-baskanligi-arasinda-2743-milyon-dolarlik-sozlesme-968386.html",
+   "zaman": "2026-12-30T09:14:00+03:00",
+   "kelimeler": [
+    "274",
+    "arasi",
+    "asels",
+    "baska",
+    "dolar",
+    "milyo",
+    "sanay",
+    "savun",
+    "sozle"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "163e72dd56a8": {
+   "id": "163e72dd56a8",
+   "kaynak": "TRT Haber",
+   "baslik": "Brent petrolün varili 88,50 dolardan işlem görüyor",
+   "ozet": "Brent petrolün şubat vadeli varil fiyatı, uluslararası piyasalarda 88,50 dolar seviyesinde bulunuyor.",
+   "link": "https://www.trthaber.com/haber/dunya/brent-petrolun-varili-8850-dolardan-islem-goruyor-968387.html",
+   "zaman": "2026-12-30T09:17:00+03:00",
+   "kelimeler": [
+    "50",
+    "88",
+    "brent",
+    "dolar",
+    "goruy",
+    "islem",
+    "petro",
+    "varil"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "2cfee1483d67": {
+   "id": "2cfee1483d67",
+   "kaynak": "AA",
+   "baslik": "Küresel piyasalarda gözler Fed'in toplantı tutanaklarına çevrildi",
+   "ozet": "Küresel piyasalarda, artan jeopolitik ve ticari gerilimler, siber saldırı girişimlerinin yapay zeka sektörüne etkilerine dair endişe ve tahvil piyasalarında satış baskısının artmasıyla dalgalı bir seyir öne çıkarken gözler FOMC toplantısına çevrildi.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/kuresel-piyasalarda-gozler-fedin-toplanti-tutanaklarina-cevrildi/4175270",
+   "zaman": "2026-12-30T09:19:28+03:00",
+   "kelimeler": [
+    "cevri",
+    "fed",
+    "gozle",
+    "in",
+    "kures",
+    "piyas",
+    "topla",
+    "tutan"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "a2389c2f0c45": {
+   "id": "a2389c2f0c45",
+   "kaynak": "AA",
+   "baslik": "Ankara Valiliği: Yılbaşı tedbirleri kapsamında 32 bin 361 personel görev yapacak",
+   "ozet": "Ankara Valiliği, yılbaşı tedbirleri kapsamında kent genelinde 32 bin 361 personelin görev yapacağını bildirdi.",
+   "link": "https://www.aa.com.tr/tr/gundem/ankara-valiligi-yilbasi-tedbirleri-kapsaminda-32-bin-361-personel-gorev-yapacak/4175272",
+   "zaman": "2026-12-30T09:19:54+03:00",
+   "kelimeler": [
+    "32",
+    "361",
+    "ankar",
+    "bin",
+    "gorev",
+    "kapsa",
+    "perso",
+    "tedbi",
+    "valil",
+    "yapac",
+    "yilba"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "9856ec9222da"
+  },
+  "81c772c00d0d": {
+   "id": "81c772c00d0d",
+   "kaynak": "TRT Haber",
+   "baslik": "Başkentte yılbaşı gecesi 32 bin 361 personel görev yapacak",
+   "ozet": "Başkentte vatandaşların yeni yıla huzur ve güven içerisinde girmesi amacıyla 19 bin 363 emniyet, 3 bin 15 jandarma ve 9 bin 463 sağlık personeli başta olmak üzere kent genelinde 32 bin 361 personel görev yapacak.",
+   "link": "https://www.trthaber.com/haber/turkiye/baskentte-yilbasi-gecesi-32-bin-361-personel-gorev-yapacak-968388.html",
+   "zaman": "2026-12-30T09:21:00+03:00",
+   "kelimeler": [
+    "32",
+    "361",
+    "baske",
+    "bin",
+    "geces",
+    "gorev",
+    "perso",
+    "yapac",
+    "yilba"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "9856ec9222da"
+  },
+  "3e9284a0d7f3": {
+   "id": "3e9284a0d7f3",
+   "kaynak": "AA",
+   "baslik": "TÜRKPATENT 18 sınai mülkiyet uzman yardımcısı alacak",
+   "ozet": "Türk Patent ve Marka Kurumu (TÜRKPATENT), 18 sınai mülkiyet uzman yardımcısı istihdam edecek.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/turkpatent-18-sinai-mulkiyet-uzman-yardimcisi-alacak/4175276",
+   "zaman": "2026-12-30T09:21:44+03:00",
+   "kelimeler": [
+    "18",
+    "alaca",
+    "mulki",
+    "sinai",
+    "turkp",
+    "uzman",
+    "yardi"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "bc1782e6d45d": {
+   "id": "bc1782e6d45d",
+   "kaynak": "AA",
+   "baslik": "Kuzey Kore lideri Kim, Trump'a \"iyi hisler beslediğini\" belirtirken, Küba saldırısını kınadı",
+   "ozet": "Kuzey Kore lideri Kim Jong-un, ABD Başkanı Donald Trump'a karşı halen \"iyi hisler\" beslediğini ancak ABD'nin Küba'ya saldırılarını kınadığını belirtti.",
+   "link": "https://www.aa.com.tr/tr/dunya/kuzey-kore-lideri-kim-trumpa-iyi-hisler-besledigini-belirtirken-kuba-saldirisini-kinadi/4175279",
+   "zaman": "2026-12-30T09:24:49+03:00",
+   "kelimeler": [
+    "belir",
+    "besle",
+    "hisle",
+    "iyi",
+    "kim",
+    "kinad",
+    "kore",
+    "kuba",
+    "kuzey",
+    "lider",
+    "saldi",
+    "trump"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "3dffdcc0a825": {
+   "id": "3dffdcc0a825",
+   "kaynak": "AA",
+   "baslik": "Akredite olmadan \"helal uygunluk\" hizmeti veren kuruluşlara uygulanacak cezalar artırıldı",
+   "ozet": "Akredite olmaksızın helal uygunluk değerlendirme hizmeti verdikleri belirlenen kuruluşlara 365 bin 858,3 liradan 3 milyon 658 bin 583 liraya kadar idari para cezası uygulanabilecek.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/akredite-olmadan-helal-uygunluk-hizmeti-veren-kuruluslara-uygulanacak-cezalar-artirildi/4175281",
+   "zaman": "2026-12-30T09:26:22+03:00",
+   "kelimeler": [
+    "akred",
+    "artir",
+    "cezal",
+    "helal",
+    "hizme",
+    "kurul",
+    "olmad",
+    "uygul",
+    "uygun",
+    "veren"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "e92c7181a191": {
+   "id": "e92c7181a191",
+   "kaynak": "Sözcü",
+   "baslik": "İstanbul'da iki gün boyunca trafik değişiyor: 31 Aralık ve 1 Ocak'ta bu yollar kapanacak",
+   "ozet": "",
+   "link": "https://www.sozcu.com.tr/istanbul-da-iki-gun-boyunca-trafik-degisiyor-31-aralik-ve-1-ocak-ta-bu-yollar-kapanacak-p394816",
+   "zaman": "2026-12-30T09:30:41+03:00",
+   "kelimeler": [
+    "31",
+    "arali",
+    "boyun",
+    "degis",
+    "gun",
+    "iki",
+    "istan",
+    "kapan",
+    "ocak",
+    "ta",
+    "trafi",
+    "yolla"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "30.12 09:33:26  Paylaşıldı (otomatik, tek kart + Reels + Story + Facebook_reels): XHABER · Sabri Sarıoğlu'nun babası Cemil Sarıoğlu vefat etti.",
+  "30.12 09:31:54  9 yeni haber",
   "30.12 09:16:01  1 yeni haber",
   "30.12 09:01:55  5 yeni haber",
   "30.12 08:46:15  3 yeni haber",
@@ -29845,9 +30090,7 @@
   "28.12 04:16:09  1 yeni haber",
   "28.12 03:02:18  1 yeni haber",
   "28.12 02:46:12  4 yeni haber",
-  "28.12 02:31:19  1 yeni haber",
-  "28.12 02:16:08  2 yeni haber",
-  "28.12 02:01:31  1 yeni haber"
+  "28.12 02:31:19  1 yeni haber"
  ],
  "otomatik": false
 }
