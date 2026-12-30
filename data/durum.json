@@ -1,78 +1,5 @@
 {
  "haberler": {
-  "5f10e4a81bd2": {
-   "id": "5f10e4a81bd2",
-   "kaynak": "Hürriyet",
-   "baslik": "Van'da afetten etkilenen mahallelere \"Afet Bölgesi\" kararı: Bölgeye 1000 yaşam konteyneri sevk edildi",
-   "ozet": "İçişleri Bakanı Mustafa Çiftçi, depremler sonrası Muradiye, Çaldıran, Erciş ve Tuşba'daki güncel verileri paylaştı. Hasar tespitinde 669 konut ve 667 ahırın orta hasar ve üstü olduğu belirlenirken, 318 konteynerin kurulumu tamamlandı.",
-   "link": "https://www.hurriyet.com.tr/gundem/vanda-afetten-etkilenen-mahallelere-afet-bolgesi-karari-bolgeye-1000-yasam-konteyneri-sevk-edildi-43428781",
-   "zaman": "2026-12-27T15:17:40+03:00",
-   "kelimeler": [
-    "1000",
-    "afet",
-    "afett",
-    "bolge",
-    "edild",
-    "etkil",
-    "karar",
-    "konte",
-    "mahal",
-    "sevk",
-    "van",
-    "yasam"
-   ],
-   "durum": "yeni",
-   "oncelikli": true
-  },
-  "a2d151d58be6": {
-   "id": "a2d151d58be6",
-   "kaynak": "AA",
-   "baslik": "2026 Dünya Hızlı ve Yıldırım Satranç Şampiyonası'nda ikinci gün başladı",
-   "ozet": "Türkiye'nin ilk kez ev sahipliğini yaptığı 2026 Dünya Hızlı ve Yıldırım Satranç Şampiyonası'nın ikinci günü başladı.",
-   "link": "https://www.aa.com.tr/tr/spor/2026-dunya-hizli-ve-yildirim-satranc-sampiyonasinda-ikinci-gun-basladi/4172454",
-   "zaman": "2026-12-27T15:18:44+03:00",
-   "kelimeler": [
-    "2026",
-    "basla",
-    "dunya",
-    "gun",
-    "hizli",
-    "ikinc",
-    "nda",
-    "sampi",
-    "satra",
-    "yildi"
-   ],
-   "durum": "paylasildi",
-   "oncelikli": true,
-   "diger_kaynaklar": [],
-   "paylasildi": "2026-12-27T17:18:24.076114+03:00",
-   "ig_id": "18040907507909171",
-   "reels_id": "18024114956781640",
-   "story_id": null,
-   "yorum_id": null,
-   "fb_id": null,
-   "fb_reels_id": "1144301641760188",
-   "slayt": 4,
-   "kanca": "TÜRKİYE EV SAHİBİ"
-  },
-  "8249d4ce632f": {
-   "id": "8249d4ce632f",
-   "kaynak": "Hürriyet",
-   "baslik": "İzmir'de trafik tartışması pahalıya patladı",
-   "ozet": "İzmir'in Gaziemir ilçesinde trafikte araçtan inerek başka bir sürücüyle tartışan iki kişiye 360 bin lira idari para cezası uygulandı.",
-   "link": "https://www.hurriyet.com.tr/gundem/izmirde-trafik-tartismasi-pahaliya-patladi-43428783",
-   "zaman": "2026-12-27T15:19:38+03:00",
-   "kelimeler": [
-    "izmir",
-    "pahal",
-    "patla",
-    "tarti",
-    "trafi"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "68f54f13882e": {
    "id": "68f54f13882e",
    "kaynak": "TRT Haber",
@@ -152,28 +79,6 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "a2fe8ed22887"
-  },
-  "9668997b0067": {
-   "id": "9668997b0067",
-   "kaynak": "AA",
-   "baslik": "2026 Dünya Hızlı ve Yıldırım Satranç Şampiyonası'nda ikinci gün",
-   "ozet": "Türkiye'nin ilk kez ev sahipliğini yaptığı 2026 Dünya Hızlı ve Yıldırım Satranç Şampiyonası'nın ikinci günü başladı.",
-   "link": "https://www.aa.com.tr/tr/spor/2026-dunya-hizli-ve-yildirim-satranc-sampiyonasinda-ikinci-gun-/4172454",
-   "zaman": "2026-12-27T15:18:44+03:00",
-   "kelimeler": [
-    "2026",
-    "dunya",
-    "gun",
-    "hizli",
-    "ikinc",
-    "nda",
-    "sampi",
-    "satra",
-    "yildi"
-   ],
-   "durum": "tekrar",
-   "oncelikli": true,
-   "tekrar_of": "a2d151d58be6"
   },
   "c072a3bc41a4": {
    "id": "c072a3bc41a4",
@@ -31678,7 +31583,8 @@
     "tehdi"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "ba02435dcb90": {
    "id": "ba02435dcb90",
@@ -33401,7 +33307,10 @@
     "yazis"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "AA"
+   ]
   },
   "e9f3c8fa795d": {
    "id": "e9f3c8fa795d",
@@ -33490,10 +33399,231 @@
     "yalan"
    ],
    "durum": "yeni",
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
+  },
+  "b9ce77f6b748": {
+   "id": "b9ce77f6b748",
+   "kaynak": "TRT Haber",
+   "baslik": "Avrupa'da hastanelerde maske alarmı",
+   "ozet": "Yunanistan'da grip ve Covid19 vakalarındaki artış nedeniyle hastaneler maske zorunluluğu getirirken bazı hastaneler hasta ziyaretlerini yasakladı, refakatçilere yönelik kısıtlamalar uygulamaya konuldu.",
+   "link": "https://www.trthaber.com/haber/dunya/avrupada-hastanelerde-maske-alarmi-968466.html",
+   "zaman": "2026-12-30T14:47:00+03:00",
+   "kelimeler": [
+    "alarm",
+    "avrup",
+    "hasta",
+    "maske"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "012c4eb0d1b7": {
+   "id": "012c4eb0d1b7",
+   "kaynak": "TRT Haber",
+   "baslik": "Gelir ve kurum geçici vergisinde eBeyan dönemi başlıyor",
+   "ozet": "Gelir İdaresi Başkanlığı GİB, gelir ve kurum geçici vergi beyannamelerinin EkimAralık 2026 vergilendirme döneminden başlamak üzere 1 Ocak'tan itibaren eBeyan uygulaması üzerinden alınacağını bildirdi.",
+   "link": "https://www.trthaber.com/haber/ekonomi/gelir-ve-kurum-gecici-vergisinde-e-beyan-donemi-basliyor-968469.html",
+   "zaman": "2026-12-30T15:08:00+03:00",
+   "kelimeler": [
+    "basli",
+    "donem",
+    "ebeya",
+    "gecic",
+    "gelir",
+    "kurum",
+    "vergi"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "1c4273bf2144": {
+   "id": "1c4273bf2144",
+   "kaynak": "TRT Haber",
+   "baslik": "7 ilde organize suçlarla mücadele operasyonu: 81 tutuklama",
+   "ozet": "İçişleri Bakanlığı, 7 ilde \"Organize Suçlarla Mücadele\" kapsamında düzenlenen operasyonlarda hakkında adli işlem yapılan 153 şüpheliden 81'inin tutuklandığını bildirdi.",
+   "link": "https://www.trthaber.com/haber/gundem/7-ilde-organize-suclarla-mucadele-operasyonu-81-tutuklama-968471.html",
+   "zaman": "2026-12-30T15:12:00+03:00",
+   "kelimeler": [
+    "81",
+    "ilde",
+    "mucad",
+    "opera",
+    "organ",
+    "sucla",
+    "tutuk"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
+  },
+  "a8e22053e5a9": {
+   "id": "a8e22053e5a9",
+   "kaynak": "TRT Haber",
+   "baslik": "İsrail Başbakanı Eisenkot, Suriye'den kısmi çekilme iddiasını yalanladı",
+   "ozet": "İsrail Başbakanı Gadi Eisenkot, Beşşar Esed rejiminin devrilmesinin ardından Suriye topraklarında işgal ettiği bölgelerden İsrail askerlerinin çekilmesini kabul ettiği yönündeki iddiaları yalanlayarak, Şam yönetimiyle ön diyalog yürütmeye hazır olduğunu bildirdi.",
+   "link": "https://www.trthaber.com/haber/dunya/israil-basbakani-eisenkot-suriyeden-kismi-cekilme-iddiasini-yalanladi-968470.html",
+   "zaman": "2026-12-30T15:12:00+03:00",
+   "kelimeler": [
+    "basba",
+    "cekil",
+    "den",
+    "eisen",
+    "iddia",
+    "israi",
+    "kismi",
+    "suriy",
+    "yalan"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "f34af7c535ce"
+  },
+  "ce56194e9e4b": {
+   "id": "ce56194e9e4b",
+   "kaynak": "AA",
+   "baslik": "Taşınmaz değerleme raporu verilerinin tapuya aktarılmasına ilişkin yönetmelik Resmi Gazete'de",
+   "ozet": "\"Taşınmaz Değerleme Raporu Verilerinin Tapu ve Kadastro Genel Müdürlüğüne Elektronik Ortamda Gönderilmesine İlişkin Yönetmelik\", Resmi Gazete'de yayımlandı.",
+   "link": "https://www.aa.com.tr/tr/gundem/tasinmaz-degerleme-raporu-verilerinin-tapuya-aktarilmasina-iliskin-yonetmelik-resmi-gazetede/4175801",
+   "zaman": "2026-12-30T15:14:46+03:00",
+   "kelimeler": [
+    "aktar",
+    "deger",
+    "gazet",
+    "ilisk",
+    "rapor",
+    "resmi",
+    "tapuy",
+    "tasin",
+    "veril",
+    "yonet"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
+  },
+  "b3d243a4826a": {
+   "id": "b3d243a4826a",
+   "kaynak": "XHABER",
+   "baslik": "Tutuklu Çankaya Belediye Başkanı Güner'den mesaj:",
+   "ozet": "\"Bu karanlık günler sona erecek!\"",
+   "link": "https://t.me/sahinozkan000/31579",
+   "zaman": "2026-12-30T15:20:20+03:00",
+   "tg_kanal": "sahinozkan000",
+   "tg_metin": "Tutuklu Çankaya Belediye Başkanı Güner'den mesaj:\n\"Bu karanlık günler sona erecek!\"",
+   "tg_foto_url": "https://cdn4.telesco.pe/file/F4LgNYNTr9_traatRO0uzBAHBB4xh2rHSTrt3lJR7Gdy4VwdTDHXW8tvEahm3Bxq29oEtfXGh7KmrDwY82uJV8C2qZJPrYZDfKa1Lu8S3sbmpwpxITYjMbIVu0Domn4FLBTlhlsD7DHqQJYgw4uoL5BA0hDkWN1ZdyFjc1ApAHXwG9L9gmZG5ZLOo6jcvi-H49a6NdLQD1qr4rwZAA0BbXezih7jIzenMGgRjDveSIBRqcgl16oEligjlfIIflUYgRQqDY_avDmdspIJVdvmFU6NSLscBG-MDqc032ZtS2zNe1v2J749RW51MZ6S7_ZmRyp7yA1DmJj8_MYtKLdckw.jpg",
+   "tg_video_url": "",
+   "kelimeler": [
+    "baska",
+    "beled",
+    "canka",
+    "den",
+    "guner",
+    "mesaj",
+    "tutuk"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "05414678bb3e": {
+   "id": "05414678bb3e",
+   "kaynak": "AA",
+   "baslik": "İçişleri Bakanlığından 81 il valiliğine üç aylar ve ramazana ilişkin yazı gönderildi",
+   "ozet": "İçişleri Bakanlığı, üç aylar ve ramazanda yürütülecek faaliyetlerle alınacak tedbirlere ilişkin 81 il valiliğine yazı gönderdi.",
+   "link": "https://www.aa.com.tr/tr/gundem/icisleri-bakanligindan-81-il-valiligine-uc-aylar-ve-ramazana-iliskin-yazi-gonderildi/4175807",
+   "zaman": "2026-12-30T15:22:21+03:00",
+   "kelimeler": [
+    "81",
+    "aylar",
+    "bakan",
+    "gonde",
+    "icisl",
+    "il",
+    "ilisk",
+    "ramaz",
+    "uc",
+    "valil",
+    "yazi"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "ff29db02fcf3"
+  },
+  "0abc80c5ae71": {
+   "id": "0abc80c5ae71",
+   "kaynak": "AA",
+   "baslik": "Belçika ve Hollanda'daki bankalardan çevrim içi hizmetlerde kısıtlama",
+   "ozet": "Belçika ve Hollanda'daki bankalar, yapay zeka destekli siber saldırılara karşı önlem amacıyla çevrim içi erişim kısıtlamalarını sürdürüyor.",
+   "link": "https://www.aa.com.tr/tr/dunya/belcika-ve-hollandadaki-bankalardan-cevrim-ici-hizmetlerde-kisitlama/4175812",
+   "zaman": "2026-12-30T15:24:59+03:00",
+   "kelimeler": [
+    "banka",
+    "belci",
+    "cevri",
+    "daki",
+    "hizme",
+    "holla",
+    "ici",
+    "kisit"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "41bbf5d350c4"
+  },
+  "cb7065e5926d": {
+   "id": "cb7065e5926d",
+   "kaynak": "AA",
+   "baslik": "Irak'ta tüm sınır kapılarının merkezi hükümet tarafından yönetileceği açıklandı",
+   "ozet": "Irak'ta Başbakan Ali ez-Zeydi'nin yolsuzlukla mücadele, petrol kaçakçılığını önleme ve silahları devlet kontrolüne alma politikaları kapsamında tüm sınır kapılarını merkezi hükümete bağlı Sınır Kapıları Kurumunun yöneteceği bildirildi.",
+   "link": "https://www.aa.com.tr/tr/dunya/irakta-tum-sinir-kapilarinin-merkezi-hukumet-tarafindan-yonetilecegi-aciklandi/4175813",
+   "zaman": "2026-12-30T15:25:22+03:00",
+   "kelimeler": [
+    "acikl",
+    "hukum",
+    "irak",
+    "kapil",
+    "merke",
+    "sinir",
+    "ta",
+    "taraf",
+    "tum",
+    "yonet"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "079c8e3dfa7c": {
+   "id": "079c8e3dfa7c",
+   "kaynak": "XHABER",
+   "baslik": "Google'ın internet yokken çıkan dinozor oyunu, Claude ile 11 saatte 3 boyutlu hale getirildi.",
+   "ozet": "",
+   "link": "https://t.me/sahinozkan000/31580",
+   "zaman": "2026-12-30T15:29:04+03:00",
+   "tg_kanal": "sahinozkan000",
+   "tg_metin": "Google'ın internet yokken çıkan dinozor oyunu, Claude ile 11 saatte 3 boyutlu hale getirildi.",
+   "tg_foto_url": "https://cdn4.telesco.pe/file/YthQDu_xfA88D1X9uSfd90WwQAo3yoNzAYouLE_wcDaviRzITwgScdAO3Il73wS8i4jCpW21QeUb68MsYvHd1J0C46i-VGYKeBdB75HtK3qrzTwZ3f2iLDKG1J_HR37J8u2ofEMxxxixEDLxpKd-0lKhtC6lD7H-fNwaYGFomqfs1T_3D8JowGSnxMuvKG2_Wfja_LXjUDgroeHL_6G7lrGmB1CZ4BlpVwKpSDxKv4UgjpUaq8OoQKHV3aqnL2FNjSrpkdZJ10KPZYl3rqsd3zkSYHtccwEN96_DoXGc_zQYKX5EDmL2VkjFfLaR9tZp6S-VRnHrJWxoAlkLtUcTQg",
+   "tg_video_url": "",
+   "kelimeler": [
+    "11",
+    "boyut",
+    "cikan",
+    "claud",
+    "dinoz",
+    "getir",
+    "googl",
+    "hale",
+    "in",
+    "inter",
+    "oyunu",
+    "saatt",
+    "yokke"
+   ],
+   "durum": "yeni",
    "oncelikli": false
   }
  },
  "kayit": [
+  "30.12 15:31:25  7 yeni haber",
   "30.12 15:16:09  5 yeni haber",
   "30.12 15:01:41  9 yeni haber",
   "30.12 14:46:03  13 yeni haber",
@@ -33692,8 +33822,7 @@
   "28.12 12:20:13  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): TRT Haber · KAAN ve HÜRJET'te gelişen yetenekler Türkiye'den uluslararası oyuncula",
   "28.12 12:18:07  9 yeni haber",
   "28.12 12:01:43  10 yeni haber",
-  "28.12 11:46:10  10 yeni haber",
-  "28.12 11:31:46  10 yeni haber"
+  "28.12 11:46:10  10 yeni haber"
  ],
  "otomatik": false
 }
