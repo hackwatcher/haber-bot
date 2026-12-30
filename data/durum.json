@@ -1,28 +1,5 @@
 {
  "haberler": {
-  "51ef2639be26": {
-   "id": "51ef2639be26",
-   "kaynak": "AA",
-   "baslik": "İran basını: ABD, müzakerelere ilişkin Tahran'a mesaj gönderdi ancak İran ilgi göstermedi",
-   "ozet": "İran basını, ABD'nin 3 hafta önce üç aracı üzerinden İran’a müzakere mektubu gönderdiğini ve doğrudan temas için WhatsApp numarası ilettiğini, İran tarafının ise mektuba ilgi göstermediğini bildirdi.",
-   "link": "https://www.aa.com.tr/tr/dunya/iran-basini-abd-muzakerelere-iliskin-tahrana-mesaj-gonderdi-ancak-iran-ilgi-gostermedi/4172800",
-   "zaman": "2026-12-28T01:06:24+03:00",
-   "kelimeler": [
-    "abd",
-    "ancak",
-    "basin",
-    "gonde",
-    "goste",
-    "ilgi",
-    "ilisk",
-    "iran",
-    "mesaj",
-    "muzak",
-    "tahra"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "a77213bcfa8d": {
    "id": "a77213bcfa8d",
    "kaynak": "AA",
@@ -34675,7 +34652,10 @@
     "vadel"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "509e6bdfa9bc": {
    "id": "509e6bdfa9bc",
@@ -34787,7 +34767,10 @@
     "sivil"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "06cb6ed63662": {
    "id": "06cb6ed63662",
@@ -34830,7 +34813,10 @@
     "ye"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "0de592905525": {
    "id": "0de592905525",
@@ -34968,7 +34954,10 @@
     "yilba"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "97a78a1c366b": {
    "id": "97a78a1c366b",
@@ -34990,7 +34979,10 @@
     "yuruy"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "Hürriyet"
+   ]
   },
   "b118b64877f9": {
    "id": "b118b64877f9",
@@ -35060,7 +35052,10 @@
     "yonel"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "b456c681657e": {
    "id": "b456c681657e",
@@ -35178,9 +35173,173 @@
    "fb_reels_id": "1189889700327067",
    "slayt": 5,
    "kanca": "ŞARAMPOLE YUVARLANDI"
+  },
+  "371c369837e2": {
+   "id": "371c369837e2",
+   "kaynak": "TRT Haber",
+   "baslik": "Rusya ile Ukrayna arasında yılbaşı dolayısıyla ilan edilen geçici ateşkes başladı",
+   "ozet": "Rusya ile Ukrayna arasında yılbaşı dolayısıyla ilan edilen 48 saatlik 2. geçici ateşkes yürürlüğe girdi.",
+   "link": "https://www.trthaber.com/haber/dunya/rusya-ile-ukrayna-arasinda-yilbasi-dolayisiyla-ilan-edilen-gecici-ateskes-basladi-968516.html",
+   "zaman": "2026-12-31T00:49:00+03:00",
+   "kelimeler": [
+    "arasi",
+    "atesk",
+    "basla",
+    "dolay",
+    "edile",
+    "gecic",
+    "ilan",
+    "rusya",
+    "ukray",
+    "yilba"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "48e7fbb4d424"
+  },
+  "29363cf2b51d": {
+   "id": "29363cf2b51d",
+   "kaynak": "TRT Haber",
+   "baslik": "ABD Başkanı Trump, Küba'ya yönelik saldırılar konusunda Kongreye resmi bildirimde bulundu",
+   "ozet": "ABD Başkanı Donald Trumpın Kübaya yönelik askeri saldırılar hakkında 1973 tarihli Savaş Yetkileri Yasası kapsamında Kongreye resmi bildirimde bulunduğu bildirildi.",
+   "link": "https://www.trthaber.com/haber/dunya/abd-baskani-trump-kubaya-yonelik-saldirilar-konusunda-kongreye-resmi-bildirimde-bulundu-968515.html",
+   "zaman": "2026-12-31T00:56:00+03:00",
+   "kelimeler": [
+    "abd",
+    "baska",
+    "bildi",
+    "bulun",
+    "kongr",
+    "konus",
+    "kuba",
+    "resmi",
+    "saldi",
+    "trump",
+    "ya",
+    "yonel"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "92def1b4d9f5"
+  },
+  "ccd27d72852c": {
+   "id": "ccd27d72852c",
+   "kaynak": "Hürriyet",
+   "baslik": "Kabine üyelerinden 1 Ocak'ta düzenlenecek Filistin'e destek yürüyüşüne ilişkin paylaşım",
+   "ozet": "Cumhurbaşkanlığı Kabinesi üyeleri, Gazze'de yaşanan zulme sessiz kalmamak ve Filistin halkının haklı mücadelesine destek olmak amacıyla 1 Ocak'ta Galata Köprüsü'nde düzenlenecek destek yürüyüşüne ilişkin sosyal medya hesaplarından paylaşımda bulundu.",
+   "link": "https://www.hurriyet.com.tr/gundem/kabine-uyelerinden-1-ocakta-duzenlenecek-filistine-destek-yuruyusune-iliskin-paylasim-43432568",
+   "zaman": "2026-12-31T01:00:59+03:00",
+   "kelimeler": [
+    "deste",
+    "duzen",
+    "filis",
+    "ilisk",
+    "kabin",
+    "ocak",
+    "payla",
+    "ta",
+    "uyele",
+    "yuruy"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "97a78a1c366b"
+  },
+  "9d211f97baf5": {
+   "id": "9d211f97baf5",
+   "kaynak": "TRT Haber",
+   "baslik": "NYT: İsrail'in İran'da çoğunlukla evleri hedef alan saldırılarında en az 400 sivil hayatını kaybetti",
+   "ozet": "İsrail'in, İran'daki saldırılarında çoğunluğu evler olmak üzere kamuya açık alanları hedef alması sonucu en az 400 sivilin hayatını kaybettiği belirtildi.",
+   "link": "https://www.trthaber.com/haber/dunya/nyt-israilin-iranda-cogunlukla-evleri-hedef-alan-saldirilarinda-en-az-400-sivil-hayatini-kaybetti-968517.html",
+   "zaman": "2026-12-31T01:01:00+03:00",
+   "kelimeler": [
+    "400",
+    "alan",
+    "az",
+    "cogun",
+    "evler",
+    "hayat",
+    "hedef",
+    "in",
+    "iran",
+    "israi",
+    "kaybe",
+    "nyt",
+    "saldi",
+    "sivil"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "674b6917ecaa"
+  },
+  "65404150c3ab": {
+   "id": "65404150c3ab",
+   "kaynak": "BBC Türkçe",
+   "baslik": "Küba lideri Diaz-Canel: Küba, imparatorluğun önünde diz çökmeyecek",
+   "ozet": "Küba Devlet Başkanı Miguel Diaz-Canel, ABD ordusunun Küba'nın başkenti Havana'da saldırı düzenlemesinden iki gün sonra, ülkesinin \"imparatorluk önünde diz çökmeyeceğini\" söyledi.",
+   "link": "https://www.bbc.com/turkce/articles/cjx225y3kzkgo",
+   "zaman": "2026-12-31T01:03:02+03:00",
+   "kelimeler": [
+    "canel",
+    "cokme",
+    "diaz",
+    "diz",
+    "impar",
+    "kuba",
+    "lider",
+    "onund"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "701e2b59d225": {
+   "id": "701e2b59d225",
+   "kaynak": "TRT Haber",
+   "baslik": "Elon Musk, Tesla'nın Anthropic ile uzun vadeli bir kullanım anlaşması imzaladığını açıkladı",
+   "ozet": "Tesla ve SpaceX'in Üst Yöneticisi CEO Elon Musk, Tesla'nın geçen hafta Anthropic ile uzun vadeli bir kullanım anlaşması imzaladığını ve Anthropic ile ilişkilerinin \"çok olumlu\" olduğunu bildirdi.",
+   "link": "https://www.trthaber.com/haber/dunya/elon-musk-teslanin-anthropic-ile-uzun-vadeli-bir-kullanim-anlasmasi-imzaladigini-acikladi-968519.html",
+   "zaman": "2026-12-31T01:05:00+03:00",
+   "kelimeler": [
+    "anlas",
+    "anthr",
+    "elon",
+    "imzal",
+    "kulla",
+    "musk",
+    "nin",
+    "tesla",
+    "uzun",
+    "vadel"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "76a21aeb0f68"
+  },
+  "b584c84c4fa3": {
+   "id": "b584c84c4fa3",
+   "kaynak": "TRT Haber",
+   "baslik": "Küba lideri DiazCanel'den ABD'ye Boyun eğmeyeceğiz mesajı",
+   "ozet": "Küba Devlet Başkanı Miguel DiazCanel, Washington'un saldırıları sonrası ABD'ye \"boyun eğmeyeceklerini\" vurguladı.",
+   "link": "https://www.trthaber.com/haber/dunya/kuba-lideri-diaz-canelden-abdye-boyun-egmeyecegiz-mesaji-968518.html",
+   "zaman": "2026-12-31T23:43:00+03:00",
+   "kelimeler": [
+    "abd",
+    "boyun",
+    "den",
+    "diazc",
+    "egmey",
+    "kuba",
+    "lider",
+    "mesaj",
+    "ye"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "3d3464634898"
   }
  },
  "kayit": [
+  "31.12 01:16:05  1 yeni haber",
   "31.12 01:04:18  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): NTV · Cenaze dönüşü feci kaza. 3 kişi hayatını kaybetti",
   "31.12 01:01:32  4 yeni haber",
   "31.12 00:46:19  3 yeni haber",
@@ -35379,8 +35538,7 @@
   "28.12 21:31:26  1 yeni haber",
   "28.12 21:20:03  1 yeni haber",
   "28.12 21:01:39  1 yeni haber",
-  "28.12 20:46:09  3 yeni haber",
-  "28.12 20:31:38  4 yeni haber"
+  "28.12 20:46:09  3 yeni haber"
  ],
  "otomatik": false
 }
