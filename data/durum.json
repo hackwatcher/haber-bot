@@ -1,45 +1,5 @@
 {
  "haberler": {
-  "eea25d5042e7": {
-   "id": "eea25d5042e7",
-   "kaynak": "NTV",
-   "baslik": "İki ilin bazı ilçelerinde eğitime kar tatili",
-   "ozet": "Isparta'nın Sütçüler ve Konya'nın Derebucak ilçesinde etkili olan yoğun kar yağışı nedeniyle eğitime bir gün ara verildi.",
-   "link": "https://www.ntv.com.tr/turkiye/iki-ilin-bazi-ilcelerinde-egitime-kar-tatili-1757534",
-   "zaman": "2026-12-27T22:24:07+03:00",
-   "kelimeler": [
-    "bazi",
-    "egiti",
-    "iki",
-    "ilcel",
-    "ilin",
-    "kar",
-    "tatil"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "8099679d9de0": {
-   "id": "8099679d9de0",
-   "kaynak": "TRT Haber",
-   "baslik": "Isparta ve Konya'nın bazı ilçelerinde eğitime kar engeli",
-   "ozet": "Konya ve Isparta'nın bazı ilçelerinde etkili olan yoğun kar yağışı nedeniyle eğitime bir gün ara verildi.",
-   "link": "https://www.trthaber.com/haber/turkiye/isparta-ve-konyanin-bazi-ilcelerinde-egitime-kar-engeli-968057.html",
-   "zaman": "2026-12-27T22:29:00+03:00",
-   "kelimeler": [
-    "bazi",
-    "egiti",
-    "engel",
-    "ilcel",
-    "ispar",
-    "kar",
-    "konya",
-    "nin"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "f85229933364"
-  },
   "a7856e3d18f3": {
    "id": "a7856e3d18f3",
    "kaynak": "AA",
@@ -34639,7 +34599,10 @@
     "space"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "a7553515caef": {
    "id": "a7553515caef",
@@ -34868,7 +34831,10 @@
     "unlu"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "NTV"
+   ]
   },
   "fa64dcfe21e8": {
    "id": "fa64dcfe21e8",
@@ -35049,9 +35015,174 @@
    "durum": "tekrar",
    "oncelikli": true,
    "tekrar_of": "339516a7ecc0"
+  },
+  "82fcb3c3bfe0": {
+   "id": "82fcb3c3bfe0",
+   "kaynak": "AA",
+   "baslik": "Hakkari ve Kars'ta kar nedeniyle eğitime bir gün ara verildi",
+   "ozet": "Hakkari ve Kars'ta etkili olan kar yağışı ve olumsuz hava koşulları nedeniyle il genelinde eğitime ara verildi.",
+   "link": "https://www.aa.com.tr/tr/gundem/hakkari-ve-karsta-kar-nedeniyle-egitime-bir-gun-ara-verildi/4176135",
+   "zaman": "2026-12-30T20:18:16+03:00",
+   "kelimeler": [
+    "ara",
+    "egiti",
+    "gun",
+    "hakka",
+    "kar",
+    "kars",
+    "neden",
+    "ta",
+    "veril"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "dbd227aa1b4a"
+  },
+  "45e09b129855": {
+   "id": "45e09b129855",
+   "kaynak": "TRT Haber",
+   "baslik": "2 ilde eğitime kar engeli",
+   "ozet": "Kars ve Hakkari'de etkili olan kar yağışı ve olumsuz hava koşulları nedeniyle eğitime bir gün ara verildi.",
+   "link": "https://www.trthaber.com/haber/turkiye/2-ilde-egitime-kar-engeli-968507.html",
+   "zaman": "2026-12-30T21:40:00+03:00",
+   "kelimeler": [
+    "egiti",
+    "engel",
+    "ilde",
+    "kar"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "f84ebb7f6518"
+  },
+  "a2f321987fc4": {
+   "id": "a2f321987fc4",
+   "kaynak": "TRT Haber",
+   "baslik": "SpaceX mühendislerinin Grok'u eğitmek için Anthropic modellerini gizlice kullandığı iddia edildi",
+   "ozet": "ABD merkezli SpaceX şirketinin mühendislerinin, yapay zeka sohbet robotu Grok'u eğitmek amacıyla rakip şirket Anthropic'in yapay zeka modellerini gizlice kullandığı iddia edildi.",
+   "link": "https://www.trthaber.com/haber/dunya/spacex-muhendislerinin-groku-egitmek-icin-anthropic-modellerini-gizlice-kullandigi-iddia-edildi-968508.html",
+   "zaman": "2026-12-30T22:12:00+03:00",
+   "kelimeler": [
+    "anthr",
+    "edild",
+    "egitm",
+    "gizli",
+    "grok",
+    "iddia",
+    "kulla",
+    "model",
+    "muhen",
+    "space"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "3482c6bb3488"
+  },
+  "9b2e0bfd33d4": {
+   "id": "9b2e0bfd33d4",
+   "kaynak": "NTV",
+   "baslik": "Ünlü isimlerden 1 Ocak çağrısı. \"Herkes sussa biz susmayız\"",
+   "ozet": "Pek çok ünlü isim, 1 Ocak'ta Galata Köprüsü'ndeki Gazze'ye destek yürüyüşüne katılım çağrısı yaptı.",
+   "link": "https://www.ntv.com.tr/turkiye/unlu-isimlerden-1-ocak-cagrisi-herkes-sussa-biz-susmayiz-1758040",
+   "zaman": "2026-12-30T22:17:45+03:00",
+   "kelimeler": [
+    "biz",
+    "cagri",
+    "herke",
+    "isiml",
+    "ocak",
+    "susma",
+    "sussa",
+    "unlu"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "6eb9be59cc39"
+  },
+  "bc519045ea3a": {
+   "id": "bc519045ea3a",
+   "kaynak": "TRT Haber",
+   "baslik": "Belçika'da hükümet artan siber saldırılara karşı önlem almaya çalışıyor",
+   "ozet": "Son haftalarda siber saldırıların arttığı Belçika'da hükümet, ulusal siber güvenlik merkezini güçlendirmeyi planlarken, ülkenin Federal Savcılığı siber suçlarla mücadelede ek personel talebinde bulundu.",
+   "link": "https://www.trthaber.com/haber/dunya/belcikada-hukumet-artan-siber-saldirilara-karsi-onlem-almaya-calisiyor-968509.html",
+   "zaman": "2026-12-30T22:18:00+03:00",
+   "kelimeler": [
+    "almay",
+    "artan",
+    "belci",
+    "calis",
+    "hukum",
+    "karsi",
+    "onlem",
+    "saldi",
+    "siber"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "0d380695a219": {
+   "id": "0d380695a219",
+   "kaynak": "AA",
+   "baslik": "Basketbol Şampiyonlar Ligi'nde normal sezonun en iyi 5'i belli oldu",
+   "ozet": "Basketbol Şampiyonlar Ligi'nde normal sezonun en iyi 5'i açıklandı.",
+   "link": "https://www.aa.com.tr/tr/spor/basketbol-sampiyonlar-liginde-normal-sezonun-en-iyi-5i-belli-oldu/4176210",
+   "zaman": "2026-12-30T22:20:04+03:00",
+   "kelimeler": [
+    "baske",
+    "belli",
+    "iyi",
+    "ligi",
+    "nde",
+    "norma",
+    "sampi",
+    "sezon"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
+  },
+  "688b29923926": {
+   "id": "688b29923926",
+   "kaynak": "TRT Haber",
+   "baslik": "İsrail'de katil Netanyahu'ya ifade vermesi için son uyarı",
+   "ozet": "İsrailde Almanyadan satın alınan denizaltılara ilişkin yolsuzluk soruşturmasını yürüten devlet komisyonu, muhalefet lideri ve eski Başbakan katil Binyamin Netanyahuyu 10 Şubatta ifade vermesi için uyardı.",
+   "link": "https://www.trthaber.com/haber/dunya/israilde-katil-netanyahuya-ifade-vermesi-icin-son-uyari-968510.html",
+   "zaman": "2026-12-30T22:21:00+03:00",
+   "kelimeler": [
+    "ifade",
+    "israi",
+    "katil",
+    "netan",
+    "uyari",
+    "verme",
+    "ya"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "bb5699c258e2": {
+   "id": "bb5699c258e2",
+   "kaynak": "NTV",
+   "baslik": "İstanbul'da metro seferlerine yılbaşı düzenlemesi. Bazı hatlar sabaha kadar çalışacak",
+   "ozet": "İstanbul'da 31 Aralık'ı 1 Ocak'a bağlayan gece bazı metro seferleri sabaha kadar çalışacak.",
+   "link": "https://www.ntv.com.tr/turkiye/istanbulda-metroya-yilbasi-duzenlemesi-bazi-seferler-sabaha-kadar-surecek-1758042",
+   "zaman": "2026-12-30T22:27:22+03:00",
+   "kelimeler": [
+    "bazi",
+    "calis",
+    "duzen",
+    "hatla",
+    "istan",
+    "metro",
+    "sabah",
+    "sefer",
+    "yilba"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "30.12 22:31:55  4 yeni haber",
   "30.12 22:01:53  1 yeni haber",
   "30.12 21:46:06  1 yeni haber",
   "30.12 21:31:52  5 yeni haber",
@@ -35250,8 +35381,7 @@
   "28.12 18:46:33  2 yeni haber",
   "28.12 18:25:03  3 yeni haber",
   "28.12 18:01:36  3 yeni haber",
-  "28.12 17:46:28  1 yeni haber",
-  "28.12 17:38:57  5 yeni haber"
+  "28.12 17:46:28  1 yeni haber"
  ],
  "otomatik": false
 }
