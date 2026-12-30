@@ -1,48 +1,5 @@
 {
  "haberler": {
-  "ea2680cd6753": {
-   "id": "ea2680cd6753",
-   "kaynak": "BBC Türkçe",
-   "baslik": "Sovyetler Birliği'nin beklenmedik çöküşünü açıklayan 6 neden ve günümüze uzanan etkileri",
-   "ozet": "Sovyet Sosyalist Cumhuriyetler Birliği (SSCB), 15 cumhuriyetten oluşan, siyasi, ekonomik ve teknolojik açıdan büyük nüfuza sahip devasa ve güçlü bir devletti. Peki 1991 Noel'inde resmileşen bu hızlı ve beklenmedik dağılma nasıl açıklanabilir?",
-   "link": "https://www.bbc.com/turkce/articles/c3rrr0j9xxn0o",
-   "zaman": "2026-12-28T00:53:38+03:00",
-   "kelimeler": [
-    "acikl",
-    "bekle",
-    "birli",
-    "cokus",
-    "etkil",
-    "gunum",
-    "neden",
-    "nin",
-    "sovye",
-    "uzana"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "89fb888ac718": {
-   "id": "89fb888ac718",
-   "kaynak": "AA",
-   "baslik": "Milli basketbolcu Ömer Kutluay, El Clasico tarihinin en genç 3. oyuncusu oldu",
-   "ozet": "Real Madrid forması giyen milli basketbolcu Ömer Kutluay, El Clasico tarihininde en genç üçüncü oyuncusu oldu.",
-   "link": "https://www.aa.com.tr/tr/spor/milli-basketbolcu-omer-kutluay-el-clasico-tarihinin-en-genc-3-oyuncusu-oldu/4172798",
-   "zaman": "2026-12-28T00:56:55+03:00",
-   "kelimeler": [
-    "baske",
-    "clasi",
-    "el",
-    "genc",
-    "kutlu",
-    "milli",
-    "omer",
-    "oyunc",
-    "tarih"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "51ef2639be26": {
    "id": "51ef2639be26",
    "kaynak": "AA",
@@ -34606,7 +34563,10 @@
     "youtu"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "82f16f153c1c": {
    "id": "82f16f153c1c",
@@ -35101,9 +35061,128 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "b456c681657e": {
+   "id": "b456c681657e",
+   "kaynak": "AA",
+   "baslik": "İsrail, Doğu Kudüs'teki iki köye ait 1012 dönüm araziye el koyma kararını 2029'a kadar uzattı",
+   "ozet": "İsrail'in, işgal altındaki Doğu Kudüs'ün Nebi Samuel ve Beyt İksa köylerine ait 1012 dönüm araziye el koyma kararının süresini 2029 sonuna kadar uzattığı bildirildi.",
+   "link": "https://www.aa.com.tr/tr/dunya/israil-dogu-kudusteki-iki-koye-ait-1012-donum-araziye-el-koyma-kararini-2029a-kadar-uzatti-/4176297",
+   "zaman": "2026-12-31T00:03:14+03:00",
+   "kelimeler": [
+    "1012",
+    "2029",
+    "ait",
+    "arazi",
+    "dogu",
+    "donum",
+    "el",
+    "iki",
+    "israi",
+    "karar",
+    "koye",
+    "koyma",
+    "kudus",
+    "teki",
+    "uzatt"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "304cf26aa232": {
+   "id": "304cf26aa232",
+   "kaynak": "AA",
+   "baslik": "2026 Dünya Hızlı ve Yıldırım Satranç Şampiyonası'nın ödül töreni yapıldı",
+   "ozet": "İstanbul'da düzenlenen 2026 Dünya Hızlı ve Yıldırım Satranç Şampiyonası'nın ödül töreni gerçekleştirildi.",
+   "link": "https://www.aa.com.tr/tr/spor/2026-dunya-hizli-ve-yildirim-satranc-sampiyonasinin-odul-toreni-yapildi/4176300",
+   "zaman": "2026-12-31T00:07:27+03:00",
+   "kelimeler": [
+    "2026",
+    "dunya",
+    "hizli",
+    "nin",
+    "odul",
+    "sampi",
+    "satra",
+    "toren",
+    "yapil",
+    "yildi"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
+  },
+  "c2572b6aa27d": {
+   "id": "c2572b6aa27d",
+   "kaynak": "TRT Haber",
+   "baslik": "Yandex, Rusya'da Telegram ve YouTube'a yönelik reklam hizmetlerini durdurdu",
+   "ozet": "Rus teknoloji şirketi Yandex, Rusya'da Telegram ve YouTube üzerinden reklam yayımlanmasına ve içerik üreticilerinin reklam geliri elde etmesine yönelik hizmetlerini durdurdu.",
+   "link": "https://www.trthaber.com/haber/dunya/yandex-rusyada-telegram-ve-youtubea-yonelik-reklam-hizmetlerini-durdurdu-968514.html",
+   "zaman": "2026-12-31T00:30:00+03:00",
+   "kelimeler": [
+    "durdu",
+    "hizme",
+    "rekla",
+    "rusya",
+    "teleg",
+    "yande",
+    "yonel",
+    "youtu"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "dd028706954a"
+  },
+  "407707509b6e": {
+   "id": "407707509b6e",
+   "kaynak": "Hürriyet",
+   "baslik": "Dışişleri’nden Mozambik’teki terör saldırılarına kınama",
+   "ozet": "Dışişleri Bakanlığı, “Mozambik’in kuzeyinde son günlerde gerçekleştirilen ve çok sayıda masum insanın hayatına mal olan menfur terör saldırılarını şiddetle kınıyoruz” açıklamasında bulundu.",
+   "link": "https://www.hurriyet.com.tr/gundem/disislerinden-mozambikteki-teror-saldirilarina-kinama-43432565",
+   "zaman": "2026-12-31T00:48:18+03:00",
+   "kelimeler": [
+    "disis",
+    "kinam",
+    "mozam",
+    "nden",
+    "saldi",
+    "teki",
+    "teror"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "32f2d8bdac9f": {
+   "id": "32f2d8bdac9f",
+   "kaynak": "NTV",
+   "baslik": "Cenaze dönüşü feci kaza. 3 kişi hayatını kaybetti",
+   "ozet": "Kars'ta cenazeden dönenleri taşıyan otomobil şarampole yuvarlandı. Kazada 3 kişi hayatını kaybederken, 3 kişi de ağır yaralandı.",
+   "link": "https://www.ntv.com.tr/turkiye/cenaze-donusu-feci-kaza-3-kisi-hayatini-kaybetti-1758055",
+   "zaman": "2026-12-31T00:56:32+03:00",
+   "kelimeler": [
+    "cenaz",
+    "donus",
+    "feci",
+    "hayat",
+    "kaybe",
+    "kaza",
+    "kisi"
+   ],
+   "durum": "paylasildi",
+   "oncelikli": true,
+   "paylasildi": "2026-12-31T01:04:18.381304+03:00",
+   "ig_id": "18034683173870679",
+   "reels_id": "18003189180118273",
+   "story_id": null,
+   "yorum_id": null,
+   "fb_id": null,
+   "fb_reels_id": "1189889700327067",
+   "slayt": 5,
+   "kanca": "ŞARAMPOLE YUVARLANDI"
   }
  },
  "kayit": [
+  "31.12 01:04:18  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): NTV · Cenaze dönüşü feci kaza. 3 kişi hayatını kaybetti",
+  "31.12 01:01:32  4 yeni haber",
   "31.12 00:46:19  3 yeni haber",
   "31.12 00:33:39  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): Hürriyet · Büyük ikramiyeye yoğun talep: 'Bilet alan kazanacak'",
   "31.12 00:31:39  4 yeni haber",
@@ -35301,9 +35380,7 @@
   "28.12 21:20:03  1 yeni haber",
   "28.12 21:01:39  1 yeni haber",
   "28.12 20:46:09  3 yeni haber",
-  "28.12 20:31:38  4 yeni haber",
-  "28.12 20:16:10  1 yeni haber",
-  "28.12 20:01:33  3 yeni haber"
+  "28.12 20:31:38  4 yeni haber"
  ],
  "otomatik": false
 }
