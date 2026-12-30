@@ -1,48 +1,5 @@
 {
  "haberler": {
-  "8b52dcf5d21f": {
-   "id": "8b52dcf5d21f",
-   "kaynak": "NTV",
-   "baslik": "Sömestr tatili takvimi 2026-2027. Yarıyıl tatili ne zaman, tatil kaç gün sürecek?",
-   "ozet": "İlk dönemin son yazılı sınavlarına hazırlanan öğrenciler ve tatil planı yapan aileler yarıyıl tatilinin başlayacağı tarihi merak ediyor.",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-somestr-tatili-takvimi-2026-2027-yariyil-tatili-ne-zaman-tatil-kac-gun-surecek-1757426",
-   "zaman": "2026-12-27T08:56:25+03:00",
-   "kelimeler": [
-    "2026",
-    "2027",
-    "gun",
-    "kac",
-    "somes",
-    "surec",
-    "takvi",
-    "tatil",
-    "yariy",
-    "zaman"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "32f7db537912": {
-   "id": "32f7db537912",
-   "kaynak": "Hürriyet",
-   "baslik": "Ankara’da yol kenarında duran tıra çarpan otomobildeki baba ile oğlu öldü",
-   "ozet": "Ankara'nın Haymana ilçesinde arıza nedeniyle yol kenarında bekleyen tıra çarpan otomobilin sürücüsü Emre Aytaç ile 12 yaşındaki oğlu Recep hayatını kaybetti. Yaralanan İkra Aytaç ise Bilkent Şehir Hastanesi'ne sevk edildi.",
-   "link": "https://www.hurriyet.com.tr/gundem/ankarada-yol-kenarinda-duran-tira-carpan-otomobildeki-baba-ile-oglu-oldu-43428383",
-   "zaman": "2026-12-27T08:57:00+03:00",
-   "kelimeler": [
-    "ankar",
-    "baba",
-    "carpa",
-    "duran",
-    "kenar",
-    "oglu",
-    "otomo",
-    "tira",
-    "yol"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "4d903fca39eb": {
    "id": "4d903fca39eb",
    "kaynak": "AA",
@@ -23207,7 +23164,8 @@
     "yayim"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "6902cecbfc57": {
    "id": "6902cecbfc57",
@@ -29375,7 +29333,10 @@
     "tanke"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "AA"
+   ]
   },
   "0df07fe17895": {
    "id": "0df07fe17895",
@@ -29530,7 +29491,8 @@
    "durum": "yeni",
    "oncelikli": false,
    "diger_kaynaklar": [
-    "Hürriyet"
+    "Hürriyet",
+    "TRT Haber"
    ]
   },
   "ef09c2951b8e": {
@@ -29574,9 +29536,179 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "867f484d1727"
+  },
+  "9829f126d85f": {
+   "id": "9829f126d85f",
+   "kaynak": "AA",
+   "baslik": "İran Devrim Muhafızları: Hürmüz Boğazı'nda 2 petrol tankerinde patlama meydana geldi",
+   "ozet": "İngiltere Deniz Ticaret Örgütü (UKMTO), Hürmüz Boğazı'nda seyir halindeki bir tankerin niteliği tanımlanamayan bir mühimmatla vurulduğunu bildirdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/-iran-devrim-muhafizlari-hurmuz-bogazinda-2-petrol-tankerinde-patlama-meydana-geldi/4175145",
+   "zaman": "2026-12-30T01:41:56+03:00",
+   "kelimeler": [
+    "bogaz",
+    "devri",
+    "geldi",
+    "hurmu",
+    "iran",
+    "meyda",
+    "muhaf",
+    "nda",
+    "patla",
+    "petro",
+    "tanke"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "8bfed09c9ce2"
+  },
+  "2cebd732afa3": {
+   "id": "2cebd732afa3",
+   "kaynak": "TRT Haber",
+   "baslik": "İstanbul'da otel yangını",
+   "ozet": "İstanbul Beyoğlu'nda bir otelde yangın çıktı. Yangın ekiplerin yoğun müdahalesi ile kontrol altına alındı.",
+   "link": "https://www.trthaber.com/haber/turkiye/istanbulda-otel-yangini-968383.html",
+   "zaman": "2026-12-30T08:44:00+03:00",
+   "kelimeler": [
+    "istan",
+    "otel",
+    "yangi"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "867f484d1727"
+  },
+  "bc7e767f7bb1": {
+   "id": "bc7e767f7bb1",
+   "kaynak": "TRT Haber",
+   "baslik": "Mısır Cumhurbaşkanı Sisi'den İran krizinin barışçıl yollarla çözülmesi gerektiği vurgusu",
+   "ozet": "Mısır Cumhurbaşkanı Abdulfettah esSisi, Bahreyn Kralı Hamed bin İsa Al Halife ile yaptığı görüşmede, bölgedeki gerilimin daha fazla tırmanmasını önlemek için İran krizinin barışçıl yollarla çözülmesinin önemini vurguladı.",
+   "link": "https://www.trthaber.com/haber/dunya/misir-cumhurbaskani-sisiden-iran-krizinin-bariscil-yollarla-cozulmesi-gerektigi-vurgusu-968384.html",
+   "zaman": "2026-12-30T08:47:00+03:00",
+   "kelimeler": [
+    "baris",
+    "cozul",
+    "cumhu",
+    "den",
+    "gerek",
+    "iran",
+    "krizi",
+    "misir",
+    "sisi",
+    "vurgu",
+    "yolla"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "3fa3ba165fcb": {
+   "id": "3fa3ba165fcb",
+   "kaynak": "NTV",
+   "baslik": "Meteorolojiden kuvvetli kar uyarısı. İşte yeni yıla kar altında girecek şehirler",
+   "ozet": "Meteoroloji Genel Müdürlüğü (MGM), bugün 14 il için sarı kod vererek yoğun kar yağışının etkili olacağını açıkladı. Yeni yıla kar altında girecek şehirler de belli oldu.",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-meteorolojiden-kuvvetli-kar-uyarisi-iste-yeni-yila-kar-altinda-girecek-sehirler-1757885",
+   "zaman": "2026-12-30T08:47:41+03:00",
+   "kelimeler": [
+    "altin",
+    "girec",
+    "iste",
+    "kar",
+    "kuvve",
+    "meteo",
+    "sehir",
+    "uyari",
+    "yeni",
+    "yila"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "85f31753da26": {
+   "id": "85f31753da26",
+   "kaynak": "NTV",
+   "baslik": "Resmi Gazete'de bugün neler var? 30 Aralık Resmi Gazete kararları",
+   "ozet": "30 Aralık 2026 Çarşamba tarihli ve 33476 sayılı Resmi Gazete yayımlandı. Bugünkü sayıda sağlık sisteminde hasta ve çalışan haklarını tek çatı altında toplayan yönetmelik gibi bir çok karar yer alıyor.",
+   "link": "https://www.ntv.com.tr/turkiye/resmi-gazetede-bugun-neler-var-30-aralik-resmi-gazete-kararlari-1757886",
+   "zaman": "2026-12-30T08:47:59+03:00",
+   "kelimeler": [
+    "30",
+    "arali",
+    "bugun",
+    "gazet",
+    "karar",
+    "neler",
+    "resmi"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
+  },
+  "456224770b32": {
+   "id": "456224770b32",
+   "kaynak": "NTV",
+   "baslik": "KPSS 2026/3 tercih kılavuzu. Sağlık Bakanlığı personel alımı tercihleri ne zaman, saat kaçta?",
+   "ozet": "Sağlık Bakanlığı'nın taşra ve merkez teşkilatındaki 29 bin 61 sözleşmeli personel kadrosu için beklenen tercih maratonu bugün resmen başlıyor.",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-kpss-20263-tercih-kilavuzu-saglik-bakanligi-personel-alimi-tercihleri-ne-zaman-saat-kacta-1757889",
+   "zaman": "2026-12-30T08:56:22+03:00",
+   "kelimeler": [
+    "2026",
+    "alimi",
+    "bakan",
+    "kacta",
+    "kilav",
+    "kpss",
+    "perso",
+    "saat",
+    "sagli",
+    "terci",
+    "zaman"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "b2dd24e28243"
+  },
+  "821b78bd64ae": {
+   "id": "821b78bd64ae",
+   "kaynak": "Sözcü",
+   "baslik": "Bakanlık açıkladı: Türkiye-AB ticaretinde yeni dönem!",
+   "ozet": "",
+   "link": "https://www.sozcu.com.tr/bakanlik-acikladi-turkiye-ab-ticaretinde-yeni-donem-p394809",
+   "zaman": "2026-12-30T08:58:07+03:00",
+   "kelimeler": [
+    "ab",
+    "bakan",
+    "donem",
+    "ticar",
+    "turki",
+    "yeni"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "e7702505152b": {
+   "id": "e7702505152b",
+   "kaynak": "XHABER",
+   "baslik": "Sabri Sarıoğlu'nun babası Cemil Sarıoğlu vefat etti.",
+   "ozet": "",
+   "link": "https://t.me/sahinozkan000/31559",
+   "zaman": "2026-12-30T09:00:19+03:00",
+   "tg_kanal": "sahinozkan000",
+   "tg_metin": "Sabri Sarıoğlu'nun babası Cemil Sarıoğlu vefat etti.",
+   "tg_foto_url": "https://cdn4.telesco.pe/file/GTTP_mt8cvXcDCIvO2kqBO95LAkgpyswNw-pkabsOETfyY4eHRXu-bl3_L1d3HDO2XTyfn8_MH9N5SL2o5-pZZdoNg1ed6AhlJUg_lLjmIMXxGc6JVtbxMO107D1pMgGpJpo8MZzM2PHjtbcLv91vzZxuhT39lL6IDt5pPf9zOCustYXRVX_Vm3AqB9KNhspWRZyqL39NzqLQ8TajqYA3agEEu7fcZsYQgJ0gzRKR1Nyagads0hzIlQMOGATKMaxlxE_eK1elmvYHIdCrpdakhUfZ0uQjIq9EBAv8IPWF90XGEUgC0CQ97Se1l0wgtNEVVjeq0v9PaxZJw3dFmKjgg.jpg",
+   "tg_video_url": "",
+   "kelimeler": [
+    "babas",
+    "cemil",
+    "etti",
+    "nun",
+    "sabri",
+    "sario",
+    "vefat"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
   }
  },
  "kayit": [
+  "30.12 09:01:55  5 yeni haber",
   "30.12 08:46:15  3 yeni haber",
   "30.12 08:31:29  5 yeni haber",
   "30.12 08:19:08  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): TRT Haber · Çok sayıda edebiyat ödülü kazanan Avustralyalı yazar, kapsamlı yapay z",
@@ -29775,8 +29907,7 @@
   "28.12 02:31:19  1 yeni haber",
   "28.12 02:16:08  2 yeni haber",
   "28.12 02:01:31  1 yeni haber",
-  "28.12 01:47:59  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): AA · Ege Denizi'nde 5 büyüklüğünde deprem",
-  "28.12 01:46:04  3 yeni haber"
+  "28.12 01:47:59  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): AA · Ege Denizi'nde 5 büyüklüğünde deprem"
  ],
  "otomatik": false
 }
