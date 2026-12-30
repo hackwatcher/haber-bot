@@ -1,28 +1,5 @@
 {
  "haberler": {
-  "5d0fba57d8bb": {
-   "id": "5d0fba57d8bb",
-   "kaynak": "NTV",
-   "baslik": "Antalya'yı sağanak vurdu. Yollar göle döndü, insanlar mahsur kaldı",
-   "ozet": "Antalya'da şiddetli sağanak su baskınlarına neden oldu. Bazı araçlar yolda mahsur kaldı. Bölgede bazı evleri de su bastı. Serik'te seralar bölgesinde mahsur kalan 22 tarım işçisini AFAD kurtardı.",
-   "link": "https://www.ntv.com.tr/turkiye/antalyayi-saganak-vurdu-yollar-gole-dondu-insanlar-mahsur-kaldi-1757478",
-   "zaman": "2026-12-27T17:57:59+03:00",
-   "kelimeler": [
-    "antal",
-    "dondu",
-    "gole",
-    "insan",
-    "kaldi",
-    "mahsu",
-    "sagan",
-    "vurdu",
-    "yi",
-    "yolla"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "debe016786b6"
-  },
   "c55d7afb01a6": {
    "id": "c55d7afb01a6",
    "kaynak": "TRT Haber",
@@ -30849,7 +30826,8 @@
     "ticar"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "ea60e117d5f2": {
    "id": "ea60e117d5f2",
@@ -34195,9 +34173,109 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "5b8990e02b46": {
+   "id": "5b8990e02b46",
+   "kaynak": "TRT Haber",
+   "baslik": "Türkiyeİtalya ticaretinde 2027 için 30,7 milyar dolar beklentisi",
+   "ozet": "İtalyan Dış Ticaret ve Tanıtım Ajansı ITA İstanbul Direktörü Marco Pintus, Türkiye'de enflasyondaki düşüşün sürmesi, sabit sermaye yatırımlarının canlanması ve Avrupa talebindeki toparlanmanın etkisiyle iki ülke ticaret hacminin 2027'de yaklaşık 30,7 milyar dolara ulaşmasını…",
+   "link": "https://www.trthaber.com/haber/ekonomi/turkiye-italya-ticaretinde-2027-icin-307-milyar-dolar-beklentisi-968447.html",
+   "zaman": "2026-12-30T13:17:00+03:00",
+   "kelimeler": [
+    "2027",
+    "30",
+    "bekle",
+    "dolar",
+    "milya",
+    "ticar",
+    "turki"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "993279fa1e2b"
+  },
+  "44bc21869ba0": {
+   "id": "44bc21869ba0",
+   "kaynak": "XHABER",
+   "baslik": "Bodrum’da aylık 85 bin TL kira istenen 1+0 daire;",
+   "ozet": "",
+   "link": "https://t.me/sahinozkan000/31588",
+   "zaman": "2026-12-30T17:47:44+03:00",
+   "tg_kanal": "sahinozkan000",
+   "tg_metin": "Bodrum’da aylık 85 bin TL kira istenen 1+0 daire;",
+   "tg_foto_url": "https://cdn4.telesco.pe/file/oalA5Cr9fRV7q9SFpIoTg3E07xzQA4fdpKoLETgXRsT1RotK5wvPFxloBwp04JrkUh63aBuWagEH6Q0_TWKYUX9Da_t6GgHJCe0-e69lIph6HU3eHP_Zo5mU5ShgzLsnAdH1G6infyOHLjeDdSBIQhSKoLhy_SAy_xOZvqoklmMgsNIZuKxTdjXeyq9OjCuTGEwKcVI9lsoT3LpCcn33SZ13fF4HSZkbfy89PgkeFSM-obi95-Dzf4gfPWNN5G9EvKbnIX5kqBBSrYA_pmb5dcQ5X8hsz2XH0-WVBgJbLQ55iH3c3v7W-9MdzpCjPDnIZIz3cl61J5bAuSZqpGG2rg",
+   "tg_video_url": "",
+   "kelimeler": [
+    "85",
+    "aylik",
+    "bin",
+    "bodru",
+    "daire",
+    "isten",
+    "kira",
+    "tl"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "cb11bcdf7761": {
+   "id": "cb11bcdf7761",
+   "kaynak": "TRT Haber",
+   "baslik": "Ukrayna: Esir takaslarının sürdürülmesi çok önemlidir",
+   "ozet": "Ukrayna Devlet Başkanı Volodimir Zelenski, Rusya'ya bugün esir takasının yapıldığını anımsatarak, bu sürecin devam etmesinin çok önemli olduğunu vurguladı.",
+   "link": "https://www.trthaber.com/haber/dunya/ukrayna-esir-takaslarinin-surdurulmesi-cok-onemlidir-968489.html",
+   "zaman": "2026-12-30T17:49:00+03:00",
+   "kelimeler": [
+    "esir",
+    "oneml",
+    "surdu",
+    "takas",
+    "ukray"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "2e0b86779e1a"
+  },
+  "269b7feabb7a": {
+   "id": "269b7feabb7a",
+   "kaynak": "AA",
+   "baslik": "YÖK \"Yükseköğretim Veri Portalı\"nı kullanıma açtı",
+   "ozet": "Yükseköğretim Kurulu (YÖK), yükseköğretime ilişkin verilere erişimi kolaylaştırmak ve veriye dayalı karar alma süreçlerini desteklemek amacıyla \"Yükseköğretim Veri Portalı\"nın kullanıma açıldığını bildirdi.",
+   "link": "https://www.aa.com.tr/tr/gundem/yok-yuksekogretim-veri-portalini-kullanima-acti/4175995",
+   "zaman": "2026-12-30T17:52:10+03:00",
+   "kelimeler": [
+    "acti",
+    "kulla",
+    "ni",
+    "porta",
+    "veri",
+    "yukse"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "7e2c1801c810": {
+   "id": "7e2c1801c810",
+   "kaynak": "BBC Türkçe",
+   "baslik": "İmralı'da Öcalan koordinatörlüğündeki kurulda kimler var, nasıl çalışacak?",
+   "ozet": "PKK lideri Abdullah Öcalan koordinatörlüğünde kurulduğu duyurulan Barış ve Demokratik Toplum Koordinasyonu'nun üyeleri ve süreçte üstleneceği görevler netleşmeye başladı.",
+   "link": "https://www.bbc.com/turkce/articles/c3qjj4l2lp7zo",
+   "zaman": "2026-12-30T17:53:50+03:00",
+   "kelimeler": [
+    "calis",
+    "imral",
+    "kimle",
+    "koord",
+    "kurul",
+    "nasil",
+    "ocala"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "30.12 18:01:43  3 yeni haber",
   "30.12 17:46:10  2 yeni haber",
   "30.12 17:31:33  3 yeni haber",
   "30.12 17:16:01  5 yeni haber",
@@ -34396,8 +34474,7 @@
   "28.12 14:46:26  7 yeni haber",
   "28.12 14:31:26  9 yeni haber",
   "28.12 14:16:07  8 yeni haber",
-  "28.12 14:01:33  5 yeni haber",
-  "28.12 13:49:47  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): Hürriyet · Bakan Gürlek duyurdu: 903 ton arek cevizi ele geçirildi, 5 şüpheli tut"
+  "28.12 14:01:33  5 yeni haber"
  ],
  "otomatik": false
 }
