@@ -1,26 +1,5 @@
 {
  "haberler": {
-  "a77213bcfa8d": {
-   "id": "a77213bcfa8d",
-   "kaynak": "AA",
-   "baslik": "Trump, Küba'nın İHA ve füze üretimiyle ilgili \"memnuniyetsizliğini\" belirtti",
-   "ozet": "ABD Başkanı Donald Trump, Küba'nın insansız hava araçları (İHA) ve füzeleri olduğunu söyleyerek bu durumla ilgili \"memnuniyetsizliğini\" dile getirdi.",
-   "link": "https://www.aa.com.tr/tr/dunya/trump-kubanin-iha-ve-fuze-uretimiyle-ilgili-memnuniyetsizligini-belirtti/4172803",
-   "zaman": "2026-12-28T01:25:19+03:00",
-   "kelimeler": [
-    "belir",
-    "fuze",
-    "iha",
-    "ilgil",
-    "kuba",
-    "memnu",
-    "nin",
-    "trump",
-    "ureti"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "d299cd5ef677": {
    "id": "d299cd5ef677",
    "kaynak": "Hürriyet",
@@ -35103,8 +35082,17 @@
     "yapil",
     "yildi"
    ],
-   "durum": "yeni",
-   "oncelikli": true
+   "durum": "paylasildi",
+   "oncelikli": true,
+   "paylasildi": "2026-12-31T01:33:35.781709+03:00",
+   "ig_id": "17924279691544136",
+   "reels_id": "18026753099733003",
+   "story_id": null,
+   "yorum_id": null,
+   "fb_id": null,
+   "fb_reels_id": "1524575603072194",
+   "slayt": 6,
+   "kanca": "EDİZ GÜREL AYAKTA ALKIŞLANDI"
   },
   "c2572b6aa27d": {
    "id": "c2572b6aa27d",
@@ -35336,9 +35324,55 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "3d3464634898"
+  },
+  "83218a8694f2": {
+   "id": "83218a8694f2",
+   "kaynak": "TRT Haber",
+   "baslik": "ABD basını: Trump kabine üyeleriyle İran konusunu görüşüyor",
+   "ozet": "ABD Başkanı Donald Trump'ın İran'la ilgili son durumu ele almak üzere kabine üyeleriyle bir araya geldiği bildirildi.",
+   "link": "https://www.trthaber.com/haber/dunya/abd-basini-trump-kabine-uyeleriyle-iran-konusunu-gorusuyor-968520.html",
+   "zaman": "2026-12-31T01:07:00+03:00",
+   "kelimeler": [
+    "abd",
+    "basin",
+    "gorus",
+    "iran",
+    "kabin",
+    "konus",
+    "trump",
+    "uyele"
+   ],
+   "durum": "yeni",
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "AA"
+   ]
+  },
+  "2d24509adbf4": {
+   "id": "2d24509adbf4",
+   "kaynak": "AA",
+   "baslik": "ABD basını: Trump kabine üyeleriyle İran konusunu görüşüyor",
+   "ozet": "ABD Başkanı Donald Trump'ın İran'la ilgili son durumu ele almak üzere kabine üyeleriyle bir araya geldiği bildirildi.",
+   "link": "https://www.aa.com.tr/tr/dunya/abd-basini-trump-kabine-uyeleriyle-iran-konusunu-gorusuyor/4176333",
+   "zaman": "2026-12-31T01:19:22+03:00",
+   "kelimeler": [
+    "abd",
+    "basin",
+    "gorus",
+    "iran",
+    "kabin",
+    "konus",
+    "trump",
+    "uyele"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "83218a8694f2"
   }
  },
  "kayit": [
+  "31.12 01:33:35  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): AA · 2026 Dünya Hızlı ve Yıldırım Satranç Şampiyonası'nın ödül töreni yapıl",
+  "31.12 01:31:36  1 yeni haber",
   "31.12 01:16:05  1 yeni haber",
   "31.12 01:04:18  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): NTV · Cenaze dönüşü feci kaza. 3 kişi hayatını kaybetti",
   "31.12 01:01:32  4 yeni haber",
@@ -35536,9 +35570,7 @@
   "28.12 22:02:01  1 yeni haber",
   "28.12 21:41:36  1 yeni haber",
   "28.12 21:31:26  1 yeni haber",
-  "28.12 21:20:03  1 yeni haber",
-  "28.12 21:01:39  1 yeni haber",
-  "28.12 20:46:09  3 yeni haber"
+  "28.12 21:20:03  1 yeni haber"
  ],
  "otomatik": false
 }
