@@ -1,31 +1,5 @@
 {
  "haberler": {
-  "5e70e1592df3": {
-   "id": "5e70e1592df3",
-   "kaynak": "AA",
-   "baslik": "İstanbul Tuzla'daki Aslan Park'ta bulunan hayvanların uygun tesislere nakledilmesine karar verildi",
-   "ozet": "Doğa Koruma ve Milli Parklar Genel Müdürlüğü, Tuzla'daki Aslan Park Hayvanat Bahçesi'nde yapılan denetimlerde mevzuata aykırılıklar tespit edildiğini, hayvanların uygun koşullara sahip başka tesislere nakledilmesine karar verildiğini bildirdi.",
-   "link": "https://www.aa.com.tr/tr/gundem/istanbul-tuzladaki-aslan-parkta-bulunan-hayvanlarin-uygun-tesislere-nakledilmesine-karar-verildi/4172669",
-   "zaman": "2026-12-27T21:22:59+03:00",
-   "kelimeler": [
-    "aslan",
-    "bulun",
-    "daki",
-    "hayva",
-    "istan",
-    "karar",
-    "nakle",
-    "park",
-    "ta",
-    "tesis",
-    "tuzla",
-    "uygun",
-    "veril"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "ae4fe9113023"
-  },
   "50560576bcfc": {
    "id": "50560576bcfc",
    "kaynak": "Hürriyet",
@@ -31504,7 +31478,10 @@
     "yardi"
    ],
    "durum": "yeni",
-   "oncelikli": true
+   "oncelikli": true,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "7c4b2d2a90ef": {
    "id": "7c4b2d2a90ef",
@@ -34956,9 +34933,129 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "aa8ea0721107": {
+   "id": "aa8ea0721107",
+   "kaynak": "TRT Haber",
+   "baslik": "Bakan Çiftçi: Deprem bölgesine 190 milyon lira kaynak aktarıldı",
+   "ozet": "İçişleri Bakanı Mustafa Çiftçi, Van'ın Muradiye ilçesinde meydana gelen depremlerin ardından Uygulama Oteli'nde misafir edilen vatandaşlara hitap ederek, \"Her şey yoluna girinceye kadar sizlerle beraber olacağız.",
+   "link": "https://www.trthaber.com/haber/gundem/bakan-ciftci-deprem-bolgesine-190-milyon-lira-kaynak-aktarildi-968503.html",
+   "zaman": "2026-12-30T21:02:00+03:00",
+   "kelimeler": [
+    "190",
+    "aktar",
+    "bakan",
+    "bolge",
+    "ciftc",
+    "depre",
+    "kayna",
+    "lira",
+    "milyo"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "6388802a2447"
+  },
+  "118b0066f394": {
+   "id": "118b0066f394",
+   "kaynak": "Hürriyet",
+   "baslik": "İstanbul için ulaşımda yılbaşı kararı... Metro kesintisiz, toplu ulaşım ücretsiz",
+   "ozet": "Metro İstanbul, yılbaşı gecesi 9 metro hattında seferlerin sabaha kadar devam edeceğini, bazı tramvay ve füniküler hatlarında ise sefer düzenlemelerine gidildiğini bildirdi.",
+   "link": "https://www.hurriyet.com.tr/gundem/istanbul-icin-ulasimda-yilbasi-karari-metro-kesintisiz-toplu-ulasim-ucretsiz-43432462",
+   "zaman": "2026-12-30T21:09:57+03:00",
+   "kelimeler": [
+    "istan",
+    "karar",
+    "kesin",
+    "metro",
+    "toplu",
+    "ucret",
+    "ulasi",
+    "yilba"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "d6e57a4e4b7d": {
+   "id": "d6e57a4e4b7d",
+   "kaynak": "TRT Haber",
+   "baslik": "BDDK'dan bankacılık işlemlerinde parasal sınır artışı",
+   "ozet": "Bankacılık Düzenleme ve Denetleme Kurumu BDDK, bankaların gayrimenkul değerleme hizmetleri ile kredi işlemlerinde uygulanan parasal sınırları ve oranları güncel ekonomik koşullarla uyumlu hale getirmek amacıyla artırdı.",
+   "link": "https://www.trthaber.com/haber/ekonomi/bddkdan-bankacilik-islemlerinde-parasal-sinir-artisi-968504.html",
+   "zaman": "2026-12-30T21:11:00+03:00",
+   "kelimeler": [
+    "artis",
+    "banka",
+    "bddk",
+    "dan",
+    "islem",
+    "paras",
+    "sinir"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "9c02e93e211f": {
+   "id": "9c02e93e211f",
+   "kaynak": "TRT Haber",
+   "baslik": "2026'da yanıltıcı iddialara karşı 9 dilde 229 açıklama yapıldı",
+   "ozet": "İletişim Başkanlığı, 2026'da kamuoyunu yanıltan iddialara karşı 9 dilde 229 açıklama yapıldığını açıkladı.",
+   "link": "https://www.trthaber.com/haber/gundem/2026da-yaniltici-iddialara-karsi-9-dilde-229-aciklama-yapildi-968505.html",
+   "zaman": "2026-12-30T21:17:00+03:00",
+   "kelimeler": [
+    "2026",
+    "229",
+    "acikl",
+    "dilde",
+    "iddia",
+    "karsi",
+    "yanil",
+    "yapil"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "0a01876d8103": {
+   "id": "0a01876d8103",
+   "kaynak": "Hürriyet",
+   "baslik": "İletişim Başkanlığı, 2026 Dezenformasyonla mücadele raporunu açıkladı",
+   "ozet": "İletişim Başkanlığı, 2026 yılında dezenformasyonla mücadele kapsamında 9 dilde 229 açıklama yapıldığını, 32 bülten hazırlandığını ve 81 ilde farkındalık kampanyaları düzenlendiğini açıkladı.",
+   "link": "https://www.hurriyet.com.tr/gundem/iletisim-baskanligi-2026-dezenformasyonla-mucadele-raporunu-acikladi-43432473",
+   "zaman": "2026-12-30T21:25:44+03:00",
+   "kelimeler": [
+    "2026",
+    "baska",
+    "dezen",
+    "ileti",
+    "mucad",
+    "rapor"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "eb10f09f2239": {
+   "id": "eb10f09f2239",
+   "kaynak": "AA",
+   "baslik": "Alman finans denetleme kurumundan büyüyen siber tehdit uyarısı",
+   "ozet": "Almanya Federal Finansal Denetleme Kurumu (BaFin) Başkanı Mark Branson, finans sektörünün son yıllarda siber saldırılara karşı korumasını güçlendirmesine karşın kırılganlığının arttığını bildirdi.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/alman-finans-denetleme-kurumundan-buyuyen-siber-tehdit-uyarisi/4176177",
+   "zaman": "2026-12-30T21:27:29+03:00",
+   "kelimeler": [
+    "alman",
+    "buyuy",
+    "denet",
+    "finan",
+    "kurum",
+    "siber",
+    "tehdi",
+    "uyari"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "30.12 21:31:52  5 yeni haber",
   "30.12 21:16:10  3 yeni haber",
   "30.12 21:00:28  3 yeni haber",
   "30.12 20:46:15  4 yeni haber",
@@ -35157,8 +35254,7 @@
   "28.12 17:46:28  1 yeni haber",
   "28.12 17:38:57  5 yeni haber",
   "28.12 17:18:06  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): AA · Van'da depremden etkilenen 1625 kişi, otel, yurt ve misafirhanelerde a",
-  "28.12 17:16:08  3 yeni haber",
-  "28.12 17:01:33  6 yeni haber"
+  "28.12 17:16:08  3 yeni haber"
  ],
  "otomatik": false
 }
