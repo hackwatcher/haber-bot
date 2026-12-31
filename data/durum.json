@@ -1,26 +1,5 @@
 {
  "haberler": {
-  "a9bbaefc8e01": {
-   "id": "a9bbaefc8e01",
-   "kaynak": "Hürriyet",
-   "baslik": "Muğla'da kar yağışı! Mahsur kalan 10 kişi kurtarıldı",
-   "ozet": "Muğla'nın Seydikemer ilçesinin yüksek kesimlerinde kar ve tipi etkili oldu. Kar yağışı nedeniyle yaylada mahsur kalan 10 kişi kurtarıldı.",
-   "link": "https://www.hurriyet.com.tr/gundem/muglada-kar-yagisi-mahsur-kalan-10-kisi-kurtarildi-43429138",
-   "zaman": "2026-12-28T06:34:02+03:00",
-   "kelimeler": [
-    "10",
-    "kalan",
-    "kar",
-    "kisi",
-    "kurta",
-    "mahsu",
-    "mugla",
-    "yagis"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "fa8917e8db75"
-  },
   "855ba6e309ab": {
    "id": "855ba6e309ab",
    "kaynak": "Hürriyet",
@@ -34556,7 +34535,10 @@
     "uzatt"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "304cf26aa232": {
    "id": "304cf26aa232",
@@ -35308,9 +35290,81 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "d0f13b523f5d": {
+   "id": "d0f13b523f5d",
+   "kaynak": "TRT Haber",
+   "baslik": "Soykırımcı İsrail, Doğu Kudüs'teki iki köye ait 1012 dönüm araziye el koyma kararını 2029'a kadar uzattı",
+   "ozet": "İşgalci İsrail'in, işgal altındaki Doğu Kudüs'ün Nebi Samuel ve Beyt İksa köylerine ait 1012 dönüm araziye el koyma kararının süresini 2029 sonuna kadar uzattığı bildirildi.",
+   "link": "https://www.trthaber.com/haber/dunya/soykirimci-israil-dogu-kudusteki-iki-koye-ait-1012-donum-araziye-el-koyma-kararini-2029a-kadar-uzatti-968528.html",
+   "zaman": "2026-12-31T06:23:00+03:00",
+   "kelimeler": [
+    "1012",
+    "2029",
+    "ait",
+    "arazi",
+    "dogu",
+    "donum",
+    "el",
+    "iki",
+    "israi",
+    "karar",
+    "koye",
+    "koyma",
+    "kudus",
+    "soyki",
+    "teki",
+    "uzatt"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "b456c681657e"
+  },
+  "d3a1150137e0": {
+   "id": "d3a1150137e0",
+   "kaynak": "TRT Haber",
+   "baslik": "İngiltere, Normandiya kıyılarında düzensiz göçle mücadele eden Fransız polisini finanse edecek",
+   "ozet": "İngiltere'nin finanse edeceği yeni Fransız polis birimi, İngiltere'ye geçmek için Manş Denizi'nin en dar noktası dışında kalan Normandiya bölgesinden harekete geçecek düzensiz göçmenleri engelleme görevi yürütecek.",
+   "link": "https://www.trthaber.com/haber/dunya/ingiltere-normandiya-kiyilarinda-duzensiz-gocle-mucadele-eden-fransiz-polisini-finanse-edecek-968529.html",
+   "zaman": "2026-12-31T06:25:00+03:00",
+   "kelimeler": [
+    "duzen",
+    "edece",
+    "eden",
+    "finan",
+    "frans",
+    "gocle",
+    "ingil",
+    "kiyil",
+    "mucad",
+    "norma",
+    "polis"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "7208a710f6e2": {
+   "id": "7208a710f6e2",
+   "kaynak": "TRT Haber",
+   "baslik": "Süpermarkete siber saldırının maliyeti 647 milyon doları",
+   "ozet": "Avustralyalı perakende devi Woolworths, çevrim içi işlemlerini durdurmak zorunda kaldığı siber saldırının ardından bu ay 1 milyar Avustralya doları 647 milyon ABD doları zarar ettiğini açıkladı.",
+   "link": "https://www.trthaber.com/haber/turkiye/supermarkete-siber-saldirinin-maliyeti-647-milyon-dolari-968530.html",
+   "zaman": "2026-12-31T06:36:00+03:00",
+   "kelimeler": [
+    "647",
+    "dolar",
+    "maliy",
+    "milyo",
+    "saldi",
+    "siber",
+    "super"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "31.12 06:46:17  2 yeni haber",
   "31.12 06:31:52  3 yeni haber",
   "31.12 05:46:13  1 yeni haber",
   "31.12 05:16:09  2 yeni haber",
@@ -35509,8 +35563,7 @@
   "29.12 00:04:19  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Story + Facebook_reels): XHABER · Milli gururumuz Arda Güler'in 2 ödül birden kazandığı törenden paylaşı",
   "29.12 00:01:36  2 yeni haber",
   "28.12 23:46:22  4 yeni haber",
-  "28.12 23:31:29  5 yeni haber",
-  "28.12 23:01:37  3 yeni haber"
+  "28.12 23:31:29  5 yeni haber"
  ],
  "otomatik": false
 }
