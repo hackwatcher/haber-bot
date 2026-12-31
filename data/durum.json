@@ -36551,7 +36551,8 @@
     "tekno"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "5a08f57cfbe3": {
    "id": "5a08f57cfbe3",
@@ -38602,9 +38603,61 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "664b4869d042": {
+   "id": "664b4869d042",
+   "kaynak": "Hürriyet",
+   "baslik": "Bakan Kacır'dan 2027 mesajı: Millî Teknoloji Hamlesi’nde hızlandığı bir yıl olacak",
+   "ozet": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, Türkiye’nin üretim, teknoloji ve inovasyon odaklı kalkınma yolculuğunun kararlılıkla sürdüğünü belirterek, “2027 Türkiye’nin Millî Teknoloji Hamlesi’nde hızlandığı bir yıl olacak.” ifadesini kullandı.",
+   "link": "https://www.hurriyet.com.tr/gundem/bakan-kacirdan-2027-mesaji-milli-teknoloji-hamlesinde-hizlandigi-bir-yil-olacak-43433607",
+   "zaman": "2026-12-31T18:45:00+03:00",
+   "kelimeler": [
+    "2027",
+    "bakan",
+    "dan",
+    "hamle",
+    "hizla",
+    "kacir",
+    "mesaj",
+    "milli",
+    "nde",
+    "olaca",
+    "tekno",
+    "yil"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "454ba085ed04"
+  },
+  "e22038254e11": {
+   "id": "e22038254e11",
+   "kaynak": "Hürriyet",
+   "baslik": "MTV, pasaport, ehliyet ve cep telefonu vergileri… yeni yılın yergi ve harç artışları Resmi Gazete'de yayımlandı",
+   "ozet": "RESMİ Gazete'de yayımlanan harç ve vergi artışlarına göre yurt dışına çıkış harcı bin 250 TL'den bin 590 TL'ye, imei kayıt ücreti 54 bin 258 TL'den 69 bin 358 TL'ye, Özel İletişim Vergisi 700 TL'den 890 TL'ye çıkarıldı.",
+   "link": "https://www.hurriyet.com.tr/gundem/mtv-pasaport-ehliyet-ve-cep-telefonu-vergileri-yeni-yilin-yergi-ve-harc-artislari-resmi-gazetede-yayimlandi-43433711",
+   "zaman": "2026-12-31T20:54:00+03:00",
+   "kelimeler": [
+    "artis",
+    "cep",
+    "ehliy",
+    "gazet",
+    "harc",
+    "mtv",
+    "pasap",
+    "resmi",
+    "telef",
+    "vergi",
+    "yayim",
+    "yeni",
+    "yergi",
+    "yilin"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
   }
  },
  "kayit": [
+  "31.12 22:01:51  1 yeni haber",
   "31.12 22:01:19  1 yeni haber",
   "31.12 21:46:08  6 yeni haber",
   "31.12 21:31:21  5 yeni haber",
@@ -38803,8 +38856,7 @@
   "29.12 19:31:41  2 yeni haber",
   "29.12 19:16:19  4 yeni haber",
   "29.12 19:02:04  1 yeni haber",
-  "29.12 18:31:25  7 yeni haber",
-  "29.12 18:16:26  3 yeni haber"
+  "29.12 18:31:25  7 yeni haber"
  ],
  "otomatik": false
 }
