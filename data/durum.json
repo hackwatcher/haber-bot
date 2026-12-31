@@ -1,30 +1,5 @@
 {
  "haberler": {
-  "acdcd2ef599a": {
-   "id": "acdcd2ef599a",
-   "kaynak": "TRT Haber",
-   "baslik": "İran Ordusu: Hürmüz Boğazı'nda ABD'ye ait MQM170 tipi İHA düşürüldü",
-   "ozet": "İran ordusu, ABD'ye ait MQM170 tipi insansız hava aracının İHA Hürmüz Boğazı'ndaki Keşm Adası'nın güneyinde yerli elektronik harp sistemleriyle düşürüldüğünü duyurdu.",
-   "link": "https://www.trthaber.com/haber/dunya/iran-ordusu-hurmuz-bogazinda-abdye-ait-mqm-170-tipi-iha-dusuruldu-968068.html",
-   "zaman": "2026-12-28T05:14:00+03:00",
-   "kelimeler": [
-    "abd",
-    "ait",
-    "bogaz",
-    "dusur",
-    "hurmu",
-    "iha",
-    "iran",
-    "mqm17",
-    "nda",
-    "ordus",
-    "tipi",
-    "ye"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "4e0a872c0c44"
-  },
   "a9bbaefc8e01": {
    "id": "a9bbaefc8e01",
    "kaynak": "Hürriyet",
@@ -34972,7 +34947,8 @@
     "yuvar"
    ],
    "durum": "yeni",
-   "oncelikli": true
+   "oncelikli": true,
+   "diger_kaynaklar": []
   },
   "96595cc23dec": {
    "id": "96595cc23dec",
@@ -35147,9 +35123,70 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "f76c8e6b0970"
+  },
+  "74af9beb3979": {
+   "id": "74af9beb3979",
+   "kaynak": "TRT Haber",
+   "baslik": "Kars'ta otomobil şarampole yuvarlandı: 3 ölü, 3 yaralı",
+   "ozet": "Kars'ın Kağızman ilçesinde cenazeden dönenleri taşıyan otomobil şarampole yuvarlandı. Kazada 3 kişi hayatını kaybetti, 3 kişi ağır yaralandı.",
+   "link": "https://www.trthaber.com/haber/turkiye/karsta-otomobil-sarampole-yuvarlandi-3-olu-3-yarali-968521.html",
+   "zaman": "2026-12-31T02:19:00+03:00",
+   "kelimeler": [
+    "kars",
+    "olu",
+    "otomo",
+    "saram",
+    "ta",
+    "yaral",
+    "yuvar"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "347a1a4c4845"
+  },
+  "2d79835279dc": {
+   "id": "2d79835279dc",
+   "kaynak": "AA",
+   "baslik": "Sudan'da Al Jazeera kameramanı İHA saldırısında hayatını kaybetti",
+   "ozet": "Al Jazeera kameramanı Ettayyib Hasan'ın, ordu ile Hızlı Destek Kuvvetleri (HDK) arasında çatışmaların sürdüğü Sudan'da insansız hava aracı (İHA) saldırısında hayatını kaybettiği bildirildi.",
+   "link": "https://www.aa.com.tr/tr/dunya/sudanda-al-jazeera-kameramani-iha-saldirisinda-hayatini-kaybetti/4176355",
+   "zaman": "2026-12-31T04:47:02+03:00",
+   "kelimeler": [
+    "al",
+    "hayat",
+    "iha",
+    "jazee",
+    "kamer",
+    "kaybe",
+    "saldi",
+    "sudan"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "8dc13fcbb207": {
+   "id": "8dc13fcbb207",
+   "kaynak": "Sözcü",
+   "baslik": "Eğitime kar engeli! Tatil kararları peş peşe geldi",
+   "ozet": "",
+   "link": "https://www.sozcu.com.tr/egitime-kar-engeli-tatil-kararlari-pes-pese-geldi-p395050",
+   "zaman": "2026-12-31T05:00:12+03:00",
+   "kelimeler": [
+    "egiti",
+    "engel",
+    "geldi",
+    "kar",
+    "karar",
+    "pes",
+    "pese",
+    "tatil"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "31.12 05:16:09  2 yeni haber",
   "31.12 04:31:22  1 yeni haber",
   "31.12 03:38:35  1 yeni haber",
   "31.12 02:46:29  2 yeni haber",
@@ -35348,8 +35385,7 @@
   "28.12 23:31:29  5 yeni haber",
   "28.12 23:01:37  3 yeni haber",
   "28.12 22:46:14  1 yeni haber",
-  "28.12 22:31:17  1 yeni haber",
-  "28.12 22:16:20  3 yeni haber"
+  "28.12 22:31:17  1 yeni haber"
  ],
  "otomatik": false
 }
