@@ -1,32 +1,5 @@
 {
  "haberler": {
-  "3aa1ed418ec9": {
-   "id": "3aa1ed418ec9",
-   "kaynak": "TRT Haber",
-   "baslik": "Gazze Sağlık Bakanlığı Genel Müdürü Burş: Ey dünya, 75 bin şehide ulaştık",
-   "ozet": "Gazze'deki Sağlık Bakanlığı Genel Müdürü Münir elBurş, İsrail'in 3 yıl 2 ayı aşkın süredir Gazze Şeridi'nde yürüttüğü soykırımda can kaybının 75 bine ulaştığını belirterek, İslam alemine ve uluslararası topluma harekete geçme çağrısında bulundu.",
-   "link": "https://www.trthaber.com/haber/dunya/gazze-saglik-bakanligi-genel-muduru-burs-ey-dunya-75-bin-sehide-ulastik-968180.html",
-   "zaman": "2026-12-29T00:37:00+03:00",
-   "kelimeler": [
-    "75",
-    "bakan",
-    "bin",
-    "burs",
-    "dunya",
-    "ey",
-    "gazze",
-    "genel",
-    "mudur",
-    "sagli",
-    "sehid",
-    "ulast"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "AA"
-   ]
-  },
   "7fd1f295ae90": {
    "id": "7fd1f295ae90",
    "kaynak": "XHABER",
@@ -23760,7 +23733,8 @@
     "yilba"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "1e52446458ac": {
    "id": "1e52446458ac",
@@ -39106,9 +39080,98 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "9b1d90249def"
+  },
+  "6a96954e0c83": {
+   "id": "6a96954e0c83",
+   "kaynak": "Hürriyet",
+   "baslik": "KAAN yılın son gününde de gökyüzündeydi... İlk kez iniş takımları kapalı uçtu",
+   "ozet": "KAAN'ın seri üretim konfigürasyonuna esas teşkil edecek P1 prototipi, ilk uçuşundan 1 hafta sonra ikinci uçuşunu yaptı. Cumhurbaşkanlığı Savunma Sanayii Başkanı Haluk Görgün, \"Milli Muharip Uçağımız KAAN, bugün gerçekleştirdiği test uçuşunda iniş takımlarını başarıyla kapattı.",
+   "link": "https://www.hurriyet.com.tr/gundem/kaan-yilin-son-gununde-de-gokyuzundeydi-ilk-kez-inis-takimlari-kapali-uctu-43433875",
+   "zaman": "2027-01-01T00:22:00+03:00",
+   "kelimeler": [
+    "gokyu",
+    "gunun",
+    "ilk",
+    "inis",
+    "kaan",
+    "kapal",
+    "kez",
+    "takim",
+    "uctu",
+    "yilin"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "9b1d90249def"
+  },
+  "e4620d0259f1": {
+   "id": "e4620d0259f1",
+   "kaynak": "XHABER",
+   "baslik": "Yiğit Çalışkan, abartılı yılbaşı kutlama videosunu yayınladı.",
+   "ozet": "",
+   "link": "https://t.me/sahinozkan000/31628",
+   "zaman": "2027-01-01T00:30:40+03:00",
+   "tg_kanal": "sahinozkan000",
+   "tg_metin": "Yiğit Çalışkan, abartılı yılbaşı kutlama videosunu yayınladı.",
+   "tg_foto_url": "https://cdn4.telesco.pe/file/d1lORTwKvDQIJ9Et4orhuR4sJ7ykvG5IfNXy6VMj7Miz5rfCzdcDj4ATkvx6ogM4VSWaFP8u28QDxnDbuhkj1qZjcggFNkqvPNWnrmdjulRbuhUK8bBlJxaw-7KNSS4jmzC4gcCsledr6vbG8ntIq6b-sxrtkbuzwGv_10nUf5l3ZV95Gfh7epzxlrl7sz1vc5Uqxg-IjTygpD4F8TAoYk7YWC61Zl53Ukj228Qfy8d7ZI2s_7LoqKSDicXHXoXND4DqlmWZBG8_oZad67Cujl9uAgqMOIlN6pJBMQlCfkBvNTGL-xakIBTeUM-b9iIzcci6XBSHzTr3dl4c_rnezA",
+   "tg_video_url": "",
+   "kelimeler": [
+    "abart",
+    "calis",
+    "kutla",
+    "video",
+    "yayin",
+    "yigit",
+    "yilba"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "99771ca9b964"
+  },
+  "0ca17dccb60e": {
+   "id": "0ca17dccb60e",
+   "kaynak": "NTV",
+   "baslik": "Galata'da Filistin'e destek yürüyüşü: Hangi yollar kapalı olacak?",
+   "ozet": "İsrail'in Gazze'de saldırılarını sürdürdüğü, Filistin'de sadece 2026 yılında 1563 kişinin hayatını kaybettiği bildirilirken, İstanbul'da yeni yılın ilk gününde Filistin'e destek yürüyüşü düzenlendi.",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-galatada-filistine-destek-yuruyusu-hangi-yollar-kapali-olacak-1758193",
+   "zaman": "2027-01-01T00:33:47+03:00",
+   "kelimeler": [
+    "deste",
+    "filis",
+    "galat",
+    "hangi",
+    "kapal",
+    "olaca",
+    "yolla",
+    "yuruy"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "230784fb9c66": {
+   "id": "230784fb9c66",
+   "kaynak": "XHABER",
+   "baslik": "Oğuzhan Alpdoğan'ın yılbaşı tiplemesi:",
+   "ozet": "\"Yılbaşında balkonda havai fişekleri izleyip evdekilere haber vermeye giden model.\"",
+   "link": "https://t.me/sahinozkan000/31629",
+   "zaman": "2027-01-01T00:34:55+03:00",
+   "tg_kanal": "sahinozkan000",
+   "tg_metin": "Oğuzhan Alpdoğan'ın yılbaşı tiplemesi:\n\"Yılbaşında balkonda havai fişekleri izleyip evdekilere haber vermeye giden model.\"",
+   "tg_foto_url": "https://cdn4.telesco.pe/file/jIAGUo9l-aoU17-uxNBEMBTarhTY8KqfGWKgMpsTdxNWsCTm6zFFAjDu6tv4wGSjXOlJr3OYEu4VeDEuBudHpnSPWZ-xG5DwJkJIDc-W3g5bJ-7a0CnzL-UsTSgFPCEEF9wviGJisqRNaH2290TyXM9_nOXE4ei_BRzf2BwlpE9ss1ubnyODQSLoRXb91rdnZNZBc8cjqcEu9pss_MQgpJcXl19AnUn0mg8BGFDuqoBIdwsgPqmW5ska4vJCPmv71s9SdSk69MkwNWdj60ld48xT8GLu72DmL5VMhE8AUhvXKDh3HAJGwlHOCxlINh8VrNMWnuuvhc_guOEYQe5iWQ",
+   "tg_video_url": "https://cdn4.telesco.pe/file/caa4dbea76.mp4?token=EVtUx2o8k_ee9i8rng9leFjABNuzJoBmcXyM3_CploVrFufX3uf1dX4rRzXqT8CJIO-X6Z8vvyx72Fe6DbKJG1M1qUDd9tS_d2WnSmw0PhIOx4_fSLAvjSti5QnHlMGBnAZLsggWNggAXFSRh_AV21rb2PEZE0QwbCJVxJdYUy_2ITzqdDBCiStMxrDkey7yJ7mV75twcCu7J8UbtbYohZKyv8iNrhx-07Vi-c9otZeQf6k1rKhT9tNkcrEmkhkflWj1ulyfh0SR7RvhHcOwmF2eShTt7X7u0wGxg1bfrtC62_8pigpDnKMySNWbPyxIw5bVLHZc_kDwwXlQE5DSXw",
+   "kelimeler": [
+    "alpdo",
+    "in",
+    "oguzh",
+    "tiple",
+    "yilba"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "01.01 00:46:05  2 yeni haber",
   "01.01 00:33:36  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): TRT Haber · 23 kişinin öldüğü otobüs kazasının sürücüsü tedavisinin ardından gözal",
   "01.01 00:31:17  3 yeni haber",
   "01.01 00:16:08  1 yeni haber",
@@ -39307,8 +39370,7 @@
   "29.12 22:31:22  4 yeni haber",
   "29.12 22:16:09  4 yeni haber",
   "29.12 22:01:34  3 yeni haber",
-  "29.12 21:46:07  3 yeni haber",
-  "29.12 21:16:44  3 yeni haber"
+  "29.12 21:46:07  3 yeni haber"
  ],
  "otomatik": false
 }
