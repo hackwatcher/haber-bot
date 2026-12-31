@@ -1,25 +1,5 @@
 {
  "haberler": {
-  "8b866cf232c9": {
-   "id": "8b866cf232c9",
-   "kaynak": "AA",
-   "baslik": "Trendyol Süper Lig'in 17. hafta programında değişiklik",
-   "ozet": "Futbolda Ziraat Türkiye Kupası son 16 turu maçları nedeniyle Trendyol Süper Lig'in 17. hafta programında değişikliğe gidildi.",
-   "link": "https://www.aa.com.tr/tr/spor/trendyol-super-ligin-17-hafta-programinda-degisiklik/4173762",
-   "zaman": "2026-12-28T18:03:55+03:00",
-   "kelimeler": [
-    "17",
-    "degis",
-    "hafta",
-    "in",
-    "lig",
-    "progr",
-    "super",
-    "trend"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "0edaad4f9ab2": {
    "id": "0edaad4f9ab2",
    "kaynak": "AA",
@@ -17354,7 +17334,11 @@
     "yilba"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "AA",
+    "Hürriyet"
+   ]
   },
   "d973c840805a": {
    "id": "d973c840805a",
@@ -37177,9 +37161,72 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "c4e580038aa2"
+  },
+  "a81d0f106533": {
+   "id": "a81d0f106533",
+   "kaynak": "AA",
+   "baslik": "Türkiye genelinde 80 bin 243 sağlık çalışanı görev başında",
+   "ozet": "Sağlık Bakanı Kemal Memişoğlu, 1094 sağlık tesisinde 8 bin 540 ekip ve 80 bin 243 sağlık neferiyle kesintisiz hizmet sunulduğunu bildirdi.",
+   "link": "https://www.aa.com.tr/tr/gundem/turkiye-genelinde-80-bin-243-saglik-calisani-gorev-basinda-/4177220",
+   "zaman": "2026-12-31T17:56:17+03:00",
+   "kelimeler": [
+    "243",
+    "80",
+    "basin",
+    "bin",
+    "calis",
+    "genel",
+    "gorev",
+    "sagli",
+    "turki"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "4bb4117b8207": {
+   "id": "4bb4117b8207",
+   "kaynak": "AA",
+   "baslik": "İçişleri Bakanı Çiftçi, yılbaşında görevli personele telsizden seslendi",
+   "ozet": "İçişleri Bakanı Mustafa Çiftçi, yılbaşında görevi başındaki İçişleri Bakanlığı, emniyet, jandarma ve sahil güvenlik teşkilatı personeline telsizden seslendi.",
+   "link": "https://www.aa.com.tr/tr/gundem/icisleri-bakani-ciftci-yilbasinda-gorevli-personele-telsizden-seslendi/4177230",
+   "zaman": "2026-12-31T18:07:19+03:00",
+   "kelimeler": [
+    "bakan",
+    "ciftc",
+    "gorev",
+    "icisl",
+    "perso",
+    "sesle",
+    "telsi",
+    "yilba"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "52e9909aceb3"
+  },
+  "d46905935a71": {
+   "id": "d46905935a71",
+   "kaynak": "Hürriyet",
+   "baslik": "Bakan Çiftçi, yılbaşında görevli personele telsizden seslendi",
+   "ozet": "İçişleri Bakanı Mustafa Çiftçi, yılbaşında görevi başındaki İçişleri Bakanlığı, emniyet, jandarma ve sahil güvenlik teşkilatı personeline telsizden seslendi.",
+   "link": "https://www.hurriyet.com.tr/gundem/bakan-ciftci-yilbasinda-gorevli-personele-telsizden-seslendi-43433582",
+   "zaman": "2026-12-31T18:11:34+03:00",
+   "kelimeler": [
+    "bakan",
+    "ciftc",
+    "gorev",
+    "perso",
+    "sesle",
+    "telsi",
+    "yilba"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "52e9909aceb3"
   }
  },
  "kayit": [
+  "31.12 18:16:09  1 yeni haber",
   "31.12 18:01:35  1 yeni haber",
   "31.12 17:46:44  1 yeni haber",
   "31.12 17:39:09  9 yeni haber",
@@ -37378,8 +37425,7 @@
   "29.12 15:18:21  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): TRT Haber · Cumhurbaşkanı Erdoğan: Türkiye'ye çok nitelikli, çok şahsiyetli ufuk v",
   "29.12 15:16:20  6 yeni haber",
   "29.12 15:01:34  4 yeni haber",
-  "29.12 14:46:07  8 yeni haber",
-  "29.12 14:31:33  5 yeni haber"
+  "29.12 14:46:07  8 yeni haber"
  ],
  "otomatik": false
 }
