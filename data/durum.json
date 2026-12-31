@@ -1,52 +1,5 @@
 {
  "haberler": {
-  "cf9e77ed5367": {
-   "id": "cf9e77ed5367",
-   "kaynak": "AA",
-   "baslik": "Van'da Mehmetçik, dondurucu soğukta sınır hattında vatan nöbeti tutuyor",
-   "ozet": "Van'ın Özalp ilçesinde 2 bin 345 rakımlı hudut karakolunda görevli birlikler, çetin geçen kış koşullarına rağmen terör, yasa dışı göç ve kaçakçılıkla mücadeleyi sürdürüyor.",
-   "link": "https://www.aa.com.tr/tr/gundem/vanda-mehmetcik-dondurucu-sogukta-sinir-hattinda-vatan-nobeti-tutuyor/4172925",
-   "zaman": "2026-12-28T10:18:47+03:00",
-   "kelimeler": [
-    "dondu",
-    "hatti",
-    "mehme",
-    "nobet",
-    "sinir",
-    "soguk",
-    "tutuy",
-    "van",
-    "vatan"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "Hürriyet"
-   ]
-  },
-  "35e26d3aad9f": {
-   "id": "35e26d3aad9f",
-   "kaynak": "NTV",
-   "baslik": "Trump: Küba'ya önleyici saldırı başlattık",
-   "ozet": "ABD Başkanı Donald Trump, Küba'ya önleyici saldırı başlattıklarını belirterek, \"Havana limanında askeri tesisi ve deniz üssünü yok ettik.\" dedi.",
-   "link": "https://www.ntv.com.tr/turkiye/trump-kubaya-onleyici-saldiri-baslattik-1757585",
-   "zaman": "2026-12-28T10:30:31+03:00",
-   "kelimeler": [
-    "basla",
-    "kuba",
-    "onley",
-    "saldi",
-    "trump",
-    "ya"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "AA",
-    "BBC Türkçe",
-    "TRT Haber"
-   ]
-  },
   "525f4fb739a7": {
    "id": "525f4fb739a7",
    "kaynak": "AA",
@@ -135,31 +88,6 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "35e26d3aad9f"
-  },
-  "428b5afbb5a1": {
-   "id": "428b5afbb5a1",
-   "kaynak": "AA",
-   "baslik": "Trump'ın çip ihracatına dair tasarının Üçüncü Dünya Savaşı'nı tetiklemesinden endişelendiği iddiası",
-   "ozet": "ABD Başkanı Donald Trump'ın, gelişmiş çiplerin ihracatındaki kısıtlamaları sıkılaştıran yasa tasarısının Çin'i Tayvan'a saldırmaya teşvik edebileceği ve Üçüncü Dünya Savaşı'nı tetikleyebileceği endişesini Kongre üyelerine ilettiği iddia edildi.",
-   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/trumpin-cip-ihracatina-dair-tasarinin-ucuncu-dunya-savasini-tetiklemesinden-endiselendigi-iddiasi/4172940",
-   "zaman": "2026-12-28T10:23:43+03:00",
-   "kelimeler": [
-    "cip",
-    "dair",
-    "dunya",
-    "endis",
-    "iddia",
-    "ihrac",
-    "in",
-    "ni",
-    "savas",
-    "tasar",
-    "tetik",
-    "trump",
-    "ucunc"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
   },
   "c1ac819969c7": {
    "id": "c1ac819969c7",
@@ -35924,7 +35852,10 @@
     "zorun"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "fd3e9075273e": {
    "id": "fd3e9075273e",
@@ -35949,9 +35880,159 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "d362f29f0c4e": {
+   "id": "d362f29f0c4e",
+   "kaynak": "TRT Haber",
+   "baslik": "100 ve üzeri çalışanı bulunan iş yerlerine otomatik şok cihazı zorunluluğu",
+   "ozet": "İş yerlerinde 100 ve üzeri çalışan bulunması durumunda, ani kalp durmalarına erken müdahale amacıyla taşınabilir otomatik şok cihazı OED bulundurulması zorunlu hale getirildi.",
+   "link": "https://www.trthaber.com/haber/ekonomi/100-ve-uzeri-calisani-bulunan-is-yerlerine-otomatik-sok-cihazi-zorunlulugu-968568.html",
+   "zaman": "2026-12-31T10:09:00+03:00",
+   "kelimeler": [
+    "100",
+    "bulun",
+    "calis",
+    "cihaz",
+    "is",
+    "otoma",
+    "sok",
+    "uzeri",
+    "yerle",
+    "zorun"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "2e654213bd09"
+  },
+  "9064d5af99fe": {
+   "id": "9064d5af99fe",
+   "kaynak": "Hürriyet",
+   "baslik": "Bursa'da kaçak ve sahte içki ele geçirildi: 4 kişi gözaltına alındı",
+   "ozet": "Bursa'da yılbaşı öncesi düzenlenen operasyonlarda 280 şişe kaçak ve sahte içki ile 2 bin 750 litre etil alkol ele geçirildi; 4 şüpheli gözaltına alındı.",
+   "link": "https://www.hurriyet.com.tr/gundem/bursada-kacak-ve-sahte-icki-ele-gecirildi-4-kisi-gozaltina-alindi-43432761",
+   "zaman": "2026-12-31T10:10:17+03:00",
+   "kelimeler": [
+    "alind",
+    "bursa",
+    "ele",
+    "gecir",
+    "gozal",
+    "icki",
+    "kacak",
+    "kisi",
+    "sahte"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "f219d7332c8a": {
+   "id": "f219d7332c8a",
+   "kaynak": "AA",
+   "baslik": "ABD'de yapay zeka laboratuvarlarının matematiksel keşiflerinin bazı şifrelemeleri riske attığı belirlendi",
+   "ozet": "ABD'de istihbarat ve siber güvenlik kurumları, gelişmiş yapay zeka laboratuvarlarının matematiksel keşiflerinin geleneksel şifreleme yöntemlerinden bazılarını riske attığını belirledi.",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/abdde-yapay-zeka-laboratuvarlarinin-matematiksel-kesiflerinin-bazi-sifrelemeleri-riske-attigi-belirlendi/4176469",
+   "zaman": "2026-12-31T10:10:59+03:00",
+   "kelimeler": [
+    "abd",
+    "attig",
+    "bazi",
+    "belir",
+    "kesif",
+    "labor",
+    "matem",
+    "riske",
+    "sifre",
+    "yapay",
+    "zeka"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "31dab07550fa": {
+   "id": "31dab07550fa",
+   "kaynak": "TRT Haber",
+   "baslik": "Başkentte Atakule'ye Filistin kefiyesi asıldı",
+   "ozet": "Ankara'nın simge yapılarından Atakule'ye Gazze soykırımına dikkati çekmek amacıyla Filistin kefiyesi asıldı.",
+   "link": "https://www.trthaber.com/haber/turkiye/baskentte-atakuleye-filistin-kefiyesi-asildi-968569.html",
+   "zaman": "2026-12-31T10:15:00+03:00",
+   "kelimeler": [
+    "asild",
+    "ataku",
+    "baske",
+    "filis",
+    "kefiy",
+    "ye"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "f43b5785ac1d": {
+   "id": "f43b5785ac1d",
+   "kaynak": "BBC Türkçe",
+   "baslik": "Trump, Çin otomobillerinin ABD pazarına girişini yasaklayan yasayı imzaladı",
+   "ozet": "Washington'ın son on yıllarda otomotiv sektörüne yönelik en büyük adımlarından biri olan bu önlem, ulusal güvenlik ve istihdam konusunda endişelerin dile getirilmesinin ardından geldi.",
+   "link": "https://www.bbc.com/turkce/articles/c670058zzqnko",
+   "zaman": "2026-12-31T10:18:04+03:00",
+   "kelimeler": [
+    "abd",
+    "cin",
+    "giris",
+    "imzal",
+    "otomo",
+    "pazar",
+    "trump",
+    "yasak",
+    "yasay"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "47b530854128": {
+   "id": "47b530854128",
+   "kaynak": "NTV",
+   "baslik": "Osmaniye'de deprem mi oldu? Az önce deprem Osmaniye'de nerede oldu? Osmaniye deprem Kandilli ve AFAD son depremler listesi 31 Aralık 2026",
+   "ozet": "Son dakika Osmaniye deprem haberleri.. Osmaniye'de deprem mi oldu? Az önce deprem Osmaniye'de nerede oldu? Osmaniye Kandilli ve AFAD son depremler.. 31 Aralık 2026 Osmaniye deprem son dakika haberleri haberin detayında... Artçı deprem mi oldu Osmaniye'de?",
+   "link": "https://www.ntv.com.tr/turkiye/son-dakika-osmaniyede-deprem-mi-oldu-az-once-deprem-osmaniyede-nerede-oldu-osmaniye-deprem-kandilli-ve-afad-son-depremler-listesi-31-aralik-2026-1758111",
+   "zaman": "2026-12-31T10:20:00+03:00",
+   "kelimeler": [
+    "2026",
+    "31",
+    "afad",
+    "arali",
+    "az",
+    "depre",
+    "kandi",
+    "liste",
+    "nered",
+    "osman"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "0de592905525"
+  },
+  "bdefa309eaff": {
+   "id": "bdefa309eaff",
+   "kaynak": "AA",
+   "baslik": "Sırbistan'da mühimmat fabrikasındaki patlamada ölü sayısı 21'e yükseldi",
+   "ozet": "Sırbistan'ın başkenti Belgrad yakınlarındaki Baric'te faaliyet gösteren mühimmat fabrikasında meydana gelen patlamada hayatını kaybedenlerin sayısı 21'e çıktı.",
+   "link": "https://www.aa.com.tr/tr/dunya/sirbistanda-muhimmat-fabrikasindaki-patlamada-olu-sayisi-21e-yukseldi/4176492",
+   "zaman": "2026-12-31T10:25:04+03:00",
+   "kelimeler": [
+    "21",
+    "fabri",
+    "muhim",
+    "olu",
+    "patla",
+    "sayis",
+    "sirbi",
+    "yukse"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "31.12 10:31:24  5 yeni haber",
   "31.12 10:16:41  5 yeni haber",
   "31.12 10:01:41  3 yeni haber",
   "31.12 09:46:10  7 yeni haber",
@@ -36150,8 +36231,7 @@
   "29.12 07:16:06  13 yeni haber",
   "29.12 07:02:54  Paylaşıldı (otomatik, tek kart + Reels + Facebook_reels): NTV · Özgür Özel'den cumhurbaşkanı adayı açıklaması. \"En güçlü aday kimse o ",
   "29.12 07:01:36  4 yeni haber",
-  "29.12 06:46:34  2 yeni haber",
-  "29.12 06:16:41  1 yeni haber"
+  "29.12 06:46:34  2 yeni haber"
  ],
  "otomatik": false
 }
