@@ -1,24 +1,5 @@
 {
  "haberler": {
-  "cd2de271eece": {
-   "id": "cd2de271eece",
-   "kaynak": "AA",
-   "baslik": "ABD'nin saldırısının ardından Kübalılar yaşadıklarını anlattı",
-   "ozet": "ABD'nin Küba'nın başkenti Havana'ya düzenlediği hava saldırısının ardından yıkımın boyutları ortaya çıkarken, Kübalılar yaşadıklarını dile getirdi.",
-   "link": "https://www.aa.com.tr/tr/dunya/abdnin-saldirisinin-ardindan-kubalilar-yasadiklarini-anlatti/4173984",
-   "zaman": "2026-12-28T22:27:43+03:00",
-   "kelimeler": [
-    "abd",
-    "anlat",
-    "ardin",
-    "kubal",
-    "nin",
-    "saldi",
-    "yasad"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "ee62c737d376": {
    "id": "ee62c737d376",
    "kaynak": "AA",
@@ -22317,7 +22298,10 @@
     "temas"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "AA"
+   ]
   },
   "723e6253ec7e": {
    "id": "723e6253ec7e",
@@ -38574,9 +38558,220 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "b7550064b709"
+  },
+  "63ba044f46b5": {
+   "id": "63ba044f46b5",
+   "kaynak": "Hürriyet",
+   "baslik": "Bakan Kacır'dan 2027 mesajı: Türkiye'nin Millî Teknoloji Hamlesi’nde hızlandığı bir yıl olacak",
+   "ozet": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, Türkiye’nin üretim, teknoloji ve inovasyon odaklı kalkınma yolculuğunun kararlılıkla sürdüğünü belirterek, “2027 Türkiye’nin Millî Teknoloji Hamlesi’nde hızlandığı bir yıl olacak.” ifadesini kullandı.",
+   "link": "https://www.hurriyet.com.tr/gundem/bakan-kacirdan-2027-mesaji-turkiyenin-milli-teknoloji-hamlesinde-hizlandigi-bir-yil-olacak-43433607",
+   "zaman": "2026-12-31T18:45:00+03:00",
+   "kelimeler": [
+    "2027",
+    "bakan",
+    "dan",
+    "hamle",
+    "hizla",
+    "kacir",
+    "mesaj",
+    "milli",
+    "nde",
+    "nin",
+    "olaca",
+    "tekno",
+    "turki",
+    "yil"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "454ba085ed04"
+  },
+  "634540a5c2b4": {
+   "id": "634540a5c2b4",
+   "kaynak": "AA",
+   "baslik": "İtalya'da siber saldırı endişesiyle bazı bankaların çevrim içi hizmetleri yılbaşı tatilinde durduruldu",
+   "ozet": "İtalya'da bankalara dijital altyapı sunan CSE, sistemlerinde yapılacak olağanüstü bakım çalışması nedeniyle yılbaşı tatili boyunca çevrim içi hizmetlerini 3 günü aşkın süreyle durduracağını açıkladı.",
+   "link": "https://www.aa.com.tr/tr/dunya/italyada-siber-saldiri-endisesiyle-bazi-bankalarin-cevrim-ici-hizmetleri-yilbasi-tatilinde-durduruldu/4177390",
+   "zaman": "2026-12-31T21:18:30+03:00",
+   "kelimeler": [
+    "banka",
+    "bazi",
+    "cevri",
+    "durdu",
+    "endis",
+    "hizme",
+    "ici",
+    "italy",
+    "saldi",
+    "siber",
+    "tatil",
+    "yilba"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "41bbf5d350c4"
+  },
+  "d37f8e7ef9fc": {
+   "id": "d37f8e7ef9fc",
+   "kaynak": "AA",
+   "baslik": "ABD'nin Virginia eyaletinde artan siber tehditler nedeniyle olağanüstü hal ilan edildi",
+   "ozet": "ABD'nin Virginia eyaletinde, artan siber tehditler ve kamu kurumlarını hedef alan siber saldırılar nedeniyle olağanüstü hal ilan edildi.",
+   "link": "https://www.aa.com.tr/tr/dunya/abdnin-virginia-eyaletinde-artan-siber-tehditler-nedeniyle-olaganustu-hal-ilan-edildi/4177398",
+   "zaman": "2026-12-31T21:33:22+03:00",
+   "kelimeler": [
+    "abd",
+    "artan",
+    "edild",
+    "eyale",
+    "hal",
+    "ilan",
+    "neden",
+    "nin",
+    "olaga",
+    "siber",
+    "tehdi",
+    "virgi"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "af3f870020d5"
+  },
+  "bfa593c586c5": {
+   "id": "bfa593c586c5",
+   "kaynak": "TRT Haber",
+   "baslik": "Vicdanın sesi yarın sabah Galata Köprüsü'nden yükselecek",
+   "ozet": "Milli İrade Platformu tarafından, Türkiye Gençlik Vakfı TÜGVA öncülüğünde ve İnsanlık İttifakı çatısı altında yarın sabah Galata Köprüsü'nde \"Herkes sussa biz susmayız, Filistin için Galata'dayız\" sloganıyla Gazze yürüyüşü düzenlenecek.",
+   "link": "https://www.trthaber.com/haber/gundem/vicdanin-sesi-yarin-sabah-galata-koprusunden-yukselecek-968688.html",
+   "zaman": "2026-12-31T22:09:00+03:00",
+   "kelimeler": [
+    "galat",
+    "kopru",
+    "nden",
+    "sabah",
+    "sesi",
+    "vicda",
+    "yarin",
+    "yukse"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "5adf841b5f92": {
+   "id": "5adf841b5f92",
+   "kaynak": "Hürriyet",
+   "baslik": "İthalat rejimine ilişkin değişiklikler Resmi Gazete'de",
+   "ozet": "TİCARET Bakanlığı, ithalat rejimi kararı ile ilave gümrük vergisi kararında değişiklik yapan kararların, 31 Aralık 2026 tarihli Resmi Gazete'nin 3'üncü mükerrer sayısında yayımlandığını duyurdu.",
+   "link": "https://www.hurriyet.com.tr/gundem/ithalat-rejimine-iliskin-degisiklikler-resmi-gazetede-43433760",
+   "zaman": "2026-12-31T22:13:37+03:00",
+   "kelimeler": [
+    "degis",
+    "gazet",
+    "ilisk",
+    "ithal",
+    "rejim",
+    "resmi"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
+  },
+  "4564e413c07a": {
+   "id": "4564e413c07a",
+   "kaynak": "AA",
+   "baslik": "Axios: Trump, İran'a yönelik yeni saldırı konusunda henüz bir karara varmadı",
+   "ozet": "ABD Başkanı Donald Trump'ın İran'a yönelik saldırıları yeniden başlatıp başlatmama konusunda henüz bir karara varmadığı öne sürüldü.",
+   "link": "https://www.aa.com.tr/tr/dunya/axios-trump-irana-yonelik-yeni-saldiri-konusunda-henuz-bir-karara-varmadi/4177426",
+   "zaman": "2026-12-31T22:14:42+03:00",
+   "kelimeler": [
+    "axios",
+    "henuz",
+    "iran",
+    "karar",
+    "konus",
+    "saldi",
+    "trump",
+    "varma",
+    "yeni",
+    "yonel"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "b4f7e4f2315d": {
+   "id": "b4f7e4f2315d",
+   "kaynak": "AA",
+   "baslik": "Cumhurbaşkanlığı İletişim Başkanlığından 2026'da yürütülen faaliyetlere ilişkin paylaşım",
+   "ozet": "Cumhurbaşkanlığı İletişim Başkanlığınca yıl boyunca yürütülen faaliyetlere ilişkin paylaşımlarda bulunuldu.",
+   "link": "https://www.aa.com.tr/tr/gundem/cumhurbaskanligi-iletisim-baskanligindan-2026da-yurutulen-faaliyetlere-iliskin-paylasim/4177428",
+   "zaman": "2026-12-31T22:16:18+03:00",
+   "kelimeler": [
+    "2026",
+    "baska",
+    "cumhu",
+    "faali",
+    "ileti",
+    "ilisk",
+    "payla",
+    "yurut"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "678561cfcca0"
+  },
+  "188c6e914f2a": {
+   "id": "188c6e914f2a",
+   "kaynak": "AA",
+   "baslik": "Fransa'da siber saldırı nedeniyle kimlik, pasaport ve ehliyet işlemlerinin yapıldığı site askıya alındı",
+   "ozet": "Fransa'da bankalar ve kamu kuruluşları son dönemlerde artan siber saldırıların hedefi olurken kimlik, pasaport ve ehliyet işlemlerinin yürütüldüğü internet sitesi, veri sızıntısı nedeniyle geçici olarak erişime kapatıldı.",
+   "link": "https://www.aa.com.tr/tr/dunya/fransada-siber-saldiri-nedeniyle-kimlik-pasaport-ve-ehliyet-islemlerinin-yapildigi-site-askiya-alindi/4177429",
+   "zaman": "2026-12-31T22:17:42+03:00",
+   "kelimeler": [
+    "alind",
+    "askiy",
+    "ehliy",
+    "frans",
+    "islem",
+    "kimli",
+    "neden",
+    "pasap",
+    "saldi",
+    "siber",
+    "site",
+    "yapil"
+   ],
+   "durum": "yeni",
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
+  },
+  "55af01cc98b2": {
+   "id": "55af01cc98b2",
+   "kaynak": "TRT Haber",
+   "baslik": "Fransa'da siber saldırı nedeniyle kimlik, pasaport ve ehliyet işlemlerinin yapıldığı site askıya alındı",
+   "ozet": "Fransa'da bankalar ve kamu kuruluşları son dönemlerde artan siber saldırıların hedefi olurken kimlik, pasaport ve ehliyet işlemlerinin yürütüldüğü internet sitesi, veri sızıntısı nedeniyle geçici olarak erişime kapatıldı.",
+   "link": "https://www.trthaber.com/haber/dunya/fransada-siber-saldiri-nedeniyle-kimlik-pasaport-ve-ehliyet-islemlerinin-yapildigi-site-askiya-alindi-968689.html",
+   "zaman": "2026-12-31T22:20:00+03:00",
+   "kelimeler": [
+    "alind",
+    "askiy",
+    "ehliy",
+    "frans",
+    "islem",
+    "kimli",
+    "neden",
+    "pasap",
+    "saldi",
+    "siber",
+    "site",
+    "yapil"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "188c6e914f2a"
   }
  },
  "kayit": [
+  "31.12 22:31:32  4 yeni haber",
   "31.12 22:16:08  1 yeni haber",
   "31.12 22:01:51  1 yeni haber",
   "31.12 22:01:19  1 yeni haber",
@@ -38775,8 +38970,7 @@
   "29.12 19:48:48  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): TRT Haber · Muradiye'ye 618 konteyner ve 1497 çadır kuruldu",
   "29.12 19:46:21  3 yeni haber",
   "29.12 19:31:41  2 yeni haber",
-  "29.12 19:16:19  4 yeni haber",
-  "29.12 19:02:04  1 yeni haber"
+  "29.12 19:16:19  4 yeni haber"
  ],
  "otomatik": false
 }
