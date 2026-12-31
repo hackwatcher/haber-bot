@@ -1,27 +1,5 @@
 {
  "haberler": {
-  "2f4b07c401be": {
-   "id": "2f4b07c401be",
-   "kaynak": "Hürriyet",
-   "baslik": "Denizli’de 3 katlı binanın duvarlarında yarıklar oluştu! Bina tahliye edilerek mühürlendi",
-   "ozet": "Denizli Merkezefendi ilçesinde iki gündür duvarlarında yarıklar oluşmaya başlayan 3 katlı bina boşaltılarak mühürlendi.",
-   "link": "https://www.hurriyet.com.tr/gundem/denizlide-3-katli-binanin-duvarlarinda-yariklar-olustu-bina-tahliye-edilerek-muhurlendi-43429153",
-   "zaman": "2026-12-28T07:59:51+03:00",
-   "kelimeler": [
-    "bina",
-    "binan",
-    "deniz",
-    "duvar",
-    "edile",
-    "katli",
-    "muhur",
-    "olust",
-    "tahli",
-    "yarik"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "ccdb1d75fc80": {
    "id": "ccdb1d75fc80",
    "kaynak": "Sözcü",
@@ -40,30 +18,6 @@
    ],
    "durum": "yeni",
    "oncelikli": false
-  },
-  "71e9748f9079": {
-   "id": "71e9748f9079",
-   "kaynak": "TRT Haber",
-   "baslik": "Batı Avrupalılar ve ABD'liler, şirketlerin yapay zekayı sorumlu şekilde geliştireceğine güvenmiyor",
-   "ozet": "ABD, Danimarka, Fransa, Almanya, İtalya ve İngiltere'de yürütülen ankete göre, katılımcılar yapay zeka şirketlerinin bu teknolojiyi sorumlu biçimde geliştireceğine güven duymuyor.",
-   "link": "https://www.trthaber.com/haber/dunya/bati-avrupalilar-ve-abdliler-sirketlerin-yapay-zekayi-sorumlu-sekilde-gelistirecegine-guvenmiyor-968073.html",
-   "zaman": "2026-12-28T08:00:00+03:00",
-   "kelimeler": [
-    "abd",
-    "avrup",
-    "bati",
-    "gelis",
-    "guven",
-    "liler",
-    "sekil",
-    "sirke",
-    "sorum",
-    "yapay",
-    "zekay"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "c387ed7930fb"
   },
   "c38edf9b22cd": {
    "id": "c38edf9b22cd",
@@ -35667,7 +35621,10 @@
     "yil"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "Hürriyet"
+   ]
   },
   "6688f66f87c4": {
    "id": "6688f66f87c4",
@@ -35799,7 +35756,49 @@
     "yangi"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "Sözcü"
+   ]
+  },
+  "b1f918b05b26": {
+   "id": "b1f918b05b26",
+   "kaynak": "Hürriyet",
+   "baslik": "Ankara'da 60 yıl hapisle aranan hükümlü yakalandı",
+   "ozet": "Hakkında 'nitelikli yağma' suçundan 60 yıl 7 ay 15 gün kesinleşmiş hapis cezası bulunan hükümlü, Ankara'nın Etimesgut ilçesinde düzenlenen operasyonla yakalandı.",
+   "link": "https://www.hurriyet.com.tr/gundem/ankarada-60-yil-hapisle-aranan-hukumlu-yakalandi-43432634",
+   "zaman": "2026-12-31T07:42:37+03:00",
+   "kelimeler": [
+    "60",
+    "ankar",
+    "arana",
+    "hapis",
+    "hukum",
+    "yakal",
+    "yil"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "1bc329c0c4c4"
+  },
+  "77246d8027fc": {
+   "id": "77246d8027fc",
+   "kaynak": "Sözcü",
+   "baslik": "Maltepe'de mobilya atölyesinde yangın: Ekipler seferber oldu",
+   "ozet": "",
+   "link": "https://www.sozcu.com.tr/maltepe-de-mobilya-atolyesinde-yangin-ekipler-seferber-oldu-p395079",
+   "zaman": "2026-12-31T07:56:32+03:00",
+   "kelimeler": [
+    "atoly",
+    "ekipl",
+    "malte",
+    "mobil",
+    "sefer",
+    "yangi"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "ed7a32ef197b"
   }
  },
  "kayit": [
