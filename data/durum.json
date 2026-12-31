@@ -1,42 +1,5 @@
 {
  "haberler": {
-  "ccdb1d75fc80": {
-   "id": "ccdb1d75fc80",
-   "kaynak": "Sözcü",
-   "baslik": "Pazartesi sabahı 3 ile kar geliyor: İşte kar beklenen şehirler...",
-   "ozet": "",
-   "link": "https://www.sozcu.com.tr/pazartesi-sabahi-3-ile-kar-geliyor-iste-kar-beklenen-sehirler-p394203",
-   "zaman": "2026-12-28T08:07:11+03:00",
-   "kelimeler": [
-    "bekle",
-    "geliy",
-    "iste",
-    "kar",
-    "pazar",
-    "sabah",
-    "sehir"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "c38edf9b22cd": {
-   "id": "c38edf9b22cd",
-   "kaynak": "Hürriyet",
-   "baslik": "İstanbul'da trafik yoğunluğu",
-   "ozet": "İstanbul'da haftanın ilk iş gününde trafik yoğunluğu oluştu. İstanbul Büyükşehir Belediyesi Trafik Yoğunluk Haritası verilerine göre saat 08.00 itibarıyla yoğunluk yüzde 74 olarak ölçüldü.",
-   "link": "https://www.hurriyet.com.tr/gundem/istanbulda-trafik-yogunlugu-43429164",
-   "zaman": "2026-12-28T08:13:00+03:00",
-   "kelimeler": [
-    "istan",
-    "trafi",
-    "yogun"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "Sözcü"
-   ]
-  },
   "f4a45c63c4fb": {
    "id": "f4a45c63c4fb",
    "kaynak": "Hürriyet",
@@ -35481,8 +35444,17 @@
     "un",
     "yeni"
    ],
-   "durum": "yeni",
-   "oncelikli": true
+   "durum": "paylasildi",
+   "oncelikli": true,
+   "paylasildi": "2026-12-31T08:18:08.261615+03:00",
+   "ig_id": "18040779689910767",
+   "reels_id": "18131709496919123",
+   "story_id": null,
+   "yorum_id": null,
+   "fb_id": null,
+   "fb_reels_id": "2281785232691459",
+   "slayt": 6,
+   "kanca": "HEM ŞAMPİYON HEM AKADEMİSYEN"
   },
   "f3b58c426d2c": {
    "id": "f3b58c426d2c",
@@ -35799,9 +35771,71 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "ed7a32ef197b"
+  },
+  "242ec4d3534a": {
+   "id": "242ec4d3534a",
+   "kaynak": "TRT Haber",
+   "baslik": "Alzheimer'ın erken bir belirtisi konuşma biçiminde gizli olabilir",
+   "ozet": "Alzheimer hastalığına tam olarak neyin yol açtığı hala kesin olarak bilinmiyor. Ancak hastalığın etkilerinin nasıl göründüğü biliniyor ve muhtemelen konuşmaya yansıyanlar da dahil olmak üzere erken belirtilerin tespit edilmesinde giderek daha iyi sonuçlar alınıyor.",
+   "link": "https://www.trthaber.com/haber/dunya/alzheimerin-erken-bir-belirtisi-konusma-biciminde-gizli-olabilir-968545.html",
+   "zaman": "2026-12-31T07:55:00+03:00",
+   "kelimeler": [
+    "alzhe",
+    "belir",
+    "bicim",
+    "erken",
+    "gizli",
+    "in",
+    "konus",
+    "olabi"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "a73ab21d63b9": {
+   "id": "a73ab21d63b9",
+   "kaynak": "TRT Haber",
+   "baslik": "Bilim insanları atan bir kalbin içinde biyolojik kalp pili üretti",
+   "ozet": "Milyonlarca insanın kalbine kalp pili takılıyor. Bu akıllı cihazlar, kalplerin düzenli bir hızda atmasını sağlayarak hayat kurtarıyor. Ancak elektronik kalp pilleri arızalanabiliyor ve enfeksiyonlara yol açabiliyor.",
+   "link": "https://www.trthaber.com/haber/saglik/bilim-insanlari-atan-bir-kalbin-icinde-biyolojik-kalp-pili-uretti-968546.html",
+   "zaman": "2026-12-31T07:57:00+03:00",
+   "kelimeler": [
+    "atan",
+    "bilim",
+    "biyol",
+    "icind",
+    "insan",
+    "kalbi",
+    "kalp",
+    "pili",
+    "urett"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "f87cddb71e4f": {
+   "id": "f87cddb71e4f",
+   "kaynak": "TRT Haber",
+   "baslik": "Yunanistan'da dinleme skandalı: Miçotakis darbe yapmakla suçlandı",
+   "ozet": "Yunanistan'da ana muhalefetteki PASOK'un lideri Nikos Andrulakis, telefon dinleme skandalındaki son gelişmelere tepki göstererek Başbakan Kiryakos Miçotakis'in iktidarını korumak için ulusal güvenliği bahane eden \"acımasız ve tehlikeli bir başbakan\" olduğunu söyledi.",
+   "link": "https://www.trthaber.com/haber/dunya/yunanistanda-dinleme-skandali-micotakis-darbe-yapmakla-suclandi-968547.html",
+   "zaman": "2026-12-31T08:04:00+03:00",
+   "kelimeler": [
+    "darbe",
+    "dinle",
+    "micot",
+    "skand",
+    "sucla",
+    "yapma",
+    "yunan"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "31.12 08:18:08  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): AA · Dünya şampiyonu para okçu Büşra Ün'ün yeni hedefi akademide iz bırakma",
+  "31.12 08:16:11  3 yeni haber",
   "31.12 07:46:11  4 yeni haber",
   "31.12 07:31:30  7 yeni haber",
   "31.12 07:16:14  12 yeni haber",
@@ -35999,9 +36033,7 @@
   "29.12 02:49:20  1 yeni haber",
   "29.12 02:31:32  1 yeni haber",
   "29.12 02:16:04  1 yeni haber",
-  "29.12 01:16:05  1 yeni haber",
-  "29.12 01:03:47  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): Hürriyet · Sağlık turizminde yönetmelik değişikliği Resmî Gazete’de yayımlandı",
-  "29.12 01:01:29  3 yeni haber"
+  "29.12 01:16:05  1 yeni haber"
  ],
  "otomatik": false
 }
