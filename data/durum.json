@@ -1,68 +1,5 @@
 {
  "haberler": {
-  "afa3c38e6fe6": {
-   "id": "afa3c38e6fe6",
-   "kaynak": "BBC Türkçe",
-   "baslik": "Putin, Rus füzesinin Finlandiya hava sahasına girdiğini kabul etti",
-   "ozet": "Rusya Devlet Başkanı, Finlandiya Devlet Başkanı Alexander Stubb ile yaptığı telefon görüşmesinin ardından, sınır ihlalinin teknik bir hatadan kaynaklandığını iddia etti.",
-   "link": "https://www.bbc.com/turkce/articles/ck3rrnd8z820o",
-   "zaman": "2026-12-28T23:56:49+03:00",
-   "kelimeler": [
-    "etti",
-    "finla",
-    "fuzes",
-    "girdi",
-    "hava",
-    "kabul",
-    "putin",
-    "rus",
-    "sahas"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "4a9214771ace": {
-   "id": "4a9214771ace",
-   "kaynak": "NTV",
-   "baslik": "Deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 29 Aralık 2026",
-   "ozet": "Son depremler...Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler.. 29 Aralık 2026 deprem son dakika haberleri haberin detayında...Artçı deprem mi oldu? Son deprem büyüklüğü ne kadar? Yakınımdaki depremler nelerdir?",
-   "link": "https://www.ntv.com.tr/turkiye/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-izmir-ve-il-il-afad-son-depremler-29-aralik-2026-1757688",
-   "zaman": "2026-12-29T00:00:00+03:00",
-   "kelimeler": [
-    "2026",
-    "29",
-    "afad",
-    "ankar",
-    "arali",
-    "az",
-    "depre",
-    "il",
-    "istan",
-    "izmir",
-    "nered"
-   ],
-   "durum": "engelli",
-   "oncelikli": true,
-   "diger_kaynaklar": []
-  },
-  "1c6e54b446cc": {
-   "id": "1c6e54b446cc",
-   "kaynak": "TRT Haber",
-   "baslik": "Yunanistan'da hastanelerde maske zorunluluğu başladı",
-   "ozet": "Grip ve COVID19 salgınının yaşandığı Yunanistan'da hastanelerde maske zorunluluğu getirildi.",
-   "link": "https://www.trthaber.com/haber/dunya/yunanistanda-hastanelerde-maske-zorunlulugu-basladi-968178.html",
-   "zaman": "2026-12-28T23:47:00+03:00",
-   "kelimeler": [
-    "basla",
-    "hasta",
-    "maske",
-    "yunan",
-    "zorun"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "bf7557d1220d"
-  },
   "8ecec510ec89": {
    "id": "8ecec510ec89",
    "kaynak": "TRT Haber",
@@ -29343,7 +29280,8 @@
     "uzay"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "407fcef73b52": {
    "id": "407fcef73b52",
@@ -38720,7 +38658,10 @@
     "ucusu"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "AA"
+   ]
   },
   "40f16f3b0d6f": {
    "id": "40f16f3b0d6f",
@@ -38855,7 +38796,10 @@
     "veril"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "Hürriyet"
+   ]
   },
   "facb1fd90005": {
    "id": "facb1fd90005",
@@ -38875,9 +38819,227 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "42ff6d0bdb50": {
+   "id": "42ff6d0bdb50",
+   "kaynak": "TRT Haber",
+   "baslik": "Emekli maaşlarına ek zam için kritik takvim belli oldu",
+   "ozet": "AK Parti TBMM Grup Başkanı Abdullah Güler, emekli maaşlarına ilişkin, \"Tahmin ediyorum pazartesi günü itibarıyla enflasyon fark oranları ortaya çıktığında bu rakamlar belli olacaktır. İnşallah ya o gün veya salı günü kanun teklifimizi Meclis Başkanlığımıza arz edeceğiz\" dedi.",
+   "link": "https://www.trthaber.com/haber/gundem/emekli-maaslarina-ek-zam-icin-kritik-takvim-belli-oldu-968697.html",
+   "zaman": "2026-12-31T23:39:00+03:00",
+   "kelimeler": [
+    "belli",
+    "ek",
+    "emekl",
+    "kriti",
+    "maasl",
+    "takvi",
+    "zam"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "d872a6ee9170": {
+   "id": "d872a6ee9170",
+   "kaynak": "AA",
+   "baslik": "AK Parti TBMM Grup Başkanı Güler'den emekli maaşları ve kademeli emekliliğe ilişkin açıklama",
+   "ozet": "AK Parti TBMM Grup Başkanı Güler, emekli maaşları ve kademeli emekliliğe ilişkin, \"Pazartesi günü itibarıyla enflasyon fark oranları ortaya çıktığında bu rakamlar belli olacaktır. Kademeli emeklilikle ilgili bir çalışma gündemimizde yok.\" dedi.",
+   "link": "https://www.aa.com.tr/tr/gundem/ak-parti-tbmm-grup-baskani-gulerden-emekli-maaslari-ve-kademeli-emeklilige-iliskin-aciklama/4177492",
+   "zaman": "2026-12-31T23:41:53+03:00",
+   "kelimeler": [
+    "acikl",
+    "ak",
+    "baska",
+    "den",
+    "emekl",
+    "grup",
+    "guler",
+    "ilisk",
+    "kadem",
+    "maasl",
+    "parti",
+    "tbmm"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "c9b7040ab569": {
+   "id": "c9b7040ab569",
+   "kaynak": "AA",
+   "baslik": "ASELSAN 2026'da ilklere imza attı",
+   "ozet": "Türk savunma sanayisinin lider şirketlerinden ASELSAN, 2026 yılında bir dizi ilke imza attı.",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/aselsan-2026da-ilklere-imza-atti/4177497",
+   "zaman": "2026-12-31T23:44:37+03:00",
+   "kelimeler": [
+    "2026",
+    "asels",
+    "atti",
+    "ilkle",
+    "imza"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "a3249826a453"
+  },
+  "00096fe1cdda": {
+   "id": "00096fe1cdda",
+   "kaynak": "TRT Haber",
+   "baslik": "BDDK, Kapital Faktoringin faaliyet iznini iptal etti",
+   "ozet": "Bankacılık Düzenleme ve Denetleme Kurulu, Kapital Faktoring AŞ'nin faaliyet iznini şirketin talebi üzerine iptal etti.",
+   "link": "https://www.trthaber.com/haber/ekonomi/bddk-kapital-faktoringin-faaliyet-iznini-iptal-etti-968698.html",
+   "zaman": "2026-12-31T23:47:00+03:00",
+   "kelimeler": [
+    "bddk",
+    "etti",
+    "faali",
+    "fakto",
+    "iptal",
+    "iznin",
+    "kapit"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "cb1b67f024d2": {
+   "id": "cb1b67f024d2",
+   "kaynak": "BBC Türkçe",
+   "baslik": "AKP: Emekli maaşlarıyla ilgili düzenleme yeni yılda TBMM'ye sunulacak",
+   "ozet": "AKP Grup Başkanı Abdullah Güler, emekli maaşlarıyla ilgili kanun teklifini gelecek hafta TBMM'ye sunacaklarını söyledi.",
+   "link": "https://www.bbc.com/turkce/articles/c6rrrz8xvevxo",
+   "zaman": "2026-12-31T23:47:04+03:00",
+   "kelimeler": [
+    "akp",
+    "duzen",
+    "emekl",
+    "ilgil",
+    "maasl",
+    "sunul",
+    "tbmm",
+    "ye",
+    "yeni",
+    "yilda"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "5f4fb573f64e": {
+   "id": "5f4fb573f64e",
+   "kaynak": "TRT Haber",
+   "baslik": "Bakan Kacır: COP31'de ülke sanayii için yeni kazanımların önünü açtık",
+   "ozet": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, COP31'de ülke sanayii için yeni kazanımların önünü açtıklarına işaret ederek, Türkiye Sanayi Karbonsuzlaştırma Yatırım Platformu ile de uluslararası finans kuruluşlarından 2030'a kadar 5 milyar avro kaynak sağlayacaklarını belirtti.",
+   "link": "https://www.trthaber.com/haber/ekonomi/bakan-kacir-cop31de-ulke-sanayii-icin-yeni-kazanimlarin-onunu-actik-968699.html",
+   "zaman": "2026-12-31T23:48:00+03:00",
+   "kelimeler": [
+    "actik",
+    "bakan",
+    "cop31",
+    "kacir",
+    "kazan",
+    "onunu",
+    "sanay",
+    "ulke",
+    "yeni"
+   ],
+   "durum": "paylasildi",
+   "oncelikli": true,
+   "paylasildi": "2027-01-01T00:03:21.370253+03:00",
+   "ig_id": "18085147172572663",
+   "reels_id": "17919818817478069",
+   "story_id": null,
+   "yorum_id": null,
+   "fb_id": null,
+   "fb_reels_id": "1156600097425751",
+   "slayt": 6,
+   "kanca": "5 MİLYAR AVRO KAYNAK"
+  },
+  "1f0f972a446e": {
+   "id": "1f0f972a446e",
+   "kaynak": "TRT Haber",
+   "baslik": "Patent başvurularında 2027'de geçerli olacak ücretler belirlendi",
+   "ozet": "Türk Patent ve Marka Kurumunca TÜRKPATENT 2027'de uygulanacak ücret tarifesi belli oldu.",
+   "link": "https://www.trthaber.com/haber/ekonomi/patent-basvurularinda-2027de-gecerli-olacak-ucretler-belirlendi-968700.html",
+   "zaman": "2026-12-31T23:50:00+03:00",
+   "kelimeler": [
+    "2027",
+    "basvu",
+    "belir",
+    "gecer",
+    "olaca",
+    "paten",
+    "ucret"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "edf10794fb7c": {
+   "id": "edf10794fb7c",
+   "kaynak": "AA",
+   "baslik": "KAAN ilk kez iniş takımları kapalı uçtu",
+   "ozet": "Milli Muharip Uçak KAAN, P1 prototipiyle yaptığı yeni uçuşta ilk kez iniş takımlarını topladı.",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/kaan-ilk-kez-inis-takimlari-kapali-uctu/4177506",
+   "zaman": "2026-12-31T23:53:21+03:00",
+   "kelimeler": [
+    "ilk",
+    "inis",
+    "kaan",
+    "kapal",
+    "kez",
+    "takim",
+    "uctu"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "9b1d90249def"
+  },
+  "f71f5b42752a": {
+   "id": "f71f5b42752a",
+   "kaynak": "Hürriyet",
+   "baslik": "Bakan Kacır: 2026'da 61 bin 222 Togg üretildi",
+   "ozet": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, 2026'da 61 bin 222 Togg'un üretildiğini, yollara çıkan Togg sayısının 150 bin 52'ye ulaştığını bildirdi.",
+   "link": "https://www.hurriyet.com.tr/gundem/bakan-kacir-2026da-61-bin-222-togg-uretildi-43433848",
+   "zaman": "2026-12-31T23:53:21+03:00",
+   "kelimeler": [
+    "2026",
+    "222",
+    "61",
+    "bakan",
+    "bin",
+    "kacir",
+    "togg",
+    "ureti"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "35685075f552"
+  },
+  "1a1781884122": {
+   "id": "1a1781884122",
+   "kaynak": "NTV",
+   "baslik": "Deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 01 Ocak 2027",
+   "ozet": "Son depremler...Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler.. 01 Ocak 2027 deprem son dakika haberleri haberin detayında...Artçı deprem mi oldu? Son deprem büyüklüğü ne kadar? Yakınımdaki depremler nelerdir?",
+   "link": "https://www.ntv.com.tr/turkiye/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-izmir-ve-il-il-afad-son-depremler-01-ocak-2027-1758192",
+   "zaman": "2027-01-01T00:00:00+03:00",
+   "kelimeler": [
+    "01",
+    "2027",
+    "afad",
+    "ankar",
+    "az",
+    "depre",
+    "il",
+    "istan",
+    "izmir",
+    "nered",
+    "ocak"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "0de592905525"
   }
  },
  "kayit": [
+  "01.01 00:03:21  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): TRT Haber · Bakan Kacır: COP31'de ülke sanayii için yeni kazanımların önünü açtık",
+  "01.01 00:01:25  6 yeni haber",
   "31.12 23:46:05  3 yeni haber",
   "31.12 23:31:21  3 yeni haber",
   "31.12 23:16:09  2 yeni haber",
@@ -39075,9 +39237,7 @@
   "29.12 21:16:44  3 yeni haber",
   "29.12 21:01:26  5 yeni haber",
   "29.12 20:46:07  4 yeni haber",
-  "29.12 20:31:50  2 yeni haber",
-  "29.12 20:28:25  3 yeni haber",
-  "29.12 20:16:11  1 yeni haber"
+  "29.12 20:31:50  2 yeni haber"
  ],
  "otomatik": false
 }
