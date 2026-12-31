@@ -1,29 +1,5 @@
 {
  "haberler": {
-  "1056c36ddc8f": {
-   "id": "1056c36ddc8f",
-   "kaynak": "AA",
-   "baslik": "Orta Avrupa ülkelerinden ABD'nin Küba'ya saldırısına tepki",
-   "ozet": "ABD'nin Küba'ya yönelik askeri saldırısına Slovakya, Avusturya ve Çekya'dan farklı tepkiler gelirken Macaristan, vatandaşlarına Küba'ya seyahat etmemeleri çağrısında bulundu.",
-   "link": "https://www.aa.com.tr/tr/dunya/orta-avrupa-ulkelerinden-abdnin-kubaya-saldirisina-tepki/4173826",
-   "zaman": "2026-12-28T18:51:36+03:00",
-   "kelimeler": [
-    "abd",
-    "avrup",
-    "kuba",
-    "nin",
-    "orta",
-    "saldi",
-    "tepki",
-    "ulkel",
-    "ya"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "TRT Haber"
-   ]
-  },
   "590625603499": {
    "id": "590625603499",
    "kaynak": "NTV",
@@ -21614,7 +21590,10 @@
     "turk"
    ],
    "durum": "yeni",
-   "oncelikli": true
+   "oncelikli": true,
+   "diger_kaynaklar": [
+    "Hürriyet"
+   ]
   },
   "0dde93decf30": {
    "id": "0dde93decf30",
@@ -35906,8 +35885,17 @@
     "vatan",
     "yasan"
    ],
-   "durum": "yeni",
-   "oncelikli": true
+   "durum": "paylasildi",
+   "oncelikli": true,
+   "paylasildi": "2026-12-31T19:03:46.693428+03:00",
+   "ig_id": "17879044284602326",
+   "reels_id": "18146702437713331",
+   "story_id": "18123778609806782",
+   "yorum_id": null,
+   "fb_id": null,
+   "fb_reels_id": "3262795863917870",
+   "slayt": 4,
+   "kanca": "BİLİRKİŞİYE TEPKİ"
   },
   "4680a4380157": {
    "id": "4680a4380157",
@@ -37130,7 +37118,10 @@
     "turki"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "NTV"
+   ]
   },
   "26b3ab52218e": {
    "id": "26b3ab52218e",
@@ -37661,9 +37652,75 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "454ba085ed04": {
+   "id": "454ba085ed04",
+   "kaynak": "Hürriyet",
+   "baslik": "Bakan Kacır'dan 2027 mesajı: Milli Teknoloji Hamlemizi daha ileriye taşıyacağız",
+   "ozet": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, “Cumhurbaşkanımız Sayın Recep Tayyip Erdoğan’ın liderliğinde 2027 yılında Milli Teknoloji Hamlemizi daha ileriye taşıyacağız” dedi.",
+   "link": "https://www.hurriyet.com.tr/gundem/bakan-kacirdan-2027-mesaji-milli-teknoloji-hamlemizi-daha-ileriye-tasiyacagiz-43433607",
+   "zaman": "2026-12-31T18:45:00+03:00",
+   "kelimeler": [
+    "2027",
+    "bakan",
+    "dan",
+    "hamle",
+    "ileri",
+    "kacir",
+    "mesaj",
+    "milli",
+    "tasiy",
+    "tekno"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "5a08f57cfbe3": {
+   "id": "5a08f57cfbe3",
+   "kaynak": "Hürriyet",
+   "baslik": "AK Parti Sözcüsü Çelik’ten İsrail’e kınama",
+   "ozet": "AK Parti Genel Başkan Yardımcısı ve Parti Sözcüsü Ömer Çelik, İsrail'in Suriye'nin Dera ile Kuneytra bölgelerindeki saldırılarını ve sivillere yönelik ihlallerini en güçlü şekilde kınadıklarını bildirdi.",
+   "link": "https://www.hurriyet.com.tr/gundem/ak-parti-sozcusu-celikten-israile-kinama-43433612",
+   "zaman": "2026-12-31T18:46:00+03:00",
+   "kelimeler": [
+    "ak",
+    "celik",
+    "israi",
+    "kinam",
+    "parti",
+    "sozcu",
+    "ten"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "fb67417258ca"
+  },
+  "45f9aefca6d5": {
+   "id": "45f9aefca6d5",
+   "kaynak": "NTV",
+   "baslik": "Türkiye'den İsrail'in Suriye'nin güneyindeki saldırılarına tepki",
+   "ozet": "Dışişleri Bakanlığı ve AK Parti Sözcüsü Ömer Çelik, İsrail'in Suriye'nin Dera ve Kuneytra vilayetlerinde düzenlediği saldırıları kınadı.",
+   "link": "https://www.ntv.com.tr/turkiye/turkiyeden-israilin-suriyenin-guneyindeki-saldirilarina-tepki-1758177",
+   "zaman": "2026-12-31T18:51:19+03:00",
+   "kelimeler": [
+    "den",
+    "guney",
+    "in",
+    "israi",
+    "nin",
+    "saldi",
+    "suriy",
+    "tepki",
+    "turki"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "ff60f6637957"
   }
  },
  "kayit": [
+  "31.12 19:03:46  Paylaşıldı (otomatik, 4 slaytlık karusel + Reels + Story + Facebook_reels): XHABER · Bir vatandaş Erzurum'da yaşanan otobüs kazası ile ilgili bilirkişi old",
+  "31.12 19:01:35  1 yeni haber",
   "31.12 18:50:58  11 yeni haber",
   "31.12 18:31:23  7 yeni haber",
   "31.12 18:16:09  1 yeni haber",
@@ -37861,9 +37918,7 @@
   "29.12 16:16:10  5 yeni haber",
   "29.12 16:01:41  7 yeni haber",
   "29.12 15:46:16  4 yeni haber",
-  "29.12 15:31:22  6 yeni haber",
-  "29.12 15:18:21  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): TRT Haber · Cumhurbaşkanı Erdoğan: Türkiye'ye çok nitelikli, çok şahsiyetli ufuk v",
-  "29.12 15:16:20  6 yeni haber"
+  "29.12 15:31:22  6 yeni haber"
  ],
  "otomatik": false
 }
