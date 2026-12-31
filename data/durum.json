@@ -1,52 +1,5 @@
 {
  "haberler": {
-  "0edaad4f9ab2": {
-   "id": "0edaad4f9ab2",
-   "kaynak": "AA",
-   "baslik": "ABD Başkanı Trump, Küba'ya daha fazla saldırı düzenleyebileceklerini bildirdi",
-   "ozet": "ABD Başkanı Donald Trump, ülkesinin Küba'ya daha fazla saldırı düzenleyebileceğini açıkladı.",
-   "link": "https://www.aa.com.tr/tr/dunya/abd-baskani-trump-kubaya-daha-fazla-saldiri-duzenleyebileceklerini-bildirdi/4173786",
-   "zaman": "2026-12-28T18:22:29+03:00",
-   "kelimeler": [
-    "abd",
-    "baska",
-    "bildi",
-    "duzen",
-    "fazla",
-    "kuba",
-    "saldi",
-    "trump",
-    "ya"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "35e26d3aad9f"
-  },
-  "3c52ac072428": {
-   "id": "3c52ac072428",
-   "kaynak": "AA",
-   "baslik": "ABD Başkanı Trump, misilleme yapması halinde Küba'ya daha ağır şekilde saldıracaklarını bildirdi",
-   "ozet": "ABD Başkanı Trump, Küba'ya düzenledikleri saldırıya ilişkin, \"Eğer misilleme yaparlarsa, buna karşılık verilecektir hem de daha önce hiç görmedikleri bir güçle. Bunun gerekli olacağını düşünmüyoruz ancak gerekirse, harekete geçmeye hazırız.\" dedi.",
-   "link": "https://www.aa.com.tr/tr/dunya/abd-baskani-trump-misilleme-yapmasi-halinde-kubaya-daha-agir-sekilde-saldiracaklarini-bildirdi/4173796",
-   "zaman": "2026-12-28T18:28:59+03:00",
-   "kelimeler": [
-    "abd",
-    "agir",
-    "baska",
-    "bildi",
-    "halin",
-    "kuba",
-    "misil",
-    "saldi",
-    "sekil",
-    "trump",
-    "ya",
-    "yapma"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "35e26d3aad9f"
-  },
   "7085605ea964": {
    "id": "7085605ea964",
    "kaynak": "AA",
@@ -34511,7 +34464,10 @@
     "yilba"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "9afe6c221dad": {
    "id": "9afe6c221dad",
@@ -35004,7 +34960,10 @@
     "rezer"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "24288660669e": {
    "id": "24288660669e",
@@ -35623,7 +35582,10 @@
     "yuzde"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "bfb2a901228c": {
    "id": "bfb2a901228c",
@@ -37223,9 +37185,257 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "52e9909aceb3"
+  },
+  "d657c7f9d6c5": {
+   "id": "d657c7f9d6c5",
+   "kaynak": "TRT Haber",
+   "baslik": "Birçok ürünün ithalatında gözetim düzenlemesi",
+   "ozet": "Ticaret Bakanlığınca, aralarında granit, küçük ev aletleri, radyatör ve bisikletlerin de bulunduğu çeşitli ürünlerin ithalatındaki gözetim uygulamalarına ilişkin yeni düzenlemeler yapıldı.",
+   "link": "https://www.trthaber.com/haber/ekonomi/bircok-urunun-ithalatinda-gozetim-duzenlemesi-968650.html",
+   "zaman": "2026-12-31T18:08:00+03:00",
+   "kelimeler": [
+    "birco",
+    "duzen",
+    "gozet",
+    "ithal",
+    "urunu"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "ff60f6637957": {
+   "id": "ff60f6637957",
+   "kaynak": "TRT Haber",
+   "baslik": "Türkiye'den İsrail'in Suriye'nin güneyindeki saldırılarına tepki",
+   "ozet": "Dışişleri Bakanlığı, katil İsrail'in Suriye'nin Dera ve Kuneytra vilayetlerindeki saldırılarına ve sivillere yönelik ihlallerine sert tepki göstererek bu saldırılara derhal son verilmesini istedi.",
+   "link": "https://www.trthaber.com/haber/gundem/turkiyeden-israilin-suriyenin-guneyindeki-saldirilarina-tepki-968651.html",
+   "zaman": "2026-12-31T18:12:00+03:00",
+   "kelimeler": [
+    "den",
+    "guney",
+    "in",
+    "israi",
+    "nin",
+    "saldi",
+    "suriy",
+    "tepki",
+    "turki"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "26b3ab52218e": {
+   "id": "26b3ab52218e",
+   "kaynak": "AA",
+   "baslik": "Türkiye, İsrail'in Suriye'deki son saldırıları ile sivillere yönelik ihlallerini en güçlü şekilde kınadı",
+   "ozet": "Dışişleri Bakanlığı, İsrail'in Suriye'nin Dera ve Kuneytra vilayetlerinde gerçekleştirdiği son saldırıları ve sivillere yönelik devam eden ihlallerini en güçlü şekilde kınadı.",
+   "link": "https://www.aa.com.tr/tr/gundem/turkiye-israilin-suriyedeki-son-saldirilari-ile-sivillere-yonelik-ihlallerini-en-guclu-sekilde-kinadi/4177237",
+   "zaman": "2026-12-31T18:14:35+03:00",
+   "kelimeler": [
+    "deki",
+    "guclu",
+    "ihlal",
+    "in",
+    "israi",
+    "kinad",
+    "saldi",
+    "sekil",
+    "sivil",
+    "suriy",
+    "turki",
+    "yonel"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "090f15e84943": {
+   "id": "090f15e84943",
+   "kaynak": "Hürriyet",
+   "baslik": "Dışişleri Bakanlığından İsrail’in Suriye’ye yönelik saldırılarına kınama",
+   "ozet": "Dışişleri Bakanlığından yapılan açıklamada, \"İsrail’in Suriye’nin Dera ve Kuneytra vilayetlerinde gerçekleştirdiği son saldırıları ve sivillere yönelik devam eden ihlallerini en güçlü şekilde kınıyoruz.\" ifadelerine yer verildi.",
+   "link": "https://www.hurriyet.com.tr/gundem/disisleri-bakanligindan-israilin-suriyeye-yonelik-saldirilarina-kinama-43433584",
+   "zaman": "2026-12-31T18:14:56+03:00",
+   "kelimeler": [
+    "bakan",
+    "disis",
+    "in",
+    "israi",
+    "kinam",
+    "saldi",
+    "suriy",
+    "ye",
+    "yonel"
+   ],
+   "durum": "yeni",
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "Sözcü"
+   ]
+  },
+  "2bde80d6b6e3": {
+   "id": "2bde80d6b6e3",
+   "kaynak": "TRT Haber",
+   "baslik": "Bankacılık sektörünün mevduatı arttı",
+   "ozet": "Bankacılık sektörünün toplam mevduatı, 25 Aralık ile biten haftada bir önceki haftaya göre 410 milyar 898 milyon 5 bin lira artarak 35 trilyon 61 milyar 817 milyon 700 bin liraya çıktı.",
+   "link": "https://www.trthaber.com/haber/ekonomi/bankacilik-sektorunun-mevduati-artti-968653.html",
+   "zaman": "2026-12-31T18:15:00+03:00",
+   "kelimeler": [
+    "artti",
+    "banka",
+    "mevdu",
+    "sekto"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "82631bb1df7e": {
+   "id": "82631bb1df7e",
+   "kaynak": "TRT Haber",
+   "baslik": "Eyüpsultan'da 220 litre etil alkol ele geçirildi",
+   "ozet": "Eyüpsultan'da düzenlenen operasyonda 220 litre etil alkol ele geçirildi, 1 şüpheli gözaltına alındı.",
+   "link": "https://www.trthaber.com/haber/turkiye/eyupsultanda-220-litre-etil-alkol-ele-gecirildi-968652.html",
+   "zaman": "2026-12-31T18:15:00+03:00",
+   "kelimeler": [
+    "220",
+    "alkol",
+    "ele",
+    "etil",
+    "eyups",
+    "gecir",
+    "litre"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "3988ddb44f43"
+  },
+  "c08ac6782712": {
+   "id": "c08ac6782712",
+   "kaynak": "TRT Haber",
+   "baslik": "Türkiye'nin ham çelik üretimi 11 ayda 36,3 milyon tona çıktı",
+   "ozet": "Türkiye'nin ham çelik üretimi, ocakkasım döneminde geçen yılın aynı dönemine göre yüzde 4,8 artarak 36,3 milyon ton oldu.",
+   "link": "https://www.trthaber.com/haber/ekonomi/turkiyenin-ham-celik-uretimi-11-ayda-363-milyon-tona-cikti-968654.html",
+   "zaman": "2026-12-31T18:16:00+03:00",
+   "kelimeler": [
+    "11",
+    "36",
+    "ayda",
+    "celik",
+    "cikti",
+    "ham",
+    "milyo",
+    "nin",
+    "tona",
+    "turki",
+    "ureti"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "b7be81bf9c5b"
+  },
+  "3eebe234abed": {
+   "id": "3eebe234abed",
+   "kaynak": "TRT Haber",
+   "baslik": "Merkez Bankası rezervleri 146,4 milyar dolar oldu",
+   "ozet": "Türkiye Cumhuriyet Merkez Bankasının TCMB toplam rezervleri, 25 Aralık haftasında bir önceki haftaya göre 3 milyar 182 milyon dolar artarak 146 milyar 442 milyon dolar oldu.",
+   "link": "https://www.trthaber.com/haber/ekonomi/merkez-bankasi-rezervleri-1464-milyar-dolar-oldu-968655.html",
+   "zaman": "2026-12-31T18:18:00+03:00",
+   "kelimeler": [
+    "146",
+    "banka",
+    "dolar",
+    "merke",
+    "milya",
+    "rezer"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "770dd95a4aa0"
+  },
+  "268ad007c808": {
+   "id": "268ad007c808",
+   "kaynak": "AA",
+   "baslik": "Trabzonspor, Mehmet Umut Nayir ile yollarını ayırdı",
+   "ozet": "Trabzonspor, Mehmet Umut Nayir ile sözleşmesini feshettiğini duyurdu.",
+   "link": "https://www.aa.com.tr/tr/spor/trabzonspor-mehmet-umut-nayir-ile-yollarini-ayirdi/4177241",
+   "zaman": "2026-12-31T18:19:14+03:00",
+   "kelimeler": [
+    "ayird",
+    "mehme",
+    "nayir",
+    "trabz",
+    "umut",
+    "yolla"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "369085185cdd": {
+   "id": "369085185cdd",
+   "kaynak": "AA",
+   "baslik": "Borsa günü yükselişle tamamladı",
+   "ozet": "Borsa İstanbul'da BIST 100 endeksi, günü yüzde 2,13 değer kazanarak 11.762,39 puandan tamamladı.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-yukselisle-tamamladi/4177244",
+   "zaman": "2026-12-31T18:19:46+03:00",
+   "kelimeler": [
+    "borsa",
+    "gunu",
+    "tamam",
+    "yukse"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "4bfefea088c2"
+  },
+  "f7cbd0010974": {
+   "id": "f7cbd0010974",
+   "kaynak": "NTV",
+   "baslik": "Süper Loto çekiliş sonuçları belli oldu: 31 Aralık 2026 MPİ Süper Loto kazandıran numaraları sorgulama ekranı",
+   "ozet": "Süper Loto sonuçları için beklenen an geldi. Milyonlarca liralık büyük ikramiyenin sahibini bulup bulmadığı merak ediliyor. Süper Loto oyununda 6 bilen büyük ikramiyeyi almaya hak kazanırken; 5, 4, 3 ve 2 bilenler de farklı oranlarda ikramiye kazanıyor.",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-super-loto-cekilis-sonuclari-belli-oldu-mpi-super-loto-kazandiran-numaralari-sorgulama-ekrani-1758176",
+   "zaman": "2026-12-31T18:23:30+03:00",
+   "kelimeler": [
+    "2026",
+    "31",
+    "arali",
+    "belli",
+    "cekil",
+    "ekran",
+    "kazan",
+    "loto",
+    "mpi",
+    "numar",
+    "sonuc",
+    "sorgu",
+    "super"
+   ],
+   "durum": "engelli",
+   "oncelikli": true
+  },
+  "48a600937cb6": {
+   "id": "48a600937cb6",
+   "kaynak": "Sözcü",
+   "baslik": "Dışişleri Bakanlığından İsrail’in Suriye’ye yönelik saldırılarına kınama",
+   "ozet": "",
+   "link": "https://www.sozcu.com.tr/son-dakika-disisleri-bakanligindan-israil-in-suriye-ye-yonelik-saldirilarina-kinama-p395279",
+   "zaman": "2026-12-31T18:25:42+03:00",
+   "kelimeler": [
+    "bakan",
+    "disis",
+    "in",
+    "israi",
+    "kinam",
+    "saldi",
+    "suriy",
+    "ye",
+    "yonel"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "090f15e84943"
   }
  },
  "kayit": [
+  "31.12 18:31:23  7 yeni haber",
   "31.12 18:16:09  1 yeni haber",
   "31.12 18:01:35  1 yeni haber",
   "31.12 17:46:44  1 yeni haber",
@@ -37424,8 +37634,7 @@
   "29.12 15:31:22  6 yeni haber",
   "29.12 15:18:21  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): TRT Haber · Cumhurbaşkanı Erdoğan: Türkiye'ye çok nitelikli, çok şahsiyetli ufuk v",
   "29.12 15:16:20  6 yeni haber",
-  "29.12 15:01:34  4 yeni haber",
-  "29.12 14:46:07  8 yeni haber"
+  "29.12 15:01:34  4 yeni haber"
  ],
  "otomatik": false
 }
