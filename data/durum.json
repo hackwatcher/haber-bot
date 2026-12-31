@@ -633,27 +633,6 @@
    "durum": "yeni",
    "oncelikli": false
   },
-  "00b6387c600d": {
-   "id": "00b6387c600d",
-   "kaynak": "TRT Haber",
-   "baslik": "Müşterek sergisi 31 Aralık'a kadar ziyaretçileri ağırlayacak",
-   "ozet": "İstanbul Photo Awards fotoğraflarından oluşan \"Müşterek\" sergisi, 31 Aralık'a kadar ziyaretçilerle buluşacak.",
-   "link": "https://www.trthaber.com/haber/kultur-sanat/musterek-sergisi-31-aralika-kadar-ziyaretcileri-agirlayacak-968170.html",
-   "zaman": "2026-12-28T21:13:00+03:00",
-   "kelimeler": [
-    "31",
-    "agirl",
-    "arali",
-    "muste",
-    "sergi",
-    "ziyar"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "AA"
-   ]
-  },
   "f71ce99224a4": {
    "id": "f71ce99224a4",
    "kaynak": "AA",
@@ -3435,25 +3414,6 @@
    ],
    "durum": "yeni",
    "oncelikli": false
-  },
-  "1a266b85dbd8": {
-   "id": "1a266b85dbd8",
-   "kaynak": "AA",
-   "baslik": "\"Müşterek\" sergisi 31 Aralık'a kadar ziyaretçileri ağırlayacak",
-   "ozet": "Anadolu Ajansının (AA) KÜME Vakfı işbirliğiyle düzenlediği İstanbul Photo Awards fotoğraflarından oluşan \"Müşterek\" sergisi, 31 Aralık'a kadar ziyaretçilerle buluşacak.",
-   "link": "https://www.aa.com.tr/tr/kultur/musterek-sergisi-31-aralika-kadar-ziyaretcileri-agirlayacak/4173937",
-   "zaman": "2026-12-28T21:04:01+03:00",
-   "kelimeler": [
-    "31",
-    "agirl",
-    "arali",
-    "muste",
-    "sergi",
-    "ziyar"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "00b6387c600d"
   },
   "b6cf69b51f25": {
    "id": "b6cf69b51f25",
@@ -26408,7 +26368,8 @@
     "yaral"
    ],
    "durum": "yeni",
-   "oncelikli": true
+   "oncelikli": true,
+   "diger_kaynaklar": []
   },
   "fd1fec134271": {
    "id": "fd1fec134271",
@@ -37032,7 +36993,8 @@
    "durum": "yeni",
    "oncelikli": true,
    "diger_kaynaklar": [
-    "NTV"
+    "NTV",
+    "AA"
    ]
   },
   "7abff3769741": {
@@ -38471,9 +38433,106 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "9b72cd21b240"
+  },
+  "630953e164d8": {
+   "id": "630953e164d8",
+   "kaynak": "AA",
+   "baslik": "ÇELİK KUBBE, SİPER 1'in yeni bataryasıyla güçlendi",
+   "ozet": "Uzun menzilli hava ve füze savunma sistemi SİPER, seri üretim kabul atışını başarıyla tamamladı.",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/celik-kubbe-siper-1in-yeni-bataryasiyla-guclendi/4177325",
+   "zaman": "2026-12-31T19:44:25+03:00",
+   "kelimeler": [
+    "batar",
+    "celik",
+    "gucle",
+    "in",
+    "kubbe",
+    "siper",
+    "yeni"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "c448266a32f1"
+  },
+  "bc9bc0a47f39": {
+   "id": "bc9bc0a47f39",
+   "kaynak": "AA",
+   "baslik": "AGİT'in 2027 Dönem Başkanlığını Norveç üstlenecek",
+   "ozet": "Avrupa Güvenlik ve İşbirliği Teşkilatının (AGİT) dönem başkanlığını 2027'de Norveç, 2028'de Azerbaycan, 2029'da Avusturya ve 2030'da Ermenistan'ın üstleneceği bildirildi.",
+   "link": "https://www.aa.com.tr/tr/dunya/agitin-2027-donem-baskanligini-norvec-ustlenecek/4177378",
+   "zaman": "2026-12-31T21:00:05+03:00",
+   "kelimeler": [
+    "2027",
+    "agit",
+    "baska",
+    "donem",
+    "in",
+    "norve",
+    "ustle"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "3e95531f6eda": {
+   "id": "3e95531f6eda",
+   "kaynak": "Hürriyet",
+   "baslik": "Şanlıurfa’da zincirleme kaza: 2 ölü, 7 yaralı",
+   "ozet": "ŞANLIURFA’nın Ceylanpınar ilçesinde 3 otomobilin karıştığı zincirleme kazada 2 kişi hayatını kaybetti, 7 kişi de yaralandı. Yaralılardan 5’inin hayati tehlikesinin bulunduğu öğrenildi.",
+   "link": "https://www.hurriyet.com.tr/gundem/sanliurfada-zincirleme-kaza-2-olu-7-yarali-43433717",
+   "zaman": "2026-12-31T21:01:14+03:00",
+   "kelimeler": [
+    "kaza",
+    "olu",
+    "sanli",
+    "yaral",
+    "zinci"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "d356276cffb9"
+  },
+  "8f68ee8514b7": {
+   "id": "8f68ee8514b7",
+   "kaynak": "Hürriyet",
+   "baslik": "Sivas'ta kaçak içki operasyonu: 1 tutuklama",
+   "ozet": "Sivas'ta polis ekiplerince düzenlenen kaçak içki operasyonunda 1325 litre etil alkol ile 73 litre el yapımı sahte votka ele geçirildi, gözaltına alınan 1 şüpheli tutuklandı.",
+   "link": "https://www.hurriyet.com.tr/gundem/sivasta-kacak-icki-operasyonu-1-tutuklama-43433720",
+   "zaman": "2026-12-31T21:06:00+03:00",
+   "kelimeler": [
+    "icki",
+    "kacak",
+    "opera",
+    "sivas",
+    "ta",
+    "tutuk"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
+  },
+  "ba345d1d7417": {
+   "id": "ba345d1d7417",
+   "kaynak": "Hürriyet",
+   "baslik": "ASELSAN Genel Müdürü Akyol'dan 2027 hedeflerine ilişkin açıklama",
+   "ozet": "ASELSAN Genel Müdürü Ahmet Akyol, \"2027’de de alanında en iyisini yapmak, ülkemize oyun değiştiren teknolojiler kazandırmak ve bayrağımızı dünyanın dört bir yanında dalgalandırmak için gece gündüz çalışmaya devam edeceğiz\" dedi.",
+   "link": "https://www.hurriyet.com.tr/gundem/aselsan-genel-muduru-akyoldan-2027-hedeflerine-iliskin-aciklama-43433721",
+   "zaman": "2026-12-31T21:08:45+03:00",
+   "kelimeler": [
+    "2027",
+    "acikl",
+    "akyol",
+    "asels",
+    "dan",
+    "genel",
+    "hedef",
+    "ilisk",
+    "mudur"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
   }
  },
  "kayit": [
+  "31.12 21:16:05  3 yeni haber",
   "31.12 21:01:39  3 yeni haber",
   "31.12 20:46:05  4 yeni haber",
   "31.12 20:31:21  3 yeni haber",
@@ -38672,8 +38731,7 @@
   "29.12 18:16:26  3 yeni haber",
   "29.12 18:01:39  8 yeni haber",
   "29.12 17:46:06  4 yeni haber",
-  "29.12 17:31:47  2 yeni haber",
-  "29.12 17:18:51  Paylaşıldı (otomatik, 4 slaytlık karusel + Reels + Facebook_reels): NTV · İzmir’in yeni nesil durağına taşlı saldırı"
+  "29.12 17:31:47  2 yeni haber"
  ],
  "otomatik": false
 }
