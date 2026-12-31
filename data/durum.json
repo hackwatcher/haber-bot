@@ -1,48 +1,5 @@
 {
  "haberler": {
-  "be63ccfa4d99": {
-   "id": "be63ccfa4d99",
-   "kaynak": "NTV",
-   "baslik": "2 haftada yüzde 4'lük düşüş. Baraj doluluk oranlarında son durum",
-   "ozet": "İstanbul Su ve Kanalizasyon İdaresi (İSKİ) tarafından 28 Aralık tarihli güncel baraj doluluk oranları yayımlandı. İstanbul barajlarında son 2 haftada yüzde 4'lük düşüş yaşandı. İstanbul'da yaşayan vatandaşlar ise barajlardaki son durumu merak ediyor.",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-2-haftada-yuzde-4luk-dusus-baraj-doluluk-oranlarinda-son-durum-1757642",
-   "zaman": "2026-12-28T17:02:08+03:00",
-   "kelimeler": [
-    "baraj",
-    "dolul",
-    "durum",
-    "dusus",
-    "hafta",
-    "luk",
-    "oranl",
-    "yuzde"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "02c8c13552c2": {
-   "id": "02c8c13552c2",
-   "kaynak": "AA",
-   "baslik": "Bakan Göktaş: Sıfır Atık Kadın Elçileri Programı'na 1242 başvuru aldık",
-   "ozet": "Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş, \"Sıfır Atık Kadın Elçileri Programı'na 1242 başvuru aldık. Ocak ayında da değerlendirme sürecini tamamlayacak ve belirlenen isimlere görevlerini bildireceğiz.\" dedi.",
-   "link": "https://www.aa.com.tr/tr/gundem/bakan-goktas-sifir-atik-kadin-elcileri-programina-1242-basvuru-aldik/4173680",
-   "zaman": "2026-12-28T17:07:15+03:00",
-   "kelimeler": [
-    "1242",
-    "aldik",
-    "atik",
-    "bakan",
-    "basvu",
-    "elcil",
-    "gokta",
-    "kadin",
-    "na",
-    "progr",
-    "sifir"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "fc0b6365fe04": {
    "id": "fc0b6365fe04",
    "kaynak": "AA",
@@ -35202,7 +35159,10 @@
     "ureti"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "11f26ee32a98": {
    "id": "11f26ee32a98",
@@ -35373,7 +35333,8 @@
    "durum": "yeni",
    "oncelikli": false,
    "diger_kaynaklar": [
-    "AA"
+    "AA",
+    "TRT Haber"
    ]
   },
   "9c9a75c98495": {
@@ -36348,7 +36309,10 @@
     "yilin"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "ff3008ece4ad": {
    "id": "ff3008ece4ad",
@@ -36871,9 +36835,247 @@
    "durum": "tekrar",
    "oncelikli": true,
    "tekrar_of": "0f3b43258fcd"
+  },
+  "89c857cefe79": {
+   "id": "89c857cefe79",
+   "kaynak": "TRT Haber",
+   "baslik": "Türk şirketleri küresel pazarlara sermaye, teknoloji ve mühendislik gücü taşıyor",
+   "ozet": "Türk şirketleri, küresel ticarette değişen rekabet koşullarına uyum sağlamak amacıyla yurt dışındaki üretim ve yatırım ağlarını genişletmeye hazırlanırken, Türkiye'de geliştirilen teknolojilerin, mühendislik hizmetlerinin ve iş modellerinin uluslararası pazarlara taşınması da…",
+   "link": "https://www.trthaber.com/haber/ekonomi/turk-sirketleri-kuresel-pazarlara-sermaye-teknoloji-ve-muhendislik-gucu-tasiyor-968609.html",
+   "zaman": "2026-12-31T12:55:00+03:00",
+   "kelimeler": [
+    "gucu",
+    "kures",
+    "muhen",
+    "pazar",
+    "serma",
+    "sirke",
+    "tasiy",
+    "tekno",
+    "turk"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "356dfee18c53": {
+   "id": "356dfee18c53",
+   "kaynak": "TRT Haber",
+   "baslik": "İstanbul'da 251 kilo uyuşturucu ele geçirildi",
+   "ozet": "Beşiktaş'ta sentetik ecza olduğu değerlendirilen 251 kilogram uyuşturucu ele geçirildi, 1 şüpheli gözaltına alındı.",
+   "link": "https://www.trthaber.com/haber/turkiye/istanbulda-251-kilo-uyusturucu-ele-gecirildi-968618.html",
+   "zaman": "2026-12-31T13:39:00+03:00",
+   "kelimeler": [
+    "251",
+    "ele",
+    "gecir",
+    "istan",
+    "kilo",
+    "uyust"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "24288660669e"
+  },
+  "b20d51374023": {
+   "id": "b20d51374023",
+   "kaynak": "TRT Haber",
+   "baslik": "Havacılık motorlarının üretiminde 2026'da eşikler aşıldı",
+   "ozet": "Türkiye'nin havacılık motor sanayisindeki lider şirketi TUSAŞ Motor Sanayii AŞ TEI, 2026'da milli motorlardan küresel havacılık sektörüne sunulan ürün ve hizmetlere, yeni yatırımlardan stratejik işbirliklerine kadar pek çok alanda önemli adımlar attı.",
+   "link": "https://www.trthaber.com/haber/savunma/havacilik-motorlarinin-uretiminde-2026da-esikler-asildi-968620.html",
+   "zaman": "2026-12-31T13:48:00+03:00",
+   "kelimeler": [
+    "2026",
+    "asild",
+    "esikl",
+    "havac",
+    "motor",
+    "ureti"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "121934ff9a47"
+  },
+  "1dd7c1c84b66": {
+   "id": "1dd7c1c84b66",
+   "kaynak": "AA",
+   "baslik": "Yabancı ülke ve firmalar Türkiye'deki uluslararası fuarlara sadece teşhir amacıyla katılabilecek",
+   "ozet": "Yabancı ülke veya firmalar, Türkiye'de düzenlenen uluslararası fuarlara veya sergilere sadece teşhir amacıyla katılabilecek, perakende satış yapamayacak.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/yabanci-ulke-ve-firmalar-turkiyedeki-uluslararasi-fuarlara-sadece-teshir-amaciyla-katilabilecek/4177067",
+   "zaman": "2026-12-31T15:51:10+03:00",
+   "kelimeler": [
+    "amaci",
+    "deki",
+    "firma",
+    "fuarl",
+    "katil",
+    "sadec",
+    "teshi",
+    "turki",
+    "ulke",
+    "ulusl",
+    "yaban"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "71db57bb8fcc": {
+   "id": "71db57bb8fcc",
+   "kaynak": "AA",
+   "baslik": "60 saniyede bugün (31 Aralık 2026)",
+   "ozet": "Türkiye ve dünya gündeminin 60 saniyelik özeti. AJet'in katkılarıyla...",
+   "link": "https://www.aa.com.tr/tr/gundem/-60-saniyede-bugun-31-aralik-2026/4177104",
+   "zaman": "2026-12-31T16:23:13+03:00",
+   "kelimeler": [
+    "2026",
+    "31",
+    "60",
+    "arali",
+    "bugun",
+    "saniy"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "cd530a41b087"
+  },
+  "bde3e7050c1f": {
+   "id": "bde3e7050c1f",
+   "kaynak": "AA",
+   "baslik": "60 saniyede ekonomide bugün (31 Aralık 2026)",
+   "ozet": "60 Saniyede Ekonomide Bugün... Bir bakışta ekonomide günün gelişmeleri. Halkbank'ın katkılarıyla…",
+   "link": "https://www.aa.com.tr/tr/ekonomi/60-saniyede-ekonomide-bugun-31-aralik-2026/4177105",
+   "zaman": "2026-12-31T16:23:40+03:00",
+   "kelimeler": [
+    "2026",
+    "31",
+    "60",
+    "arali",
+    "bugun",
+    "ekono",
+    "saniy"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "cd530a41b087"
+  },
+  "45d4f6871cd4": {
+   "id": "45d4f6871cd4",
+   "kaynak": "AA",
+   "baslik": "Hollanda'da siber saldırı kaynaklı veri ihlalleri 2026'da önceki yılın iki katını aştı",
+   "ozet": "Hollanda Kişisel Verileri Koruma Kurumu'nun (AP) ön değerlendirmesine göre, ülkede siber saldırılar nedeniyle meydana gelen veri ihlallerinin sayısı 2026'da bir önceki yılın iki katını aştı.",
+   "link": "https://www.aa.com.tr/tr/dunya/hollandada-siber-saldiri-kaynakli-veri-ihlalleri-2026da-onceki-yilin-iki-katini-asti/4177132",
+   "zaman": "2026-12-31T16:45:48+03:00",
+   "kelimeler": [
+    "2026",
+    "asti",
+    "holla",
+    "ihlal",
+    "iki",
+    "katin",
+    "kayna",
+    "oncek",
+    "saldi",
+    "siber",
+    "veri",
+    "yilin"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "fa5753693adf": {
+   "id": "fa5753693adf",
+   "kaynak": "TRT Haber",
+   "baslik": "Gazze'de 2026 yılında 580 hasta tıbbi tahliye beklerken hayatını kaybetti",
+   "ozet": "Gazze'deki Sağlık Bakanlığı Sözcüsü Zahir elVahidi, terörist İsrail'in sürdürdüğü abluka nedeniyle 2026'da Gazze Şeridi dışında tedavi görmek için tıbbi tahliye bekleyen 580 hastanın hayatını kaybettiğini duyurdu.",
+   "link": "https://www.trthaber.com/haber/dunya/gazzede-2026-yilinda-580-hasta-tibbi-tahliye-beklerken-hayatini-kaybetti-968643.html",
+   "zaman": "2026-12-31T16:49:00+03:00",
+   "kelimeler": [
+    "2026",
+    "580",
+    "bekle",
+    "gazze",
+    "hasta",
+    "hayat",
+    "kaybe",
+    "tahli",
+    "tibbi",
+    "yilin"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "bf9df41c578a"
+  },
+  "06e0e5b0d8e6": {
+   "id": "06e0e5b0d8e6",
+   "kaynak": "AA",
+   "baslik": "Rojin Kabaiş'in ölümüne ilişkin soruşturmada 502 kişiden kan ve DNA örneği alındı",
+   "ozet": "Van Cumhuriyet Başsavcısı Kara, iki yıl önce göl kıyısında cansız bedeni bulunan 21 yaşındaki üniversite öğrencisi Rojin Kabaiş'in ölümüne ilişkin soruşturma kapsamında şu ana kadar 502 kişiden kan ve DNA örneğinin alındığını, bildirdi.",
+   "link": "https://www.aa.com.tr/tr/gundem/rojin-kabaisin-olumune-iliskin-sorusturmada-502-kisiden-kan-ve-dna-ornegi-alindi/4177138",
+   "zaman": "2026-12-31T16:51:55+03:00",
+   "kelimeler": [
+    "502",
+    "alind",
+    "dna",
+    "ilisk",
+    "in",
+    "kabai",
+    "kan",
+    "kisid",
+    "olumu",
+    "orneg",
+    "rojin",
+    "sorus"
+   ],
+   "durum": "yeni",
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
+  },
+  "00ed96bd2697": {
+   "id": "00ed96bd2697",
+   "kaynak": "TRT Haber",
+   "baslik": "Rojin Kabaiş soruşturmasında 502 kişiden kan ve DNA örneği alındı",
+   "ozet": "Van Cumhuriyet Başsavcısı Osman Kara, iki yıl önce göl kıyısında cansız bedeni bulunan 21 yaşındaki üniversite öğrencisi Rojin Kabaiş'in ölümüne ilişkin soruşturma kapsamında şu ana kadar 502 kişiden kan ve DNA örneğinin alındığını, ancak herhangi bir eşleşmenin tespit…",
+   "link": "https://www.trthaber.com/haber/turkiye/rojin-kabais-sorusturmasinda-502-kisiden-kan-ve-dna-ornegi-alindi-968642.html",
+   "zaman": "2026-12-31T16:54:00+03:00",
+   "kelimeler": [
+    "502",
+    "alind",
+    "dna",
+    "kabai",
+    "kan",
+    "kisid",
+    "orneg",
+    "rojin",
+    "sorus"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "06e0e5b0d8e6"
+  },
+  "3ea0cbb3ba25": {
+   "id": "3ea0cbb3ba25",
+   "kaynak": "AA",
+   "baslik": "Cumhurbaşkanı Erdoğan, Mehmetçik'in yeni yılını kutladı",
+   "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, 3'üncü Ana Jet Üs Komutanlığına telefonla bağlanarak üstte görev yapan Mehmetçiklerin yeni yılını kutladı.",
+   "link": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-mehmetcikin-yeni-yilini-kutladi/4177152",
+   "zaman": "2026-12-31T17:02:11+03:00",
+   "kelimeler": [
+    "cumhu",
+    "erdog",
+    "in",
+    "kutla",
+    "mehme",
+    "yeni",
+    "yilin"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "3394f8906bea"
   }
  },
  "kayit": [
+  "31.12 17:16:22  4 yeni haber",
   "31.12 17:01:32  5 yeni haber",
   "31.12 16:46:06  8 yeni haber",
   "31.12 16:31:25  5 yeni haber",
@@ -37072,8 +37274,7 @@
   "29.12 14:31:33  5 yeni haber",
   "29.12 14:16:12  5 yeni haber",
   "29.12 14:01:46  4 yeni haber",
-  "29.12 13:48:47  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): AA · Arabuluculukta 2027 ücret tarifesi belirlendi",
-  "29.12 13:46:07  6 yeni haber"
+  "29.12 13:48:47  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): AA · Arabuluculukta 2027 ücret tarifesi belirlendi"
  ],
  "otomatik": false
 }
