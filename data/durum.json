@@ -1,26 +1,5 @@
 {
  "haberler": {
-  "6faf36d394e7": {
-   "id": "6faf36d394e7",
-   "kaynak": "AA",
-   "baslik": "Trump, Fed'i ABD'nin \"en büyük ve en tehlikeli düşmanı\" olarak nitelendirdi",
-   "ozet": "ABD Başkanı Donald Trump, ABD'nin dünyadaki en düşük faiz oranına sahip olması gerektiğini savunarak, ABD Merkez Bankasını (Fed) ülkenin \"en büyük ve en tehlikeli düşmanı\" olarak nitelendirdi.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/trump-fedi-abdnin-en-buyuk-ve-en-tehlikeli-dusmani-olarak-nitelendirdi/4172834",
-   "zaman": "2026-12-28T04:25:08+03:00",
-   "kelimeler": [
-    "abd",
-    "buyuk",
-    "dusma",
-    "fed",
-    "nin",
-    "nitel",
-    "tehli",
-    "trump"
-   ],
-   "durum": "tekrar",
-   "oncelikli": true,
-   "tekrar_of": "de78189d3f7e"
-  },
   "acdcd2ef599a": {
    "id": "acdcd2ef599a",
    "kaynak": "TRT Haber",
@@ -27260,7 +27239,10 @@
     "suudi"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "AA"
+   ]
   },
   "b0ccf779d93f": {
    "id": "b0ccf779d93f",
@@ -35122,9 +35104,53 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "4f17a7c46434"
+  },
+  "5d8d73751e0b": {
+   "id": "5d8d73751e0b",
+   "kaynak": "Hürriyet",
+   "baslik": "Tütün ürünlerinde özel tüketim vergisi oranları Resmi Gazete’de",
+   "ozet": "TÜTÜN ürünlerinde uygulanan özel tüketim vergisi oranları ve maktu vergi tutarları yeniden belirlendi. Cumhurbaşkanı Recep Tayyip Erdoğan'ın imzasıyla Resmî Gazete'de yayımlanan karar, 4 Ocak 2027 tarihinde yürürlüğe girecek.",
+   "link": "https://www.hurriyet.com.tr/gundem/tutun-urunlerinde-ozel-tuketim-vergisi-oranlari-resmi-gazetede-43432610",
+   "zaman": "2026-12-31T04:21:00+03:00",
+   "kelimeler": [
+    "gazet",
+    "oranl",
+    "ozel",
+    "resmi",
+    "tuket",
+    "tutun",
+    "urunl",
+    "vergi"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
+  },
+  "38504c09d15a": {
+   "id": "38504c09d15a",
+   "kaynak": "AA",
+   "baslik": "Arap Koalisyonu: Husilerin Suudi Arabistan’a gönderdiği balistik füze imha edildi",
+   "ozet": "Yemen'de meşru hükümeti destekleyen Suudi Arabistan öncülüğündeki Arap Koalisyonu, İran destekli Husilerin Suudi Arabistan topraklarına gönderdiği balistik füzeyi imha ettiğini duyurdu.",
+   "link": "https://www.aa.com.tr/tr/dunya/arap-koalisyonu-husilerin-suudi-arabistan-a-gonderdigi-balistik-fuze-imha-edildi/4176354",
+   "zaman": "2026-12-31T04:27:14+03:00",
+   "kelimeler": [
+    "arabi",
+    "arap",
+    "balis",
+    "edild",
+    "fuze",
+    "gonde",
+    "husil",
+    "imha",
+    "koali",
+    "suudi"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "f76c8e6b0970"
   }
  },
  "kayit": [
+  "31.12 04:31:22  1 yeni haber",
   "31.12 03:38:35  1 yeni haber",
   "31.12 02:46:29  2 yeni haber",
   "31.12 02:01:47  1 yeni haber",
@@ -35323,8 +35349,7 @@
   "28.12 23:01:37  3 yeni haber",
   "28.12 22:46:14  1 yeni haber",
   "28.12 22:31:17  1 yeni haber",
-  "28.12 22:16:20  3 yeni haber",
-  "28.12 22:02:01  1 yeni haber"
+  "28.12 22:16:20  3 yeni haber"
  ],
  "otomatik": false
 }
