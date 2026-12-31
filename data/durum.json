@@ -1,55 +1,5 @@
 {
  "haberler": {
-  "cc25789a129c": {
-   "id": "cc25789a129c",
-   "kaynak": "TRT Haber",
-   "baslik": "Van'ın Başkale ve Hakkari'nin Şemdinli ilçelerinde taşımalı eğitime ara verildi",
-   "ozet": "Van'ın Başkale ve Hakkari'nin Şemdinli ilçelerinde olumsuz hava koşulları nedeniyle taşımalı eğitim kapsamındaki okullarda eğitime bir gün ara verildi.",
-   "link": "https://www.trthaber.com/haber/turkiye/vanin-baskale-ve-hakkarinin-semdinli-ilcelerinde-tasimali-egitime-ara-verildi-968177.html",
-   "zaman": "2026-12-28T23:34:00+03:00",
-   "kelimeler": [
-    "ara",
-    "baska",
-    "egiti",
-    "hakka",
-    "ilcel",
-    "in",
-    "nin",
-    "semdi",
-    "tasim",
-    "van",
-    "veril"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "fe82663029ef": {
-   "id": "fe82663029ef",
-   "kaynak": "AA",
-   "baslik": "İsrail askerlerinin işgal altındaki Batı Şeria'nın Tubas kentinde açtığı ateş sonucu 2 Filistinli yaralandı",
-   "ozet": "İşgal altındaki Batı Şeria'nın kuzeyinde yer alan Tubas kentinde İsrail askerlerinin açtığı ateş sonucu 2 Filistinli yaralandı.",
-   "link": "https://www.aa.com.tr/tr/dunya/israil-askerlerinin-isgal-altindaki-bati-serianin-tubas-kentinde-actigi-ates-sonucu-2-filistinli-yaralandi/4174045",
-   "zaman": "2026-12-28T23:35:24+03:00",
-   "kelimeler": [
-    "actig",
-    "altin",
-    "asker",
-    "ates",
-    "bati",
-    "filis",
-    "isgal",
-    "israi",
-    "kenti",
-    "nin",
-    "seria",
-    "sonuc",
-    "tubas",
-    "yaral"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": []
-  },
   "afa3c38e6fe6": {
    "id": "afa3c38e6fe6",
    "kaynak": "BBC Türkçe",
@@ -25265,7 +25215,10 @@
    "fb_id": null,
    "fb_reels_id": "1189889700327067",
    "slayt": 5,
-   "kanca": "ŞARAMPOLE YUVARLANDI"
+   "kanca": "ŞARAMPOLE YUVARLANDI",
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "371c369837e2": {
    "id": "371c369837e2",
@@ -38595,7 +38548,8 @@
     "yaral"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "fea1731705cf": {
    "id": "fea1731705cf",
@@ -38813,9 +38767,118 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "4f5a624ebf41": {
+   "id": "4f5a624ebf41",
+   "kaynak": "AA",
+   "baslik": "İsrail'in Gazze'ye düzenlediği saldırılarda 1 kadın ve 1 çocuk hayatını kaybetti, 9 kişi yaralandı",
+   "ozet": "İsrail'in ateşkese rağmen Gazze'nin kuzeyindeki çadır kampına düzenlediği saldırıda bir kadın hayatını kaybetti, 9 kişi yaralandı. Han Yunus'ta ise 6 yaşındaki İmad, İsrail keskin nişancılarının ateşiyle öldürüldü.",
+   "link": "https://www.aa.com.tr/tr/dunya/israilin-gazzeye-duzenledigi-saldirilarda-1-kadin-ve-1-cocuk-hayatini-kaybetti-9-kisi-yaralandi/4177446",
+   "zaman": "2026-12-31T22:43:29+03:00",
+   "kelimeler": [
+    "cocuk",
+    "duzen",
+    "gazze",
+    "hayat",
+    "in",
+    "israi",
+    "kadin",
+    "kaybe",
+    "kisi",
+    "saldi",
+    "yaral",
+    "ye"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "0dd90fd22867"
+  },
+  "ca042f571d1f": {
+   "id": "ca042f571d1f",
+   "kaynak": "TRT Haber",
+   "baslik": "Ceylanpınar'da feci kaza: 3 kişi hayatını kaybetti, çocukların da bulunduğu 6 kişi yaralandı",
+   "ozet": "Şanlıurfa'nın Ceylanpınar ilçesinde 3 otomobilin karıştığı zincirleme kazada 3 kişi hayatını kaybetti, 6 kişi yaralandı.",
+   "link": "https://www.trthaber.com/haber/turkiye/ceylanpinarda-feci-kaza-3-kisi-hayatini-kaybetti-cocuklarin-da-bulundugu-6-kisi-yaralandi-968695.html",
+   "zaman": "2026-12-31T23:19:00+03:00",
+   "kelimeler": [
+    "bulun",
+    "ceyla",
+    "cocuk",
+    "feci",
+    "hayat",
+    "kaybe",
+    "kaza",
+    "kisi",
+    "yaral"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "32f2d8bdac9f"
+  },
+  "270b2c9ccbf2": {
+   "id": "270b2c9ccbf2",
+   "kaynak": "TRT Haber",
+   "baslik": "Katil İsrail keskin nişancıları Gazze'de 6 yaşındaki İmad'ı hedef alarak öldürdü",
+   "ozet": "Katil İsrail keskin nişancıları Gazze Şeridi'nin güneyindeki Han Yunus kentinde 6 yaşındaki İmad Abdulhadi Ferhan Ayaş'ı ateş açarak öldürdü.",
+   "link": "https://www.trthaber.com/haber/dunya/katil-israil-keskin-nisancilari-gazzede-6-yasindaki-imadi-hedef-alarak-oldurdu-968694.html",
+   "zaman": "2026-12-31T23:24:00+03:00",
+   "kelimeler": [
+    "alara",
+    "gazze",
+    "hedef",
+    "imad",
+    "israi",
+    "katil",
+    "keski",
+    "nisan",
+    "oldur",
+    "yasin"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "35685075f552": {
+   "id": "35685075f552",
+   "kaynak": "AA",
+   "baslik": "Bakan Kacır, Togg'un 2026 üretim verilerini paylaştı",
+   "ozet": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, 2026'da 61 bin 222 Togg'un üretildiğini, yollara çıkan Togg sayısının 150 bin 52'ye ulaştığını bildirdi.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/bakan-kacir-toggun-2026-uretim-verilerini-paylasti/4177481",
+   "zaman": "2026-12-31T23:25:32+03:00",
+   "kelimeler": [
+    "2026",
+    "bakan",
+    "kacir",
+    "payla",
+    "togg",
+    "un",
+    "ureti",
+    "veril"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "facb1fd90005": {
+   "id": "facb1fd90005",
+   "kaynak": "TRT Haber",
+   "baslik": "Yollara çıkan Togg sayısı 150 bini aştı",
+   "ozet": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, 2026'da 61 bin 222 Togg'un üretildiğini, yollara çıkan Togg sayısının 150 bin 52'ye ulaştığını bildirdi.",
+   "link": "https://www.trthaber.com/haber/ekonomi/yollara-cikan-togg-sayisi-150-bini-asti-968696.html",
+   "zaman": "2026-12-31T23:38:00+03:00",
+   "kelimeler": [
+    "150",
+    "asti",
+    "bini",
+    "cikan",
+    "sayis",
+    "togg",
+    "yolla"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "31.12 23:46:05  3 yeni haber",
   "31.12 23:31:21  3 yeni haber",
   "31.12 23:16:09  2 yeni haber",
   "31.12 23:02:05  3 yeni haber",
@@ -39014,8 +39077,7 @@
   "29.12 20:46:07  4 yeni haber",
   "29.12 20:31:50  2 yeni haber",
   "29.12 20:28:25  3 yeni haber",
-  "29.12 20:16:11  1 yeni haber",
-  "29.12 20:01:41  4 yeni haber"
+  "29.12 20:16:11  1 yeni haber"
  ],
  "otomatik": false
 }
