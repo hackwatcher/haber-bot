@@ -1,49 +1,5 @@
 {
  "haberler": {
-  "2256ce23a443": {
-   "id": "2256ce23a443",
-   "kaynak": "AA",
-   "baslik": "ABD Başkanı Trump, İran'ın anlaşmaya \"muhtaç\" olduğunu savundu",
-   "ozet": "ABD Başkanı Donald Trump, İran'ın ülkesiyle anlaşma yapmaya \"muhtaç\" olduğunu savunarak, ülkedeki siyasi bölünmenin süreci engellediğini ileri sürdü.",
-   "link": "https://www.aa.com.tr/tr/dunya/abd-baskani-trump-iranin-anlasmaya-muhtac-oldugunu-savundu/4174874",
-   "zaman": "2026-12-29T18:12:36+03:00",
-   "kelimeler": [
-    "abd",
-    "anlas",
-    "baska",
-    "in",
-    "iran",
-    "muhta",
-    "oldug",
-    "savun",
-    "trump"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "TRT Haber"
-   ]
-  },
-  "cd96ef1cb0cf": {
-   "id": "cd96ef1cb0cf",
-   "kaynak": "TRT Haber",
-   "baslik": "Kahramankazan'da 'Geleneksel köy odası eğlenceleri ve ferfene geceleri' düzenlenecek",
-   "ozet": "Ankara'nın Kahramankazan ilçesinde \"Geleneksel köy odası eğlenceleri ve ferfene geceleri\" etkinlikleri düzenlenecek.",
-   "link": "https://www.trthaber.com/haber/turkiye/kahramankazanda-geleneksel-koy-odasi-eglenceleri-ve-ferfene-geceleri-duzenlenecek-968320.html",
-   "zaman": "2026-12-29T18:12:00+03:00",
-   "kelimeler": [
-    "duzen",
-    "eglen",
-    "ferfe",
-    "gecel",
-    "gelen",
-    "kahra",
-    "koy",
-    "odasi"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "0912d516ed65": {
    "id": "0912d516ed65",
    "kaynak": "BBC Türkçe",
@@ -37389,7 +37345,11 @@
     "van"
    ],
    "durum": "yeni",
-   "oncelikli": true
+   "oncelikli": true,
+   "diger_kaynaklar": [
+    "TRT Haber",
+    "NTV"
+   ]
   },
   "4925d45550d0": {
    "id": "4925d45550d0",
@@ -37430,6 +37390,70 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "c325ecba5ec7": {
+   "id": "c325ecba5ec7",
+   "kaynak": "TRT Haber",
+   "baslik": "Van'ın Muradiye ilçesinde okullar bir hafta tatil edildi",
+   "ozet": "Van'ın Muradiye ilçesinde, 20 ve 21 Aralık'ta meydana gelen 5,7 ve 5,4 büyüklüğündeki depremler nedeniyle eğitime bir hafta ara verildi.",
+   "link": "https://www.trthaber.com/haber/turkiye/vanin-muradiye-ilcesinde-okullar-bir-hafta-tatil-edildi-968801.html",
+   "zaman": "2027-01-01T17:55:00+03:00",
+   "kelimeler": [
+    "edild",
+    "hafta",
+    "ilces",
+    "in",
+    "murad",
+    "okull",
+    "tatil",
+    "van"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "542e858376f3"
+  },
+  "5b94cc963414": {
+   "id": "5b94cc963414",
+   "kaynak": "NTV",
+   "baslik": "Van'ın Muradiye ilçesinde depremler nedeniyle okullar bir hafta tatil edildi",
+   "ozet": "Van'ın Muradiye ilçesinde, 20 ve 21 Aralık'ta meydana gelen 5,7 ve 5,4 büyüklüğündeki depremler nedeniyle eğitime bir hafta ara verildi.",
+   "link": "https://www.ntv.com.tr/turkiye/vanin-muradiye-ilcesinde-depremler-nedeniyle-okullar-bir-hafta-tatil-edildi-1758303",
+   "zaman": "2027-01-01T18:06:54+03:00",
+   "kelimeler": [
+    "depre",
+    "edild",
+    "hafta",
+    "ilces",
+    "in",
+    "murad",
+    "neden",
+    "okull",
+    "tatil",
+    "van"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "542e858376f3"
+  },
+  "8b7a42e98e86": {
+   "id": "8b7a42e98e86",
+   "kaynak": "AA",
+   "baslik": "ROKETSAN, 2026'yı küresel başarı ve rekorlarla kapattı",
+   "ozet": "- İhracatta 1 milyar dolar barajını aşan ROKETSAN'ın ürün ve sistemleri 40'tan fazla ülkede kullanılıyor Türkiye'nin roket, füze ve mühimmat teknolojilerindeki öncü kuruluşu ROKETSAN, 2026 yılında küresel başarı ve rekorlara imza attı.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/roketsan-2026yi-kuresel-basari-ve-rekorlarla-kapatti/4178148",
+   "zaman": "2027-01-01T18:09:17+03:00",
+   "kelimeler": [
+    "2026",
+    "basar",
+    "kapat",
+    "kures",
+    "rekor",
+    "roket",
+    "yi"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "34728aa479e9"
   }
  },
  "kayit": [
