@@ -1,27 +1,5 @@
 {
  "haberler": {
-  "16b10be0eb08": {
-   "id": "16b10be0eb08",
-   "kaynak": "NTV",
-   "baslik": "Otoparkta yangın paniği. 4 araç zarar gördü, 20 TIR yanmaktan kurtarıldı",
-   "ozet": "Çorum'da otoparkta park halindeki traktörde çıkan yangın, 2 TIR ve 1 kamyona sıçradı. Yangında 4 araç zarar görürken, itfaiye ekiplerinin müdahalesiyle 20 TIR yanmaktan son anda kurtarıldı.",
-   "link": "https://www.ntv.com.tr/turkiye/otoparkta-yangin-panigi-4-arac-zarar-gordu-20-tir-yanmaktan-kurtarildi-1757697",
-   "zaman": "2026-12-29T04:29:34+03:00",
-   "kelimeler": [
-    "20",
-    "arac",
-    "gordu",
-    "kurta",
-    "otopa",
-    "panig",
-    "tir",
-    "yangi",
-    "yanma",
-    "zarar"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "457bcf6a940b": {
    "id": "457bcf6a940b",
    "kaynak": "AA",
@@ -39029,7 +39007,10 @@
     "yili"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "2e018083c1c8": {
    "id": "2e018083c1c8",
@@ -39211,9 +39192,118 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "f425085aa765": {
+   "id": "f425085aa765",
+   "kaynak": "AA",
+   "baslik": "İsrail, 2026'da Gazze ve Batı Şeria'da 1563 Filistinliyi öldürdü",
+   "ozet": "İsrail'in saldırıları sonucu 2026'da Gazze Şeridi ve işgal altındaki Batı Şeria'da 1563 Filistinlinin hayatını kaybettiği belirtildi.",
+   "link": "https://www.aa.com.tr/tr/dunya/israil-2026da-gazze-ve-bati-seriada-1563-filistinliyi-oldurdu/4177523",
+   "zaman": "2027-01-01T00:12:24+03:00",
+   "kelimeler": [
+    "1563",
+    "2026",
+    "bati",
+    "filis",
+    "gazze",
+    "israi",
+    "oldur",
+    "seria"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "b7550064b709"
+  },
+  "e37867b5a64a": {
+   "id": "e37867b5a64a",
+   "kaynak": "AA",
+   "baslik": "Trump, Küba'daki Amerikalıların tahliyesi için çalıştıklarını söyledi",
+   "ozet": "ABD Başkanı Donald Trump, ABD ordusunun Küba'ya düzenlediği saldırıların ardından, ülkede mahsur kalan Amerikalıların tahliyesi için \"çalışma yürüttüklerini\" belirtti.",
+   "link": "https://www.aa.com.tr/tr/dunya/trump-kubadaki-amerikalilarin-tahliyesi-icin-calistiklarini-soyledi/4177529",
+   "zaman": "2027-01-01T00:14:31+03:00",
+   "kelimeler": [
+    "ameri",
+    "calis",
+    "daki",
+    "kuba",
+    "soyle",
+    "tahli",
+    "trump"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "7e6355106f97": {
+   "id": "7e6355106f97",
+   "kaynak": "AA",
+   "baslik": "İsrail'in kısıtlamaları Gazze'de 5 bin 200 çocuğun tedavi için yurt dışına çıkışını engelliyor",
+   "ozet": "İsrail'in Gazze Şeridi'ne uyguladığı abluka ve sınır kapılarındaki kısıtlamalar nedeniyle tedavi için yurt dışına çıkamayan 5 bin 200 çocuk, hastalıklarıyla baş başa yaşam mücadelesi veriyor.",
+   "link": "https://www.aa.com.tr/tr/dunya/israilin-kisitlamalari-gazzede-5-bin-200-cocugun-tedavi-icin-yurt-disina-cikisini-engelliyor/4177563",
+   "zaman": "2027-01-01T01:34:28+03:00",
+   "kelimeler": [
+    "200",
+    "bin",
+    "cikis",
+    "cocug",
+    "disin",
+    "engel",
+    "gazze",
+    "in",
+    "israi",
+    "kisit",
+    "tedav",
+    "yurt"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "ddce567c164c": {
+   "id": "ddce567c164c",
+   "kaynak": "TRT Haber",
+   "baslik": "Hudut kartalları yeni yılı eksi 25 derecede görev başında karşıladı",
+   "ozet": "Hakkari'nin Yüksekova ilçesinde eksi 25 dereceye ulaşan dondurucu soğukta gelişmiş teknolojik sistemler ve devriyelerle Türkiyeİran sınırının güvenliğini sağlayan \"hudut kartalları\", ülkenin huzur ve güvenliği için yeni yıla elleri tetikte, gözleri sınır hattında girdi.",
+   "link": "https://www.trthaber.com/haber/gundem/hudut-kartallari-yeni-yili-eksi-25-derecede-gorev-basinda-karsiladi-968708.html",
+   "zaman": "2027-01-01T03:53:00+03:00",
+   "kelimeler": [
+    "25",
+    "basin",
+    "derec",
+    "eksi",
+    "gorev",
+    "hudut",
+    "karsi",
+    "karta",
+    "yeni",
+    "yili"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "a6e0c3f92ff2"
+  },
+  "aa72e6ed7113": {
+   "id": "aa72e6ed7113",
+   "kaynak": "AA",
+   "baslik": "UKMTO: Umman açıklarında bir tankerin iskele tarafında patlama meydana geldi",
+   "ozet": "İngiltere Deniz Ticaret Operasyonları (UKMTO), Umman'ın Suhar kentinin 9 deniz mili kuzeyinde bir tankerin iskele tarafında, kaynağı bilinmeyen bir mühimmat nedeniyle patlama meydana geldiğini bildirdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/ukmto-umman-aciklarinda-bir-tankerin-iskele-tarafinda-patlama-meydana-geldi/4177605",
+   "zaman": "2027-01-01T03:59:36+03:00",
+   "kelimeler": [
+    "acikl",
+    "geldi",
+    "iskel",
+    "meyda",
+    "patla",
+    "tanke",
+    "taraf",
+    "ukmto",
+    "umman"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "01.01 04:31:32  3 yeni haber",
   "01.01 04:16:13  2 yeni haber",
   "01.01 04:01:42  1 yeni haber",
   "01.01 03:26:51  4 yeni haber",
@@ -39412,8 +39502,7 @@
   "30.12 00:46:11  3 yeni haber",
   "30.12 00:33:25  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): TRT Haber · Sağlık Bakanlığı'na 29 bin 51 personel alınacak",
   "30.12 00:31:30  4 yeni haber",
-  "30.12 00:16:41  5 yeni haber",
-  "30.12 00:02:13  Paylaşıldı (otomatik, tek kart + Story + Facebook): XHABER · Arif Kocabıyık hakkında tahliye kararı verildi."
+  "30.12 00:16:41  5 yeni haber"
  ],
  "otomatik": false
 }
