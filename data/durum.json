@@ -1,36 +1,5 @@
 {
  "haberler": {
-  "a378062979c4": {
-   "id": "a378062979c4",
-   "kaynak": "NTV",
-   "baslik": "Özgür Özel'den cumhurbaşkanı adayı açıklaması. \"En güçlü aday kimse o olacak\"",
-   "ozet": "2023 yılındaki Cumhurbaşkanlığı seçimlerini yanlış aday tercihi nedeniyle kaybettiklerini belirten Yeni Parti Genel Başkanı Özgür Özel, \"Bizim kazanacak adayı çıkarmamız lazım.\" dedi.",
-   "link": "https://www.ntv.com.tr/turkiye/ozgur-ozelden-cumhurbaskani-adayi-aciklamasi-en-guclu-aday-kimse-o-olacak-1757698",
-   "zaman": "2026-12-29T04:58:30+03:00",
-   "kelimeler": [
-    "acikl",
-    "aday",
-    "adayi",
-    "cumhu",
-    "den",
-    "guclu",
-    "kimse",
-    "olaca",
-    "ozel",
-    "ozgur"
-   ],
-   "durum": "paylasildi",
-   "oncelikli": true,
-   "paylasildi": "2026-12-29T07:02:54.336517+03:00",
-   "ig_id": "17974438046965930",
-   "reels_id": "17901956247683976",
-   "story_id": null,
-   "yorum_id": null,
-   "fb_id": null,
-   "fb_reels_id": "925833000591382",
-   "slayt": 1,
-   "kanca": "Son dakika"
-  },
   "6579dc9b5dfd": {
    "id": "6579dc9b5dfd",
    "kaynak": "NTV",
@@ -38121,7 +38090,10 @@
     "yilin"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "AA"
+   ]
   },
   "3183b06f5065": {
    "id": "3183b06f5065",
@@ -39378,9 +39350,60 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "07052f61ee50": {
+   "id": "07052f61ee50",
+   "kaynak": "AA",
+   "baslik": "Isparta ve Uşak'tan Filistin'e destek yürüyüşüne katılmak için İstanbul'a gidenler uğurlandı",
+   "ozet": "Isparta ve Uşak'tan vatandaşlar, Türkiye Gençlik Vakfı (TÜGVA) il temsilciliklerinin organizasyonuyla İstanbul'da Galata Köprüsü'nde düzenlenecek Filistin'e destek yürüyüşüne katılmak üzere otobüslerle yola çıktı.",
+   "link": "https://www.aa.com.tr/tr/gundem/isparta-ve-usaktan-filistine-destek-yuruyusune-katilmak-icin-istanbula-gidenler-ugurlandi/4177578",
+   "zaman": "2027-01-01T02:04:13+03:00",
+   "kelimeler": [
+    "deste",
+    "filis",
+    "giden",
+    "ispar",
+    "istan",
+    "katil",
+    "tan",
+    "ugurl",
+    "usak",
+    "yuruy"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "026af816e728": {
+   "id": "026af816e728",
+   "kaynak": "AA",
+   "baslik": "Ulaştırma ve Altyapı Bakanı Uraloğlu: 2026'da toplam 584,3 milyar lira yatırım bedeline sahip 148 projeyi tamamladık",
+   "ozet": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, 2026'da toplam 584,3 milyar lira yatırım bedeline sahip 148 projeyi tamamladıklarını belirtti.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/ulastirma-ve-altyapi-bakani-uraloglu-2026da-toplam-584-3-milyar-lira-yatirim-bedeline-sahip-148-projeyi-tamamladik/4177613",
+   "zaman": "2027-01-01T04:06:12+03:00",
+   "kelimeler": [
+    "148",
+    "2026",
+    "584",
+    "altya",
+    "bakan",
+    "bedel",
+    "lira",
+    "milya",
+    "proje",
+    "sahip",
+    "tamam",
+    "topla",
+    "ulast",
+    "uralo",
+    "yatir"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "7b2a79758b22"
   }
  },
  "kayit": [
+  "01.01 05:01:51  1 yeni haber",
   "01.01 04:46:32  5 yeni haber",
   "01.01 04:31:32  3 yeni haber",
   "01.01 04:16:13  2 yeni haber",
@@ -39579,8 +39602,7 @@
   "30.12 01:03:24  Paylaşıldı (otomatik, 4 slaytlık karusel + Reels + Facebook_reels): Hürriyet · 1 Ocak'ta 'ücretsiz taşıma' kararı Resmi Gazete'de",
   "30.12 01:01:28  2 yeni haber",
   "30.12 00:46:11  3 yeni haber",
-  "30.12 00:33:25  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): TRT Haber · Sağlık Bakanlığı'na 29 bin 51 personel alınacak",
-  "30.12 00:31:30  4 yeni haber"
+  "30.12 00:33:25  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): TRT Haber · Sağlık Bakanlığı'na 29 bin 51 personel alınacak"
  ],
  "otomatik": false
 }
