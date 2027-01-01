@@ -1,98 +1,5 @@
 {
  "haberler": {
-  "63a41e1ae577": {
-   "id": "63a41e1ae577",
-   "kaynak": "AA",
-   "baslik": "Irak'ta 2 askeri birliğin Nuceba Hareketi'yle bağlantısının kesilmesi ve Haşdi Şabi'ye dahil edilmesi talimatı",
-   "ozet": "Irak Başbakanı Ali ez-Zeydi, silahların devlet kontrolünde toplanması kapsamında İran destekli Nuceba Hareketi'ne bağlı iki askeri birliğin hareketle bağının kesilip Haşdi Şabi'ye dahil edilmesi talimatını verdi.",
-   "link": "https://www.aa.com.tr/tr/dunya/irakta-2-askeri-birligin-nuceba-hareketiyle-baglantisinin-kesilmesi-ve-hasdi-sabiye-dahil-edilmesi-talimati/4174707",
-   "zaman": "2026-12-29T15:49:44+03:00",
-   "kelimeler": [
-    "asker",
-    "bagla",
-    "birli",
-    "dahil",
-    "edilm",
-    "harek",
-    "hasdi",
-    "irak",
-    "kesil",
-    "nuceb",
-    "sabi",
-    "ta",
-    "talim",
-    "ye",
-    "yle"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "e3228d431cc5": {
-   "id": "e3228d431cc5",
-   "kaynak": "NTV",
-   "baslik": "Danıştay'dan Şahap Kavcıoğlu kararı",
-   "ozet": "Danıştay 1. Dairesi, eski BDDK Başkanı Şahap Kavcıoğlu ile dört kurum yöneticisi hakkında verilen soruşturma iznine yapılan itirazı reddetti.",
-   "link": "https://www.ntv.com.tr/turkiye/danistaydan-sahap-kavcioglu-karari-1757830",
-   "zaman": "2026-12-29T15:52:54+03:00",
-   "kelimeler": [
-    "dan",
-    "danis",
-    "karar",
-    "kavci",
-    "sahap"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "Hürriyet"
-   ]
-  },
-  "dd9a370b8885": {
-   "id": "dd9a370b8885",
-   "kaynak": "Hürriyet",
-   "baslik": "Danıştay'dan kararını verdi: Şahap Kavcıoğlu ve 4 yöneticinin soruşturma izinleri kesinleşti",
-   "ozet": "Danıştay 1'inci Dairesi, fon soruşturması kapsamında eski BDDK Başkanı Şahap Kavcıoğlu ile 4 kurum yöneticisi hakkında Hazine ve Maliye Bakanı Mehmet Şimşek tarafından verilen soruşturma izinlerine yönelik itirazları oy birliğiyle reddetti.",
-   "link": "https://www.hurriyet.com.tr/gundem/danistaydan-kararini-verdi-sahap-kavcioglu-ve-4-yoneticinin-sorusturma-izinleri-kesinlesti-43430920",
-   "zaman": "2026-12-29T15:53:00+03:00",
-   "kelimeler": [
-    "dan",
-    "danis",
-    "izinl",
-    "karar",
-    "kavci",
-    "kesin",
-    "sahap",
-    "sorus",
-    "verdi",
-    "yonet"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "e3228d431cc5"
-  },
-  "e0daa9c0fbfe": {
-   "id": "e0daa9c0fbfe",
-   "kaynak": "AA",
-   "baslik": "Türkiye Atletizm Federasyonu Başkanı Ahmet Karadağ ve milli sporcular 2026 yılını değerlendirdi",
-   "ozet": "Türkiye Atletizm Federasyonu Başkanı Ahmet Karadağ, rekorlarla ve başarılarla geçen bir yıl olduğunu söyledi.",
-   "link": "https://www.aa.com.tr/tr/spor/turkiye-atletizm-federasyonu-baskani-ahmet-karadag-ve-milli-sporcular-2026-yilini-degerlendirdi/4174718",
-   "zaman": "2026-12-29T15:58:24+03:00",
-   "kelimeler": [
-    "2026",
-    "ahmet",
-    "atlet",
-    "baska",
-    "deger",
-    "feder",
-    "karad",
-    "milli",
-    "sporc",
-    "turki",
-    "yilin"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "9c0a16429182": {
    "id": "9c0a16429182",
    "kaynak": "TRT Haber",
@@ -37682,7 +37589,10 @@
     "ziyar"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "AA"
+   ]
   },
   "25bb166a0e22": {
    "id": "25bb166a0e22",
@@ -37773,7 +37683,8 @@
    "durum": "yeni",
    "oncelikli": false,
    "diger_kaynaklar": [
-    "Hürriyet"
+    "Hürriyet",
+    "AA"
    ]
   },
   "6a59dcb20eac": {
@@ -37861,9 +37772,134 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "a6951a7f0090": {
+   "id": "a6951a7f0090",
+   "kaynak": "TRT Haber",
+   "baslik": "Marmara Denizi'nde müsilaj tehlikesi tabanda devam ediyor",
+   "ozet": "Tekirdağ Namık Kemal Üniversitesi NKÜ Çorlu Mühendislik Fakültesi Dekanı Prof. Dr. Lokman Hakan Tecer, Marmara Denizi'nde müsilajın deniz tabanında varlığını sürdürdüğünü, deniz canlılarının yaşam alanlarının bu durumdan etkilendiğini söyledi.",
+   "link": "https://www.trthaber.com/haber/turkiye/marmara-denizinde-musilaj-tehlikesi-tabanda-devam-ediyor-968788.html",
+   "zaman": "2027-01-01T15:35:00+03:00",
+   "kelimeler": [
+    "deniz",
+    "devam",
+    "ediyo",
+    "marma",
+    "musil",
+    "nde",
+    "taban",
+    "tehli"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "f7709c78aec4": {
+   "id": "f7709c78aec4",
+   "kaynak": "TRT Haber",
+   "baslik": "Hollanda'da havai fişek yasağının uygulandığı ilk yılbaşında 1 kişi öldü",
+   "ozet": "Hollanda'da ülke genelinde havai fişek yasağının ilk kez uygulandığı yılbaşı gecesinde, Oldenzaal kentinde meydana gelen havai fişek patlamasında 1 kişi hayatını kaybetti.",
+   "link": "https://www.trthaber.com/haber/dunya/hollandada-havai-fisek-yasaginin-uygulandigi-ilk-yilbasinda-1-kisi-oldu-968789.html",
+   "zaman": "2027-01-01T15:41:00+03:00",
+   "kelimeler": [
+    "fisek",
+    "havai",
+    "holla",
+    "ilk",
+    "kisi",
+    "uygul",
+    "yasag",
+    "yilba"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "b4f3b845b33d": {
+   "id": "b4f3b845b33d",
+   "kaynak": "TRT Haber",
+   "baslik": "Avusturya'da yılbaşı kutlamalarında en az 30 kişi yaralandı",
+   "ozet": "Avusturya'da yılbaşı kutlamaları sırasında havai fişek ve maytaplar nedeniyle aralarında 2 çocuğun da bulunduğu en az 30 kişi yaralandı.",
+   "link": "https://www.trthaber.com/haber/dunya/avusturyada-yilbasi-kutlamalarinda-en-az-30-kisi-yaralandi-968790.html",
+   "zaman": "2027-01-01T15:43:00+03:00",
+   "kelimeler": [
+    "30",
+    "avust",
+    "az",
+    "kisi",
+    "kutla",
+    "yaral",
+    "yilba"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "595c43de826e": {
+   "id": "595c43de826e",
+   "kaynak": "AA",
+   "baslik": "Taiz Abluka İşleri Ofisi: Husilerin camiye düzenlediği saldırıda onlarca ölü ve yaralı var",
+   "ozet": "Yemen'deki hükümete bağlı Taiz Abluka İşleri Ofisi, \"İran destekli Husilerin, Taiz kentinde cuma namazı sırasında bir camiyi bombalaması sonucu onlarca kişinin öldüğünü veya yaralandığını\" bildirdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/taiz-abluka-isleri-ofisi-husilerin-camiye-duzenledigi-saldirida-onlarca-olu-ve-yarali-var/4178028",
+   "zaman": "2027-01-01T15:43:45+03:00",
+   "kelimeler": [
+    "abluk",
+    "camiy",
+    "duzen",
+    "husil",
+    "isler",
+    "ofisi",
+    "olu",
+    "onlar",
+    "saldi",
+    "taiz",
+    "yaral"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "f07917334e28": {
+   "id": "f07917334e28",
+   "kaynak": "AA",
+   "baslik": "Cumhurbaşkanı Erdoğan, Rize Valiliğine ziyarette bulundu",
+   "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, Rize Valiliğini ziyaret etti.",
+   "link": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-rize-valiligine-ziyarette-bulundu/4178035",
+   "zaman": "2027-01-01T15:49:47+03:00",
+   "kelimeler": [
+    "bulun",
+    "cumhu",
+    "erdog",
+    "rize",
+    "valil",
+    "ziyar"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "dca5163e6b1f"
+  },
+  "7be18846f207": {
+   "id": "7be18846f207",
+   "kaynak": "AA",
+   "baslik": "Cumhurbaşkanı Erdoğan, MHP Genel Başkanı Bahçeli'nin doğum gününü kutladı",
+   "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, MHP Genel Başkanı Devlet Bahçeli'nin doğum gününü kutladı.",
+   "link": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-mhp-genel-baskani-bahcelinin-dogum-gununu-kutladi/4178039",
+   "zaman": "2027-01-01T15:53:07+03:00",
+   "kelimeler": [
+    "bahce",
+    "baska",
+    "cumhu",
+    "dogum",
+    "erdog",
+    "genel",
+    "gunun",
+    "kutla",
+    "mhp",
+    "nin"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "0a1d3a080968"
   }
  },
  "kayit": [
+  "01.01 16:01:27  4 yeni haber",
   "01.01 15:48:19  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): AA · AFAD geçen yıl 11 yeni deprem gözlem istasyonu kurdu",
   "01.01 15:46:01  3 yeni haber",
   "01.01 15:31:41  3 yeni haber",
@@ -38062,8 +38098,7 @@
   "30.12 14:01:43  7 yeni haber",
   "30.12 13:46:36  1 yeni haber",
   "30.12 13:37:39  3 yeni haber",
-  "30.12 13:31:34  5 yeni haber",
-  "30.12 13:25:17  14 yeni haber"
+  "30.12 13:31:34  5 yeni haber"
  ],
  "otomatik": false
 }
