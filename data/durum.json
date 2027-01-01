@@ -1,26 +1,5 @@
 {
  "haberler": {
-  "5fb4ccc1de14": {
-   "id": "5fb4ccc1de14",
-   "kaynak": "AA",
-   "baslik": "DSİ, sondör, kuyucu, galerici ve tünelciler için yeterlik belgesi sınavları yapacak",
-   "ozet": "Tarım ve Orman Bakanlığı Devlet Su İşleri (DSİ) Genel Müdürlüğü, yer altı suyu ile ilgili işlerde görev alacak sondör, kuyucu, galerici ve tünelciler için gelecek yıl yeterlik belgesi sınavları düzenleyecek.",
-   "link": "https://www.aa.com.tr/tr/gundem/dsi-sondor-kuyucu-galerici-ve-tunelciler-icin-yeterlik-belgesi-sinavlari-yapacak/4174198",
-   "zaman": "2026-12-29T10:17:29+03:00",
-   "kelimeler": [
-    "belge",
-    "dsi",
-    "galer",
-    "kuyuc",
-    "sinav",
-    "sondo",
-    "tunel",
-    "yapac",
-    "yeter"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "190027d30fc7": {
    "id": "190027d30fc7",
    "kaynak": "AA",
@@ -27841,7 +27820,8 @@
     "yarin"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "87064472690e": {
    "id": "87064472690e",
@@ -38781,7 +38761,10 @@
     "yasan"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "4c26b808e8a3": {
    "id": "4c26b808e8a3",
@@ -38805,6 +38788,77 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "39fb7d4266c9": {
+   "id": "39fb7d4266c9",
+   "kaynak": "TRT Haber",
+   "baslik": "Katil İsrail yılın ilk saatlerinde Gazze'ye saldırdı: 12 Filistinli hayatını kaybetti",
+   "ozet": "Katil İsrail ordusunun yeni yılın ilk günü sabaha karşı Gazze kentinin doğusundaki eve düzenlediği topçu saldırısında aralarında kadın ve çocukların da bulunduğu 12 Filistinli yaşamını yitirdi.",
+   "link": "https://www.trthaber.com/haber/dunya/katil-israil-yilin-ilk-saatlerinde-gazzeye-saldirdi-12-filistinli-hayatini-kaybetti-968729.html",
+   "zaman": "2027-01-01T08:44:00+03:00",
+   "kelimeler": [
+    "12",
+    "filis",
+    "gazze",
+    "hayat",
+    "ilk",
+    "israi",
+    "katil",
+    "kaybe",
+    "saatl",
+    "saldi",
+    "ye",
+    "yilin"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "293dc74976a3"
+  },
+  "4142eb16d96c": {
+   "id": "4142eb16d96c",
+   "kaynak": "AA",
+   "baslik": "Türkiye Sigorta Basketbol Süper Ligi'nde 14. hafta karşılaşmaları oynanacak",
+   "ozet": "Türkiye Sigorta Basketbol Süper Ligi ve Halkbank Kadınlar Basketbol Süper Ligi'nde 14, Türkiye Sigorta Türkiye Basketbol Ligi'nde ise 18. hafta karşılaşmaları yapılacak.",
+   "link": "https://www.aa.com.tr/tr/spor/turkiye-sigorta-basketbol-super-liginde-14-hafta-karsilasmalari-oynanacak/4177653",
+   "zaman": "2027-01-01T09:11:16+03:00",
+   "kelimeler": [
+    "14",
+    "baske",
+    "hafta",
+    "karsi",
+    "ligi",
+    "nde",
+    "oynan",
+    "sigor",
+    "super",
+    "turki"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "6a7137186278"
+  },
+  "c895c25263c3": {
+   "id": "c895c25263c3",
+   "kaynak": "TRT Haber",
+   "baslik": "Anthropic, kullanıcı verilerinin korunmasına ilişkin yaşanan sorunlar nedeniyle özür diledi",
+   "ozet": "ABD merkezli yapay zeka şirketi Anthropic, kullanıcı verilerinin korunması ve dolandırıcılığın önlenmesine yönelik sistemlerinde tespit edilen hatalar nedeniyle özür dileyerek veri toplama uygulamalarını gözden geçireceğini bildirdi.",
+   "link": "https://www.trthaber.com/haber/dunya/anthropic-kullanici-verilerinin-korunmasina-iliskin-yasanan-sorunlar-nedeniyle-ozur-diledi-968737.html",
+   "zaman": "2027-01-01T10:11:00+03:00",
+   "kelimeler": [
+    "anthr",
+    "diled",
+    "ilisk",
+    "korun",
+    "kulla",
+    "neden",
+    "ozur",
+    "sorun",
+    "veril",
+    "yasan"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "8732b2348b8e"
   }
  },
  "kayit": [
