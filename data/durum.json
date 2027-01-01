@@ -24412,7 +24412,8 @@
     "yonel"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "090f15e84943": {
    "id": "090f15e84943",
@@ -24435,7 +24436,8 @@
    "durum": "yeni",
    "oncelikli": false,
    "diger_kaynaklar": [
-    "Sözcü"
+    "Sözcü",
+    "TRT Haber"
    ]
   },
   "2bde80d6b6e3": {
@@ -36295,7 +36297,10 @@
     "ziyar"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "NTV"
+   ]
   },
   "ae64b0cba322": {
    "id": "ae64b0cba322",
@@ -36746,9 +36751,166 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "ae9c51406a48": {
+   "id": "ae9c51406a48",
+   "kaynak": "AA",
+   "baslik": "ABD istihbaratına göre Küba, insansız hava araçları konusunda \"hızla ilerliyor\"",
+   "ozet": "ABD'de istihbarat yetkilileri, Kongre'ye, Küba'nın insansız hava araçları (İHA) konusunda \"hızla ilerlediğini\" ve \"ABD çıkarlarını tehdit edebilecek bir düşman\" olmaya devam ettiğini bildirdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/abd-istihbaratina-gore-kuba-insansiz-hava-araclari-konusunda-hizla-ilerliyor/4178282",
+   "zaman": "2027-01-01T22:15:08+03:00",
+   "kelimeler": [
+    "abd",
+    "aracl",
+    "gore",
+    "hava",
+    "hizla",
+    "ilerl",
+    "insan",
+    "istih",
+    "konus",
+    "kuba"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "e997ca48896f": {
+   "id": "e997ca48896f",
+   "kaynak": "AA",
+   "baslik": "Abdullah Avcı'nın babası Muhsin Avcı vefat etti",
+   "ozet": "Eski A Milli Futbol Takımı teknik direktörlerinden Abdullah Avcı'nın babası Muhsin Avcı, vefat etti.",
+   "link": "https://www.aa.com.tr/tr/spor/abdullah-avcinin-babasi-muhsin-avci-vefat-etti/4178299",
+   "zaman": "2027-01-01T22:46:57+03:00",
+   "kelimeler": [
+    "abdul",
+    "avci",
+    "babas",
+    "etti",
+    "muhsi",
+    "nin",
+    "vefat"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
+  },
+  "27f2e69dfd6a": {
+   "id": "27f2e69dfd6a",
+   "kaynak": "AA",
+   "baslik": "Dışişleri Bakanlığı, İsrail'in Gazze'deki saldırılarını en güçlü şekilde kınadı",
+   "ozet": "Dışişleri Bakanlığı, İsrail'in Gazze'de aralarında kadın ve çocukların da bulunduğu sivillerin hayatını kaybetmesine yol açan saldırılarını en güçlü şekilde kınadı.",
+   "link": "https://www.aa.com.tr/tr/gundem/disisleri-bakanligi-israilin-gazzedeki-saldirilarini-en-guclu-sekilde-kinadi/4178301",
+   "zaman": "2027-01-01T22:48:25+03:00",
+   "kelimeler": [
+    "bakan",
+    "deki",
+    "disis",
+    "gazze",
+    "guclu",
+    "in",
+    "israi",
+    "kinad",
+    "saldi",
+    "sekil"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "26b3ab52218e"
+  },
+  "7e30fd9790aa": {
+   "id": "7e30fd9790aa",
+   "kaynak": "TRT Haber",
+   "baslik": "Dışişleri Bakanlığı'ndan katil İsrail'in Gazze'ye yönelik saldırılarına tepki",
+   "ozet": "Dışişleri Bakanlığı, \"İsrail'in Gazze'de aralarında kadın ve çocukların da bulunduğu sivillerin hayatını kaybetmesine yol açan saldırılarını en güçlü şekilde kınıyoruz\" açıklamasını yaptı.",
+   "link": "https://www.trthaber.com/haber/gundem/disisleri-bakanligindan-katil-israilin-gazzeye-yonelik-saldirilarina-tepki-968812.html",
+   "zaman": "2027-01-01T22:49:00+03:00",
+   "kelimeler": [
+    "bakan",
+    "disis",
+    "gazze",
+    "in",
+    "israi",
+    "katil",
+    "ndan",
+    "saldi",
+    "tepki",
+    "ye",
+    "yonel"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "090f15e84943"
+  },
+  "31c9947386f6": {
+   "id": "31c9947386f6",
+   "kaynak": "AA",
+   "baslik": "New York'ta bir kamyonda meydana gelen patlama sonucu 8 kişi yaralandı",
+   "ozet": "ABD'nin New York kentinde bir kamyonda meydana gelen patlama sonucu 8 kişinin yaralandığı bildirildi.",
+   "link": "https://www.aa.com.tr/tr/dunya/new-yorkta-bir-kamyonda-meydana-gelen-patlama-sonucu-8-kisi-yaralandi/4178305",
+   "zaman": "2027-01-01T22:52:18+03:00",
+   "kelimeler": [
+    "gelen",
+    "kamyo",
+    "kisi",
+    "meyda",
+    "new",
+    "patla",
+    "sonuc",
+    "ta",
+    "yaral",
+    "york"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "3f19a9f8065a": {
+   "id": "3f19a9f8065a",
+   "kaynak": "NTV",
+   "baslik": "Emine Erdoğan’dan Rize Kültür ve Sanat Merkezi'ne ziyaret",
+   "ozet": "Cumhurbaşkan Recep Tayyip Erdoğan'ın eşi Emine Erdoğan, yılın ilk gününde Rize Kültür ve Sanat Merkezi'ni ziyaret etti.",
+   "link": "https://www.ntv.com.tr/turkiye/emine-erdogandan-rize-kultur-ve-sanat-merkezine-ziyaret-1758329",
+   "zaman": "2027-01-01T22:54:07+03:00",
+   "kelimeler": [
+    "dan",
+    "emine",
+    "erdog",
+    "kultu",
+    "merke",
+    "rize",
+    "sanat",
+    "ziyar"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "e54f288ce877"
+  },
+  "dd8633f3af52": {
+   "id": "dd8633f3af52",
+   "kaynak": "AA",
+   "baslik": "İsrail'in İran'a muhtemel yeni saldırılara ilişkin \"en üst düzey\" alarm durumuna geçtiği bildirildi",
+   "ozet": "İsrail'in ABD Başkanı Donald Trump'ın İran'a muhtemel yeni saldırılara ilişkin nihai kararı öncesi \"maksimum alarm\" durumuna geçtiği bildirildi.",
+   "link": "https://www.aa.com.tr/tr/dunya/israilin-irana-muhtemel-yeni-saldirilara-iliskin-en-ust-duzey-alarm-durumuna-gectigi-bildirildi/4178311",
+   "zaman": "2027-01-01T22:55:38+03:00",
+   "kelimeler": [
+    "alarm",
+    "bildi",
+    "durum",
+    "duzey",
+    "gecti",
+    "ilisk",
+    "in",
+    "iran",
+    "israi",
+    "muhte",
+    "saldi",
+    "ust",
+    "yeni"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "01.01 23:01:49  4 yeni haber",
   "01.01 22:38:08  1 yeni haber",
   "01.01 22:16:08  1 yeni haber",
   "01.01 22:01:40  1 yeni haber",
@@ -36947,8 +37109,7 @@
   "30.12 20:31:30  7 yeni haber",
   "30.12 20:16:03  3 yeni haber",
   "30.12 20:02:15  4 yeni haber",
-  "30.12 19:31:30  1 yeni haber",
-  "30.12 19:16:10  4 yeni haber"
+  "30.12 19:31:30  1 yeni haber"
  ],
  "otomatik": false
 }
