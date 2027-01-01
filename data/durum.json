@@ -1,106 +1,5 @@
 {
  "haberler": {
-  "1e8fbd810bf3": {
-   "id": "1e8fbd810bf3",
-   "kaynak": "NTV",
-   "baslik": "Dipte bekleyen tehlike. Marmara Denizi'nin derinliklerinde hala etkili",
-   "ozet": "Son yıllarda üstesinden gelinmiş bir tehlike gibi görünse de müsilaj halen özellikle de Marmara Denizi'nde deniz ekosistemini etkilemeye devam ediyor.",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-dipte-bekleyen-tehlike-marmara-denizinin-derinliklerinde-hala-etkili-1757709",
-   "zaman": "2026-12-29T08:21:46+03:00",
-   "kelimeler": [
-    "bekle",
-    "deniz",
-    "derin",
-    "dipte",
-    "etkil",
-    "hala",
-    "marma",
-    "nin",
-    "tehli"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "b9bdf56c72cc": {
-   "id": "b9bdf56c72cc",
-   "kaynak": "Sözcü",
-   "baslik": "İstanbul'da yılbaşı önlemleri açıklandı: 8 ilçeye araç yasağı getirildi",
-   "ozet": "",
-   "link": "https://www.sozcu.com.tr/istanbul-valiligi-yilbasi-tedbirlerini-acikladi-bu-araclar-8-ilceye-giremeyecek-p394508",
-   "zaman": "2026-12-29T08:30:12+03:00",
-   "kelimeler": [
-    "acikl",
-    "arac",
-    "getir",
-    "ilcey",
-    "istan",
-    "onlem",
-    "yasag",
-    "yilba"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "399ebba51d58": {
-   "id": "399ebba51d58",
-   "kaynak": "NTV",
-   "baslik": "Meteorolojiden uyarı: Lapa lapa kar geliyor, iki gün etkili olacak",
-   "ozet": "Türkiye'nin iç ve doğu bölgeleri bugünden itibaren yeni bir yağışlı hava sisteminin etkisi altına girecek. Bazı şehirlerde iki gün kuvvetli kar bekleniyor.",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-meteorolojiden-uyari-lapa-lapa-kar-geliyor-iki-gun-etkili-olacak-1757715",
-   "zaman": "2026-12-29T08:30:23+03:00",
-   "kelimeler": [
-    "etkil",
-    "geliy",
-    "gun",
-    "iki",
-    "kar",
-    "lapa",
-    "meteo",
-    "olaca",
-    "uyari"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "9856ec9222da": {
-   "id": "9856ec9222da",
-   "kaynak": "TRT Haber",
-   "baslik": "İstanbul'da yılbaşında 52 bin güvenlik personeli görev yapacak",
-   "ozet": "İstanbul Valiliği, yılbaşı güvenlik tedbirleri kapsamında 1667 noktada toplam 52 bin 239 personelin görev yapacağını, sağlık, gıda ve fahiş fiyat denetimlerinin aralıksız süreceğini, ayrıca 8 ilçeye ağır tonajlı araç girişinin yasaklandığını bildirdi.",
-   "link": "https://www.trthaber.com/haber/gundem/istanbulda-yilbasinda-52-bin-guvenlik-personeli-gorev-yapacak-968201.html",
-   "zaman": "2026-12-29T08:21:00+03:00",
-   "kelimeler": [
-    "52",
-    "bin",
-    "gorev",
-    "guven",
-    "istan",
-    "perso",
-    "yapac",
-    "yilba"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "AA"
-   ]
-  },
-  "3105be54ddf7": {
-   "id": "3105be54ddf7",
-   "kaynak": "Hürriyet",
-   "baslik": "Adıyaman'da 3.9 büyüklüğünde deprem",
-   "ozet": "AFAD Adıyaman merkezli Gölbaşı ilçesinde 3.9 büyüklüğünde deprem olduğunu duyurdu.",
-   "link": "https://www.hurriyet.com.tr/gundem/son-dakika-adiyamanda-3-9-buyuklugunde-deprem-43430176",
-   "zaman": "2026-12-29T08:32:00+03:00",
-   "kelimeler": [
-    "adiya",
-    "buyuk",
-    "depre"
-   ],
-   "durum": "tekrar",
-   "oncelikli": true,
-   "tekrar_of": "774203c9044c"
-  },
   "0ca431044bc7": {
    "id": "0ca431044bc7",
    "kaynak": "TRT Haber",
@@ -23728,7 +23627,8 @@
    "durum": "yeni",
    "oncelikli": false,
    "diger_kaynaklar": [
-    "Hürriyet"
+    "Hürriyet",
+    "NTV"
    ]
   },
   "b118b64877f9": {
@@ -38100,7 +38000,10 @@
     "yilba"
    ],
    "durum": "engelli",
-   "oncelikli": true
+   "oncelikli": true,
+   "diger_kaynaklar": [
+    "NTV"
+   ]
   },
   "5b11f4e8bdca": {
    "id": "5b11f4e8bdca",
@@ -39587,9 +39490,117 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "81450a4658ce": {
+   "id": "81450a4658ce",
+   "kaynak": "AA",
+   "baslik": "Filistin'e destek için Galata Köprüsü'nde düzenlenecek yürüyüşe katılacak olanlar toplanmaya başladı",
+   "ozet": "İnsanlık İttifakı ve Milli İrade Platformu çatısı altında, Filistin'deki katliama \"dur\" demek amacıyla İstanbul'daki Galata Köprüsü'nde düzenlenecek yürüyüşe katılacak olanlar toplanmaya başladı.",
+   "link": "https://www.aa.com.tr/tr/live-blog/filistine-destek-icin-galata-koprusunde-duzenlenecek-yuruyuse-katilacak-olanlar-toplanmaya-basladi/7590",
+   "zaman": "2027-01-01T06:48:18+03:00",
+   "kelimeler": [
+    "basla",
+    "deste",
+    "duzen",
+    "filis",
+    "galat",
+    "katil",
+    "kopru",
+    "nde",
+    "olanl",
+    "topla",
+    "yuruy"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "c9c13aee2ebd"
+  },
+  "b04d7ae109ef": {
+   "id": "b04d7ae109ef",
+   "kaynak": "TRT Haber",
+   "baslik": "Türkiye Gazze'nin sesi oluyor: Binlerce kişi Galata Köprüsünde",
+   "ozet": "Milli İrade Platformu tarafından, Türkiye Gençlik Vakfı TÜGVA öncülüğünde ve İnsanlık İttifakı çatısı altında Galata Köprüsü'nde düzenlenen \"Herkes sussa biz susmayız, Filistin için Galata'dayız\" sloganıyla Gazze yürüyüşü başladı.",
+   "link": "https://www.trthaber.com/haber/gundem/turkiye-gazzenin-sesi-oluyor-binlerce-kisi-galata-koprusunde-968728.html",
+   "zaman": "2027-01-01T08:12:00+03:00",
+   "kelimeler": [
+    "binle",
+    "galat",
+    "gazze",
+    "kisi",
+    "kopru",
+    "nin",
+    "oluyo",
+    "sesi",
+    "turki"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "0f8173c88ac3": {
+   "id": "0f8173c88ac3",
+   "kaynak": "NTV",
+   "baslik": "Milli Piyango bilet sorgulama ekranı 2027: Piyango yılbaşı çekiliş sonuçları MPİ online",
+   "ozet": "Milli Piyango yılbaşı çekiliş sonuçları 2027 bilet sorgulama ekranı erişime açıldı. Yılbaşı özel çekilişiyle birlikte 1 milyar liralık büyük ikramiyeyi kazanan şanslı numaralar belli oldu.",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-milli-piyango-bilet-sorgulama-ekrani-2027-piyango-yilbasi-cekilis-sonuclari-mpi-online-1758207",
+   "zaman": "2027-01-01T08:24:05+03:00",
+   "kelimeler": [
+    "2027",
+    "bilet",
+    "cekil",
+    "ekran",
+    "milli",
+    "mpi",
+    "onlin",
+    "piyan",
+    "sonuc",
+    "sorgu",
+    "yilba"
+   ],
+   "durum": "tekrar",
+   "oncelikli": true,
+   "tekrar_of": "10b86041f8dc"
+  },
+  "aa5687f6378a": {
+   "id": "aa5687f6378a",
+   "kaynak": "Sözcü",
+   "baslik": "Gazze için Türkiye tek yürek! Vatandaşlar Galata Köprüsü'ne akın ediyor",
+   "ozet": "",
+   "link": "https://www.sozcu.com.tr/gazze-icin-turkiye-tek-yurek-vatandaslar-galata-koprusu-ne-akin-ediyor-p395331",
+   "zaman": "2027-01-01T08:28:08+03:00",
+   "kelimeler": [
+    "akin",
+    "ediyo",
+    "galat",
+    "gazze",
+    "kopru",
+    "tek",
+    "turki",
+    "vatan",
+    "yurek"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "746223bea507": {
+   "id": "746223bea507",
+   "kaynak": "NTV",
+   "baslik": "Galata'da Filistin'e destek yürüyüşü",
+   "ozet": "İstanbul'da \"Herkes sussa biz susmayız\" sloganıyla Filistin'e destek yürüyüşü için bir araya gelen on binlerce kişi Galata Köprüsü'nde toplandı.",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-galatada-filistine-destek-yuruyusu-1758193",
+   "zaman": "2027-01-01T08:29:47+03:00",
+   "kelimeler": [
+    "deste",
+    "filis",
+    "galat",
+    "yuruy"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "97a78a1c366b"
   }
  },
  "kayit": [
+  "01.01 08:32:02  2 yeni haber",
   "01.01 08:18:35  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): Hürriyet · İrlandalı boksör son raundu da kazandı... Esnaf 92 bin lira tazminat ö",
   "01.01 08:15:57  2 yeni haber",
   "01.01 07:46:07  1 yeni haber",
@@ -39788,8 +39799,7 @@
   "30.12 07:01:33  1 yeni haber",
   "30.12 06:46:06  6 yeni haber",
   "30.12 06:31:37  3 yeni haber",
-  "30.12 03:46:03  1 yeni haber",
-  "30.12 03:01:37  1 yeni haber"
+  "30.12 03:46:03  1 yeni haber"
  ],
  "otomatik": false
 }
