@@ -1,89 +1,5 @@
 {
  "haberler": {
-  "e94b4564c171": {
-   "id": "e94b4564c171",
-   "kaynak": "BBC Türkçe",
-   "baslik": "Küba saldırısından sonra Demokratlar'dan Trump'ın yetkilerini kısıtlama girişimi",
-   "ozet": "Demokratların önde gelen isimleri, Trump yönetiminin saldırılar için sunduğu gerekçeleri yeterli bulmadıklarını belirterek askeri finansmanı kısıtlama tehdidinde bulundu.",
-   "link": "https://www.bbc.com/turkce/articles/cxp88ye64r5yo",
-   "zaman": "2026-12-29T20:35:35+03:00",
-   "kelimeler": [
-    "dan",
-    "demok",
-    "giris",
-    "in",
-    "kisit",
-    "kuba",
-    "saldi",
-    "trump",
-    "yetki"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "26e7580a01e1": {
-   "id": "26e7580a01e1",
-   "kaynak": "TRT Haber",
-   "baslik": "Şanlıurfa'da 'Ortak Gelecekte Biriz' çalıştayı düzenlendi",
-   "ozet": "Şanlıurfa'da Cumhurbaşkanlığı İletişim Başkanlığı tarafından \"Ortak Gelecekte Biriz\" çalıştayı gerçekleştirildi.",
-   "link": "https://www.trthaber.com/haber/gundem/sanliurfada-ortak-gelecekte-biriz-calistayi-duzenlendi-968334.html",
-   "zaman": "2026-12-29T20:36:00+03:00",
-   "kelimeler": [
-    "biriz",
-    "calis",
-    "duzen",
-    "gelec",
-    "ortak",
-    "sanli"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "d678333f526c": {
-   "id": "d678333f526c",
-   "kaynak": "AA",
-   "baslik": "Öğrencilerinin İsrail'i protesto eylemleriyle gündeme gelen Columbia Üniversitesi Tel Aviv'de merkez açtı",
-   "ozet": "ABD'de, İsrail'e karşı 2024'te kampüste düzenlenen Filistin'e destek gösterileriyle gündeme gelen Columbia Üniversitesi, Tel Aviv'de bir merkez açtı.",
-   "link": "https://www.aa.com.tr/tr/dunya/ogrencilerinin-israili-protesto-eylemleriyle-gundeme-gelen-columbia-universitesi-tel-avivde-merkez-acti/4174984",
-   "zaman": "2026-12-29T20:38:54+03:00",
-   "kelimeler": [
-    "acti",
-    "aviv",
-    "colum",
-    "eylem",
-    "gelen",
-    "gunde",
-    "israi",
-    "merke",
-    "ogren",
-    "prote",
-    "tel",
-    "unive"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "e6b4cfcd3856": {
-   "id": "e6b4cfcd3856",
-   "kaynak": "TRT Haber",
-   "baslik": "Bangladeşin amiral gemisi ASELSANın savaş sistemleriyle modernize edilecek",
-   "ozet": "Bangladeş Deniz Kuvvetlerinin amiral gemisi BNS Khalid Bin Walid fırkateyninin ASELSAN'ın savaş sistemleriyle modernizasyonu için sözleşme imzalandı.",
-   "link": "https://www.trthaber.com/haber/savunma/bangladesin-amiral-gemisi-aselsanin-savas-sistemleriyle-modernize-edilecek-968335.html",
-   "zaman": "2026-12-29T20:39:00+03:00",
-   "kelimeler": [
-    "amira",
-    "asels",
-    "bangl",
-    "edile",
-    "gemis",
-    "moder",
-    "savas",
-    "siste"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "8f0f1413d587"
-  },
   "f8ff893d6667": {
    "id": "f8ff893d6667",
    "kaynak": "AA",
@@ -37147,7 +37063,10 @@
     "takim"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "AA"
+   ]
   },
   "5c6368243735": {
    "id": "5c6368243735",
@@ -37170,9 +37089,82 @@
    "durum": "tekrar",
    "oncelikli": true,
    "tekrar_of": "eaaf8e4b7daf"
+  },
+  "9c4bff7430c5": {
+   "id": "9c4bff7430c5",
+   "kaynak": "AA",
+   "baslik": "A Milli Kadın Voleybol Takımı \"dünyanın en iyi 9. takımı\"",
+   "ozet": "Türkiye A Milli Kadın Voleybol Takımı, Uluslararası Spor Basını Birliği'nin (AIPS) 2026 yılı oylamasında yılın takımları kategorisinde 9. oldu.",
+   "link": "https://www.aa.com.tr/tr/spor/a-milli-kadin-voleybol-takimi-dunyanin-en-iyi-9-takimi/4178231",
+   "zaman": "2027-01-01T20:18:21+03:00",
+   "kelimeler": [
+    "dunya",
+    "iyi",
+    "kadin",
+    "milli",
+    "takim",
+    "voley"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "fc5da87d2a3c"
+  },
+  "4442096f782d": {
+   "id": "4442096f782d",
+   "kaynak": "TRT Haber",
+   "baslik": "Katil İsrailin yeni yılın ilk gününde Gazze'ye yaptığı saldırılarda 20 kişi hayatını kaybetti",
+   "ozet": "Ölenlerden en az 2'sinin çocuk, 2'sinin kadın olduğu aktarılırken, net sayıya ilişkin henüz bilgi alınamadı.",
+   "link": "https://www.trthaber.com/haber/dunya/katil-israilin-yeni-yilin-ilk-gununde-gazzeye-yaptigi-saldirilarda-20-kisi-hayatini-kaybetti-968807.html",
+   "zaman": "2027-01-01T20:19:00+03:00",
+   "kelimeler": [
+    "20",
+    "gazze",
+    "gunun",
+    "hayat",
+    "ilk",
+    "israi",
+    "katil",
+    "kaybe",
+    "kisi",
+    "saldi",
+    "yapti",
+    "ye",
+    "yeni",
+    "yilin"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "293dc74976a3"
+  },
+  "3468e50b0e11": {
+   "id": "3468e50b0e11",
+   "kaynak": "NTV",
+   "baslik": "On Numara sonuçları sorgulama 2026: Büyük ikramiye çıktı mı? 28 Ağustos 2026 MPİ On Numara bilet sorgulama ekranı ve kazanan numaralar",
+   "ozet": "Şans oyunları tutkunlarının heyecanla beklediği On Numara çekiliş sonuçları belli oldu. Kazandıran şanslı numaralar ve ikramiye dağılımı açıklanırken, Milli Piyango İdaresi (MPİ) bilet sorgulama ekranı üzerinden hızlıca sonuçları öğrenebilirsiniz.",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-on-numara-sonuclari-sorgulama-2026-buyuk-ikramiye-cikti-mi-mpi-on-numara-bilet-sorgulama-ekrani-1758316",
+   "zaman": "2027-01-01T20:44:12+03:00",
+   "kelimeler": [
+    "2026",
+    "28",
+    "agust",
+    "bilet",
+    "buyuk",
+    "cikti",
+    "ekran",
+    "ikram",
+    "kazan",
+    "mpi",
+    "numar",
+    "on",
+    "sonuc",
+    "sorgu"
+   ],
+   "durum": "engelli",
+   "oncelikli": true
   }
  },
  "kayit": [
+  "01.01 20:46:05  1 yeni haber",
   "01.01 20:31:30  6 yeni haber",
   "01.01 20:16:09  2 yeni haber",
   "01.01 20:01:30  1 yeni haber",
@@ -37371,8 +37363,7 @@
   "30.12 18:31:27  6 yeni haber",
   "30.12 18:16:10  6 yeni haber",
   "30.12 18:01:43  3 yeni haber",
-  "30.12 17:46:10  2 yeni haber",
-  "30.12 17:31:33  3 yeni haber"
+  "30.12 17:46:10  2 yeni haber"
  ],
  "otomatik": false
 }
