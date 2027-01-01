@@ -1,37 +1,5 @@
 {
  "haberler": {
-  "4715eaa85a09": {
-   "id": "4715eaa85a09",
-   "kaynak": "AA",
-   "baslik": "Hasta Hakları Yönetmeliği'nde yapılan değişiklik Resmi Gazete'de",
-   "ozet": "Hasta Hakları Yönetmeliği'nde yapılan değişiklik Resmi Gazete'de yayımlanarak yürürlüğe girdi.",
-   "link": "https://www.aa.com.tr/tr/gundem/hasta-haklari-yonetmeliginde-yapilan-degisiklik-resmi-gazetede/4175135",
-   "zaman": "2026-12-30T01:01:31+03:00",
-   "kelimeler": [
-    "degis",
-    "gazet",
-    "hakla",
-    "hasta",
-    "nde",
-    "resmi",
-    "yapil",
-    "yonet"
-   ],
-   "durum": "paylasildi",
-   "oncelikli": true,
-   "diger_kaynaklar": [
-    "Hürriyet"
-   ],
-   "paylasildi": "2026-12-30T01:33:32.119344+03:00",
-   "ig_id": "17988973029135395",
-   "reels_id": "17922452001494905",
-   "story_id": null,
-   "yorum_id": null,
-   "fb_id": null,
-   "fb_reels_id": "1046533221845534",
-   "slayt": 5,
-   "kanca": "BİRİMLER TEK ÇATI ALTINDA"
-  },
   "e704b47023b3": {
    "id": "e704b47023b3",
    "kaynak": "XHABER",
@@ -36451,7 +36419,10 @@
     "yilba"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "7cf3b5b19aa2": {
    "id": "7cf3b5b19aa2",
@@ -36542,9 +36513,54 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "d26b471defff": {
+   "id": "d26b471defff",
+   "kaynak": "TRT Haber",
+   "baslik": "Rusya ile Ukrayna arasında yılbaşı dolayısıyla ilan edilen geçici ateşkes sona erdi",
+   "ozet": "Rusya ile Ukrayna arasında yılbaşı dolayısıyla ilan edilen 48 saatlik ikinci geçici ateşkes tamamlandı.",
+   "link": "https://www.trthaber.com/haber/dunya/rusya-ile-ukrayna-arasinda-yilbasi-dolayisiyla-ilan-edilen-gecici-ateskes-sona-erdi-968820.html",
+   "zaman": "2027-01-02T00:47:00+03:00",
+   "kelimeler": [
+    "arasi",
+    "atesk",
+    "dolay",
+    "edile",
+    "erdi",
+    "gecic",
+    "ilan",
+    "rusya",
+    "sona",
+    "ukray",
+    "yilba"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "8f4696bf20bb"
+  },
+  "05a844598d42": {
+   "id": "05a844598d42",
+   "kaynak": "AA",
+   "baslik": "WSJ: Pentagon, Küba'ya yönelik ikinci bir saldırıya hazırlanıyor",
+   "ozet": "ABD Savunma Bakanlığının (Pentagon), Başkan Donald Trump'ın Küba'ya karşı ikinci bir saldırı emri vermesi ihtimaline karşı hazırlık yaptığı belirtildi.",
+   "link": "https://www.aa.com.tr/tr/dunya/wsj-pentagon-kubaya-yonelik-ikinci-bir-saldiriya-hazirlaniyor/4178360",
+   "zaman": "2027-01-02T00:57:17+03:00",
+   "kelimeler": [
+    "hazir",
+    "ikinc",
+    "kuba",
+    "penta",
+    "saldi",
+    "wsj",
+    "ya",
+    "yonel"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "02.01 01:01:44  1 yeni haber",
   "02.01 00:55:05  Paylaşıldı (otomatik, tek kart + Reels + Story + Facebook_reels): XHABER · Çin'deki hayvanat bahçesinde yavru ayının oyuna gidişi gülümsetti.",
   "02.01 00:53:50  1 yeni haber",
   "02.01 00:46:24  1 yeni haber",
@@ -36743,8 +36759,7 @@
   "30.12 23:01:33  4 yeni haber",
   "30.12 22:46:11  3 yeni haber",
   "30.12 22:31:55  4 yeni haber",
-  "30.12 22:01:53  1 yeni haber",
-  "30.12 21:46:06  1 yeni haber"
+  "30.12 22:01:53  1 yeni haber"
  ],
  "otomatik": false
 }
