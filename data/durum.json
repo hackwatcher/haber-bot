@@ -1,96 +1,5 @@
 {
  "haberler": {
-  "03000c8e74fc": {
-   "id": "03000c8e74fc",
-   "kaynak": "Hürriyet",
-   "baslik": "Fatih’te korkunç olay! Arkadaşını engellemek isterken silahla vurularak hayatını kaybetti",
-   "ozet": "İstanbul Fatih’te tartıştığı kişilerden kaçıp otoparka giden ve tezgâhın üzerindeki silahı alarak kendini savunmaya çalışan 28 yaşındaki Hasan Y.'yi arkadaşı engellemek istedi. O sırada silahın ateş alması sonucu 25 yaşındaki arkadaşı Murat Araz ağır yaralandı.",
-   "link": "https://www.hurriyet.com.tr/gundem/fatihte-korkunc-olay-arkadasini-engellemek-isterken-silahla-vurularak-hayatini-kaybetti-43430668",
-   "zaman": "2026-12-29T13:17:17+03:00",
-   "kelimeler": [
-    "arkad",
-    "engel",
-    "fatih",
-    "hayat",
-    "ister",
-    "kaybe",
-    "korku",
-    "olay",
-    "silah",
-    "te",
-    "vurul"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "183d3189cd78": {
-   "id": "183d3189cd78",
-   "kaynak": "TRT Haber",
-   "baslik": "İran: Umman Denizi'nde kaçak yakıt taşıyan 2 yabancı tekneye el koyduk",
-   "ozet": "İran, Umman Denizi'nde \"kaçak\" yakıt taşıdığı belirlenen 2 yabancı tekneye el konulduğunu ve olayla bağlantılı 39 şüphelinin gözaltına alındığını bildirdi.",
-   "link": "https://www.trthaber.com/haber/dunya/iran-umman-denizinde-kacak-yakit-tasiyan-2-yabanci-tekneye-el-koyduk-968277.html",
-   "zaman": "2026-12-29T13:24:00+03:00",
-   "kelimeler": [
-    "deniz",
-    "el",
-    "iran",
-    "kacak",
-    "koydu",
-    "nde",
-    "tasiy",
-    "tekne",
-    "umman",
-    "yaban",
-    "yakit"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "8cb4e1f4ebf5": {
-   "id": "8cb4e1f4ebf5",
-   "kaynak": "TRT Haber",
-   "baslik": "Filistin'den ABD saldırısı sonrası Küba'ya dayanışma mesajı",
-   "ozet": "Filistin, ABD'nin saldırısı sonrası Küba'daki son gelişmelerden derin endişe duyduğunu belirterek Küba'nın ve halkının yanında olduğunu belirtti.",
-   "link": "https://www.trthaber.com/haber/dunya/filistinden-abd-saldirisi-sonrasi-kubaya-dayanisma-mesaji-968274.html",
-   "zaman": "2026-12-29T13:24:00+03:00",
-   "kelimeler": [
-    "abd",
-    "dayan",
-    "den",
-    "filis",
-    "kuba",
-    "mesaj",
-    "saldi",
-    "sonra",
-    "ya"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "ecc13255a894"
-  },
-  "b8f78ec979fb": {
-   "id": "b8f78ec979fb",
-   "kaynak": "Hürriyet",
-   "baslik": "Murat Ongun ve Hüseyin Köksal hakkında \"fuhuş için yer temin etme\" ve \"uyuşturucu\" iddianamesi",
-   "ozet": "İstanbul Cumhuriyet Başsavcılığınca yürütülen soruşturmada, otel rezidanslarında fuhuş için yer temin ettikleri ve uyuşturucu verdikleri iddiasıyla Murat Ongun ve Hüseyin Köksal için fuhuş suçundan 7 yıla, uyuşturucu suçundan ise en az 26 yıl 3 ay hapis cezası istendi",
-   "link": "https://www.hurriyet.com.tr/gundem/murat-ongun-ve-huseyin-koksal-hakkinda-fuhus-icin-yer-temin-etme-ve-uyusturucu-iddianamesi-43430683",
-   "zaman": "2026-12-29T13:29:12+03:00",
-   "kelimeler": [
-    "etme",
-    "fuhus",
-    "hakki",
-    "husey",
-    "iddia",
-    "koksa",
-    "murat",
-    "ongun",
-    "temin",
-    "uyust",
-    "yer"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "3580aa128903": {
    "id": "3580aa128903",
    "kaynak": "NTV",
@@ -35989,7 +35898,10 @@
     "yerin"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "AA"
+   ]
   },
   "ede1810ca425": {
    "id": "ede1810ca425",
@@ -36106,7 +36018,8 @@
     "zorla"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "84cc4b25d1a6": {
    "id": "84cc4b25d1a6",
@@ -37619,9 +37532,171 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "bd9ba667416d": {
+   "id": "bd9ba667416d",
+   "kaynak": "AA",
+   "baslik": "Avrupa havacılık sektöründe küçük taşıyıcılar zorlanırken büyükler avantajını koruyor",
+   "ozet": "Avrupa'da artan yakıt ve işletme maliyetleri küçük hava yolu şirketlerini zorlarken geniş uçuş ağı ve güçlü nakit yapısıyla öne çıkan büyük gruplar rekabet avantajlarını koruyarak 2027'de bilet fiyatlarını yüksek tutmayı hedefliyor.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/avrupa-havacilik-sektorunde-kucuk-tasiyicilar-zorlanirken-buyukler-avantajini-koruyor/4177754",
+   "zaman": "2027-01-01T11:14:02+03:00",
+   "kelimeler": [
+    "avant",
+    "avrup",
+    "buyuk",
+    "havac",
+    "koruy",
+    "kucuk",
+    "sekto",
+    "tasiy",
+    "zorla"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "b6899d431601"
+  },
+  "a2e245431b44": {
+   "id": "a2e245431b44",
+   "kaynak": "AA",
+   "baslik": "Fransa'da hırsızların odağı kuyumculardan daha \"kolay\" hedef haline gelen müzelere kaydı",
+   "ozet": "Belçikalı Müze Bilimi Uzmanı François Mairesse, Fransa'da kuyumcuların giderek daha gelişmiş güvenlik sistemleriyle donatıldığını, dolayısıyla hırsızların bazı durumlarda daha kolay soygun yapabildikleri için müzelere yöneldiğini belirtti.",
+   "link": "https://www.aa.com.tr/tr/dunya/fransada-hirsizlarin-odagi-kuyumculardan-daha-kolay-hedef-haline-gelen-muzelere-kaydi/4177755",
+   "zaman": "2027-01-01T11:14:09+03:00",
+   "kelimeler": [
+    "frans",
+    "gelen",
+    "halin",
+    "hedef",
+    "hirsi",
+    "kaydi",
+    "kolay",
+    "kuyum",
+    "muzel",
+    "odagi"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "ed0d24e0ecd3": {
+   "id": "ed0d24e0ecd3",
+   "kaynak": "TRT Haber",
+   "baslik": "Bahçesaray'da nöbetteki askerin sevimli misafiri",
+   "ozet": "Van'ın Bahçesaray ilçesinde jandarma personeli, nöbet noktasına gelen tilkiyi besledi.",
+   "link": "https://www.trthaber.com/haber/yasam/bahcesarayda-nobetteki-askerin-sevimli-misafiri-968762.html",
+   "zaman": "2027-01-01T12:37:00+03:00",
+   "kelimeler": [
+    "asker",
+    "bahce",
+    "misaf",
+    "nobet",
+    "sevim"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "c13aa9a6f80a": {
+   "id": "c13aa9a6f80a",
+   "kaynak": "TRT Haber",
+   "baslik": "Apronun görünmez kahramanları: Marshaller'lar",
+   "ozet": "İstanbul Havalimanı'nda uçakların park pozisyonlarına emniyetli şekilde yanaşmasını sağlayan \"marshaller\"lar, ellerindeki yönlendirme çubukları ve el kol hareketleriyle pilotlara rehberlik ederek apron operasyonlarının kritik görevlerinden birini yerine getiriyor.",
+   "link": "https://www.trthaber.com/haber/turkiye/apronun-gorunmez-kahramanlari-marshallerlar-968767.html",
+   "zaman": "2027-01-01T12:51:00+03:00",
+   "kelimeler": [
+    "apron",
+    "gorun",
+    "kahra",
+    "lar",
+    "marsh"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "09d27fa9e077": {
+   "id": "09d27fa9e077",
+   "kaynak": "TRT Haber",
+   "baslik": "Adalet Bakanı Gürlek: Adaletin coğrafyası, insan onurunun milliyeti olmaz",
+   "ozet": "Adalet Bakanı Akın Gürlek, Türkiyenin 1967 sınırları temelinde, başkenti Doğu Kudüs olan bağımsız ve egemen Filistin Devletinin tesisi için uluslararası alanda mücadelesini sürdüreceğini belirtti.",
+   "link": "https://www.trthaber.com/haber/gundem/adalet-bakani-gurlek-adaletin-cografyasi-insan-onurunun-milliyeti-olmaz-968775.html",
+   "zaman": "2027-01-01T13:15:00+03:00",
+   "kelimeler": [
+    "adale",
+    "bakan",
+    "cogra",
+    "gurle",
+    "insan",
+    "milli",
+    "olmaz",
+    "onuru"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "2e6b4fc45e37": {
+   "id": "2e6b4fc45e37",
+   "kaynak": "AA",
+   "baslik": "Edirne Muradiye Mevlevihanesi'nde asırlık sanat geleneği yeniden hayat buluyor",
+   "ozet": "Osmanlı döneminde musikiden edebiyata, hat sanatından tezhibe kadar pek çok alanda sanatçıların yetişmesine katkı sunan Edirne Muradiye Mevlevihanesi, geleneksel el sanatları atölyeleriyle geçmişteki kültür sanat merkezi kimliğini yeniden kazanıyor.",
+   "link": "https://www.aa.com.tr/tr/kultur/edirne-muradiye-mevlevihanesinde-asirlik-sanat-gelenegi-yeniden-hayat-buluyor/4177909",
+   "zaman": "2027-01-01T13:15:16+03:00",
+   "kelimeler": [
+    "asirl",
+    "buluy",
+    "edirn",
+    "gelen",
+    "hayat",
+    "mevle",
+    "murad",
+    "nde",
+    "sanat",
+    "yenid"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
+  },
+  "6791e85ce7d2": {
+   "id": "6791e85ce7d2",
+   "kaynak": "AA",
+   "baslik": "Doğu Anadolu'da kar yağışı yerini soğuk havaya bıraktı",
+   "ozet": "Erzurum, Kars, Ardahan ve Ağrı'da kar yağışı sonrası dondurucu soğuklar etkili oluyor.",
+   "link": "https://www.aa.com.tr/tr/gundem/dogu-anadoluda-kar-yagisi-yerini-soguk-havaya-birakti/4177914",
+   "zaman": "2027-01-01T13:19:03+03:00",
+   "kelimeler": [
+    "anado",
+    "birak",
+    "dogu",
+    "havay",
+    "kar",
+    "soguk",
+    "yagis",
+    "yerin"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "37119d9117e6"
+  },
+  "cd9a9e52697e": {
+   "id": "cd9a9e52697e",
+   "kaynak": "AA",
+   "baslik": "Kılıçgaga kuşları Iğdır'daki sulak alanda beslenirken görüntülendi",
+   "ozet": "Kılıçgaga kuşları, Ağrı Dağı'nın eteklerindeki sulak alanda beslenirken görüntülendi.",
+   "link": "https://www.aa.com.tr/tr/gundem/kilicgaga-kuslari-igdirdaki-sulak-alanda-beslenirken-goruntulendi/4177920",
+   "zaman": "2027-01-01T13:27:20+03:00",
+   "kelimeler": [
+    "aland",
+    "besle",
+    "daki",
+    "gorun",
+    "igdir",
+    "kilic",
+    "kusla",
+    "sulak"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "01.01 13:31:21  6 yeni haber",
   "01.01 13:16:11  10 yeni haber",
   "01.01 13:01:34  5 yeni haber",
   "01.01 12:48:15  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): AA · Türkiye'nin enerji diplomasisi 2026'da dört kıtaya uzandı",
@@ -37820,8 +37895,7 @@
   "30.12 11:31:23  15 yeni haber",
   "30.12 11:16:08  5 yeni haber",
   "30.12 11:03:57  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): AA · Hindistan'da yoğun kar yağışı nedeniyle 28 kişi hayatını kaybetti",
-  "30.12 11:01:36  12 yeni haber",
-  "30.12 10:46:11  6 yeni haber"
+  "30.12 11:01:36  12 yeni haber"
  ],
  "otomatik": false
 }
