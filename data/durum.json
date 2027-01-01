@@ -1,25 +1,5 @@
 {
  "haberler": {
-  "a7b95281187a": {
-   "id": "a7b95281187a",
-   "kaynak": "TRT Haber",
-   "baslik": "Film fikrini projeye dönüştürmek isteyenlere TRT Akademiden eğitim",
-   "ozet": "TRT Akademi, film çekimi öncesinde projelerini geliştirmek ve sektöre sunulabilir dosyaya dönüştürmek isteyenler için sanal sınıf ortamında Film Projesi Geliştirme ve Proje Dosyası Hazırlama Eğitimini düzenliyor.",
-   "link": "https://www.trthaber.com/haber/trt-akademi/film-fikrini-projeye-donusturmek-isteyenlere-trt-akademiden-egitim-968327.html",
-   "zaman": "2026-12-29T18:50:00+03:00",
-   "kelimeler": [
-    "akade",
-    "donus",
-    "egiti",
-    "fikri",
-    "film",
-    "istey",
-    "proje",
-    "trt"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "3eeb64739019": {
    "id": "3eeb64739019",
    "kaynak": "TRT Haber",
@@ -35796,7 +35776,8 @@
    "oncelikli": false,
    "diger_kaynaklar": [
     "AA",
-    "NTV"
+    "NTV",
+    "TRT Haber"
    ]
   },
   "25bb166a0e22": {
@@ -36427,7 +36408,8 @@
    "durum": "yeni",
    "oncelikli": false,
    "diger_kaynaklar": [
-    "TRT Haber"
+    "TRT Haber",
+    "NTV"
    ]
   },
   "2357bd1c44b0": {
@@ -36619,7 +36601,10 @@
     "yeni"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "XHABER"
+   ]
   },
   "4b21fe672c6c": {
    "id": "4b21fe672c6c",
@@ -37274,9 +37259,119 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "9627033acff9": {
+   "id": "9627033acff9",
+   "kaynak": "TRT Haber",
+   "baslik": "Emine Erdoğan, Rize Kültür ve Sanat Merkezi'ni ziyaret etti",
+   "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan'ın eşi Emine Erdoğan, yılın ilk gününde Rize Kültür ve Sanat Merkezi'ni ziyaret etti.",
+   "link": "https://www.trthaber.com/haber/gundem/emine-erdogan-rize-kultur-ve-sanat-merkezini-ziyaret-etti-968804.html",
+   "zaman": "2027-01-01T18:41:00+03:00",
+   "kelimeler": [
+    "emine",
+    "erdog",
+    "etti",
+    "kultu",
+    "merke",
+    "ni",
+    "rize",
+    "sanat",
+    "ziyar"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "dca5163e6b1f"
+  },
+  "4028ba65e155": {
+   "id": "4028ba65e155",
+   "kaynak": "XHABER",
+   "baslik": "Trabzonspor'un yeni transferi Richarlison, Trabzon'a Andre Onana ile birlikte geldi.",
+   "ozet": "",
+   "link": "https://t.me/sahinozkan000/31641",
+   "zaman": "2027-01-01T18:46:32+03:00",
+   "tg_kanal": "sahinozkan000",
+   "tg_metin": "Trabzonspor'un yeni transferi Richarlison, Trabzon'a Andre Onana ile birlikte geldi.",
+   "tg_foto_url": "https://cdn4.telesco.pe/file/RBD1WNi_B-NcwSrP9HfIc8qWCb-1misSMHyy6hlnPyeC9u60uwAru0rL9E-iTAQQQOVrGFYK5EfPD5Li7txRb7DTv55bNDNXs1KU4WE1XAveLWh_UKMDwr0os6cgDaG2HBmDlF_R3Xn7CJggOq4IVVFpu50dH5rnke0He5LV3wS8vTsiQ3sNdf0vR7I0eGc3KsHkrkrcUN9-ICNtojzA8cDoF0ehHirGujyWwVvZ_7SPYWFZCQa5xGTj6z_C-hB2pBdneBkYso_hpKa2KMwXwM2wsXxNGPc4lV2t0pOnEjGHLjf4AFUO1fqw6a61bcpnzgmEaH5burueQRyNRC1CCg.jpg",
+   "tg_video_url": "",
+   "kelimeler": [
+    "andre",
+    "birli",
+    "geldi",
+    "onana",
+    "richa",
+    "trabz",
+    "trans",
+    "un",
+    "yeni"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "f059cea51992"
+  },
+  "0e5a277a8f34": {
+   "id": "0e5a277a8f34",
+   "kaynak": "XHABER",
+   "baslik": "Çin'deki hayvanat bahçesinde yavru ayının oyuna gidişi gülümsetti.",
+   "ozet": "",
+   "link": "https://t.me/sahinozkan000/31642",
+   "zaman": "2027-01-01T18:47:38+03:00",
+   "tg_kanal": "sahinozkan000",
+   "tg_metin": "Çin'deki hayvanat bahçesinde yavru ayının oyuna gidişi gülümsetti.",
+   "tg_foto_url": "https://cdn4.telesco.pe/file/sBIp8fBrmPEybiWrU_DbeRg-LeXcOU95KNqZlJIFsn9IBSHnkZ8Xx_cwkYesdwV7EEen31ZGciNH4mSAUPvhpKRmnuQGFYNrOyrbMVKYR15DMQ4_1nG2Gl7NZfmJJ9pVzhRXEFR6kjKb27ueU9pw5vjCJUjecyK5L9bPfbLqxv0FwMWkvUFdG76l6SmKdVOv45wUr3XdceThoMYssuVguzixhhdu3lagIa2vK9jGAxAQQNooEQtPdRLdAkXS6FWwSTCH4FSAnAHiiUY94UxB3fDzcLNriMiX-OUMifGBCDVfZkSo9M37_ruSOtpBy_S8Iykqjcp2H0AbN-DTbdQcuQ",
+   "tg_video_url": "https://cdn4.telesco.pe/file/44ad3bd0ba.mp4?token=Tk25s7lw-tj_z-kllft8AwAG-EkD5ls927HtuEtIqXVzAP7P4nutIbseFOgh8tlPDz4U-Zy9LTb6GKS1z4zqAwskVn3XPdxvyKMT1PvUI_j8ztCFyE9M15BHA422WtbUdkgRVy-zEvWhqrVQEcfpSVNuyfEkqA_Ez11k97V00gRyXHaIVkismnpz0vcplKS5bmxGzLqXtdtLCvXQDBU9doVmq5-LbWREKzl8Hwj6OJybJtl_IWNEzdJAfyzxD9B4-CfxYlswFeqXJdCfcuOMRS0Q4yFXP4vQZlH9ht7MpTk5722C1CV6Q0ATgaOqAb4HcrKi4Qr0VYE8jLykD6vhOg",
+   "kelimeler": [
+    "ayini",
+    "bahce",
+    "cin",
+    "deki",
+    "gidis",
+    "gulum",
+    "hayva",
+    "oyuna",
+    "yavru"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "b7ff13e42c10": {
+   "id": "b7ff13e42c10",
+   "kaynak": "AA",
+   "baslik": "Genç milli satranççılar dünya sıralamasında 1 ve 2 numaraya yükseldi",
+   "ozet": "Uluslararası Satranç Federasyonunun (FIDE) Ocak 2027 dünya sıralamasında Büyükusta (GM) Yağız Kaan Erdoğmuş birinci, GM Ediz Gürel ise ikinci sıraya yerleşti.",
+   "link": "https://www.aa.com.tr/tr/spor/genc-milli-satranccilar-dunya-siralamasinda-1-ve-2-numaraya-yukseldi/4178176",
+   "zaman": "2027-01-01T18:47:43+03:00",
+   "kelimeler": [
+    "dunya",
+    "genc",
+    "milli",
+    "numar",
+    "satra",
+    "siral",
+    "yukse"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "b27ad09e9bd5": {
+   "id": "b27ad09e9bd5",
+   "kaynak": "NTV",
+   "baslik": "KAAN 1'i gören öğrencilerin sevinci",
+   "ozet": "Milli Muharip Uçak KAAN-1'in uçuşundan paylaşılan yeni görüntülerde ilkokul öğrencilerinin sevinci kameraya yansıdı.",
+   "link": "https://www.ntv.com.tr/turkiye/kaan-1i-goren-ogrencilerin-sevinc-cigligi-1758308",
+   "zaman": "2027-01-01T18:53:34+03:00",
+   "kelimeler": [
+    "goren",
+    "kaan",
+    "ogren",
+    "sevin"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "a6f3e67f59cd"
   }
  },
  "kayit": [
+  "01.01 18:56:37  2 yeni haber",
   "01.01 18:46:04  5 yeni haber",
   "01.01 18:31:21  1 yeni haber",
   "01.01 18:01:33  4 yeni haber",
@@ -37475,8 +37570,7 @@
   "30.12 16:31:27  2 yeni haber",
   "30.12 16:19:53  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): TRT Haber · 7 ilde organize suçlarla mücadele operasyonu: 81 tutuklama",
   "30.12 16:16:13  6 yeni haber",
-  "30.12 16:02:00  4 yeni haber",
-  "30.12 15:46:35  7 yeni haber"
+  "30.12 16:02:00  4 yeni haber"
  ],
  "otomatik": false
 }
