@@ -1,24 +1,5 @@
 {
  "haberler": {
-  "993d769e6751": {
-   "id": "993d769e6751",
-   "kaynak": "TRT Haber",
-   "baslik": "İstanbul 2 No'lu Barosu 5 bin üyeye ulaştı",
-   "ozet": "İstanbul 2 No'lu Barosu, akademisyen Prof. Dr. Mahmut Koca'nın üyeliğiyle 5 bininci üyesine ulaştı.",
-   "link": "https://www.trthaber.com/haber/turkiye/istanbul-2-nolu-barosu-5-bin-uyeye-ulasti-968325.html",
-   "zaman": "2026-12-29T18:45:00+03:00",
-   "kelimeler": [
-    "baros",
-    "bin",
-    "istan",
-    "lu",
-    "no",
-    "ulast",
-    "uyeye"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "a7b95281187a": {
    "id": "a7b95281187a",
    "kaynak": "TRT Haber",
@@ -36468,7 +36449,8 @@
     "neden"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "cfd528f63e93": {
    "id": "cfd528f63e93",
@@ -37122,9 +37104,180 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "50e0f139e77d": {
+   "id": "50e0f139e77d",
+   "kaynak": "AA",
+   "baslik": "Fransa'da Eric Fırtınası nedeniyle 400 bin hane elektriksiz kaldı",
+   "ozet": "Fransa'da etkili olan Eric Fırtınası nedeniyle 400 bin hanenin elektriksiz kaldığı bildirildi.",
+   "link": "https://www.aa.com.tr/tr/dunya/-fransada-eric-firtinasi-nedeniyle-400-bin-hane-elektriksiz-kaldi/4178084",
+   "zaman": "2027-01-01T16:40:36+03:00",
+   "kelimeler": [
+    "400",
+    "bin",
+    "elekt",
+    "eric",
+    "firti",
+    "frans",
+    "hane",
+    "kaldi",
+    "neden"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "2357bd1c44b0"
+  },
+  "2dd995003a33": {
+   "id": "2dd995003a33",
+   "kaynak": "AA",
+   "baslik": "Amasya'da 425 konutluk TOKİ projesinin yüzde 88'i tamamlandı",
+   "ozet": "Amasya'nın İpekköy Mahallesi'nde Toplu Konut İdaresi Başkanlığınca (TOKİ) yapımı sürdürülen 425 konutluk projede fiziki gerçekleşme oranı yüzde 88'e ulaştı.",
+   "link": "https://www.aa.com.tr/tr/gundem/amasyada-425-konutluk-toki-projesinin-yuzde-88i-tamamlandi/4178151",
+   "zaman": "2027-01-01T18:15:11+03:00",
+   "kelimeler": [
+    "425",
+    "88",
+    "amasy",
+    "konut",
+    "proje",
+    "tamam",
+    "toki",
+    "yuzde"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "6598c34dfa04": {
+   "id": "6598c34dfa04",
+   "kaynak": "AA",
+   "baslik": "Sinop’ta 2026’da uyuşturucu operasyonlarında 62 şüpheli tutuklandı",
+   "ozet": "Sinop’ta 2026 yılında gerçekleştirilen uyuşturucu operasyonlarında yakalanan 62 şüpheli tutuklandı.",
+   "link": "https://www.aa.com.tr/tr/gundem/sinop-ta-2026-da-uyusturucu-operasyonlarinda-62-supheli-tutuklandi/4178153",
+   "zaman": "2027-01-01T18:18:50+03:00",
+   "kelimeler": [
+    "2026",
+    "62",
+    "opera",
+    "sinop",
+    "suphe",
+    "ta",
+    "tutuk",
+    "uyust"
+   ],
+   "durum": "yeni",
+   "oncelikli": true
+  },
+  "512ee69b4c75": {
+   "id": "512ee69b4c75",
+   "kaynak": "TRT Haber",
+   "baslik": "ROKETSAN 2026'yı küresel başarı ve rekorlarla kapattı",
+   "ozet": "Türkiye'nin roket, füze ve mühimmat teknolojilerindeki öncü kuruluşu ROKETSAN, 2026 yılında küresel başarı ve rekorlara imza attı. İhracatta 1 milyar dolar barajını aşan ROKETSAN'ın ürün ve sistemleri 40'tan fazla ülkede kullanılıyorç",
+   "link": "https://www.trthaber.com/haber/gundem/roketsan-2026yi-kuresel-basari-ve-rekorlarla-kapatti-968802.html",
+   "zaman": "2027-01-01T18:27:00+03:00",
+   "kelimeler": [
+    "2026",
+    "basar",
+    "kapat",
+    "kures",
+    "rekor",
+    "roket",
+    "yi"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "34728aa479e9"
+  },
+  "246551c15802": {
+   "id": "246551c15802",
+   "kaynak": "AA",
+   "baslik": "Tarım ve Orman Bakanlığından \"beyaz et üretimi ve arzı\"na ilişkin açıklama",
+   "ozet": "Tarım ve Orman Bakanlığı, Türkiye Kanatlı Hayvan Eti Üreticileri Merkez Birliğinin bugünden itibaren üretimi durdurma girişiminin mevcut katılım düzeyi itibarıyla ülkenin beyaz et arzında bir kesintiye yol açmasının beklenmediğini bildirdi.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/tarim-ve-orman-bakanligindan-beyaz-et-uretimi-ve-arzina-iliskin-aciklama/4178163",
+   "zaman": "2027-01-01T18:27:41+03:00",
+   "kelimeler": [
+    "acikl",
+    "arzi",
+    "bakan",
+    "beyaz",
+    "et",
+    "ilisk",
+    "na",
+    "orman",
+    "tarim",
+    "ureti"
+   ],
+   "durum": "yeni",
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
+  },
+  "d7d7dc748e3b": {
+   "id": "d7d7dc748e3b",
+   "kaynak": "Hürriyet",
+   "baslik": "Cumhurbaşkanı Erdoğan'a memleketi Rize'de yoğun ilgi",
+   "ozet": "Yeni yıl tatilini geçirmek üzere memleketi Rize'de bulunan Cumhurbaşkanı Recep Tayyip Erdoğan, cuma namazını kıldığı Sahil Camisi'nde vatandaşların yoğun ilgisiyle karşılaştı.",
+   "link": "https://www.hurriyet.com.tr/gundem/cumhurbaskani-erdogana-memleketi-rizede-yogun-ilgi-43434685",
+   "zaman": "2027-01-01T18:32:24+03:00",
+   "kelimeler": [
+    "cumhu",
+    "erdog",
+    "ilgi",
+    "memle",
+    "rize",
+    "yogun"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "4405a6b0c346": {
+   "id": "4405a6b0c346",
+   "kaynak": "TRT Haber",
+   "baslik": "Tarım ve Orman Bakanlığı'ndan 'beyaz et üretimi ve arzı'na ilişkin açıklama",
+   "ozet": "Tarım ve Orman Bakanlığı, Türkiye Kanatlı Hayvan Eti Üreticileri Merkez Birliği'nin bugünden itibaren üretimi durdurma girişiminin mevcut katılım düzeyi itibarıyla ülkenin beyaz et arzında bir kesintiye veya tüketicileri olumsuz etkileyecek üretim daralmasına yol açmasının…",
+   "link": "https://www.trthaber.com/haber/ekonomi/tarim-ve-orman-bakanligindan-beyaz-et-uretimi-ve-arzina-iliskin-aciklama-968803.html",
+   "zaman": "2027-01-01T18:33:00+03:00",
+   "kelimeler": [
+    "acikl",
+    "arzi",
+    "bakan",
+    "beyaz",
+    "et",
+    "ilisk",
+    "na",
+    "ndan",
+    "orman",
+    "tarim",
+    "ureti"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "246551c15802"
+  },
+  "f16e55865bb1": {
+   "id": "f16e55865bb1",
+   "kaynak": "AA",
+   "baslik": "İngiltere'de 2009 ve sonrasında doğanlara sigara satışı yasağı yürürlüğe girdi",
+   "ozet": "İngiltere'de 1 Ocak 2009 ve sonrasında doğanlara ömür boyu sigara ve diğer tütün ürünlerinin satışını yasaklayan düzenleme yürürlüğe girdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/ingilterede-2009-ve-sonrasinda-doganlara-sigara-satisi-yasagi-yururluge-girdi/4178170",
+   "zaman": "2027-01-01T18:36:57+03:00",
+   "kelimeler": [
+    "2009",
+    "dogan",
+    "girdi",
+    "ingil",
+    "satis",
+    "sigar",
+    "sonra",
+    "yasag",
+    "yurur"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "01.01 18:46:04  5 yeni haber",
   "01.01 18:31:21  1 yeni haber",
   "01.01 18:01:33  4 yeni haber",
   "01.01 17:46:10  5 yeni haber",
@@ -37323,8 +37476,7 @@
   "30.12 16:19:53  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): TRT Haber · 7 ilde organize suçlarla mücadele operasyonu: 81 tutuklama",
   "30.12 16:16:13  6 yeni haber",
   "30.12 16:02:00  4 yeni haber",
-  "30.12 15:46:35  7 yeni haber",
-  "30.12 15:31:25  7 yeni haber"
+  "30.12 15:46:35  7 yeni haber"
  ],
  "otomatik": false
 }
