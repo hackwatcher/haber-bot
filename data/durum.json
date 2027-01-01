@@ -1,74 +1,5 @@
 {
  "haberler": {
-  "360888747dac": {
-   "id": "360888747dac",
-   "kaynak": "AA",
-   "baslik": "Hizbullah, Beyrut'taki patlamaların yaşandığı yerde İHA üretim tesisi bulunduğu iddialarını yalanladı",
-   "ozet": "Lübnan'daki Hizbullah, Beyrut'un güneyindeki Dahiye bölgesinde dün sabaha karşı meydana gelen patlamaların yaşandığı yerde kendilerine ait insansız hava aracı (İHA) üretim tesisinin bulunduğuna ilişkin medya haberlerini yalanladı.",
-   "link": "https://www.aa.com.tr/tr/dunya/hizbullah-beyruttaki-patlamalarin-yasandigi-yerde-iha-uretim-tesisi-bulundugu-iddialarini-yalanladi/4175080",
-   "zaman": "2026-12-29T23:21:41+03:00",
-   "kelimeler": [
-    "beyru",
-    "bulun",
-    "hizbu",
-    "iddia",
-    "iha",
-    "patla",
-    "taki",
-    "tesis",
-    "ureti",
-    "yalan",
-    "yasan",
-    "yerde"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "2453ae26f7ba": {
-   "id": "2453ae26f7ba",
-   "kaynak": "NTV",
-   "baslik": "Lületaşından yapıp Trump'a gönderdi. Beyaz Saray'dan teşekkür mektubu aldı",
-   "ozet": "Eskişehirli lületaşı ustası Burak Servi'nin, Trump siluetli piposu Beyaz Saray'dan iki ayrı teşekkür mektubu aldı.",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-luletasindan-yapip-trumpa-gonderdi-beyaz-saraydan-tesekkur-mektubu-aldi-1757859",
-   "zaman": "2026-12-29T23:30:07+03:00",
-   "kelimeler": [
-    "aldi",
-    "beyaz",
-    "dan",
-    "gonde",
-    "lulet",
-    "mektu",
-    "saray",
-    "tesek",
-    "trump",
-    "yapip"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "e890c74c19a7": {
-   "id": "e890c74c19a7",
-   "kaynak": "AA",
-   "baslik": "Fenerbahçe Tarfin, Yunanistan temsilcisi Panathinaikos'u 76-72 yendi",
-   "ozet": "Basketbol Avrupa Ligi'nin 20. haftasında Fenerbahçe Tarfin, sahasında Yunanistan temsilcisi Panathinaikos AKTOR'u 76-72 yendi.",
-   "link": "https://www.aa.com.tr/tr/spor/fenerbahce-tarfin-yunanistan-temsilcisi-panathinaikosu-76-72-yendi/4175083",
-   "zaman": "2026-12-29T23:31:29+03:00",
-   "kelimeler": [
-    "72",
-    "76",
-    "fener",
-    "panat",
-    "tarfi",
-    "temsi",
-    "yendi",
-    "yunan"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "XHABER"
-   ]
-  },
   "6b2e63c216a7": {
    "id": "6b2e63c216a7",
    "kaynak": "AA",
@@ -36421,7 +36352,10 @@
     "yazdi"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "BBC Türkçe"
+   ]
   },
   "0df388ddfcdd": {
    "id": "0df388ddfcdd",
@@ -36910,9 +36844,55 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "9c3ac083ff2a": {
+   "id": "9c3ac083ff2a",
+   "kaynak": "AA",
+   "baslik": "Türkiye'nin Kahire Büyükelçisi, Türkiye ile Mısır'ın bölgesel istikrar vizyonunda kararlı olduklarını söyledi",
+   "ozet": "Türkiye'nin Kahire Büyükelçisi Salih Mutlu Şen, Türkiye ile Mısır'ın bölgesel istikrar vizyonunda kararlı olduklarını, ilişkilerin her alanda ilerlediğini söyledi.",
+   "link": "https://www.aa.com.tr/tr/dunya/turkiyenin-kahire-buyukelcisi-turkiye-ile-misirin-bolgesel-istikrar-vizyonunda-kararli-olduklarini-soyledi/4178322",
+   "zaman": "2027-01-01T23:19:51+03:00",
+   "kelimeler": [
+    "bolge",
+    "buyuk",
+    "in",
+    "istik",
+    "kahir",
+    "karar",
+    "misir",
+    "nin",
+    "olduk",
+    "soyle",
+    "turki",
+    "vizyo"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "1313a8181585": {
+   "id": "1313a8181585",
+   "kaynak": "BBC Türkçe",
+   "baslik": "İngiltere İran'daki büyükelçilik personelini geçici olarak geri çekti",
+   "ozet": "ABD Başkanı Donald Trump, İran'a karşı yeniden saldırılar düzenlemeyi düşündüğüne dair haberlerin ardından, İran'a karşı \"yakın vadede bir eylem planlanmadığını\" söyledi.",
+   "link": "https://www.bbc.com/turkce/articles/cjdxxvvpy11ro",
+   "zaman": "2027-01-01T23:29:30+03:00",
+   "kelimeler": [
+    "buyuk",
+    "cekti",
+    "daki",
+    "gecic",
+    "geri",
+    "ingil",
+    "iran",
+    "perso"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "37253eff93bf"
   }
  },
  "kayit": [
+  "01.01 23:31:36  1 yeni haber",
   "01.01 23:16:04  1 yeni haber",
   "01.01 23:01:49  4 yeni haber",
   "01.01 22:38:08  1 yeni haber",
@@ -37111,8 +37091,7 @@
   "30.12 21:00:28  3 yeni haber",
   "30.12 20:46:15  4 yeni haber",
   "30.12 20:31:30  7 yeni haber",
-  "30.12 20:16:03  3 yeni haber",
-  "30.12 20:02:15  4 yeni haber"
+  "30.12 20:16:03  3 yeni haber"
  ],
  "otomatik": false
 }
