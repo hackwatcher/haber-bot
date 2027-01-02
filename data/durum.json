@@ -1,97 +1,5 @@
 {
  "haberler": {
-  "24c12558abd3": {
-   "id": "24c12558abd3",
-   "kaynak": "TRT Haber",
-   "baslik": "Dünya nüfusunun yeni yıla yaklaşık 8,34 milyarla girmesi bekleniyor",
-   "ozet": "Alman Dünya Nüfusu Vakfı DSW, dünya nüfusunun yeni yıla yaklaşık 8,34 milyar kişiyle gireceğini açıkladı.",
-   "link": "https://www.trthaber.com/haber/dunya/dunya-nufusunun-yeni-yila-yaklasik-834-milyarla-girmesi-bekleniyor-968487.html",
-   "zaman": "2026-12-30T17:02:00+03:00",
-   "kelimeler": [
-    "34",
-    "bekle",
-    "dunya",
-    "girme",
-    "milya",
-    "nufus",
-    "yakla",
-    "yeni",
-    "yila"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "4bb8bcf93b02"
-  },
-  "6abc69fa0a72": {
-   "id": "6abc69fa0a72",
-   "kaynak": "XHABER",
-   "baslik": "Kante, yılbaşı tatilinde Sivaslı Hatun Anne'yi ziyaret etti.",
-   "ozet": "",
-   "link": "https://t.me/sahinozkan000/31584",
-   "zaman": "2026-12-30T17:03:02+03:00",
-   "tg_kanal": "sahinozkan000",
-   "tg_metin": "Kante, yılbaşı tatilinde Sivaslı Hatun Anne'yi ziyaret etti.",
-   "tg_foto_url": "https://cdn4.telesco.pe/file/MitUoRpmDvdYWSBGS6fxRgPs44kJgm4SZzCmoDddpDIftcK2i3v-ZkA6jYu-Xyumg4GtEJbjPjbGrNarkdIPciPcHFLrKTq4WylE3ypyYEYntS1z4pe4i-OA8qK514Q35hcyPlhGCloiqjq8rFRHFyAS9a88LDUxCzVEvLGjh6wy3S8yETkN-Q4DtNZiDObF7Q8uSC6xYdv2Yrt8rQCyDNohSwDwD9EzMog9B6paKm2rj9ck1KxsCYjXM79Uy9SZyjDijnKzUUlj7W_xBSlOJZY8RxI7LXsHC39EU6InU3WMNBi1TwdTayIAF-kTLwQ0o6gdpfiLj5ouLfq2aNJkAQ.jpg",
-   "tg_video_url": "",
-   "kelimeler": [
-    "anne",
-    "etti",
-    "hatun",
-    "kante",
-    "sivas",
-    "tatil",
-    "yi",
-    "yilba",
-    "ziyar"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "4987130effd2": {
-   "id": "4987130effd2",
-   "kaynak": "AA",
-   "baslik": "Çin, 2026'da uzaya 99 fırlatış yaparak ulusal rekorunu kırdı",
-   "ozet": "Çin, 2026'da uzaya gerçekleştirdiği 99 fırlatışla bir yıl içindeki en yüksek sayıya ulaştı.",
-   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/cin-2026da-uzaya-99-firlatis-yaparak-ulusal-rekorunu-kirdi/4175943",
-   "zaman": "2026-12-30T17:04:24+03:00",
-   "kelimeler": [
-    "2026",
-    "99",
-    "cin",
-    "firla",
-    "kirdi",
-    "rekor",
-    "ulusa",
-    "uzaya",
-    "yapar"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "678561cfcca0": {
-   "id": "678561cfcca0",
-   "kaynak": "Hürriyet",
-   "baslik": "İletişim Başkanı Duran, Cumhurbaşkanı Erdoğan'ın 2026 temaslarını paylaştı",
-   "ozet": "Cumhurbaşkanlığı İletişim Başkanı Burhanettin Duran, Cumhurbaşkanı Recep Tayyip Erdoğan'ın 2026'daki program ve temaslarından görüntülerin yer aldığı videoyu paylaştı. Duran, yeni miladi yılda da Türkiye Yüzyılı hedefleri için çalışmayı sürdüreceklerini belirtti.",
-   "link": "https://www.hurriyet.com.tr/gundem/iletisim-baskani-duran-cumhurbaskani-erdoganin-2026-temaslarini-paylasti-43432313",
-   "zaman": "2026-12-30T17:11:56+03:00",
-   "kelimeler": [
-    "2026",
-    "baska",
-    "cumhu",
-    "duran",
-    "erdog",
-    "ileti",
-    "in",
-    "payla",
-    "temas"
-   ],
-   "durum": "yeni",
-   "oncelikli": false,
-   "diger_kaynaklar": [
-    "AA"
-   ]
-  },
   "723e6253ec7e": {
    "id": "723e6253ec7e",
    "kaynak": "XHABER",
@@ -24678,7 +24586,8 @@
     "saniy"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "1d2ad095a43a": {
    "id": "1d2ad095a43a",
@@ -25781,7 +25690,10 @@
     "trump"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "Sözcü"
+   ]
   },
   "17634f7fc430": {
    "id": "17634f7fc430",
@@ -32640,7 +32552,8 @@
     "yi"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": []
   },
   "997aa3583c53": {
    "id": "997aa3583c53",
@@ -34899,9 +34812,162 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "d568cb128355": {
+   "id": "d568cb128355",
+   "kaynak": "AA",
+   "baslik": "60 saniyede bugün (02 Ocak 2027)",
+   "ozet": "Türkiye ve dünya gündeminin 60 saniyelik özeti. AJet'in katkılarıyla...",
+   "link": "https://www.aa.com.tr/tr/gundem/-60-saniyede-bugun-02-ocak-2027/4180071",
+   "zaman": "2027-01-02T16:04:12+03:00",
+   "kelimeler": [
+    "02",
+    "2027",
+    "60",
+    "bugun",
+    "ocak",
+    "saniy"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "d4ffb5ebd864"
+  },
+  "56d96067c875": {
+   "id": "56d96067c875",
+   "kaynak": "TRT Haber",
+   "baslik": "AK Parti Genel Başkan Yardımcısı Zorlu: İstanbul 574 yıldır Türk şehridir",
+   "ozet": "AK Parti Genel Başkan Yardımcısı ve Türk Devletleri ile İlişkiler Başkanı Kürşad Zorlu, Yunanistan Başbakanı Kiryakos Miçotakis'in İstanbul'da kullandığı \"Konstantinopolis\" ve \"kadim yurt\" ifadelerine tepki gösterdi.",
+   "link": "https://www.trthaber.com/haber/gundem/ak-parti-genel-baskan-yardimcisi-zorlu-istanbul-574-yildir-turk-sehridir-969023.html",
+   "zaman": "2027-01-02T16:55:00+03:00",
+   "kelimeler": [
+    "574",
+    "ak",
+    "baska",
+    "genel",
+    "istan",
+    "parti",
+    "sehri",
+    "turk",
+    "yardi",
+    "yildi",
+    "zorlu"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "1e5e10d62c0f": {
+   "id": "1e5e10d62c0f",
+   "kaynak": "TRT Haber",
+   "baslik": "CNN: İsrail ve ABD, saldırılarda İran lideri Hamaney'in öldürülüp öldürülmediğini değerlendiriyor",
+   "ozet": "İsrail ve ABDnin, İran'a yönelik saldırılarında \"İran lideri Mücteba Hamaney'in saldırılarda hayatını kaybedip kaybetmediğine ilişkin değerlendirmelerine devam ettiği\" belirtildi.",
+   "link": "https://www.trthaber.com/haber/dunya/cnn-israil-ve-abd-saldirilarda-iran-lideri-hamaneyin-oldurulup-oldurulmedigini-degerlendiriyor-969024.html",
+   "zaman": "2027-01-02T16:57:00+03:00",
+   "kelimeler": [
+    "abd",
+    "cnn",
+    "deger",
+    "haman",
+    "in",
+    "iran",
+    "israi",
+    "lider",
+    "oldur",
+    "saldi"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "fd902296f8a0": {
+   "id": "fd902296f8a0",
+   "kaynak": "TRT Haber",
+   "baslik": "İran'ın misillemesinin ardından bir kez daha İsrail'in birçok kentinde sirenler çaldı",
+   "ozet": "İsrail ordusunun İran'dan yeni füzelerin fırlatıldığının tespit edildiğini açıklamasının ardından başta başkent Tel Aviv olmak üzere İsrail'in orta kesiminde sirenler çaldı.",
+   "link": "https://www.trthaber.com/haber/dunya/iranin-misillemesinin-ardindan-bir-kez-daha-israilin-bircok-kentinde-sirenler-caldi-969025.html",
+   "zaman": "2027-01-02T16:58:00+03:00",
+   "kelimeler": [
+    "ardin",
+    "birco",
+    "caldi",
+    "in",
+    "iran",
+    "israi",
+    "kenti",
+    "kez",
+    "misil",
+    "siren"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "8efd999ba46f"
+  },
+  "da5a72cb73fb": {
+   "id": "da5a72cb73fb",
+   "kaynak": "TRT Haber",
+   "baslik": "İran Devrim Muhafızları, ABD'ye ait MQ1 tipi SİHA'yı düşürdüğünü duyurdu",
+   "ozet": "İran Devrim Muhafızları Ordusu, ülkenin güneyinde bulunan Hürmüzgan eyaletinin merkezi Bender Abbas semalarında ABDye ait MQ1 tipi silahlı insansız hava aracının SİHA düşürüldüğünü duyurdu.",
+   "link": "https://www.trthaber.com/haber/dunya/iran-devrim-muhafizlari-abdye-ait-mq-1-tipi-sihayi-dusurdugunu-duyurdu-969026.html",
+   "zaman": "2027-01-02T16:59:00+03:00",
+   "kelimeler": [
+    "abd",
+    "ait",
+    "devri",
+    "dusur",
+    "duyur",
+    "iran",
+    "mq1",
+    "muhaf",
+    "siha",
+    "tipi",
+    "ye",
+    "yi"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "5999017b22c2"
+  },
+  "53ac136e7489": {
+   "id": "53ac136e7489",
+   "kaynak": "TRT Haber",
+   "baslik": "Yunanistan'ın GKRY'ye Patriot bataryası göndermeyi değerlendirdiği iddiası",
+   "ozet": "Yunanistan'ın, ABD ve İsrail'in İran'a yönelik saldırıları ve İran'ın misillemelerinin başlamasının ardından Güney Kıbrıs Rum Yönetimi'ne GKRY Patriot hava savunma sistemi bataryası göndermeyi değerlendirdiği öne sürüldü.",
+   "link": "https://www.trthaber.com/haber/dunya/yunanistanin-gkryye-patriot-bataryasi-gondermeyi-degerlendirdigi-iddiasi-969027.html",
+   "zaman": "2027-01-02T17:04:00+03:00",
+   "kelimeler": [
+    "batar",
+    "deger",
+    "gkry",
+    "gonde",
+    "iddia",
+    "in",
+    "patri",
+    "ye",
+    "yunan"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "4ec7513220d7": {
+   "id": "4ec7513220d7",
+   "kaynak": "Sözcü",
+   "baslik": "İsrail Başbakanı Eisenkot'tan İran mesajı",
+   "ozet": "",
+   "link": "https://www.sozcu.com.tr/son-dakika-israil-basbakani-eisenkot-tan-iran-mesaji-p395707",
+   "zaman": "2027-01-02T17:14:57+03:00",
+   "kelimeler": [
+    "basba",
+    "eisen",
+    "iran",
+    "israi",
+    "mesaj",
+    "tan"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "edd9c435631e"
   }
  },
  "kayit": [
+  "02.01 17:16:43  3 yeni haber",
   "02.01 17:01:31  7 yeni haber",
   "02.01 16:46:14  4 yeni haber",
   "02.01 16:31:23  3 yeni haber",
@@ -35100,8 +35166,7 @@
   "31.12 17:16:22  4 yeni haber",
   "31.12 17:01:32  5 yeni haber",
   "31.12 16:46:06  8 yeni haber",
-  "31.12 16:31:25  5 yeni haber",
-  "31.12 16:18:28  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): Hürriyet · Otobüslere 'Jandarma'nın' sistemi geliyor... Trafik kazalarına yönelik"
+  "31.12 16:31:25  5 yeni haber"
  ],
  "otomatik": false
 }
