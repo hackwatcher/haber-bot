@@ -36834,7 +36834,10 @@
     "yenid"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "AA"
+   ]
   },
   "8802c6fba15e": {
    "id": "8802c6fba15e",
@@ -36896,9 +36899,77 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "5af6157f5a22": {
+   "id": "5af6157f5a22",
+   "kaynak": "AA",
+   "baslik": "Lübnan Başbakanı Selam'dan ülkesinin yeniden savaşa sürüklenmemesi için birlik çağrısı",
+   "ozet": "Lübnan Başbakanı Nevvaf Selam, ABD ve İsrail'in İran'a başlattığı saldırıların ardından bölgede tırmanan askeri gerilim karşısında ülkesinin yeniden savaşa sürüklenmemesi için sağduyu ve birlik çağrısında bulundu.",
+   "link": "https://www.aa.com.tr/tr/dunya/lubnan-basbakani-selamdan-ulkesinin-yeniden-savasa-suruklenmemesi-icin-birlik-cagrisi/4178645",
+   "zaman": "2027-01-02T03:16:24+03:00",
+   "kelimeler": [
+    "basba",
+    "birli",
+    "cagri",
+    "dan",
+    "lubna",
+    "savas",
+    "selam",
+    "suruk",
+    "ulkes",
+    "yenid"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "b689385cf885"
+  },
+  "5e13da6ffcab": {
+   "id": "5e13da6ffcab",
+   "kaynak": "AA",
+   "baslik": "Demokrat Senatör Schumer'dan ABD'nin İran'a yönelik yeni saldırılarına tepki",
+   "ozet": "ABD'de Demokrat Senatör Chuck Schumer, İran'a düzenlenen saldırılara tepki göstererek, \"Senato'da yeni demokrat çoğunluğun (Trump'ı) onu dizginlemek için tüm anayasal araçları kullanacağını\" bildirdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/demokrat-senator-schumerdan-abdnin-irana-yonelik-yeni-saldirilarina-tepki/4178689",
+   "zaman": "2027-01-02T03:28:17+03:00",
+   "kelimeler": [
+    "abd",
+    "dan",
+    "demok",
+    "iran",
+    "nin",
+    "saldi",
+    "schum",
+    "senat",
+    "tepki",
+    "yeni",
+    "yonel"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "d0f7c20e3485": {
+   "id": "d0f7c20e3485",
+   "kaynak": "TRT Haber",
+   "baslik": "İnternet izleme kuruluşu Netblocks: İran'da internete erişim neredeyse tamamen kesildi",
+   "ozet": "ABDİsrail'in saldırılarının ardından İran'da internete erişimin neredeyse tamamen kesildiği bildirildi.",
+   "link": "https://www.trthaber.com/haber/dunya/internet-izleme-kurulusu-netblocks-iranda-internete-erisim-neredeyse-tamamen-kesildi-968830.html",
+   "zaman": "2027-01-02T03:36:00+03:00",
+   "kelimeler": [
+    "erisi",
+    "inter",
+    "iran",
+    "izlem",
+    "kesil",
+    "kurul",
+    "nered",
+    "netbl",
+    "tamam"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "02.01 03:46:05  2 yeni haber",
   "02.01 03:31:18  2 yeni haber",
   "02.01 03:16:37  5 yeni haber",
   "02.01 03:01:40  1 yeni haber",
@@ -37097,8 +37168,7 @@
   "31.12 01:16:05  1 yeni haber",
   "31.12 01:04:18  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): NTV · Cenaze dönüşü feci kaza. 3 kişi hayatını kaybetti",
   "31.12 01:01:32  4 yeni haber",
-  "31.12 00:46:19  3 yeni haber",
-  "31.12 00:33:39  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): Hürriyet · Büyük ikramiyeye yoğun talep: 'Bilet alan kazanacak'"
+  "31.12 00:46:19  3 yeni haber"
  ],
  "otomatik": false
 }
