@@ -1,47 +1,5 @@
 {
  "haberler": {
-  "ef9475a266d0": {
-   "id": "ef9475a266d0",
-   "kaynak": "Hürriyet",
-   "baslik": "Bakan Memişoğlu: 2026’da 34 hastaneyi hizmete sunduk",
-   "ozet": "SAĞLIK Bakanı Kemal Memişoğlu, 2026 yılında 9 bin 540 yatak kapasiteli 34 hastanenin hizmete açıldığını, 8,2 milyon kanser taramasıyla 21 binden fazla kişinin tedavisine erken evrede başlanmasının sağlandığını açıkladı.",
-   "link": "https://www.hurriyet.com.tr/gundem/bakan-memisoglu-2026da-34-hastaneyi-hizmete-sunduk-43432508",
-   "zaman": "2026-12-30T22:39:47+03:00",
-   "kelimeler": [
-    "2026",
-    "34",
-    "bakan",
-    "hasta",
-    "hizme",
-    "memis",
-    "sundu"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "46a2096a198b": {
-   "id": "46a2096a198b",
-   "kaynak": "AA",
-   "baslik": "Yemen hükümeti: Husilerin Taiz'de düzenlediği balistik füze saldırısında 1 kişi öldü, 52 kişi yaralandı",
-   "ozet": "Yemen hükümeti, Husilerin ülkenin güneybatısındaki Taiz kentinde bir yerleşim bölgesine düzenlediği balistik füze saldırısında, 1 kişinin hayatını kaybettiğini, aralarında kadın ve çocukların da bulunduğu 52 sivilin yaralandığını bildirdi.",
-   "link": "https://www.aa.com.tr/tr/dunya/yemen-hukumeti-husilerin-taizde-duzenledigi-balistik-fuze-saldirisinda-1-kisi-oldu-52-kisi-yaralandi/4176229",
-   "zaman": "2026-12-30T22:42:12+03:00",
-   "kelimeler": [
-    "52",
-    "balis",
-    "duzen",
-    "fuze",
-    "hukum",
-    "husil",
-    "kisi",
-    "saldi",
-    "taiz",
-    "yaral",
-    "yemen"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "dd028706954a": {
    "id": "dd028706954a",
    "kaynak": "AA",
@@ -28897,7 +28855,10 @@
     "siki"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "AA"
+   ]
   },
   "8b469f5afbdd": {
    "id": "8b469f5afbdd",
@@ -33877,7 +33838,8 @@
    "durum": "yeni",
    "oncelikli": false,
    "diger_kaynaklar": [
-    "Hürriyet"
+    "Hürriyet",
+    "NTV"
    ]
   },
   "c8ccceb6ec8e": {
@@ -34678,9 +34640,121 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "ab6be041538b"
+  },
+  "04574b30a317": {
+   "id": "04574b30a317",
+   "kaynak": "AA",
+   "baslik": "İstanbul Havalimanı'nda uçuş emniyetinin görünmeyen denetçileri",
+   "ozet": "İstanbul Havalimanı'nda görevli İGA Hava Tarafı Emniyet ve Uyumluluk Müdürlüğü ekipleri, pistlerden apronlardaki araç trafiğine kadar geniş bir alanda yürüttükleri saha kontrolleri ile operasyonların emniyetli şekilde sürdürülmesine katkı sağlıyor.",
+   "link": "https://www.aa.com.tr/tr/gundem/istanbul-havalimaninda-ucus-emniyetinin-gorunmeyen-denetcileri/4179387",
+   "zaman": "2027-01-02T11:10:39+03:00",
+   "kelimeler": [
+    "denet",
+    "emniy",
+    "gorun",
+    "haval",
+    "istan",
+    "nda",
+    "ucus"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "a85888117943"
+  },
+  "dd891d80bdb0": {
+   "id": "dd891d80bdb0",
+   "kaynak": "NTV",
+   "baslik": "Yasa dışı bahis operasyonu. TFF yöneticisi Tahir Ediz Kıray tahliye edildi",
+   "ozet": "Yasa dışı bahis soruşturması kapsamında tutuklanan TFF A Milli Takımdan sorumlu eski yöneticisi Tahir Ediz Kıray ev hapsi tedbiriyle tahliye edildi.",
+   "link": "https://www.ntv.com.tr/turkiye/yasa-disi-bahis-operasyonu-tff-yoneticisi-tahir-ediz-kiray-tahliye-edildi-1758451",
+   "zaman": "2027-01-02T22:32:42+03:00",
+   "kelimeler": [
+    "bahis",
+    "disi",
+    "edild",
+    "ediz",
+    "kiray",
+    "opera",
+    "tahir",
+    "tahli",
+    "tff",
+    "yasa",
+    "yonet"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "efe7c8d24c9a": {
+   "id": "efe7c8d24c9a",
+   "kaynak": "AA",
+   "baslik": "Yunanistan'da MERA25 partisinden, İsrail Başbakanlığına ait uçağın Atina'ya gelmesine tepki",
+   "ozet": "Yunanistan'da muhalefetteki MERA25 partisi, İsrail Başbakanlığına ait uçağın Atina'ya gelmesine tepki göstererek hükümeti ülkeyi savaş üssüne dönüştürmekle suçladı.",
+   "link": "https://www.aa.com.tr/tr/dunya/yunanistanda-mera25-partisinden-israil-basbakanligina-ait-ucagin-atinaya-gelmesine-tepki/4180937",
+   "zaman": "2027-01-02T22:38:07+03:00",
+   "kelimeler": [
+    "ait",
+    "atina",
+    "basba",
+    "gelme",
+    "israi",
+    "mera2",
+    "parti",
+    "tepki",
+    "ucagi",
+    "ya",
+    "yunan"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "e062ea2e6e99": {
+   "id": "e062ea2e6e99",
+   "kaynak": "NTV",
+   "baslik": "YÖK'ten İran’daki Türk öğrenciler için başvuru sistemi. Eğitimlerine Türkiye’de devam edebilecekler",
+   "ozet": "Yükseköğretim Kurulu (YÖK), İran’da öğrenim gören Türk öğrencilerin, bahar yarıyılında Türkiye’deki üniversitelerde eğitimlerine devam edebilmeleri için başvuru sistemini devreye aldı.",
+   "link": "https://www.ntv.com.tr/turkiye/yokten-irandaki-turk-ogrenciler-icin-basvuru-sistemi-egitimlerine-turkiyede-devam-edebilecekler-1758452",
+   "zaman": "2027-01-02T22:39:33+03:00",
+   "kelimeler": [
+    "basvu",
+    "daki",
+    "devam",
+    "edebi",
+    "egiti",
+    "iran",
+    "ogren",
+    "siste",
+    "ten",
+    "turk",
+    "turki"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "923855ebd851"
+  },
+  "d480aefeefb7": {
+   "id": "d480aefeefb7",
+   "kaynak": "AA",
+   "baslik": "Büyük Aile Platformu'ndan aile kurumu ve çocukların korunmasına yönelik çağrı",
+   "ozet": "Büyük Aile Platformu, \"Aile birliğimizi, çocuklarımızı ve gençlerimizi koruyacak yasal düzenlemeler ivedilikle hayata geçirilmelidir.\" açıklamasını yaptı.",
+   "link": "https://www.aa.com.tr/tr/gundem/buyuk-aile-platformundan-aile-kurumu-ve-cocuklarin-korunmasina-yonelik-cagri/4180938",
+   "zaman": "2027-01-02T22:42:16+03:00",
+   "kelimeler": [
+    "aile",
+    "buyuk",
+    "cagri",
+    "cocuk",
+    "korun",
+    "kurum",
+    "ndan",
+    "platf",
+    "yonel"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "02.01 22:46:07  3 yeni haber",
   "02.01 22:16:04  1 yeni haber",
   "02.01 21:46:14  3 yeni haber",
   "02.01 21:31:35  7 yeni haber",
@@ -34879,8 +34953,7 @@
   "31.12 22:16:08  1 yeni haber",
   "31.12 22:01:51  1 yeni haber",
   "31.12 22:01:19  1 yeni haber",
-  "31.12 21:46:08  6 yeni haber",
-  "31.12 21:31:21  5 yeni haber"
+  "31.12 21:46:08  6 yeni haber"
  ],
  "otomatik": false
 }
