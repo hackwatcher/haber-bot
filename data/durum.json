@@ -1,91 +1,5 @@
 {
  "haberler": {
-  "f430d8dff571": {
-   "id": "f430d8dff571",
-   "kaynak": "TRT Haber",
-   "baslik": "Fransa, göçmen botlarını durdurmak için yeni polis birimi kuruyor",
-   "ozet": "Kaçakçılık çetelerinin faaliyetlerini Fransa kıyıları boyunca batıya kaydırabileceği yönündeki uyarıların ardından, ıssız kıyı şeritlerinden hareket eden küçük botları durdurmak amacıyla özel bir Fransız polis birimi kuruluyor.",
-   "link": "https://www.trthaber.com/haber/dunya/fransa-gocmen-botlarini-durdurmak-icin-yeni-polis-birimi-kuruyor-968364.html",
-   "zaman": "2026-12-30T06:34:00+03:00",
-   "kelimeler": [
-    "birim",
-    "botla",
-    "durdu",
-    "frans",
-    "gocme",
-    "kuruy",
-    "polis",
-    "yeni"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "2a6fc0b94bc5": {
-   "id": "2a6fc0b94bc5",
-   "kaynak": "TRT Haber",
-   "baslik": "Halı saha maçında kalp krizi geçiren kişi kurtarılamadı: O anlar kamerada",
-   "ozet": "Antalyanın Serik ilçesinde halı saha maçında kalp krizi geçiren, evli ve 4 çocuk babası Ali Ünal hastanede hayatını kaybetti. O anlar güvenlik kamerası tarafından da kaydedildi.",
-   "link": "https://www.trthaber.com/haber/turkiye/hali-saha-macinda-kalp-krizi-geciren-kisi-kurtarilamadi-o-anlar-kamerada-968363.html",
-   "zaman": "2026-12-30T06:35:00+03:00",
-   "kelimeler": [
-    "anlar",
-    "gecir",
-    "hali",
-    "kalp",
-    "kamer",
-    "kisi",
-    "krizi",
-    "kurta",
-    "macin",
-    "saha"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "3512afcddac1"
-  },
-  "f24bc8eb89f1": {
-   "id": "f24bc8eb89f1",
-   "kaynak": "TRT Haber",
-   "baslik": "OpenAI kurucusu Sam Altman, kıyamete hazırlanmak için milyonlarca dolar harcıyor",
-   "ozet": "OpenAI Üst Yöneticisi CEO Sam Altman'ın, California'daki çiftliğinde bir kıyamet senaryosuna hazırlanmak için milyonlarca dolar harcadığı bildirildi.",
-   "link": "https://www.trthaber.com/haber/dunya/openai-kurucusu-sam-altman-kiyamete-hazirlanmak-icin-milyonlarca-dolar-harciyor-968365.html",
-   "zaman": "2026-12-30T06:37:00+03:00",
-   "kelimeler": [
-    "altma",
-    "dolar",
-    "harci",
-    "hazir",
-    "kiyam",
-    "kuruc",
-    "milyo",
-    "opena",
-    "sam"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
-  "817a4389b12f": {
-   "id": "817a4389b12f",
-   "kaynak": "TRT Haber",
-   "baslik": "Anthropic, Claude güncellemesinin bilgisayarlara dair bilgi toplamasına izin verdiğini kabul etti",
-   "ozet": "Anthropic, değişikliğin dolandırıcılığa karşı koruma amaçlı olduğunu ancak düzgün yapılandırılmadığını açıkladı.",
-   "link": "https://www.trthaber.com/haber/dunya/anthropic-claude-guncellemesinin-bilgisayarlara-dair-bilgi-toplamasina-izin-verdigini-kabul-etti-968366.html",
-   "zaman": "2026-12-30T06:38:00+03:00",
-   "kelimeler": [
-    "anthr",
-    "bilgi",
-    "claud",
-    "dair",
-    "etti",
-    "gunce",
-    "izin",
-    "kabul",
-    "topla",
-    "verdi"
-   ],
-   "durum": "yeni",
-   "oncelikli": false
-  },
   "f91036ab67a8": {
    "id": "f91036ab67a8",
    "kaynak": "TRT Haber",
@@ -37413,7 +37327,10 @@
     "yonel"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "3a68d518ff33": {
    "id": "3a68d518ff33",
@@ -37437,10 +37354,87 @@
     "ugrad"
    ],
    "durum": "yeni",
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "Sözcü"
+   ]
+  },
+  "b87f25a38a24": {
+   "id": "b87f25a38a24",
+   "kaynak": "TRT Haber",
+   "baslik": "ABD ordusu: İran'a yönelik saldırıda bir adaya yaklaşık 10 tonluk tüm bombaların anası atıldı",
+   "ozet": "ABD ordusu, İran'a başlattığı saldırıda Hürmüz Boğazı'ndaki trafiği tehdit etmek için İran Devrim Muhafızları'nın kullandığını öne sürdüğü bir adaya \"tüm bombaların anası\" olarak bilinen yaklaşık 10 tonluk GBU43/B MOAB bombasının atıldığını açıkladı.",
+   "link": "https://www.trthaber.com/haber/dunya/abd-ordusu-irana-yonelik-saldirida-bir-adaya-yaklasik-10-tonluk-tum-bombalarin-anasi-atildi-968854.html",
+   "zaman": "2027-01-02T06:18:00+03:00",
+   "kelimeler": [
+    "10",
+    "abd",
+    "adaya",
+    "anasi",
+    "atild",
+    "bomba",
+    "iran",
+    "ordus",
+    "saldi",
+    "tonlu",
+    "tum",
+    "yakla",
+    "yonel"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "374c1fbef8d4"
+  },
+  "8efd999ba46f": {
+   "id": "8efd999ba46f",
+   "kaynak": "TRT Haber",
+   "baslik": "İran'ın onuncu misillemesinin ardından İsrail'in birçok kentinde sirenler çaldı",
+   "ozet": "İsrail ordusunun onuncu kez İran'dan füzelerin fırlatıldığının tespit edildiğini açıklamasının ardından İsrail'in orta kesimindeki birçok kentte sirenler çaldı.",
+   "link": "https://www.trthaber.com/haber/dunya/iranin-onuncu-misillemesinin-ardindan-israilin-bircok-kentinde-sirenler-caldi-968855.html",
+   "zaman": "2027-01-02T06:37:00+03:00",
+   "kelimeler": [
+    "ardin",
+    "birco",
+    "caldi",
+    "in",
+    "iran",
+    "israi",
+    "kenti",
+    "misil",
+    "onunc",
+    "siren"
+   ],
+   "durum": "yeni",
    "oncelikli": false
+  },
+  "f6e81405dab9": {
+   "id": "f6e81405dab9",
+   "kaynak": "Sözcü",
+   "baslik": "İran Atom Enerjisi Kurumu: Fordo Nükleer Tesisi, ABD ve İsrail tarafından saldırıya uğradı",
+   "ozet": "",
+   "link": "https://www.sozcu.com.tr/iran-atom-enerjisi-kurumu-fordo-nukleer-tesisi-abd-ve-israil-tarafindan-saldiriya-ugradi-p395568",
+   "zaman": "2027-01-02T06:37:17+03:00",
+   "kelimeler": [
+    "abd",
+    "atom",
+    "enerj",
+    "fordo",
+    "iran",
+    "israi",
+    "kurum",
+    "nukle",
+    "saldi",
+    "taraf",
+    "tesis",
+    "ugrad"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "3a68d518ff33"
   }
  },
  "kayit": [
+  "02.01 06:46:10  1 yeni haber",
   "02.01 06:31:18  3 yeni haber",
   "02.01 06:01:40  2 yeni haber",
   "02.01 05:46:04  4 yeni haber",
@@ -37639,8 +37633,7 @@
   "31.12 07:02:03  6 yeni haber",
   "31.12 06:46:17  2 yeni haber",
   "31.12 06:31:52  3 yeni haber",
-  "31.12 05:46:13  1 yeni haber",
-  "31.12 05:16:09  2 yeni haber"
+  "31.12 05:46:13  1 yeni haber"
  ],
  "otomatik": false
 }
