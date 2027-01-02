@@ -36928,7 +36928,10 @@
     "yonel"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "d0f7c20e3485": {
    "id": "d0f7c20e3485",
@@ -37097,9 +37100,73 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "ead08d7d6365"
+  },
+  "11983ccf719f": {
+   "id": "11983ccf719f",
+   "kaynak": "TRT Haber",
+   "baslik": "İsrail ordusu, İran'ın misillemelerinin görüntülenmesine sansür getirdi",
+   "ozet": "İsrail ordusu, ABD ile ortak saldırılarla hedef aldıkları İran'ın misillemelerinin görüntülenmemesi için yeni kararlar aldı.",
+   "link": "https://www.trthaber.com/haber/dunya/israil-ordusu-iranin-misillemelerinin-goruntulenmesine-sansur-getirdi-968838.html",
+   "zaman": "2027-01-02T04:16:00+03:00",
+   "kelimeler": [
+    "getir",
+    "gorun",
+    "in",
+    "iran",
+    "israi",
+    "misil",
+    "ordus",
+    "sansu"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "db6ea9def243": {
+   "id": "db6ea9def243",
+   "kaynak": "TRT Haber",
+   "baslik": "ABD ordusu: İrana yönelik saldırılar devam ediyor",
+   "ozet": "ABD Merkez Kuvvetler Komutanlığı CENTCOM, İran'a yönelik bu akşam başlatılan saldırıların devam ettiğini bildirdi.",
+   "link": "https://www.trthaber.com/haber/dunya/abd-ordusu-irana-yonelik-saldirilar-devam-ediyor-968839.html",
+   "zaman": "2027-01-02T04:17:00+03:00",
+   "kelimeler": [
+    "abd",
+    "devam",
+    "ediyo",
+    "irana",
+    "ordus",
+    "saldi",
+    "yonel"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "138ab2fa79f1": {
+   "id": "138ab2fa79f1",
+   "kaynak": "TRT Haber",
+   "baslik": "Demokrat Senatör Schumer'dan ABD'nin İran'a yönelik yeni saldırılarına tepki",
+   "ozet": "ABD'de Demokrat Senatör Chuck Schumer, İran'a düzenlenen saldırılara tepki göstererek, \"Senato'da yeni demokrat çoğunluğun Trump'ı onu dizginlemek için tüm anayasal araçları kullanacağını\" bildirdi.",
+   "link": "https://www.trthaber.com/haber/dunya/demokrat-senator-schumerdan-abdnin-irana-yonelik-yeni-saldirilarina-tepki-968840.html",
+   "zaman": "2027-01-02T04:18:00+03:00",
+   "kelimeler": [
+    "abd",
+    "dan",
+    "demok",
+    "iran",
+    "nin",
+    "saldi",
+    "schum",
+    "senat",
+    "tepki",
+    "yeni",
+    "yonel"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "5e13da6ffcab"
   }
  },
  "kayit": [
+  "02.01 04:31:42  2 yeni haber",
   "02.01 04:16:32  3 yeni haber",
   "02.01 04:01:35  1 yeni haber",
   "02.01 03:46:05  2 yeni haber",
@@ -37298,8 +37365,7 @@
   "31.12 02:01:47  1 yeni haber",
   "31.12 01:33:35  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): AA · 2026 Dünya Hızlı ve Yıldırım Satranç Şampiyonası'nın ödül töreni yapıl",
   "31.12 01:31:36  1 yeni haber",
-  "31.12 01:16:05  1 yeni haber",
-  "31.12 01:04:18  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): NTV · Cenaze dönüşü feci kaza. 3 kişi hayatını kaybetti"
+  "31.12 01:16:05  1 yeni haber"
  ],
  "otomatik": false
 }
