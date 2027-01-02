@@ -1,26 +1,5 @@
 {
  "haberler": {
-  "b9228c9627f9": {
-   "id": "b9228c9627f9",
-   "kaynak": "TRT Haber",
-   "baslik": "10 ilde silah kaçakçılığı operasyonu: 165 silah ele geçirildi",
-   "ozet": "İçişleri Bakanlığı, 10 ilde düzenlenen silah ve mühimmat kaçakçılığı operasyonlarında toplam 165 silahın ele geçirildiğini, 23 şüpheli hakkında adli işlem yapıldığını bildirdi.",
-   "link": "https://www.trthaber.com/haber/gundem/10-ilde-silah-kacakciligi-operasyonu-165-silah-ele-gecirildi-968436.html",
-   "zaman": "2026-12-30T12:27:00+03:00",
-   "kelimeler": [
-    "10",
-    "165",
-    "ele",
-    "gecir",
-    "ilde",
-    "kacak",
-    "opera",
-    "silah"
-   ],
-   "durum": "tekrar",
-   "oncelikli": false,
-   "tekrar_of": "01e888ca53f5"
-  },
   "813f74cb1077": {
    "id": "813f74cb1077",
    "kaynak": "Hürriyet",
@@ -35260,7 +35239,10 @@
     "yakal"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "Hürriyet"
+   ]
   },
   "93a53fc82fee": {
    "id": "93a53fc82fee",
@@ -35413,9 +35395,117 @@
    "durum": "tekrar",
    "oncelikli": false,
    "tekrar_of": "01160f863274"
+  },
+  "763f1ae95fa0": {
+   "id": "763f1ae95fa0",
+   "kaynak": "AA",
+   "baslik": "Teşvik bedelinin yükseltilmesi pilot il Sakarya'da toplanan içecek ambalajı miktarını artırdı",
+   "ozet": "Depozito Yönetim Sistemi'nde teşvik bedelinin yükseltilmesi, pilot uygulamanın başlatıldığı Sakarya'da toplanan içecek ambalajı miktarını artırdı.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/tesvik-bedelinin-yukseltilmesi-pilot-il-sakaryada-toplanan-icecek-ambalaji-miktarini-artirdi/4179384",
+   "zaman": "2027-01-02T11:09:22+03:00",
+   "kelimeler": [
+    "ambal",
+    "artir",
+    "bedel",
+    "icece",
+    "il",
+    "mikta",
+    "pilot",
+    "sakar",
+    "tesvi",
+    "topla",
+    "yukse"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "fcaa73bf4aac": {
+   "id": "fcaa73bf4aac",
+   "kaynak": "Hürriyet",
+   "baslik": "İçişleri Bakanlığı: 201 kilogram farklı türde uyuşturucu madde ele geçirildi",
+   "ozet": "Hakkari’de Jandarma ekiplerince icra edilen narkotik operasyonunda farklı türde toplam 201 kilogram uyuşturucu madde ele geçirildi, 4 şüpheli gözaltına alındı.",
+   "link": "https://www.hurriyet.com.tr/gundem/icisleri-bakanligi-201-kilogram-farkli-turde-uyusturucu-madde-ele-gecirildi-43435106",
+   "zaman": "2027-01-02T12:18:09+03:00",
+   "kelimeler": [
+    "201",
+    "bakan",
+    "ele",
+    "farkl",
+    "gecir",
+    "icisl",
+    "kilog",
+    "madde",
+    "turde",
+    "uyust"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "1b25bc0085cf"
+  },
+  "2f01074deb2b": {
+   "id": "2f01074deb2b",
+   "kaynak": "AA",
+   "baslik": "MTV'nin bu yıla ait ilk taksit ödeme dönemi başladı",
+   "ozet": "Motorlu Taşıtlar Vergisi'nin (MTV) bu yıla ilişkin ilk taksit ödeme dönemi başladı.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/mtvnin-bu-yila-ait-ilk-taksit-odeme-donemi-basladi/4179572",
+   "zaman": "2027-01-02T12:23:28+03:00",
+   "kelimeler": [
+    "ait",
+    "basla",
+    "donem",
+    "ilk",
+    "mtv",
+    "nin",
+    "odeme",
+    "taksi",
+    "yila"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "fa934ac5a3aa": {
+   "id": "fa934ac5a3aa",
+   "kaynak": "NTV",
+   "baslik": "Anıl Şirin öldü mü? Anıl Şirin kimdir, hastalığı nedir?",
+   "ozet": "Lenfoma kanseriyle yaklaşık 3 yıldır verdiği savaşı sosyal medya hesabından paylaşan öğretmen Anıl Şirin hayatını kaybetti.",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-artik-canima-tak-etti-demisti-kanserle-mucadelesiyle-taninan-anil-sirinden-aci-haber-1758391",
+   "zaman": "2027-01-02T12:24:30+03:00",
+   "kelimeler": [
+    "anil",
+    "hasta",
+    "kimdi",
+    "nedir",
+    "sirin"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "6f8eca09e86a": {
+   "id": "6f8eca09e86a",
+   "kaynak": "NTV",
+   "baslik": "ABD ve İsrail İran'ı vurdu | MSB kaynaklarından \"Türk hava sahası\" iddiasına yalanlama",
+   "ozet": "Milli Savunma Bakanlığı kaynakları, ABD ve İsrail'in İran'a yönelik saldırılarında Türk hava sahasını kullandığı iddiasını yalanladı. Kaynaklar, gelişmelerin yakından takip edildiğini bildirdi.",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-abd-ve-israil-irani-vurdu-msb-kaynaklarindan-turk-hava-sahasi-iddiasina-yalanlama-1758392",
+   "zaman": "2027-01-02T12:27:29+03:00",
+   "kelimeler": [
+    "abd",
+    "hava",
+    "iddia",
+    "iran",
+    "israi",
+    "kayna",
+    "msb",
+    "sahas",
+    "turk",
+    "vurdu",
+    "yalan"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
   }
  },
  "kayit": [
+  "02.01 12:31:51  4 yeni haber",
   "02.01 12:24:57  6 yeni haber",
   "02.01 12:16:03  6 yeni haber",
   "02.01 12:04:44  Paylaşıldı (otomatik, 5 slaytlık karusel + Reels + Facebook_reels): Hürriyet · Sarıyer'de yürek yakan kaza: ATV duvara çarptı, 1'i çocuk 2 kişi hayat",
@@ -35614,8 +35704,7 @@
   "31.12 12:46:02  11 yeni haber",
   "31.12 12:34:01  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): TRT Haber · Erzurum'daki otobüs kazasını görgü tanığı anlattı",
   "31.12 12:31:23  9 yeni haber",
-  "31.12 12:16:09  15 yeni haber",
-  "31.12 12:01:30  7 yeni haber"
+  "31.12 12:16:09  15 yeni haber"
  ],
  "otomatik": false
 }
