@@ -20944,7 +20944,10 @@
     "verir"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "73ee52afefa9": {
    "id": "73ee52afefa9",
@@ -36666,9 +36669,86 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "147ecbb3e07c": {
+   "id": "147ecbb3e07c",
+   "kaynak": "TRT Haber",
+   "baslik": "ABD ve İsrail, İran'a yeni saldırı başlattı",
+   "ozet": "Başta başkent Tahran, Meşhed, İsfahan olmak üzere İranın birçok kentinde patlama sesleri duyuldu.",
+   "link": "https://www.trthaber.com/haber/dunya/abd-ve-israil-irana-yeni-saldiri-baslatti-968821.html",
+   "zaman": "2027-01-02T01:27:00+03:00",
+   "kelimeler": [
+    "abd",
+    "basla",
+    "iran",
+    "israi",
+    "saldi",
+    "yeni"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "d6514cdf1034"
+  },
+  "09a37df0c3df": {
+   "id": "09a37df0c3df",
+   "kaynak": "TRT Haber",
+   "baslik": "ABD Başkanı Trump: Bu akşam ABD, İran'a karşı eşine az rastlanır bir füze, hava ve insansız hava aracı İHA saldırısı düzenledi",
+   "ozet": "Trump, Tahran'ın bölgede enerji hedeflerine karşılık vermesi durumunda İran'ın enerji, altyapı ve ekonomisinin derhal yok edileceği tehdidinde bulundu.",
+   "link": "https://www.trthaber.com/haber/dunya/abd-baskani-trump-bu-aksam-abd-irana-karsi-esine-az-rastlanir-bir-fuze-hava-ve-insansiz-hava-araci-iha-saldirisi-duzenledi-968823.html",
+   "zaman": "2027-01-02T02:44:00+03:00",
+   "kelimeler": [
+    "abd",
+    "aksam",
+    "araci",
+    "az",
+    "baska",
+    "duzen",
+    "esine",
+    "fuze",
+    "hava",
+    "iha",
+    "insan",
+    "iran",
+    "karsi",
+    "rastl",
+    "saldi",
+    "trump"
+   ],
+   "durum": "yeni",
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "AA"
+   ]
+  },
+  "2239f0ec3e22": {
+   "id": "2239f0ec3e22",
+   "kaynak": "AA",
+   "baslik": "Trump, ABD'nin İran'a \"eşine az rastlanır\" bir füze, hava ve İHA saldırısı düzenlediğini bildirdi",
+   "ozet": "ABD Başkanı Donald Trump, ABD'nin İran'a karşı \"eşine az rastlanır\" bir füze, hava ve insansız hava aracı (İHA) saldırısı düzenlediğini belirtti.",
+   "link": "https://www.aa.com.tr/tr/dunya/trump-abdnin-irana-esine-az-rastlanir-bir-fuze-hava-ve-iha-saldirisi-duzenledigini-bildirdi/4178607",
+   "zaman": "2027-01-02T02:52:40+03:00",
+   "kelimeler": [
+    "abd",
+    "az",
+    "bildi",
+    "duzen",
+    "esine",
+    "fuze",
+    "hava",
+    "iha",
+    "iran",
+    "nin",
+    "rastl",
+    "saldi",
+    "trump"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "09a37df0c3df"
   }
  },
  "kayit": [
+  "02.01 03:01:40  1 yeni haber",
   "02.01 02:31:42  2 yeni haber",
   "02.01 02:16:03  3 yeni haber",
   "02.01 02:01:51  1 yeni haber",
@@ -36867,8 +36947,7 @@
   "31.12 00:46:19  3 yeni haber",
   "31.12 00:33:39  Paylaşıldı (otomatik, 6 slaytlık karusel + Reels + Facebook_reels): Hürriyet · Büyük ikramiyeye yoğun talep: 'Bilet alan kazanacak'",
   "31.12 00:31:39  4 yeni haber",
-  "31.12 00:05:19  Paylaşıldı (otomatik, 4 slaytlık karusel + Reels + Story + Facebook_reels): XHABER · Ediz Gürel, dünya ikinciliğiyle 50.000 € para ödülü kazandı.",
-  "31.12 00:01:38  6 yeni haber"
+  "31.12 00:05:19  Paylaşıldı (otomatik, 4 slaytlık karusel + Reels + Story + Facebook_reels): XHABER · Ediz Gürel, dünya ikinciliğiyle 50.000 € para ödülü kazandı."
  ],
  "otomatik": false
 }
