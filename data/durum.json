@@ -37300,7 +37300,10 @@
     "yonel"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "AA"
+   ]
   },
   "a10736c62d2a": {
    "id": "a10736c62d2a",
@@ -37394,7 +37397,10 @@
     "yonel"
    ],
    "durum": "yeni",
-   "oncelikli": false
+   "oncelikli": false,
+   "diger_kaynaklar": [
+    "TRT Haber"
+   ]
   },
   "a8391c19de81": {
    "id": "a8391c19de81",
@@ -37436,9 +37442,102 @@
    ],
    "durum": "yeni",
    "oncelikli": false
+  },
+  "4b8a672a82f3": {
+   "id": "4b8a672a82f3",
+   "kaynak": "TRT Haber",
+   "baslik": "İran: ABD/İsrail'in düzenlediği saldırılarda Bender Abbas ve Tebriz kentinde 7 kişi yaşamını yitirdi",
+   "ozet": "İran: ABD ve İsrail'in düzenlediği saldırılarda Bender Abbas kentinde 4, Tebriz kentine yönelik saldırılarda 3 kişi yaşamını yitirdi.",
+   "link": "https://www.trthaber.com/haber/dunya/iran-abdisrailin-duzenledigi-saldirilarda-bender-abbas-ve-tebriz-kentinde-7-kisi-yasamini-yitirdi-968848.html",
+   "zaman": "2027-01-02T05:37:00+03:00",
+   "kelimeler": [
+    "abbas",
+    "abd",
+    "bende",
+    "duzen",
+    "in",
+    "iran",
+    "israi",
+    "kenti",
+    "kisi",
+    "saldi",
+    "tebri",
+    "yasam",
+    "yitir"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "4ab759963f18": {
+   "id": "4ab759963f18",
+   "kaynak": "TRT Haber",
+   "baslik": "ABD'nin ilk Müslüman senatöründen, İran'a yönelik saldırılar için yasa dışı ve ahlak dışı nitelemesi",
+   "ozet": "ABD'de ilk Müslüman senatör seçilen Mısır kökenli Abdul elSayed, ABD ve İsrail'in İran'a yönelik başlattığı saldırıları \"yasa dışı ve ahlak dışı\" şeklinde niteleyerek, Amerikalıların bu savaşı istemediğini belirtti.",
+   "link": "https://www.trthaber.com/haber/dunya/abdnin-ilk-musluman-senatorunden-irana-yonelik-saldirilar-icin-yasa-disi-ve-ahlak-disi-nitelemesi-968849.html",
+   "zaman": "2027-01-02T05:41:00+03:00",
+   "kelimeler": [
+    "abd",
+    "ahlak",
+    "disi",
+    "ilk",
+    "iran",
+    "muslu",
+    "nin",
+    "nitel",
+    "saldi",
+    "senat",
+    "yasa",
+    "yonel"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "56c39e9810c5"
+  },
+  "25c9752297fb": {
+   "id": "25c9752297fb",
+   "kaynak": "TRT Haber",
+   "baslik": "Trump, İran'ı savaşarak yenmenin anlaşmaktan daha kolay olduğunu söyledi",
+   "ozet": "ABD Başkanı Donald Trump, İran'a yönelik saldırılar devam ederken, Tahran yönetimini savaş yoluyla yenmenin \"anlaşmaktan daha kolay\" olduğunu belirtti.",
+   "link": "https://www.trthaber.com/haber/dunya/trump-irani-savasarak-yenmenin-anlasmaktan-daha-kolay-oldugunu-soyledi-968850.html",
+   "zaman": "2027-01-02T05:47:00+03:00",
+   "kelimeler": [
+    "anlas",
+    "iran",
+    "kolay",
+    "oldug",
+    "savas",
+    "soyle",
+    "trump",
+    "yenme"
+   ],
+   "durum": "yeni",
+   "oncelikli": false
+  },
+  "c782f66782e8": {
+   "id": "c782f66782e8",
+   "kaynak": "AA",
+   "baslik": "Tahran'da ABD ve İsrail'in İran'a yönelik saldırıları protesto edildi",
+   "ozet": "İran'ın başkenti Tahran'da halk, ABD ve İsrail'in ülkeye yönelik saldırılarını protesto etmek için meydanlarda toplandı.",
+   "link": "https://www.aa.com.tr/tr/dunya/tahranda-abd-ve-israilin-irana-yonelik-saldirilari-protesto-edildi/4178883",
+   "zaman": "2027-01-02T05:50:26+03:00",
+   "kelimeler": [
+    "abd",
+    "edild",
+    "in",
+    "iran",
+    "israi",
+    "prote",
+    "saldi",
+    "tahra",
+    "yonel"
+   ],
+   "durum": "tekrar",
+   "oncelikli": false,
+   "tekrar_of": "82ff7b639fa8"
   }
  },
  "kayit": [
+  "02.01 06:01:40  2 yeni haber",
   "02.01 05:46:04  4 yeni haber",
   "02.01 05:31:18  1 yeni haber",
   "02.01 05:21:21  2 yeni haber",
@@ -37637,8 +37736,7 @@
   "31.12 06:31:52  3 yeni haber",
   "31.12 05:46:13  1 yeni haber",
   "31.12 05:16:09  2 yeni haber",
-  "31.12 04:31:22  1 yeni haber",
-  "31.12 03:38:35  1 yeni haber"
+  "31.12 04:31:22  1 yeni haber"
  ],
  "otomatik": false
 }
